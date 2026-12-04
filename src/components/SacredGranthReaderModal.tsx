@@ -357,12 +357,11 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     const bundledFallback = availableChapters[safeChapterIndex];
     const targetChapterNum = bundledFallback?.chapterIndex || (safeChapterIndex + 1);
 
-    // 1. Check if already cached
+    // 1. Check if already cached (On-Demand only: no automatic background preloading)
     const cached = cloudScriptureLoader.getCachedChapter(currentBook.id, targetChapterNum);
     if (cached) {
       setLoadedChapter(cached);
       setIsLoadingCloudChapter(false);
-      cloudScriptureLoader.preloadNextChapter(currentBook.id, targetChapterNum + 1);
       return;
     }
 
@@ -371,7 +370,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       setLoadedChapter(bundledFallback);
     }
 
-    // 3. Cloud / Local asset fetch (loads complete chapters with all continuous verses)
+    // 3. Cloud / Local asset fetch on user demand only
     setIsLoadingCloudChapter(true);
     cloudScriptureLoader
       .loadChapter(currentBook.id, targetChapterNum, bundledFallback)
@@ -379,7 +378,6 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         if (!isCancelled) {
           setLoadedChapter(data);
           setIsLoadingCloudChapter(false);
-          cloudScriptureLoader.preloadNextChapter(currentBook.id, targetChapterNum + 1);
         }
       })
       .catch((err) => {

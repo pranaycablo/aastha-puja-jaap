@@ -3,5 +3,42 @@
   "titleHi": "श्रीरामचरितमानस",
   "titleEn": "Sri Ramcharitmanas",
   "totalChapters": 7,
-  "categoryKey": "epics"
+  "categoryKey": "epics",
+  "chapters": [
+    {
+      "chapterIndex": 1,
+      "titleHi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग)",
+      "titleEn": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah)"
+    },
+    {
+      "chapterIndex": 2,
+      "titleHi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र)",
+      "titleEn": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love)"
+    },
+    {
+      "chapterIndex": 3,
+      "titleHi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार)",
+      "titleEn": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari)"
+    },
+    {
+      "chapterIndex": 4,
+      "titleHi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन)",
+      "titleEn": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita)"
+    },
+    {
+      "chapterIndex": 5,
+      "titleHi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति)",
+      "titleEn": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning)"
+    },
+    {
+      "chapterIndex": 6,
+      "titleHi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय)",
+      "titleEn": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana)"
+    },
+    {
+      "chapterIndex": 7,
+      "titleHi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद)",
+      "titleEn": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya)"
+    }
+  ]
 }

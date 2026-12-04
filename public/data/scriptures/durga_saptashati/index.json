@@ -3,5 +3,52 @@
   "titleHi": "श्री दुर्गा सप्तशती",
   "titleEn": "Sri Durga Saptashati (Chandi Path)",
   "totalChapters": 9,
-  "categoryKey": "stotras"
+  "categoryKey": "stotras",
+  "chapters": [
+    {
+      "chapterIndex": 1,
+      "titleHi": "१. पावन देवी कवचम् (ब्रह्मदेव कृत)",
+      "titleEn": "1. Devi Kavacham (Cosmic Armor of Divine Mother)"
+    },
+    {
+      "chapterIndex": 2,
+      "titleHi": "२. अर्गला स्तोत्रम् (जयन्ती मङ्गला काली)",
+      "titleEn": "2. Argala Stotram (Hymn of Victory & Beauty)"
+    },
+    {
+      "chapterIndex": 3,
+      "titleHi": "३. कीलक स्तोत्रम् (मंत्र निष्कीलन)",
+      "titleEn": "3. Keelak Stotram (Unlocking the Divine Potency)"
+    },
+    {
+      "chapterIndex": 4,
+      "titleHi": "४. प्रथमोध्यायः (प्रथम चरित्र - मधु-कैटभ वध)",
+      "titleEn": "4. Chapter 1: Slaying of Madhu & Kaitabha"
+    },
+    {
+      "chapterIndex": 5,
+      "titleHi": "५. द्वितीयोध्यायः (देवताओं के तेज से देवी प्राकट्य)",
+      "titleEn": "5. Chapter 2: Emergence of the Goddess from Divine Radiance"
+    },
+    {
+      "chapterIndex": 6,
+      "titleHi": "६. तृतीयोध्यायः (महिषासुर मर्दिनी कथा)",
+      "titleEn": "6. Chapter 3: Slaying of Mahishasura"
+    },
+    {
+      "chapterIndex": 7,
+      "titleHi": "७. पञ्चमोध्यायः (अपराजिता स्तुति - या देवी सर्वभूतेषु)",
+      "titleEn": "7. Chapter 5: The Aparajita Stuti (Ya Devi Sarva Bhuteshu)"
+    },
+    {
+      "chapterIndex": 8,
+      "titleHi": "८. एकादशोध्यायः (पावन नारायणी स्तुति)",
+      "titleEn": "8. Chapter 11: The Narayani Stuti (Sarva Mangala Mangalye)"
+    },
+    {
+      "chapterIndex": 9,
+      "titleHi": "९. सिद्ध कुञ्जिका स्तोत्रम् (शिव-पार्वती संवाद)",
+      "titleEn": "9. Siddha Kunjika Stotram (The Ultimate Chandi Key)"
+    }
+  ]
 }

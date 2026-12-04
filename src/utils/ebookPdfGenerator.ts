@@ -51,14 +51,14 @@ export async function generateAndDownloadScriptureEbook(
       ? 'tamil'
       : 'hindi';
 
-  const langLabelMap: Record<ScriptureDisplayLanguage, string> = {
+  const langLabelMap: Partial<Record<ScriptureDisplayLanguage, string>> = {
     sanskrit: 'केवल मूल संस्कृत (देवनागरी)',
     hindi: 'केवल सरल हिन्दी अनुवाद व भावार्थ',
     english: 'English Translation Edition',
     bengali: 'খাঁটি বাংলা সংস্করণ (শ্লোক ও অনুবাদ)',
     tamil: 'தூய தமிழ் பதிப்பு (ஸ்லோகம் & விளக்கம்)'
   };
-  const langLabel = langLabelMap[normalizedLang];
+  const langLabel = langLabelMap[normalizedLang] || 'प्रामाणिक सनातन संस्करण';
 
   onProgress?.(10, 'ग्रंथ पृष्ठ संकलित हो रहे हैं...');
 
