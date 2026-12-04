@@ -934,11 +934,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                             <span>॥ श्लोक / पद {verse.shlokaNum} ॥</span>
                           </span>
                           <span className="text-[10px] text-amber-700/80 font-sans font-semibold">
-                            {langMode === 'sanskrit' && 'संस्कृतम्'}
-                            {langMode === 'hindi' && 'हिन्दी'}
-                            {langMode === 'english' && 'English'}
-                            {langMode === 'bengali' && 'বাংলা'}
-                            {langMode === 'tamil' && 'தமிழ்'}
+                            {SCRIPTURE_LANGUAGE_OPTIONS.find((o) => o.key === langMode)?.nativeName || 'हिन्दी'}
                           </span>
                         </div>
 
