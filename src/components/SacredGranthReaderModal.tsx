@@ -222,14 +222,34 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     return currentCategory.books[0] || SCRIPTURE_CANON_CATEGORIES[4].books[0];
   }, [currentCategory, selectedBookId]);
 
+  // Cloud index.json chapter numbers for books with additional chapters on GitHub
+  const [cloudChapterNums, setCloudChapterNums] = useState<number[] | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    setCloudChapterNums(null);
+    const localIdxUrl = `/data/scriptures/${currentBook.id}/index.json`;
+    const ghIdxUrl = `https://raw.githubusercontent.com/pranaycablo/aastha-puja-jaap/main/public/data/scriptures/${currentBook.id}/index.json`;
+    fetch(localIdxUrl)
+      .then((r) => (r.ok ? r.json() : fetch(ghIdxUrl).then((gr) => (gr.ok ? gr.json() : null))))
+      .then((idxData) => {
+        if (!cancelled && idxData && Array.isArray(idxData.chapters) && idxData.chapters.length > 0) {
+          setCloudChapterNums(idxData.chapters);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [currentBook.id]);
+
   // Resolve current chapters
   const availableChapters: ScriptureChapter[] = useMemo(() => {
-    if (currentBook.chapters && currentBook.chapters.length > 0) {
-      return currentBook.chapters;
-    }
-
-    // Fallback: If legacy data item matches, build 10-12 shloka sections automatically!
-    if (currentBook.id === 'gita_complete') {
+    const resolveBaseChapters = (): ScriptureChapter[] => {
+      if (currentBook.chapters && currentBook.chapters.length > 0) {
+        return currentBook.chapters;
+      }
+      if (currentBook.id === 'gita_complete') {
       return GITA_COMPLETE_MANTRAS.map((m, idx) => ({
         chapterIndex: idx + 1,
         chapterTitleHi: m.name,
@@ -315,33 +335,49 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     }
 
     // Generic default single chapter
-    return [
-      {
-        chapterIndex: 1,
-        chapterTitleHi: currentBook.titleHi,
-        chapterTitleEn: currentBook.titleEn,
-        totalVersesText: currentBook.totalVersesEstimate || 'पावन पाठ',
-        sections: [
-          {
-            sectionIndex: 1,
-            verseRange: 'खण्ड 1 (सम्पूर्ण सार)',
-            sectionTitleHi: 'प्रथम खण्ड: मूल पाठ व व्याख्या',
-            sectionTitleEn: 'Section 1: Sacred Text & Exposition',
-            tattvaBodhaHi: currentBook.descriptionHi,
-            tattvaBodhaEn: currentBook.descriptionEn,
-            verses: [
-              {
-                shlokaNum: 1,
-                sanskrit: currentBook.descriptionHi,
-                hindi: currentBook.descriptionHi,
-                english: currentBook.descriptionEn
-              }
-            ]
-          }
-        ]
-      }
-    ];
-  }, [currentBook]);
+      return [
+        {
+          chapterIndex: 1,
+          chapterTitleHi: currentBook.titleHi,
+          chapterTitleEn: currentBook.titleEn,
+          totalVersesText: currentBook.totalVersesEstimate || 'पावन पाठ',
+          sections: [
+            {
+              sectionIndex: 1,
+              verseRange: 'खण्ड 1 (सम्पूर्ण सार)',
+              sectionTitleHi: 'प्रथम खण्ड: मूल पाठ व व्याख्या',
+              sectionTitleEn: 'Section 1: Sacred Text & Exposition',
+              tattvaBodhaHi: currentBook.descriptionHi,
+              tattvaBodhaEn: currentBook.descriptionEn,
+              verses: [
+                {
+                  shlokaNum: 1,
+                  sanskrit: currentBook.descriptionHi,
+                  hindi: currentBook.descriptionHi,
+                  english: currentBook.descriptionEn
+                }
+              ]
+            }
+          ]
+        }
+      ];
+    };
+    const finalBase = resolveBaseChapters();
+    if (cloudChapterNums && cloudChapterNums.length > finalBase.length) {
+      return cloudChapterNums.map((chNum, idx) => {
+        const existing = finalBase.find((c) => c.chapterIndex === chNum) || finalBase[idx];
+        if (existing) return existing;
+        return {
+          chapterIndex: chNum,
+          chapterTitleHi: `अध्याय / खण्ड ${chNum}`,
+          chapterTitleEn: `Chapter ${chNum}`,
+          totalVersesText: 'GitHub क्लाउड पाठ',
+          sections: []
+        };
+      });
+    }
+    return finalBase;
+  }, [currentBook, cloudChapterNums]);
 
   // Active Chapter
   const safeChapterIndex = Math.min(

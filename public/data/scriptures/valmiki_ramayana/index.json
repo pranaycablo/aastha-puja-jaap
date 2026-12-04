@@ -1,7 +1,14 @@
 {
   "id": "valmiki_ramayana",
-  "titleHi": "वाल्मीकि रामायण (आदिकाव्य)",
-  "titleEn": "Valmiki Ramayana (Adi Kavya)",
-  "totalChapters": 1,
-  "categoryKey": "epics"
+  "titleHi": "श्रीमद्वाल्मीकि रामायण (सम्पूर्ण ७ काण्ड)",
+  "titleEn": "Srimad Valmiki Ramayana (Complete 7 Kandas)",
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "totalVerses": 17753
 }
