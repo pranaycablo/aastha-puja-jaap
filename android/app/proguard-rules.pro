@@ -1,21 +1,45 @@
-# Add project specific ProGuard rules here.
-# You can control the set of applied configuration files using the
-# proguardFiles setting in build.gradle.
-#
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
+# ========================================================
+# DIVYA JAAP ANTI-REVERSE-ENGINEERING & CODE HARDENING
+# ========================================================
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# 1. Strip all source file names, line numbers, and debugging tags
+-renamesourcefileattribute ''
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
 
-# Uncomment this to preserve the line number information for
-# debugging stack traces.
-#-keepattributes SourceFile,LineNumberTable
+# 2. Obfuscate all internal classes and methods
+-repackageclasses 'com.divyajaap.app.internal'
+-allowaccessmodification
+-overloadaggressively
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
-#-renamesourcefileattribute SourceFile
+# 3. Strip all Android logging calls in release APK
+-assumenosideeffects class android.util.Log {
+    public static boolean isLoggable(java.lang.String, int);
+    public static int v(...);
+    public static int d(...);
+    public static int i(...);
+    public static int w(...);
+    public static int e(...);
+}
+
+# 4. Preserve Capacitor bridge native interfaces
+-keep public class com.getcapacitor.** { *; }
+-keep public class * extends com.getcapacitor.Plugin { *; }
+-keepclassmembers class * extends com.getcapacitor.Plugin {
+    @com.getcapacitor.PluginMethod public *;
+}
+-keep public class * extends com.getcapacitor.BridgeActivity { *; }
+
+# 5. Preserve Google Play Services & AdMob
+-keep class com.google.android.gms.ads.** { *; }
+-keep interface com.google.android.gms.ads.** { *; }
+-keep public class com.google.android.gms.common.** { *; }
+
+# 6. Preserve JavaScript interfaces
+-keepattributes JavascriptInterface
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}
+
+# 7. Preserve Local Custom Widget
+-keep class com.divyajaap.app.AasthaPanchangWidgetProvider { *; }
+-keep class com.divyajaap.app.WidgetPinPlugin { *; }
