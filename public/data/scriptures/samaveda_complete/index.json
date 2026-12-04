@@ -1,7 +1,17 @@
 {
   "id": "samaveda_complete",
-  "titleHi": "सामवेद संहिता",
-  "titleEn": "Samaveda Samhita",
-  "totalChapters": 1,
-  "categoryKey": "vedas"
+  "titleHi": "सामवेद संहिता (सम्पूर्ण)",
+  "titleEn": "Samaveda Samhita (Complete)",
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "totalVerses": 1794
 }

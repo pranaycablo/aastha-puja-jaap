@@ -1,8 +1,26 @@
 {
   "id": "mahabharata",
-  "titleHi": "महाभारत (पञ्चम वेद)",
-  "titleEn": "Mahabharata",
+  "titleHi": "श्रीमहाभारतम् (सम्पूर्ण १८ पर्व)",
+  "titleEn": "Mahabharata (Complete 18 Parvas)",
   "chapters": [
-    1
-  ]
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "totalVerses": 73821
 }

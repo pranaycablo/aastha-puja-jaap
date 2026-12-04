@@ -1,7 +1,28 @@
 {
   "id": "atharvaveda_complete",
-  "titleHi": "अथर्ववेद संहिता",
-  "titleEn": "Atharvaveda Samhita",
-  "totalChapters": 1,
-  "categoryKey": "vedas"
+  "titleHi": "अथर्ववेद संहिता (सम्पूर्ण २० काण्ड)",
+  "titleEn": "Atharvaveda Samhita (Complete 20 Kandas)",
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "totalVerses": 736
 }

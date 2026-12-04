@@ -1,7 +1,18 @@
 {
   "id": "rigveda_complete",
-  "titleHi": "ऋग्वेद संहिता",
-  "titleEn": "Rigveda Samhita",
-  "totalChapters": 2,
-  "categoryKey": "vedas"
+  "titleHi": "ऋग्वेद संहिता (सम्पूर्ण १० मण्डल)",
+  "titleEn": "Rigveda Samhita (Complete 10 Mandalas)",
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "totalVerses": 1027
 }
