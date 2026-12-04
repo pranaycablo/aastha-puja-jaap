@@ -1,0 +1,24 @@
+{
+  "chapterIndex": 1,
+  "chapterTitleHi": "छन्द वेदांग (पिंगल मुनि)",
+  "chapterTitleEn": "Chanda Vedanga (Pingala)",
+  "totalVersesText": "पावन पाठ",
+  "sections": [
+    {
+      "sectionIndex": 1,
+      "verseRange": "खण्ड 1",
+      "sectionTitleHi": "छन्द वेदांग (पिंगल मुनि)",
+      "sectionTitleEn": "Chanda Vedanga (Pingala)",
+      "tattvaBodhaHi": "महर्षि पिंगल रचित छन्दशास्त्र में वैदिक मंत्रों की लय, मात्रा और छन्द-विधान का वर्णन है।",
+      "tattvaBodhaEn": "Pingala’s Chanda Shastra defines the prosody and rhythmic meters of Vedic mantras.",
+      "verses": [
+        {
+          "shlokaNum": 1,
+          "sanskrit": "गायत्र्युष्णिगनुष्टुब्बृहतीपङ्क्तिस्त्रिष्टुब्जगत्यः सप्त छन्दांसि।",
+          "hindi": "गायत्री, उष्णिक्, अनुष्टुप्, बृहती, पंक्ति, त्रिष्टुप् और जगती — ये सात प्रमुख वैदिक छन्द हैं।",
+          "english": "Gayatri, Ushnik, Anushtubh, Brihati, Pankti, Trishtubh, and Jagati are the seven principal Vedic meters."
+        }
+      ]
+    }
+  ]
+}

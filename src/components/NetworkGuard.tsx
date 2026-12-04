@@ -150,35 +150,14 @@ export const NetworkGuard: React.FC<NetworkGuardProps> = ({ children }) => {
           </span>
         </div>
 
-        {/* Primary Alert Heading */}
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-950/80 border border-red-500/40 text-red-200 text-xs font-black uppercase tracking-wider mb-2">
-          <AlertCircle className="w-3.5 h-3.5 text-red-400" />
-          इंटरनेट कनेक्शन अनिवार्य है
-        </span>
-
-        <h2 className="text-xl sm:text-2xl font-black text-amber-100 mb-2 leading-snug">
-          मोबाइल इंटरनेट से कनेक्ट करें
+        {/* Simple Clean Offline Message */}
+        <h2 className="text-lg sm:text-xl font-black text-amber-100 mb-2 leading-snug">
+          Your device is currently offline
         </h2>
 
-        <p className="text-xs sm:text-sm text-amber-200/90 leading-relaxed mb-4 max-w-sm">
-          सम्पूर्ण शास्त्र पठन, पावन मन्त्र जाप, कुण्डली समाधान व दिव्य दर्शन के लिए सक्रिय इंटरनेट कनेक्शन आवश्यक है।
+        <p className="text-xs sm:text-sm text-amber-200/90 leading-relaxed mb-5 max-w-xs">
+          Internet connection is required to use this app.
         </p>
-
-        {/* Explanation Card */}
-        <div className="w-full p-3.5 rounded-2xl bg-amber-950/40 border border-amber-500/20 text-left space-y-2 mb-4">
-          <div className="flex items-start gap-2 text-xs text-amber-200/80">
-            <Flame className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
-            <span>
-              <strong>निःशुल्क सेवा व विज्ञापन:</strong> यह ऐप सनातन भक्तों के लिए सदैव निःशुल्क रहे, इसके लिए ऑनलाइन विज्ञापन व डिजिटल क्लाउड शास्त्र सक्रिय इंटरनेट पर ही उपलब्ध होते हैं।
-            </span>
-          </div>
-          <div className="flex items-start gap-2 text-xs text-amber-200/80">
-            <Smartphone className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-            <span>
-              <strong>सुझाव:</strong> कृपया अपने मोबाइल की स्क्रीन ऊपर से नीचे खींचकर <strong>Mobile Data</strong> अथवा <strong>Wi-Fi</strong> चालू करें।
-            </span>
-          </div>
-        </div>
 
         {/* Error Feedback Message if check fails */}
         {errorMessage && (
@@ -187,7 +166,7 @@ export const NetworkGuard: React.FC<NetworkGuardProps> = ({ children }) => {
           </div>
         )}
 
-        {/* Big Retry Button */}
+        {/* Retry Button */}
         <button
           type="button"
           onClick={handleManualCheck}
@@ -195,22 +174,8 @@ export const NetworkGuard: React.FC<NetworkGuardProps> = ({ children }) => {
           className="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-slate-950 font-black text-sm shadow-xl shadow-orange-950/70 active:scale-98 transition-all flex items-center justify-center gap-2 border border-amber-300 disabled:opacity-60 cursor-pointer"
         >
           <RefreshCw className={`w-4 h-4 ${isChecking ? 'animate-spin' : ''}`} />
-          <span>{isChecking ? 'सम्पर्क जाँचा जा रहा है...' : '🔄 पुनः प्रयास करें'}</span>
+          <span>{isChecking ? 'Checking...' : 'Retry'}</span>
         </button>
-
-        {/* Pure Spiritual Continue Button */}
-        <button
-          type="button"
-          onClick={() => setAllowOfflineSession(true)}
-          className="w-full mt-2.5 py-3 px-3 rounded-xl bg-white/10 hover:bg-white/15 active:scale-98 text-amber-200 text-xs font-bold border border-amber-500/30 transition-all flex items-center justify-center gap-2 cursor-pointer"
-        >
-          <span>📿 नित्य साधना जारी रखें</span>
-        </button>
-      </div>
-
-      {/* Sacred Footer Note */}
-      <div className="w-full text-center pb-2 text-[11px] text-amber-300/60 font-serif">
-        ✨ आस्था • पूजा पाठ • मन्त्र जप • श्री राम व महादेव की पावन कृपा ✨
       </div>
     </div>
   );

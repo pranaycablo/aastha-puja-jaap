@@ -1,34 +1,106 @@
 {
   "chapterIndex": 1,
-  "chapterTitleHi": "अध्याय १: विद्या, सत्य व जीवन नीति",
-  "chapterTitleEn": "Chapter 1: Knowledge & Conduct",
-  "totalVersesText": "१७ सूत्र सम्पूर्ण",
+  "chapterTitleHi": "चाणक्य नीति: १५ अमर जीवन प्रबंधन सूत्र",
+  "chapterTitleEn": "Chanakya Niti: 15 Immortal Wisdom Maxims",
+  "totalVersesText": "15 सूत्र सम्पूर्ण",
   "sections": [
     {
       "sectionIndex": 1,
-      "verseRange": "श्लोक 1 - 10",
-      "sectionTitleHi": "प्रथम खण्ड: विद्या की महिमा व मूर्ख संगति त्याग",
-      "sectionTitleEn": "Section 1: Glory of Learning & Avoiding Fools",
-      "tattvaBodhaHi": "विद्या रूपं कुरूपाणां क्षमा रूपं तपस्विनाम्। दुर्जन संगति का त्याग और धर्मनिष्ठ आचरण।",
-      "tattvaBodhaEn": "Wisdom is the beauty of the ugly; forgiveness is the strength of the ascetic.",
+      "verseRange": "सूत्र 1 - 15",
+      "sectionTitleHi": "सम्पूर्ण १५ व्यावहारिक नीति सूत्र",
+      "sectionTitleEn": "Complete 15 Maxims",
+      "tattvaBodhaHi": "महापंडित चाणक्य द्वारा रचित व्यावहारिक राजनीति, अर्थनीति, जीवन-प्रबंधन और लोक-व्यवहार के अचूक सूत्र।",
+      "tattvaBodhaEn": "Celebrated maxims of ethics, practical judgment, human nature, and righteous success.",
       "verses": [
         {
           "shlokaNum": 1,
-          "sanskrit": "प्रणम्य शिरसा विष्णुं त्रैलोक्याधिपतिं प्रभुम् |\nनानाशास्त्रोद्धृतं वक्ष्ये राजनीतिसमुच्चयम् || १ ||",
+          "sanskrit": "प्रणम्य शिरसा विष्णुं त्रैलोक्याधिपतिं प्रभुम्।\nनानाशास्त्रोद्धृतं वक्ष्ये राजनीतिसमुच्चयम्॥१॥",
           "hindi": "तीनों लोकों के स्वामी भगवान श्री विष्णु को सिर झुकाकर प्रणाम करते हुए मैं अनेक शास्त्रों से एकत्रित की गई राजनीति (नीति-शास्त्र) को कहता हूँ।",
-          "english": "Humbly bowing before Lord Vishnu, the supreme master of the three worlds, I present this collection of political maxims gathered from various scriptures."
+          "english": "Bowing with devotion before Lord Vishnu, Sovereign of the three worlds, I set forth these maxims of statecraft and wisdom gathered from sacred treatises."
         },
         {
           "shlokaNum": 2,
-          "sanskrit": "यस्य नास्ति स्वयं प्रज्ञा शास्त्रं तस्य करोति किम् |\nलोचनाभ्यां विहीनस्य दर्पणः किं करिष्यति || २ ||",
-          "hindi": "जिस मनुष्य के पास स्वयं की विवेकबुद्धि नहीं है, शास्त्र उसका क्या भला कर सकता है? जैसे आंखों से अंधे व्यक्ति के लिए दर्पण किस काम का?",
-          "english": "What can scriptures do for a person who lacks innate intelligence? Of what use is a mirror to someone devoid of eyes?"
+          "sanskrit": "यस्य नास्ति स्वयं प्रज्ञा शास्त्रं तस्य करोति किम्।\nलोचनाभ्यां विहीनस्य दर्पणः किं करिष्यति॥२॥",
+          "hindi": "जिस मनुष्य के पास स्वयं की विवेकबुद्धि नहीं है, शास्त्र उसका क्या भला कर सकता है? जैसे आंखों से अंधे व्यक्ति के लिए दर्पण किसी काम का नहीं होता।",
+          "english": "What can sacred books do for one who lacks native intelligence? What service can a mirror render to someone devoid of eyes?"
         },
         {
           "shlokaNum": 3,
-          "sanskrit": "दुर्जनस्य च सर्पस्य वरं सर्पो न दुर्जनः |\nसर्पो दंशति कालेन दुर्जनस्तु पदे पदे || ३ ||",
-          "hindi": "दुर्जन और सर्प में से सर्प भला है, दुर्जन नहीं। क्योंकि सर्प तो समय आने पर (छेड़ने पर) ही काटता है, परन्तु दुर्जन पग-पग पर वार करता है।",
-          "english": "Between a wicked person and a serpent, the serpent is preferable. The snake bites only in self-defense, but the wicked person strikes at every step."
+          "sanskrit": "दुर्जनस्य च सर्पस्य वरं सर्पो न दुर्जनः।\nसर्पो दंशति कालेन दुर्जनस्तु पदे पदे॥३॥",
+          "hindi": "दुर्जन और सर्प में से सर्प भला है, दुर्जन नहीं। क्योंकि सर्प तो केवल समय आने पर (छेड़ने पर) ही काटता है, परन्तु दुर्जन पग-पग पर वार करता है।",
+          "english": "Between a malicious person and a serpent, the serpent is preferable. The snake bites only when provoked, but the wicked strikes at every step."
+        },
+        {
+          "shlokaNum": 4,
+          "sanskrit": "माता शत्रुः पिता वैरी येन बालो न पाठितः।\nन शोभते सभामध्ये हंसमध्ये बको यथा॥४॥",
+          "hindi": "वे माता-पिता शत्रु के समान हैं जिन्होंने अपनी संतान को विद्या नहीं पढ़ाई; क्योंकि अशिक्षित मनुष्य विद्वानों की सभा में वैसे ही शोभा नहीं पाता जैसे हंसों के बीच बगुला।",
+          "english": "Those parents are enemies who fail to educate their child; an uneducated person is out of place in a council of scholars like a heron amidst swans."
+        },
+        {
+          "shlokaNum": 5,
+          "sanskrit": "वरमेको गुणी पुत्रो न च मूर्खशतान्यपि।\nएकश्चन्द्रस्तमो हन्ति न च तारागणैरपि॥५॥",
+          "hindi": "सैकड़ों मूर्ख पुत्रों की तुलना में एक गुणवान पुत्र ही श्रेष्ठ है; जैसे अकेला चंद्रमा ही रात्रि के संपूर्ण अंधकार को मिटा देता है, जबकि असंख्य तारे भी ऐसा नहीं कर सकते।",
+          "english": "Better is a single virtuous child than a hundred fools; one moon dispels the darkness of night which countless stars together cannot."
+        },
+        {
+          "shlokaNum": 6,
+          "sanskrit": "विद्या मित्रं प्रवासेषु भार्या मित्रं गृहेषु च।\nव्याधितस्यौषधं मित्रं धर्मो मित्रं मृतस्य च॥६॥",
+          "hindi": "विदेश यात्रा में विद्या मित्र है, घर में गुणवती पत्नी मित्र है, रोगी के लिए औषधि मित्र है, और मृत्यु के बाद केवल धर्म ही मनुष्य का सच्चा मित्र होता है।",
+          "english": "Knowledge is a friend in exile, a righteous spouse at home, medicine in illness, and Dharma alone is the soul's faithful companion beyond death."
+        },
+        {
+          "shlokaNum": 7,
+          "sanskrit": "यस्मिन् देशे न सम्मानो न वृत्तिर्न च बान्धवाः।\nन च विद्यागमोऽप्यस्ति वासस्तत्र न कारयेत्॥७॥",
+          "hindi": "जिस स्थान पर न सम्मान हो, न आजीविका का साधन हो, न कोई हितैषी मित्र-बांधव हों, और न विद्या सीखने का अवसर हो—वहाँ कभी निवास नहीं करना चाहिए।",
+          "english": "Do not reside in a country where there is no respect, no honorable livelihood, no true kindred, and no opportunity for learning."
+        },
+        {
+          "shlokaNum": 8,
+          "sanskrit": "आपदर्थे धनं रक्षेद् दारान् रक्षेद् धनैरपि।\nआत्मानं सततं रक्षेद् दारैरपि धनैरपि॥८॥",
+          "hindi": "विपत्ति के समय के लिए धन की रक्षा करनी चाहिए; धन से भी अधिक पत्नी की रक्षा करनी चाहिए; और आत्मा (जीवन व शील) की रक्षा के लिए धन और सब कुछ समर्पित कर देना चाहिए।",
+          "english": "Preserve wealth for calamities; protect family even above wealth; but preserve the purity of soul and conscience above all wealth and worldly attachments."
+        },
+        {
+          "shlokaNum": 9,
+          "sanskrit": "अतिरूपेण वै सीता अतिगर्वेण रावणः।\nअतिदानाद् बलिर्बद्धो ह्यति सर्वत्र वर्जयेत्॥९॥",
+          "hindi": "अत्यधिक सुंदरता के कारण सीता जी का हरण हुआ, अत्यधिक अहंकार से रावण नष्ट हुआ, और अत्यधिक दान के कारण राजा बलि बंधे—अतः अति सर्वत्र त्याग देनी चाहिए।",
+          "english": "Extreme beauty led to Sita's abduction, boundless pride to Ravana's ruin, and excessive generosity bound King Bali; avoid excess in all things."
+        },
+        {
+          "shlokaNum": 10,
+          "sanskrit": "उद्योगे नास्ति दारिद्र्यं जपतो नास्ति पातकम्।\nमौने च कलहो नास्ति नास्ति जाग्रतो भयम्॥१०॥",
+          "hindi": "परिश्रम करने वाले के पास दरिद्रता नहीं रहती, प्रभु-जप करने वाले का पाप नष्ट हो जाता है, मौन रहने से विवाद नहीं होता, और सावधान रहने वाले को कभी भय नहीं होता।",
+          "english": "Industry banishes poverty; prayer cleanses sin; silence averts quarrel; and vigilant awareness dispels all fear."
+        },
+        {
+          "shlokaNum": 11,
+          "sanskrit": "गुणो भूषयते रूपं शीलं भूषयते कुलम्।\nसिद्धिर्भूषयते विद्यां भोगो भूषयते धनम्॥११॥",
+          "hindi": "गुण रूप की शोभा बढ़ाता है, सदाचार कुल की शोभा बढ़ाता है, सफलता विद्या की शोभा बढ़ाती है, और परोपकार में सदुपयोग ही धन की वास्तविक शोभा है।",
+          "english": "Virtue adorns beauty; good character adorns high lineage; attainment adorns learning; and charitable enjoyment adorns wealth."
+        },
+        {
+          "shlokaNum": 12,
+          "sanskrit": "कामधेनुगुणा विद्या ह्यकाले फलदायिनी।\nप्रवासे मातृसदृशी विद्या गुप्तं धनं स्मृतम्॥१२॥",
+          "hindi": "विद्या कामधेनु के समान सभी मनोकामनाएं पूर्ण करने वाली है; वह हर समय फल देती है, विदेश में माता के समान रक्षा करती है, और सबसे गुप्त व सुरक्षित धन है।",
+          "english": "Knowledge possesses the virtues of Kamadhenu (the wishing cow), yielding fruit in all seasons, protecting like a mother abroad; it is hidden, imperishable treasure."
+        },
+        {
+          "shlokaNum": 13,
+          "sanskrit": "सत्येन धार्यते पृथ्वी सत्येन तपते रविः।\nसत्येन वाति वायुश्च सर्वं सत्ये प्रतिष्ठितम्॥१३॥",
+          "hindi": "सत्य के बल पर ही यह पृथ्वी टिकी हुई है, सत्य से ही सूर्य तपता है, और सत्य से ही वायु प्रवाहित होती है—संपूर्ण सृष्टि सत्य में ही प्रतिष्ठित है।",
+          "english": "By truth is the earth sustained; by truth the sun blazes; by truth the winds blow; indeed, the entire cosmos is anchored upon Truth."
+        },
+        {
+          "shlokaNum": 14,
+          "sanskrit": "तावद् भयेषु भेतव्यं यावद् भयमनागतम्।\nआगतं तु भयं वीक्ष्य प्रहर्तव्यमशङ्कया॥१४॥",
+          "hindi": "भय से तभी तक सावधान रहना चाहिए जब तक वह आया न हो; किंतु जब संकट सामने आ ही जाए, तो बिना किसी संकोच के निडर होकर उस पर प्रहार करना चाहिए।",
+          "english": "Dread danger only so long as it is distant; but when danger stands before you, strike back courageously without hesitation."
+        },
+        {
+          "shlokaNum": 15,
+          "sanskrit": "रूपयौवनसम्पन्ना विशालकुलसम्भवाः।\nविद्याहीना न शोभन्ते निर्गन्धा इव किंशुकाः॥१५॥",
+          "hindi": "रूप और यौवन से संपन्न तथा उच्च कुल में उत्पन्न होने पर भी जो विद्या से हीन हैं, वे गंध-रहित पलाश के लाल फूलों की भांति कभी सम्मान नहीं पाते।",
+          "english": "Endowed with beauty, youth, and noble birth, those devoid of learning shine not, resembling the scentless crimson flowers of the palasha tree."
         }
       ]
     }

@@ -922,12 +922,7 @@ export async function generateHastRekhaPdfReport(
     const cleanName = userName.replace(/\s+/g, '_');
     const fileName = `Aastha_HastRekha_${cleanName}_${totalPages}Pages.pdf`;
     const blob = pdf.output('blob');
-    await downloadPdfWithNotification(
-      blob,
-      fileName,
-      `हस्तरेखा महा-संहिता (${totalPages} पृष्ठ)`,
-      `अंगूठे व दोनों हाथों का पूर्ण सामुद्रिक विश्लेषण PDF तैयार है।`
-    );
+    await downloadPdfWithNotification(blob, fileName, true);
     return {
       blob,
       fileName,
