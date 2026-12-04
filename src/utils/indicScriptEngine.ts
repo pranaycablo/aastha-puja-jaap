@@ -451,12 +451,16 @@ export function getSingleLanguageVerseContent(
       };
     }
 
-    case 'english':
+    case 'english': {
+      const eng = verse.english || '';
+      const isMetaOnly = /^(Rigveda Mandala|Atharvaveda Kanda|Yajurveda Adhyaya|Samaveda Mantra|Mahabharata \d+\.)/.test(eng);
+      const roman = verse.sanskrit ? devanagariToLatin(verse.sanskrit) : '';
       return {
-        primaryText: verse.english || (verse.hindi ? devanagariToLatin(verse.hindi) : devanagariToLatin(verse.sanskrit)),
+        primaryText: isMetaOnly && roman ? `${eng}\n\n${roman}` : (eng || (verse.hindi ? devanagariToLatin(verse.hindi) : roman)),
         languageTitle: 'English Translation',
-        scriptFontClass: 'text-gray-900 font-sans font-normal'
+        scriptFontClass: 'text-gray-900 font-sans font-normal whitespace-pre-line'
       };
+    }
 
     case 'bengali': {
       const bnVerse = devanagariToBengali(verse.sanskrit);
