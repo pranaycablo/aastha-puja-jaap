@@ -560,7 +560,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
                 <span>{isHindi ? 'जप करने से मिलने वाले लाभ:' : 'Spiritual Benefits:'}</span>
               </span>
               <p className="text-[11px] font-semibold text-emerald-900 pl-4 leading-relaxed">
-                {plan.primaryIshtMantra.benefits}
+                {plan.primaryIshtMantra.mantraItem?.benefits || plan.primaryIshtMantra.meaningHi}
               </p>
             </div>
             <div className="grid grid-cols-2 gap-1.5 pt-1 border-t border-orange-200/80 text-[11px]">
@@ -570,7 +570,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
               </div>
               <div className="bg-white/90 p-1.5 rounded-lg border border-amber-300">
                 <span className="font-black text-amber-950 block">⏳ {isHindi ? 'अवधि:' : 'Duration:'}</span>
-                <span className="font-bold text-amber-900">{plan.primaryIshtMantra.siddhiDays || (isHindi ? '41 दिवसीय अनुष्ठान' : '41 Days Sadhana')}</span>
+                <span className="font-bold text-amber-900">{plan.primaryIshtMantra.mantraItem?.siddhiDays || (isHindi ? '41 दिवसीय अनुष्ठान' : '41 Days Sadhana')}</span>
               </div>
             </div>
           </div>

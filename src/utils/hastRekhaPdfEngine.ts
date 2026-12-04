@@ -354,7 +354,7 @@ export async function generateHastRekhaPdfReport(
         <div style="margin-bottom: 14px;">
           <div style="font-size: 12px; font-weight: 900; color: #1e293b; margin-bottom: 8px;">❤️ हृदय रेखा के दिव्य लक्षण:</div>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-            ${analysis.heartLine.auspiciousMarks.map(m => `
+            ${(analysis.heartLine.auspiciousMarks || []).map((m: string) => `
               <div style="background: white; border: 1px solid #fecdd3; padding: 8px 10px; border-radius: 8px; font-size: 10px; color: #9f1239; font-weight: 600;">
                 ✓ ${m}
               </div>

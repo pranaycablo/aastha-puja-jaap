@@ -16,8 +16,7 @@ import {
   SacredYantraItem
 } from '../data/yantraMahakoshData';
 import {
-  getRecommendedGemstoneForKundali,
-  GemstoneRecommendationResult
+  getRecommendedGemstoneForKundali
 } from '../data/ratnaScienceData';
 import {
   calculateAvakahadaDetails,
@@ -251,7 +250,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
 
     return generateOfflineKundali(
       userProfile.name.trim(),
-      userProfile.dob.trim(),
+      (userProfile.dob || '').trim(),
       userProfile.birthTime || '12:00',
       (userProfile.birthPlace || userProfile.address || '').trim()
     );
@@ -274,7 +273,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   }, [kundali]);
 
   // Specific tailored Gemstone (Bhagya Ratna) recommendation
-  const gemstoneRecommendation = useMemo<GemstoneRecommendationResult | null>(() => {
+  const gemstoneRecommendation = useMemo<any | null>(() => {
     if (!kundali || !kundali.doshAnalysis) return null;
     const doshas: string[] = [];
     if (kundali.doshAnalysis.isManglik || (kundali.doshAnalysis.manglikSeverity && kundali.doshAnalysis.manglikSeverity.includes('मांगलिक') && !kundali.doshAnalysis.manglikSeverity.includes('नहीं'))) {
@@ -1776,7 +1775,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                         <p className="text-[11px] font-medium leading-relaxed">
                           आपकी लग्न/राशि के अनुसार भूलकर भी{' '}
                           <span className="font-black underline text-rose-950">
-                            {gemstoneRecommendation.prohibitedGemstones.map((g) => g.nameHi.split('(')[0].trim()).join(', ')}
+                            {gemstoneRecommendation.prohibitedGemstones.map((g: any) => g.nameHi.split('(')[0].trim()).join(', ')}
                           </span>
                           {' '}धारण न करें। यह गंभीर आर्थिक व शारीरिक हानि दे सकते हैं।
                         </p>

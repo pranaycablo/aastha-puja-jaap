@@ -81,6 +81,7 @@ export const SanskritPronunciationStudioModal: React.FC<SanskritPronunciationStu
   });
 
   const [isListening, setIsListening] = useState<boolean>(false);
+  const [micPermissionState, setMicPermissionState] = useState<'prompt' | 'granted' | 'denied'>('prompt');
   const [spokenTranscript, setSpokenTranscript] = useState<string>('');
   const [evaluationResult, setEvaluationResult] = useState<PronunciationEvaluationResult | null>(null);
   const [hasSpeechSupport, setHasSpeechSupport] = useState<boolean>(true);

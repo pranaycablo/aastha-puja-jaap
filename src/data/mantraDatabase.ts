@@ -18,7 +18,7 @@ import { CANONICAL_MAHAKOSH_MANTRAS } from './canonicalMantraMahakoshData';
 import { NITYA_PRACHALIT_MANTRAS } from './nityaPrachalitMantraData';
 import { NITYA_DAILY_PRAYERS } from './nityaDailyPrayersData';
 
-export const DEITY_CONFIG: Record<DeityType, { label: string; icon: string; title: string }> = {
+export const DEITY_CONFIG: Record<string, { label: string; icon: string; title: string }> = {
   shiva: { label: 'श्री शिव जी', icon: '🔱', title: 'कल्याणकारी व मोक्ष प्रदाता' },
   hanuman: { label: 'श्री हनुमान जी', icon: '🚩', title: 'संकटमोचन व अष्टसिद्धि प्रदाता' },
   krishna: { label: 'श्री कृष्ण जी', icon: '🪈', title: 'प्रेम, आनंद व कर्मयोग' },
@@ -35,7 +35,7 @@ export const DEITY_CONFIG: Record<DeityType, { label: string; icon: string; titl
   custom: { label: 'स्वयं का लिखा मंत्र', icon: '✍️', title: 'साधक का व्यक्तिगत मंत्र' }
 };
 
-export const CATEGORY_INFO: Record<MantraCategory, { label: string; badgeColor: string; description: string }> = {
+export const CATEGORY_INFO: Record<string, { label: string; badgeColor: string; description: string }> = {
   nitya_prarthana: {
     label: 'नित्य दैनिक प्रार्थना व मंगलाचरण',
     badgeColor: 'bg-emerald-700 text-emerald-50 border-emerald-800',
@@ -163,7 +163,7 @@ export const CATEGORY_INFO: Record<MantraCategory, { label: string; badgeColor: 
   }
 };
 
-export const DEITY_CONFIG_EN: Record<DeityType, { label: string; icon: string; title: string }> = {
+export const DEITY_CONFIG_EN: Record<string, { label: string; icon: string; title: string }> = {
   shiva: { label: 'Lord Shiva (Mahadev)', icon: '🔱', title: 'Auspiciousness & Liberation' },
   hanuman: { label: 'Lord Hanuman Ji', icon: '🚩', title: 'Remover of Obstacles & Strength' },
   krishna: { label: 'Lord Krishna', icon: '🪈', title: 'Divine Love & Karma Yoga' },
@@ -180,7 +180,7 @@ export const DEITY_CONFIG_EN: Record<DeityType, { label: string; icon: string; t
   custom: { label: 'Custom Mantra', icon: '✍️', title: 'Personal Mantra Chanting' }
 };
 
-export const CATEGORY_INFO_EN: Record<MantraCategory, { label: string; badgeColor: string; description: string }> = {
+export const CATEGORY_INFO_EN: Record<string, { label: string; badgeColor: string; description: string }> = {
   nitya_prarthana: {
     label: 'Daily Prayers & Mangalacharan',
     badgeColor: 'bg-emerald-700 text-emerald-50 border-emerald-800',

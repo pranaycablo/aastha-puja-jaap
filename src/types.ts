@@ -12,6 +12,21 @@ export type DeityType =
   | 'tridev'
   | 'navgraha'
   | 'baglamukhi'
+  | 'khatu_shyam'
+  | 'radha'
+  | 'ganga'
+  | 'kali'
+  | 'kuber'
+  | 'santoshi'
+  | 'tulsi'
+  | 'sheetla'
+  | 'vishwakarma'
+  | 'parashuram'
+  | 'dattatreya'
+  | 'gorakhnath'
+  | 'shani'
+  | 'devi'
+  | 'surya'
   | 'custom';
 
 export type MantraCategory =
@@ -39,6 +54,12 @@ export type MantraCategory =
   | 'dhan_siddhi'
   | 'manokamna'
   | 'durga_saptashati'
+  | 'pujan_navgrah'
+  | 'bandhan'
+  | 'vedic'
+  | 'nath_shabar'
+  | 'beej_mantra'
+  | 'maha_mantra'
   | 'custom';
 
 export type ScriptureReaderLanguage = 'hi' | 'sa' | 'en';
@@ -62,6 +83,7 @@ export interface MantraItem {
   category: MantraCategory;
   categoryLabel: string;
   meaning?: string;
+  englishMeaning?: string;
   scriptureSections?: ScriptureVerseSection[];
   bestTiming?: string;       // सिद्धि व जाप का श्रेष्ठ समय (मुहूर्त)
   sthan?: string;            // साधना का श्रेष्ठ स्थान

@@ -28,6 +28,11 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Local keystore & signing secrets
+android/keystore.properties
+*.jks
+*.keystore
+
 # Large APK backups (keep release repo clean)
 *.apk
 *.aab

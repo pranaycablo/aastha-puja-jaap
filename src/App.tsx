@@ -979,8 +979,8 @@ export const App: React.FC = () => {
                 onOpenNaamMantra={() => setShowNaamMantraModal(true)}
                 onOpenHastRekha={() => handleOpenKundaliSafe('hastrekha')}
                 onOpenWidgetGuide={() => setShowWidgetGuideModal(true)}
-                onOpenPronunciationStudio={(m) => {
-                  setPronunciationMantra(m || currentMantra);
+                onOpenPronunciationStudio={() => {
+                  setPronunciationMantra(currentMantra);
                   setShowPronunciationModal(true);
                 }}
                 onOpenSeva={handleOpenSeva}
@@ -1079,8 +1079,8 @@ export const App: React.FC = () => {
                 onProceedToJaap={handleProceedToJaapWithRewardAd}
                 onOpenMahakosh={() => setShowMantraMahakoshModal(true)}
                 onOpenNaamMantra={() => setShowNaamMantraModal(true)}
-                onOpenPronunciationStudio={(m) => {
-                  setPronunciationMantra(m || currentMantra);
+                onOpenPronunciationStudio={() => {
+                  setPronunciationMantra(currentMantra);
                   setShowPronunciationModal(true);
                 }}
                 userIshtDevta={userProfile.ishtDevta}
@@ -1105,8 +1105,8 @@ export const App: React.FC = () => {
                 onProceedToSetup={() => setActiveTab('setup')}
                 onProceedToJaap={handleProceedToJaapWithRewardAd}
                 onBackToMantraSelect={() => setActiveTab('mantra')}
-                onOpenPronunciationStudio={(m) => {
-                  setPronunciationMantra(m || currentMantra);
+                onOpenPronunciationStudio={() => {
+                  setPronunciationMantra(currentMantra);
                   setShowPronunciationModal(true);
                 }}
                 language={userProfile.language}

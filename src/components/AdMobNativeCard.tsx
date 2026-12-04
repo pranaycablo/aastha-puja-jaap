@@ -6,8 +6,9 @@ import { ExternalLink, Sparkles, Star, ShieldCheck, Info } from 'lucide-react';
 
 interface AdMobNativeCardProps {
   language?: LanguageCode;
-  variant?: 'native_advanced' | 'banner' | 'compact';
+  variant?: 'native_advanced' | 'banner' | 'compact' | 'banner_native';
   slotName?: string;
+  placement?: string;
   adIndex?: number;
 }
 
