@@ -3,6 +3,7 @@ import { X, Search, Leaf, AlertCircle, Sparkles } from 'lucide-react';
 import { LanguageCode } from '../types';
 import { AYURVEDA_REMEDIES } from '../data/ayurvedaData';
 import { useAppLanguage } from '../contexts/LanguageContext';
+import { AdMobNativeCard } from './AdMobNativeCard';
 
 interface AyurvedaModalProps {
   isOpen: boolean;
@@ -93,9 +94,9 @@ export const AyurvedaModal: React.FC<AyurvedaModalProps> = ({
 
         {/* Remedies List */}
         <div className="p-3 overflow-y-auto space-y-2.5 flex-1">
-          {filtered.map((item) => (
+          {filtered.map((item, idx) => (
+            <React.Fragment key={item.id}>
             <div
-              key={item.id}
               className="bg-white border border-emerald-200 rounded-2xl p-3 space-y-1.5 shadow-2xs"
             >
               <div className="flex items-center justify-between gap-2">
@@ -118,6 +119,12 @@ export const AyurvedaModal: React.FC<AyurvedaModalProps> = ({
                 <span><strong>{localize('सावधानी:', 'Precaution:')}</strong> {localize(item.precautionHi)}</span>
               </p>
             </div>
+            {(idx + 1) % 5 === 0 && (
+              <div className="py-1">
+                <AdMobNativeCard variant="compact" slotName={`Ayurveda List ${idx + 1}`} />
+              </div>
+            )}
+            </React.Fragment>
           ))}
         </div>
       </div>

@@ -20,6 +20,8 @@ import { AdMobNativeCard } from './AdMobNativeCard';
 import { DivineDeityDarshanCard } from './DivineDeityDarshanCard';
 import { EbookDakshinaDownloadModal } from './EbookDakshinaDownloadModal';
 import { cloudScriptureLoader } from '../utils/cloudScriptureLoader';
+import { admobService } from '../utils/admobService';
+import { translateTextOnDemand, getCachedTranslation } from '../utils/liveTranslator';
 import {
   ScriptureDisplayLanguage,
   SCRIPTURE_LANGUAGE_OPTIONS,
@@ -431,6 +433,51 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   }, [currentBook.id, safeChapterIndex, availableChapters]);
 
   const currentChapter = loadedChapter || availableChapters[safeChapterIndex] || availableChapters[0];
+
+  // Live On-Demand Translator for non-Devanagari languages (cached per verse)
+  const [liveTranslatedMap, setLiveTranslatedMap] = useState<Record<string, string>>({});
+
+  useEffect(() => {
+    if (!isOpen || !currentChapter) return;
+    if (langMode === 'sanskrit' || langMode === 'hindi' || langMode === 'marathi' || langMode === 'maithili' || langMode === 'konkani') {
+      return;
+    }
+    let cancelled = false;
+    const allVerses = (currentChapter.sections || []).flatMap((s) => s.verses || []);
+    // Translate first 25 verses of active chapter on-demand & cache locally
+    const toTranslate = allVerses.slice(0, 25);
+    (async () => {
+      for (const v of toTranslate) {
+        if (cancelled) break;
+        const src = v.hindi || v.sanskrit;
+        if (!src) continue;
+        // Skip if English already has a genuine non-metadata translation
+        if (langMode === 'english' && v.english && !/^(Rigveda Mandala|Atharvaveda Kanda|Yajurveda Adhyaya|Samaveda Mantra|Mahabharata \d+\.)/.test(v.english)) {
+          continue;
+        }
+        const key = `${currentBook.id}_${safeChapterIndex}_${v.shlokaNum}_${preferredLanguage}`;
+        const cached = getCachedTranslation(src, preferredLanguage);
+        if (cached) {
+          setLiveTranslatedMap((prev) => (prev[key] ? prev : { ...prev, [key]: cached }));
+          continue;
+        }
+        const translated = await translateTextOnDemand(src, preferredLanguage);
+        if (!cancelled && translated) {
+          setLiveTranslatedMap((prev) => ({ ...prev, [key]: translated }));
+        }
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [isOpen, currentBook.id, safeChapterIndex, currentChapter, langMode, preferredLanguage]);
+
+  // Trigger non-intrusive frequency-capped Interstitial when user switches chapters
+  useEffect(() => {
+    if (isOpen && safeChapterIndex > 0) {
+      admobService.showInterstitialIfEligible();
+    }
+  }, [isOpen, safeChapterIndex]);
 
   // Set Bookmark Handler: moves bookmark to this section/shloka
   const handleSetBookmark = (
@@ -941,23 +988,25 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                         {/* PURE SINGLE-LANGUAGE VERSE (ZERO MIXING!) */}
                         {(() => {
                           const { primaryText, scriptFontClass } = getSingleLanguageVerseContent(verse, langMode);
+                          const trKey = `${currentBook.id}_${safeChapterIndex}_${verse.shlokaNum}_${preferredLanguage}`;
+                          const displayText = liveTranslatedMap[trKey] || primaryText;
                           return (
                             <div className="pt-0.5">
                               <p
                                 className={`${scriptFontClass} leading-relaxed whitespace-pre-line text-left`}
                                 style={{ fontSize: `${(langMode === 'sanskrit' ? 16 : 14.5) + fontSizeOffset}px` }}
                               >
-                                {primaryText}
+                                {displayText}
                               </p>
                             </div>
                           );
                         })()}
                       </div>
 
-                    {/* DYNAMIC PROGRESSIVE AD CADENCE: As user reads deeper (Section 2+), show native ad after 6 shlokas */}
-                    {!isAdFreePassActive && section.sectionIndex >= 2 && vIdx === 5 && (
+                    {/* STRATEGIC NON-INTRUSIVE INLINE AD: Every 6 shlokas in every section */}
+                    {!isAdFreePassActive && (vIdx + 1) % 6 === 0 && (
                       <div className="py-1">
-                        <AdMobNativeCard variant="banner_native" slotName={`Scripture Deep Verse ${vIdx}`} />
+                        <AdMobNativeCard variant="banner_native" slotName={`Scripture Sec ${section.sectionIndex} V${vIdx + 1}`} />
                       </div>
                     )}
                   </React.Fragment>

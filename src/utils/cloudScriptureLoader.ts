@@ -1,4 +1,5 @@
 import { ScriptureChapter } from '../data/grandScriptureCanonData';
+import { fetchChapterFromWikisource } from './wikisourceScriptureLoader';
 
 const GITHUB_RAW_BASE = 'https://raw.githubusercontent.com/pranaycablo/aastha-puja-jaap/main/public/data/scriptures';
 const MEMORY_CACHE = new Map<string, ScriptureChapter>();
@@ -97,6 +98,13 @@ export class CloudScriptureLoader {
           this.saveToCache(bookId, chapterNum, chapterData);
           return chapterData;
         }
+      }
+
+      // Layer 3: Live Open-Source Sanskrit Wikisource API (CC-BY-SA)
+      const wikisourceChapter = await fetchChapterFromWikisource(bookId, chapterNum);
+      if (wikisourceChapter && wikisourceChapter.sections.length > 0) {
+        this.saveToCache(bookId, chapterNum, wikisourceChapter);
+        return wikisourceChapter;
       }
     } catch (e) {
       console.warn(`Cloud fetch failed for ${bookId} chapter ${chapterNum}:`, e);

@@ -99,6 +99,7 @@ import { scriptureBookmarkManager } from './utils/scriptureBookmarkManager';
 import { scrollToTop } from './utils/scrollHelper';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { getAppLanguageMeta } from './utils/indicScriptEngine';
+import { admobService } from './utils/admobService';
 
 const DEFAULT_PROFILE: UserProfile = {
   name: '',
@@ -413,8 +414,9 @@ export const App: React.FC = () => {
     try { localStorage.setItem('divya_jaap_ambience', activeAmbience); } catch (e) {}
   }, [activeAmbience]);
 
-  // Auto-Update Engine: automatically check whenever device is online
+  // Auto-Update & AdMob Engine: initialize on app launch
   useEffect(() => {
+    admobService.initialize();
     updateEngine.onUpdateAvailable((res) => {
       setAvailableUpdate(res);
     });

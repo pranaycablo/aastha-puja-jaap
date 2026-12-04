@@ -8,6 +8,7 @@ import {
 import { UserProfile } from '../types';
 import { analyzeHands, HandScanAnalysisResult } from '../utils/hastRekhaEngine';
 import { generateHastRekhaPdfReport } from '../utils/hastRekhaPdfEngine';
+import { admobService } from '../utils/admobService';
 import { audioEngine } from '../utils/audioEngine';
 import {
   Sparkles,
@@ -170,6 +171,7 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
     audioEngine.playTempleBell();
 
     try {
+      await admobService.showRewardedAd(async () => {});
       await generateHastRekhaPdfReport({
         tierPrice: tier,
         userProfile,
