@@ -34,7 +34,10 @@
                 android:resource="@xml/file_paths"></meta-data>
         </provider>
 
-        <!-- AdMob disabled until real production AdMob App ID is configured -->
+        <!-- Google AdMob App ID (Currently Official Google Test ID - Replace with your Production AdMob App ID before Play Store release) -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713"/>
 
         <!-- Android Home Screen Panchang & Choghadiya Widget -->
         <receiver

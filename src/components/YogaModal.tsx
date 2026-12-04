@@ -3,6 +3,7 @@ import { X, Search, Clock, Sun, Sparkles } from 'lucide-react';
 import { LanguageCode } from '../types';
 import { YOGA_PLANS, YogaPlanItem } from '../data/yogaData';
 import { useAppLanguage } from '../contexts/LanguageContext';
+import { AdMobNativeCard } from './AdMobNativeCard';
 
 const AsanaSymbolicSvg: React.FC<{
   src: string;
@@ -94,9 +95,9 @@ export const YogaModal: React.FC<YogaModalProps> = ({
 
         {/* Yoga Cards */}
         <div className="p-3 overflow-y-auto space-y-2.5 flex-1">
-          {filtered.map((item) => (
+          {filtered.map((item, idx) => (
+            <React.Fragment key={item.id}>
             <div
-              key={item.id}
               className="bg-white border border-amber-200 rounded-2xl p-3 space-y-2 shadow-2xs"
             >
               <div className="flex items-start gap-3">
@@ -130,6 +131,12 @@ export const YogaModal: React.FC<YogaModalProps> = ({
                 <strong>✅ {localize('लाभ:', 'Benefits:')}</strong> {localize(item.benefitsHi)}
               </p>
             </div>
+            {(idx + 1) % 5 === 0 && (
+              <div className="py-1">
+                <AdMobNativeCard variant="compact" slotName={`Yoga List ${idx + 1}`} />
+              </div>
+            )}
+            </React.Fragment>
           ))}
         </div>
       </div>
