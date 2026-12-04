@@ -3,6 +3,24 @@
   "name": "आस्था : पूजा जाप - वैदिक सनातन साधना एवं कुण्डली फलादेश",
   "icons": [
     {
+      "src": "/logo.png",
+      "type": "image/png",
+      "sizes": "1024x1024",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
       "src": "/logo.svg",
       "type": "image/svg+xml",
       "sizes": "512x512 192x192 128x128 64x64",
@@ -10,8 +28,8 @@
     }
   ],
   "start_url": "/",
-  "background_color": "#431407",
-  "theme_color": "#ea580c",
+  "background_color": "#FFFDF9",
+  "theme_color": "#EA580C",
   "display": "standalone",
   "orientation": "portrait",
   "scope": "/",
