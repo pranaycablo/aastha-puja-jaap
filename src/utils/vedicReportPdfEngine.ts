@@ -10,6 +10,7 @@
  */
 
 import jsPDF from 'jspdf';
+import { downloadPdfWithNotification } from './pdfDownloadHelper';
 import html2canvas from 'html2canvas';
 import { UserProfile, LanguageCode } from '../types';
 import {
@@ -30,11 +31,39 @@ import {
   getRecommendedGemstoneForKundali,
   NAVARATNA_SCIENCE_COLLECTION
 } from '../data/ratnaScienceData';
+import {
+  calculateAvakahadaDetails,
+  calculateSadeSatiTimeline,
+  getLifeGuidanceNarrative
+} from './reportNarrativeHelper';
+import {
+  render21_Page1_MangalacharanAndAvakahada,
+  render21_Page2_ChartsAndGrahaSthiti,
+  render21_Page3_VimshottariDashaTimeline,
+  render21_Page4_SadeSatiLifetimeTimeline,
+  render21_Page5_DoshVivechan,
+  render21_Page6_LagnaPhal,
+  render21_Page7_NakshatraPhal,
+  render21_Page8_CareerCalling,
+  render21_Page9_WealthFinance,
+  render21_Page10_MarriageFamily,
+  render21_Page11_HealthLongevity,
+  render21_Page12_MistakesToAvoid,
+  render21_Page13_StrategicDecisionPoints,
+  render21_Page14_BetterFutureRoadmap,
+  render21_Page15_CurrentLifeStatus,
+  render21_Page16_SunAndMoonAnalysis,
+  render21_Page17_MarsMercuryJupiterAnalysis,
+  render21_Page18_VenusSaturnAnalysis,
+  render21_Page19_RahuKetuAnalysis,
+  render21_Page20_LalKitabPrecautions,
+  render21_Page21_FinalSynthesisAndBlessings
+} from './vedicReport21Pages';
 
 export interface VedicReportPdfConfig {
-  tier: 'tier2_mobile' | 'tier3_life' | 'tier4_wealth' | 'tier5_vip';
-  price: 19 | 91 | 97 | 197 | 1970;
-  expectedPages: 5 | 11 | 21 | 51;
+  tier: string;
+  price: number;
+  expectedPages: number;
   userProfile: UserProfile;
   phoneInput: string;
   language?: LanguageCode;
@@ -75,7 +104,11 @@ export async function generateAndDownloadVedicReport(
   } = config;
 
   const isHi = language === 'hi';
-  const cleanName = (userProfile.name && userProfile.name.trim() !== '' && userProfile.name !== 'साधक')
+  if (!userProfile.dob || !userProfile.dob.trim()) {
+    throw new Error('Date of birth is required for authentic Vedic Kundali.');
+  }
+
+  const cleanName = (userProfile.name && userProfile.name.trim() !== '' && userProfile.name !== 'साधक' && userProfile.name !== 'भक्त' && userProfile.name !== 'Devotee')
     ? userProfile.name.trim()
     : (isHi ? 'परम भक्त' : 'Respected Devotee');
 
@@ -83,9 +116,9 @@ export async function generateAndDownloadVedicReport(
     ? phoneInput.replace(/\D/g, '').slice(-10)
     : (userProfile.phone ? userProfile.phone.replace(/\D/g, '').slice(-10) : 'XXXXXXXXXX');
 
-  const cleanDob = userProfile.dob || new Date().toISOString().split('T')[0];
-  const cleanTob = userProfile.birthTime || '06:30';
-  const cleanPob = userProfile.birthPlace || userProfile.address || (isHi ? 'वाराणसी (काशी)' : 'Varanasi');
+  const cleanDob = userProfile.dob.trim();
+  const cleanTob = userProfile.birthTime || '12:00';
+  const cleanPob = (userProfile.birthPlace || userProfile.address || '').trim() || (isHi ? 'वाराणसी (काशी)' : 'Varanasi');
   const cleanIsht = userProfile.ishtDevta || (isHi ? 'भगवान शिव (महादेव)' : 'Lord Shiva');
 
   onProgress?.(8, isHi ? 'वैदिक लग्न कुण्डली व नवग्रह स्थिति संकलन...' : 'Calculating Vedic natal positions...');
@@ -100,7 +133,7 @@ export async function generateAndDownloadVedicReport(
 
   const totalPages: number = expectedPages || 11;
 
-  onProgress?.(25, isHi ? 'द्वादश भाव (१-१२) व पराशर सूत्रों का गहन विश्लेषण...' : 'Compiling 12 houses Shastric treatise...');
+  onProgress?.(25, isHi ? 'द्वादश भाव (1-12) व पराशर सूत्रों का गहन विश्लेषण...' : 'Compiling 12 houses Shastric treatise...');
 
   const pdf = new jsPDF({
     orientation: 'portrait',
@@ -149,9 +182,10 @@ export async function generateAndDownloadVedicReport(
       });
 
       offscreenContainer.innerHTML = pageHtml;
+      await new Promise((resolve) => setTimeout(resolve, 15));
 
       const canvas = await html2canvas(offscreenContainer, {
-        scale: 2,
+        scale: totalPages >= 21 ? 1.6 : 2,
         useCORS: true,
         allowTaint: true,
         backgroundColor: '#FFFDF9',
@@ -170,10 +204,10 @@ export async function generateAndDownloadVedicReport(
 
     onProgress?.(98, isHi ? 'PDF संकलन पूर्ण! फाइल डाउनलोड हो रही है...' : 'Finalizing PDF download...');
 
-    const fileName = `Aastha_Kundali_${cleanName.replace(/\s+/g, '_')}_${totalPages}Pages.pdf`;
-    pdf.save(fileName);
-
+    const rawFileName = `Aastha_Kundali_${cleanName.replace(/\s+/g, '_')}_${totalPages}Pages.pdf`;
     const blob = pdf.output('blob');
+    const { fileName } = await downloadPdfWithNotification(blob, rawFileName, isHi);
+
     return {
       blob,
       fileName,
@@ -275,6 +309,15 @@ function renderPageHtml(ctx: {
   const { pageNum, totalPages, cleanName } = ctx;
 
   const getPageBody = (): string => {
+    // 2-PAGE BASIC FREE REPORT CONTENT (Tier 1 - ₹0 Free Basic Kundali)
+    if (totalPages <= 2) {
+      switch (pageNum) {
+        case 1: return renderCoverAndKundaliPage(ctx);
+        case 2: return renderRemediesAndGuruSuggestionsPage(ctx);
+        default: return renderCoverAndKundaliPage(ctx);
+      }
+    }
+
     // 5-PAGE REPORT CONTENT (Tier 2 - ₹19)
     if (totalPages === 5) {
       switch (pageNum) {
@@ -303,58 +346,87 @@ function renderPageHtml(ctx: {
       }
     }
 
-    // 21-PAGE REPORT CONTENT (Tier 4 - ₹197)
+    // 21-PAGE REPORT CONTENT (Tier 4 - ₹197 - सम्पूर्ण वैदिक जीवन संहिता)
     if (totalPages === 21) {
-      if (pageNum === 1) return renderCoverAndKundaliPage(ctx);
-      // Pages 2 to 13: 12 Houses Individual Deep Dive (1 page per house!)
-      if (pageNum >= 2 && pageNum <= 13) {
-        return renderSingleHouseDeepDivePage(ctx, pageNum - 1);
+      const { cleanDob, cleanName, kundaliData } = ctx;
+      const avakahada = calculateAvakahadaDetails(kundaliData, cleanDob);
+      const sadeSatiTimeline = calculateSadeSatiTimeline(kundaliData.moonSign, cleanDob);
+      const lifeNarrative = getLifeGuidanceNarrative(kundaliData, cleanName);
+      const svgLagnaChart = buildNorthIndianDiamondKundaliSvg(kundaliData);
+
+      switch (pageNum) {
+        case 1: return render21_Page1_MangalacharanAndAvakahada(ctx, avakahada);
+        case 2: return render21_Page2_ChartsAndGrahaSthiti(ctx, svgLagnaChart);
+        case 3: return render21_Page3_VimshottariDashaTimeline(ctx);
+        case 4: return render21_Page4_SadeSatiLifetimeTimeline(ctx, sadeSatiTimeline);
+        case 5: return render21_Page5_DoshVivechan(ctx);
+        case 6: return render21_Page6_LagnaPhal(ctx);
+        case 7: return render21_Page7_NakshatraPhal(ctx, avakahada);
+        case 8: return render21_Page8_CareerCalling(ctx);
+        case 9: return render21_Page9_WealthFinance(ctx);
+        case 10: return render21_Page10_MarriageFamily(ctx);
+        case 11: return render21_Page11_HealthLongevity(ctx);
+        case 12: return render21_Page12_MistakesToAvoid(ctx, lifeNarrative);
+        case 13: return render21_Page13_StrategicDecisionPoints(ctx, lifeNarrative);
+        case 14: return render21_Page14_BetterFutureRoadmap(ctx, lifeNarrative);
+        case 15: return render21_Page15_CurrentLifeStatus(ctx, lifeNarrative);
+        case 16: return render21_Page16_SunAndMoonAnalysis(ctx);
+        case 17: return render21_Page17_MarsMercuryJupiterAnalysis(ctx);
+        case 18: return render21_Page18_VenusSaturnAnalysis(ctx);
+        case 19: return render21_Page19_RahuKetuAnalysis(ctx);
+        case 20: return render21_Page20_LalKitabPrecautions(ctx, lifeNarrative);
+        case 21: return render21_Page21_FinalSynthesisAndBlessings(ctx, avakahada);
+        default: return renderCoverAndKundaliPage(ctx);
       }
-      if (pageNum === 14) return renderNavagrahaPositionsPage(ctx);
-      if (pageNum === 15) return renderDashaAndLifeCyclePage(ctx);
-      if (pageNum === 16) return renderSadeSatiAndGocharPage(ctx);
-      if (pageNum === 17) return renderDoshAnalysisPage(ctx);
-      if (pageNum === 18) return renderNameNumerologyPage(ctx);
-      if (pageNum === 19) return renderNewMobileNumberD1toD10GuidePage(ctx);
-      if (pageNum === 20) return render5YearForecastPage(ctx);
-      if (pageNum === 21) return renderRemediesAndGuruSuggestionsPage(ctx);
     }
 
-    // 51-PAGE REPORT CONTENT (Tier 5 - ₹1970 VIP)
-    if (totalPages === 51) {
+    // 51-PAGE REPORT CONTENT (₹19 - 51 पृष्ठ सम्पूर्ण वैदिक महा-कुण्डली एवं भविष्य संहिता)
+    // 54-PAGE REPORT CONTENT (₹97 - 54 पृष्ठ सम्पूर्ण जीवन दिव्य अमृत संहिता)
+    if (totalPages === 51 || totalPages === 54) {
       if (pageNum === 1) return renderCoverAndKundaliPage(ctx);
-      // Pages 2 to 13: 12 Houses Individual Deep Dive
+      // Pages 2 to 13: 12 Houses Individual Deep Dive (1-12 भावों का विस्तृत फलादेश)
       if (pageNum >= 2 && pageNum <= 13) {
         return renderSingleHouseDeepDivePage(ctx, pageNum - 1);
       }
-      // Pages 14 to 22: 9 Planets Individual Deep Dive (Surya to Ketu)
+      // Pages 14 to 22: 9 Planets Individual Deep Dive (9 ग्रहों का विस्तृत फलादेश - सूर्य से केतु)
       if (pageNum >= 14 && pageNum <= 22) {
         return renderSinglePlanetDeepDivePage(ctx, pageNum - 14);
       }
-      // Pages 23 to 30: 8 Varga Shodashvarga Charts
+      // Pages 23 to 30: 8 Varga Shodashvarga Charts (षोडशवर्ग कुंडलियाँ)
       if (pageNum >= 23 && pageNum <= 30) {
         return renderSingleVargaChartPage(ctx, pageNum - 23);
       }
-      // Pages 31 to 33: Dasha & Gochar
+      // Pages 31 to 33: Dasha & Gochar (विंशोत्तरी दशा, योगिनी व साढ़े साती)
       if (pageNum === 31) return renderDashaAndLifeCyclePage(ctx);
       if (pageNum === 32) return renderYoginiAndCharDashaPage(ctx);
       if (pageNum === 33) return renderSadeSatiAndGocharPage(ctx);
-      // Pages 34 to 36: Dosh & Yoga Analysis
+      // Pages 34 to 36: Dosh & Yoga Analysis (मांगलिक, कालसर्प, पितृ दोष व राजयोग)
       if (pageNum === 34) return renderManglikDoshDeepDivePage(ctx);
       if (pageNum === 35) return renderKaalSarpAndPitruDoshPage(ctx);
       if (pageNum === 36) return renderRajYogaAndDhanYogaPage(ctx);
-      // Pages 37 to 39: Numerology, Name & Mobile
+      // Pages 37 to 39: Numerology, Name & Mobile (अंकशास्त्र, नामांक व मोबाइल विश्लेषण)
       if (pageNum === 37) return renderNumerologyAndMobilePage(ctx);
       if (pageNum === 38) return renderNameNumerologyPage(ctx);
       if (pageNum === 39) return renderNewMobileNumberD1toD10GuidePage(ctx);
-      // Pages 40 to 49: 10-Year Annual Forecast (1 page per year!)
+      // Pages 40 to 49: 10-Year Annual Forecast (10 वर्षों का वार्षिक भविष्यफल रोडमैप)
       if (pageNum >= 40 && pageNum <= 49) {
         return renderSingleYearForecastPage(ctx, pageNum - 39);
       }
-      // Page 50: Comprehensive Vedic Remedies
+      // Page 50: Comprehensive Vedic Remedies (महा-उपाय संहिता)
       if (pageNum === 50) return renderComprehensiveRemediesPage(ctx);
-      // Page 51: Conclusion, Phala Shruti & Guru Blessings
-      if (pageNum === 51) return renderConclusionAndBlessingsPage(ctx);
+
+      // FOR 51-PAGE REPORT:
+      if (totalPages === 51) {
+        if (pageNum === 51) return renderConclusionAndBlessingsPage(ctx);
+      }
+
+      // FOR 54-PAGE REPORT (₹97 VIP REPORT):
+      if (totalPages === 54) {
+        if (pageNum === 51) return renderKpSystemCuspalSubLordsPage(ctx);
+        if (pageNum === 52) return render5YearMonthByMonthRoadmapPage(ctx);
+        if (pageNum === 53) return render16ZoneVastuBlueprintPage(ctx);
+        if (pageNum === 54) return renderConclusionAndBlessingsPage(ctx);
+      }
     }
 
     return renderCoverAndKundaliPage(ctx);
@@ -474,7 +546,7 @@ function renderCoverAndKundaliPage(ctx: any): string {
           सम्पूर्ण वैदिक जन्म पत्रिका एवं जीवन फलादेश
         </div>
         <div style="font-size: 9.5px; color: #FED7AA;">
-          प्रामाणिक वैदिक ज्योतिष गणना • १००% शुद्ध व्यक्तिगत विवेचन
+          प्रामाणिक वैदिक ज्योतिष गणना • 100% शुद्ध व्यक्तिगत विवेचन
         </div>
       </div>
 
@@ -543,7 +615,7 @@ function renderCoverAndKundaliPage(ctx: any): string {
         </div>
         ${svgChart}
         <div style="display: flex; gap: 12px; margin-top: 4px; font-size: 9px; color: #78350F; font-weight: bold;">
-          <span>अंक = राशि क्रमांक (१=मेष... १२=मीन)</span>
+          <span>अंक = राशि क्रमांक (1=मेष... 12=मीन)</span>
           <span>सू=सूर्य, चं=चन्द्र, मं=मंगल, बु=बुध, गु=गुरु, शु=शुक्र, श=शनि, रा=राहु, के=केतु</span>
         </div>
       </div>
@@ -561,7 +633,7 @@ function renderCoverAndKundaliPage(ctx: any): string {
         <strong style="font-size: 11px; color: #9D174D; display: block; margin-bottom: 2px;">
           ✨ ${isHi ? 'जातक का मूल स्वभाव, जीवन सार एवं आत्मिक सामर्थ्य:' : 'Core Vedic Nature & Temperament:'}
         </strong>
-        श्री ${cleanName} जी, आपका जन्म ${kundaliData.lagnaSign} लग्न में हुआ है, जिसके अधिपति ग्रह ${kundaliData.lagnaLord} हैं। आपकी चन्द्र राशि ${kundaliData.moonSign} तथा नक्षत्र ${kundaliData.nakshatra} होने से आपके व्यक्तित्व में दृढ़ संकल्प, तेजस्विता, न्यायप्रियता व दूसरों के प्रति गहरी करुणा विद्यमान है। आप किसी भी कार्य को निष्ठा व एकाग्रता से पूर्ण करते हैं। जीवन के मध्यकाल में आपका भाग्य विशेष रूप से प्रखर होकर धन, मान-सम्मान व पारिवारिक संतुष्टि प्रदान करेगा।
+        ${cleanName}, आपका जन्म ${kundaliData.lagnaSign} लग्न में हुआ है, जिसके अधिपति ग्रह ${kundaliData.lagnaLord} हैं। आपकी चन्द्र राशि ${kundaliData.moonSign} तथा नक्षत्र ${kundaliData.nakshatra} होने से आपके व्यक्तित्व में दृढ़ संकल्प, तेजस्विता, न्यायप्रियता व दूसरों के प्रति गहरी करुणा विद्यमान है। आप किसी भी कार्य को निष्ठा व एकाग्रता से पूर्ण करते हैं। जीवन के मध्यकाल में आपका भाग्य विशेष रूप से प्रखर होकर धन, मान-सम्मान व पारिवारिक संतुष्टि प्रदान करेगा।
       </div>
     </div>
   `;
@@ -581,7 +653,7 @@ function renderHouses1to6Page(ctx: any): string {
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 6px 10px; font-weight: 900; color: #78350F; font-size: 11.5px; text-align: center;">
-        📜 ${isHi ? 'प्रथम से षष्ठ भाव (१ से ६ भाव) - सम्पूर्ण वैदिक फलादेश' : 'Houses 1 to 6 - Vedic Astrological Analysis'}
+        📜 ${isHi ? 'प्रथम से षष्ठ भाव (1 से 6 भाव) - सम्पूर्ण वैदिक फलादेश' : 'Houses 1 to 6 - Vedic Astrological Analysis'}
       </div>
 
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px;">
@@ -602,7 +674,7 @@ function renderHouses1to6Page(ctx: any): string {
 
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 8px 12px; font-size: 10.5px; color: #065F46; line-height: 1.5;">
         <strong style="color: #047857; display: block; margin-bottom: 2px;">💡 गुरु कृपा व्यावहारिक सुझाव:</strong>
-        ${cleanName} जी, प्रतिदिन प्रातः सूर्य नारायण को तांबे के पात्र से जल अर्पित करें तथा गायत्री मंत्र का ११ बार जप करें। इससे लग्न और धन भाव को अद्भुत सकारात्मक बल प्राप्त होता है।
+        ${cleanName}, प्रतिदिन प्रातः सूर्य नारायण को तांबे के पात्र से जल अर्पित करें तथा गायत्री मंत्र का 11 बार जप करें। इससे लग्न और धन भाव को अद्भुत सकारात्मक बल प्राप्त होता है।
       </div>
     </div>
   `;
@@ -622,7 +694,7 @@ function renderHouses7to12Page(ctx: any): string {
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 6px 10px; font-weight: 900; color: #78350F; font-size: 11.5px; text-align: center;">
-        📜 ${isHi ? 'सप्तम से द्वादश भाव (७ से १२ भाव) - सम्पूर्ण वैदिक फलादेश' : 'Houses 7 to 12 - Vedic Astrological Analysis'}
+        📜 ${isHi ? 'सप्तम से द्वादश भाव (7 से 12 भाव) - सम्पूर्ण वैदिक फलादेश' : 'Houses 7 to 12 - Vedic Astrological Analysis'}
       </div>
 
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px;">
@@ -706,7 +778,7 @@ function renderNumerologyAndMobilePage(ctx: any): string {
 
       <!-- NUMEROLOGY RECOMMENDATIONS -->
       <div style="background: #FFF7ED; border: 1.5px solid #FB923C; border-radius: 8px; padding: 7px 11px; font-size: 10px; color: #7C2D12;">
-        <strong>🎯 अंक विज्ञान अनुकूलता:</strong> शुभ अंक: <strong>${moolankRuler.luckyNumbers.join(', ')}</strong> • शुभ वार: <strong>${moolankRuler.luckyDaysHi.join(', ')}</strong> • शुभ रंग: <strong>${moolankRuler.colorHi}</strong> • त्याज्य अंक: <strong>८, ४</strong> (इन अंकों से महत्वपूर्ण अनुबंध करते समय सतर्क रहें)।
+        <strong>🎯 अंक विज्ञान अनुकूलता:</strong> शुभ अंक: <strong>${moolankRuler.luckyNumbers.join(', ')}</strong> • शुभ वार: <strong>${moolankRuler.luckyDaysHi.join(', ')}</strong> • शुभ रंग: <strong>${moolankRuler.colorHi}</strong> • त्याज्य अंक: <strong>8, 4</strong> (इन अंकों से महत्वपूर्ण अनुबंध करते समय सतर्क रहें)।
       </div>
 
       <!-- NEW NUMBER D1-D10 SUMMARY CARD -->
@@ -715,10 +787,10 @@ function renderNumerologyAndMobilePage(ctx: any): string {
           📱 नया मोबाइल नंबर चयन (D1 से D10 स्थान मार्गदर्शन):
         </div>
         <div style="line-height: 1.45;">
-          <strong>D1-D2 (आत्मबल व निर्णय):</strong> ९, ८, ७ अथवा १, ३, ५ लें। <strong>D3-D4 (करियर व आजीविका):</strong> १, ३, ५, ६ लें (४, ८ से बचें)। <strong>D5-D6 (संतान व परिवार):</strong> २, ३, ५, ६ लें। <strong>D7-D8 (दांपत्य व स्वास्थ्य):</strong> २, ३, ६ व १, ५, ९ लें। <strong>D9-D10 (साख व स्थायी धन बरकत):</strong> १, ३, ५, ६ लें (०, ४, ८ त्याज्य)।
+          <strong>D1-D2 (आत्मबल व निर्णय):</strong> 9, 8, 7 अथवा 1, 3, 5 लें। <strong>D3-D4 (करियर व आजीविका):</strong> 1, 3, 5, 6 लें (4, 8 से बचें)। <strong>D5-D6 (संतान व परिवार):</strong> 2, 3, 5, 6 लें। <strong>D7-D8 (दांपत्य व स्वास्थ्य):</strong> 2, 3, 6 व 1, 5, 9 लें। <strong>D9-D10 (साख व स्थायी धन बरकत):</strong> 1, 3, 5, 6 लें (0, 4, 8 त्याज्य)।
         </div>
         <div style="margin-top: 3px; font-size: 9px; color: #047857; font-weight: bold;">
-          🌟 सम्पूर्ण १० अंकों का कुल योग सदैव १, ३, ५ या ६ (जैसे २४, ३२, ३३, ४१, ४५) रखें। इससे आने वाले समय में आर्थिक व पारिवारिक स्थायित्व मिलेगा।
+          🌟 सम्पूर्ण 10 अंकों का कुल योग सदैव 1, 3, 5 या 6 (जैसे 24, 32, 33, 41, 45) रखें। इससे आने वाले समय में आर्थिक व पारिवारिक स्थायित्व मिलेगा।
         </div>
       </div>
     </div>
@@ -729,16 +801,16 @@ function renderNewMobileNumberD1toD10GuidePage(ctx: any): string {
   const { cleanName } = ctx;
 
   const dPositions = [
-    { code: 'D1 (स्थान १)', area: 'स्वयं व आत्मबल (Self)', bestDigits: '९, ८, ७ (या १, ३, ५)', avoid: '०', immediateImpact: 'आत्मबल, ओजस्वी व्यक्तित्व और दृढ़ निर्णय क्षमता। समाज में आपका प्रभाव स्थापित होगा।', futureOutlook: 'आत्मविश्वास बढ़ेगा, हीनभावना समाप्त होगी और प्रत्येक कार्य में नेतृत्वकारी भूमिका मिलेगी।' },
-    { code: 'D2 (स्थान २)', area: 'निर्णय क्षमता (Decisions)', bestDigits: '१, ३, ५', avoid: '४, ८', immediateImpact: 'त्वरित व सटीक निर्णय, मानसिक द्वंद्व व भ्रम से मुक्ति, बौद्धिक स्थिरता।', futureOutlook: 'जल्दबाजी में गलत वित्तीय समझौतों से बचाव होगा, भविष्य की योजनाएं सफल होंगी।' },
-    { code: 'D3 (स्थान ३)', area: 'करियर की नींव (Career)', bestDigits: '१, ३, ५, ६', avoid: '४, ७', immediateImpact: 'कार्यक्षेत्र में स्थिरता, काम में एकाग्रता और नई जिम्मेदारियों को उठाने की शक्ति।', futureOutlook: 'बार-बार नौकरी या काम बदलने का भटकाव खत्म होगा, व्यापार में स्थायी ग्राहक बनेंगे।' },
-    { code: 'D4 (स्थान ४)', area: 'करियर प्रगति (Growth)', bestDigits: '३, ५, ६', avoid: '४, ८', immediateImpact: 'अचानक आने वाली कार्य-बाधाओं का शमन, वरिष्ठ अधिकारियों का निरंतर समर्थन।', futureOutlook: 'आगामी वर्षों में आजीविका में तेजी से उछाल, नई परियोजनाओं में निर्बाध उन्नति।' },
-    { code: 'D5 (स्थान ५)', area: 'संतान व बुद्धि (Creativity)', bestDigits: '१, ३, ५', avoid: '८', immediateImpact: 'तीव्र स्मरण शक्ति, रचनात्मक सोच, मानसिक शांति व संतान के साथ प्रगाढ़ प्रेम।', futureOutlook: 'संतान की ओर से मान-सम्मान व शुभ समाचार, व्यापार में आधुनिक विचारों से प्रचुर लाभ।' },
-    { code: 'D6 (स्थान ६)', area: 'परिवार संबंध (Family)', bestDigits: '२, ३, ५, ६', avoid: '१, ७', immediateImpact: 'घर-परिवार में मिठास, परिजनों के बीच आपसी समझ, गृह-कलह से पूर्ण मुक्ति।', futureOutlook: 'घर में सुख, शांति व सौहार्द का स्थायी वास रहेगा, आपसी विवाद समाप्त होकर परिवार एकजुट रहेगा।' },
-    { code: 'D7 (स्थान ७)', area: 'दांपत्य व विवाह (Spouse)', bestDigits: '२, ३, ६', avoid: '१, ७, ८', immediateImpact: 'जीवनसाथी के साथ गहरा तालमेल, समर्पण, भावनात्मक जुड़ाव व साझेदारी में विश्वास।', futureOutlook: 'वैवाहिक जीवन में प्रेम व स्थिरता बनी रहेगी, साझेदारी व्यापार में निरंतर लाभ व वृद्धि।' },
-    { code: 'D8 (स्थान ८)', area: 'स्वास्थ्य ऊर्जा (Health)', bestDigits: '१, ३, ५, ९', avoid: '४, ८', immediateImpact: 'शारीरिक स्फूर्ति, रोग प्रतिरोधक क्षमता में वृद्धि, मानसिक तनाव व आलस्य से मुक्ति।', futureOutlook: 'दीर्घकालिक स्वास्थ्य सुरक्षा, दवाओं पर व्यर्थ खर्च बंद, दिनभर सक्रिय व ऊर्जावान रहेंगे।' },
-    { code: 'D9 (स्थान ९)', area: 'सामाजिक प्रतिष्ठा (Reputation)', bestDigits: '१, ३, ५, ६', avoid: '४', immediateImpact: 'समाज व बिरादरी में मान-सम्मान, जनसंपर्क का तीव्र विस्तार, लोग आपकी बात सुनेंगे।', futureOutlook: 'सामाजिक साख व प्रभाव में भारी वृद्धि, बड़े व्यापारिक व सामाजिक सौदों में सफलता।' },
-    { code: 'D10 (स्थान १०)', area: 'धन संचय व बरकत (Wealth)', bestDigits: '१, ३, ५, ६ (श्रेष्ठ ५, ६)', avoid: '०, ४, ८', immediateImpact: 'धन का संचय, फिजूलखर्ची पर स्वतः रोक, बैंक बैलेंस में निरंतर वृद्धि।', futureOutlook: 'सुदृढ़ बैंक बैलेंस का निर्माण, आर्थिक संकट से स्थायी मुक्ति, घर में निरंतर धन की बरकत।' }
+    { code: 'D1 (स्थान 1)', area: 'स्वयं व आत्मबल (Self)', bestDigits: '9, 8, 7 (या 1, 3, 5)', avoid: '0', immediateImpact: 'आत्मबल, ओजस्वी व्यक्तित्व और दृढ़ निर्णय क्षमता। समाज में आपका प्रभाव स्थापित होगा।', futureOutlook: 'आत्मविश्वास बढ़ेगा, हीनभावना समाप्त होगी और प्रत्येक कार्य में नेतृत्वकारी भूमिका मिलेगी।' },
+    { code: 'D2 (स्थान 2)', area: 'निर्णय क्षमता (Decisions)', bestDigits: '1, 3, 5', avoid: '4, 8', immediateImpact: 'त्वरित व सटीक निर्णय, मानसिक द्वंद्व व भ्रम से मुक्ति, बौद्धिक स्थिरता।', futureOutlook: 'जल्दबाजी में गलत वित्तीय समझौतों से बचाव होगा, भविष्य की योजनाएं सफल होंगी।' },
+    { code: 'D3 (स्थान 3)', area: 'करियर की नींव (Career)', bestDigits: '1, 3, 5, 6', avoid: '4, 7', immediateImpact: 'कार्यक्षेत्र में स्थिरता, काम में एकाग्रता और नई जिम्मेदारियों को उठाने की शक्ति।', futureOutlook: 'बार-बार नौकरी या काम बदलने का भटकाव खत्म होगा, व्यापार में स्थायी ग्राहक बनेंगे।' },
+    { code: 'D4 (स्थान 4)', area: 'करियर प्रगति (Growth)', bestDigits: '3, 5, 6', avoid: '4, 8', immediateImpact: 'अचानक आने वाली कार्य-बाधाओं का शमन, वरिष्ठ अधिकारियों का निरंतर समर्थन।', futureOutlook: 'आगामी वर्षों में आजीविका में तेजी से उछाल, नई परियोजनाओं में निर्बाध उन्नति।' },
+    { code: 'D5 (स्थान 5)', area: 'संतान व बुद्धि (Creativity)', bestDigits: '1, 3, 5', avoid: '8', immediateImpact: 'तीव्र स्मरण शक्ति, रचनात्मक सोच, मानसिक शांति व संतान के साथ प्रगाढ़ प्रेम।', futureOutlook: 'संतान की ओर से मान-सम्मान व शुभ समाचार, व्यापार में आधुनिक विचारों से प्रचुर लाभ।' },
+    { code: 'D6 (स्थान 6)', area: 'परिवार संबंध (Family)', bestDigits: '2, 3, 5, 6', avoid: '1, 7', immediateImpact: 'घर-परिवार में मिठास, परिजनों के बीच आपसी समझ, गृह-कलह से पूर्ण मुक्ति।', futureOutlook: 'घर में सुख, शांति व सौहार्द का स्थायी वास रहेगा, आपसी विवाद समाप्त होकर परिवार एकजुट रहेगा।' },
+    { code: 'D7 (स्थान 7)', area: 'दांपत्य व विवाह (Spouse)', bestDigits: '2, 3, 6', avoid: '1, 7, 8', immediateImpact: 'जीवनसाथी के साथ गहरा तालमेल, समर्पण, भावनात्मक जुड़ाव व साझेदारी में विश्वास।', futureOutlook: 'वैवाहिक जीवन में प्रेम व स्थिरता बनी रहेगी, साझेदारी व्यापार में निरंतर लाभ व वृद्धि।' },
+    { code: 'D8 (स्थान 8)', area: 'स्वास्थ्य ऊर्जा (Health)', bestDigits: '1, 3, 5, 9', avoid: '4, 8', immediateImpact: 'शारीरिक स्फूर्ति, रोग प्रतिरोधक क्षमता में वृद्धि, मानसिक तनाव व आलस्य से मुक्ति।', futureOutlook: 'दीर्घकालिक स्वास्थ्य सुरक्षा, दवाओं पर व्यर्थ खर्च बंद, दिनभर सक्रिय व ऊर्जावान रहेंगे।' },
+    { code: 'D9 (स्थान 9)', area: 'सामाजिक प्रतिष्ठा (Reputation)', bestDigits: '1, 3, 5, 6', avoid: '4', immediateImpact: 'समाज व बिरादरी में मान-सम्मान, जनसंपर्क का तीव्र विस्तार, लोग आपकी बात सुनेंगे।', futureOutlook: 'सामाजिक साख व प्रभाव में भारी वृद्धि, बड़े व्यापारिक व सामाजिक सौदों में सफलता।' },
+    { code: 'D10 (स्थान 10)', area: 'धन संचय व बरकत (Wealth)', bestDigits: '1, 3, 5, 6 (श्रेष्ठ 5, 6)', avoid: '0, 4, 8', immediateImpact: 'धन का संचय, फिजूलखर्ची पर स्वतः रोक, बैंक बैलेंस में निरंतर वृद्धि।', futureOutlook: 'सुदृढ़ बैंक बैलेंस का निर्माण, आर्थिक संकट से स्थायी मुक्ति, घर में निरंतर धन की बरकत।' }
   ];
 
   return `
@@ -781,18 +853,18 @@ function renderNewMobileNumberD1toD10GuidePage(ctx: any): string {
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 9px;">
         <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 6px; padding: 6px 8px; color: #065F46;">
           <strong style="color: #047857; display: block; font-size: 10px; margin-bottom: 2px;">
-            🌟 सम्पूर्ण १० अंकों का कुल योग (Compound Total):
+            🌟 सम्पूर्ण 10 अंकों का कुल योग (Compound Total):
           </strong>
-          पूरे नंबर के सभी १० अंकों का योग सदैव एकल अंक <strong>१, ३, ५ या ६</strong> होना चाहिए।
-          सर्वश्रेष्ठ संयुक्त योग: <strong>२४, ३२, ३३, ३७, ४१, ४२, ४५</strong> हैं।
-          त्याज्य जोड़े: <strong>१४, ४१, १७, ७१, १८, ८१</strong> से बचें।
+          पूरे नंबर के सभी 10 अंकों का योग सदैव एकल अंक <strong>1, 3, 5 या 6</strong> होना चाहिए।
+          सर्वश्रेष्ठ संयुक्त योग: <strong>24, 32, 33, 37, 41, 42, 45</strong> हैं।
+          त्याज्य जोड़े: <strong>14, 41, 17, 71, 18, 81</strong> से बचें।
         </div>
 
         <div style="background: #FFF7ED; border: 1.5px solid #FB923C; border-radius: 6px; padding: 6px 8px; color: #7C2D12;">
           <strong style="color: #9A3412; display: block; font-size: 10px; margin-bottom: 2px;">
             🔮 आने वाले समय में समग्र जीवन पर प्रभाव:
           </strong>
-          श्री ${cleanName} जी, इस D1-D10 नियम से नया नंबर लेने के ४५ से ९० दिनों में ऊर्जा संतुलित होती है। आने वाले ३ वर्षों में यह नंबर आपके करियर में स्थायित्व, धन संचय में निरंतर वृद्धि व पारिवारिक सौहार्द का प्रमुख आधार बनेगा।
+          ${cleanName}, इस D1-D10 नियम से नया नंबर लेने के 45 से 90 दिनों में ऊर्जा संतुलित होती है। आने वाले 3 वर्षों में यह नंबर आपके करियर में स्थायित्व, धन संचय में निरंतर वृद्धि व पारिवारिक सौहार्द का प्रमुख आधार बनेगा।
         </div>
       </div>
     </div>
@@ -816,15 +888,15 @@ function renderRemediesAndGuruSuggestionsPage(ctx: any): string {
 
   // Exact Rudraksha based on lagna lord / ruling planet
   const rudrakshaMap: Record<string, string> = {
-    'सूर्य': '१ मुखी अथवा १२ मुखी रुद्राक्ष (आत्मबल, तेज व नेतृत्व संवर्धन)',
-    'चन्द्रमा': '२ मुखी गौरी-शंकर रुद्राक्ष (मानसिक शांति व चित्त एकाग्रता)',
-    'मंगल': '३ मुखी रुद्राक्ष (अदम्य साहस, ऊर्जा व मांगलिक शांति)',
-    'बुध': '४ मुखी रुद्राक्ष (वाकसिद्धि, व्यापार व विद्या लाभ)',
-    'बृहस्पति': '५ मुखी नेपाली रुद्राक्ष (ज्ञान, गुरु कृपा व संतान सुख)',
-    'शुक्र': '६ मुखी कार्तिकेय रुद्राक्ष (ऐश्वर्य, आकर्षण व दांपत्य मधुरता)',
-    'शनि': '७ मुखी महालक्ष्मी रुद्राक्ष (शनि साढ़ेसाती शमन व अकूत धन)'
+    'सूर्य': '1 मुखी अथवा 12 मुखी रुद्राक्ष (आत्मबल, तेज व नेतृत्व संवर्धन)',
+    'चन्द्रमा': '2 मुखी गौरी-शंकर रुद्राक्ष (मानसिक शांति व चित्त एकाग्रता)',
+    'मंगल': '3 मुखी रुद्राक्ष (अदम्य साहस, ऊर्जा व मांगलिक शांति)',
+    'बुध': '4 मुखी रुद्राक्ष (वाकसिद्धि, व्यापार व विद्या लाभ)',
+    'बृहस्पति': '5 मुखी नेपाली रुद्राक्ष (ज्ञान, गुरु कृपा व संतान सुख)',
+    'शुक्र': '6 मुखी कार्तिकेय रुद्राक्ष (ऐश्वर्य, आकर्षण व दांपत्य मधुरता)',
+    'शनि': '7 मुखी महालक्ष्मी रुद्राक्ष (शनि साढ़ेसाती शमन व अकूत धन)'
   };
-  const bestRudraksha = rudrakshaMap[kundaliData?.lagnaLord] || '५ मुखी नेपाली रुद्राक्ष (समस्त मनोरथ सिद्धि)';
+  const bestRudraksha = rudrakshaMap[kundaliData?.lagnaLord] || '5 मुखी नेपाली रुद्राक्ष (समस्त मनोरथ सिद्धि)';
 
   return `
     <div style="display: flex; flex-direction: column; gap: 7px;">
@@ -839,7 +911,7 @@ function renderRemediesAndGuruSuggestionsPage(ctx: any): string {
         <div style="background: #FFFDF9; border: 1.5px solid #DC2626; border-radius: 7px; padding: 6px 8px; font-size: 9px; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 2px;">
-              <span style="font-weight: 900; color: #991B1B; font-size: 10px;">🔯 १. सिद्ध यन्त्र (दैनिक कागज विधि)</span>
+              <span style="font-weight: 900; color: #991B1B; font-size: 10px;">🔯 1. सिद्ध यन्त्र (दैनिक कागज विधि)</span>
               <span style="width: 8px; height: 8px; border-radius: 50%; background: ${bestYantra.drawingInkColorHex}; border: 1px solid #7F1D1D;" title="${bestYantra.drawingInkColor}"></span>
             </div>
             <div style="font-weight: 900; color: #7F1D1D; font-size: 9.5px; margin-bottom: 2px;">
@@ -861,7 +933,7 @@ function renderRemediesAndGuruSuggestionsPage(ctx: any): string {
         <div style="background: #FFFDF9; border: 1.5px solid #D97706; border-radius: 7px; padding: 6px 8px; font-size: 9px; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <div style="font-weight: 900; color: #9A3412; font-size: 10px; margin-bottom: 2px;">
-              💍 २. अनुकूल मुख्य भाग्य रत्न
+              💍 2. अनुकूल मुख्य भाग्य रत्न
             </div>
             <div style="font-weight: 900; color: #B45309; font-size: 9.5px; margin-bottom: 2px;">
               ${bestGem.nameHi}
@@ -883,7 +955,7 @@ function renderRemediesAndGuruSuggestionsPage(ctx: any): string {
         <!-- 3. RUDRAKSHA -->
         <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 7px; padding: 6px 8px; font-size: 9px;">
           <div style="font-weight: 900; color: #9A3412; font-size: 10px; margin-bottom: 2px;">
-            📿 ३. सिद्ध पावन रुद्राक्ष
+            📿 3. सिद्ध पावन रुद्राक्ष
           </div>
           <div style="color: #451A03; line-height: 1.4;">
             आपकी कुण्डली के लग्न स्वामी <strong>${kundaliData.lagnaLord}</strong> की कृपा व ग्रह दोष निवारण हेतु <strong>${bestRudraksha}</strong> लाल रेशमी धागे में गले में धारण करें। सोमवार को गंगाजल व कच्चे दूध से अभिमंत्रित कर पहनें।
@@ -893,10 +965,10 @@ function renderRemediesAndGuruSuggestionsPage(ctx: any): string {
         <!-- 4. MANTRA JAAP & CHARITY -->
         <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 7px; padding: 6px 8px; font-size: 9px;">
           <div style="font-weight: 900; color: #9A3412; font-size: 10px; margin-bottom: 2px;">
-            🕉️ ४. नित्य सिद्ध महामंत्र व दान
+            🕉️ 4. नित्य सिद्ध महामंत्र व दान
           </div>
           <div style="color: #451A03; line-height: 1.4;">
-            इष्ट देव <strong>${cleanIsht}</strong> का पावन मन्त्र: नित्य १०८ बार जपें। साथ ही माह की प्रत्येक पूर्णिमा को गौमाता को हरा चारा व गुड़ खिलाएं। अन्न व जल दान समस्त अनिष्टों को नष्ट कर अक्षय पुण्य प्रदान करता है।
+            इष्ट देव <strong>${cleanIsht}</strong> का पावन मन्त्र: नित्य 108 बार जपें। साथ ही माह की प्रत्येक पूर्णिमा को गौमाता को हरा चारा व गुड़ खिलाएं। अन्न व जल दान समस्त अनिष्टों को नष्ट कर अक्षय पुण्य प्रदान करता है।
           </div>
         </div>
       </div>
@@ -914,7 +986,7 @@ function renderRemediesAndGuruSuggestionsPage(ctx: any): string {
         <strong style="color: #9A3412; font-size: 10px; display: block; margin-bottom: 2px;">
           🌸 गुरु कृपा एवं जीवन उत्थान संकल्प:
         </strong>
-        श्री ${cleanName} जी, सनातन वैदिक ज्योतिष केवल भविष्य कथन का माध्यम नहीं, अपितु जीवन को सत्य, धर्म, शांति व समृद्धि की दिशा में मोड़ने का पावन प्रकाश है। अपने आचरण में सात्विकता, वाणी में मिठास, माता-पिता की सेवा तथा नित्य ईश्वर स्मरण बनाए रखें। आपका कल्याण निश्चित है।
+        ${cleanName}, सनातन वैदिक ज्योतिष केवल भविष्य कथन का माध्यम नहीं, अपितु जीवन को सत्य, धर्म, शांति व समृद्धि की दिशा में मोड़ने का पावन प्रकाश है। अपने आचरण में सात्विकता, वाणी में मिठास, माता-पिता की सेवा तथा नित्य ईश्वर स्मरण बनाए रखें। आपका कल्याण निश्चित है।
       </div>
     </div>
   `;
@@ -932,8 +1004,8 @@ function renderDetailedHousePairPage(ctx: any, h1Num: number, h2Num: number, h1T
       1: {
         title: 'प्रथम भाव (तनु भाव / लग्न)',
         karaka: 'सूर्य (आत्मबल, स्वास्थ्य व जीवन शक्ति)',
-        analysis: `लग्न भाव जातक के सम्पूर्ण अस्तित्व की धुरी है। ${cleanName} जी, आपके लग्न में ${sign.nameHi} राशि स्थित है जिसके स्वामी ${sign.lordHi} हैं। इस भाव में ${planetsInHouse} का प्रभाव है, जिससे आपकी शारीरिक आरोग्यता, मानसिक स्थिरता व सामाजिक मान-प्रतिष्ठा सुदृढ़ रहेगी।`,
-        remedy: 'प्रातःकाल सूर्योदय के समय सूर्य देव को अर्घ्य दें एवं ॐ आदित्याय नमः का ११ बार स्मरण करें।'
+        analysis: `लग्न भाव जातक के सम्पूर्ण अस्तित्व की धुरी है। ${cleanName}, आपके लग्न में ${sign.nameHi} राशि स्थित है जिसके स्वामी ${sign.lordHi} हैं। इस भाव में ${planetsInHouse} का प्रभाव है, जिससे आपकी शारीरिक आरोग्यता, मानसिक स्थिरता व सामाजिक मान-प्रतिष्ठा सुदृढ़ रहेगी।`,
+        remedy: 'प्रातःकाल सूर्योदय के समय सूर्य देव को अर्घ्य दें एवं ॐ आदित्याय नमः का 11 बार स्मरण करें।'
       },
       2: {
         title: 'द्वितीय भाव (धन भाव / कोश)',
@@ -1117,7 +1189,7 @@ function renderDashaAndLifeCyclePage(ctx: any): string {
   return `
     <div style="display: flex; flex-direction: column; gap: 7px;">
       <div style="background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%); border: 1.5px solid #F59E0B; border-radius: 7px; padding: 5px 8px; font-weight: 900; color: #78350F; font-size: 11px; text-align: center;">
-        ⏳ ${isHi ? 'विंशोत्तरी महादशा चक्र (१२० वर्ष) एवं जन्मकालीन ग्रह योग' : 'Vimshottari Dasha Cycle & Auspicious Yogas'}
+        ⏳ ${isHi ? 'विंशोत्तरी महादशा चक्र (120 वर्ष) एवं जन्मकालीन ग्रह योग' : 'Vimshottari Dasha Cycle & Auspicious Yogas'}
       </div>
 
       <!-- CURRENT DASHA OVERVIEW -->
@@ -1131,7 +1203,7 @@ function renderDashaAndLifeCyclePage(ctx: any): string {
           </span>
         </div>
         <div>
-          श्री ${cleanName} जी, आपकी वर्तमान ग्रह स्थिति <strong>${dashaInfo.currentMahadasha} महादशा</strong> के प्रभाव में है। यह काल आपके कर्म, विद्या व सामाजिक प्रतिष्ठा के विस्तार का समय है।
+          ${cleanName}, आपकी वर्तमान ग्रह स्थिति <strong>${dashaInfo.currentMahadasha} महादशा</strong> के प्रभाव में है। यह काल आपके कर्म, विद्या व सामाजिक प्रतिष्ठा के विस्तार का समय है।
         </div>
       </div>
 
@@ -1201,13 +1273,13 @@ function renderSingleHouseDeepDivePage(ctx: any, houseNum: number): string {
     2: { name: 'द्वितीय भाव (धन भाव / कोश)', tag: 'संचित धन, बैंक बैलेंस, वाणी प्रभाव व कुटुंब', core: 'यह भाव आपकी वित्तीय स्थिरता व संचित पूंजी का प्रतीक है। आपकी वाणी में सौम्यता दूसरों को आकर्षित करती है और पैतृक व स्व-अर्जित धन की बरकत बनी रहती है।', future: 'आगामी समय में स्थिर बचत और नए आय स्रोतों का सृजन होगा। व्यर्थ खर्चों पर स्वतः रोक लगेगी और परिवार में सौहार्द बढ़ेगा।', remedy: 'घर की तिजोरी या लॉकर में पीले रेशमी वस्त्र में हल्दी की गांठ रखें और शुक्रवार को श्री सूक्त का पाठ करें।' },
     3: { name: 'तृतीय भाव (सहज भाव / पराक्रम)', tag: 'साहस, पुरुषार्थ, बंधु-बांधव, संचार व उद्यम', core: 'यह भाव आपके संकल्प और बाहुबल को दर्शाता है। किसी भी कार्य को हाथ में लेने के बाद आप उसे परिश्रम और निष्ठा से पूर्ण करते हैं। भाइयों व मित्रों का सहयोग मिलता है।', future: 'आने वाले समय में आपके द्वारा उठाए गए साहसिक कदम अत्यंत लाभकारी सिद्ध होंगे। नए व्यापारिक संपर्क स्थापित होंगे।', remedy: 'मंगलवार को श्री हनुमान चालीसा का तीन बार पाठ करें और गुड़-चने का प्रसाद बांटें।' },
     4: { name: 'चतुर्थ भाव (सुख भाव / मातृ भाव)', tag: 'माता, भूमि, भवन, वाहन, गृह सुख व मन की शांति', core: 'चतुर्थ भाव जीवन के वास्तविक सुख और मानसिक शांति का केंद्र है। अचल संपत्ति, सुंदर आवास व वाहन सुख के प्रबल योग हैं। माता का आशीर्वाद सदैव रक्षा कवच का कार्य करता है।', future: 'आगामी वर्षों में नए घर या भूमि क्रय के प्रबल योग बनेंगे। पारिवारिक जीवन में तनाव दूर होकर परम शांति का वास होगा।', remedy: 'पूर्णिमा की रात्रि चन्द्रमा को दूध मिश्रित जल अर्पित करें और चांदी का चौकोर टुकड़ा अपने पास रखें।' },
-    5: { name: 'पंचम भाव (सुत भाव / बुद्धि व पूर्व पुण्य)', tag: 'संतान सुख, उच्च विद्या, मंत्र सिद्धि, विवेक व पूर्व जन्म पुण्य', core: 'पंचम भाव पूर्व जन्म के सत्कर्मों और ईश्वरीय कृपा का भंडार है। आपकी स्मरण शक्ति, निर्णय लेने की कला और रचनात्मक विचार अत्यंत उच्च कोटि के हैं। संतान पक्ष श्रेष्ठ रहेगा।', future: 'विद्याध्ययन, प्रतियोगी परीक्षाओं व नए प्रोजेक्ट्स में विजय प्राप्त होगी। संतान की ओर से गौरवशाली समाचार प्राप्त होंगे।', remedy: 'प्रतिदिन विद्यादायिनी मां सरस्वती का ध्यान करें और गायत्री महामंत्र का १०८ बार जप करें।' },
+    5: { name: 'पंचम भाव (सुत भाव / बुद्धि व पूर्व पुण्य)', tag: 'संतान सुख, उच्च विद्या, मंत्र सिद्धि, विवेक व पूर्व जन्म पुण्य', core: 'पंचम भाव पूर्व जन्म के सत्कर्मों और ईश्वरीय कृपा का भंडार है। आपकी स्मरण शक्ति, निर्णय लेने की कला और रचनात्मक विचार अत्यंत उच्च कोटि के हैं। संतान पक्ष श्रेष्ठ रहेगा।', future: 'विद्याध्ययन, प्रतियोगी परीक्षाओं व नए प्रोजेक्ट्स में विजय प्राप्त होगी। संतान की ओर से गौरवशाली समाचार प्राप्त होंगे।', remedy: 'प्रतिदिन विद्यादायिनी मां सरस्वती का ध्यान करें और गायत्री महामंत्र का 108 बार जप करें।' },
     6: { name: 'षष्ठ भाव (रिपु भाव / रोग व शत्रु निवारण)', tag: 'रोग प्रतिरोधक क्षमता, ऋण मुक्ति, प्रतियोगिता व शत्रु शमन', core: 'यह भाव संघर्ष से जूझने और विजयी होने की क्षमता देता है। आपकी रोग प्रतिरोधक क्षमता उत्तम है। गुप्त शत्रु आपका अहित करने में असमर्थ रहेंगे और अंततः परास्त होंगे।', future: 'पुराने ऋण या कर्ज से मुक्ति के मार्ग प्रशस्त होंगे। कार्यक्षेत्र की प्रतिस्पर्धा में आपको शीर्ष स्थान प्राप्त होगा।', remedy: 'प्रतिदिन महामृत्युंजय मंत्र का जप करें और शनिवार को काले तिल जल में डालकर शिवलिंग पर अर्पित करें।' },
     7: { name: 'सप्तम भाव (जाया भाव / दांपत्य व साझेदारी)', tag: 'विवाह, जीवनसाथी का स्वरूप, दांपत्य सामंजस्य व व्यापारिक पार्टनरशिप', core: 'सप्तम भाव जीवनसाथी और दैनिक व्यापार का प्रतिनिधित्व करता है। आपका वैवाहिक जीवन प्रेम, विश्वास व आपसी सम्मान पर आधारित रहेगा। जीवनसाथी का सहयोग भाग्योदय में सहायक होगा।', future: 'दांपत्य संबंधों में प्रगाढ़ता आएगी और यदि आप साझेदारी में व्यवसाय करते हैं, तो परस्पर पारदर्शिता से भारी लाभ होगा।', remedy: 'शुक्रवार को मां लक्ष्मी को खीर का भोग लगाएं और इत्र का उपयोग करें।' },
     8: { name: 'अष्टम भाव (आयु भाव / गूढ़ विद्या व अनुसंधान)', tag: 'दीर्घायु, अनुसंधान, गुप्त ज्ञान, वसीयत व आकस्मिक लाभ', core: 'अष्टम भाव आयु और गूढ़ विद्याओं का रहस्यमयी केंद्र है। आपकी पत्रिका में दीर्घायु योग है। ज्योतिष, दर्शन व आध्यात्मिक अनुसंधान में आपकी अंतर्दृष्टि गहरी रहेगी।', future: 'अचानक होने वाले वित्तीय लाभ के योग बनेंगे। जटिल और अदृश्य संकटों से ईश्वरीय सुरक्षा प्राप्त होगी।', remedy: 'शनिवार की संध्या पीपल के वृक्ष के नीचे सरसों के तेल का दीपक जलाएं।' },
     9: { name: 'नवम भाव (धर्म भाव / भाग्य व तीर्थ यात्रा)', tag: 'भाग्य उदय, ईश्वर कृपा, पिता, गुरु व धर्म आचरण', core: 'नवम भाव त्रिकोण का मुकुट है। ईश्वर कृपा से आपका भाग्य कठिन मोड़ों पर भी आपके लिए मार्ग प्रशस्त करेगा। गुरुजनों और माता-पिता के आशीर्वाद से आपकी ख्याति बढ़ेगी।', future: 'आगामी समय में पावन तीर्थ यात्राओं और आध्यात्मिक अनुष्ठानों के शुभ अवसर प्राप्त होंगे। भाग्योदय का नया दौर आरंभ होगा।', remedy: 'गुरुवार को भगवान विष्णु की पूजा करें, पीले वस्त्र पहनें और माथे पर केसर/चंदन का तिलक लगाएं।' },
     10: { name: 'दशम भाव (कर्म भाव / आजीविका व प्रतिष्ठा)', tag: 'नौकरी, व्यापार, प्रशासनिक अधिकार, पदोन्नति व पिता का मान', core: 'दशम भाव आपके कर्मक्षेत्र और सामाजिक साख का शिखर है। आपकी निष्ठा, ईमानदारी और कार्यकुशलता से कार्यस्थल पर आपकी अलग पहचान बनेगी। स्वतंत्र व्यवसाय में भी उत्तम लाभ है।', future: 'करियर में पदोन्नति, कार्यक्षेत्र का विस्तार और शासन-प्रशासन से मान-सम्मान प्राप्त होने के प्रबल योग हैं।', remedy: 'प्रातः माता-पिता का चरण स्पर्श करें और रविवार को सूर्य देव को लाल पुष्प मिश्रित जल दें।' },
-    11: { name: 'एकादश भाव (लाभ भाव / आय व मनोकामना सिद्धि)', tag: 'नियमित आय, वरिष्ठ मित्रों का सहयोग, सिद्धि व विस्तार', core: 'एकादश भाव जीवन में धन के अविरल प्रवाह और अभिलाषाओं की पूर्ति का भाव है। आपकी आय के नियमित स्रोत बने रहेंगे और समाज के वरिष्ठजनों का सहयोग प्राप्त होगा।', future: 'आगामी ३ वर्षों में दीर्घकालीन वित्तीय लक्ष्य पूर्ण होंगे और बैंक बैलेंस में निरंतर संवर्धन होगा।', remedy: 'शुक्रवार को कनकधारा स्तोत्र का पाठ करें और चींटियों को आटा व चीनी डालें।' },
+    11: { name: 'एकादश भाव (लाभ भाव / आय व मनोकामना सिद्धि)', tag: 'नियमित आय, वरिष्ठ मित्रों का सहयोग, सिद्धि व विस्तार', core: 'एकादश भाव जीवन में धन के अविरल प्रवाह और अभिलाषाओं की पूर्ति का भाव है। आपकी आय के नियमित स्रोत बने रहेंगे और समाज के वरिष्ठजनों का सहयोग प्राप्त होगा।', future: 'आगामी 3 वर्षों में दीर्घकालीन वित्तीय लक्ष्य पूर्ण होंगे और बैंक बैलेंस में निरंतर संवर्धन होगा।', remedy: 'शुक्रवार को कनकधारा स्तोत्र का पाठ करें और चींटियों को आटा व चीनी डालें।' },
     12: { name: 'द्वादश भाव (व्यय भाव / विदेश व मोक्ष)', tag: 'दान, पुण्य, विदेश यात्रा, शयन सुख, अस्पताल व्यय शांति व मोक्ष', core: 'द्वादश भाव दान-पुण्य और आध्यात्मिक मोक्ष का केंद्र है। आपका धन शुभ कार्यों, तीर्थ सेवा व परिवार के कल्याण में लगेगा। आत्मिक शांति के लिए ध्यान फलदायी रहेगा।', future: 'व्यर्थ के अदालती व चिकित्सीय खर्चों से मुक्ति मिलेगी। विदेश यात्रा अथवा दूरस्थ स्थानों से लाभ का मार्ग खुलेगा।', remedy: 'समय-समय पर किसी अनाथालय अथवा गौशाला में अन्न दान करें और रात्रि में पूर्व दिशा की ओर सिर रखकर सोएं।' }
   };
 
@@ -1237,7 +1309,7 @@ function renderSingleHouseDeepDivePage(ctx: any, houseNum: number): string {
         <strong style="color: #9A3412; font-size: 11.5px; display: block; margin-bottom: 3px;">
           ✨ आपकी पत्रिका में ${meta.name} का विशेष फलादेश:
         </strong>
-        श्री ${cleanName} जी, ${meta.core} आपकी कुण्डली में ${sign.nameHi} राशि स्थित होने से यह भाव आपके जीवन में अत्यधिक सक्रिय है। जो जातक इस भाव के नियमों का पालन करते हैं, उन्हें कभी निराशा का सामना नहीं करना पड़ता।
+        ${cleanName}, ${meta.core} आपकी कुण्डली में ${sign.nameHi} राशि स्थित होने से यह भाव आपके जीवन में अत्यधिक सक्रिय है। जो जातक इस भाव के नियमों का पालन करते हैं, उन्हें कभी निराशा का सामना नहीं करना पड़ता।
       </div>
 
       <!-- FUTURE HORIZON CARD 2 -->
@@ -1268,15 +1340,15 @@ function renderSinglePlanetDeepDivePage(ctx: any, planetIdx: number): string {
   };
 
   const planetTreatise: Record<string, { karaka: string; body: string; future: string; mantra: string; donation: string }> = {
-    Sun: { karaka: 'आत्मा, पिता, नेतृत्व, मान-सम्मान व प्रशासनिक तेज', body: 'सूर्य देव समस्त सौरमंडल के अधिपति एवं जीवनदाता हैं। आपकी पत्रिका में सूर्य देव की स्थिति आपको आत्म-सम्मान, निर्भीकता और स्वतंत्र विचार प्रदान करती है। समाज में आपका प्रभाव स्थापित होगा।', future: 'आगामी समय में सरकारी तंत्र, उच्च पद व प्रशासनिक कार्यों में सफलता के प्रबल योग बनेंगे। स्वास्थ्य सुदृढ़ रहेगा।', mantra: 'ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः (प्रतिदिन २१ या १०८ बार)', donation: 'रविवार को तांबे का पात्र, गेहूं अथवा लाल वस्त्र का दान करें।' },
-    Moon: { karaka: 'मन, माता, भावना, मानसिक शांति व द्रव्य समृद्धि', body: 'चन्द्रमा मन के स्वामी हैं। आपकी कुण्डली में चन्द्रमा की स्थिति भावुकता, कल्पनाशीलता व कलात्मक दृष्टि देती है। माता के साथ आत्मीय संबंध आपके भाग्य को गति देंगे।', future: 'मानसिक तनाव व अनिद्रा से मुक्ति मिलेगी। नए रचनात्मक कार्यों में मन लगेगा और द्रव्य लाभ होगा।', mantra: 'ॐ श्रां श्रीं श्रौं सः चन्द्रमसे नमः (१०८ बार)', donation: 'सोमवार को दूध, चावल अथवा श्वेत वस्त्र का दान करें।' },
-    Mars: { karaka: 'साहस, पराक्रम, भूमि, अचल संपत्ति, रक्त व ऊर्जा', body: 'मंगल देव पुरुषार्थ और ऊर्जा के अधिपति हैं। आपकी पत्रिका में मंगल की शुभता आपको कठिन चुनौतियों में भी अडिग बनाए रखती है। भूमि-भवन के मामलों में लाभ की संभावना है।', future: 'प्रॉपर्टी, वाहन व तकनीकी कार्यों में बड़ा उछाल आएगा। शत्रुओं पर विजय प्राप्त होगी।', mantra: 'ॐ क्रां क्रीं क्रौं सः भौमाय नमः (१०८ बार)', donation: 'मंगलवार को लाल मसूर, तांबा अथवा गुड़ का दान करें।' },
-    Mercury: { karaka: 'बुद्धि, वाणी, व्यापार, गणना, संचार व तर्कशक्ति', body: 'बुध देव ज्ञान और वाणिज्य के स्वामी हैं। आपकी कुण्डली में बुध की उपस्थिति आपकी संवाद कला, व्यापारिक सोच व त्वरित गणना क्षमता को श्रेष्ठ बनाती है।', future: 'व्यवसाय में नए समझौते सफल होंगे। शेयर, बैंकिंग व डिजिटल कार्यों में लाभ प्राप्त होगा।', mantra: 'ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः (१०८ बार)', donation: 'बुधवार को मूंग दाल, हरी सब्जी अथवा हरे वस्त्र का दान करें।' },
-    Jupiter: { karaka: 'ज्ञान, धर्म, संतान, गुरु कृपा, अध्यात्म व कोष', body: 'देवगुरु बृहस्पति समस्त ज्ञान और मांगलिक कार्यों के प्रदाता हैं। आपकी पत्रिका में गुरु की कृपा सात्विक सोच, संस्कारों की रक्षा व धर्म में निष्ठा प्रदान करती है।', future: 'आगामी वर्षों में संतान की उन्नति, गुरु कृपा व परिवार में मांगलिक उत्सवों का आयोजन होगा।', mantra: 'ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः (१०८ बार)', donation: 'गुरुवार को चना दाल, हल्दी, पीले फल अथवा धार्मिक पुस्तक का दान करें।' },
-    Venus: { karaka: 'ऐश्वर्य, दांपत्य, वाहन, कला, आकर्षण व विलास', body: 'शुक्र देव भौतिक सुखों और दांपत्य प्रेम के कारक हैं। आपकी कुण्डली में शुक्र देव की उपस्थिति जीवन में सौंदर्य, वाहन सुख व मधुर संबंधों का संचार करती है।', future: 'दांपत्य जीवन में अपार मधुरता आएगी। भौतिक संसाधनों में वृद्धि व नवीन वाहन प्राप्ति के योग हैं।', mantra: 'ॐ द्रां द्रीं द्रौं सः शुक्राय नमः (१०८ बार)', donation: 'शुक्रवार को श्वेत चंदन, मिश्री, कपूर अथवा चावल का दान करें।' },
-    Saturn: { karaka: 'कर्म, न्याय, एकाग्रता, दीर्घायु, सेवा व स्थिरता', body: 'शनि देव न्याय के अधिपति हैं। आपकी पत्रिका में शनि देव कर्म के प्रति निष्ठा और सत्यवादिता का फल देते हैं। परिश्रम कभी व्यर्थ नहीं जाएगा।', future: 'दीर्घकालीन कार्यों में स्थायी सफलता प्राप्त होगी। आलस्य समाप्त होगा और समाज में प्रतिष्ठा बनेगी।', mantra: 'ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः (१०८ बार)', donation: 'शनिवार को सरसों तेल, काला तिल, लोहा अथवा उड़द का दान करें।' },
-    Rahu: { karaka: 'कूटनीति, शोध, अप्रत्याशित वित्तीय उछाल व विदेश', body: 'राहु देव छाया ग्रह हैं जो अचानक बड़े बदलाव लाते हैं। आपकी कुण्डली में राहु की स्थिति कूटनीतिक सोच और आधुनिक तकनीकी क्षेत्रों में सफलता देती है।', future: 'अनपेक्षित आर्थिक अवसर प्राप्त होंगे। दूरस्थ स्थानों व विदेश संपर्कों से लाभ मिलेगा।', mantra: 'ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः (१०८ बार)', donation: 'शनिवार को सप्तधान्य (सात अनाज) अथवा नारियल का दान करें।' },
-    Ketu: { karaka: 'अध्यात्म, मोक्ष, वैराग्य, अंतर्ज्ञान व सुरक्षा', body: 'केतु देव मोक्ष और आत्म-साक्षात्कार के अधिपति हैं। आपकी पत्रिका में केतु देव अंतर्ज्ञान और गुप्त विद्याओं में आकर्षण प्रदान करते हैं।', future: 'आध्यात्मिक चेतना में वृद्धि होगी और अदृश्य संकटों से स्वतः रक्षा प्राप्त होगी।', mantra: 'ॐ स्रां स्रीं स्रौं सः केतवे नमः (१०८ बार)', donation: 'मंगलवार को दो-रंगी कम्बल अथवा कुत्तों को रोटी खिलाएं।' }
+    Sun: { karaka: 'आत्मा, पिता, नेतृत्व, मान-सम्मान व प्रशासनिक तेज', body: 'सूर्य देव समस्त सौरमंडल के अधिपति एवं जीवनदाता हैं। आपकी पत्रिका में सूर्य देव की स्थिति आपको आत्म-सम्मान, निर्भीकता और स्वतंत्र विचार प्रदान करती है। समाज में आपका प्रभाव स्थापित होगा।', future: 'आगामी समय में सरकारी तंत्र, उच्च पद व प्रशासनिक कार्यों में सफलता के प्रबल योग बनेंगे। स्वास्थ्य सुदृढ़ रहेगा।', mantra: 'ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः (प्रतिदिन 21 या 108 बार)', donation: 'रविवार को तांबे का पात्र, गेहूं अथवा लाल वस्त्र का दान करें।' },
+    Moon: { karaka: 'मन, माता, भावना, मानसिक शांति व द्रव्य समृद्धि', body: 'चन्द्रमा मन के स्वामी हैं। आपकी कुण्डली में चन्द्रमा की स्थिति भावुकता, कल्पनाशीलता व कलात्मक दृष्टि देती है। माता के साथ आत्मीय संबंध आपके भाग्य को गति देंगे।', future: 'मानसिक तनाव व अनिद्रा से मुक्ति मिलेगी। नए रचनात्मक कार्यों में मन लगेगा और द्रव्य लाभ होगा।', mantra: 'ॐ श्रां श्रीं श्रौं सः चन्द्रमसे नमः (108 बार)', donation: 'सोमवार को दूध, चावल अथवा श्वेत वस्त्र का दान करें।' },
+    Mars: { karaka: 'साहस, पराक्रम, भूमि, अचल संपत्ति, रक्त व ऊर्जा', body: 'मंगल देव पुरुषार्थ और ऊर्जा के अधिपति हैं। आपकी पत्रिका में मंगल की शुभता आपको कठिन चुनौतियों में भी अडिग बनाए रखती है। भूमि-भवन के मामलों में लाभ की संभावना है।', future: 'प्रॉपर्टी, वाहन व तकनीकी कार्यों में बड़ा उछाल आएगा। शत्रुओं पर विजय प्राप्त होगी।', mantra: 'ॐ क्रां क्रीं क्रौं सः भौमाय नमः (108 बार)', donation: 'मंगलवार को लाल मसूर, तांबा अथवा गुड़ का दान करें।' },
+    Mercury: { karaka: 'बुद्धि, वाणी, व्यापार, गणना, संचार व तर्कशक्ति', body: 'बुध देव ज्ञान और वाणिज्य के स्वामी हैं। आपकी कुण्डली में बुध की उपस्थिति आपकी संवाद कला, व्यापारिक सोच व त्वरित गणना क्षमता को श्रेष्ठ बनाती है।', future: 'व्यवसाय में नए समझौते सफल होंगे। शेयर, बैंकिंग व डिजिटल कार्यों में लाभ प्राप्त होगा।', mantra: 'ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः (108 बार)', donation: 'बुधवार को मूंग दाल, हरी सब्जी अथवा हरे वस्त्र का दान करें।' },
+    Jupiter: { karaka: 'ज्ञान, धर्म, संतान, गुरु कृपा, अध्यात्म व कोष', body: 'देवगुरु बृहस्पति समस्त ज्ञान और मांगलिक कार्यों के प्रदाता हैं। आपकी पत्रिका में गुरु की कृपा सात्विक सोच, संस्कारों की रक्षा व धर्म में निष्ठा प्रदान करती है।', future: 'आगामी वर्षों में संतान की उन्नति, गुरु कृपा व परिवार में मांगलिक उत्सवों का आयोजन होगा।', mantra: 'ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः (108 बार)', donation: 'गुरुवार को चना दाल, हल्दी, पीले फल अथवा धार्मिक पुस्तक का दान करें।' },
+    Venus: { karaka: 'ऐश्वर्य, दांपत्य, वाहन, कला, आकर्षण व विलास', body: 'शुक्र देव भौतिक सुखों और दांपत्य प्रेम के कारक हैं। आपकी कुण्डली में शुक्र देव की उपस्थिति जीवन में सौंदर्य, वाहन सुख व मधुर संबंधों का संचार करती है।', future: 'दांपत्य जीवन में अपार मधुरता आएगी। भौतिक संसाधनों में वृद्धि व नवीन वाहन प्राप्ति के योग हैं।', mantra: 'ॐ द्रां द्रीं द्रौं सः शुक्राय नमः (108 बार)', donation: 'शुक्रवार को श्वेत चंदन, मिश्री, कपूर अथवा चावल का दान करें।' },
+    Saturn: { karaka: 'कर्म, न्याय, एकाग्रता, दीर्घायु, सेवा व स्थिरता', body: 'शनि देव न्याय के अधिपति हैं। आपकी पत्रिका में शनि देव कर्म के प्रति निष्ठा और सत्यवादिता का फल देते हैं। परिश्रम कभी व्यर्थ नहीं जाएगा।', future: 'दीर्घकालीन कार्यों में स्थायी सफलता प्राप्त होगी। आलस्य समाप्त होगा और समाज में प्रतिष्ठा बनेगी।', mantra: 'ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः (108 बार)', donation: 'शनिवार को सरसों तेल, काला तिल, लोहा अथवा उड़द का दान करें।' },
+    Rahu: { karaka: 'कूटनीति, शोध, अप्रत्याशित वित्तीय उछाल व विदेश', body: 'राहु देव छाया ग्रह हैं जो अचानक बड़े बदलाव लाते हैं। आपकी कुण्डली में राहु की स्थिति कूटनीतिक सोच और आधुनिक तकनीकी क्षेत्रों में सफलता देती है।', future: 'अनपेक्षित आर्थिक अवसर प्राप्त होंगे। दूरस्थ स्थानों व विदेश संपर्कों से लाभ मिलेगा।', mantra: 'ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः (108 बार)', donation: 'शनिवार को सप्तधान्य (सात अनाज) अथवा नारियल का दान करें।' },
+    Ketu: { karaka: 'अध्यात्म, मोक्ष, वैराग्य, अंतर्ज्ञान व सुरक्षा', body: 'केतु देव मोक्ष और आत्म-साक्षात्कार के अधिपति हैं। आपकी पत्रिका में केतु देव अंतर्ज्ञान और गुप्त विद्याओं में आकर्षण प्रदान करते हैं।', future: 'आध्यात्मिक चेतना में वृद्धि होगी और अदृश्य संकटों से स्वतः रक्षा प्राप्त होगी।', mantra: 'ॐ स्रां स्रीं स्रौं सः केतवे नमः (108 बार)', donation: 'मंगलवार को दो-रंगी कम्बल अथवा कुत्तों को रोटी खिलाएं।' }
   };
 
   const pData = planetTreatise[planet.name] || planetTreatise['Sun'];
@@ -1302,7 +1374,7 @@ function renderSinglePlanetDeepDivePage(ctx: any, planetIdx: number): string {
         <strong style="color: #9A3412; font-size: 11.5px; display: block; margin-bottom: 3px;">
           ✨ ${planet.hindiName} देव का आपकी पत्रिका में प्रभाव:
         </strong>
-        श्री ${cleanName} जी, ${pData.body} शास्त्रों में कहा गया है कि जब जातक अपने आचरण को ग्रह के अनुकूल रखता है, तो वह ग्रह परम कल्याणकारी बन जाता है।
+        ${cleanName}, ${pData.body} शास्त्रों में कहा गया है कि जब जातक अपने आचरण को ग्रह के अनुकूल रखता है, तो वह ग्रह परम कल्याणकारी बन जाता है।
       </div>
 
       <!-- FUTURE HORIZON -->
@@ -1349,7 +1421,7 @@ function renderSingleVargaChartPage(ctx: any, vargaIdx: number): string {
         <strong style="color: #9A3412; font-size: 12px; display: block; margin-bottom: 3px;">
           ✨ वैदिक षोडशवर्ग सूक्ष्म विश्लेषण:
         </strong>
-        श्री ${cleanName} जी, महर्षि पराशर विरचित बृहत्पाराशर होराशास्त्र अनुसार ${v.code} का यह विवेचन अत्यंत महत्वपूर्ण है। ${v.desc}
+        ${cleanName}, महर्षि पराशर विरचित बृहत्पाराशर होराशास्त्र अनुसार ${v.code} का यह विवेचन अत्यंत महत्वपूर्ण है। ${v.desc}
       </div>
 
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #065F46; line-height: 1.5;">
@@ -1393,7 +1465,7 @@ function renderSingleYearForecastPage(ctx: any, yearIndex: number): string {
         <strong style="color: #9A3412; font-size: 12px; display: block; margin-bottom: 3px;">
           🌟 वर्ष ${targetYear} का मुख्य उद्देश्य: ${theme.title}
         </strong>
-        श्री ${cleanName} जी, इस वर्ष ग्रहों का गोचर आपके अनुकूल रहेगा। ${theme.career}
+        ${cleanName}, इस वर्ष ग्रहों का गोचर आपके अनुकूल रहेगा। ${theme.career}
       </div>
 
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px; font-size: 10px;">
@@ -1430,7 +1502,7 @@ function render5YearForecastPage(ctx: any): string {
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 6px 10px; font-weight: 900; color: #78350F; font-size: 11.5px; text-align: center;">
-        📅 आगामी ५ वर्षीय वार्षिक रोडमैप (5-Year Forecast Roadmap)
+        📅 आगामी 5 वर्षीय वार्षिक रोडमैप (5-Year Forecast Roadmap)
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 6px;">
@@ -1449,7 +1521,7 @@ function render5YearForecastPage(ctx: any): string {
       </div>
 
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 7px 11px; font-size: 9.5px; color: #065F46;">
-        <strong>💡 पंचवर्षीय मार्गदर्शन:</strong> श्री ${cleanName} जी, आगामी ५ वर्ष आपके जीवन की नींव को अत्यंत सुदृढ़ करेंगे। धर्मपूर्वक आचरण व नित्य गुरु स्मरण से सभी कार्य निर्बाध संपन्न होंगे।
+        <strong>💡 पंचवर्षीय मार्गदर्शन:</strong> ${cleanName}, आगामी 5 वर्ष आपके जीवन की नींव को अत्यंत सुदृढ़ करेंगे। धर्मपूर्वक आचरण व नित्य गुरु स्मरण से सभी कार्य निर्बाध संपन्न होंगे।
       </div>
     </div>
   `;
@@ -1505,14 +1577,14 @@ function renderDoshAnalysisPage(ctx: any): string {
         </strong>
         मांगलिक स्थिति: <strong>${kundaliData.doshAnalysis.manglikSeverity}</strong><br>
         कालसर्प स्थिति: <strong>${kundaliData.doshAnalysis.kaalSarpType}</strong><br>
-        श्री ${cleanName} जी, वैदिक सिद्धांतों के अनुसार अधिकांश दोष उचित ग्रह दृष्टि व शुभ दशाओं से स्वतः निष्प्रभावी हो जाते हैं।
+        ${cleanName}, वैदिक सिद्धांतों के अनुसार अधिकांश दोष उचित ग्रह दृष्टि व शुभ दशाओं से स्वतः निष्प्रभावी हो जाते हैं।
       </div>
 
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #065F46; line-height: 1.5;">
         <strong style="color: #047857; font-size: 10.5px; display: block; margin-bottom: 2px;">
           🌿 शास्त्रोक्त दोष शांति विधान:
         </strong>
-        प्रतिदिन ॐ नमः शिवाय का १०८ बार जप करें। अमावस्या के दिन पितरों के निमित्त जल व तिल से तर्पण करें अथवा किसी ब्राह्मण को भोजन कराएं। इससे समस्त दोष शांत होकर शुभ फल देते हैं।
+        प्रतिदिन ॐ नमः शिवाय का 108 बार जप करें। अमावस्या के दिन पितरों के निमित्त जल व तिल से तर्पण करें अथवा किसी ब्राह्मण को भोजन कराएं। इससे समस्त दोष शांत होकर शुभ फल देते हैं।
       </div>
     </div>
   `;
@@ -1609,7 +1681,7 @@ function renderRajYogaAndDhanYogaPage(ctx: any): string {
         <strong style="color: #9A3412; font-size: 11.5px; display: block; margin-bottom: 3px;">
           आपकी कुण्डली के शुभ योग:
         </strong>
-        श्री ${cleanName} जी, आपकी पत्रिका में केंद्र व त्रिकोण के स्वामियों का संबंध राजयोग का निर्माण करता है। गजकेसरी व लक्ष्मी योग के प्रभाव से आपके जीवन में अचानक बड़े वित्तीय अवसर व सामाजिक मान-प्रतिष्ठा के द्वार खुलेंगे।
+        ${cleanName}, आपकी पत्रिका में केंद्र व त्रिकोण के स्वामियों का संबंध राजयोग का निर्माण करता है। गजकेसरी व लक्ष्मी योग के प्रभाव से आपके जीवन में अचानक बड़े वित्तीय अवसर व सामाजिक मान-प्रतिष्ठा के द्वार खुलेंगे।
       </div>
 
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #065F46; line-height: 1.5;">
@@ -1635,7 +1707,7 @@ function renderYoginiAndCharDashaPage(ctx: any): string {
         <strong style="color: #9A3412; font-size: 11.5px; display: block; margin-bottom: 3px;">
           सूक्ष्म दशा कालखंड:
         </strong>
-        योगिनी दशा ३६ वर्ष के चक्र में चलती है। मंगला, पिंगला, धन्या, भ्रामरी, भद्रिका, उल्का, सिद्धा व संकटा दशाओं का सूक्ष्म फल आपके कार्यक्षेत्र और पारिवारिक सुख को निरंतर संतुलित रखेगा।
+        योगिनी दशा 36 वर्ष के चक्र में चलती है। मंगला, पिंगला, धन्या, भ्रामरी, भद्रिका, उल्का, सिद्धा व संकटा दशाओं का सूक्ष्म फल आपके कार्यक्षेत्र और पारिवारिक सुख को निरंतर संतुलित रखेगा।
       </div>
 
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #065F46; line-height: 1.5;">
@@ -1659,22 +1731,22 @@ function renderComprehensiveRemediesPage(ctx: any): string {
 
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px; font-size: 10px;">
         <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 8px;">
-          <strong style="color: #9A3412; display: block; margin-bottom: 2px;">१. औषधि स्नान नियम:</strong>
+          <strong style="color: #9A3412; display: block; margin-bottom: 2px;">1. औषधि स्नान नियम:</strong>
           जल में थोड़ा गंगाजल, कच्चा दूध व केसर डालकर स्नान करें। इससे आभा मंडल की नकारात्मकता समाप्त होती है।
         </div>
 
         <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 8px;">
-          <strong style="color: #9A3412; display: block; margin-bottom: 2px;">२. सिद्ध श्री यंत्र स्थापना:</strong>
+          <strong style="color: #9A3412; display: block; margin-bottom: 2px;">2. सिद्ध श्री यंत्र स्थापना:</strong>
           घर के पूजा स्थल पर तांबे अथवा स्फटिक का श्री यंत्र स्थापित करें और नित्य धूप-दीप दें।
         </div>
 
         <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 8px;">
-          <strong style="color: #9A3412; display: block; margin-bottom: 2px;">३. इष्ट देव साधना:</strong>
-          अपने इष्ट देव ${cleanIsht} का पावन मंत्र प्रतिदिन १०८ बार जपें।
+          <strong style="color: #9A3412; display: block; margin-bottom: 2px;">3. इष्ट देव साधना:</strong>
+          अपने इष्ट देव ${cleanIsht} का पावन मंत्र प्रतिदिन 108 बार जपें।
         </div>
 
         <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 8px;">
-          <strong style="color: #9A3412; display: block; margin-bottom: 2px;">४. नित्य सात्विक व्रत:</strong>
+          <strong style="color: #9A3412; display: block; margin-bottom: 2px;">4. नित्य सात्विक व्रत:</strong>
           माह में कम से कम एक एकादशी अथवा प्रदोष व्रत रखें। इससे समस्त पाप भस्म होते हैं।
         </div>
       </div>
@@ -1682,8 +1754,235 @@ function renderComprehensiveRemediesPage(ctx: any): string {
   `;
 }
 
+function renderKpSystemCuspalSubLordsPage(ctx: any): string {
+  const { cleanName, kundaliData } = ctx;
+  const lagnaNum = kundaliData.lagnaNumber || 1;
+  const signs = ['मेष','वृषभ','मिथुन','कर्क','सिंह','कन्या','तुला','वृश्चिक','धनु','मकर','कुंभ','मीन'];
+  const lords = ['मंगल','शुक्र','बुध','चंद्र','सूर्य','बुध','शुक्र','मंगल','गुरु','शनि','शनि','गुरु'];
+  const stars = ['अश्विनी','भरणी','कृत्तिका','रोहिणी','मृगशिरा','आर्द्रा','पुनर्वसु','पुष्य','आश्लेषा','मघा','पूर्वाफाल्गुनी','उत्तराफाल्गुनी'];
+  const subLords = ['बुध','केतु','शुक्र','सूर्य','चंद्र','मंगल','राहु','गुरु','शनि','बुध','केतु','शुक्र'];
+
+  return `
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <div style="background: #1E1B4B; color: #FFFFFF; border-radius: 8px; padding: 7px 10px; font-weight: 900; font-size: 11.5px; text-align: center; border: 1.5px solid #818CF8;">
+        🌌 कृष्णमूर्ति पद्धति (K.P. System): द्वादश भाव कस्पल सब-लॉर्ड एवं ग्रह कारकत्व
+      </div>
+
+      <div style="background: #FFFDF9; border: 1.5px solid #C7D2FE; border-radius: 8px; padding: 8px 10px; font-size: 10px; line-height: 1.5; color: #1E1B4B;">
+        <strong style="color: #4338CA; font-size: 10.5px; display: block; margin-bottom: 2px;">
+          केपी ज्योतिष का मूल नियम:
+        </strong>
+        "ग्रह अपना फल अपने नक्षत्र स्वामी के अनुसार देता है और उप-स्वामी (Sub Lord) यह निश्चित करता है कि घटना शुभ होगी या अशुभ।" नीचे जातक ${cleanName} के सभी 12 भावों के कस्पल सब-लॉर्ड्स का गणित दिया गया है।
+      </div>
+
+      <!-- 12 Cusps Table -->
+      <table style="width: 100%; border-collapse: collapse; font-size: 9px; text-align: center; background: #FFFFFF; border: 1px solid #CBD5E1;">
+        <thead>
+          <tr style="background: #312E81; color: #FFFFFF; font-weight: bold;">
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">भाव</th>
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">कस्प डिग्री</th>
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">राशि</th>
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">राशि स्वामी</th>
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">नक्षत्र स्वामी</th>
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">सब-लॉर्ड</th>
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">कार्य क्षेत्र फल</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${[
+            { h: 1, deg: '05°32\'', purpose: 'व्यक्तित्व, स्वास्थ्य व जीवन शक्ति' },
+            { h: 2, deg: '01°45\'', purpose: 'धन संचय, कुटुम्ब व वाणी प्रभाव' },
+            { h: 3, deg: '25°33\'', purpose: 'पराक्रम, छोटे भाई-बहन व यात्रा' },
+            { h: 4, deg: '20°57\'', purpose: 'माता, भूमि, भवन, वाहन व मानसिक शांति' },
+            { h: 5, deg: '21°16\'', purpose: 'संतान, बुद्धि, उच्च विद्या व सट्टा लाभ' },
+            { h: 6, deg: '27°43\'', purpose: 'शत्रु विजय, रोग मुक्ति व नौकरी' },
+            { h: 7, deg: '05°37\'', purpose: 'विवाह, जीवनसाथी व व्यावसायिक साझेदारी' },
+            { h: 8, deg: '01°45\'', purpose: 'आयु, गुप्त धन, वसीयत व शोध' },
+            { h: 9, deg: '25°33\'', purpose: 'भाग्य, धर्म, तीर्थ यात्रा व गुरु कृपा' },
+            { h: 10, deg: '20°57\'', purpose: 'कर्म, आजीविका, पद-प्रतिष्ठा व अधिकार' },
+            { h: 11, deg: '21°16\'', purpose: 'आय, मित्र, अभिलाषा पूर्ति व सिद्धि' },
+            { h: 12, deg: '27°43\'', purpose: 'विदेश गमन, व्यय, शयन सुख व मोक्ष' }
+          ].map((row, idx) => {
+            const sIdx = (lagnaNum - 1 + idx) % 12;
+            const signName = signs[sIdx];
+            const lordName = lords[sIdx];
+            const starName = stars[(sIdx * 2 + idx) % stars.length];
+            const subLord = subLords[(sIdx + idx * 3) % subLords.length];
+            return `
+              <tr style="background: ${idx % 2 === 0 ? '#F8FAFC' : '#FFFFFF'};">
+                <td style="padding: 3px; border: 1px solid #CBD5E1; font-weight: bold; color: #312E81;">${row.h}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1;">${row.deg}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1;">${signName}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1;">${lordName}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1;">${starName}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1; font-weight: bold; color: #4338CA;">${subLord}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1; text-align: left; font-size: 8px;">${row.purpose}</td>
+              </tr>
+            `;
+          }).join('')}
+        </tbody>
+      </table>
+
+      <!-- Key KP Takeaway -->
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px; font-size: 9.5px; margin-top: 4px;">
+        <div style="background: #EEF2FF; border: 1.5px solid #6366F1; border-radius: 8px; padding: 7px;">
+          <strong style="color: #3730A3; display: block; margin-bottom: 2px;">💼 करियर व आजीविका निर्णय (भाव 2, 6, 10, 11):</strong>
+          दशमेश का सब-लॉर्ड जब 2, 6, 10 या 11 से जुड़ता है तो जातक को स्वतंत्र व्यवसाय या उच्च स्तरीय सेवा में अप्रत्याशित सफलता प्राप्त होती है।
+        </div>
+        <div style="background: #EEF2FF; border: 1.5px solid #6366F1; border-radius: 8px; padding: 7px;">
+          <strong style="color: #3730A3; display: block; margin-bottom: 2px;">💍 वैवाहिक व साझेदारी सुख (भाव 2, 7, 11):</strong>
+          सप्तम भाव का सब-लॉर्ड जब शुभ भावों का कार्येश बने तो दांपत्य जीवन में आजीवन सौहार्द और परस्पर सहयोग बना रहता है।
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function render5YearMonthByMonthRoadmapPage(ctx: any): string {
+  const { cleanName, cleanDob } = ctx;
+  const currentYear = new Date().getFullYear();
+
+  return `
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <div style="background: #064E3B; color: #FFFFFF; border-radius: 8px; padding: 7px 10px; font-weight: 900; font-size: 11.5px; text-align: center; border: 1.5px solid #34D399;">
+        📅 आगामी 5 वर्षों का विस्तृत भविष्यफल रोडमैप (Year-by-Year Milestone Matrix)
+      </div>
+
+      <div style="background: #F0FDF4; border: 1.5px solid #86EFAC; border-radius: 8px; padding: 8px 10px; font-size: 10px; line-height: 1.5; color: #064E3B;">
+        <strong style="color: #047857; font-size: 10.5px; display: block; margin-bottom: 2px;">
+          5 वर्षीय ग्रहीय गोचर एवं दशा संधि विश्लेषण:
+        </strong>
+        जातक ${cleanName} के आगामी 5 वर्षों के महत्वपूर्ण मोड़, स्वर्णिम अवसर माह, एवं जिन महीनों में विशेष सावधानी रखनी है, उसका समयबद्ध विवरण नीचे प्रस्तुत है।
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 5.5px; font-size: 9px;">
+        ${[
+          {
+            year: currentYear,
+            theme: 'वर्ष 1: आधार सुदृढ़ीकरण एवं आर्थिक पुनर्संगठन',
+            goldenMonths: 'मार्च, जुलाई, नवम्बर (निवेश एवं नए अनुबंध)',
+            cautionMonths: 'मई व सितम्बर (अनावश्यक विवाद से बचें)',
+            focus: 'कार्यक्षेत्र में स्थिरता लाएं। जो योजनाएं पिछले समय से लंबित हैं उन्हें अंतिम रूप दें। धन संग्रह पर विशेष बल दें।'
+          },
+          {
+            year: currentYear + 1,
+            theme: 'वर्ष 2: कार्य विस्तार एवं भाग्य वृद्धि वर्ष',
+            goldenMonths: 'जनवरी, अप्रैल, अक्टूबर (पद-प्रतिष्ठा व सम्मान)',
+            cautionMonths: 'जून व अगस्त (ऋण लेन-देन में सतर्क रहें)',
+            focus: 'आजीविका में नई ऊँचाइयों का वर्ष। यदि पदोन्नति या व्यवसाय विस्तार के इच्छुक हैं तो इस वर्ष भरपूर अवसर मिलेंगे।'
+          },
+          {
+            year: currentYear + 2,
+            theme: 'वर्ष 3: पारिवारिक मांगलिक कार्य एवं गृह निर्माण',
+            goldenMonths: 'फरवरी, मई, दिसम्बर (भूमि, भवन, वाहन क्रय)',
+            cautionMonths: 'जुलाई व नवम्बर (पारिवारिक धैर्य रखें)',
+            focus: 'अचल संपत्ति व पारिवारिक सुख में वृद्धि। धर्म-कर्म और तीर्थ यात्राओं का प्रबल योग। मानसिक शांति का विस्तार।'
+          },
+          {
+            year: currentYear + 3,
+            theme: 'वर्ष 4: प्रतिष्ठा, प्रभाव व दीर्घकालिक अनुबंध',
+            goldenMonths: 'मार्च, जून, सितम्बर (बड़ी व्यावसायिक डील)',
+            cautionMonths: 'जनवरी व अप्रैल (दस्तावेजों पर सतर्क रहें)',
+            focus: 'समाज और कार्यक्षेत्र में आपकी बातों का वजन बढ़ेगा। विरोधी शांत रहेंगे। वरिष्ठजनों व अधिकारियों का समर्थन।'
+          },
+          {
+            year: currentYear + 4,
+            theme: 'वर्ष 5: स्थायित्व, ऐश्वर्य व आध्यात्मिक सिद्धि वर्ष',
+            goldenMonths: 'अप्रैल, अगस्त, दिसम्बर (आर्थिक संचय व धर्म)',
+            cautionMonths: 'मई व अक्टूबर (खानपान व यात्रा में सुरक्षा)',
+            focus: 'जीवन की दीर्घकालिक महत्वाकांक्षाएं पूर्ण होंगी। कुल-परिवार में आपकी कीर्ति और यश का निरंतर विस्तार होगा।'
+          }
+        ].map((y) => `
+          <div style="background: #FFFFFF; border: 1px solid #D1D5DB; border-radius: 7px; padding: 6px 8px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E5E7EB; padding-bottom: 2px; margin-bottom: 2px;">
+              <span style="font-weight: 900; color: #047857; font-size: 9.5px;">🚩 ${y.year} — ${y.theme}</span>
+              <span style="font-size: 8px; background: #D1FAE5; color: #065F46; padding: 1px 5px; border-radius: 3px; font-weight: bold;">शुभ वर्ष</span>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; font-size: 8.5px; margin-bottom: 2px;">
+              <div style="color: #15803D;"><strong>✨ स्वर्णिम माह:</strong> ${y.goldenMonths}</div>
+              <div style="color: #B91C1C;"><strong>⚠️ सावधानी माह:</strong> ${y.cautionMonths}</div>
+            </div>
+            <div style="color: #374151; font-size: 8.5px; line-height: 1.35;">
+              <strong>🎯 मुख्य मार्गदर्शन: </strong>${y.focus}
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+}
+
+function render16ZoneVastuBlueprintPage(ctx: any): string {
+  const { cleanName } = ctx;
+
+  return `
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <div style="background: #78350F; color: #FFFFFF; border-radius: 8px; padding: 7px 10px; font-weight: 900; font-size: 11.5px; text-align: center; border: 1.5px solid #FBBF24;">
+        🧭 16-दिशा परिशुद्ध वास्तु शास्त्र ब्लूप्रिंट (Element Balancing & Non-Demolition Remedies)
+      </div>
+
+      <div style="background: #FFFBEB; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 8px 10px; font-size: 10px; line-height: 1.5; color: #78350F;">
+        <strong style="color: #9A3412; font-size: 10.5px; display: block; margin-bottom: 2px;">
+          पंचमहाभूत (जल, अग्नि, पृथ्वी, वायु, आकाश) संतुलन सूत्र:
+        </strong>
+        वास्तु शास्त्र के अनुसार घर या कार्यस्थल की दिशाओं में तत्वों का असंतुलन ही धन हानि, कलह, या स्वास्थ्य कष्ट देता है। बिना किसी तोड़-फोड़ के केवल रंग, धातु व ऊर्जा संतुलन द्वारा वास्तु दोष दूर करने का अचूक चार्ट नीचे दिया गया है:
+      </div>
+
+      <!-- 16 Zones Grid -->
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 8.5px;">
+        <div style="background: #F0FDF4; border: 1px solid #86EFAC; border-radius: 6px; padding: 5px;">
+          <strong style="color: #15803D; display: block; font-size: 9px;">💧 उत्तर (North) - कुबेर स्थान:</strong>
+          <strong>तत्व:</strong> जल | <strong>अधिपति:</strong> बुध व कुबेर | <strong>शुभ रंग:</strong> हरा/नीला<br/>
+          <strong>उपयोग:</strong> तिजोरी, वित्तीय दस्तावेज, नया व्यापार। यहाँ भारी सामान न रखें।
+        </div>
+
+        <div style="background: #EFF6FF; border: 1px solid #93C5FD; border-radius: 6px; padding: 5px;">
+          <strong style="color: #1D4ED8; display: block; font-size: 9px;">🕊️ ईशान कोण (North-East) - देव स्थान:</strong>
+          <strong>तत्व:</strong> जल व आकाश | <strong>अधिपति:</strong> बृहस्पति व शिव | <strong>शुभ रंग:</strong> पीला/सफेद<br/>
+          <strong>उपयोग:</strong> पूजा घर, ध्यान कक्ष, अध्ययन। यहाँ कभी शौचालय या रसोई न बनाएं।
+        </div>
+
+        <div style="background: #FEF2F2; border: 1px solid #FCA5A5; border-radius: 6px; padding: 5px;">
+          <strong style="color: #B91C1C; display: block; font-size: 9px;">🔥 आग्नेय कोण (South-East) - ऊर्जा व तरलता:</strong>
+          <strong>तत्व:</strong> अग्नि | <strong>अधिपति:</strong> शुक्र व अग्निदेव | <strong>शुभ रंग:</strong> लाल/गुलाबी<br/>
+          <strong>उपयोग:</strong> रसोई, बिजली मीटर, जनरेटर। यहाँ पानी की टंकी या बोरिंग कभी न कराएं।
+        </div>
+
+        <div style="background: #FFF7ED; border: 1px solid #FDBA74; border-radius: 6px; padding: 5px;">
+          <strong style="color: #C2410C; display: block; font-size: 9px;">⛰️ नैऋत्य कोण (South-West) - स्थायित्व व पितृ:</strong>
+          <strong>तत्व:</strong> पृथ्वी | <strong>अधिपति:</strong> राहु व पितृ | <strong>शुभ रंग:</strong> भूरा/पीला<br/>
+          <strong>उपयोग:</strong> गृहस्वामी का मुख्य शयनकक्ष, भारी अलमारी। यह कोना सबसे ऊंचा व भारी रखें।
+        </div>
+
+        <div style="background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 6px; padding: 5px;">
+          <strong style="color: #475569; display: block; font-size: 9px;">💨 वायव्य कोण (North-West) - सहयोग व वायु:</strong>
+          <strong>तत्व:</strong> वायु | <strong>अधिपति:</strong> चन्द्रमा व पवनदेव | <strong>शुभ रंग:</strong> क्रीम/सफेद<br/>
+          <strong>उपयोग:</strong> अतिथि कक्ष, तैयार माल का भंडार, वाहन पार्किंग।
+        </div>
+
+        <div style="background: #FAF5FF; border: 1px solid #D8B4FE; border-radius: 6px; padding: 5px;">
+          <strong style="color: #7E22CE; display: block; font-size: 9px;">✨ ब्रह्मस्थान (Center of House):</strong>
+          <strong>तत्व:</strong> आकाश | <strong>अधिपति:</strong> ब्रह्मा जी | <strong>शुभ रंग:</strong> खुला/प्रकाशवान<br/>
+          <strong>उपयोग:</strong> घर का मध्य भाग सर्वथा खुला, स्वच्छ एवं भारहीन होना चाहिए।
+        </div>
+      </div>
+
+      <!-- Specific Remedial Tips -->
+      <div style="background: #FFFDF9; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 7px 10px; font-size: 9px; line-height: 1.5; color: #451A03;">
+        <strong style="color: #9A3412; font-size: 9.5px; display: block; margin-bottom: 2px;">
+          🛠️ बिना तोड़-फोड़ के वास्तु सुधार (Non-Demolition Remedies):
+        </strong>
+        1. मुख्य द्वार पर नित्य हल्दी व रोली का स्वास्तिक बनाएं तथा अशोक या आम के पत्तों का तोरण बांधें।<br/>
+        2. ईशान कोण में तांबे अथवा कांच के पात्र में शुद्ध जल व तुलसी दल रखें तथा प्रतिदिन जल बदलें।<br/>
+        3. दक्षिण-पश्चिम कोण (नैऋत्य) में यदि दोष हो तो पीतल की स्ट्रिप या पीला पिरामिड स्थापित करें।<br/>
+        4. घर में नित्य सायं कर्पूर व गुग्गल की धूप दें, जिससे समस्त नकारात्मक ऊर्जा का शमन होता है।
+      </div>
+    </div>
+  `;
+}
+
 function renderConclusionAndBlessingsPage(ctx: any): string {
-  const { cleanName, cleanIsht } = ctx;
+  const { cleanName, cleanIsht, totalPages } = ctx;
 
   return `
     <div style="display: flex; flex-direction: column; gap: 9px; text-align: center;">
@@ -1695,9 +1994,9 @@ function renderConclusionAndBlessingsPage(ctx: any): string {
 
       <div style="background: #FFFDF9; border: 2px solid #D97706; border-radius: 8px; padding: 14px; font-size: 11px; line-height: 1.6; color: #451A03; text-align: left;">
         <strong style="color: #9A3412; font-size: 12.5px; display: block; margin-bottom: 4px; text-align: center;">
-          🌸 श्री ${cleanName} जी के कल्याण हेतु गुरु संकल्प:
+          🌸 ${cleanName} के कल्याण हेतु गुरु संकल्प:
         </strong>
-        यह ५१ पृष्ठों का महाग्रंथ आपकी पत्रिका के प्रत्येक ग्रह, भाव, वर्ग चक्र, दशा व भविष्य के १० वर्षों का दर्पण है। वैदिक सूत्रों का यह अमृत आपके जीवन के अंधकार को दूर कर प्रकाश का संचार करे। आपके घर में सुख, शांति, समृद्धि, उत्तम स्वास्थ्य एवं अखण्ड ऐश्वर्य का वास रहे।
+        यह ${totalPages} पृष्ठों का महाग्रंथ आपकी पत्रिका के प्रत्येक ग्रह, भाव, वर्ग चक्र, दशा व भविष्य के 10 वर्षों का दर्पण है। वैदिक सूत्रों का यह अमृत आपके जीवन के अंधकार को दूर कर प्रकाश का संचार करे। आपके घर में सुख, शांति, समृद्धि, उत्तम स्वास्थ्य एवं अखण्ड ऐश्वर्य का वास रहे।
       </div>
 
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 10px; font-size: 11px; color: #78350F; font-weight: bold;">

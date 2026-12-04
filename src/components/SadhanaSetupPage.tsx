@@ -13,6 +13,9 @@ import {
 import { audioEngine, SOUND_STYLES, SOUND_STYLES_EN } from '../utils/audioEngine';
 import { ttsEngine, DIVINE_VOICE_PROFILES, calculateMantraRecommendedDuration } from '../utils/ttsEngine';
 import { getTranslations } from '../utils/i18n';
+import { useAppLanguage } from '../contexts/LanguageContext';
+import { APP_LANGUAGES_META } from '../utils/indicScriptEngine';
+import { KarMalaMudraGuide } from './KarMalaMudraGuide';
 import {
   Sliders,
   Clock,
@@ -69,6 +72,7 @@ interface SadhanaSetupPageProps {
   onBackToMantraSelect: () => void;
   onProceedToJaap: () => void;
   onOpenProfileSetup?: () => void;
+  onOpenWidgetGuide?: () => void;
   language?: LanguageCode;
 }
 
@@ -109,9 +113,11 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
   onBackToMantraSelect,
   onProceedToJaap,
   onOpenProfileSetup,
+  onOpenWidgetGuide,
   language = 'hi'
 }) => {
   const t = getTranslations(language);
+  const { preferredLanguage, onSelectLanguage, localize } = useAppLanguage();
   const soundStylesList = language === 'hi' ? SOUND_STYLES : SOUND_STYLES_EN;
 
   const [previewingId, setPreviewingId] = useState<string | null>(null);
@@ -121,8 +127,9 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
   const [previewingVoiceId, setPreviewingVoiceId] = useState<VoiceProfileId | null>(null);
   const [copiedUpi, setCopiedUpi] = useState<boolean>(false);
   const [selectedDonationAmt, setSelectedDonationAmt] = useState<number>(101);
+  const [showMudraModal, setShowMudraModal] = useState<boolean>(false);
 
-  const handleCopyUPI = (upiId: string = 'divyajaap@upi') => {
+  const handleCopyUPI = (upiId: string = 'aasthapoojajap@naviaxis') => {
     try {
       navigator.clipboard.writeText(upiId);
       setCopiedUpi(true);
@@ -241,7 +248,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
               <h3 className="text-sm font-black text-orange-950">
                 {userProfile.name && userProfile.name !== 'साधक' ? userProfile.name : (language === 'hi' ? 'दैनिक प्रोफ़ाइल' : 'Spiritual Profile')}
               </h3>
-              <p className="text-[10.5px] text-orange-800 font-bold">
+              <p className="text-xs text-orange-800 font-bold">
                 {language === 'hi' ? 'गोत्र:' : 'Gotra:'} {userProfile.gotra || 'सर्वगोत्र'} • {language === 'hi' ? 'इष्ट:' : 'Isht:'} {userProfile.ishtDevta || 'महादेव'}
               </p>
             </div>
@@ -260,23 +267,104 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
 
         <div className="grid grid-cols-3 gap-2 text-center text-xs">
           <div className="p-2 rounded-xl bg-white/80 border border-orange-200">
-            <span className="text-[10px] text-gray-500 font-bold block">{language === 'hi' ? 'दैनिक लक्ष्य' : 'Target'}</span>
+            <span className="text-xs text-gray-500 font-bold block">{language === 'hi' ? 'दैनिक लक्ष्य' : 'Target'}</span>
             <span className="font-black text-orange-950">{userProfile.dailyTargetMalas || targetMalas} {language === 'hi' ? 'माला' : 'Malas'}</span>
           </div>
           <div className="p-2 rounded-xl bg-white/80 border border-orange-200">
-            <span className="text-[10px] text-gray-500 font-bold block">{language === 'hi' ? 'साधना स्तर' : 'Level'}</span>
+            <span className="text-xs text-gray-500 font-bold block">{language === 'hi' ? 'साधना स्तर' : 'Level'}</span>
             <span className="font-black text-orange-950">{userProfile.sadhanaLevel === 'advanced' ? (language === 'hi' ? 'सिद्ध' : 'Siddha') : (language === 'hi' ? 'नित्य' : 'Regular')}</span>
           </div>
           <div className="p-2 rounded-xl bg-white/80 border border-orange-200">
-            <span className="text-[10px] text-gray-500 font-bold block">{language === 'hi' ? 'जन्म तिथि' : 'DOB'}</span>
+            <span className="text-xs text-gray-500 font-bold block">{language === 'hi' ? 'जन्म तिथि' : 'DOB'}</span>
             <span className="font-black text-orange-950 text-[11px] truncate">{userProfile.dob || 'दर्ज करें'}</span>
           </div>
         </div>
       </div>
 
+      {/* Primary Language Selector Card */}
+      <div className="bg-white/95 border-2 border-amber-200 rounded-3xl p-3.5 shadow-sm mb-3">
+        <div className="flex items-center justify-between mb-2">
+          <span className="text-xs font-black text-orange-950 flex items-center gap-1.5">
+            <span>🌐</span>
+            <span>{localize('ऐप की मुख्य भाषा (Primary Language)', 'Primary App Language')}</span>
+          </span>
+          <span className="text-[11px] font-bold text-amber-800 uppercase">{preferredLanguage}</span>
+        </div>
+        <div className="grid grid-cols-3 sm:grid-cols-4 gap-1.5">
+          {APP_LANGUAGES_META.map((item) => {
+            const active = item.id === preferredLanguage;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => onSelectLanguage(item.id)}
+                className={`px-2 py-1.5 rounded-xl text-[11px] font-bold border transition-all flex items-center justify-center gap-1 cursor-pointer ${
+                  active
+                    ? 'bg-orange-600 text-white border-orange-700 shadow-xs'
+                    : 'bg-amber-50/70 text-orange-950 border-amber-200 hover:bg-amber-100'
+                }`}
+              >
+                <span>{item.flag}</span>
+                <span className="truncate">{item.nativeName}</span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Android Home Screen Widget Setting Card */}
+      {onOpenWidgetGuide && (
+        <button
+          type="button"
+          onClick={onOpenWidgetGuide}
+          className="w-full bg-gradient-to-r from-amber-50 to-orange-50 border-2 border-orange-300 rounded-3xl p-3 shadow-sm mb-3 text-left flex items-center justify-between group active:scale-[0.98] transition-all cursor-pointer"
+        >
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="text-xl p-2 rounded-xl bg-orange-100 border border-orange-300 shrink-0">
+              📱
+            </span>
+            <div className="min-w-0">
+              <h4 className="text-xs sm:text-sm font-black text-orange-950 truncate">
+                {language === 'hi' ? 'एंड्रॉइड होम स्क्रीन विजेट' : 'Android Home Screen Widget'}
+              </h4>
+              <p className="text-xs text-orange-800/80 truncate">
+                {language === 'hi' ? 'दैनिक पंचांग, शुभ चौघड़िया व राहुकाल विजेट लगाएं' : 'Pin Live Panchang & Choghadiya Widget'}
+              </p>
+            </div>
+          </div>
+          <span className="text-xs font-black text-orange-900 bg-orange-200/90 px-2.5 py-1 rounded-xl border border-orange-300 shrink-0">
+            {language === 'hi' ? 'विजेट सेट करें ❯' : 'Setup ❯'}
+          </span>
+        </button>
+      )}
+
+      {/* Sacred Mudra, Asana & Chakra Guide Card */}
+      <button
+        type="button"
+        onClick={() => setShowMudraModal(true)}
+        className="w-full bg-gradient-to-r from-purple-50 via-amber-50 to-orange-50 border-2 border-amber-400 rounded-3xl p-3 shadow-sm mb-3 text-left flex items-center justify-between group active:scale-[0.98] transition-all cursor-pointer"
+      >
+        <div className="flex items-center gap-2.5 min-w-0">
+          <span className="text-xl p-2 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 text-stone-950 border border-amber-300 shrink-0">
+            🖐️
+          </span>
+          <div className="min-w-0">
+            <h4 className="text-xs sm:text-sm font-black text-amber-950 truncate">
+              {language === 'hi' ? 'हस्त मुद्रा, आसन व चक्र जागृति ज्ञान' : 'Mudra, Asana & Chakra Guide'}
+            </h4>
+            <p className="text-xs text-amber-900/80 truncate">
+              {language === 'hi' ? 'करमाला, 8 मुद्राएं, 4 पवित्र आसन व 7 चक्र जागरण चित्र' : '10-finger kar-mala, 8 mudras, 4 asanas, 7 chakras'}
+            </p>
+          </div>
+        </div>
+        <span className="text-xs font-black text-amber-950 bg-gradient-to-r from-amber-300 to-yellow-400 px-2.5 py-1 rounded-xl border border-amber-400 shadow-2xs shrink-0">
+          {language === 'hi' ? 'देखें ❯' : 'View ❯'}
+        </span>
+      </button>
+
       {/* Selected Mantra Banner */}
       <div className="bg-gradient-to-r from-orange-50 via-amber-50 to-orange-50 border-2 border-orange-300 rounded-3xl p-4 shadow-sm mb-4 text-center">
-        <span className="text-[10px] font-bold text-orange-800 uppercase tracking-wider block mb-1">
+        <span className="text-xs font-bold text-orange-800 uppercase tracking-wider block mb-1">
           {language === 'hi' ? 'जाप हेतु निर्धारित सिद्ध मंत्र' : 'Mantra Chosen for Chanting'}
         </span>
         <h3 className="text-base font-bold text-orange-950 mb-1">
@@ -324,7 +412,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
             type="number"
             min="1"
             max="100000"
-            placeholder={language === 'hi' ? 'उदा. ५, २५' : 'e.g. 5, 25'}
+            placeholder={language === 'hi' ? 'उदा. 5, 25' : 'e.g. 5, 25'}
             value={customMalaInput}
             onChange={(e) => setCustomMalaInput(e.target.value)}
             className="flex-1 px-2.5 py-1 rounded-xl border border-orange-300 text-xs font-bold focus:outline-none focus:ring-1 focus:ring-orange-500"
@@ -387,7 +475,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
               <button
                 type="button"
                 onClick={() => onUpdateTimerInterval(recommendedMantraSeconds)}
-                className={`px-2.5 py-0.5 rounded-lg text-[10px] font-black transition-all flex items-center gap-1 ${
+                className={`px-2.5 py-0.5 rounded-lg text-xs font-black transition-all flex items-center gap-1 ${
                   timerInterval === recommendedMantraSeconds
                     ? 'bg-emerald-600 text-white shadow-2xs'
                     : 'bg-orange-600 text-white hover:brightness-105'
@@ -434,7 +522,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
               onToggleBell(allOn);
               onToggleShankh(allOn);
             }}
-            className={`px-2.5 py-1 rounded-xl text-[10px] font-bold border transition-all ${
+            className={`px-2.5 py-1 rounded-xl text-xs font-bold border transition-all ${
               !isBellEnabled && !isShankhEnabled
                 ? 'bg-red-100 text-red-900 border-red-300'
                 : 'bg-orange-100 text-orange-950 border-orange-200'
@@ -460,7 +548,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
               <button
                 type="button"
                 onClick={() => onToggleBell(!isBellEnabled)}
-                className={`px-2.5 py-0.5 rounded-lg text-[10px] font-extrabold transition-all ${
+                className={`px-2.5 py-0.5 rounded-lg text-xs font-extrabold transition-all ${
                   isBellEnabled
                     ? 'bg-emerald-600 text-white shadow-xs'
                     : 'bg-gray-300 text-gray-700'
@@ -481,7 +569,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
             className="w-full accent-orange-600 h-2 bg-orange-200 rounded-lg cursor-pointer mb-2 disabled:opacity-40"
           />
 
-          <span className="text-[10px] font-bold text-gray-500 uppercase tracking-wider block mb-1">
+          <span className="text-xs font-bold text-gray-500 uppercase tracking-wider block mb-1">
             {language === 'hi' ? 'घंटी प्रकार:' : 'Bell Type:'}
           </span>
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
@@ -511,7 +599,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           <div className="flex items-center justify-between mb-1.5">
             <span className="text-xs font-bold text-orange-950 flex items-center gap-1">
               <span>🐚</span>
-              <span>{language === 'hi' ? 'शंखनाद (१०८ मनके पूर्ण):' : 'Shankh on 108:'}</span>
+              <span>{language === 'hi' ? 'शंखनाद (108 मनके पूर्ण):' : 'Shankh on 108:'}</span>
             </span>
             <div className="flex items-center gap-2">
               <span className="text-xs font-black text-orange-800">
@@ -520,7 +608,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
               <button
                 type="button"
                 onClick={() => onToggleShankh(!isShankhEnabled)}
-                className={`px-2.5 py-0.5 rounded-lg text-[10px] font-extrabold transition-all ${
+                className={`px-2.5 py-0.5 rounded-lg text-xs font-extrabold transition-all ${
                   isShankhEnabled
                     ? 'bg-emerald-600 text-white shadow-xs'
                     : 'bg-gray-300 text-gray-700'
@@ -541,7 +629,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
             className="w-full accent-orange-600 h-2 bg-amber-200 rounded-lg cursor-pointer mb-2 disabled:opacity-40"
           />
 
-          <span className="text-[10px] font-bold text-gray-500 uppercase tracking-wider block mb-1">
+          <span className="text-xs font-bold text-gray-500 uppercase tracking-wider block mb-1">
             {language === 'hi' ? 'शंख प्रकार:' : 'Shankh Type:'}
           </span>
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
@@ -618,7 +706,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
                 }`}
               >
                 <div>{amb.icon}</div>
-                <div className="text-[10px] mt-0.5 truncate">{amb.label}</div>
+                <div className="text-xs mt-0.5 truncate">{amb.label}</div>
               </button>
             ))}
           </div>
@@ -646,7 +734,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
             alt="Sanstha UPI QR Code"
             className="w-48 h-48 object-contain mx-auto rounded-xl"
           />
-          <span className="text-[10px] font-bold text-gray-500 block mt-1">
+          <span className="text-xs font-bold text-gray-500 block mt-1">
             {language === 'hi' ? 'किसी भी UPI ऐप (GPay, PhonePe, Paytm, BHIM) से स्कैन करें' : 'Scan via Any UPI App'}
           </span>
         </div>
@@ -671,20 +759,24 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
 
         {/* UPI ID & COPY */}
         <div className="max-w-xs mx-auto flex items-center justify-between p-2 bg-white/90 border border-orange-300 rounded-xl text-xs font-mono">
-          <span className="font-bold text-orange-950 truncate">aasthajaap@upi</span>
+          <span className="font-bold text-orange-950 truncate">aasthapoojajap@naviaxis</span>
           <button
-            onClick={() => handleCopyUPI('aasthajaap@upi')}
-            className="px-2.5 py-1 bg-orange-100 rounded-lg border border-orange-300 font-sans font-bold text-[10px] text-orange-900 hover:bg-orange-200 active:scale-95 flex items-center gap-1"
+            onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
+            className="px-2.5 py-1 bg-orange-100 rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-200 active:scale-95 flex items-center gap-1"
           >
             {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
-            <span>{language === 'hi' ? 'कॉपी हुआ' : 'Copied'}</span>
+            <span>
+              {copiedUpi
+                ? localize('कॉपी हुआ', 'Copied')
+                : localize('कॉपी करें', 'Copy')}
+            </span>
           </button>
         </div>
 
         {/* Direct UPI Intent Link */}
         <div className="pt-1">
           <a
-            href={`upi://pay?pa=aasthajaap@upi&pn=Aastha%20Puja%20Sanstha&am=${selectedDonationAmt}&tn=Sanstha%20Seva%20Dan&cu=INR`}
+            href={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${selectedDonationAmt}&tn=Sanstha%20Seva%20Dan&cu=INR`}
             className="inline-flex items-center justify-center gap-1.5 px-6 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-md hover:from-emerald-700 hover:to-green-700 active:scale-95 transition-all"
           >
             <QrCode className="w-4 h-4" />
@@ -699,7 +791,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           <span>⚖️</span>
           <span>{language === 'hi' ? 'वैधानिक एवं आध्यात्मिक अस्वीकरण (Legal Disclaimer):' : 'Legal & Spiritual Disclaimer:'}</span>
         </div>
-        <p className="text-[10px] text-amber-900/80 leading-relaxed font-normal">
+        <p className="text-xs text-amber-900/80 leading-relaxed font-normal">
           {language === 'hi'
             ? 'यह ऐप सनातन धर्म, वैदिक ग्रंथों, पौराणिक मंत्रों, पराशरी ज्योतिष एवं चालडियन अंक ज्योतिष के शास्त्रीय सिद्धांतों पर आधारित एक आध्यात्मिक व सांस्कृतिक साधन है। कुण्डली, रत्न, यन्त्र व ज्योतिषीय गणनाएँ केवल श्रद्धा व आत्म-मार्गदर्शन हेतु हैं। यह किसी भी प्रकार की चिकित्सीय (Medical), वित्तीय (Financial) या कानूनी (Legal) गारंटी अथवा विशेषज्ञ सलाह का विकल्प नहीं है। ऐप विकासकर्ता किसी भी व्यक्तिगत निर्णय या परिणाम के प्रति उत्तरदायी नहीं हैं।'
             : 'This app is a spiritual and cultural platform based on Sanatan Dharma and Vedic astrology. All astrological, numerological, yantra, and gemstone guidance is for faith, educational, and personal enrichment only. It is not a substitute for professional medical, financial, or legal advice.'}
@@ -716,6 +808,16 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           <span>{language === 'hi' ? 'जाप आरंभ करें 🔱' : 'Begin Jaap Chanting 🔱'}</span>
         </button>
       </div>
+
+      {/* Sacred Hasta Mudra, Asana & Chakra Modal */}
+      {showMudraModal && (
+        <KarMalaMudraGuide
+          isOpen={showMudraModal}
+          onClose={() => setShowMudraModal(false)}
+          language={language}
+          initialTab="mudra"
+        />
+      )}
     </div>
   );
 };

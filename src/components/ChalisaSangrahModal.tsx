@@ -1,9 +1,10 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { MantraItem, LanguageCode } from '../types';
 import { CHALISA_SUNDARKAND_MANTRAS } from '../data/chalisaSundarkandData';
 import { ttsEngine } from '../utils/ttsEngine';
 import { DivineDeityDarshanCard } from './DivineDeityDarshanCard';
 import { AdMobNativeCard } from './AdMobNativeCard';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import {
   X,
   Search,
@@ -30,7 +31,9 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
   onSelectChalisaAndChant,
   language = 'hi'
 }) => {
+  const { localize } = useAppLanguage();
   const isHi = language === 'hi';
+  const [viewLang, setViewLang] = useState<'hi' | 'en'>(isHi ? 'hi' : 'en');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedChalisaId, setSelectedChalisaId] = useState<string>(() => {
     try {
@@ -41,6 +44,16 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
   });
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [showFullMeaning, setShowFullMeaning] = useState(false);
+  const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
+
+  React.useEffect(() => {
+    if (isOpen) {
+      if (scrollContainerRef.current) {
+        scrollContainerRef.current.scrollTop = 0;
+      }
+      window.scrollTo(0, 0);
+    }
+  }, [isOpen, selectedChalisaId]);
 
   // All chalisas from dataset
   const allChalisas = React.useMemo(() => {
@@ -50,6 +63,26 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
   const activeChalisa = React.useMemo(() => {
     return allChalisas.find((c) => c.id === selectedChalisaId) || allChalisas[0];
   }, [allChalisas, selectedChalisaId]);
+
+  const getChalisaSiddhiMantra = (deity?: string, id?: string) => {
+    const key = `${deity || ''} ${id || ''}`.toLowerCase();
+    if (key.includes('hanuman')) return '॥ श्री राम जय राम जय जय राम ॥';
+    if (key.includes('shiva') || key.includes('rudra') || key.includes('gorakh')) return '॥ ॐ नमः शिवाय ॥';
+    if (key.includes('ganesh')) return '॥ ॐ गं गणपतये नमः ॥';
+    if (key.includes('durga') || key.includes('devi') || key.includes('kali') || key.includes('santoshi') || key.includes('sheetla') || key.includes('tulsi') || key.includes('ganga')) return '॥ सर्वमंगल मांगल्ये शिवे सर्वार्थ साधिके । शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तुते ॥';
+    if (key.includes('lakshmi')) return '॥ ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद ॥';
+    if (key.includes('saraswati')) return '॥ ॐ ऐं सरस्वत्यै नमः ॥';
+    if (key.includes('shani')) return '॥ ॐ शं शनैश्चराय नमः ॥';
+    if (key.includes('surya')) return '॥ ॐ घृणि सूर्याय नमः ॥';
+    if (key.includes('khatu')) return '॥ ॐ श्री श्याम देवाय नमः ॥';
+    if (key.includes('krishna') || key.includes('radha')) return '॥ ॐ नमो भगवते वासुदेवाय ॥';
+    if (key.includes('ram')) return '॥ श्री राम जय राम जय जय राम ॥';
+    if (key.includes('kuber')) return '॥ ॐ यक्षाय कुबेराय वैश्रवणाय धनधान्याधिपतये नमः ॥';
+    return '॥ ॐ नमो भगवते वासुदेवाय ॥';
+  };
+
+  const isKatha = activeChalisa?.id?.startsWith('katha-');
+  const siddhiMantraText = getChalisaSiddhiMantra(activeChalisa?.deity, activeChalisa?.id);
 
   const filteredList = React.useMemo(() => {
     const q = searchQuery.toLowerCase().trim();
@@ -106,8 +139,8 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/65 backdrop-blur-xs flex items-center justify-center p-2 sm:p-4 animate-fadeIn">
-      <div className="bg-[#FFFDF9] border-2 border-orange-300 rounded-3xl max-w-xl w-full max-h-[94vh] flex flex-col shadow-2xl overflow-hidden select-none">
+    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+      <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
         {/* HEADER */}
         <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white flex items-center justify-between shadow-md">
           <div className="flex items-center gap-2">
@@ -165,7 +198,7 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
         </div>
 
         {/* SELECTED CHALISA CONTENT VIEWER */}
-        <div className="p-3 sm:p-4 overflow-y-auto space-y-3 flex-1 scrollbar-thin">
+        <div ref={scrollContainerRef} className="p-3 sm:p-4 overflow-y-auto space-y-3 flex-1 scrollbar-thin">
           
           {/* DIVINE DEITY DARSHAN CARD */}
           <DivineDeityDarshanCard
@@ -177,11 +210,11 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
 
           <div className="flex items-center justify-between gap-2 border-b border-orange-100 pb-2">
             <div>
-              <span className="text-[10px] font-black uppercase text-orange-800 bg-orange-100 px-2 py-0.5 rounded-md">
+              <span className="text-xs font-black uppercase text-orange-800 bg-orange-100 px-2 py-0.5 rounded-md">
                 {activeChalisa.deityLabel || 'सनातन देव'}
               </span>
               <h3 className="text-base font-black text-orange-950 mt-1">
-                {activeChalisa.name}
+                {localize(activeChalisa.name)}
               </h3>
             </div>
 
@@ -193,39 +226,60 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
                 className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-bold text-xs shadow-xs hover:brightness-105 active:scale-95 flex items-center gap-1"
               >
                 <Play className="w-3.5 h-3.5 fill-current" />
-                <span>{isHi ? 'जपें' : 'Chant'}</span>
+                <span>{localize('जपें', 'Chant')}</span>
               </button>
             </div>
           </div>
 
           {/* Verses Box */}
-          <div className="p-3.5 bg-amber-50/60 border border-orange-200 rounded-2xl max-h-[45vh] overflow-y-auto shadow-inner scrollbar-thin">
+          <div className="p-3.5 bg-amber-50/60 border border-orange-200 rounded-2xl max-h-[45vh] overflow-y-auto shadow-inner scrollbar-thin space-y-3">
+            {!isKatha && (
+              <div className="bg-orange-100/90 border border-orange-300 rounded-xl p-2 text-center">
+                <span className="text-[10px] font-black text-orange-800 block">
+                  🔱 {localize('प्रारम्भिक सिद्धि मंत्र (पाठ से पहले ११ बार जपें)', 'Opening Siddhi Mantra (Chant 11 times before Path)')}
+                </span>
+                <p className="text-sm font-black text-orange-950 mt-0.5">
+                  {localize(siddhiMantraText)}
+                </p>
+              </div>
+            )}
             <p className="text-sm sm:text-base font-bold font-sanskrit text-amber-950 leading-relaxed whitespace-pre-line text-center">
-              {activeChalisa.text}
+              {localize(activeChalisa.text)}
             </p>
+            {!isKatha && (
+              <div className="bg-orange-100/90 border border-orange-300 rounded-xl p-2 text-center">
+                <span className="text-[10px] font-black text-orange-800 block">
+                  🔱 समापन सिद्धि मंत्र (पाठ के बाद ११ बार जपें)
+                </span>
+                <p className="text-sm font-black text-orange-950 mt-0.5">
+                  {siddhiMantraText}
+                </p>
+              </div>
+            )}
           </div>
 
-          {/* Meaning & Benefits */}
-          {(activeChalisa.meaning || activeChalisa.siddhiVidhi) && (
-            <div className="bg-orange-50/80 p-3 rounded-2xl border border-orange-200 text-xs text-orange-950 space-y-1.5">
-              <div className="flex items-center justify-between">
-                <strong className="flex items-center gap-1 font-bold text-orange-900">
-                  <Sparkles className="w-3.5 h-3.5 text-orange-600" />
-                  <span>{isHi ? 'चालीसा भावार्थ व सिद्ध फल:' : 'Significance & Benefits:'}</span>
-                </strong>
-                <button
-                  type="button"
-                  onClick={() => setShowFullMeaning(!showFullMeaning)}
-                  className="text-[11px] text-orange-700 underline font-bold"
-                >
-                  {showFullMeaning ? (isHi ? 'कम देखें' : 'Less') : (isHi ? 'विस्तार से' : 'Details')}
-                </button>
-              </div>
-              <p className={`text-gray-700 leading-relaxed ${showFullMeaning ? '' : 'line-clamp-2'}`}>
-                {activeChalisa.meaning || activeChalisa.siddhiVidhi}
+          {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
+          <div className="bg-orange-50/90 p-3 rounded-2xl border border-orange-200 text-xs text-orange-950 space-y-2">
+            <div>
+              <strong className="flex items-center gap-1 font-bold text-emerald-900 mb-0.5">
+                <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+                <span>{isHi ? 'पाठ करने से मिलने वाले लाभ:' : 'Spiritual Benefits:'}</span>
+              </strong>
+              <p className="text-emerald-950 font-medium leading-relaxed pl-4">
+                {activeChalisa.benefits || activeChalisa.siddhiVidhi || (isHi ? 'समस्त कष्टों, भय व संतापों का नाश, मनोकामना पूर्ति और ईश्वरीय कृपा प्राप्ति।' : 'Removal of difficulties, fulfillment of righteous desires, and divine grace.')}
               </p>
             </div>
-          )}
+            <div className="grid grid-cols-2 gap-1.5 pt-1.5 border-t border-orange-200/80 text-[11px]">
+              <div className="bg-white/90 p-1.5 rounded-lg border border-purple-200">
+                <span className="font-black text-purple-950 block">🎯 {isHi ? 'पाठ सीमा:' : 'Limit:'}</span>
+                <span className="font-bold text-purple-900">{isHi ? 'प्रतिदिन 1 से 7 पाठ (संकट में 100 पाठ)' : '1 to 7 daily (100 in crisis)'}</span>
+              </div>
+              <div className="bg-white/90 p-1.5 rounded-lg border border-amber-300">
+                <span className="font-black text-amber-950 block">⏳ {isHi ? 'कितने दिन करें:' : 'Duration:'}</span>
+                <span className="font-bold text-amber-900">{isHi ? '40 दिवसीय अनुष्ठान या नित्य प्रतिदिन' : '40 Days or Lifelong Daily'}</span>
+              </div>
+            </div>
+          </div>
 
           {/* AdMob Native Card inside Chalisa viewer */}
           <div className="pt-1">

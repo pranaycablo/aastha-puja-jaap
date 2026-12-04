@@ -42,7 +42,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'श्री हनुमान जी महाराज',
         tag: 'संकटमोचन • अष्टसिद्धि नौ निधि के दाता',
         icon: '🚩',
-        imageSrc: '/images/deities/hanuman.svg',
+        imageSrc: '/images/deities/real_hanuman.jpg',
         bgGradient: 'from-orange-600 via-red-600 to-amber-700',
         borderColor: 'border-amber-400',
         haloGlow: '#F59E0B',
@@ -54,7 +54,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'देवाधिदेव महादेव शिव',
         tag: 'कैलासपति • त्रिनेत्रधारी • कर्पूरगौरम्',
         icon: '🔱',
-        imageSrc: '/images/deities/shiva.svg',
+        imageSrc: '/images/deities/real_shiva.jpg',
         bgGradient: 'from-cyan-800 via-sky-800 to-indigo-900',
         borderColor: 'border-cyan-300',
         haloGlow: '#38BDF8',
@@ -66,7 +66,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'मर्यादा पुरुषोत्तम श्री राम व जानकी',
         tag: 'रघुकुल तिलक • धनुर्धारी • तारक ब्रह्म',
         icon: '🏹',
-        imageSrc: '/images/deities/ram.svg',
+        imageSrc: '/images/deities/real_ram.jpg',
         bgGradient: 'from-amber-600 via-orange-600 to-rose-700',
         borderColor: 'border-amber-300',
         haloGlow: '#FBBF24',
@@ -78,7 +78,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'भगवान श्री द्वारकाधीश कृष्ण',
         tag: 'मुरलीधर • पीताम्बरधारी • जगद्गुरु',
         icon: '🪈',
-        imageSrc: '/images/deities/krishna.svg',
+        imageSrc: '/images/deities/real_krishna.jpg',
         bgGradient: 'from-indigo-800 via-purple-800 to-amber-700',
         borderColor: 'border-amber-300',
         haloGlow: '#A855F7',
@@ -90,7 +90,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'भगवती माँ जगदम्बा दुर्गा',
         tag: 'आदिशक्ति • महिषासुरमर्दिनी • सिंहवाहिनी',
         icon: '🌸',
-        imageSrc: '/images/deities/durga.svg',
+        imageSrc: '/images/deities/real_durga.jpg',
         bgGradient: 'from-rose-700 via-red-700 to-orange-800',
         borderColor: 'border-rose-300',
         haloGlow: '#F43F5E',
@@ -102,7 +102,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'प्रथम पूज्य भगवान श्री गणेश',
         tag: 'विघ्नहर्ता • मोदकप्रिय • गजानन',
         icon: '🐘',
-        imageSrc: '/images/deities/ganesha.svg',
+        imageSrc: '/images/deities/real_ganesha.jpg',
         bgGradient: 'from-orange-600 via-amber-600 to-yellow-600',
         borderColor: 'border-yellow-300',
         haloGlow: '#F59E0B',
@@ -114,7 +114,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'माँ महालक्ष्मी',
         tag: 'अष्टलक्ष्मी • धन-धान्य ऐश्वर्य प्रदायिनी',
         icon: '🪙',
-        imageSrc: '/images/deities/lakshmi.svg',
+        imageSrc: '/images/deities/real_lakshmi.jpg',
         bgGradient: 'from-amber-600 via-yellow-600 to-rose-600',
         borderColor: 'border-yellow-300',
         haloGlow: '#FDE047',
@@ -126,7 +126,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'विद्या की देवी माँ सरस्वती',
         tag: 'वीणावादिनी • हंसवाहिनी • वाग्देवी',
         icon: '🪕',
-        imageSrc: '/images/deities/saraswati.svg',
+        imageSrc: '/images/deities/real_saraswati.jpg',
         bgGradient: 'from-sky-700 via-indigo-700 to-purple-800',
         borderColor: 'border-sky-300',
         haloGlow: '#E0E7FF',
@@ -138,7 +138,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'जगतपालक भगवान श्री हरि विष्णु',
         tag: 'शंख-चक्र-गदा-पद्मधारी • क्षीरसागरवासी',
         icon: '🐚',
-        imageSrc: '/images/deities/vishnu.svg',
+        imageSrc: '/images/deities/real_vishnu.jpg',
         bgGradient: 'from-blue-800 via-indigo-800 to-amber-700',
         borderColor: 'border-amber-300',
         haloGlow: '#38BDF8',
@@ -150,7 +150,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'भगवान श्री भुवन भास्कर सूर्यदेव',
         tag: 'प्रत्यक्ष देवता • आरोग्य प्रदाता • सप्त-अश्व रथ',
         icon: '☀️',
-        imageSrc: '/images/deities/surya.svg',
+        imageSrc: '/images/deities/real_surya.jpg',
         bgGradient: 'from-amber-500 via-orange-600 to-red-700',
         borderColor: 'border-amber-300',
         haloGlow: '#FBBF24',
@@ -162,7 +162,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'भगवान श्री काल भैरव',
         tag: 'काशी के कोतवाल • अष्टभैरव • भयभंजन',
         icon: '⚔️',
-        imageSrc: '/images/deities/bhairav.svg',
+        imageSrc: '/images/wallpapers/kashi_vishwanath_hd.jpg',
         bgGradient: 'from-red-900 via-stone-900 to-indigo-950',
         borderColor: 'border-red-400',
         haloGlow: '#EF4444',
@@ -174,7 +174,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'वेदमाता भगवती गायत्री',
         tag: 'सद्बुद्धि प्रदायिनी • समस्त वेदों की जननी',
         icon: '🪷',
-        imageSrc: '/images/deities/gayatri.svg',
+        imageSrc: '/images/deities/real_saraswati.jpg',
         bgGradient: 'from-yellow-600 via-amber-600 to-orange-700',
         borderColor: 'border-yellow-300',
         haloGlow: '#FDE047',
@@ -186,7 +186,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         name: 'न्याय के देवता भगवान श्री शनिदेव',
         tag: 'कर्मफलदाता • सूर्यपुत्र • छायात्मज',
         icon: '⚖️',
-        imageSrc: '/images/deities/shani.svg',
+        imageSrc: '/images/deities/real_hanuman.jpg',
         bgGradient: 'from-blue-900 via-indigo-950 to-slate-900',
         borderColor: 'border-blue-400',
         haloGlow: '#60A5FA',
@@ -199,7 +199,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
       name: title || 'सच्चिदानंद परब्रह्म परमात्मा',
       tag: subtitle || 'सनातन सत्य • अखंड शांति',
       icon: '🕉️',
-      imageSrc: '/images/deities/shiva.svg',
+      imageSrc: '/images/deities/real_shiva.jpg',
       bgGradient: 'from-amber-700 via-orange-800 to-purple-900',
       borderColor: 'border-amber-400',
       haloGlow: '#FBBF24',
@@ -229,7 +229,7 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         </div>
         <div className="min-w-0">
           <h4 className="text-xs font-black truncate text-amber-100">{displayTitle}</h4>
-          <p className="text-[10px] text-amber-200/80 truncate">{displaySubtitle}</p>
+          <p className="text-xs text-amber-200/80 truncate">{displaySubtitle}</p>
         </div>
       </div>
     );
@@ -246,12 +246,6 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
         className="absolute -left-8 -bottom-8 w-36 h-36 rounded-full blur-2xl opacity-25 pointer-events-none"
         style={{ backgroundColor: theme.haloGlow }}
       />
-
-      {/* Decorative Traditional Corner Motifs */}
-      <div className="absolute top-2 left-3 text-amber-300/40 text-[10px] font-serif">卐</div>
-      <div className="absolute top-2 right-3 text-amber-300/40 text-[10px] font-serif">ॐ</div>
-      <div className="absolute bottom-2 left-3 text-amber-300/40 text-[10px] font-serif">ॐ</div>
-      <div className="absolute bottom-2 right-3 text-amber-300/40 text-[10px] font-serif">卐</div>
 
       <div className="relative z-10 flex flex-col sm:flex-row items-center sm:items-start gap-3.5 text-center sm:text-left">
         {/* Deity Authentic Portrait Image with Sacred Halo */}
@@ -270,18 +264,12 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
               <span className="text-3xl sm:text-4xl">{theme.icon}</span>
             )}
           </div>
-          <span className="absolute -bottom-1 -right-1 flex h-4 w-4">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75" />
-            <span className="relative inline-flex rounded-full h-4 w-4 bg-amber-500 items-center justify-center text-[8px] text-slate-950 font-black">
-              ✨
-            </span>
-          </span>
         </div>
 
         {/* Deity Name, Title & Sacred Shloka */}
         <div className="min-w-0 flex-1 space-y-1">
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-1.5">
-            <span className="text-[10px] font-black uppercase tracking-wider text-amber-300 bg-black/30 px-2 py-0.5 rounded-full border border-amber-400/30">
+            <span className="text-xs font-black uppercase tracking-wider text-amber-300 bg-black/30 px-2 py-0.5 rounded-full border border-amber-400/30">
               {displaySubtitle}
             </span>
           </div>

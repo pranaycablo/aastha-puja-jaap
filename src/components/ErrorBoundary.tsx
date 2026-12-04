@@ -24,6 +24,10 @@ export class ErrorBoundary extends Component<Props, State> {
     console.error('App Uncaught Error Caught by Boundary:', error, errorInfo);
   }
 
+  private handleTryRecover = () => {
+    this.setState({ hasError: false, error: null });
+  };
+
   private handleReload = () => {
     window.location.reload();
   };
@@ -64,20 +68,29 @@ export class ErrorBoundary extends Component<Props, State> {
             <div className="space-y-3">
               <button
                 type="button"
-                onClick={this.handleReload}
+                onClick={this.handleTryRecover}
                 className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-slate-950 font-black text-sm shadow-lg flex items-center justify-center gap-2 active:scale-95 transition-all cursor-pointer"
               >
                 <RefreshCw className="w-4 h-4" />
+                <span>🏠 मुख्य पृष्ठ पर वापस जाएं</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={this.handleReload}
+                className="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-amber-200 text-xs font-bold border border-amber-500/30 flex items-center justify-center gap-2 active:scale-95 transition-all cursor-pointer"
+              >
+                <RefreshCw className="w-3.5 h-3.5 text-amber-400" />
                 <span>🔄 पुनः साधना आरंभ करें</span>
               </button>
 
               <button
                 type="button"
                 onClick={this.handleResetCache}
-                className="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-amber-200 text-xs font-bold border border-amber-500/30 flex items-center justify-center gap-2 active:scale-95 transition-all cursor-pointer"
+                className="w-full py-2 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-amber-300/80 text-[11px] font-medium border border-amber-500/20 flex items-center justify-center gap-2 active:scale-95 transition-all cursor-pointer"
               >
-                <Trash2 className="w-3.5 h-3.5 text-amber-400" />
-                <span>✨ नया साधना सत्र प्रारंभ करें</span>
+                <Trash2 className="w-3 h-3 text-amber-400" />
+                <span>✨ नया साधना सत्र प्रारंभ करें (कैश साफ़)</span>
               </button>
             </div>
 

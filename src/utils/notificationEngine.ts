@@ -87,10 +87,10 @@ class NotificationEngine {
 
       // 1. Brahma Muhurta Reminder (05:00 AM) - Single-Focus Primary Isht Mantra
       const brahmaTitle = isHindi
-        ? (hasName ? `🔱 ब्रह्म मुहूर्त: श्री ${userDisplayName} जी • ${plan.primaryIshtMantra.nameHi}` : `🔱 ब्रह्म मुहूर्त: ${plan.primaryIshtMantra.nameHi}`)
-        : (hasName ? `🔱 Sacred Dawn: ${userDisplayName} ji • ${plan.primaryIshtMantra.nameHi}` : `🔱 Sacred Dawn: ${plan.primaryIshtMantra.nameHi}`);
+        ? (hasName ? `🔱 ब्रह्म मुहूर्त: ${userDisplayName} • ${plan.primaryIshtMantra.nameHi}` : `🔱 ब्रह्म मुहूर्त: ${plan.primaryIshtMantra.nameHi}`)
+        : (hasName ? `🔱 Sacred Dawn: ${userDisplayName} • ${plan.primaryIshtMantra.nameHi}` : `🔱 Sacred Dawn: ${plan.primaryIshtMantra.nameHi}`);
       const brahmaBody = isHindi
-        ? `ब्रह्म मुहूर्त का समय अमृततुल्य है। अपने इष्ट ${plan.ishtDevtaNameHi} का ध्यान कर "${plan.primaryIshtMantra.nameHi}" की १ नित्य माला (१०८ जप) करें।`
+        ? `ब्रह्म मुहूर्त का समय अमृततुल्य है। अपने इष्ट ${plan.ishtDevtaNameHi} का ध्यान कर "${plan.primaryIshtMantra.nameHi}" की 1 नित्य माला (108 जप) करें।`
         : `Brahma Muhurta is intensely auspicious. Meditate upon ${plan.ishtDevtaNameHi} and chant 1 sacred mala.`;
 
       // 2. Madhyahna Abhijit Muhurta (12:00 PM) - Midday peace
@@ -104,10 +104,10 @@ class NotificationEngine {
       // 3. Sandhya Aarti Kaal Reminder (06:30 PM) - Primary Isht Paath
       const sandhyaTitle = isHindi
         ? `🪔 सांध्य वेला: ${plan.primaryIshtPaath.titleHi}`
-        : (hasName ? `🪔 Twilight Aarti: ${userDisplayName} ji` : `🪔 Twilight Aarti`);
+        : (hasName ? `🪔 Twilight Aarti: ${userDisplayName}` : `🪔 Twilight Aarti`);
       const sandhyaBody = isHindi
         ? (hasName
-            ? `श्री ${userDisplayName} जी, गोधूलि वेला में नित्य सांध्य दीप प्रज्वलित कर "${plan.primaryIshtPaath.titleHi}" का पाठ अथवा इष्ट नाम स्मरण करें।`
+            ? `${userDisplayName}, गोधूलि वेला में नित्य सांध्य दीप प्रज्वलित कर "${plan.primaryIshtPaath.titleHi}" का पाठ अथवा इष्ट नाम स्मरण करें।`
             : `गोधूलि वेला में नित्य सांध्य दीप प्रज्वलित कर "${plan.primaryIshtPaath.titleHi}" का पाठ अथवा इष्ट नाम स्मरण करें।`)
         : `Twilight chanting grants profound tranquility. Light the sacred evening lamp.`;
 
@@ -117,10 +117,10 @@ class NotificationEngine {
         : `🔥 Sadhana Streak (${profile.dailyStreak || 1} Days Active)`;
       const streakBody = isHindi
         ? (hasName
-            ? `श्री ${userDisplayName} जी, आज की दैनिक साधना पूर्ण कर अपनी अविरल निरंतरता (Streak) सुरक्षित रखें।`
+            ? `${userDisplayName}, आज की दैनिक साधना पूर्ण कर अपनी अविरल निरंतरता (Streak) सुरक्षित रखें।`
             : `आज की दैनिक साधना पूर्ण कर अपनी अविरल निरंतरता (Streak) सुरक्षित रखें।`)
         : (hasName
-            ? `${userDisplayName} ji, complete today's sacred chanting to keep your unbroken streak alive!`
+            ? `${userDisplayName}, complete today's sacred chanting to keep your unbroken streak alive!`
             : `Complete today's sacred chanting to keep your unbroken streak alive!`);
 
       // 5. Ratri Shayan Shanti Jaap (09:45 PM)
@@ -128,7 +128,7 @@ class NotificationEngine {
         ? `🌙 रात्रि विश्राम पूर्व शान्ति जाप`
         : `🌙 Night Peace & Tranquility Chanting`;
       const ratriBody = isHindi
-        ? `शयन से पूर्व १०८ मणकों का जाप दिनभर के तनाव, चिंता व नकारात्मक विचारों का शमन करता है।`
+        ? `शयन से पूर्व 108 मणकों का जाप दिनभर के तनाव, चिंता व नकारात्मक विचारों का शमन करता है।`
         : `Chant for 5 tranquil minutes to release all stress and surrender into peaceful sleep.`;
 
       // Create Android Notification Channel for Android 8.0+ (API 26+)
@@ -242,13 +242,13 @@ class NotificationEngine {
     const remainingMalas = Math.max(1, targetMalas - todayTotals.malas);
 
     const alertTitle = isHindi
-      ? (hasName ? `🔔 श्री ${userDisplayName} जी: आज का जप शेष है!` : `🔔 आज का पावन जप शेष है!`)
-      : (hasName ? `🔔 ${userDisplayName} ji: Today's Chanting Incomplete!` : `🔔 Today's Chanting Incomplete!`);
+      ? (hasName ? `🔔 ${userDisplayName}: आज का जप शेष है!` : `🔔 आज का पावन जप शेष है!`)
+      : (hasName ? `🔔 ${userDisplayName}: Today's Chanting Incomplete!` : `🔔 Today's Chanting Incomplete!`);
 
     const alertBody = isHindi
       ? activeSankalp
         ? `आपके "${activeSankalp.planName}" का आज का लक्ष्य (${remainingMalas} माला) अभी शेष है। सोने से पूर्व "${plan.primaryIshtMantra.nameHi}" का जप कर पुण्य अर्जित करें।`
-        : `आज आपने अभी तक नित्य जप पूर्ण नहीं किया है। अपनी अखंड निरंतरता (${profile.dailyStreak || 1} दिन) सुरक्षित रखने हेतु १ माला अवश्य फेरें।`
+        : `आज आपने अभी तक नित्य जप पूर्ण नहीं किया है। अपनी अखंड निरंतरता (${profile.dailyStreak || 1} दिन) सुरक्षित रखने हेतु 1 माला अवश्य फेरें।`
       : `You have pending chanting for today. Complete your sacred mala to maintain your daily streak!`;
 
     // 1. In-App Notification Center alert: prepend to history
@@ -312,14 +312,14 @@ class NotificationEngine {
       {
         id: 1,
         title: isHindi
-          ? (hasName ? `🔱 प्रातः ब्रह्म मुहूर्त: श्री ${userDisplayName} जी • ${plan.primaryIshtMantra.nameHi}` : `🔱 प्रातः ब्रह्म मुहूर्त: ${plan.primaryIshtMantra.nameHi}`)
-          : (hasName ? `🔱 Sacred Dawn: ${userDisplayName} ji • ${plan.primaryIshtMantra.nameHi}` : `🔱 Sacred Dawn: ${plan.primaryIshtMantra.nameHi}`),
+          ? (hasName ? `🔱 प्रातः ब्रह्म मुहूर्त: ${userDisplayName} • ${plan.primaryIshtMantra.nameHi}` : `🔱 प्रातः ब्रह्म मुहूर्त: ${plan.primaryIshtMantra.nameHi}`)
+          : (hasName ? `🔱 Sacred Dawn: ${userDisplayName} • ${plan.primaryIshtMantra.nameHi}` : `🔱 Sacred Dawn: ${plan.primaryIshtMantra.nameHi}`),
         body: isHindi
-          ? `आज ${plan.dayInfo.dayNameHi.split('(')[0]} का अमृत काल है। अपने इष्ट ${plan.ishtDevtaNameHi} का ध्यान कर "${plan.primaryIshtMantra.nameHi}" की १ नित्य माला (१०८ जप) करें।`
+          ? `आज ${plan.dayInfo.dayNameHi.split('(')[0]} का अमृत काल है। अपने इष्ट ${plan.ishtDevtaNameHi} का ध्यान कर "${plan.primaryIshtMantra.nameHi}" की 1 नित्य माला (108 जप) करें।`
           : `Auspicious Brahma Muhurta. Chant 1 sacred mala of "${plan.primaryIshtMantra.nameHi}" for inner peace and divine grace.`,
         category: 'muhurta',
         muhurtaType: 'brahma',
-        timestamp: isHindi ? 'आज प्रातः ५:०० बजे' : 'Today 5:00 AM',
+        timestamp: isHindi ? 'आज प्रातः 5:00 बजे' : 'Today 5:00 AM',
         read: false,
         deityIcon: '📿',
         actionLabel: isHindi ? `📿 "${plan.primaryIshtMantra.nameHi.slice(0, 14)}..." जपें` : 'Chant Now',
@@ -336,7 +336,7 @@ class NotificationEngine {
           : `Midday astrological window. Meditate upon supreme consciousness.`,
         category: 'muhurta',
         muhurtaType: 'madhyahna',
-        timestamp: isHindi ? 'दोपहर १२:०० बजे' : 'Today 12:00 PM',
+        timestamp: isHindi ? 'दोपहर 12:00 बजे' : 'Today 12:00 PM',
         read: false,
         deityIcon: '☀️',
         actionLabel: isHindi ? `📿 ध्यान व जप` : 'Chant Now',
@@ -349,12 +349,12 @@ class NotificationEngine {
           : `📖 Twilight Devotion: ${plan.primaryIshtPaath.titleHi}`,
         body: isHindi
           ? (hasName
-              ? `श्री ${userDisplayName} जी, गोधूलि वेला में नित्य सांध्य दीप प्रज्वलित कर "${plan.primaryIshtPaath.titleHi}" का पाठ अथवा इष्ट नाम स्मरण करें।`
+              ? `${userDisplayName}, गोधूलि वेला में नित्य सांध्य दीप प्रज्वलित कर "${plan.primaryIshtPaath.titleHi}" का पाठ अथवा इष्ट नाम स्मरण करें।`
               : `गोधूलि वेला में नित्य सांध्य दीप प्रज्वलित कर "${plan.primaryIshtPaath.titleHi}" का पाठ अथवा इष्ट नाम स्मरण करें।`)
           : `Twilight Aarti hour. Light the sacred lamp and recite "${plan.primaryIshtPaath.titleHi}".`,
         category: 'muhurta',
         muhurtaType: 'sandhya',
-        timestamp: isHindi ? 'आज सायं ६:३० बजे' : 'Today 6:30 PM',
+        timestamp: isHindi ? 'आज सायं 6:30 बजे' : 'Today 6:30 PM',
         read: false,
         deityIcon: '📖',
         actionLabel: isHindi ? `📖 ${plan.primaryIshtPaath.titleHi.slice(0, 14)}...` : 'Read Paath',
@@ -366,15 +366,15 @@ class NotificationEngine {
           ? `🪐 आज का दिन: व्यक्तिगत पंचांग व ग्रह-गोचर`
           : `🪐 Today's Outlook: Personalized Panchang`,
         body: isHindi
-          ? (hasName
-              ? `श्री ${userDisplayName} जी, आज आपके मूलांक ${plan.moolank} के अनुसार शुभ रंग (${plan.dayInfo.auspiciousColorHi}), अंक व दिशा शूल की गणना उपलब्ध है।`
-              : `आज के शुभ रंग (${plan.dayInfo.auspiciousColorHi}), अंक व दिशा शूल की गणना उपलब्ध है।`)
-          : (hasName
-              ? `${userDisplayName} ji, your personalized lucky color, numbers and cosmic muhurtas are ready.`
-              : `Today's lucky color, numbers and cosmic muhurtas are ready.`),
+          ? (hasName && profile.dob
+              ? `${userDisplayName}, आज आपके मूलांक ${plan.moolank} के अनुसार शुभ रंग (${plan.dayInfo.auspiciousColorHi}), अंक व दिशा शूल की गणना उपलब्ध है।`
+              : `जन्म विवरण (नाम व जन्म तिथि) दर्ज करने पर आपका व्यक्तिगत शुभ रंग, शुभ अंक व पंचांग मार्गदर्शन उपलब्ध होगा।`)
+          : (hasName && profile.dob
+              ? `${userDisplayName}, your personalized lucky color, numbers and cosmic muhurtas are ready.`
+              : `Enter your birth details to unlock your personal lucky color, number, and cosmic guide.`),
         category: 'astrology',
         muhurtaType: 'special',
-        timestamp: isHindi ? 'आज प्रातः ७:०० बजे' : 'Today 7:00 AM',
+        timestamp: isHindi ? 'आज प्रातः 7:00 बजे' : 'Today 7:00 AM',
         read: false,
         deityIcon: '🪐',
         actionLabel: isHindi ? '🌅 आज का दिन देखें' : 'View Today\'s Guide',
@@ -390,7 +390,7 @@ class NotificationEngine {
           : `Your sadhana is unbroken. Total ${profile.totalMalasCompletedAllTime || 0} malas completed. Keep your sacred devotion alive!`,
         category: 'sadhana',
         muhurtaType: 'streak',
-        timestamp: isHindi ? 'आज सायं ८:३० बजे' : 'Today 8:30 PM',
+        timestamp: isHindi ? 'आज सायं 8:30 बजे' : 'Today 8:30 PM',
         read: true,
         deityIcon: '🔥',
         actionLabel: isHindi ? '📿 लक्ष्य पूर्ण करें' : 'Complete Daily Goal',
@@ -402,11 +402,11 @@ class NotificationEngine {
           ? `🌙 रात्रि शान्ति व आत्म-समर्पण जप`
           : `🌙 Night Calm & Meditative Surrender`,
         body: isHindi
-          ? `शयन से पूर्व १०८ मणकों का जाप दिनभर के तनाव, चिंता व नकारात्मक विचारों का शमन कर सुखद निद्रा प्रदान करता है।`
+          ? `शयन से पूर्व 108 मणकों का जाप दिनभर के तनाव, चिंता व नकारात्मक विचारों का शमन कर सुखद निद्रा प्रदान करता है।`
           : `Chanting 108 beads before sleep dissolves worldly anxiety and brings deep meditative tranquility.`,
         category: 'sadhana',
         muhurtaType: 'shayan',
-        timestamp: isHindi ? 'कल रात्रि ९:४५ बजे' : 'Yesterday 9:45 PM',
+        timestamp: isHindi ? 'कल रात्रि 9:45 बजे' : 'Yesterday 9:45 PM',
         read: true,
         deityIcon: '✨',
         actionLabel: isHindi ? '📿 शांति जप' : 'Night Chanting',

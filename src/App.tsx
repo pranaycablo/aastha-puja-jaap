@@ -1,8 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef, useCallback, Suspense, lazy } from 'react';
+import { App as CapacitorApp } from '@capacitor/app';
 import {
   UserProfile,
   MantraItem,
   LanguageCode,
+  AppLanguageId,
   CountingMode,
   BellSoundType,
   ShankhSoundType,
@@ -25,33 +27,84 @@ import { AutoUpdateModal } from './components/AutoUpdateModal';
 import { BottomNavBar, BottomNavTab } from './components/BottomNavBar';
 import { SiddhiStatsPage } from './components/SiddhiStatsPage';
 import { SiddhiCertificateModal } from './components/SiddhiCertificateModal';
-import { KundaliSamadhanModal, JyotishTabType } from './components/KundaliSamadhanModal';
+import type { JyotishTabType } from './components/KundaliSamadhanModal';
 import { MainLandingPage } from './components/MainLandingPage';
-import { AajKaDinModal } from './components/AajKaDinModal';
-import { ChalisaSangrahModal } from './components/ChalisaSangrahModal';
-import { AartiSangrahModal } from './components/AartiSangrahModal';
-import { GranthSangrahModal } from './components/GranthSangrahModal';
-import { VedUpanishadModal } from './components/VedUpanishadModal';
-import { AnkaGyanModal } from './components/AnkaGyanModal';
-import { SacredGranthReaderModal, ScriptureCategory } from './components/SacredGranthReaderModal';
-import { DivineMantraSuggestionModal } from './components/DivineMantraSuggestionModal';
-import { SevaCommunityModal, SevaTab } from './components/SevaCommunityModal';
-import { MantraMahakoshModal } from './components/MantraMahakoshModal';
-import { MandirLiveDarshanModal } from './components/MandirLiveDarshanModal';
-import { SacredYantraMahakoshModal } from './components/SacredYantraMahakoshModal';
-import { RatnaGyanModal } from './components/RatnaGyanModal';
-import { SanatanTotkeModal } from './components/SanatanTotkeModal';
-import { NaamSamputitMantraModal } from './components/NaamSamputitMantraModal';
+import type { ScriptureCategory } from './components/SacredGranthReaderModal';
+import type { SevaTab } from './components/SevaCommunityModal';
+
+const KundaliSamadhanModal = lazy(() =>
+  import('./components/KundaliSamadhanModal').then((m) => ({ default: m.KundaliSamadhanModal }))
+);
+const AajKaDinModal = lazy(() =>
+  import('./components/AajKaDinModal').then((m) => ({ default: m.AajKaDinModal }))
+);
+const ChalisaSangrahModal = lazy(() =>
+  import('./components/ChalisaSangrahModal').then((m) => ({ default: m.ChalisaSangrahModal }))
+);
+const AartiSangrahModal = lazy(() =>
+  import('./components/AartiSangrahModal').then((m) => ({ default: m.AartiSangrahModal }))
+);
+const GranthSangrahModal = lazy(() =>
+  import('./components/GranthSangrahModal').then((m) => ({ default: m.GranthSangrahModal }))
+);
+const VedUpanishadModal = lazy(() =>
+  import('./components/VedUpanishadModal').then((m) => ({ default: m.VedUpanishadModal }))
+);
+const AnkaGyanModal = lazy(() =>
+  import('./components/AnkaGyanModal').then((m) => ({ default: m.AnkaGyanModal }))
+);
+const SacredGranthReaderModal = lazy(() =>
+  import('./components/SacredGranthReaderModal').then((m) => ({ default: m.SacredGranthReaderModal }))
+);
+const DivineMantraSuggestionModal = lazy(() =>
+  import('./components/DivineMantraSuggestionModal').then((m) => ({ default: m.DivineMantraSuggestionModal }))
+);
+const SevaCommunityModal = lazy(() =>
+  import('./components/SevaCommunityModal').then((m) => ({ default: m.SevaCommunityModal }))
+);
+const MantraMahakoshModal = lazy(() =>
+  import('./components/MantraMahakoshModal').then((m) => ({ default: m.MantraMahakoshModal }))
+);
+const MandirLiveDarshanModal = lazy(() =>
+  import('./components/MandirLiveDarshanModal').then((m) => ({ default: m.MandirLiveDarshanModal }))
+);
+const SacredYantraMahakoshModal = lazy(() =>
+  import('./components/SacredYantraMahakoshModal').then((m) => ({ default: m.SacredYantraMahakoshModal }))
+);
+const RatnaGyanModal = lazy(() =>
+  import('./components/RatnaGyanModal').then((m) => ({ default: m.RatnaGyanModal }))
+);
+const SanatanTotkeModal = lazy(() =>
+  import('./components/SanatanTotkeModal').then((m) => ({ default: m.SanatanTotkeModal }))
+);
+const AyurvedaModal = lazy(() =>
+  import('./components/AyurvedaModal').then((m) => ({ default: m.AyurvedaModal }))
+);
+const YogaModal = lazy(() =>
+  import('./components/YogaModal').then((m) => ({ default: m.YogaModal }))
+);
+const NaamSamputitMantraModal = lazy(() =>
+  import('./components/NaamSamputitMantraModal').then((m) => ({ default: m.NaamSamputitMantraModal }))
+);
+const WidgetGuideModal = lazy(() =>
+  import('./components/WidgetGuideModal').then((m) => ({ default: m.WidgetGuideModal }))
+);
+const SanskritPronunciationStudioModal = lazy(() =>
+  import('./components/SanskritPronunciationStudioModal').then((m) => ({ default: m.SanskritPronunciationStudioModal }))
+);
 import { notificationEngine } from './utils/notificationEngine';
 import { updateEngine, UpdateCheckResult } from './utils/updateEngine';
 import { calculateMantraRecommendedDuration } from './utils/ttsEngine';
 import { scriptureBookmarkManager } from './utils/scriptureBookmarkManager';
+import { scrollToTop } from './utils/scrollHelper';
+import { LanguageProvider } from './contexts/LanguageContext';
+import { getAppLanguageMeta } from './utils/indicScriptEngine';
 
 const DEFAULT_PROFILE: UserProfile = {
   name: '',
   gotra: '',
   kulDevta: '',
-  ishtDevta: 'shiva',
+  ishtDevta: 'vishnu',
   gender: 'male',
   isProfileSet: false,
   language: 'hi',
@@ -154,12 +207,48 @@ export const App: React.FC = () => {
   const [showSevaModal, setShowSevaModal] = useState<boolean>(false);
   const [sevaInitialTab, setSevaInitialTab] = useState<SevaTab>('donation');
   const [showTotkeModal, setShowTotkeModal] = useState<boolean>(false);
+  const [showAyurvedaModal, setShowAyurvedaModal] = useState<boolean>(false);
+  const [showYogaModal, setShowYogaModal] = useState<boolean>(false);
   const [showNaamMantraModal, setShowNaamMantraModal] = useState<boolean>(false);
+  const [showWidgetGuideModal, setShowWidgetGuideModal] = useState<boolean>(false);
+  const [showPronunciationModal, setShowPronunciationModal] = useState<boolean>(false);
+  const [pronunciationMantra, setPronunciationMantra] = useState<MantraItem | undefined>(undefined);
 
   const handleOpenSeva = (tab: SevaTab = 'donation') => {
     setSevaInitialTab(tab);
     setShowSevaModal(true);
   };
+
+  // Ensure every page, tab switch, and modal loads from the very TOP
+  useEffect(() => {
+    scrollToTop();
+  }, [
+    activeTab,
+    showKundaliModal,
+    showMandirDarshanModal,
+    showAajKaDinModal,
+    showChalisaModal,
+    showAartiModal,
+    showGranthModal,
+    showVedUpanishadModal,
+    showAnkaGyanModal,
+    showGranthReader,
+    showMantraSuggestionModal,
+    showMantraMahakoshModal,
+    showYantraMahakoshModal,
+    showRatnaGyanModal,
+    showSevaModal,
+    showTotkeModal,
+    showAyurvedaModal,
+    showYogaModal,
+    showAyurvedaModal,
+    showYogaModal,
+    showNaamMantraModal,
+    showWidgetGuideModal,
+    showPronunciationModal,
+    showNotifications,
+    showSiddhiCertModal
+  ]);
 
   // Track if user has explicitly picked a mantra (if false, Jaap starts on Sadhana Selection screen)
   const [hasChosenMantra, setHasChosenMantra] = useState<boolean>(() => {
@@ -390,7 +479,17 @@ export const App: React.FC = () => {
     const nextLang: LanguageCode = userProfile.language === 'hi' ? 'en' : 'hi';
     setUserProfile((prev) => ({
       ...prev,
-      language: nextLang
+      language: nextLang,
+      preferredLanguage: nextLang
+    }));
+  };
+
+  const handleSelectPreferredLanguage = (langId: AppLanguageId) => {
+    const meta = getAppLanguageMeta(langId);
+    setUserProfile((prev) => ({
+      ...prev,
+      language: meta.code,
+      preferredLanguage: meta.id
     }));
   };
 
@@ -443,13 +542,23 @@ export const App: React.FC = () => {
   const handleRemoveMantra = (mantraId: string) => {
     setSelectedMantras((prev) => {
       const nextList = prev.filter((m) => m.id !== mantraId);
-      const finalList = nextList.length > 0 ? nextList : [PRELOADED_MANTRAS[0]];
-      setActiveMantraIndex((currIdx) => Math.min(currIdx, finalList.length - 1));
+      if (nextList.length === 0) {
+        setHasChosenMantra(false);
+        try {
+          localStorage.setItem('divya_jaap_selected_mantras', '[]');
+          localStorage.setItem('divya_jaap_has_chosen', 'false');
+          localStorage.removeItem('divya_jaap_current_mantra');
+        } catch (e) {}
+        setActiveMantraIndex(0);
+        return [];
+      }
+      const safeIndex = Math.min(activeMantraIndex, nextList.length - 1);
+      setActiveMantraIndex(safeIndex);
       try {
-        localStorage.setItem('divya_jaap_selected_mantras', JSON.stringify(finalList));
-        localStorage.setItem('divya_jaap_current_mantra', JSON.stringify(finalList[0]));
+        localStorage.setItem('divya_jaap_selected_mantras', JSON.stringify(nextList));
+        localStorage.setItem('divya_jaap_current_mantra', JSON.stringify(nextList[safeIndex] || nextList[0]));
       } catch (e) {}
-      return finalList;
+      return nextList;
     });
   };
 
@@ -504,7 +613,9 @@ export const App: React.FC = () => {
   const hasAstrologicalInformation = Boolean(
     hasBasicUserInformation &&
     userProfile.dob &&
-    userProfile.dob.trim().length > 0
+    userProfile.dob.trim().length > 0 &&
+    ((userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) ||
+     (userProfile.address && userProfile.address.trim().length > 0))
   );
 
   const hasAnkaGyanInformation = Boolean(
@@ -513,69 +624,249 @@ export const App: React.FC = () => {
     userProfile.phone.replace(/\D/g, '').length >= 10
   );
 
-  // Safe Action Openers with Profile Verification
+  // Safe Action Openers
   const handleOpenKundaliSafe = (initialTab: JyotishTabType = 'kundali') => {
-    if (initialTab === 'ankajyotish') {
-      if (hasAnkaGyanInformation) {
-        setKundaliInitialTab('ankajyotish');
-        setShowKundaliModal(true);
-      } else {
-        setPostProfileRedirect('ank_gyan');
-        setIsEditingProfile(true);
-        setShowOnboarding(true);
-      }
-      return;
-    }
-
-    if (hasAstrologicalInformation) {
-      setKundaliInitialTab(initialTab);
-      setShowKundaliModal(true);
-    } else {
-      setPostProfileRedirect('kundali');
-      setIsEditingProfile(true);
-      setShowOnboarding(true);
-    }
+    setKundaliInitialTab(initialTab);
+    setShowKundaliModal(true);
   };
 
   const handleOpenAnkaGyanSafe = () => {
-    if (hasAnkaGyanInformation) {
-      setShowAnkaGyanModal(true);
-    } else {
-      setPostProfileRedirect('ank_gyan');
-      setIsEditingProfile(true);
-      setShowOnboarding(true);
-    }
+    setShowAnkaGyanModal(true);
   };
 
   const handleOpenJaapSafe = () => {
-    if (hasBasicUserInformation) {
-      setActiveTab('jaap');
-    } else {
-      setPostProfileRedirect('jaap');
-      setIsEditingProfile(true);
-      setShowOnboarding(true);
-    }
+    setActiveTab('jaap');
+    scrollToTop();
   };
 
   const handleOpenMantraSafe = () => {
-    if (hasBasicUserInformation) {
-      setActiveTab('mantra');
-    } else {
-      setPostProfileRedirect('mantra');
-      setIsEditingProfile(true);
-      setShowOnboarding(true);
-    }
+    setActiveTab('mantra');
+    scrollToTop();
   };
 
   const handleOpenAajKaDinSafe = () => {
-    if (!hasAstrologicalInformation) {
-      setPostProfileRedirect('aaj_ka_din');
-      setIsEditingProfile(true);
-      setShowOnboarding(true);
-    } else {
-      setShowAajKaDinModal(true);
-    }
+    setShowAajKaDinModal(true);
   };
+
+  // STEP-BY-STEP HARDWARE ANDROID MOBILE BACK BUTTON HANDLER
+  // Back button steps back gracefully one by one:
+  // 1. Closes topmost active modal/dialog if open
+  // 2. Returns to Home tab if on a sub-tab (jaap, mantra, setup, siddhi)
+  // 3. Gracefully minimizes/exits app only if already on Home with no modals open
+  const handleHardwareBack = useCallback((): boolean => {
+    // Check modals in priority order (topmost first)
+    if (showRewardAd) {
+      setShowRewardAd(false);
+      return true;
+    }
+    if (showOnboarding || isEditingProfile) {
+      setShowOnboarding(false);
+      setIsEditingProfile(false);
+      setPostProfileRedirect(null);
+      return true;
+    }
+    if (showGranthReader) {
+      setShowGranthReader(false);
+      return true;
+    }
+    if (showKundaliModal) {
+      setShowKundaliModal(false);
+      return true;
+    }
+    if (showAajKaDinModal) {
+      setShowAajKaDinModal(false);
+      return true;
+    }
+    if (showChalisaModal) {
+      setShowChalisaModal(false);
+      return true;
+    }
+    if (showAartiModal) {
+      setShowAartiModal(false);
+      return true;
+    }
+    if (showGranthModal) {
+      setShowGranthModal(false);
+      return true;
+    }
+    if (showVedUpanishadModal) {
+      setShowVedUpanishadModal(false);
+      return true;
+    }
+    if (showAnkaGyanModal) {
+      setShowAnkaGyanModal(false);
+      return true;
+    }
+    if (showMantraSuggestionModal) {
+      setShowMantraSuggestionModal(false);
+      return true;
+    }
+    if (showMantraMahakoshModal) {
+      setShowMantraMahakoshModal(false);
+      return true;
+    }
+    if (showMandirDarshanModal) {
+      setShowMandirDarshanModal(false);
+      return true;
+    }
+    if (showYantraMahakoshModal) {
+      setShowYantraMahakoshModal(false);
+      setSelectedYantraId(undefined);
+      return true;
+    }
+    if (showRatnaGyanModal) {
+      setShowRatnaGyanModal(false);
+      setSelectedGemstoneId(undefined);
+      return true;
+    }
+    if (showSevaModal) {
+      setShowSevaModal(false);
+      return true;
+    }
+    if (showTotkeModal) {
+      setShowTotkeModal(false);
+      return true;
+    }
+    if (showAyurvedaModal) {
+      setShowAyurvedaModal(false);
+      return true;
+    }
+    if (showYogaModal) {
+      setShowYogaModal(false);
+      return true;
+    }
+    if (showNaamMantraModal) {
+      setShowNaamMantraModal(false);
+      return true;
+    }
+    if (showWidgetGuideModal) {
+      setShowWidgetGuideModal(false);
+      return true;
+    }
+    if (showPronunciationModal) {
+      setShowPronunciationModal(false);
+      return true;
+    }
+    if (showNotifications) {
+      setShowNotifications(false);
+      return true;
+    }
+    if (showSiddhiCertModal) {
+      setShowSiddhiCertModal(false);
+      return true;
+    }
+    if (availableUpdate) {
+      setAvailableUpdate(null);
+      return true;
+    }
+
+    // Secondary sub-tab stepping:
+    if (activeTab === 'guide') {
+      setActiveTab('mantra');
+      scrollToTop();
+      return true;
+    }
+    if (activeTab === 'setup') {
+      setActiveTab('jaap');
+      scrollToTop();
+      return true;
+    }
+    if (activeTab !== 'home') {
+      // Step back from Jaap / Mantra / Siddhi back to Home tab!
+      setActiveTab('home');
+      scrollToTop();
+      return true;
+    }
+
+    // Already on home with no modals open: return false to allow native exit
+    return false;
+  }, [
+    showRewardAd,
+    showOnboarding,
+    isEditingProfile,
+    showGranthReader,
+    showKundaliModal,
+    showAajKaDinModal,
+    showChalisaModal,
+    showAartiModal,
+    showGranthModal,
+    showVedUpanishadModal,
+    showAnkaGyanModal,
+    showMantraSuggestionModal,
+    showMantraMahakoshModal,
+    showMandirDarshanModal,
+    showYantraMahakoshModal,
+    showRatnaGyanModal,
+    showSevaModal,
+    showTotkeModal,
+    showAyurvedaModal,
+    showYogaModal,
+    showAyurvedaModal,
+    showYogaModal,
+    showNaamMantraModal,
+    showWidgetGuideModal,
+    showPronunciationModal,
+    showNotifications,
+    showSiddhiCertModal,
+    availableUpdate,
+    activeTab
+  ]);
+
+  const backHandlerRef = useRef(handleHardwareBack);
+  useEffect(() => {
+    backHandlerRef.current = handleHardwareBack;
+  }, [handleHardwareBack]);
+
+  // Hook into Capacitor Native Android Back Button & Webview Popstate
+  useEffect(() => {
+    let capListenerHandle: any = null;
+
+    const initBackListener = async () => {
+      try {
+        capListenerHandle = await CapacitorApp.addListener('backButton', () => {
+          const handled = backHandlerRef.current ? backHandlerRef.current() : false;
+          if (!handled) {
+            CapacitorApp.exitApp();
+          }
+        });
+      } catch (e) {
+        console.warn('Native backButton listener registration:', e);
+      }
+    };
+
+    initBackListener();
+
+    // Browser / WebView back button support
+    const handlePopState = (e: PopStateEvent) => {
+      e.preventDefault();
+      const handled = backHandlerRef.current ? backHandlerRef.current() : false;
+      if (handled) {
+        window.history.pushState(null, '', window.location.pathname);
+      }
+    };
+
+    // Keyboard 'Escape' key support for testing & desktop back navigation
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        const handled = backHandlerRef.current ? backHandlerRef.current() : false;
+        if (handled) {
+          e.preventDefault();
+        }
+      }
+    };
+
+    window.history.pushState(null, '', window.location.pathname);
+    window.addEventListener('popstate', handlePopState);
+    window.addEventListener('keydown', handleKeyDown);
+
+    return () => {
+      if (capListenerHandle && typeof capListenerHandle.remove === 'function') {
+        capListenerHandle.remove();
+      }
+      window.removeEventListener('popstate', handlePopState);
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, []);
 
   const handleTabChange = (tab: BottomNavTab) => {
     if (tab === 'alerts') {
@@ -619,8 +910,13 @@ export const App: React.FC = () => {
   };
 
   return (
-    <NetworkGuard>
-      <div className="min-h-screen bg-gradient-to-b from-[#FCFAF6] via-[#FFF8EB] to-[#FFF2D9] flex flex-col justify-between text-amber-950 select-none pb-16 font-sans">
+    <LanguageProvider
+      language={userProfile.language}
+      preferredLanguage={userProfile.preferredLanguage}
+      onSelectLanguage={handleSelectPreferredLanguage}
+    >
+      <NetworkGuard>
+      <div className="min-h-screen bg-gradient-to-b from-[#FCFAF6] via-[#FFF8EB] to-[#FFF2D9] flex flex-col justify-between text-amber-950 select-none pb-[calc(4.5rem+env(safe-area-inset-bottom,0px))] font-sans">
         {/* Divine Header with Daily Streak, Language Toggle, Profile */}
         <Header
           userProfile={userProfile}
@@ -678,8 +974,17 @@ export const App: React.FC = () => {
                 onOpenYantraMahakosh={() => setShowYantraMahakoshModal(true)}
                 onOpenRatnaGyan={() => setShowRatnaGyanModal(true)}
                 onOpenTotke={() => setShowTotkeModal(true)}
+                onOpenAyurveda={() => setShowAyurvedaModal(true)}
+                onOpenYoga={() => setShowYogaModal(true)}
                 onOpenNaamMantra={() => setShowNaamMantraModal(true)}
+                onOpenHastRekha={() => handleOpenKundaliSafe('hastrekha')}
+                onOpenWidgetGuide={() => setShowWidgetGuideModal(true)}
+                onOpenPronunciationStudio={(m) => {
+                  setPronunciationMantra(m || currentMantra);
+                  setShowPronunciationModal(true);
+                }}
                 onOpenSeva={handleOpenSeva}
+                onStartJaapWithMantra={handleStartJaapFromAajKaDin}
                 onOpenProfileSetup={() => {
                   setIsEditingProfile(true);
                   setShowOnboarding(true);
@@ -746,6 +1051,10 @@ export const App: React.FC = () => {
                 if (cat) setGranthReaderCategory(cat as any);
                 setShowGranthReader(true);
               }}
+              onOpenPronunciationStudio={(m) => {
+                setPronunciationMantra(m || currentMantra);
+                setShowPronunciationModal(true);
+              }}
               hasChosenMantra={hasChosenMantra}
               onSetHasChosenMantra={(chosen) => {
                 setHasChosenMantra(chosen);
@@ -769,6 +1078,11 @@ export const App: React.FC = () => {
                 onProceedToSetup={() => setActiveTab('setup')}
                 onProceedToJaap={handleProceedToJaapWithRewardAd}
                 onOpenMahakosh={() => setShowMantraMahakoshModal(true)}
+                onOpenNaamMantra={() => setShowNaamMantraModal(true)}
+                onOpenPronunciationStudio={(m) => {
+                  setPronunciationMantra(m || currentMantra);
+                  setShowPronunciationModal(true);
+                }}
                 userIshtDevta={userProfile.ishtDevta}
                 language={userProfile.language}
               />
@@ -791,6 +1105,10 @@ export const App: React.FC = () => {
                 onProceedToSetup={() => setActiveTab('setup')}
                 onProceedToJaap={handleProceedToJaapWithRewardAd}
                 onBackToMantraSelect={() => setActiveTab('mantra')}
+                onOpenPronunciationStudio={(m) => {
+                  setPronunciationMantra(m || currentMantra);
+                  setShowPronunciationModal(true);
+                }}
                 language={userProfile.language}
               />
               <div className="max-w-xl mx-auto px-4 pb-20 pt-2">
@@ -843,6 +1161,7 @@ export const App: React.FC = () => {
                   setIsEditingProfile(true);
                   setShowOnboarding(true);
                 }}
+                onOpenWidgetGuide={() => setShowWidgetGuideModal(true)}
                 language={userProfile.language}
               />
               <div className="max-w-xl mx-auto px-4 pb-20 pt-2">
@@ -966,6 +1285,7 @@ export const App: React.FC = () => {
         )}
 
         {/* Real Offline Kundali & Samasya Samadhan Modal */}
+        <Suspense fallback={null}>
         {showKundaliModal && (
           <KundaliSamadhanModal
             isOpen={showKundaliModal}
@@ -977,7 +1297,11 @@ export const App: React.FC = () => {
               handleSelectMantra(m);
               setActiveTab('jaap');
             }}
-            onEditProfile={() => setIsEditingProfile(true)}
+            onEditProfile={() => {
+              setIsEditingProfile(true);
+              setShowOnboarding(true);
+            }}
+            onUpdateProfile={handleSaveProfile}
             onOpenAllYantras={() => setShowYantraMahakoshModal(true)}
             onOpenAllRatnas={() => setShowRatnaGyanModal(true)}
           />
@@ -1135,6 +1459,20 @@ export const App: React.FC = () => {
           />
         )}
 
+        {/* 14. आयुर्वेद व घरेलू उपचार */}
+        <AyurvedaModal
+          isOpen={showAyurvedaModal}
+          onClose={() => setShowAyurvedaModal(false)}
+          language={userProfile.language || 'hi'}
+        />
+
+        {/* 15. योग, आसन व प्राणायाम */}
+        <YogaModal
+          isOpen={showYogaModal}
+          onClose={() => setShowYogaModal(false)}
+          language={userProfile.language || 'hi'}
+        />
+
         {/* 14. नाम-सहित संपुटित सिद्ध जप महामंत्र */}
         {showNaamMantraModal && (
           <NaamSamputitMantraModal
@@ -1152,6 +1490,30 @@ export const App: React.FC = () => {
           />
         )}
 
+        {/* 15. एंड्रॉइड होम स्क्रीन विजेट गाइड एवं लाइव प्रिव्यू */}
+        {showWidgetGuideModal && (
+          <WidgetGuideModal
+            isOpen={showWidgetGuideModal}
+            onClose={() => setShowWidgetGuideModal(false)}
+            userProfile={userProfile}
+            language={userProfile.language}
+          />
+        )}
+
+        {/* 16. AI संस्कृत श्लोक एवं मंत्र उच्चारण परीक्षक स्टूडियो */}
+        {showPronunciationModal && (
+          <SanskritPronunciationStudioModal
+            isOpen={showPronunciationModal}
+            onClose={() => {
+              setShowPronunciationModal(false);
+              setPronunciationMantra(undefined);
+            }}
+            userProfile={userProfile}
+            initialMantra={pronunciationMantra || currentMantra}
+            language={userProfile.language}
+          />
+        )}
+
         {/* First Time Opening / Edit Profile Sankalp with Feature Verification */}
         {(showOnboarding || isEditingProfile) && (
           <SankalpOnboarding
@@ -1166,7 +1528,9 @@ export const App: React.FC = () => {
             redirectReason={postProfileRedirect}
           />
         )}
+        </Suspense>
       </div>
-    </NetworkGuard>
+      </NetworkGuard>
+    </LanguageProvider>
   );
 };

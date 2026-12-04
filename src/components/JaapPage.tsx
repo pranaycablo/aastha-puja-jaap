@@ -18,12 +18,19 @@ import { SiddhiCertificateModal } from './SiddhiCertificateModal';
 import { KarMalaMudraGuide } from './KarMalaMudraGuide';
 import { SadhanaHistoryModal } from './SadhanaHistoryModal';
 import { sadhanaHistoryManager } from '../utils/sadhanaHistoryManager';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import { BottomNavTab } from './BottomNavBar';
 import {
   getPersonalizedSadhanaPlan,
   UserPersonalizedSadhanaPlan
 } from '../utils/mantraSuggestionEngine';
 import { AdMobNativeCard } from './AdMobNativeCard';
+import { getDeityVisualInfo } from '../utils/deityImageHelper';
+import {
+  formatMantraForEasyRecitation,
+  getMantraSyllableGuide
+} from '../utils/sanskritPronunciationHelper';
+import { getMantraSpiritualDetails } from '../utils/mantraGuideHelper';
 import confetti from 'canvas-confetti';
 import {
   Play,
@@ -88,6 +95,7 @@ interface JaapPageProps {
   onOpenSamadhan?: () => void;
   onOpenChalisa?: () => void;
   onOpenGranth?: (cat?: string) => void;
+  onOpenPronunciationStudio?: (m?: MantraItem) => void;
   hasChosenMantra?: boolean;
   onSetHasChosenMantra?: (chosen: boolean) => void;
 }
@@ -130,11 +138,13 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   onOpenSamadhan,
   onOpenChalisa,
   onOpenGranth,
+  onOpenPronunciationStudio,
   hasChosenMantra = false,
   onSetHasChosenMantra
 }) => {
   const isHindi = language === 'hi';
   const isHi = isHindi;
+  const { localize } = useAppLanguage();
   const t = getTranslations(language);
   const soundStylesList = isHindi ? SOUND_STYLES : SOUND_STYLES_EN;
 
@@ -207,8 +217,11 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   const [showMudraModal, setShowMudraModal] = useState<boolean>(false);
   const [showHistoryModal, setShowHistoryModal] = useState<boolean>(false);
   const [showAddMantraModal, setShowAddMantraModal] = useState<boolean>(false);
+  const [showPronunciationGuide, setShowPronunciationGuide] = useState<boolean>(false);
   const [customMantraName, setCustomMantraName] = useState<string>('');
   const [customMantraText, setCustomMantraText] = useState<string>('');
+
+  const syllableGuide = React.useMemo(() => getMantraSyllableGuide(mantra.text), [mantra.text]);
 
   const handleSaveCustomMantra = () => {
     if (!customMantraText.trim()) return;
@@ -278,7 +291,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       try {
         sadhanaHistoryManager.saveSession({
           mantraId: mantra.id,
-          mantraName: isHindi ? (mantra.nameHi || mantra.name) : (mantra.nameEn || mantra.name),
+          mantraName: localize(mantra.name),
           beadsCount: 108,
           malasCount: 1,
           targetMalas: targetMalas,
@@ -416,7 +429,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
 
   const handleResetSession = () => {
     const confirmMsg = isHindi
-      ? 'क्या आप वर्तमान जाप सत्र को पुनः आरंभ (०) करना चाहते हैं?'
+      ? 'क्या आप वर्तमान जाप सत्र को पुनः आरंभ (0) करना चाहते हैं?'
       : 'Do you want to reset this chanting session to 0?';
     if (window.confirm(confirmMsg)) {
       setIsTimerRunning(false);
@@ -456,7 +469,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         {/* Royal Sadhana Header */}
         <div className="bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white p-4 rounded-3xl shadow-lg border-2 border-amber-400/90 text-center relative overflow-hidden">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-black uppercase tracking-wider bg-amber-400/20 text-amber-200 border border-amber-400/40 px-2.5 py-0.5 rounded-full">
+            <span className="text-xs font-black uppercase tracking-wider bg-amber-400/20 text-amber-200 border border-amber-400/40 px-2.5 py-0.5 rounded-full">
               📿 {isHindi ? 'शास्त्रोक्त अनुष्ठान मार्गदर्शिका' : 'Authentic Sadhana Guide'}
             </span>
             {hasChosenMantra && (
@@ -471,13 +484,13 @@ export const JaapPage: React.FC<JaapPageProps> = ({
           </div>
           <h2 className="text-base sm:text-lg font-black text-amber-100">
             {plan.userName
-              ? (isHindi ? `श्री ${plan.userName} जी की मुख्य इष्ट साधना` : `Personalized Sadhana for ${plan.userName} ji`)
+              ? (isHindi ? `${plan.userName} की मुख्य इष्ट साधना` : `Personalized Sadhana for ${plan.userName}`)
               : (isHindi ? 'दैनिक मुख्य इष्ट साधना' : 'Daily Isht Devta Sadhana')}
           </h2>
           <p className="text-[11px] text-amber-200/90 font-medium mt-0.5">
             {isHindi
-              ? `इष्टदेव: ${plan.ishtDevtaNameHi} • आज ${plan.dayInfo.dayNameHi.split('(')[0].trim()}`
-              : `Deity: ${plan.ishtDevtaNameHi} • Today: ${plan.dayInfo.dayNameEn}`}
+              ? `इष्टदेव: ${plan.ishtDevtaNameHi || 'श्री महादेव'} • आज ${(plan.dayInfo?.dayNameHi || '').split('(')[0].trim()}`
+              : `Deity: ${plan.ishtDevtaNameHi || 'Lord Shiva'} • Today: ${plan.dayInfo?.dayNameEn || 'Today'}`}
           </p>
         </div>
 
@@ -497,13 +510,41 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         {/* CARD 1: THE SINGLE PRIMARY ISHT MANTRA (आपकी मुख्य साधना) */}
         <div className="bg-gradient-to-br from-amber-50 via-orange-50/70 to-amber-100/90 border-2 border-amber-400 rounded-3xl p-4 shadow-sm relative overflow-hidden ring-1 ring-amber-300">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-orange-600 text-white shadow-2xs">
-              ⭐ {isHindi ? 'आपका १ मुख्य नित्य इष्ट मंत्र' : 'Your 1 Primary Isht Mantra'}
+            <span className="text-xs font-black uppercase px-2.5 py-0.5 rounded-full bg-orange-600 text-white shadow-2xs">
+              ⭐ {isHindi ? 'आपका 1 मुख्य नित्य इष्ट मंत्र' : 'Your 1 Primary Isht Mantra'}
             </span>
             <span className="text-xs font-black text-orange-900 font-mono">
               {plan.primaryIshtMantra.dailyTargetCount}
             </span>
           </div>
+
+          {/* Divine Deity Visual Portrait */}
+          {(() => {
+            const visual = getDeityVisualInfo(plan.ishtDevtaNameHi || userProfile.ishtDevta);
+            return (
+              <div className="flex items-center gap-3 bg-white/95 p-2 rounded-2xl border border-amber-300 mb-2 shadow-2xs">
+                <div className="w-12 h-12 rounded-xl overflow-hidden bg-black/30 border-2 border-amber-400 shadow-md shrink-0 p-0.5">
+                  <img
+                    src={visual.imageSrc}
+                    alt={visual.nameHi}
+                    className="w-full h-full object-contain rounded-lg"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="min-w-0 text-left flex-1">
+                  <span className="text-xs font-black uppercase text-orange-800 block leading-snug">
+                    {visual.titleHi}
+                  </span>
+                  <h4 className="text-xs font-black text-amber-950 leading-snug">
+                    {plan.primaryIshtMantra.nameHi}
+                  </h4>
+                </div>
+                <span className="text-xl shrink-0 p-1 rounded-xl bg-amber-100 border border-amber-300">
+                  {visual.icon}
+                </span>
+              </div>
+            );
+          })()}
 
           <div className="my-2 bg-white/95 p-3 rounded-2xl border border-amber-200 shadow-inner text-center">
             <p className="text-lg sm:text-xl font-bold font-sanskrit text-amber-950 leading-relaxed break-words whitespace-pre-line">
@@ -511,24 +552,43 @@ export const JaapPage: React.FC<JaapPageProps> = ({
             </p>
           </div>
 
-          <p className="text-xs text-stone-700 leading-relaxed font-medium mb-3">
-            {plan.primaryIshtMantra.meaningHi}
-          </p>
+          {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
+          <div className="my-2 p-2.5 rounded-xl bg-orange-50 border border-orange-200 text-xs space-y-1.5 text-left">
+            <div>
+              <span className="font-black text-emerald-950 flex items-center gap-1">
+                <span>🌿</span>
+                <span>{isHindi ? 'जप करने से मिलने वाले लाभ:' : 'Spiritual Benefits:'}</span>
+              </span>
+              <p className="text-[11px] font-semibold text-emerald-900 pl-4 leading-relaxed">
+                {plan.primaryIshtMantra.benefits}
+              </p>
+            </div>
+            <div className="grid grid-cols-2 gap-1.5 pt-1 border-t border-orange-200/80 text-[11px]">
+              <div className="bg-white/90 p-1.5 rounded-lg border border-purple-200">
+                <span className="font-black text-purple-950 block">🎯 {isHindi ? 'जप सीमा:' : 'Limit:'}</span>
+                <span className="font-bold text-purple-900">{plan.primaryIshtMantra.dailyTargetCount}</span>
+              </div>
+              <div className="bg-white/90 p-1.5 rounded-lg border border-amber-300">
+                <span className="font-black text-amber-950 block">⏳ {isHindi ? 'अवधि:' : 'Duration:'}</span>
+                <span className="font-bold text-amber-900">{plan.primaryIshtMantra.siddhiDays || (isHindi ? '41 दिवसीय अनुष्ठान' : '41 Days Sadhana')}</span>
+              </div>
+            </div>
+          </div>
 
           <button
             onClick={handleStartPrimaryJaap}
             className="w-full py-3 rounded-2xl bg-gradient-to-r from-orange-600 via-amber-600 to-orange-600 text-white font-black text-sm shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2"
           >
             <Play className="w-4 h-4 fill-current" />
-            <span>{isHindi ? 'यह मुख्य साधना अभी आरंभ करें (१०८ मणके)' : 'Start Chanting This Mantra'}</span>
+            <span>{isHindi ? 'यह मुख्य साधना अभी आरंभ करें (108 मणके)' : 'Start Chanting This Mantra'}</span>
           </button>
         </div>
 
-        {/* CARD 2: THE SINGLE PRIMARY ISHT PAATH (आपका १ मुख्य नित्य पाठ) */}
+        {/* CARD 2: THE SINGLE PRIMARY ISHT PAATH (आपका 1 मुख्य नित्य पाठ) */}
         <div className="bg-white border-2 border-orange-200 rounded-3xl p-4 shadow-2xs space-y-2">
           <div className="flex items-center justify-between">
-            <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">
-              📖 {isHi ? 'आपका १ मुख्य दैनिक पाठ' : 'Your 1 Daily Paath'}
+            <span className="text-xs font-black uppercase px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">
+              📖 {isHi ? 'आपका 1 मुख्य दैनिक पाठ' : 'Your 1 Daily Paath'}
             </span>
             <span className="text-xs font-black text-orange-800">
               {plan.primaryIshtPaath.frequencyHi}
@@ -567,7 +627,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
                 {isHi ? 'कितना दिन करना चाहिए? (अनुष्ठान संकल्प)' : 'Duration & Days Guide'}
               </h4>
             </div>
-            <span className="text-[10px] text-gray-500 font-bold">
+            <span className="text-xs text-gray-500 font-bold">
               {isHi ? 'अवधि चुनें' : 'Choose Days'}
             </span>
           </div>
@@ -592,8 +652,8 @@ export const JaapPage: React.FC<JaapPageProps> = ({
                       </span>
                       <span>{opt.labelHi}</span>
                     </span>
-                    <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-white text-orange-900 border border-orange-200">
-                      {opt.subtitleHi.split('•')[0].trim()}
+                    <span className="text-xs font-black px-2 py-0.5 rounded-full bg-white text-orange-900 border border-orange-200">
+                      {(opt.subtitleHi || '').split('•')[0].trim()}
                     </span>
                   </div>
                   <p className="text-[11px] text-gray-700 leading-relaxed pl-5 font-medium">
@@ -612,7 +672,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
             <span>{isHi ? 'पावन साधना नियम व सावधानियां:' : 'Rules & Timing:'}</span>
           </h5>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px] text-gray-700">
-            <p>⏰ <strong>सर्वोत्तम समय:</strong> प्रातः ब्रह्म मुहूर्त (५:००-६:३०) या सांध्य गोधूलि वेला।</p>
+            <p>⏰ <strong>सर्वोत्तम समय:</strong> प्रातः ब्रह्म मुहूर्त (5:00-6:30) या सांध्य गोधूलि वेला।</p>
             <p>🧭 <strong>दिशा:</strong> पूर्व अथवा उत्तर दिशा की ओर मुख करके बैठें।</p>
             <p>🧘 <strong>आसन:</strong> ऊनी कम्बल अथवा कुशा का साफ़ आसन बिछाएं।</p>
             <p>📿 <strong>माला:</strong> तुलसी अथवा रुद्राक्ष माला को गोमुखी में रखकर जपें।</p>
@@ -692,18 +752,18 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         </div>
       )}
 
-      {/* MULTI-MANTRA PLAYLIST SWITCHER (When user selects multiple mantras) */}
-      {selectedMantras && selectedMantras.length > 0 && (
+      {/* MULTI-MANTRA PLAYLIST SWITCHER (When user selects multiple mantras or playlist exists) */}
+      {selectedMantras && selectedMantras.length > 0 ? (
         <div className="w-full bg-gradient-to-r from-amber-50/90 via-orange-50/80 to-amber-50/90 border border-orange-200/90 rounded-2xl p-1.5 mb-2 shadow-2xs">
           <div className="flex items-center justify-between px-1 mb-1">
-            <span className="text-[10px] font-black text-orange-900 flex items-center gap-1 uppercase tracking-wider">
+            <span className="text-xs font-black text-orange-900 flex items-center gap-1 uppercase tracking-wider">
               <span>📿</span>
               <span>{isHindi ? 'साधना मंत्र क्रम (Playlist)' : 'Chanting Playlist'}</span>
             </span>
             <button
               type="button"
               onClick={() => setShowAddMantraModal(true)}
-              className="text-[10px] text-orange-800 font-bold hover:text-orange-950 flex items-center gap-0.5"
+              className="text-xs text-orange-800 font-bold hover:text-orange-950 flex items-center gap-0.5"
             >
               <span>+ {isHindi ? 'मंत्र जोड़ें' : 'Add'}</span>
             </button>
@@ -722,8 +782,8 @@ export const JaapPage: React.FC<JaapPageProps> = ({
                       : 'bg-white border-orange-200 text-orange-950 hover:bg-orange-50'
                   }`}
                 >
-                  <span className="truncate max-w-[120px]">{m.name}</span>
-                  {selectedMantras.length > 1 && onRemoveMantra && (
+                  <span className="max-w-[180px] truncate leading-snug py-0.5">{m.name}</span>
+                  {onRemoveMantra && (
                     <button
                       type="button"
                       onClick={(e) => {
@@ -743,37 +803,58 @@ export const JaapPage: React.FC<JaapPageProps> = ({
             })}
           </div>
         </div>
+      ) : (
+        <div className="w-full bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-300 rounded-2xl p-2.5 mb-2 flex items-center justify-between gap-2 shadow-2xs">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="text-xl shrink-0">📿</span>
+            <div className="text-left min-w-0">
+              <p className="text-xs font-black text-amber-950 leading-snug">
+                {isHindi ? 'साधना में कोई मंत्र चयनित नहीं है' : 'No mantra selected in playlist'}
+              </p>
+              <p className="text-[11px] text-amber-900/80 leading-snug">
+                {isHindi ? 'कृपया अपनी साधना हेतु मंत्र जोड़ें' : 'Please select a mantra for sadhana'}
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={() => onNavigateToTab?.('mantra')}
+            className="px-3 py-1.5 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-black text-xs shadow-xs active:scale-95 transition-all shrink-0"
+          >
+            + {isHindi ? 'मंत्र चुनें' : 'Select'}
+          </button>
+        </div>
       )}
 
       {/* 2. SACRED MANTRA CARD (Clean, uncluttered, focused) */}
       <div className="w-full bg-gradient-to-b from-orange-50/90 via-amber-50/80 to-orange-100/70 border border-orange-300/80 rounded-2xl p-2.5 sm:p-3 shadow-2xs mb-2 text-center">
-        <div className="flex items-center justify-between px-1 mb-1.5 gap-2">
-          <span className="text-xs font-black text-orange-950 tracking-wide break-words truncate">
-            {mantra.name}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between px-1 mb-1.5 gap-1.5">
+          <span className="text-xs font-black text-orange-950 tracking-wide break-words text-left leading-snug py-0.5">
+            {localize(mantra.name)}
           </span>
-          <div className="flex items-center gap-1.5 shrink-0">
+          <div className="flex items-center flex-wrap gap-1.5 shrink-0">
             <button
               type="button"
               onClick={() => setIsSelectingSadhana(true)}
-              className="text-[10.5px] text-amber-950 bg-gradient-to-r from-yellow-300 via-amber-300 to-yellow-400 hover:brightness-105 active:scale-95 px-2.5 py-1 rounded-xl font-black border border-amber-500 flex items-center gap-1 shadow-2xs"
+              className="text-xs text-amber-950 bg-gradient-to-r from-yellow-300 via-amber-300 to-yellow-400 hover:brightness-105 active:scale-95 px-2.5 py-1 rounded-xl font-black border border-amber-500 flex items-center gap-1 shadow-2xs"
               title={isHindi ? 'नाम जप, लघु जप या चालीसा बदलें' : 'Change Sadhana'}
             >
               <span>🔄</span>
-              <span>{isHindi ? 'साधना बदलें' : 'Change'}</span>
+              <span>{isHindi ? 'साधना' : 'Change'}</span>
             </button>
             <button
               type="button"
               onClick={() => setShowAddMantraModal(true)}
-              className="text-[10.5px] text-orange-950 bg-amber-200/90 hover:bg-amber-300 active:scale-95 px-2.5 py-1 rounded-xl font-black border border-amber-400 flex items-center gap-1 shadow-2xs"
+              className="text-xs text-orange-950 bg-amber-200/90 hover:bg-amber-300 active:scale-95 px-2.5 py-1 rounded-xl font-black border border-amber-400 flex items-center gap-1 shadow-2xs"
               title={isHindi ? 'नया मंत्र जोड़ें या बदलें' : 'Add or Change Mantra'}
             >
               <span>✍️</span>
-              <span>{isHindi ? 'मंत्र जोड़ें / बदलें' : 'Set Mantra'}</span>
+              <span>{isHindi ? 'मंत्र बदलें' : 'Set Mantra'}</span>
             </button>
             <button
               type="button"
               onClick={() => setShowMudraModal(true)}
-              className="text-[10px] text-orange-800 bg-orange-100/90 hover:bg-orange-200 px-2 py-1 rounded-xl font-bold border border-orange-200 flex items-center gap-1"
+              className="text-xs text-orange-800 bg-orange-100/90 hover:bg-orange-200 px-2 py-1 rounded-xl font-bold border border-orange-200 flex items-center gap-1"
             >
               <span>🖐️</span>
               <span>{isHindi ? 'करमाला' : 'Kar-Mala'}</span>
@@ -781,7 +862,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
             <button
               type="button"
               onClick={() => setShowHistoryModal(true)}
-              className="text-[10px] text-amber-900 bg-amber-100/90 hover:bg-amber-200 px-2 py-1 rounded-xl font-bold border border-amber-300 flex items-center gap-1 active:scale-95"
+              className="text-xs text-amber-900 bg-amber-100/90 hover:bg-amber-200 px-2 py-1 rounded-xl font-bold border border-amber-300 flex items-center gap-1 active:scale-95"
               title={isHindi ? 'साधना इतिहास देखें' : 'View Chanting History'}
             >
               <span>📜</span>
@@ -790,12 +871,129 @@ export const JaapPage: React.FC<JaapPageProps> = ({
           </div>
         </div>
 
-        {/* Sanskrit Mantra Text */}
-        <div className="max-h-28 sm:max-h-36 overflow-y-auto bg-white/95 p-2.5 rounded-xl border border-orange-200 shadow-inner scrollbar-thin">
-          <p className="text-base sm:text-lg font-bold font-sanskrit text-amber-950 leading-relaxed break-words whitespace-pre-line text-center">
-            {mantra.text}
+        {/* Divine Deity Darshan Badge in Chanting Card */}
+        {(() => {
+          const deityInfo = getDeityVisualInfo(mantra.deity || mantra.name);
+          return (
+            <div className="flex items-center gap-2.5 p-2 rounded-xl bg-white/95 border border-amber-300/80 mb-2 shadow-2xs">
+              <div className="w-12 h-12 rounded-xl overflow-hidden bg-black/30 border border-amber-400 shadow-sm shrink-0 p-0.5">
+                <img
+                  src={deityInfo.imageSrc}
+                  alt={deityInfo.nameHi}
+                  className="w-full h-full object-contain rounded-lg drop-shadow-sm"
+                  loading="lazy"
+                />
+              </div>
+              <div className="min-w-0 text-left flex-1">
+                <span className="text-xs font-black uppercase text-orange-800 block truncate">
+                  {localize(deityInfo.titleHi, deityInfo.titleEn)}
+                </span>
+                <h4 className="text-xs font-black text-amber-950 truncate">
+                  {localize(mantra.name)}
+                </h4>
+                <p className="text-xs text-gray-500 line-clamp-1 italic font-sanskrit">
+                  "{(deityInfo.shlokaHi || '').split('।')[0] || (deityInfo.shlokaHi || '').slice(0, 30)}..."
+                </p>
+              </div>
+              <span className="text-xl shrink-0 p-1 rounded-xl bg-amber-100 border border-amber-300">
+                {deityInfo.icon}
+              </span>
+            </div>
+          );
+        })()}
+
+        {/* Easy Pronunciation & Readable Sanskrit Mantra Text */}
+        <div className="max-h-36 sm:max-h-44 overflow-y-auto bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF3DC] p-3 rounded-2xl border-2 border-amber-300 shadow-inner scrollbar-thin space-y-2">
+          <div className="flex items-center justify-between pb-1.5 border-b border-amber-200/80">
+            <span className="text-xs font-black text-amber-900 uppercase flex items-center gap-1">
+              <span>📖</span>
+              <span>{isHindi ? 'सरल शुद्ध उच्चारण स्वरूप' : 'Easy Recitation Format'}</span>
+            </span>
+            <div className="flex items-center gap-1.5">
+              {onOpenPronunciationStudio && (
+                <button
+                  type="button"
+                  onClick={() => onOpenPronunciationStudio(mantra)}
+                  className="text-xs font-black text-indigo-950 bg-indigo-100 hover:bg-indigo-200 px-2 py-0.5 rounded-full border border-indigo-300 active:scale-95 transition-all cursor-pointer flex items-center gap-1 shadow-2xs"
+                  title={isHindi ? 'AI स्वर उच्चारण जांचें' : 'AI Voice Pronunciation Test'}
+                >
+                  <span>🎙️</span>
+                  <span>{isHindi ? 'उच्चारण जांचें' : 'Voice Test'}</span>
+                </button>
+              )}
+              {syllableGuide && (
+                <button
+                  type="button"
+                  onClick={() => setShowPronunciationGuide(!showPronunciationGuide)}
+                  className="text-xs font-black text-orange-800 bg-amber-200/90 hover:bg-amber-300 px-2 py-0.5 rounded-full border border-amber-400 active:scale-95 transition-all cursor-pointer"
+                >
+                  {showPronunciationGuide ? (isHindi ? 'संक्षिप्त रूप' : 'Compact') : (isHindi ? 'पद-विच्छेद (सरल)' : 'Word-by-Word')}
+                </button>
+              )}
+            </div>
+          </div>
+
+          {/* Main Easy Chantable Text with Rhythmic Pauses */}
+          <p className="text-base sm:text-lg font-black font-sanskrit text-amber-950 leading-loose break-words whitespace-pre-line text-center tracking-wide">
+            {formatMantraForEasyRecitation(mantra.text)}
           </p>
+
+          {/* Quick AI Pronunciation Test Banner for this Mantra */}
+          {onOpenPronunciationStudio && (
+            <div className="pt-2 border-t border-amber-200/80 flex items-center justify-center">
+              <button
+                type="button"
+                onClick={() => onOpenPronunciationStudio(mantra)}
+                className="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 hover:brightness-105 text-stone-950 font-black text-xs shadow-md flex items-center gap-1.5 active:scale-95 transition-all cursor-pointer ring-2 ring-amber-400/40"
+              >
+                <span>🎙️</span>
+                <span>{isHindi ? 'इस मंत्र का AI उच्चारण जांचें (शुद्ध वाणी टेस्ट)' : 'Check Mantra Pronunciation with AI'}</span>
+              </button>
+            </div>
+          )}
+
+          {/* Word-by-word syllable guide chips for effortless recitation */}
+          {showPronunciationGuide && syllableGuide && (
+            <div className="pt-2 border-t border-amber-200 flex flex-wrap justify-center gap-1.5 animate-fadeIn">
+              {syllableGuide.map((syl, sIdx) => (
+                <span
+                  key={sIdx}
+                  className="px-2 py-0.5 rounded-lg bg-white border border-amber-300 text-xs font-black text-amber-950 shadow-2xs font-sanskrit"
+                >
+                  {syl}
+                </span>
+              ))}
+            </div>
+          )}
         </div>
+
+        {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
+        {(() => {
+          const spiritual = getMantraSpiritualDetails(mantra, language);
+          return (
+            <div className="mt-2 p-2.5 rounded-xl bg-amber-50/90 border border-amber-300 text-left space-y-1.5 shadow-2xs">
+              <div className="text-xs">
+                <span className="font-black text-emerald-950 flex items-center gap-1 mb-0.5">
+                  <span>🌿</span>
+                  <span>{isHindi ? 'जप करने से मिलने वाले लाभ:' : 'Spiritual Benefits:'}</span>
+                </span>
+                <p className="text-[11px] font-semibold text-emerald-900 pl-4 leading-relaxed">
+                  {spiritual.benefits}
+                </p>
+              </div>
+              <div className="grid grid-cols-2 gap-1.5 pt-1 border-t border-amber-200 text-xs">
+                <div className="bg-white/95 p-1.5 rounded-lg border border-purple-200">
+                  <span className="font-black text-purple-950 block text-[11px]">🎯 {isHindi ? 'जप सीमा:' : 'Count Limit:'}</span>
+                  <span className="font-bold text-purple-900 text-[11px]">{spiritual.jaapSima}</span>
+                </div>
+                <div className="bg-white/95 p-1.5 rounded-lg border border-amber-300">
+                  <span className="font-black text-amber-950 block text-[11px]">⏳ {isHindi ? 'कितने दिन करें:' : 'Duration:'}</span>
+                  <span className="font-bold text-amber-900 text-[11px]">{spiritual.kitneDin}</span>
+                </div>
+              </div>
+            </div>
+          );
+        })()}
       </div>
 
       {/* 2.5 SACRED JAP MODE SELECTOR & INDEPENDENT VOICE SWITCH */}
@@ -939,6 +1137,16 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         )}
       </div>
 
+      {/* 5. NATIVE BANNER AD ON JAAP CHANTING PAGE */}
+      <div className="w-full max-w-[360px] mx-auto mt-4 pt-1">
+        <AdMobNativeCard
+          language={language}
+          variant="compact"
+          slotName="Jaap Chanting Screen Bottom"
+          adIndex={0}
+        />
+      </div>
+
       {/* 5.5 CUSTOM TIMER INTERVAL MODAL */}
       {showCustomIntervalModal && (
         <div className="fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn">
@@ -1080,7 +1288,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
 
             <div className="flex items-center gap-2 my-1">
               <div className="h-px bg-orange-200 flex-1" />
-              <span className="text-[10px] font-bold text-gray-400 uppercase">{isHindi ? 'अथवा अपना मंत्र लिखें' : 'Or Enter Custom'}</span>
+              <span className="text-xs font-bold text-gray-400 uppercase">{isHindi ? 'अथवा अपना मंत्र लिखें' : 'Or Enter Custom'}</span>
               <div className="h-px bg-orange-200 flex-1" />
             </div>
 

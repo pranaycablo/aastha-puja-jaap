@@ -54,11 +54,15 @@ export const AutoUpdateModal: React.FC<AutoUpdateModalProps> = ({
           )}
 
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-2xl bg-amber-400/30 border border-amber-300/50 flex items-center justify-center text-2xl shadow-inner">
-              ✨
+            <div className="w-12 h-12 rounded-2xl p-0.5 bg-gradient-to-br from-amber-300 to-yellow-400 shadow-md ring-1 ring-yellow-200 shrink-0">
+              <img
+                src="/logo.png?v=5"
+                alt="Aastha"
+                className="w-full h-full object-contain rounded-2xl drop-shadow-md"
+              />
             </div>
             <div>
-              <span className="text-[10px] font-black uppercase tracking-widest bg-amber-400 text-orange-950 px-2 py-0.5 rounded">
+              <span className="text-xs font-black uppercase tracking-widest bg-amber-400 text-orange-950 px-2 py-0.5 rounded">
                 {isHindi ? 'नया संस्करण उपलब्ध' : 'NEW VERSION AVAILABLE'}
               </span>
               <h3 className="text-base sm:text-lg font-bold text-amber-100 mt-0.5">

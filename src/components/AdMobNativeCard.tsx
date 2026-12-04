@@ -70,7 +70,7 @@ export const AdMobNativeCard: React.FC<AdMobNativeCardProps> = ({
       title: isHindi ? 'शुद्ध आयुर्वेदिक तुलसी, गिलोय व अश्वगंधा' : 'Pure Ayurvedic Tulsi & Ashwagandha',
       advertiser: 'Ayur Sanjeevani • Google Ad Network',
       description: isHindi
-        ? 'रोग प्रतिरोधक क्षमता, दीर्घायु व मानसिक शांति हेतु १००% शुद्ध प्राकृतिक सात्विक औषधियां।'
+        ? 'रोग प्रतिरोधक क्षमता, दीर्घायु व मानसिक शांति हेतु 100% शुद्ध प्राकृतिक सात्विक औषधियां।'
         : 'Pure Himalayan herbs for physical vitality, calmness of mind and spiritual well-being.',
       callToAction: isHindi ? 'स्वास्थ्य लाभ ❯' : 'Learn More ❯',
       rating: '4.8 ★★★★★',
@@ -88,7 +88,7 @@ export const AdMobNativeCard: React.FC<AdMobNativeCardProps> = ({
 
   const handleAdClick = async () => {
     setIsClicked(true);
-    const targetUrl = 'https://play.google.com/store/apps/details?id=com.aasthapujajaap.app';
+    const targetUrl = 'https://play.google.com/store/apps/details?id=com.divyajaap.app';
     try {
       await Browser.open({ url: targetUrl });
     } catch {
@@ -100,11 +100,11 @@ export const AdMobNativeCard: React.FC<AdMobNativeCardProps> = ({
   if (variant === 'banner') {
     return (
       <div className="w-full max-w-lg mx-auto bg-amber-50/90 border border-orange-200 rounded-xl p-2.5 shadow-sm my-2">
-        <div className="flex items-center justify-between text-[10px] text-gray-500 mb-1">
+        <div className="flex items-center justify-between text-xs text-gray-500 mb-1">
           <span className="font-extrabold text-amber-800 bg-amber-200/70 px-1.5 py-0.2 rounded uppercase tracking-wider">
             {isHindi ? 'विज्ञापन' : 'Ad'} • AdMob
           </span>
-          <span className="text-[9px] font-mono text-gray-400 truncate max-w-[170px]">
+          <span className="text-xs font-mono text-gray-400 truncate max-w-[170px]">
             {ADMOB_SETTINGS.isTestMode ? `Test: ${adUnitId.slice(-10)}` : 'Live Ad'}
           </span>
         </div>
@@ -142,12 +142,12 @@ export const AdMobNativeCard: React.FC<AdMobNativeCardProps> = ({
           </span>
           <div className="min-w-0">
             <div className="flex items-center gap-1.5">
-              <span className="text-[9px] font-black bg-amber-500 text-white px-1.5 py-0.2 rounded uppercase">
+              <span className="text-xs font-black bg-amber-500 text-white px-1.5 py-0.2 rounded uppercase">
                 {isHindi ? 'विज्ञापन' : 'Ad'}
               </span>
               <h5 className="text-xs font-bold text-gray-900 truncate">{currentAd.title}</h5>
             </div>
-            <p className="text-[10px] text-gray-600 truncate">{currentAd.advertiser}</p>
+            <p className="text-xs text-gray-600 truncate">{currentAd.advertiser}</p>
           </div>
         </div>
         <button
@@ -166,14 +166,14 @@ export const AdMobNativeCard: React.FC<AdMobNativeCardProps> = ({
       {/* Ad Attribution Header */}
       <div className="flex items-center justify-between mb-2 pb-1.5 border-b border-orange-200/60">
         <div className="flex items-center gap-1.5">
-          <span className="bg-amber-500 text-white text-[10px] font-black px-1.5 py-0.5 rounded uppercase tracking-wider shadow-xs">
+          <span className="bg-amber-500 text-white text-xs font-black px-1.5 py-0.5 rounded uppercase tracking-wider shadow-xs">
             {currentAd.tag}
           </span>
           <span className="text-[11px] font-semibold text-amber-900 truncate">
             {currentAd.advertiser}
           </span>
         </div>
-        <div className="flex items-center gap-1 text-[10px] text-gray-400 font-mono">
+        <div className="flex items-center gap-1 text-xs text-gray-400 font-mono">
           <Info className="w-3 h-3 text-amber-700/60" />
           <span>{ADMOB_SETTINGS.isTestMode ? 'AdMob Test' : 'Google Ad'}</span>
         </div>
@@ -210,7 +210,7 @@ export const AdMobNativeCard: React.FC<AdMobNativeCardProps> = ({
       </div>
 
       {/* Ad Unit Id Hint for Developer/Owner */}
-      <div className="mt-2 pt-1 border-t border-orange-100 flex items-center justify-between text-[9px] text-gray-400">
+      <div className="mt-2 pt-1 border-t border-orange-100 flex items-center justify-between text-xs text-gray-400">
         <span>Google AdMob Slot: {slotName}</span>
         <span className="font-mono">ID: {adUnitId}</span>
       </div>

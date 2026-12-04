@@ -51,7 +51,7 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
             {isHindi ? 'दैनिक साधना सिद्धि व सांख्यिकी' : 'SACRED SADHANA STATS'}
           </span>
           <h2 className="text-xl font-bold text-amber-100 mt-0.5 break-words">
-            {userProfile.name} {isHindi ? 'जी का साधना विवरण' : "'s Sadhana Record"}
+            {userProfile.name} {isHindi ? 'का साधना विवरण' : "'s Sadhana Record"}
           </h2>
           <p className="text-xs text-orange-200 mt-1">
             {isHindi
@@ -72,7 +72,7 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
           <span className="text-xs font-bold text-orange-950 mt-1">
             {isHindi ? 'कुल पूर्ण मालाएं' : 'Total Malas'}
           </span>
-          <span className="text-[10px] text-amber-900/70 font-semibold mt-0.5">
+          <span className="text-xs text-amber-900/70 font-semibold mt-0.5">
             {isHindi ? 'आजीवन संकल्प' : 'All-time completed'}
           </span>
         </div>
@@ -86,7 +86,7 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
           <span className="text-xs font-bold text-orange-950 mt-1">
             {isHindi ? 'कुल मंत्र जाप' : 'Total Beads'}
           </span>
-          <span className="text-[10px] text-amber-900/70 font-semibold mt-0.5">
+          <span className="text-xs text-amber-900/70 font-semibold mt-0.5">
             {isHindi ? 'पवित्र मणके' : 'Total chants'}
           </span>
         </div>
@@ -104,7 +104,7 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
           </span>
           <p className="text-[11px] text-orange-900 font-medium mt-1 max-w-xs break-words">
             {isHindi
-              ? 'आपकी साधना निरंतर चल रही है। नित्य १ माला पूर्ण कर इसे अखंड बनाए रखें।'
+              ? 'आपकी साधना निरंतर चल रही है। नित्य 1 माला पूर्ण कर इसे अखंड बनाए रखें।'
               : 'Your sacred chanting streak is active. Keep it unbroken daily!'}
           </p>
         </div>

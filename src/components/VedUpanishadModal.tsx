@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { MantraItem, LanguageCode } from '../types';
 import { VED_UPANISHAD_GITA_MANTRAS } from '../data/vedUpanishadGitaData';
 import { UPANISHAD_COMPLETE_MANTRAS } from '../data/upanishadCompleteData';
@@ -31,6 +31,16 @@ export const VedUpanishadModal: React.FC<VedUpanishadModalProps> = ({
   const [activeTab, setActiveTab] = useState<'ved' | 'upanishad'>('ved');
   const [selectedItemId, setSelectedItemId] = useState<string>('ved-rig-nasadiya');
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
+  const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
+
+  React.useEffect(() => {
+    if (isOpen) {
+      if (scrollContainerRef.current) {
+        scrollContainerRef.current.scrollTop = 0;
+      }
+      window.scrollTo(0, 0);
+    }
+  }, [isOpen, activeTab, selectedItemId]);
 
   // Ved items from data
   const vedItems = React.useMemo(() => {
@@ -89,8 +99,8 @@ export const VedUpanishadModal: React.FC<VedUpanishadModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/65 backdrop-blur-xs flex items-center justify-center p-2 sm:p-4 animate-fadeIn">
-      <div className="bg-[#FFFDF9] border-2 border-orange-300 rounded-3xl max-w-xl w-full max-h-[94vh] flex flex-col shadow-2xl overflow-hidden select-none">
+    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+      <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
         {/* HEADER */}
         <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white flex items-center justify-between shadow-md">
           <div className="flex items-center gap-2">
@@ -100,7 +110,7 @@ export const VedUpanishadModal: React.FC<VedUpanishadModalProps> = ({
                 {isHi ? 'वेद व उपनिषद महासागर' : 'Vedas & Upanishads'}
               </h2>
               <p className="text-[11px] text-amber-100">
-                {isHi ? '४ वेद के ऋचाएं एवं प्रमुख उपनिषद' : 'Rig, Yajur, Sam, Atharva & Upanishads'}
+                {isHi ? '4 वेद के ऋचाएं एवं प्रमुख उपनिषद' : 'Rig, Yajur, Sam, Atharva & Upanishads'}
               </p>
             </div>
           </div>
@@ -123,7 +133,7 @@ export const VedUpanishadModal: React.FC<VedUpanishadModalProps> = ({
             }`}
           >
             <span>📜</span>
-            <span>{isHi ? '४ पवित्र वेद (Vedas)' : '4 Holy Vedas'}</span>
+            <span>{isHi ? '4 पवित्र वेद (Vedas)' : '4 Holy Vedas'}</span>
           </button>
           <button
             onClick={() => setActiveTab('upanishad')}
@@ -163,10 +173,10 @@ export const VedUpanishadModal: React.FC<VedUpanishadModalProps> = ({
         </div>
 
         {/* VED / UPANISHAD CONTENT VIEWER */}
-        <div className="p-3 sm:p-4 overflow-y-auto space-y-3 flex-1 scrollbar-thin">
+        <div ref={scrollContainerRef} className="p-3 sm:p-4 overflow-y-auto space-y-3 flex-1 scrollbar-thin">
           <div className="flex items-center justify-between gap-2 border-b border-orange-100 pb-2">
             <div>
-              <span className="text-[10px] font-black uppercase text-orange-800 bg-orange-100 px-2 py-0.5 rounded-md">
+              <span className="text-xs font-black uppercase text-orange-800 bg-orange-100 px-2 py-0.5 rounded-md">
                 {activeItem.categoryLabel || (activeTab === 'ved' ? 'वेद सूक्त' : 'उपनिषद')}
               </span>
               <h3 className="text-sm sm:text-base font-black text-orange-950 mt-1">
@@ -194,18 +204,28 @@ export const VedUpanishadModal: React.FC<VedUpanishadModalProps> = ({
             </p>
           </div>
 
-          {/* Meaning / Spiritual Commentary */}
-          {(activeItem.meaning || activeItem.siddhiVidhi) && (
-            <div className="bg-orange-50/80 p-3 rounded-2xl border border-orange-200 text-xs text-orange-950 space-y-1">
-              <strong className="flex items-center gap-1 font-bold text-orange-900 mb-0.5">
-                <Sparkles className="w-3.5 h-3.5 text-orange-600" />
-                <span>{isHi ? 'सरल हिन्दी भावार्थ व ज्ञान:' : 'Hindi Meaning & Wisdom:'}</span>
+          {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
+          <div className="bg-orange-50/90 p-3 rounded-2xl border border-orange-200 text-xs text-orange-950 space-y-2">
+            <div>
+              <strong className="flex items-center gap-1 font-bold text-emerald-900 mb-0.5">
+                <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+                <span>{isHi ? 'स्वाध्याय व पाठ से मिलने वाले लाभ:' : 'Spiritual Benefits:'}</span>
               </strong>
-              <p className="text-gray-700 leading-relaxed">
-                {activeItem.meaning || activeItem.siddhiVidhi}
+              <p className="text-emerald-950 font-medium leading-relaxed pl-4">
+                {activeItem.benefits || activeItem.siddhiVidhi || (isHi ? 'वैदिक ज्ञान, ब्रह्म चेतना, चित्त शुद्धि और मोक्ष मार्ग की प्राप्ति।' : 'Vedic wisdom, pure consciousness, inner clarity, and liberation.')}
               </p>
             </div>
-          )}
+            <div className="grid grid-cols-2 gap-1.5 pt-1.5 border-t border-orange-200/80 text-[11px]">
+              <div className="bg-white/90 p-1.5 rounded-lg border border-purple-200">
+                <span className="font-black text-purple-950 block">🎯 {isHi ? 'स्वाध्याय सीमा:' : 'Limit:'}</span>
+                <span className="font-bold text-purple-900">{activeItem.targetCountSiddhi || (isHi ? 'नित्य 1 सूक्त / शांतिपाठ' : '1 Sukta daily')}</span>
+              </div>
+              <div className="bg-white/90 p-1.5 rounded-lg border border-amber-300">
+                <span className="font-black text-amber-950 block">⏳ {isHi ? 'कितने दिन करें:' : 'Duration:'}</span>
+                <span className="font-bold text-amber-900">{activeItem.siddhiDays || (isHi ? 'नित्य जीवनपर्यंत' : 'Daily lifelong')}</span>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* BOTTOM ACTION */}

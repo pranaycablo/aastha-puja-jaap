@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { MantraItem, LanguageCode } from '../types';
 import { GITA_COMPLETE_MANTRAS } from '../data/gitaCompleteData';
 import { CHALISA_SUNDARKAND_MANTRAS } from '../data/chalisaSundarkandData';
@@ -38,6 +38,16 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
   const [activeTab, setActiveTab] = useState<'gita' | 'sundarkand' | 'ramayan' | 'stotram'>('gita');
   const [selectedItemId, setSelectedItemId] = useState<string>('gita-ch-1');
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
+  const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
+
+  React.useEffect(() => {
+    if (isOpen) {
+      if (scrollContainerRef.current) {
+        scrollContainerRef.current.scrollTop = 0;
+      }
+      window.scrollTo(0, 0);
+    }
+  }, [isOpen, activeTab, selectedItemId]);
   const [searchQuery, setSearchQuery] = useState('');
 
   // Sunderkand and Ramayan items
@@ -108,8 +118,8 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/65 backdrop-blur-xs flex items-center justify-center p-2 sm:p-4 animate-fadeIn">
-      <div className="bg-[#FFFDF9] border-2 border-orange-300 rounded-3xl max-w-xl w-full max-h-[94vh] flex flex-col shadow-2xl overflow-hidden select-none">
+    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+      <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
         {/* HEADER */}
         <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white flex items-center justify-between shadow-md">
           <div className="flex items-center gap-2">
@@ -145,10 +155,10 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
               <span className="text-xl">📖</span>
               <div className="text-left">
                 <div className="text-xs sm:text-sm font-black text-amber-100 flex items-center gap-1.5">
-                  <span>{isHi ? 'सम्पूर्ण ११ सनातन शास्त्र व वेद वाचन' : 'Complete 11 Scripture Canon Reader'}</span>
-                  <span className="bg-amber-400 text-slate-950 text-[9.5px] px-1.5 py-0.2 rounded-md font-black">PRO</span>
+                  <span>{isHi ? 'सम्पूर्ण 11 सनातन शास्त्र व वेद वाचन' : 'Complete 11 Scripture Canon Reader'}</span>
+                  <span className="bg-amber-400 text-slate-950 text-xs px-1.5 py-0.2 rounded-md font-black">PRO</span>
                 </div>
-                <div className="text-[10px] text-amber-200/90 font-normal">
+                <div className="text-xs text-amber-200/90 font-normal">
                   {isHi ? 'चार वेद • उपवेद • वेदांग • उपनिषद • महापुराण • दर्शन • नीतियां' : 'All 4 Vedas, Upanishads, 18 Puranas & Darshanas'}
                 </div>
               </div>
@@ -228,7 +238,7 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
         </div>
 
         {/* SCRIPTURE CONTENT DISPLAY */}
-        <div className="p-3 sm:p-4 overflow-y-auto space-y-3 flex-1 scrollbar-thin">
+        <div ref={scrollContainerRef} className="p-3 sm:p-4 overflow-y-auto space-y-3 flex-1 scrollbar-thin">
           
           {/* Divine Deity Darshan Murti Banner */}
           <DivineDeityDarshanCard
@@ -240,7 +250,7 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
 
           <div className="flex items-center justify-between gap-2 border-b border-orange-100 pb-2">
             <div>
-              <span className="text-[10px] font-black uppercase text-orange-800 bg-orange-100 px-2 py-0.5 rounded-md">
+              <span className="text-xs font-black uppercase text-orange-800 bg-orange-100 px-2 py-0.5 rounded-md">
                 {activeItem.categoryLabel || 'पवित्र ग्रन्थ'}
               </span>
               <h3 className="text-sm sm:text-base font-black text-orange-950 mt-1">
@@ -268,18 +278,28 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
             </p>
           </div>
 
-          {/* Meaning / Siddhi Vidhi */}
-          {(activeItem.meaning || activeItem.siddhiVidhi) && (
-            <div className="bg-orange-50/80 p-3 rounded-2xl border border-orange-200 text-xs text-orange-950 space-y-1">
-              <strong className="flex items-center gap-1 font-bold text-orange-900 mb-0.5">
-                <Sparkles className="w-3.5 h-3.5 text-orange-600" />
-                <span>{isHi ? 'भावार्थ व आध्यात्मिक महत्व:' : 'Significance & Translation:'}</span>
+          {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
+          <div className="bg-orange-50/90 p-3 rounded-2xl border border-orange-200 text-xs text-orange-950 space-y-2">
+            <div>
+              <strong className="flex items-center gap-1 font-bold text-emerald-900 mb-0.5">
+                <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+                <span>{isHi ? 'पाठ करने से मिलने वाले लाभ:' : 'Spiritual Benefits:'}</span>
               </strong>
-              <p className="text-gray-700 leading-relaxed">
-                {activeItem.meaning || activeItem.siddhiVidhi}
+              <p className="text-emerald-950 font-medium leading-relaxed pl-4">
+                {activeItem.benefits || activeItem.siddhiVidhi || (isHi ? 'परम आध्यात्मिक शांति, समस्त विघ्न बाधाओं का निवारण और आत्मिक उन्नति।' : 'Spiritual peace, removal of obstacles, and soul elevation.')}
               </p>
             </div>
-          )}
+            <div className="grid grid-cols-2 gap-1.5 pt-1.5 border-t border-orange-200/80 text-[11px]">
+              <div className="bg-white/90 p-1.5 rounded-lg border border-purple-200">
+                <span className="font-black text-purple-950 block">🎯 {isHi ? 'पाठ सीमा:' : 'Limit:'}</span>
+                <span className="font-bold text-purple-900">{activeItem.targetCountSiddhi || (isHi ? 'प्रतिदिन 1 या 3 पाठ' : '1 or 3 daily')}</span>
+              </div>
+              <div className="bg-white/90 p-1.5 rounded-lg border border-amber-300">
+                <span className="font-black text-amber-950 block">⏳ {isHi ? 'कितने दिन करें:' : 'Duration:'}</span>
+                <span className="font-bold text-amber-900">{activeItem.siddhiDays || (isHi ? '21 दिन या 41 दिवसीय संकल्प' : '21 or 41 Days')}</span>
+              </div>
+            </div>
+          </div>
 
           {/* Integrated Compact Native Ad for monetization */}
           <div className="pt-1">

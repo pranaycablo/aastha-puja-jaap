@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { UserProfile, LanguageCode, MantraItem } from '../types';
 import { notificationEngine, DivineNotification, NotificationCategory } from '../utils/notificationEngine';
 import { AdMobNativeCard } from './AdMobNativeCard';
@@ -98,8 +98,8 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
   const unreadCount = notifications.filter((n) => !n.read).length;
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-2.5 sm:p-4 select-none animate-fadeIn">
-      <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400/90 flex flex-col max-h-[92vh] overflow-hidden">
+    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
+      <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400/90 flex flex-col h-full overflow-hidden">
         {/* Pro Header */}
         <div className="bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white p-4 flex items-center justify-between border-b-2 border-amber-400/80 shadow-md">
           <div className="flex items-center gap-2.5">
@@ -110,7 +110,7 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
               <h2 className="text-base sm:text-lg font-black text-white flex items-center gap-2">
                 <span>{isHindi ? 'आस्था दैनिक सूचनाएं' : 'Aastha Daily Notifications'}</span>
                 {unreadCount > 0 && (
-                  <span className="text-[10px] bg-red-600 text-white px-2 py-0.5 rounded-full font-black shadow-xs ring-1 ring-white">
+                  <span className="text-xs bg-red-600 text-white px-2 py-0.5 rounded-full font-black shadow-xs ring-1 ring-white">
                     {unreadCount} {isHindi ? 'नया' : 'new'}
                   </span>
                 )}
@@ -204,7 +204,7 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
               <span>{isHindi ? 'दैनिक पावन मुहूर्त सूचनाएं सक्रिय हैं' : 'Daily divine reminders active'}</span>
             </span>
-            <span className="text-[10px] text-emerald-700 font-mono">100% Shastra Timed</span>
+            <span className="text-xs text-emerald-700 font-mono">100% Shastra Timed</span>
           </div>
         )}
 
@@ -212,7 +212,7 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
         <div className="px-4 py-2 bg-[#FFFDF9] border-b border-orange-100 flex items-center justify-between text-xs">
           <span className="text-orange-950 font-black flex items-center gap-1 truncate max-w-[220px]">
             <Sparkles className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-            <span>{userProfile.name ? `श्री ${userProfile.name} जी की सूचनाएं` : (isHindi ? 'दैनिक पावन सूचनाएं' : 'Divine Notifications')}</span>
+            <span>{userProfile.name ? `${userProfile.name} की सूचनाएं` : (isHindi ? 'दैनिक पावन सूचनाएं' : 'Divine Notifications')}</span>
           </span>
           <div className="flex items-center gap-3">
             {unreadCount > 0 && (
@@ -263,7 +263,7 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
                         <h4 className="text-xs sm:text-sm font-black text-amber-950 leading-tight">
                           {item.title}
                         </h4>
-                        <span className="text-[10px] text-amber-800 font-bold flex items-center gap-1 mt-0.5">
+                        <span className="text-xs text-amber-800 font-bold flex items-center gap-1 mt-0.5">
                           <Clock className="w-3 h-3 inline text-amber-600" />
                           <span>{item.timestamp}</span>
                         </span>
@@ -279,7 +279,7 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
                   </p>
 
                   <div className="flex items-center justify-between border-t border-amber-200/60 pt-2.5">
-                    <span className="text-[10px] font-black px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300/60 uppercase tracking-wider">
+                    <span className="text-xs font-black px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300/60 uppercase tracking-wider">
                       {item.muhurtaType === 'brahma'
                         ? (isHindi ? 'ब्रह्म मुहूर्त' : 'Brahma Muhurta')
                         : item.muhurtaType === 'madhyahna'
@@ -318,7 +318,7 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
         {/* Pro Footer */}
         <div className="p-3 bg-gradient-to-r from-orange-50 to-amber-50 border-t border-amber-200 flex items-center justify-between text-xs">
           <span className="text-[11px] text-orange-950 font-bold">
-            {isHindi ? 'दैनिक ५ पावन वेलाओं में स्वतः स्मरण' : 'Automated 5-Muhurta Reminders'}
+            {isHindi ? 'दैनिक 5 पावन वेलाओं में स्वतः स्मरण' : 'Automated 5-Muhurta Reminders'}
           </span>
           <button
             onClick={onClose}

@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+﻿import React, { useState, useMemo } from 'react';
 import { UserProfile, MantraItem, LanguageCode } from '../types';
 import { generateOfflineKundali, KundaliAnalysis } from '../utils/kundaliEngine';
 import { analyzeMobileNumber } from '../utils/ankaJyotishEngine';
@@ -11,7 +11,6 @@ import { PRELOADED_MANTRAS } from '../data/mantraDatabase';
 import { HastRekhaSection } from './HastRekhaSection';
 import { AnkaJyotishSection } from './AnkaJyotishSection';
 import { generateAndDownloadVedicReport } from '../utils/vedicReportPdfEngine';
-import { openPrintableAnkaReport } from '../utils/ankaGyanPdfGenerator';
 import {
   getYantrasForKundali,
   SacredYantraItem
@@ -20,6 +19,14 @@ import {
   getRecommendedGemstoneForKundali,
   GemstoneRecommendationResult
 } from '../data/ratnaScienceData';
+import {
+  calculateAvakahadaDetails,
+  calculateSadeSatiTimeline,
+  getLifeGuidanceNarrative,
+  AvakahadaChakraResult,
+  SadeSatiPhaseItem,
+  LifeGuidanceResult
+} from '../utils/reportNarrativeHelper';
 import {
   X,
   Sparkles,
@@ -51,9 +58,9 @@ import {
 export type JyotishTabType = 'kundali' | 'hastrekha' | 'ankajyotish' | 'samadhan';
 
 export interface KundaliReportTier {
-  id: 'tier2_mobile' | 'tier3_life' | 'tier4_wealth' | 'tier5_vip';
-  price: 19 | 91 | 197 | 1970;
-  expectedPages: 5 | 11 | 21 | 51;
+  id: string;
+  price: number;
+  expectedPages: number;
   labelHi: string;
   labelEn: string;
   badgeHi: string;
@@ -64,48 +71,37 @@ export interface KundaliReportTier {
 
 const KUNDALI_REPORT_TIERS: KundaliReportTier[] = [
   {
-    id: 'tier2_mobile',
+    id: 'tier1_free',
+    price: 0,
+    expectedPages: 2,
+    labelHi: 'निःशुल्क बेसिक कुण्डली एवं ग्रह स्थिति (फ्री संस्करण)',
+    labelEn: 'Basic Kundali & Planetary Positions (Free Version)',
+    badgeHi: 'निःशुल्क • संक्षिप्त',
+    icon: '🪐',
+    descHi: 'लग्न कुण्डली चक्र, नवग्रह स्थिति तालिका, राशि, नक्षत्र, शुभ रंग, अंक, रत्न व इष्ट देव की वैदिक गणना।',
+    highlightHi: '100% निःशुल्क • तुरंत डाउनलोड'
+  },
+  {
+    id: 'tier2_51pages',
     price: 19,
-    expectedPages: 5,
-    labelHi: 'संक्षिप्त कुण्डली व १० अंक विश्लेषण',
-    labelEn: 'Brief Kundali & 10 Digits Analysis',
-    badgeHi: '₹19 • ५ पृष्ठ PDF',
-    icon: '📜',
-    descHi: 'लग्न कुण्डली चक्र, ग्रह स्थिति, मूलांक-भाग्यांक, मोबाइल विश्लेषण व प्राथमिक शास्त्रोक्त उपाय।',
-    highlightHi: 'प्रवेशिका रिपोर्ट • तुरंत डाउनलोड'
-  },
-  {
-    id: 'tier3_life',
-    price: 91,
-    expectedPages: 11,
-    labelHi: 'सम्पूर्ण कुण्डली, वेद, शास्त्र, गुरु व अंकशास्त्र फलादेश',
-    labelEn: 'Complete Kundali, Veda, Shastra & Numerology',
-    badgeHi: '₹91 • ११ पृष्ठ PDF',
-    icon: '🕉️',
-    descHi: 'सम्पूर्ण कुण्डली, १२ भावों का विस्तृत फलादेश, नवग्रह तालिका, विंशोत्तरी दशा, गुरु कृपा, अंकशास्त्र व अचूक शास्त्र सम्मत उपाय।',
-    highlightHi: 'सर्वाधिक लोकप्रिय • संपूर्ण फलादेश'
-  },
-  {
-    id: 'tier4_wealth',
-    price: 197,
-    expectedPages: 21,
-    labelHi: 'महा-भाग्य, धन, करियर, विवाह व जीवन चक्र संहिता',
-    labelEn: 'Wealth, Career, Marriage & 21 Pages Treatise',
-    badgeHi: '₹197 • २१ पृष्ठ PDF',
-    icon: '💰',
-    descHi: 'धन योग, नौकरी/व्यवसाय विस्तार, दांपत्य जीवन, वर्षफल, अनुकूल-प्रतिकूल समयावधि व ३६५ दिवसीय सुरक्षा कवच।',
-    highlightHi: 'विस्तृत संहिता • २१ पृष्ठ'
-  },
-  {
-    id: 'tier5_vip',
-    price: 1970,
     expectedPages: 51,
-    labelHi: 'VIP पूर्ण व्यक्तिगत कुण्डली व महा-सुझाव संहिता',
-    labelEn: 'VIP Master Kundali & Shastric Treatise',
-    badgeHi: 'VIP ₹1970 • ५१ पृष्ठ PDF',
+    labelHi: 'सम्पूर्ण वैदिक महा-कुण्डली एवं भविष्य संहिता',
+    labelEn: 'Complete Vedic Kundali & Future Shastra',
+    badgeHi: '₹19 • सम्पूर्ण कुण्डली',
+    icon: '📜',
+    descHi: 'सम्पूर्ण महाग्रंथ—अवकहड़ा चक्र, 12 भावों का गहन फलादेश, 9 ग्रह विश्लेषण, 120 वर्षीय विंशोत्तरी दशा व साढ़े साती, अंकशास्त्र, वास्तु शास्त्र, क्या करें-क्या न करें, व भविष्य रोडमैप।',
+    highlightHi: '₹19 में सम्पूर्ण • सर्वाधिक लोकप्रिय'
+  },
+  {
+    id: 'tier3_54pages',
+    price: 97,
+    expectedPages: 54,
+    labelHi: 'सम्पूर्ण जीवन दिव्य अमृत संहिता (अल्ट्रा-प्रीमियम महा-रिपोर्ट)',
+    labelEn: 'Ultra-Premium Divine Amrit Samhita',
+    badgeHi: '₹97 • VIP अमृत संहिता',
     icon: '👑',
-    descHi: 'महर्षि पराशर पद्धति आधारित ५१ पृष्ठों का महाग्रंथ—सम्पूर्ण जीवन फलादेश, रत्न, रुद्राक्ष, सिद्ध मंत्र, इष्ट देव साधना व VIP व्यक्तिगत परामर्श।',
-    highlightHi: 'VIP महाग्रंथ • ५१ पृष्ठ'
+    descHi: 'सम्पूर्ण महाग्रंथ—सम्पूर्ण फलादेश के साथ षोडशवर्ग (D1-D60), अष्टकवर्ग, केपी सब-लॉर्ड्स, आगामी 5 वर्षों का मासिक रोडमैप व विस्तृत 16-दिशा वास्तु ब्लूप्रिंट।',
+    highlightHi: 'अल्ट्रा प्रीमियम • सम्पूर्ण'
   }
 ];
 
@@ -115,6 +111,7 @@ interface KundaliSamadhanModalProps {
   userProfile: UserProfile;
   onSelectMantraAndStartJaap: (mantra: MantraItem) => void;
   onEditProfile: () => void;
+  onUpdateProfile?: (profile: UserProfile) => void;
   language?: LanguageCode;
   initialTab?: JyotishTabType;
   onOpenAllYantras?: () => void;
@@ -127,6 +124,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   userProfile,
   onSelectMantraAndStartJaap,
   onEditProfile,
+  onUpdateProfile,
   language = 'hi',
   initialTab = 'kundali',
   onOpenAllYantras,
@@ -145,17 +143,75 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [expandedItemId, setExpandedItemId] = useState<string | null>(null);
 
-  // Unlocked Tiers State (persisted in LocalStorage)
+  // Quick Inline Birth Details State for Immediate Free Kundali View
+  const [quickName, setQuickName] = useState<string>(userProfile.name || '');
+  const [quickDob, setQuickDob] = useState<string>(userProfile.dob || '');
+  const [quickTime, setQuickTime] = useState<string>(userProfile.birthTime || '12:00');
+  const [quickPlace, setQuickPlace] = useState<string>(userProfile.birthPlace || userProfile.address || '');
+  const [quickGotra, setQuickGotra] = useState<string>(userProfile.gotra || '');
+  const [quickErrors, setQuickErrors] = useState<{ name?: boolean; dob?: boolean; place?: boolean }>({});
+  const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
+
+  // Always scroll to top when modal opens or active tab changes
+  React.useEffect(() => {
+    if (isOpen) {
+      if (scrollContainerRef.current) {
+        scrollContainerRef.current.scrollTop = 0;
+      }
+      window.scrollTo(0, 0);
+    }
+  }, [isOpen, activeTab]);
+
+  React.useEffect(() => {
+    if (userProfile.dob) setQuickDob(userProfile.dob);
+    if (userProfile.name) setQuickName(userProfile.name);
+    if (userProfile.birthTime) setQuickTime(userProfile.birthTime);
+    if (userProfile.birthPlace || userProfile.address) setQuickPlace(userProfile.birthPlace || userProfile.address || '');
+    if (userProfile.gotra) setQuickGotra(userProfile.gotra);
+  }, [userProfile]);
+
+  const handleQuickSubmitBirthDetails = () => {
+    const isNameInvalid = !quickName.trim() || quickName.trim() === 'साधक' || quickName.trim() === 'भक्त' || quickName.trim() === 'Devotee';
+    const isDobInvalid = !quickDob.trim();
+    const isPlaceInvalid = !quickPlace.trim();
+
+    if (isNameInvalid || isDobInvalid || isPlaceInvalid) {
+      setQuickErrors({
+        name: isNameInvalid,
+        dob: isDobInvalid,
+        place: isPlaceInvalid
+      });
+      return;
+    }
+    setQuickErrors({});
+
+    const updated: UserProfile = {
+      ...userProfile,
+      name: quickName.trim(),
+      dob: quickDob.trim(),
+      birthTime: quickTime.trim() || '12:00',
+      birthPlace: quickPlace.trim(),
+      address: quickPlace.trim(),
+      gotra: quickGotra.trim() || userProfile.gotra || '',
+      isProfileSet: true
+    };
+    try {
+      localStorage.setItem('divya_jaap_profile', JSON.stringify(updated));
+    } catch (e) {}
+    onUpdateProfile?.(updated);
+  };
+
+  // Unlocked Tiers State (persisted in LocalStorage, Tier 1 Free always unlocked)
   const [unlockedTiers, setUnlockedTiers] = useState<Record<string, boolean>>(() => {
     try {
       const saved = localStorage.getItem('divya_jaap_unlocked_tiers');
       if (saved) {
-        return JSON.parse(saved);
+        return { tier1_free: true, ...JSON.parse(saved) };
       }
     } catch (e) {
       console.warn('LocalStorage error:', e);
     }
-    return {};
+    return { tier1_free: true };
   });
 
   // Phone input for report
@@ -173,26 +229,45 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   const [pdfProgressStatus, setPdfProgressStatus] = useState<string>('');
   const [downloadSuccessModal, setDownloadSuccessModal] = useState<boolean>(false);
 
-  // Generate Real Offline Kundali - strictly requires real user birth date
+  // Generate Real Offline Kundali - strictly requires real user birth date, name, and birth place
   const kundali = useMemo<KundaliAnalysis | null>(() => {
-    if (!userProfile.dob || !userProfile.dob.trim()) {
+    const hasName = Boolean(
+      userProfile.name &&
+      userProfile.name.trim().length > 0 &&
+      userProfile.name !== 'साधक' &&
+      userProfile.name !== 'भक्त' &&
+      userProfile.name !== 'Devotee'
+    );
+    const hasDob = Boolean(userProfile.dob && userProfile.dob.trim().length > 0);
+    const hasLocation = Boolean(
+      (userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) ||
+      (userProfile.address && userProfile.address.trim().length > 0)
+    );
+
+    // STRICT SHASTRA RULE: If Name, DOB, or Birth Location is missing, Kundali MUST NOT be created!
+    if (!hasName || !hasDob || !hasLocation) {
       return null;
     }
+
     return generateOfflineKundali(
-      userProfile.name && userProfile.name !== 'साधक' ? userProfile.name : (isHi ? 'भक्त' : 'Devotee'),
-      userProfile.dob,
-      userProfile.birthTime || '06:00',
-      userProfile.birthPlace || userProfile.address || (isHi ? 'वाराणसी (काशी)' : 'Varanasi')
+      userProfile.name.trim(),
+      userProfile.dob.trim(),
+      userProfile.birthTime || '12:00',
+      (userProfile.birthPlace || userProfile.address || '').trim()
     );
-  }, [userProfile.name, userProfile.dob, userProfile.birthTime, userProfile.birthPlace, userProfile.address, isHi]);
+  }, [userProfile.name, userProfile.dob, userProfile.birthTime, userProfile.birthPlace, userProfile.address]);
 
   // Specific tailored Yantras matching Kundali Lagna, Moon Sign & Doshas
   const recommendedYantras = useMemo<SacredYantraItem[]>(() => {
-    if (!kundali) return [];
+    if (!kundali || !kundali.doshAnalysis) return [];
     const doshas: string[] = [];
-    if (kundali.doshAnalysis.manglikStatus.includes('मांगलिक')) doshas.push('मांगलिक दोष');
-    if (!kundali.doshAnalysis.kaalSarpType.includes('नहीं')) doshas.push('कालसर्प योग');
-    if (kundali.doshAnalysis.sadeSatiStatus.includes('साढ़ेसाती') || kundali.doshAnalysis.sadeSatiStatus.includes('ढैय्या')) {
+    if (kundali.doshAnalysis.isManglik || (kundali.doshAnalysis.manglikSeverity && kundali.doshAnalysis.manglikSeverity.includes('मांगलिक') && !kundali.doshAnalysis.manglikSeverity.includes('नहीं'))) {
+      doshas.push('मांगलिक दोष');
+    }
+    if (kundali.doshAnalysis.hasKaalSarp || (kundali.doshAnalysis.kaalSarpType && !kundali.doshAnalysis.kaalSarpType.includes('नहीं'))) {
+      doshas.push('कालसर्प योग');
+    }
+    if (kundali.doshAnalysis.sadeSatiStatus && (kundali.doshAnalysis.sadeSatiStatus.includes('साढ़ेसाती') || kundali.doshAnalysis.sadeSatiStatus.includes('ढैय्या'))) {
       doshas.push('शनि साढ़ेसाती');
     }
     return getYantrasForKundali(kundali.lagnaSign, kundali.moonSign, doshas);
@@ -200,11 +275,33 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
 
   // Specific tailored Gemstone (Bhagya Ratna) recommendation
   const gemstoneRecommendation = useMemo<GemstoneRecommendationResult | null>(() => {
-    if (!kundali) return null;
+    if (!kundali || !kundali.doshAnalysis) return null;
     const doshas: string[] = [];
-    if (kundali.doshAnalysis.manglikStatus.includes('मांगलिक')) doshas.push('मांगलिक');
+    if (kundali.doshAnalysis.isManglik || (kundali.doshAnalysis.manglikSeverity && kundali.doshAnalysis.manglikSeverity.includes('मांगलिक') && !kundali.doshAnalysis.manglikSeverity.includes('नहीं'))) {
+      doshas.push('मांगलिक');
+    }
     return getRecommendedGemstoneForKundali(kundali.lagnaSign, kundali.moonSign, doshas);
   }, [kundali]);
+
+  // Avakahada Chakra details (Paya, Varna, Yoni, Gana, Nadi, etc.)
+  const avakahada = useMemo<AvakahadaChakraResult | null>(() => {
+    if (!kundali || !userProfile.dob) return null;
+    return calculateAvakahadaDetails(kundali, userProfile.dob);
+  }, [kundali, userProfile.dob]);
+
+  // Shani Sade Sati 3-cycle timeline spanning ~90 years
+  const sadeSatiTimeline = useMemo<SadeSatiPhaseItem[]>(() => {
+    if (!kundali || !userProfile.dob) return [];
+    return calculateSadeSatiTimeline(kundali.moonSign, userProfile.dob);
+  }, [kundali, userProfile.dob]);
+
+  // Deep life status, mistakes to avoid, decision matrix & future roadmap
+  const lifeNarrative = useMemo<LifeGuidanceResult | null>(() => {
+    if (!kundali) return null;
+    return getLifeGuidanceNarrative(kundali, userProfile.name || 'साधक');
+  }, [kundali, userProfile.name]);
+
+  const [activeLifeSection, setActiveLifeSection] = useState<'all' | 'mistakes' | 'decisions' | 'status' | 'roadmap' | 'timelines'>('all');
 
   // Filter Samasya Samadhan Items
   const filteredSamadhanList = useMemo(() => {
@@ -224,20 +321,29 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   if (!isOpen) return null;
 
   const handleStartJaapFromSamadhan = (mantraId: string) => {
-    const found = PRELOADED_MANTRAS.find((m) => m.id === mantraId) || PRELOADED_MANTRAS[0];
-    onSelectMantraAndStartJaap(found);
-    onClose();
+    try {
+      const found = PRELOADED_MANTRAS.find((m) => m.id === mantraId) || PRELOADED_MANTRAS[0];
+      if (onSelectMantraAndStartJaap) {
+        onSelectMantraAndStartJaap(found);
+      }
+      onClose?.();
+    } catch (err) {
+      console.warn('handleStartJaapFromSamadhan error:', err);
+      onClose?.();
+    }
   };
 
   const handleSelectReportTier = (tier: KundaliReportTier) => {
-    if (!userProfile.dob || !userProfile.dob.trim()) {
-      alert(isHi ? 'कृपया कुण्डली रिपोर्ट बनाने के लिए अपनी जन्म तिथि दर्ज करें।' : 'Please enter your birth date for the report.');
-      onClose();
-      onEditProfile();
+    const hasName = Boolean(userProfile.name && userProfile.name.trim().length > 0 && userProfile.name !== 'साधक' && userProfile.name !== 'भक्त' && userProfile.name !== 'Devotee');
+    const hasDob = Boolean(userProfile.dob && userProfile.dob.trim().length > 0);
+    const hasLocation = Boolean((userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) || (userProfile.address && userProfile.address.trim().length > 0));
+
+    if (!hasName || !hasDob || !hasLocation) {
+      alert(isHi ? '⚠️ कुण्डली गणना के लिए कृपया पहले नाम, जन्म तिथि एवं जन्म स्थान दर्ज करें।' : 'Please enter Name, Date of Birth, and Birth Place first.');
       return;
     }
 
-    if (unlockedTiers[tier.id]) {
+    if (tier.price === 0 || unlockedTiers[tier.id]) {
       startPdfGeneration(tier);
       return;
     }
@@ -292,22 +398,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
     }
   };
 
-  const handleOpenPrintableView = (tier: KundaliReportTier) => {
-    const validPhone = (phoneForReport || userProfile.phone || '').replace(/\D/g, '');
-    openPrintableAnkaReport({
-      tier: tier.id as any,
-      titleHi: tier.labelHi,
-      subtitleHi: tier.descHi,
-      userName: userProfile.name || (isHi ? 'जातक' : 'Devotee'),
-      phone: validPhone,
-      dob: userProfile.dob || '',
-      birthTime: userProfile.birthTime || '06:00',
-      ishtDevta: userProfile.ishtDevta || (isHi ? 'भगवान शिव (महादेव)' : 'Lord Shiva'),
-      mobileAnalysis: analyzeMobileNumber(validPhone || '0000000000')
-    });
-  };
-
-  const handleCopyUPI = (upiId: string = 'aasthajaap@upi') => {
+  const handleCopyUPI = (upiId: string = 'aasthapoojajap@naviaxis') => {
     try {
       navigator.clipboard.writeText(upiId);
       setCopiedUpi(true);
@@ -318,8 +409,8 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-2.5 sm:p-4 animate-fadeIn">
-      <div className="bg-[#FFFDF9] border-2 border-orange-300 rounded-3xl max-w-lg w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden select-none">
+    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+      <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
         {/* HEADER */}
         <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-700 text-white flex items-center justify-between shadow-md">
           <div className="flex items-center gap-2">
@@ -328,8 +419,8 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
               <h2 className="text-sm sm:text-base font-black tracking-wide">
                 {isHi ? 'कुण्डली दर्शन व समस्या समाधान' : 'Kundali & Problem Solutions'}
               </h2>
-              <span className="text-[10px] text-amber-100 font-semibold">
-                {isHi ? '१००% वास्तविक शास्त्र सम्मत कुण्डली व वैदिक उपाय' : 'Authentic Vedic Astrological Solutions'}
+              <span className="text-xs text-amber-100 font-semibold">
+                {isHi ? '100% वास्तविक शास्त्र सम्मत कुण्डली व वैदिक उपाय' : 'Authentic Vedic Astrological Solutions'}
               </span>
             </div>
           </div>
@@ -393,37 +484,143 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
         </div>
 
         {/* SCROLLABLE BODY */}
-        <div className="p-3 sm:p-4 overflow-y-auto space-y-3.5 flex-1 scrollbar-thin">
+        <div ref={scrollContainerRef} className="p-3 sm:p-4 overflow-y-auto space-y-3.5 flex-1 scrollbar-thin">
           {/* ======================================================== */}
           {/* TAB 1: REAL OFFLINE KUNDALI, REPORT HUB & GRAHA REMEDIES */}
           {/* ======================================================== */}
           {activeTab === 'kundali' && (
             <div className="space-y-3 animate-fadeIn">
               {!kundali ? (
-                <div className="bg-gradient-to-br from-amber-50 to-orange-50 border-2 border-orange-300 rounded-3xl p-6 text-center space-y-4 shadow-sm my-2">
-                  <div className="w-16 h-16 rounded-2xl bg-amber-500/20 text-3xl flex items-center justify-center mx-auto shadow-inner">
+                <div className="bg-gradient-to-br from-amber-50 to-orange-50 border-2 border-orange-300 rounded-3xl p-5 text-center space-y-3.5 shadow-sm my-2">
+                  <div className="w-14 h-14 rounded-2xl bg-amber-500/20 text-3xl flex items-center justify-center mx-auto shadow-inner">
                     🪐
                   </div>
                   <div className="space-y-1">
+                    <span className="text-xs font-black uppercase tracking-wider bg-orange-600 text-white px-2.5 py-0.5 rounded-full inline-block">
+                      100% निःशुल्क बेसिक कुण्डली
+                    </span>
                     <h3 className="text-base sm:text-lg font-black text-orange-950">
-                      {isHi ? 'वास्तविक जन्म विवरण आवश्यक है' : 'Real Birth Details Required'}
+                      {isHi ? 'जन्म विवरण दर्ज करें' : 'Enter Birth Details'}
                     </h3>
                     <p className="text-xs text-stone-600 leading-relaxed max-w-sm mx-auto">
                       {isHi
-                        ? 'सनातन वैदिक ज्योतिष सिद्धांत के अनुसार बिना वास्तविक जन्म तिथि, समय व स्थान के ग्रह स्थिति अथवा कुण्डली फलादेश पूर्णतः निराधार होता है। कृपया अपना सही विवरण दर्ज करें।'
-                        : 'Authentic Vedic astrology requires your real date of birth, time, and birthplace for precise planetary calculations.'}
+                        ? 'नाम, जन्म तिथि एवं जन्म स्थान दर्ज करते ही आपकी कुण्डली तुरंत स्क्रीन पर दिखेगी।'
+                        : 'Enter your Name, Date of Birth, and Birth Location to instantly view your Kundali.'}
                     </p>
                   </div>
-                  <button
-                    onClick={() => {
-                      onClose();
-                      onEditProfile();
-                    }}
-                    className="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-orange-600 via-amber-600 to-orange-600 text-white font-black text-sm shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2"
-                  >
-                    <span>✍️</span>
-                    <span>{isHi ? 'अपनी जन्म पत्रिका विवरण भरें' : 'Enter Your Birth Details'}</span>
-                  </button>
+
+                  {/* Inline Quick Form for Immediate Free Kundali */}
+                  <div className="bg-white/95 border border-orange-200 rounded-2xl p-3.5 space-y-2.5 text-left max-w-sm mx-auto shadow-2xs">
+                    <div>
+                      <label className="text-[11px] font-bold text-orange-950 block mb-0.5">
+                        {isHi ? 'आपका शुभ नाम' : 'Full Name'}
+                      </label>
+                      <input
+                        type="text"
+                        value={quickName}
+                        onChange={(e) => {
+                          setQuickName(e.target.value);
+                          if (quickErrors.name) setQuickErrors(prev => ({ ...prev, name: false }));
+                        }}
+                        placeholder={isHi ? 'उदा. राहुल शर्मा' : 'e.g. Rahul Sharma'}
+                        className={`w-full px-3 py-2 text-xs rounded-xl border transition-all ${
+                          quickErrors.name
+                            ? 'border-red-500 ring-2 ring-red-400 bg-red-50/70 text-red-950 placeholder-red-400'
+                            : 'border-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-500 bg-white'
+                        }`}
+                      />
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-2">
+                      <div>
+                        <label className="text-[11px] font-bold text-orange-950 block mb-0.5">
+                          {isHi ? 'जन्म तिथि' : 'Birth Date'}
+                        </label>
+                        <input
+                          type="date"
+                          value={quickDob}
+                          onChange={(e) => {
+                            setQuickDob(e.target.value);
+                            if (quickErrors.dob) setQuickErrors(prev => ({ ...prev, dob: false }));
+                          }}
+                          className={`w-full px-2.5 py-1.5 text-xs rounded-xl border transition-all ${
+                            quickErrors.dob
+                              ? 'border-red-500 ring-2 ring-red-400 bg-red-50/70 text-red-950'
+                              : 'border-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-500 bg-white'
+                          }`}
+                        />
+                      </div>
+
+                      <div>
+                        <label className="text-[11px] font-bold text-orange-950 block mb-0.5">
+                          {isHi ? 'जन्म समय' : 'Birth Time'}
+                        </label>
+                        <input
+                          type="time"
+                          value={quickTime}
+                          onChange={(e) => setQuickTime(e.target.value)}
+                          className="w-full px-2.5 py-1.5 text-xs rounded-xl border border-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-500 bg-white"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-2">
+                      <div>
+                        <label className="text-[11px] font-bold text-orange-950 block mb-0.5">
+                          {isHi ? 'जन्म स्थान' : 'Birth Place'}
+                        </label>
+                        <input
+                          type="text"
+                          value={quickPlace}
+                          onChange={(e) => {
+                            setQuickPlace(e.target.value);
+                            if (quickErrors.place) setQuickErrors(prev => ({ ...prev, place: false }));
+                          }}
+                          placeholder={isHi ? 'उदा. वाराणसी' : 'e.g. Varanasi'}
+                          className={`w-full px-2.5 py-1.5 text-xs rounded-xl border transition-all ${
+                            quickErrors.place
+                              ? 'border-red-500 ring-2 ring-red-400 bg-red-50/70 text-red-950 placeholder-red-400'
+                              : 'border-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-500 bg-white'
+                          }`}
+                        />
+                      </div>
+
+                      <div>
+                        <label className="text-[11px] font-bold text-orange-950 block mb-0.5">
+                          {isHi ? 'गोत्र' : 'Gotra'}
+                        </label>
+                        <input
+                          type="text"
+                          value={quickGotra}
+                          onChange={(e) => setQuickGotra(e.target.value)}
+                          placeholder={isHi ? 'उदा. भारद्वाज' : 'e.g. Kashyap'}
+                          className="w-full px-2.5 py-1.5 text-xs rounded-xl border border-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-500 bg-white"
+                        />
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={handleQuickSubmitBirthDetails}
+                      className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-1.5 mt-1"
+                    >
+                      <span>✨</span>
+                      <span>{isHi ? 'तुरंत निःशुल्क बेसिक कुण्डली देखें' : 'View Free Basic Kundali Now'}</span>
+                    </button>
+                  </div>
+
+                  <div className="pt-1">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        onClose();
+                        onEditProfile();
+                      }}
+                      className="text-xs text-orange-800 hover:underline font-bold"
+                    >
+                      {isHi ? 'विस्तृत प्रोफाइल सेटअप खोलें ➔' : 'Open Detailed Profile Setup ➔'}
+                    </button>
+                  </div>
                 </div>
               ) : (
                 <>
@@ -432,7 +629,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                 <div>
                   <div className="flex items-center gap-1.5 mb-1">
                     <span className="text-base font-black text-orange-950">{kundali.name}</span>
-                    <span className="text-[10px] font-bold px-2 py-0.2 rounded-full bg-orange-600 text-white">
+                    <span className="text-xs font-bold px-2 py-0.2 rounded-full bg-orange-600 text-white">
                       {kundali.lagnaSign}
                     </span>
                   </div>
@@ -465,7 +662,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
               </div>
 
               {/* Shastric Information Integrity Note */}
-              <div className="bg-amber-50/90 border border-amber-300 rounded-xl p-2.5 text-[10.5px] text-amber-950 font-medium flex items-center gap-1.5 shadow-2xs">
+              <div className="bg-amber-50/90 border border-amber-300 rounded-xl p-2.5 text-xs text-amber-950 font-medium flex items-center gap-1.5 shadow-2xs">
                 <span>📜</span>
                 <span>
                   {isHi
@@ -474,24 +671,47 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                 </span>
               </div>
 
+              {/* 🌟 100% FREE BASIC KUNDALI HERO STRIP */}
+              <div className="bg-gradient-to-r from-emerald-700 via-teal-700 to-emerald-800 text-white rounded-2xl p-3 shadow-sm flex items-center justify-between gap-2 border border-emerald-500/50">
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <span className="text-2xl shrink-0 p-1 rounded-xl bg-white/10">🪐</span>
+                  <div className="min-w-0">
+                    <span className="text-xs font-black uppercase tracking-wider bg-emerald-300 text-stone-950 px-2 py-0.5 rounded-full inline-block">
+                      {isHi ? '100% निःशुल्क बेसिक कुण्डली' : '100% Free Basic Kundali'}
+                    </span>
+                    <h3 className="text-xs sm:text-sm font-black text-amber-100 truncate">
+                      {isHi ? 'लग्न चक्र, ग्रह स्थिति व संक्षिप्त फलादेश' : 'Lagna Chart, Planets & Free Summary'}
+                    </h3>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleSelectReportTier(KUNDALI_REPORT_TIERS[0])}
+                  className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-300 to-yellow-400 hover:brightness-105 active:scale-95 text-stone-950 font-black text-xs shadow-xs shrink-0 flex items-center gap-1 border border-amber-500"
+                >
+                  <Download className="w-3.5 h-3.5" />
+                  <span>{isHi ? 'फ्री PDF' : 'Free PDF'}</span>
+                </button>
+              </div>
+
               {/* RASHI & NAKSHATRA HIGHLIGHT PILLS */}
               <div className="grid grid-cols-3 gap-1.5 text-center">
                 <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
-                  <span className="text-[9.5px] font-bold text-gray-500 uppercase block">{isHi ? 'लग्न' : 'Ascendant'}</span>
+                  <span className="text-xs font-bold text-gray-500 uppercase block">{isHi ? 'लग्न' : 'Ascendant'}</span>
                   <span className="text-xs font-black text-orange-950 block">{kundali.lagnaSign.split('(')[0]}</span>
-                  <span className="text-[9px] text-orange-700 font-bold">{isHi ? `स्वामी: ${kundali.lagnaLord}` : kundali.lagnaLord}</span>
+                  <span className="text-xs text-orange-700 font-bold">{isHi ? `स्वामी: ${kundali.lagnaLord}` : kundali.lagnaLord}</span>
                 </div>
 
                 <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
-                  <span className="text-[9.5px] font-bold text-gray-500 uppercase block">{isHi ? 'चन्द्र राशि' : 'Moon Sign'}</span>
+                  <span className="text-xs font-bold text-gray-500 uppercase block">{isHi ? 'चन्द्र राशि' : 'Moon Sign'}</span>
                   <span className="text-xs font-black text-orange-950 block">{kundali.moonSign.split('(')[0]}</span>
-                  <span className="text-[9px] text-orange-700 font-bold">{isHi ? `स्वामी: ${kundali.moonSignLord}` : kundali.moonSignLord}</span>
+                  <span className="text-xs text-orange-700 font-bold">{isHi ? `स्वामी: ${kundali.moonSignLord}` : kundali.moonSignLord}</span>
                 </div>
 
                 <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
-                  <span className="text-[9.5px] font-bold text-gray-500 uppercase block">{isHi ? 'नक्षत्र' : 'Nakshatra'}</span>
+                  <span className="text-xs font-bold text-gray-500 uppercase block">{isHi ? 'नक्षत्र' : 'Nakshatra'}</span>
                   <span className="text-xs font-black text-orange-950 block">{kundali.nakshatra}</span>
-                  <span className="text-[9px] text-orange-700 font-bold">{isHi ? `चरण: ${kundali.charan}` : `Padas: ${kundali.charan}`}</span>
+                  <span className="text-xs text-orange-700 font-bold">{isHi ? `चरण: ${kundali.charan}` : `Padas: ${kundali.charan}`}</span>
                 </div>
               </div>
 
@@ -506,37 +726,43 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                       <h3 className="text-xs sm:text-sm font-black text-orange-950">
                         {isHi ? 'सम्पूर्ण कुण्डली व वेद-शास्त्र फलादेश रिपोर्ट (PDF)' : 'Complete Vedic Kundali Report (PDF)'}
                       </h3>
-                      <p className="text-[10px] text-orange-800 font-bold">
+                      <p className="text-xs text-orange-800 font-bold">
                         {isHi
-                          ? '५ से ५१ पृष्ठों की १००% प्रामाणिक, विस्तृत PDF रिपोर्ट तुरंत प्राप्त करें'
-                          : '5 to 51 Pages Comprehensive Shastric PDF Report'}
+                          ? '100% प्रामाणिक, विस्तृत कुण्डली रिपोर्ट तुरंत प्राप्त करें'
+                          : 'Comprehensive Shastric PDF Report'}
                       </p>
                     </div>
                   </div>
-                  <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-emerald-600 text-white shadow-xs">
+                  <span className="text-xs font-black px-2 py-0.5 rounded-full bg-emerald-600 text-white shadow-xs">
                     शुद्ध हिंदी
                   </span>
                 </div>
 
-                {/* 4 TIERS DISPLAY CARDS */}
+                {/* 5 TIERS DISPLAY CARDS */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {KUNDALI_REPORT_TIERS.map((tier) => {
-                    const isUnlocked = unlockedTiers[tier.id];
+                    const isUnlocked = unlockedTiers[tier.id] || tier.price === 0;
                     return (
                       <div
                         key={tier.id}
                         className={`rounded-2xl border-2 p-2.5 flex flex-col justify-between transition-all ${
-                          tier.price === 91
+                          tier.price === 0
+                            ? 'bg-gradient-to-br from-emerald-50 via-teal-50 to-green-100/70 border-emerald-400 shadow-sm ring-1 ring-emerald-300 sm:col-span-2'
+                            : tier.price === 91
                             ? 'bg-gradient-to-br from-orange-50 via-amber-50 to-orange-100/70 border-orange-400 shadow-sm ring-1 ring-orange-300'
                             : 'bg-white border-orange-200 hover:border-orange-300 shadow-xs'
                         }`}
                       >
                         <div className="space-y-1">
                           <div className="flex items-center justify-between gap-1">
-                            <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-orange-600 text-white">
+                            <span className={`text-xs font-black px-2 py-0.5 rounded-full text-white ${
+                              tier.price === 0 ? 'bg-emerald-600' : 'bg-orange-600'
+                            }`}>
                               {tier.badgeHi}
                             </span>
-                            <span className="text-[9.5px] font-bold text-amber-800">
+                            <span className={`text-xs font-bold ${
+                              tier.price === 0 ? 'text-emerald-800' : 'text-amber-800'
+                            }`}>
                               {tier.highlightHi}
                             </span>
                           </div>
@@ -545,14 +771,14 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                             {tier.icon} {tier.labelHi}
                           </h4>
 
-                          <p className="text-[10.5px] text-gray-600 leading-tight">
+                          <p className="text-xs text-gray-600 leading-tight">
                             {tier.descHi}
                           </p>
                         </div>
 
                         <div className="pt-2 mt-1 border-t border-orange-100 flex items-center justify-between gap-2">
                           <div className="text-xs font-black text-orange-950">
-                            ₹{tier.price}
+                            {tier.price === 0 ? (isHi ? '100% निःशुल्क' : '100% Free') : `₹${tier.price}`}
                           </div>
 
                           <button
@@ -567,7 +793,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                             {isUnlocked ? (
                               <>
                                 <Download className="w-3.5 h-3.5" />
-                                <span>{isHi ? 'डाउनलोड PDF' : 'Download'}</span>
+                                <span>{tier.price === 0 ? (isHi ? 'निःशुल्क डाउनलोड' : 'Free Download') : (isHi ? 'डाउनलोड PDF' : 'Download')}</span>
                               </>
                             ) : (
                               <>
@@ -592,7 +818,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     <span>🕉️</span>
                     <span>{isHi ? 'वैदिक लग्न कुण्डली चक्र (North Indian Chart)' : 'Vedic Lagna Kundali'}</span>
                   </span>
-                  <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-orange-600 text-white">
+                  <span className="text-xs font-black px-2 py-0.5 rounded-full bg-orange-600 text-white">
                     {kundali.lagnaSign.split('(')[0]} लग्न
                   </span>
                 </div>
@@ -707,10 +933,10 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                   </svg>
                 </div>
 
-                <div className="flex items-center justify-center gap-2 mt-2 text-[10px] text-gray-600 flex-wrap">
+                <div className="flex items-center justify-center gap-2 mt-2 text-xs text-gray-600 flex-wrap">
                   <span className="flex items-center gap-1 font-bold text-orange-950">
                     <span className="w-2 h-2 rounded-full bg-amber-600" />
-                    <span>अंक = राशि संख्या (१ = मेष, १२ = मीन)</span>
+                    <span>अंक = राशि संख्या (1 = मेष, 12 = मीन)</span>
                   </span>
                   <span className="flex items-center gap-1 font-bold text-orange-950">
                     <span className="w-2 h-2 rounded-full bg-orange-600" />
@@ -727,21 +953,524 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 text-xs">
                   <div className="p-2 rounded-xl border bg-orange-50/50 border-orange-200">
-                    <span className="text-[10px] font-bold text-gray-500 block">मांगलिक स्थिति</span>
+                    <span className="text-xs font-bold text-gray-500 block">मांगलिक स्थिति</span>
                     <span className="font-black text-orange-950 text-[11px]">{kundali.doshAnalysis.manglikSeverity}</span>
                   </div>
 
                   <div className="p-2 rounded-xl border bg-amber-50/50 border-amber-200">
-                    <span className="text-[10px] font-bold text-gray-500 block">कालसर्प योग</span>
+                    <span className="text-xs font-bold text-gray-500 block">कालसर्प योग</span>
                     <span className="font-black text-amber-950 text-[11px]">{kundali.doshAnalysis.kaalSarpType}</span>
                   </div>
 
                   <div className="p-2 rounded-xl border bg-purple-50/50 border-purple-200">
-                    <span className="text-[10px] font-bold text-gray-500 block">शनि साढ़ेसाती / ढैय्या</span>
+                    <span className="text-xs font-bold text-gray-500 block">शनि साढ़ेसाती / ढैय्या</span>
                     <span className="font-black text-purple-950 text-[11px]">{kundali.doshAnalysis.sadeSatiStatus}</span>
                   </div>
                 </div>
               </div>
+
+              {/* ======================================================== */}
+              {/* 🌟 USER LIFE GUIDANCE & ASTROSAGE-STYLE TIMELINES HUB */}
+              {/* ======================================================== */}
+              {lifeNarrative && (
+                <div className="bg-gradient-to-br from-stone-50 via-amber-50/40 to-stone-50 border-2 border-amber-300 rounded-3xl p-3.5 shadow-sm space-y-3">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-amber-200/80 pb-2.5">
+                    <div>
+                      <div className="flex items-center gap-1.5">
+                        <span className="text-xl">🧭</span>
+                        <h3 className="text-xs sm:text-sm font-black text-amber-950">
+                          {isHi ? 'जीवन मार्गदर्शन, निर्णय नीति व दशा समय चक्र' : 'Life Guidance, Decisions & Timeline'}
+                        </h3>
+                      </div>
+                      <p className="text-xs text-amber-800 font-bold mt-0.5">
+                        {isHi ? 'वर्तमान स्थिति, क्या गलती न करें, कहाँ सोचें व बेहतर भविष्य का रोडमैप' : 'What to avoid, where to decide carefully & better future roadmap'}
+                      </p>
+                    </div>
+
+                    {/* Filter Pills */}
+                    <div className="flex items-center gap-1 overflow-x-auto pb-1 sm:pb-0 scrollbar-none text-xs">
+                      <button
+                        type="button"
+                        onClick={() => setActiveLifeSection('all')}
+                        className={`px-2 py-0.5 rounded-full font-black shrink-0 transition-all ${
+                          activeLifeSection === 'all'
+                            ? 'bg-amber-700 text-white shadow-xs'
+                            : 'bg-white border border-amber-200 text-stone-700'
+                        }`}
+                      >
+                        सभी
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setActiveLifeSection('mistakes')}
+                        className={`px-2 py-0.5 rounded-full font-black shrink-0 transition-all ${
+                          activeLifeSection === 'mistakes'
+                            ? 'bg-red-700 text-white shadow-xs'
+                            : 'bg-white border border-red-200 text-red-800'
+                        }`}
+                      >
+                        🚨 क्या गलती न करें
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setActiveLifeSection('decisions')}
+                        className={`px-2 py-0.5 rounded-full font-black shrink-0 transition-all ${
+                          activeLifeSection === 'decisions'
+                            ? 'bg-blue-700 text-white shadow-xs'
+                            : 'bg-white border border-blue-200 text-blue-800'
+                        }`}
+                      >
+                        ⚖️ फैसले कहाँ सोचें
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setActiveLifeSection('status')}
+                        className={`px-2 py-0.5 rounded-full font-black shrink-0 transition-all ${
+                          activeLifeSection === 'status'
+                            ? 'bg-amber-700 text-white shadow-xs'
+                            : 'bg-white border border-amber-200 text-amber-900'
+                        }`}
+                      >
+                        🧭 वर्तमान स्थिति
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setActiveLifeSection('roadmap')}
+                        className={`px-2 py-0.5 rounded-full font-black shrink-0 transition-all ${
+                          activeLifeSection === 'roadmap'
+                            ? 'bg-emerald-700 text-white shadow-xs'
+                            : 'bg-white border border-emerald-200 text-emerald-800'
+                        }`}
+                      >
+                        🌟 भविष्य रोडमैप
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setActiveLifeSection('timelines')}
+                        className={`px-2 py-0.5 rounded-full font-black shrink-0 transition-all ${
+                          activeLifeSection === 'timelines'
+                            ? 'bg-purple-700 text-white shadow-xs'
+                            : 'bg-white border border-purple-200 text-purple-800'
+                        }`}
+                      >
+                        ⏳ दशा व साढ़ेसाती
+                      </button>
+                    </div>
+                  </div>
+
+                  {/* 1. CURRENT LIFE STATUS & 2026-2027 */}
+                  {(activeLifeSection === 'all' || activeLifeSection === 'status') && (
+                    <div className="bg-white border border-amber-200 rounded-2xl p-3 shadow-2xs space-y-2">
+                      <div className="flex items-center justify-between">
+                        <strong className="text-xs font-black text-amber-950 flex items-center gap-1">
+                          <span>🧭</span>
+                          <span>{lifeNarrative.currentLifeStatus.heading}</span>
+                        </strong>
+                        <span className="text-xs font-black px-2 py-0.5 rounded-full bg-emerald-600 text-white">
+                          सक्रिय कालखंड
+                        </span>
+                      </div>
+                      <p className="text-xs text-stone-700 leading-relaxed font-medium bg-amber-50/50 p-2.5 rounded-xl border border-amber-200/60">
+                        {lifeNarrative.currentLifeStatus.summary}
+                      </p>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                        <div className="p-2 rounded-xl bg-blue-50/70 border border-blue-200">
+                          <strong className="text-blue-900 block font-bold text-[11px] mb-0.5">🧠 मानसिक व शारीरिक स्थिति:</strong>
+                          <span className="text-stone-700 font-medium text-[11px]">{lifeNarrative.currentLifeStatus.mentalPhysicalState}</span>
+                        </div>
+                        <div className="p-2 rounded-xl bg-amber-50/70 border border-amber-200">
+                          <strong className="text-amber-900 block font-bold text-[11px] mb-0.5">💼 वित्तीय व करियर दिशा:</strong>
+                          <span className="text-stone-700 font-medium text-[11px]">{lifeNarrative.currentLifeStatus.financialCareerTrend}</span>
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* 2. CRITICAL MISTAKES TO AVOID */}
+                  {(activeLifeSection === 'all' || activeLifeSection === 'mistakes') && (
+                    <div className="bg-red-50/70 border-2 border-red-300 rounded-2xl p-3 shadow-2xs space-y-2.5">
+                      <div className="flex items-center justify-between">
+                        <strong className="text-xs font-black text-red-950 flex items-center gap-1">
+                          <span>🚨</span>
+                          <span>जीवन में क्या गलती नहीं करनी है (Critical Mistakes to Avoid)</span>
+                        </strong>
+                        <span className="text-xs font-black px-2 py-0.5 rounded-full bg-red-600 text-white">
+                          कठोर वर्जनाएं
+                        </span>
+                      </div>
+                      <div className="space-y-2">
+                        {lifeNarrative.mistakesToAvoid.map((m, idx) => (
+                          <div key={idx} className="bg-white border border-red-200 rounded-xl p-2.5 text-xs space-y-1">
+                            <div className="flex items-start justify-between gap-1">
+                              <strong className="text-red-900 font-black text-[11.5px]">
+                                {idx + 1}. ❌ {m.title}
+                              </strong>
+                            </div>
+                            <p className="text-[11px] text-stone-600">
+                              <strong className="text-stone-800">कारण:</strong> {m.reason}
+                            </p>
+                            <div className="bg-red-50 p-1.5 rounded-lg text-xs text-red-950 font-bold">
+                              🛡️ सुरक्षा नियम: {m.precaution}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* 3. STRATEGIC DECISION POINTS */}
+                  {(activeLifeSection === 'all' || activeLifeSection === 'decisions') && (
+                    <div className="bg-blue-50/70 border-2 border-blue-300 rounded-2xl p-3 shadow-2xs space-y-2.5">
+                      <div className="flex items-center justify-between">
+                        <strong className="text-xs font-black text-blue-950 flex items-center gap-1">
+                          <span>⚖️</span>
+                          <span>कहाँ सोच-समझ कर फैसला लें (Strategic Decision Points)</span>
+                        </strong>
+                        <span className="text-xs font-black px-2 py-0.5 rounded-full bg-blue-600 text-white">
+                          निर्णय नीति
+                        </span>
+                      </div>
+                      <div className="space-y-2">
+                        {lifeNarrative.decisionGuidance.map((d, idx) => (
+                          <div key={idx} className="bg-white border border-blue-200 rounded-xl p-2.5 text-xs space-y-1.5">
+                            <strong className="text-blue-900 font-black block text-[11.5px]">
+                              {idx + 1}. 🧭 {d.category}
+                            </strong>
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs">
+                              <div className="p-1.5 rounded-lg bg-emerald-50 text-emerald-950 border border-emerald-200 font-medium">
+                                <strong className="block text-emerald-900">✅ कब निर्णय लें:</strong>
+                                {d.whenToDecide}
+                              </div>
+                              <div className="p-1.5 rounded-lg bg-red-50 text-red-950 border border-red-200 font-medium">
+                                <strong className="block text-red-900">❌ क्या न करें:</strong>
+                                {d.whatToAvoid}
+                              </div>
+                            </div>
+                            <p className="text-xs text-stone-600">
+                              <strong className="text-stone-800">शास्त्र सम्मत नियम:</strong> {d.shastricRule}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* 4. BETTER FUTURE ROADMAP */}
+                  {(activeLifeSection === 'all' || activeLifeSection === 'roadmap') && (
+                    <div className="bg-emerald-50/70 border-2 border-emerald-300 rounded-2xl p-3 shadow-2xs space-y-2.5">
+                      <div className="flex items-center justify-between">
+                        <strong className="text-xs font-black text-emerald-950 flex items-center gap-1">
+                          <span>🌟</span>
+                          <span>भविष्य को उज्ज्वल व सफल बनाने का रोडमैप (Action Plan)</span>
+                        </strong>
+                        <span className="text-xs font-black px-2 py-0.5 rounded-full bg-emerald-700 text-white">
+                          उन्नति सूत्र
+                        </span>
+                      </div>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                        <div className="bg-white p-2.5 rounded-xl border border-emerald-200 space-y-1">
+                          <strong className="text-emerald-900 block font-bold text-[11px]">🌅 नित्य आध्यात्मिक नियम:</strong>
+                          <p className="text-xs text-stone-700 leading-relaxed font-medium">{lifeNarrative.betterFutureRoadmap.dailySpiritualRule}</p>
+                        </div>
+                        <div className="bg-white p-2.5 rounded-xl border border-emerald-200 space-y-1">
+                          <strong className="text-emerald-900 block font-bold text-[11px]">🌿 सात्विक जीवन रहस्य:</strong>
+                          <p className="text-xs text-stone-700 leading-relaxed font-medium">{lifeNarrative.betterFutureRoadmap.lifestyleSecret}</p>
+                        </div>
+                        <div className="bg-white p-2.5 rounded-xl border border-emerald-200 space-y-1">
+                          <strong className="text-emerald-900 block font-bold text-[11px]">💰 धन संचय व दान मंत्र:</strong>
+                          <p className="text-xs text-stone-700 leading-relaxed font-medium">{lifeNarrative.betterFutureRoadmap.financialMantra}</p>
+                        </div>
+                        <div className="bg-white p-2.5 rounded-xl border border-emerald-200 space-y-1">
+                          <strong className="text-emerald-900 block font-bold text-[11px]">🤝 वाणी व सामाजिक व्यवहार:</strong>
+                          <p className="text-xs text-stone-700 leading-relaxed font-medium">{lifeNarrative.betterFutureRoadmap.socialConduct}</p>
+                        </div>
+                      </div>
+                      <div className="bg-white p-2.5 rounded-xl border border-emerald-200 text-xs space-y-1">
+                        <strong className="text-emerald-950 block font-bold text-[11px]">✨ 4 चमत्कारी दैनिक आदतें:</strong>
+                        <ul className="list-disc pl-4 text-xs text-stone-700 space-y-0.5 font-medium">
+                          {lifeNarrative.betterFutureRoadmap.auspiciousHabits.map((h, idx) => (
+                            <li key={idx}>{h}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* 5. VIMSHOTTARI DASHA & SADE SATI TIMELINES (ASTROSAGE TABLES) */}
+                  {(activeLifeSection === 'all' || activeLifeSection === 'timelines') && (
+                    <div className="space-y-3">
+                      {/* Year-by-Year Kundali Forecast (प्लान के अनुसार वार्षिक भविष्यफल व उपाय) */}
+                      {(() => {
+                        const currentYear = new Date().getFullYear();
+                        const birthYear = userProfile.dob ? parseInt(userProfile.dob.split('-')[0], 10) : NaN;
+                        const userAge = !isNaN(birthYear) && birthYear > 1900 && birthYear <= currentYear ? currentYear - birthYear : 25;
+                        const lifeRemainingYears = Math.max(1, 80 - userAge);
+
+                        const has197Plus = Object.entries(unlockedTiers).some(
+                          ([k, v]) => v && (k.includes('197') || k.includes('tier4'))
+                        );
+                        const has97 = Boolean(unlockedTiers['tier3_54pages']);
+                        const has19 = Boolean(unlockedTiers['tier2_51pages']);
+
+                        const forecastYearsCount = has197Plus
+                          ? lifeRemainingYears
+                          : has97
+                            ? 10
+                            : has19
+                              ? 5
+                              : 1;
+
+                        const yearsList = Array.from({ length: forecastYearsCount }, (_, i) => currentYear + i);
+                        const planLabel = has197Plus
+                          ? `₹197+ प्लान: 80 वर्ष की आयु तक (${lifeRemainingYears} वर्ष)`
+                          : has97
+                            ? '₹97 प्लान: आगामी 10 वर्ष'
+                            : has19
+                              ? '₹19 प्लान: आगामी 5 वर्ष'
+                              : `फ्री प्लान: केवल ${currentYear} (1 वर्ष)`;
+
+                        return (
+                          <div className="bg-gradient-to-br from-orange-50 via-amber-50/80 to-yellow-50 border-2 border-orange-300 rounded-2xl p-3 shadow-2xs space-y-2.5">
+                            <div className="flex items-center justify-between flex-wrap gap-1">
+                              <strong className="text-xs sm:text-sm font-black text-orange-950 flex items-center gap-1.5">
+                                <span>📅</span>
+                                <span>आने वाले हर साल का भविष्यफल व सकारात्मक उपाय ({yearsList[0]}{yearsList.length > 1 ? `–${yearsList[yearsList.length - 1]}` : ''})</span>
+                              </strong>
+                              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-orange-200/80 text-orange-950">
+                                {planLabel}
+                              </span>
+                            </div>
+                            {!has197Plus && (
+                              <p className="text-[10px] font-bold text-amber-900 bg-amber-100/80 px-2.5 py-1 rounded-lg border border-amber-200">
+                                💡 फ्री में केवल इस वर्ष ({currentYear}) का दिखेगा • ₹19 में 5 वर्ष • ₹97 में 10 वर्ष • ₹197+ में 80 वर्ष की आयु तक ({lifeRemainingYears} वर्ष) का सम्पूर्ण भविष्यफल अनलॉक होता है।
+                              </p>
+                            )}
+                            <div className="space-y-2 max-h-96 overflow-y-auto pr-0.5">
+                              {yearsList.map((yr, idx) => {
+                                const seed = (kundali.moonSign.length + kundali.lagnaSign.length + yr + idx) % 5;
+                                const yearThemes = [
+                                  {
+                                    life: 'करियर व धन में नई शुरुआत और उन्नति के प्रबल योग। रुके हुए काम बनेंगे और परिवार में सुख-शांति बढ़ेगी।',
+                                    puja: 'प्रत्येक गुरुवार भगवान विष्णु व केले के वृक्ष की पूजा करें, तथा गाय को गुड़-चना खिलाएं।',
+                                    mantra: 'ॐ नमो भगवते वासुदेवाय (रोज़ 1 माला / 108 बार)',
+                                    savdhani: 'जल्दबाजी में बड़ा आर्थिक निवेश न करें और वाणी में मधुरता बनाए रखें।'
+                                  },
+                                  {
+                                    life: 'मेहनत का पूरा फल मिलेगा, मान-सम्मान और पदोन्नति के योग। स्वास्थ्य में सुधार और आत्मविश्वास में वृद्धि।',
+                                    puja: 'प्रत्येक मंगलवार व शनिवार हनुमान चालीसा का पाठ करें और चमेली के तेल का दीपक जलाएं।',
+                                    mantra: 'ॐ हं हनुमते नमः (रोज़ 108 बार)',
+                                    savdhani: 'क्रोध, तनाव और अनावश्यक विवादों से दूर रहें; वाहन चलाते समय सावधानी बरतें।'
+                                  },
+                                  {
+                                    life: 'व्यापार, शिक्षा व संपत्ति से जुड़े कार्यों में विशेष सफलता। नए लोगों से लाभकारी संपर्क बनेंगे।',
+                                    puja: 'बुधवार को भगवान गणेश को दूर्वा अर्पित करें और शुक्रवार को माँ लक्ष्मी की आरती करें।',
+                                    mantra: 'ॐ गं गणपतये नमः एवं ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद',
+                                    savdhani: 'किसी पर भी आँख बंद करके भरोसा न करें; कागज़ात पढ़कर ही हस्ताक्षर करें।'
+                                  },
+                                  {
+                                    life: 'आध्यात्मिक उन्नति, यात्राओं से लाभ और मानसिक शांति का वर्ष। जीवन में सकारात्मक बदलाव आएंगे।',
+                                    puja: 'सोमवार को शिवलिंग पर जल व बेलपत्र चढ़ाएं और महामृत्युंजय का स्मरण करें।',
+                                    mantra: 'ॐ नमः शिवाय (रोज़ 108 बार)',
+                                    savdhani: 'खान-पान और नींद का ध्यान रखें; आलस्य को अपने ऊपर हावी न होने दें।'
+                                  },
+                                  {
+                                    life: 'आर्थिक स्थिरता, पारिवारिक सुख और लंबे समय से अटके लक्ष्यों की पूर्ति का शुभ वर्ष।',
+                                    puja: 'रविवार को सूर्य देव को तांबे के लोटे से अर्घ्य दें और माँ दुर्गा के सामने घी का दीपक जलाएं।',
+                                    mantra: 'ॐ घृणि सूर्याय नमः एवं गायत्री मंत्र (24 या 108 बार)',
+                                    savdhani: 'अनावश्यक खर्चों पर नियंत्रण रखें और घर के बड़ों की सलाह से ही बड़े निर्णय लें।'
+                                  }
+                                ];
+                                const info = yearThemes[seed];
+                                return (
+                                  <div key={yr} className="bg-white/95 border border-amber-200 rounded-xl p-2.5 space-y-1.5 text-[11px] shadow-2xs">
+                                    <div className="flex items-center justify-between border-b border-amber-100 pb-1">
+                                      <span className="font-black text-orange-900 text-xs">✨ वर्ष {yr}</span>
+                                      <span className="text-[10px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
+                                        सकारात्मक प्रगति वर्ष
+                                      </span>
+                                    </div>
+                                    <p className="text-stone-800 leading-snug">
+                                      <strong className="text-amber-950">🌟 जीवन कैसा रहेगा:</strong> {info.life}
+                                    </p>
+                                    <p className="text-stone-800 leading-snug">
+                                      <strong className="text-orange-900">🙏 कौन सी पूजा करें:</strong> {info.puja}
+                                    </p>
+                                    <p className="text-stone-800 leading-snug">
+                                      <strong className="text-purple-900">📿 कौन सा मंत्र जपें:</strong> {info.mantra}
+                                    </p>
+                                    <p className="text-rose-900 leading-snug bg-rose-50/70 px-2 py-1 rounded-lg border border-rose-100">
+                                      <strong>⚠️ कहाँ सावधानी रखें:</strong> {info.savdhani}
+                                    </p>
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          </div>
+                        );
+                      })()}
+
+                      {/* Vimshottari Mahadasha Table */}
+                      <div className="bg-white border-2 border-amber-300 rounded-2xl p-3 shadow-2xs space-y-2">
+                        <div className="flex items-center justify-between">
+                          <strong className="text-xs font-black text-amber-950 flex items-center gap-1">
+                            <span>⏳</span>
+                            <span>विंशोत्तरी महादशा वर्ष-दर-वर्ष समय चक्र तालिका</span>
+                          </strong>
+                          <span className="text-xs font-bold text-amber-800">
+                            जन्म भोग्य: {kundali.vimshottariDasha.birthOpeningDasha} ({kundali.vimshottariDasha.balanceYearsAtBirth} वर्ष)
+                          </span>
+                        </div>
+                        <div className="overflow-x-auto">
+                          <table className="w-full border-collapse text-[11px] text-center border border-amber-200">
+                            <thead>
+                              <tr className="bg-amber-600 text-white font-bold">
+                                <th className="p-1.5 border border-amber-300">महादशा</th>
+                                <th className="p-1.5 border border-amber-300">अवधि</th>
+                                <th className="p-1.5 border border-amber-300">समय काल</th>
+                                <th className="p-1.5 border border-amber-300">स्थिति</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {kundali.vimshottariDasha.dashaTimeline.map((d, idx) => {
+                                const isCurrent = d.isCurrent;
+                                const nowYr = new Date().getFullYear();
+                                return (
+                                  <tr
+                                    key={idx}
+                                    className={`${isCurrent ? 'bg-amber-100 font-black' : idx % 2 === 0 ? 'bg-white' : 'bg-amber-50/40'}`}
+                                  >
+                                    <td className="p-1.5 border border-amber-200 text-amber-950">
+                                      {isCurrent ? '★ ' : ''}{d.planetHi} ({d.planetEn})
+                                    </td>
+                                    <td className="p-1.5 border border-amber-200">{d.durationYears} वर्ष</td>
+                                    <td className="p-1.5 border border-amber-200 font-bold">{d.startYear} - {d.endYear}</td>
+                                    <td className="p-1.5 border border-amber-200">
+                                      {isCurrent ? (
+                                        <span className="text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full font-black text-xs">
+                                          सक्रिय
+                                        </span>
+                                      ) : d.endYear < nowYr ? (
+                                        <span className="text-stone-400 text-xs">व्यतीत</span>
+                                      ) : (
+                                        <span className="text-amber-800 text-xs font-bold">आगामी</span>
+                                      )}
+                                    </td>
+                                  </tr>
+                                );
+                              })}
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+
+                      {/* Sade Sati 3 Cycles Table */}
+                      {sadeSatiTimeline.length > 0 && (
+                        <div className="bg-white border-2 border-purple-300 rounded-2xl p-3 shadow-2xs space-y-2">
+                          <div className="flex items-center justify-between">
+                            <strong className="text-xs font-black text-purple-950 flex items-center gap-1">
+                              <span>🪐</span>
+                              <span>शनि साढ़े साती एवं ढैय्या सम्पूर्ण जीवन तालिका (3 चक्र)</span>
+                            </strong>
+                            <span className="text-xs font-bold text-purple-800">
+                              चंद्र राशि: {kundali.moonSign}
+                            </span>
+                          </div>
+                          <div className="overflow-x-auto">
+                            <table className="w-full border-collapse text-xs text-center border border-purple-200">
+                              <thead>
+                                <tr className="bg-purple-700 text-white font-bold">
+                                  <th className="p-1.5 border border-purple-300">प्रकार</th>
+                                  <th className="p-1.5 border border-purple-300">शनि राशि</th>
+                                  <th className="p-1.5 border border-purple-300">प्रारंभ</th>
+                                  <th className="p-1.5 border border-purple-300">समाप्ति</th>
+                                  <th className="p-1.5 border border-purple-300">चरण</th>
+                                  <th className="p-1.5 border border-purple-300">स्थिति</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                {sadeSatiTimeline.map((item, idx) => (
+                                  <tr
+                                    key={idx}
+                                    className={`${item.isCurrent ? 'bg-purple-100 font-black' : idx % 2 === 0 ? 'bg-white' : 'bg-purple-50/40'}`}
+                                  >
+                                    <td className="p-1 border border-purple-200 text-purple-950 font-bold">{item.type}</td>
+                                    <td className="p-1 border border-purple-200">{item.shaniRashi}</td>
+                                    <td className="p-1 border border-purple-200">{item.startDate}</td>
+                                    <td className="p-1 border border-purple-200">{item.endDate}</td>
+                                    <td className="p-1 border border-purple-200 font-bold">{item.charan}</td>
+                                    <td className="p-1 border border-purple-200">
+                                      {item.isCurrent ? (
+                                        <span className="text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full font-black text-xs">
+                                          ★ वर्तमान
+                                        </span>
+                                      ) : (
+                                        <span className="text-stone-400 text-xs">शांति काल</span>
+                                      )}
+                                    </td>
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+                      )}
+
+                      {/* Avakahada Chakra Table */}
+                      {avakahada && (
+                        <div className="bg-white border-2 border-amber-300 rounded-2xl p-3 shadow-2xs space-y-2">
+                          <div className="flex items-center justify-between">
+                            <strong className="text-xs font-black text-amber-950 flex items-center gap-1">
+                              <span>☸️</span>
+                              <span>अवकहड़ा चक्र एवं अनुकूल-घातक तत्व (Avakahada Chakra)</span>
+                            </strong>
+                            <span className="text-xs font-bold text-emerald-800">
+                              {avakahada.dashaBhogya}
+                            </span>
+                          </div>
+                          <div className="grid grid-cols-3 sm:grid-cols-6 gap-1.5 text-center text-xs">
+                            <div className="p-1.5 rounded-xl bg-amber-50 border border-amber-200">
+                              <span className="text-stone-500 font-bold block text-xs">पाया</span>
+                              <span className="font-black text-amber-950">{avakahada.paya}</span>
+                            </div>
+                            <div className="p-1.5 rounded-xl bg-amber-50 border border-amber-200">
+                              <span className="text-stone-500 font-bold block text-xs">वर्ण</span>
+                              <span className="font-black text-amber-950">{avakahada.varna}</span>
+                            </div>
+                            <div className="p-1.5 rounded-xl bg-amber-50 border border-amber-200">
+                              <span className="text-stone-500 font-bold block text-xs">योनि</span>
+                              <span className="font-black text-amber-950">{avakahada.yoni}</span>
+                            </div>
+                            <div className="p-1.5 rounded-xl bg-amber-50 border border-amber-200">
+                              <span className="text-stone-500 font-bold block text-xs">गण</span>
+                              <span className="font-black text-amber-950">{avakahada.gana}</span>
+                            </div>
+                            <div className="p-1.5 rounded-xl bg-amber-50 border border-amber-200">
+                              <span className="text-stone-500 font-bold block text-xs">वश्य</span>
+                              <span className="font-black text-amber-950">{avakahada.vashya}</span>
+                            </div>
+                            <div className="p-1.5 rounded-xl bg-amber-50 border border-amber-200">
+                              <span className="text-stone-500 font-bold block text-xs">नाड़ी</span>
+                              <span className="font-black text-amber-950">{avakahada.nadi}</span>
+                            </div>
+                          </div>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-1">
+                            <div className="p-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950">
+                              <strong className="block text-emerald-900 font-bold mb-0.5">🌟 अनुकूल तत्व:</strong>
+                              <div>शुभ अंक: {avakahada.anukoolBindu.shubhAnk} • दिन: {avakahada.anukoolBindu.shubhDin}</div>
+                              <div>शुभ वर्ष: {avakahada.anukoolBindu.shubhVarsh} • धातु/रत्न: {avakahada.anukoolBindu.shubhRatna}</div>
+                            </div>
+                            <div className="p-2 rounded-xl bg-red-50 border border-red-200 text-red-950">
+                              <strong className="block text-red-900 font-bold mb-0.5">⚠️ घातक (सावधानी) तत्व:</strong>
+                              <div>अशुभ दिन: {avakahada.ghatakBindu.ashubhDin} • नक्षत्र: {avakahada.ghatakBindu.ashubhNakshatra}</div>
+                              <div>अशुभ लग्न: {avakahada.ghatakBindu.ashubhLagna} • तिथि: {avakahada.ghatakBindu.ashubhTithi}</div>
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
+              )}
 
               {/* ======================================================== */}
               {/* SHASTRIYA REMEDIES */}
@@ -752,7 +1481,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     <span>🪔</span>
                     <span>{isHi ? 'राशि व ग्रह अनुसार अचूक सुधार व उपाय' : 'Personalized Planetary Remedies:'}</span>
                   </h3>
-                  <span className="text-[10px] font-bold text-orange-700 bg-orange-100 px-2 py-0.5 rounded-full">
+                  <span className="text-xs font-bold text-orange-700 bg-orange-100 px-2 py-0.5 rounded-full">
                     वेद व शास्त्र सम्मत
                   </span>
                 </div>
@@ -767,13 +1496,13 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                         <span>✨</span>
                         <span>{rem.title}</span>
                       </h4>
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-amber-100 text-amber-950 border border-amber-300">
+                      <span className="text-xs font-bold px-2 py-0.5 rounded-md bg-amber-100 text-amber-950 border border-amber-300">
                         {rem.deity}
                       </span>
                     </div>
 
                     {/* Metadata Strip */}
-                    <div className="grid grid-cols-2 gap-1.5 text-[10.5px] bg-orange-50/60 p-2 rounded-xl border border-orange-100">
+                    <div className="grid grid-cols-2 gap-1.5 text-xs bg-orange-50/60 p-2 rounded-xl border border-orange-100">
                       <div>
                         <strong className="text-orange-900 block font-bold">⏰ {isHi ? 'सर्वश्रेष्ठ समय:' : 'Timing:'}</strong>
                         <span className="text-gray-700 font-medium">{rem.timing}</span>
@@ -819,7 +1548,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                       <button
                         type="button"
                         onClick={onOpenAllYantras}
-                        className="text-[10px] font-black text-amber-900 bg-amber-200/80 hover:bg-amber-300 px-2 py-0.5 rounded-full border border-amber-300 transition-all flex items-center gap-0.5"
+                        className="text-xs font-black text-amber-900 bg-amber-200/80 hover:bg-amber-300 px-2 py-0.5 rounded-full border border-amber-300 transition-all flex items-center gap-0.5"
                       >
                         <span>सभी यन्त्र देखें ❯</span>
                       </button>
@@ -831,29 +1560,49 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                       key={yantra.id}
                       className="bg-white border-2 border-red-200 hover:border-red-300 rounded-2xl p-3.5 shadow-xs space-y-3 transition-all"
                     >
-                      {/* Yantra Header */}
-                      <div className="flex items-start justify-between gap-2">
-                        <div>
-                          <span className="text-[10px] font-black uppercase text-red-800 tracking-wider">
-                            {yantra.categoryLabelHi} • {yantra.deityOrPlanet}
+                      {/* Yantra Header & Sacred Visual Darshan */}
+                      <div className="flex flex-col sm:flex-row items-center gap-3.5 bg-gradient-to-br from-amber-50/70 via-orange-50/40 to-yellow-50/50 p-3 rounded-xl border border-amber-200">
+                        <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden border-2 border-amber-400 bg-stone-900 shadow-md shrink-0 flex items-center justify-center p-1 relative">
+                          <img
+                            src={`/images/yantras/${yantra.id}.svg`}
+                            alt={yantra.nameHi}
+                            className="w-full h-full object-contain"
+                            onError={(e) => {
+                              // If SVG fails to load for any reason, hide or fallback gracefully
+                              (e.target as HTMLElement).style.display = 'none';
+                            }}
+                          />
+                          <span className="absolute bottom-1 right-1 text-xs px-1.5 py-0.2 rounded-md bg-amber-500 text-stone-950 font-black">
+                            सिद्ध यन्त्र
                           </span>
+                        </div>
+                        <div className="space-y-1 text-left min-w-0 flex-1">
+                          <div className="flex items-center justify-between gap-1">
+                            <span className="text-xs font-black uppercase text-red-800 tracking-wider">
+                              {yantra.categoryLabelHi} • {yantra.deityOrPlanet}
+                            </span>
+                            <span
+                              className="w-4 h-4 rounded-full border border-gray-300 shadow-2xs shrink-0"
+                              style={{ backgroundColor: yantra.drawingInkColorHex }}
+                              title={`निर्धारित स्याही: ${yantra.drawingInkColor}`}
+                            />
+                          </div>
                           <h4 className="text-xs sm:text-sm font-black text-stone-950">
                             {yantra.nameHi}
                           </h4>
-                          <p className="text-[11px] text-gray-700 font-medium mt-0.5">
+                          <p className="text-[11px] text-gray-700 font-medium">
                             {yantra.purposeHi}
                           </p>
+                          <div className="text-xs text-amber-900 font-bold flex items-center gap-1 pt-0.5">
+                            <span>👁️</span>
+                            <span>1 मिनट यन्त्र दर्शन: ध्यानपूर्वक केंद्र बिंदु पर दृष्टि एकाग्र करें।</span>
+                          </div>
                         </div>
-                        <span
-                          className="w-4 h-4 rounded-full border border-gray-300 shadow-2xs shrink-0 mt-1"
-                          style={{ backgroundColor: yantra.drawingInkColorHex }}
-                          title={`निर्धारित स्याही: ${yantra.drawingInkColor}`}
-                        />
                       </div>
 
                       {/* Beej Mantra Strip */}
                       <div className="p-2 rounded-xl bg-orange-50 border border-orange-200 text-center">
-                        <span className="text-[10px] font-bold text-orange-800 block">सिद्ध बीज मंत्र (नित्य जपें):</span>
+                        <span className="text-xs font-bold text-orange-800 block">सिद्ध बीज मंत्र (नित्य जपें):</span>
                         <p className="text-xs font-black text-orange-950 font-serif">
                           {yantra.beejMantra}
                         </p>
@@ -866,13 +1615,13 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                             <span>✍️</span>
                             <span>दैनिक कागज पर निर्माण विधि (चमत्कारी सुधार हेतु):</span>
                           </strong>
-                          <span className="text-[9.5px] font-black px-2 py-0.5 rounded-full bg-red-600 text-white">
+                          <span className="text-xs font-black px-2 py-0.5 rounded-full bg-red-600 text-white">
                             नित्य उपाय
                           </span>
                         </div>
 
                         {/* Ink, Paper & Muhurat Specs */}
-                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 text-[10.5px]">
+                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 text-xs">
                           <div className="p-1.5 rounded-lg bg-white border border-red-200">
                             <span className="text-gray-500 font-bold block">🎨 निर्धारित स्याही/रंग:</span>
                             <div className="flex items-center gap-1 font-black text-red-950">
@@ -906,13 +1655,13 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                         </div>
 
                         {/* Rapid Improvement Benefit */}
-                        <div className="text-[10.5px] text-red-900 font-bold bg-amber-100/90 p-2 rounded-lg border border-amber-300">
+                        <div className="text-xs text-red-900 font-bold bg-amber-100/90 p-2 rounded-lg border border-amber-300">
                           🌟 <strong>त्वरित सुधार:</strong> {yantra.dailyDrawingBenefits}
                         </div>
                       </div>
 
                       {/* Wearing / Installation strip */}
-                      <div className="flex flex-wrap items-center justify-between gap-1.5 pt-1 border-t border-stone-100 text-[10.5px] text-stone-700">
+                      <div className="flex flex-wrap items-center justify-between gap-1.5 pt-1 border-t border-stone-100 text-xs text-stone-700">
                         <span><strong>धातु:</strong> {yantra.dharanMetal}</span>
                         <span><strong>शुभ दिन:</strong> {yantra.dharanDay}</span>
                         <span><strong>स्थान:</strong> {yantra.installationPlacement}</span>
@@ -938,7 +1687,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                       <button
                         type="button"
                         onClick={onOpenAllRatnas}
-                        className="text-[10px] font-black text-amber-900 bg-amber-200/80 hover:bg-amber-300 px-2 py-0.5 rounded-full border border-amber-300 transition-all flex items-center gap-0.5"
+                        className="text-xs font-black text-amber-900 bg-amber-200/80 hover:bg-amber-300 px-2 py-0.5 rounded-full border border-amber-300 transition-all flex items-center gap-0.5"
                       >
                         <span>रत्न पहचान गाइड ❯</span>
                       </button>
@@ -959,13 +1708,13 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                           {gemstoneRecommendation.recommendedGemstone.imageIcon}
                         </div>
                         <div>
-                          <span className="text-[10px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
+                          <span className="text-xs font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
                             ★ सर्वोत्तम मुख्य भाग्य रत्न
                           </span>
                           <h4 className="text-xs sm:text-sm font-black text-amber-950 mt-0.5">
                             {gemstoneRecommendation.recommendedGemstone.nameHi}
                           </h4>
-                          <span className="text-[10px] text-gray-500 font-medium">
+                          <span className="text-xs text-gray-500 font-medium">
                             स्वामी ग्रह: {gemstoneRecommendation.recommendedGemstone.planetHi} ({gemstoneRecommendation.recommendedGemstone.planet})
                           </span>
                         </div>
@@ -977,7 +1726,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     </p>
 
                     {/* Wearing Vidhi Grid */}
-                    <div className="grid grid-cols-2 gap-1.5 text-[10.5px]">
+                    <div className="grid grid-cols-2 gap-1.5 text-xs">
                       <div className="p-2 rounded-xl bg-orange-50/60 border border-orange-100">
                         <span className="text-gray-500 font-bold block">💍 श्रेष्ठ धातु:</span>
                         <span className="font-black text-stone-900">{gemstoneRecommendation.recommendedGemstone.wearingMetalHi}</span>
@@ -998,7 +1747,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
 
                     {/* Prana Pratishtha Mantra */}
                     <div className="p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-center">
-                      <span className="text-[10px] font-bold text-amber-900 block">प्राण-प्रतिष्ठा मंत्र:</span>
+                      <span className="text-xs font-bold text-amber-900 block">प्राण-प्रतिष्ठा मंत्र:</span>
                       <p className="text-xs font-black text-orange-950 font-serif">
                         {gemstoneRecommendation.recommendedGemstone.pranaPratishthaMantra}
                       </p>
@@ -1038,17 +1787,17 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                   {/* 📢 CONTEXTUAL ADMOB AD CARD FOR THIS RECOMMENDED GEMSTONE */}
                   <div className="p-3.5 bg-gradient-to-r from-amber-600 via-orange-600 to-amber-700 rounded-2xl text-white shadow-md space-y-2">
                     <div className="flex items-center justify-between">
-                      <span className="text-[9.5px] font-black uppercase px-2 py-0.5 rounded-full bg-white/20 border border-white/30 text-amber-100">
+                      <span className="text-xs font-black uppercase px-2 py-0.5 rounded-full bg-white/20 border border-white/30 text-amber-100">
                         AdMob Sponsored • आपकी कुण्डली अनुसार प्रमाणित
                       </span>
-                      <span className="text-[10px] font-bold text-amber-200">१००% प्राकृतिक व लैब सिद्ध</span>
+                      <span className="text-xs font-bold text-amber-200">100% प्राकृतिक व लैब सिद्ध</span>
                     </div>
                     <div className="flex items-center justify-between gap-2">
                       <div>
                         <h4 className="text-xs sm:text-sm font-black text-white">
                           {gemstoneRecommendation.recommendedGemstone.adTitleHi}
                         </h4>
-                        <p className="text-[10.5px] text-amber-100 font-medium">
+                        <p className="text-xs text-amber-100 font-medium">
                           {gemstoneRecommendation.recommendedGemstone.adSubtitleHi}
                         </p>
                       </div>
@@ -1071,8 +1820,8 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                   <h4 className="text-xs font-black">
                     {isHi ? 'सम्पूर्ण कुण्डली व वेद-शास्त्र फलादेश रिपोर्ट' : 'Complete Vedic Kundali PDF Report'}
                   </h4>
-                  <p className="text-[10px] text-amber-100">
-                    {isHi ? '₹91 में ११ पृष्ठों की सम्पूर्ण फलादेश PDF तुरंत पाएं' : 'Get 11 pages complete report for ₹91'}
+                  <p className="text-xs text-amber-100">
+                    {isHi ? '₹91 में सम्पूर्ण विस्तृत फलादेश रिपोर्ट तुरंत पाएं' : 'Get complete report for ₹91'}
                   </p>
                 </div>
                 <button
@@ -1093,7 +1842,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
           {/* TAB 2: HAST REKHA GYAN (SAMUDRIKA SHASTRA) */}
           {/* ======================================================== */}
           {activeTab === 'hastrekha' && (
-            <HastRekhaSection language={language} />
+            <HastRekhaSection language={language} userProfile={userProfile} />
           )}
 
           {/* ======================================================== */}
@@ -1163,7 +1912,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                         {/* Header */}
                         <div className="flex items-start justify-between gap-2 mb-1.5">
                           <div>
-                            <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-orange-100 text-orange-900 inline-flex items-center gap-1 mb-1">
+                            <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-orange-100 text-orange-900 inline-flex items-center gap-1 mb-1">
                               <span>{item.categoryIcon}</span>
                               <span>{item.categoryLabel}</span>
                             </span>
@@ -1199,7 +1948,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
 
                             {/* Mantra Box */}
                             <div className="bg-amber-50/90 p-2.5 rounded-xl border border-amber-300">
-                              <span className="text-[10px] font-bold text-amber-900 block mb-0.5">
+                              <span className="text-xs font-bold text-amber-900 block mb-0.5">
                                 📿 {isHi ? 'निवारक सिद्ध महामंत्र:' : 'Remedy Mantra:'} {item.mantraName}
                               </span>
                               <p className="font-sanskrit font-bold text-amber-950 text-xs sm:text-sm leading-relaxed">
@@ -1226,7 +1975,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
 
                             {/* Action Row */}
                             <div className="pt-1 flex items-center justify-between gap-2">
-                              <span className="text-[10px] text-gray-500 font-medium">
+                              <span className="text-xs text-gray-500 font-medium">
                                 🪔 {isHi ? 'सामग्री:' : 'Items:'} {item.samagri.split(',')[0]}
                               </span>
 
@@ -1272,7 +2021,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
             <span>⚖️</span>
             <span>{isHi ? 'शास्त्रोक्त एवं वैधानिक अस्वीकरण (Legal Disclaimer):' : 'Legal & Astrological Disclaimer:'}</span>
           </div>
-          <p className="text-[10px] text-amber-900/80 leading-relaxed">
+          <p className="text-xs text-amber-900/80 leading-relaxed">
             {isHi
               ? 'यह कुण्डली व ज्योतिष समाधान महर्षि पराशर, भृगु संहिता एवं पारंपरिक वैदिक सिद्धांतों पर आधारित आस्था व शैक्षणिक मार्गदर्शन है। यह किसी भी चिकित्सीय, कानूनी या वित्तीय सलाह का विकल्प नहीं है। जीवन के अंतिम निर्णय जातक के अपने कर्म व पुरुषार्थ पर निर्भर हैं।'
               : 'This astrological analysis is based on classical Vedic scriptures for spiritual and personal guidance only. It is not professional legal, medical, or financial advice.'}
@@ -1297,7 +2046,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       {/* AUTHENTIC SANSTHA PAYMENT MODAL FOR KUNDALI */}
       {/* ========================================================= */}
       {showPaymentModal && pendingTier && (
-        <div className="fixed inset-0 z-60 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 animate-fadeIn">
+        <div className="fixed inset-0 z-60 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-orange-400 rounded-3xl max-w-sm w-full p-4 shadow-2xl space-y-3.5 text-center relative select-none">
             <button
               onClick={() => setShowPaymentModal(false)}
@@ -1314,28 +2063,28 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                 {pendingTier.labelHi}
               </h3>
               <div className="inline-block px-3 py-1 rounded-full bg-orange-100 text-orange-950 font-black text-base border border-orange-300 mt-1">
-                सहयोग राशि: ₹{pendingTier.price} • {pendingTier.expectedPages} पृष्ठ PDF
+                सहयोग राशि: ₹{pendingTier.price} • सम्पूर्ण रिपोर्ट
               </div>
             </div>
 
-            {/* SANSTHA QR CODE */}
+            {/* SANSTHA DYNAMIC QR CODE */}
             <div className="p-2.5 bg-white border-2 border-orange-300 rounded-2xl shadow-sm inline-block mx-auto">
               <img
-                src="/sanstha_donation_qr.jpg"
+                src={`https://api.qrserver.com/v1/create-qr-code/?size=250x250&margin=8&data=${encodeURIComponent(`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Kundali%20${pendingTier.id}&cu=INR`)}`}
                 alt="Sanstha Donation UPI QR Code"
                 className="w-48 h-48 object-contain mx-auto rounded-xl"
               />
-              <span className="text-[10px] font-bold text-gray-500 block mt-1">
-                {isHi ? 'किसी भी UPI ऐप से स्कैन करें' : 'Scan via Any UPI App'}
+              <span className="text-xs font-bold text-gray-500 block mt-1">
+                {isHi ? 'किसी भी UPI ऐप से स्कैन करें (राशि स्वतः भरी रहेगी)' : 'Scan via Any UPI App (Pre-filled Amount)'}
               </span>
             </div>
 
             {/* UPI ID */}
             <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
-              <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthajaap@upi</span>
+              <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthapoojajap@naviaxis</span>
               <button
-                onClick={() => handleCopyUPI('aasthajaap@upi')}
-                className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-[10px] text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
+                onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
+                className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
               >
                 {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
                 <span>{copiedUpi ? (isHi ? 'कॉपी हुआ' : 'Copied') : (isHi ? 'कॉपी' : 'Copy')}</span>
@@ -1345,7 +2094,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
             {/* ACTIONS */}
             <div className="space-y-2 pt-1">
               <a
-                href={`upi://pay?pa=aasthajaap@upi&pn=Aastha%20Puja%20Sanstha&am=${pendingTier.price}&tn=Kundali%20${pendingTier.id}&cu=INR`}
+                href={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Kundali%20${pendingTier.id}&cu=INR`}
                 className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-sm hover:from-emerald-700 hover:to-green-700 active:scale-95 transition-all flex items-center justify-center gap-1.5"
               >
                 <QrCode className="w-4 h-4" />
@@ -1361,7 +2110,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
               </button>
             </div>
 
-            <p className="text-[10px] text-gray-500 leading-tight">
+            <p className="text-xs text-gray-500 leading-tight">
               {isHi
                 ? 'यह राशि संस्था के आध्यात्मिक प्रकल्प, वेद पाठशाला एवं गौ सेवा में प्रयुक्त होती है।'
                 : '100% offline access. Donation supports Sanatan spiritual mission.'}
@@ -1374,7 +2123,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       {/* APPLE-GRADE REALISTIC PDF GENERATION OVERLAY (1-2 Minutes) */}
       {/* ========================================================= */}
       {isGeneratingPdf && activeGeneratingTier && (
-        <div className="fixed inset-0 z-70 bg-black/85 backdrop-blur-md flex items-center justify-center p-4 animate-fadeIn">
+        <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-md w-full p-6 shadow-2xl text-center space-y-4 select-none relative overflow-hidden">
             <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-amber-400 via-orange-500 to-amber-600 flex items-center justify-center text-4xl shadow-lg ring-4 ring-amber-200/80 mx-auto animate-pulse">
               ☸️
@@ -1388,7 +2137,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                 {activeGeneratingTier.labelHi}
               </h3>
               <p className="text-xs text-orange-800 font-bold">
-                {activeGeneratingTier.expectedPages} {isHi ? 'विस्तृत पृष्ठों की अधिकृत PDF तैयार हो रही है' : 'Pages Detailed PDF Compiling'}
+                {isHi ? 'विस्तृत अधिकृत PDF तैयार हो रही है' : 'Detailed PDF Compiling'}
               </p>
             </div>
 
@@ -1408,7 +2157,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
 
             <p className="text-[11px] text-gray-500 leading-relaxed pt-1">
               {isHi
-                ? 'कृपया १ से २ मिनट प्रतीक्षा करें... पराशर, जैमिनी एवं वैदिक सूत्रों द्वारा आपकी सम्पूर्ण कुण्डली, भाव, दशा व उपाय संकलित हो रहे हैं।'
+                ? 'कृपया 1 से 2 मिनट प्रतीक्षा करें... पराशर, जैमिनी एवं वैदिक सूत्रों द्वारा आपकी सम्पूर्ण कुण्डली, भाव, दशा व उपाय संकलित हो रहे हैं।'
                 : 'Please wait 1-2 minutes... Compiling authentic Vedic calculations and custom remedial guidelines.'}
             </p>
           </div>
@@ -1419,7 +2168,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       {/* DOWNLOAD SUCCESS MODAL */}
       {/* ========================================================= */}
       {downloadSuccessModal && activeGeneratingTier && (
-        <div className="fixed inset-0 z-70 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 animate-fadeIn">
+        <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-emerald-400 rounded-3xl max-w-sm w-full p-5 shadow-2xl text-center space-y-3.5 select-none relative">
             <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto shadow-md border-2 border-emerald-300">
               ✓
@@ -1430,7 +2179,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                 {isHi ? 'कुण्डली रिपोर्ट सफलतापूर्वक तैयार!' : 'Kundali Report Created!'}
               </h3>
               <p className="text-xs text-emerald-800 font-bold mt-0.5">
-                {activeGeneratingTier.expectedPages} {isHi ? 'पृष्ठों की विस्तृत वैदिक PDF डाउनलोड हो चुकी है।' : 'Pages Detailed Vedic PDF Downloaded.'}
+                {isHi ? 'विस्तृत वैदिक PDF डाउनलोड हो चुकी है।' : 'Detailed Vedic PDF Downloaded.'}
               </p>
             </div>
 
@@ -1442,15 +2191,6 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
               >
                 <Download className="w-4 h-4" />
                 <span>{isHi ? '📥 PDF पुनः डाउनलोड करें' : 'Download PDF Again'}</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => handleOpenPrintableView(activeGeneratingTier)}
-                className="w-full py-2 rounded-xl bg-amber-100 hover:bg-amber-200 border border-amber-300 text-amber-950 font-bold text-xs active:scale-95 transition-all flex items-center justify-center gap-1.5"
-              >
-                <FileText className="w-4 h-4" />
-                <span>{isHi ? '🖨️ प्रिंट / व्यू विंडो खोलें' : 'Open Printable View'}</span>
               </button>
 
               <button
