@@ -28,7 +28,7 @@ const NAAM_RASHI_RULES: RashiRule[] = [
     rashiShortHi: 'मेष',
     rashiEn: 'Aries',
     lordHi: 'मंगल',
-    hiPrefixes: ['चू', 'चे', 'चो', 'ला', 'ली', 'लू', 'ले', 'लो', 'आ'],
+    hiPrefixes: ['चू', 'चे', 'चो', 'ला', 'ली', 'लू', 'ले', 'लो', 'अ', 'आ'],
     enPrefixes: ['chu', 'che', 'cho', 'la', 'li', 'lu', 'le', 'lo', 'aa', 'a'],
   },
   {
@@ -36,7 +36,7 @@ const NAAM_RASHI_RULES: RashiRule[] = [
     rashiShortHi: 'वृषभ',
     rashiEn: 'Taurus',
     lordHi: 'शुक्र',
-    hiPrefixes: ['ई', 'ऊ', 'ए', 'ओ', 'वा', 'वी', 'वू', 'वे', 'वो'],
+    hiPrefixes: ['इ', 'ई', 'उ', 'ऊ', 'ए', 'ओ', 'वा', 'वी', 'वू', 'वे', 'वो'],
     enPrefixes: [
       'ee', 'oo', 'va', 'wa', 'vi', 'wi', 'vu', 'wu', 've', 'we', 'vo', 'wo',
       'i', 'u', 'e', 'o',

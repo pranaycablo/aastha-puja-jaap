@@ -25,7 +25,7 @@ import {
   NUMBER_RELATIONS,
   PLANET_RULERS
 } from './ankaJyotishEngine';
-import { generateOfflineKundali, NAKSHATRAS } from './kundaliEngine';
+import { generateOfflineKundali, NAKSHATRAS, computeRealPanchang } from './kundaliEngine';
 import { getNaamRashiFromName } from './naamRashiEngine';
 
 export interface UserDailySolution {
@@ -1182,13 +1182,14 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   const palmCodeCombined = isPersonalized ? `${moolank} • ${rashiCfg.palmCode}` : rashiCfg.palmCode;
 
   const naamRashi = getNaamRashiFromName(userProfile.name);
+  const realPanchang = computeRealPanchang(new Date());
 
   return {
     dateStr,
     weekdayNameHi: todayBase.nameHi,
     weekdayNameEn: todayBase.nameEn,
     rulingPlanetHi: todayBase.planetHi,
-    tithiHi: 'शुभ शुक्ल/कृष्ण पक्षीय पावन तिथि',
+    tithiHi: `${realPanchang.tithiFullHi} (${realPanchang.nakshatraHi} नक्षत्र)`,
     isPersonalized,
 
     userRashiHi: rashiCfg.nameHi,
