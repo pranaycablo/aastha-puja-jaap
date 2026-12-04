@@ -59,23 +59,36 @@ export class CloudScriptureLoader {
       return cached;
     }
 
-    // 2. Try local asset first (instant 0ms offline), then GitHub Raw CDN
+    // 2. Chapter 1 (Start of Book) loads locally first for instant offline access;
+    //    Next chapters (chapterNum > 1) always fetch from GitHub first and cache on device.
     const localUrl = `/data/scriptures/${bookId}/chapter_${chapterNum}.json`;
     const githubUrl = `${GITHUB_RAW_BASE}/${bookId}/chapter_${chapterNum}.json`;
 
-    try {
-      // Try local asset first
-      let response = await fetch(localUrl).catch(() => null);
-
-      // If local asset not found, fetch from GitHub Raw CDN
-      if (!response || !response.ok) {
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 6000);
-        response = await fetch(githubUrl, {
+    const fetchFromGitHub = async (): Promise<Response | null> => {
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 6000);
+      try {
+        return await fetch(githubUrl, {
           signal: controller.signal,
           cache: 'no-cache'
         }).catch(() => null);
+      } finally {
         clearTimeout(timeoutId);
+      }
+    };
+
+    try {
+      let response: Response | null = null;
+      if (chapterNum === 1) {
+        response = await fetch(localUrl).catch(() => null);
+        if (!response || !response.ok) {
+          response = await fetchFromGitHub();
+        }
+      } else {
+        response = await fetchFromGitHub();
+        if (!response || !response.ok) {
+          response = await fetch(localUrl).catch(() => null);
+        }
       }
 
       if (response && response.ok) {

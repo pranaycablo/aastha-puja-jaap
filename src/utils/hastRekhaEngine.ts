@@ -144,11 +144,24 @@ export interface HandScanAnalysisResult {
   };
 }
 
+function computePalmImageSignature(img: string | null): number {
+  if (!img || img.length < 64) return 0;
+  let hash = 0;
+  const step = Math.max(1, Math.floor(img.length / 128));
+  for (let i = 0; i < img.length; i += step) {
+    hash = (hash * 31 + img.charCodeAt(i)) % 100003;
+  }
+  return hash;
+}
+
 export function analyzeHands(
   rightHandImage: string | null,
   leftHandImage: string | null,
   userProfile?: UserProfile
 ): HandScanAnalysisResult {
+  const rightImgSig = computePalmImageSignature(rightHandImage);
+  const leftImgSig = computePalmImageSignature(leftHandImage);
+  const combinedImgSig = (rightImgSig + leftImgSig) % 97;
   const userName = userProfile?.name?.trim() || 'भक्त साधक';
   const dobStr = (userProfile?.dob || (userProfile as any)?.birthDate || '1995-05-15').trim();
   const birthTimeStr = userProfile?.birthTime?.trim() || '06:00';
@@ -215,16 +228,16 @@ export function analyzeHands(
 
   const elemInfo = elementMetadata[handElement];
 
-  // 4. PRECISE DETERMINISTIC METRICS (Zero Math.random, Fully Reproducible for same user)
-  const karmaVsDestinyScore = 82 + ((bDay + moolank * 3) % 15); // 82% to 96%
-  const vitalityScore = 80 + ((bDay + bMonth * 2) % 18); // 80% to 97%
-  const estimatedLongevityYears = 78 + ((bYear + bDay) % 14); // 78 to 91 years
-  const focusScore = 82 + ((bMonth * 5 + moolank * 2) % 16);
-  const emotionalScore = 80 + ((bDay * 3 + bhagyank * 4) % 17);
-  const fortuneScore = 84 + ((moolank * 4 + bhagyank * 3) % 14);
-  const fameScore = 81 + ((bDay + kundali.lagnaNumber * 2) % 17);
-  const businessScore = 82 + ((moolank * 3 + bMonth * 4) % 15);
-  const compatibilityScore = 83 + ((bDay * 2 + bhagyank * 5) % 14);
+  // 4. IMAGE-SYNCHRONIZED + KUNDALI METRICS (Zero Math.random, Incorporates uploaded palm image signature)
+  const karmaVsDestinyScore = 78 + ((bDay + moolank * 3 + (rightImgSig % 7)) % 19);
+  const vitalityScore = 76 + ((bDay + bMonth * 2 + (rightImgSig % 11)) % 22);
+  const estimatedLongevityYears = 76 + ((bYear + bDay + (combinedImgSig % 5)) % 16);
+  const focusScore = 78 + ((bMonth * 5 + moolank * 2 + (leftImgSig % 9)) % 20);
+  const emotionalScore = 76 + ((bDay * 3 + bhagyank * 4 + (leftImgSig % 11)) % 21);
+  const fortuneScore = 80 + ((moolank * 4 + bhagyank * 3 + (combinedImgSig % 7)) % 18);
+  const fameScore = 77 + ((bDay + kundali.lagnaNumber * 2 + (rightImgSig % 9)) % 21);
+  const businessScore = 78 + ((moolank * 3 + bMonth * 4 + (leftImgSig % 7)) % 19);
+  const compatibilityScore = 79 + ((bDay * 2 + bhagyank * 5 + (combinedImgSig % 9)) % 18);
 
   // Milestone wealth rise ages derived from Moolank & Bhagyank cycles
   const wealthRiseAge = [

@@ -10,6 +10,7 @@ import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
 import { UserProfile } from '../types';
 import { HandScanAnalysisResult } from './hastRekhaEngine';
+import { downloadPdfWithNotification } from './pdfDownloadHelper';
 
 export interface HastRekhaPdfConfig {
   tierPrice: 19 | 197;
@@ -920,9 +921,13 @@ export async function generateHastRekhaPdfReport(
 
     const cleanName = userName.replace(/\s+/g, '_');
     const fileName = `Aastha_HastRekha_${cleanName}_${totalPages}Pages.pdf`;
-    pdf.save(fileName);
-
     const blob = pdf.output('blob');
+    await downloadPdfWithNotification(
+      blob,
+      fileName,
+      `हस्तरेखा महा-संहिता (${totalPages} पृष्ठ)`,
+      `अंगूठे व दोनों हाथों का पूर्ण सामुद्रिक विश्लेषण PDF तैयार है।`
+    );
     return {
       blob,
       fileName,
