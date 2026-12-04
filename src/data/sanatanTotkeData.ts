@@ -1,7 +1,7 @@
 export interface SanatanTotkaItem {
   id: string;
   title: string;
-  category: 'dhan' | 'nazar' | 'vyapar' | 'klesh' | 'swasthya' | 'vivah' | 'shiksha';
+  category: 'dhan' | 'nazar' | 'vyapar' | 'klesh' | 'swasthya' | 'vivah' | 'shiksha' | 'raksha' | 'parivar';
   categoryLabelHi: string;
   icon: string;
   timing: string;             // शुभ दिन व मुहूर्त

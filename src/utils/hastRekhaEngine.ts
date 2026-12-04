@@ -63,6 +63,7 @@ export interface HandScanAnalysisResult {
     heartNatureHi: string;
     descriptionHi: string;
     relationshipStatusHi: string;
+    auspiciousMarks?: string[];
     remedyHi: string;
   };
   fateLine: {
@@ -71,6 +72,7 @@ export interface HandScanAnalysisResult {
     careerTrajectoryHi: string;
     wealthRiseAge: number[];
     descriptionHi: string;
+    auspiciousMarks?: string[];
     remedyHi: string;
   };
   sunLine: {
@@ -78,6 +80,7 @@ export interface HandScanAnalysisResult {
     fameScore: number;
     fameStatusHi: string;
     descriptionHi: string;
+    auspiciousMarks?: string[];
     remedyHi: string;
   };
   mercuryLine: {
@@ -85,6 +88,7 @@ export interface HandScanAnalysisResult {
     businessAcumenScore: number;
     healthStatusHi: string;
     descriptionHi: string;
+    auspiciousMarks?: string[];
     remedyHi: string;
   };
   marriageLine: {

@@ -2,6 +2,7 @@ export interface DeityVisualInfo {
   id: string;
   nameHi: string;
   titleHi: string;
+  titleEn?: string;
   imageSrc: string;
   icon: string;
   shlokaHi: string;

@@ -263,7 +263,9 @@ export function getPersonalizedSadhanaPlan(
     name: `${ishtProfile.primaryMantraNameHi} (${ishtDevtaNameHi} नित्य साधना)`,
     text: ishtProfile.sanskritText,
     deity: profile.ishtDevta,
+    deityLabel: deityCfg.label,
     category: ishtProfile.type,
+    categoryLabel: ishtProfile.type,
     meaning: ishtProfile.meaningHi
   };
 

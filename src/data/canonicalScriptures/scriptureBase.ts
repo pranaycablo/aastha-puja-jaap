@@ -34,17 +34,23 @@ export interface ScriptureBook {
   id: string;
   titleHi: string;
   titleEn: string;
-  categoryKey: string;
-  categoryNameHi: string;
-  categoryNameEn: string;
-  icon: string;
-  badge: string;
-  totalChaptersCount: number;
-  totalVersesEstimate: string;
+  subtitleHi?: string;
+  subtitleEn?: string;
+  category?: string;
+  categoryKey?: string;
+  categoryNameHi?: string;
+  categoryNameEn?: string;
+  icon?: string;
+  badge?: string;
+  totalChaptersCount?: number;
+  totalChapters?: number;
+  totalVersesEstimate?: string;
   descriptionHi: string;
   descriptionEn: string;
-  accentGradient: string;
-  chapters: ScriptureChapter[];
+  accentGradient?: string;
+  isCompleteEdition?: boolean;
+  chapters?: ScriptureChapter[];
+  sections?: any[];
 }
 
 export interface ScriptureCategoryDef {

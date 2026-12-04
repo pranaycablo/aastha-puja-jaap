@@ -120,7 +120,7 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
 
     setRightHandImage(makeCanvasPalm('दायाँ हाथ (कर्म)', '#EA580C'));
     setLeftHandImage(makeCanvasPalm('बायाँ हाथ (प्रारब्ध)', '#0284C7'));
-    audioEngine.playChime();
+    audioEngine.playTempleBell('vrindavan_garuda', 0.4);
   };
 
   // Trigger Palm Scan

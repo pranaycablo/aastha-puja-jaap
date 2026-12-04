@@ -320,7 +320,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         chapterIndex: 1,
         chapterTitleHi: currentBook.titleHi,
         chapterTitleEn: currentBook.titleEn,
-        totalVersesText: currentBook.totalVersesEstimate,
+        totalVersesText: currentBook.totalVersesEstimate || 'पावन पाठ',
         sections: [
           {
             sectionIndex: 1,
@@ -517,7 +517,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         rate: langMode === 'sanskrit' ? 0.82 : 0.88,
         volume: 1,
         isShlokaChant: isChant,
-        lang: targetLang,
+        lang: (targetLang === 'en' ? 'en' : 'hi'),
         onStart: () => setIsPlayingAudio(true),
         onEnd: () => setIsPlayingAudio(false),
         onError: () => setIsPlayingAudio(false)
