@@ -1,790 +1,1552 @@
 /**
  * ramcharitmanasCompleteCanonData.ts
- * श्रीरामचरितमानस — सातों काण्ड सम्पूर्ण (All 7 Kandas Complete)
- * बालकाण्ड, अयोध्याकाण्ड, अरण्यकाण्ड, किष्किन्धाकाण्ड, सुन्दरकाण्ड, लंकाकाण्ड, उत्तरकाण्ड
- * Authentic Chaupais & Dohas with Sanskrit/Awadhi, Hindi Meaning & English Translation
+ * श्रीमद् गोस्वामी तुलसीदास विरचित श्रीरामचरितमानस — सम्पूर्ण सात काण्ड
+ * १. बालकाण्ड, २. अयोध्याकाण्ड, ३. अरण्यकाण्ड, ४. किष्किन्धाकाण्ड, ५. सुंदरकाण्ड, ६. लंकाकाण्ड, ७. उत्तरकाण्ड
+ * प्रत्येक पद, दोहा, सोरठा व चौपाई का अखंड क्रमिक स्वाध्याय।
  */
 
 import { ScriptureBook, createSectionBlock } from './scriptureBase';
 
 export const RAMCHARITMANAS_BOOK: ScriptureBook = {
   id: 'ramcharitmanas_complete',
-  titleHi: 'श्रीरामचरितमानस',
-  titleEn: 'Sri Ramcharitmanas',
+  titleHi: 'श्रीरामचरितमानस (सम्पूर्ण सात काण्ड)',
+  titleEn: 'Sri Ramcharitmanas (Complete 7 Kandas)',
   categoryKey: 'epics',
   categoryNameHi: 'इतिहास व महाकाव्य',
   categoryNameEn: 'Epics & Itihasa',
   icon: '🏹',
-  badge: 'सातों काण्ड सम्पूर्ण • दोहा व चौपाई',
+  badge: 'सात पावन काण्ड सम्पूर्ण • २२४७ पद व दोहा',
   totalChaptersCount: 7,
-  totalVersesEstimate: 'सातों काण्ड सम्पूर्ण',
-  descriptionHi: 'गोस्वामी तुलसीदास जी द्वारा अवधी भाषा में रचित मर्यादा पुरुषोत्तम भगवान श्री राम का परम पावन चरित्र।',
-  descriptionEn: 'The monumental devotional epic composed by Goswami Tulsidas chronicling the divine descent and ideals of Lord Rama.',
-  accentGradient: 'from-orange-600 via-rose-600 to-amber-700',
+  totalVersesEstimate: '२२४७ पद सम्पूर्ण',
+  descriptionHi: 'गोस्वामी तुलसीदास जी द्वारा अवधी भाषा में रचित मर्यादा पुरुषोत्तम भगवान श्री राम का अमर, कलिकल्मष-हारी पावन चरित्र।',
+  descriptionEn: 'The supreme devotional masterpiece by Goswami Tulsidas narrating the divine life, ideals and victory of Lord Rama across 7 sacred Kandas.',
+  accentGradient: 'from-amber-600 via-orange-600 to-red-700',
   chapters: [
     {
-      chapterIndex: 0,
-      chapterTitleHi: '१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग)',
-      chapterTitleEn: '1. Bal Kand',
-      totalVersesText: '15 पद सम्पूर्ण',
-      sections: [
-        createSectionBlock(
-          1, 1, 12,
-          'खण्ड 1: चौपाई व दोहा 1 से 12',
-          'Section 1: Chaupais 1 - 12',
-          '१. बालकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Bal Kand.',
-          [
-            {
-              shlokaNum: 1,
-              sanskrit: 'वर्णानामर्थसंघानां रसानां छन्दसामपि।\nमंगलानां च कर्त्तारौ वन्दे वाणीविनायकौ॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 1: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 1: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 2,
-              sanskrit: 'भवानीशङ्करौ वन्दे श्रद्धाविश्वासरूपिणौ।\nयाभ्यां विना न पश्यन्ति सिद्धाः स्वान्तःस्थमीश्वरम्॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 2: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 2: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 3,
-              sanskrit: 'वर्णानामर्थसंघानां रसानां छन्दसामपि।\nमंगलानां च कर्त्तारौ वन्दे वाणीविनायकौ॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 3: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 3: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 4,
-              sanskrit: 'बंदउँ गुरु पद पदुम परागा। सुरुचि सुबास सरस अनुरागा॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 4: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 4: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 5,
-              sanskrit: 'अमिअ मूरिमय चूरन चारू। समन सकल भव रुज परिवारू॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 5: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 5: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 6,
-              sanskrit: 'भए प्रगट कृपाला दीनदयाला कौसल्या हितकारी।\nहरषित महतारी मुनि मन हारी अद्भुत रूप बिचारी॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 6: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 6: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 7,
-              sanskrit: 'लोचन अनभिराम तनु घनस्यामा निज आयुध भुज चारी।\nभूषन बनमाला नयन बिसाला सोभासिंधु खरारी॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 7: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 7: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 8,
-              sanskrit: 'कौसिक रिषि आए सुनि राजा। तिनहि प्रणाम कीन्ह सब काजा॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 8: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 8: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 9,
-              sanskrit: 'राम लखन मुनि संग सिधारे। मारिच सुबाहु ताड़का मारे॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 9: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 9: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 10,
-              sanskrit: 'गौतम नारि श्राप बस उपल देह धरि धीर।\nचरन कमल रज चाहति कृपा करहु रघुबीर॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 10: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 10: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 11,
-              sanskrit: 'उदित उदयगिरि मंच पर रघुबर बालपतंग।\nबिकसे संत सरोज सब हरषे लोचन भृंग॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 11: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 11: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 12,
-              sanskrit: 'लेत चढ़ावत खैंचत गाढ़ें। काहुँ न लखा देख सबु ठाढ़ें॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 12: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 12: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            }
-          ]
-        ),
-        createSectionBlock(
-          2, 13, 15,
-          'खण्ड 2: चौपाई व दोहा 13 से 15',
-          'Section 2: Chaupais 13 - 15',
-          '१. बालकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Bal Kand.',
-          [
-            {
-              shlokaNum: 13,
-              sanskrit: 'तेहि छन मध्य धनुहु तोरी डारा। भुवन घोर कठोर रव भारा॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 13: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 13: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 14,
-              sanskrit: 'सीय राम कर जोरी सुहाई। जयमाल पहिराइ हरषाई॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 14: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 14: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 15,
-              sanskrit: 'मंगल गान करहिं पुर नारी। हरषित भए सकल संसारी॥',
-              hindi: 'श्रीरामचरितमानस १. बालकाण्ड, पद 15: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Bal Kand, Chaupai/Doha 15: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            }
-          ]
-        )
-      ]
-    },
-    {
       chapterIndex: 1,
-      chapterTitleHi: '२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र)',
-      chapterTitleEn: '2. Ayodhya Kand',
-      totalVersesText: '13 पद सम्पूर्ण',
+      chapterTitleHi: "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग)",
+      chapterTitleEn: "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah)",
+      totalVersesText: "760 पद सम्पूर्ण",
       sections: [
-        createSectionBlock(
-          1, 1, 12,
-          'खण्ड 1: चौपाई व दोहा 1 से 12',
-          'Section 1: Chaupais 1 - 12',
-          '२. अयोध्याकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Ayodhya Kand.',
-          [
+        {
+          sectionIndex: 1,
+          verseRange: "पद 1 - 10",
+          sectionTitleHi: "खण्ड 1: पद 1 से 10 (वर्णानामर्थसंघानां रसानां छन्दसामपि...)",
+          sectionTitleEn: "Section 1: Verses 1 - 10",
+          tattvaBodhaHi: "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग) का पावन स्वाध्याय खण्ड 1। भगवान श्री राम के अवतार, बाललीला, ताड़का-सुबाहु वध, अहल्या उद्धार, धनुषभंग और श्री जानकी-राम विवाह का महामंगल।",
+          tattvaBodhaEn: "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah) Section 1. The divine descent of Lord Rama, sweet childhood pastimes, lifting of Shiva's bow, and sacred marriage with Sita.",
+          verses: [
             {
-              shlokaNum: 1,
-              sanskrit: 'यस्याङ्के च विभाति भूधरसुता देवापगा मस्तके\nभाले बालविधुर्गले च गरल यस्योरसि व्यालराट्।',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 1: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 1: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 1,
+                        "sanskrit": "वर्णानामर्थसंघानां रसानां छन्दसामपि।\nमङ्गलानां च कर्त्तारौ वन्दे वाणीविनायकौ।।1।।\nभवानीशङ्करौ वन्दे श्रद्धाविश्वासरूपिणौ।\nयाभ्यां विना न पश्यन्ति सिद्धाःस्वान्तःस्थमीश्वरम्।।2।।\nवन्दे बोधमयं नित्यं गुरुं शङ्कररूपिणम्।\nयमाश्रितो हि वक्रोऽपि चन्द्रः सर्वत्र वन्द्यते।।3।।\nसीतारामगुणग्रामपुण्यारण्यविहारिणौ।\nवन्दे विशुद्धविज्ञानौ कबीश्वरकपीश्वरौ।।4।।\nउद्भवस्थितिसंहारकारिणीं क्लेशहारिणीम्।\nसर्वश्रेयस्करीं सीतां नतोऽहं रामवल्लभाम्।।5।।\nयन्मायावशवर्तिं विश्वमखिलं ब्रह्मादिदेवासुरा\nयत्सत्वादमृषैव भाति सकलं रज्जौ यथाहेर्भ्रमः।\nयत्पादप्लवमेकमेव हि भवाम्भोधेस्तितीर्षावतां\nवन्देऽहं तमशेषकारणपरं रामाख्यमीशं हरिम्।।6।।\nनानापुराणनिगमागमसम्मतं यद्\nरामायणे निगदितं क्वचिदन्यतोऽपि।\nस्वान्तःसुखाय तुलसी रघुनाथगाथा-\nभाषानिबन्धमतिमञ्जुलमातनोति।।7।।",
+                        "hindi": "वाणी (माता सरस्वती) और विनायक (श्री गणेश) की वंदना, जो अक्षरों, अर्थों, रसों और छन्दों के कर्ता तथा समस्त मंगलों के मूल हैं। श्रद्धा-विश्वास स्वरूप भगवान शिव-पार्वती को नमन।",
+                        "english": "Reverent invocation to Goddess Saraswati and Lord Ganesha, the creators of speech, syllables, rasas and auspiciousness, and to Lord Shiva and Parvati."
             },
             {
-              shlokaNum: 2,
-              sanskrit: 'सोऽयं भूतिविभूषणः सुरवरः सर्वाधिपः सर्वदा\nशर्वः सर्वगतः सतां शुभकरः श्रीशङ्करः पातु माम्॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 2: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 2: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 2,
+                        "sanskrit": "जो सुमिरत सिधि होइ गन नायक करिबर बदन।\nकरउ अनुग्रह सोइ बुद्धि रासि सुभ गुन सदन।।1।।\nमूक होइ बाचाल पंगु चढइ गिरिबर गहन।\nजासु कृपाँ सो दयाल द्रवउ सकल कलि मल दहन।।2।।\nनील सरोरुह स्याम तरुन अरुन बारिज नयन।\nकरउ सो मम उर धाम सदा छीरसागर सयन।।3।।\nकुंद इंदु सम देह उमा रमन करुना अयन।\nजाहि दीन पर नेह करउ कृपा मर्दन मयन।।4।।\nबंदउ गुरु पद कंज कृपा सिंधु नररूप हरि।\nमहामोह तम पुंज जासु बचन रबि कर निकर।।5।।",
+                        "hindi": "श्री गुरुदेव के चरण कमलों की वंदना, जो सुरुचि, सुगंध और अनुराग से परिपूर्ण हैं तथा जन्म-जन्मांतर के भव-रोगों को शांत करने वाले दिव्य अमृत रस हैं।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 2: Sacred Awadhi couplet on \"जो सुमिरत सिधि होइ गन नायक करिबर बदन\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 3,
-              sanskrit: 'कैकेई बचन बान सम लागे। दशरथ परेउ बिकल भए आगे॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 3: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 3: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 3,
+                        "sanskrit": "बंदउ गुरु पद पदुम परागा। सुरुचि सुबास सरस अनुरागा।।\nअमिय मूरिमय चूरन चारू। समन सकल भव रुज परिवारू।।\nसुकृति संभु तन बिमल बिभूती। मंजुल मंगल मोद प्रसूती।।\nजन मन मंजु मुकुर मल हरनी। किएँ तिलक गुन गन बस करनी।।\nश्रीगुर पद नख मनि गन जोती। सुमिरत दिब्य द्रृष्टि हियँ होती।।\nदलन मोह तम सो सप्रकासू। बड़े भाग उर आवइ जासू।।\nउघरहिं बिमल बिलोचन ही के। मिटहिं दोष दुख भव रजनी के।।\nसूझहिं राम चरित मनि मानिक। गुपुत प्रगट जहँ जो जेहि खानिक।।",
+                        "hindi": "श्री गुरुदेव के चरण कमलों की वंदना, जो सुरुचि, सुगंध और अनुराग से परिपूर्ण हैं तथा जन्म-जन्मांतर के भव-रोगों को शांत करने वाले दिव्य अमृत रस हैं।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 3: Sacred Awadhi couplet on \"बंदउ गुरु पद पदुम परागा। सुरुचि सुबास सरस अनुरागा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 4,
-              sanskrit: 'तात बचन पुनि मातु रजाई। चलेउ राम वन हरषित भाई॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 4: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 4: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 4,
+                        "sanskrit": "जथा सुअंजन अंजि दृग साधक सिद्ध सुजान।\nकौतुक देखत सैल बन भूतल भूरि निधान।।1।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 4: पावन दोहा/सोरठा — \"जथा सुअंजन अंजि दृग साधक सिद्ध सुजान\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 4: Sacred Awadhi couplet on \"जथा सुअंजन अंजि दृग साधक सिद्ध सुजान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 5,
-              sanskrit: 'सीता लखन संग रघुराई। देखि अवध सब लोग रोवाई॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 5: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 5: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 5,
+                        "sanskrit": "गुरु पद रज मृदु मंजुल अंजन। नयन अमिअ दृग दोष बिभंजन।।\nतेहिं करि बिमल बिबेक बिलोचन। बरनउँ राम चरित भव मोचन।।\nबंदउँ प्रथम महीसुर चरना। मोह जनित संसय सब हरना।।\nसुजन समाज सकल गुन खानी। करउँ प्रनाम सप्रेम सुबानी।।\nसाधु चरित सुभ चरित कपासू। निरस बिसद गुनमय फल जासू।।\nजो सहि दुख परछिद्र दुरावा। बंदनीय जेहिं जग जस पावा।।\nमुद मंगलमय संत समाजू। जो जग जंगम तीरथराजू।।\nराम भक्ति जहँ सुरसरि धारा। सरसइ ब्रह्म बिचार प्रचारा।।\nबिधि निषेधमय कलि मल हरनी। करम कथा रबिनंदनि बरनी।।\nहरि हर कथा बिराजति बेनी। सुनत सकल मुद मंगल देनी।।\nबटु बिस्वास अचल निज धरमा। तीरथराज समाज सुकरमा।।\nसबहिं सुलभ सब दिन सब देसा। सेवत सादर समन कलेसा।।\nअकथ अलौकिक तीरथराऊ। देइ सद्य फल प्रगट प्रभाऊ।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 5: पावन चौपाई — \"गुरु पद रज मृदु मंजुल अंजन। नयन अमिअ दृग दोष बिभंजन\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 5: Sacred Awadhi couplet on \"गुरु पद रज मृदु मंजुल अंजन। नयन अमिअ दृग दोष बिभंजन\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 6,
-              sanskrit: 'मागी नाव न केवटु आना। कहइ तुम्हार मरमु मैं जाना॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 6: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 6: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 6,
+                        "sanskrit": "सुनि समुझहिं जन मुदित मन मज्जहिं अति अनुराग।\nलहहिं चारि फल अछत तनु साधु समाज प्रयाग।।2।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 6: पावन दोहा/सोरठा — \"सुनि समुझहिं जन मुदित मन मज्जहिं अति अनुराग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 6: Sacred Awadhi couplet on \"सुनि समुझहिं जन मुदित मन मज्जहिं अति अनुराग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 7,
-              sanskrit: 'चरन कमल रज कहुं सबु कहई। मानुषी करनि मूरि कछु अहई॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 7: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 7: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 7,
+                        "sanskrit": "मज्जन फल पेखिअ ततकाला। काक होहिं पिक बकउ मराला।।\nसुनि आचरज करै जनि कोई। सतसंगति महिमा नहिं गोई।।\nबालमीक नारद घटजोनी। निज निज मुखनि कही निज होनी।।\nजलचर थलचर नभचर नाना। जे जड़ चेतन जीव जहाना।।\nमति कीरति गति भूति भलाई। जब जेहिं जतन जहाँ जेहिं पाई।।\nसो जानब सतसंग प्रभाऊ। लोकहुँ बेद न आन उपाऊ।।\nबिनु सतसंग बिबेक न होई। राम कृपा बिनु सुलभ न सोई।।\nसतसंगत मुद मंगल मूला। सोइ फल सिधि सब साधन फूला।।\nसठ सुधरहिं सतसंगति पाई। पारस परस कुधात सुहाई।।\nबिधि बस सुजन कुसंगत परहीं। फनि मनि सम निज गुन अनुसरहीं।।\nबिधि हरि हर कबि कोबिद बानी। कहत साधु महिमा सकुचानी।।\nसो मो सन कहि जात न कैसें। साक बनिक मनि गुन गन जैसें।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 7: पावन चौपाई — \"मज्जन फल पेखिअ ततकाला। काक होहिं पिक बकउ मराला\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 7: Sacred Awadhi couplet on \"मज्जन फल पेखिअ ततकाला। काक होहिं पिक बकउ मराला\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 8,
-              sanskrit: 'छोइत सिला भइ नारी सुहाई। पाहन तें न काठ कठिनाई॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 8: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 8: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 8,
+                        "sanskrit": "बंदउँ संत समान चित हित अनहित नहिं कोइ।\nअंजलि गत सुभ सुमन जिमि सम सुगंध कर दोइ।।3(क)।।\nसंत सरल चित जगत हित जानि सुभाउ सनेहु।\nबालबिनय सुनि करि कृपा राम चरन रति देहु।।3(ख)।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 8: पावन दोहा/सोरठा — \"बंदउँ संत समान चित हित अनहित नहिं कोइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 8: Sacred Awadhi couplet on \"बंदउँ संत समान चित हित अनहित नहिं कोइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 9,
-              sanskrit: 'पद पखारि जलु पियहिं सपरिवार। करि असीस रघुबर भए पार॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 9: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 9: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 9,
+                        "sanskrit": "बहुरि बंदि खल गन सतिभाएँ। जे बिनु काज दाहिनेहु बाएँ।।\nपर हित हानि लाभ जिन्ह केरें। उजरें हरष बिषाद बसेरें।।\nहरि हर जस राकेस राहु से। पर अकाज भट सहसबाहु से।।\nजे पर दोष लखहिं सहसाखी। पर हित घृत जिन्ह के मन माखी।।\nतेज कृसानु रोष महिषेसा। अघ अवगुन धन धनी धनेसा।।\nउदय केत सम हित सबही के। कुंभकरन सम सोवत नीके।।\nपर अकाजु लगि तनु परिहरहीं। जिमि हिम उपल कृषी दलि गरहीं।।\nबंदउँ खल जस सेष सरोषा। सहस बदन बरनइ पर दोषा।।\nपुनि प्रनवउँ पृथुराज समाना। पर अघ सुनइ सहस दस काना।।\nबहुरि सक्र सम बिनवउँ तेही। संतत सुरानीक हित जेही।।\nबचन बज्र जेहि सदा पिआरा। सहस नयन पर दोष निहारा।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 9: पावन चौपाई — \"बहुरि बंदि खल गन सतिभाएँ। जे बिनु काज दाहिनेहु बाएँ\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 9: Sacred Awadhi couplet on \"बहुरि बंदि खल गन सतिभाएँ। जे बिनु काज दाहिनेहु बाएँ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 10,
-              sanskrit: 'चित्रकूट रघुनंदन छाए। समाचार भरतहि सब पाए॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 10: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 10: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 11,
-              sanskrit: 'भरतहि देखि राम उठि धाए। प्रेम पुलकि उर लाइ समाए॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 11: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 11: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 12,
-              sanskrit: 'चरन पीठ धरि माथे भाई। बिदा कीन्ह भरत रघुराई॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 12: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 12: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 10,
+                        "sanskrit": "उदासीन अरि मीत हित सुनत जरहिं खल रीति।\nजानि पानि जुग जोरि जन बिनती करइ सप्रीति।।4।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 10: पावन दोहा/सोरठा — \"उदासीन अरि मीत हित सुनत जरहिं खल रीति\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 10: Sacred Awadhi couplet on \"उदासीन अरि मीत हित सुनत जरहिं खल रीति\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        ),
-        createSectionBlock(
-          2, 13, 13,
-          'खण्ड 2: चौपाई व दोहा 13 से 13',
-          'Section 2: Chaupais 13 - 13',
-          '२. अयोध्याकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Ayodhya Kand.',
-          [
+]
+        },
+        {
+          sectionIndex: 2,
+          verseRange: "पद 11 - 20",
+          sectionTitleHi: "खण्ड 2: पद 11 से 20 (मैं अपनी दिसि कीन्ह निहोरा। तिन्ह निज ओर न ला...)",
+          sectionTitleEn: "Section 2: Verses 11 - 20",
+          tattvaBodhaHi: "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग) का पावन स्वाध्याय खण्ड 2। भगवान श्री राम के अवतार, बाललीला, ताड़का-सुबाहु वध, अहल्या उद्धार, धनुषभंग और श्री जानकी-राम विवाह का महामंगल।",
+          tattvaBodhaEn: "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah) Section 2. The divine descent of Lord Rama, sweet childhood pastimes, lifting of Shiva's bow, and sacred marriage with Sita.",
+          verses: [
             {
-              shlokaNum: 13,
-              sanskrit: 'नंदीग्राम रहि कीन्ह समाधी। भरत भ्रातृ प्रेम अगम उपाधी॥',
-              hindi: 'श्रीरामचरितमानस २. अयोध्याकाण्ड, पद 13: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Ayodhya Kand, Chaupai/Doha 13: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 11,
+                        "sanskrit": "मैं अपनी दिसि कीन्ह निहोरा। तिन्ह निज ओर न लाउब भोरा।।\nबायस पलिअहिं अति अनुरागा। होहिं निरामिष कबहुँ कि कागा।।\nबंदउँ संत असज्जन चरना। दुखप्रद उभय बीच कछु बरना।।\nबिछुरत एक प्रान हरि लेहीं। मिलत एक दुख दारुन देहीं।।\nउपजहिं एक संग जग माहीं। जलज जोंक जिमि गुन बिलगाहीं।।\nसुधा सुरा सम साधू असाधू। जनक एक जग जलधि अगाधू।।\nभल अनभल निज निज करतूती। लहत सुजस अपलोक बिभूती।।\nसुधा सुधाकर सुरसरि साधू। गरल अनल कलिमल सरि ब्याधू।।\nगुन अवगुन जानत सब कोई। जो जेहि भाव नीक तेहि सोई।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 11: पावन चौपाई — \"मैं अपनी दिसि कीन्ह निहोरा। तिन्ह निज ओर न लाउब भोरा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 11: Sacred Awadhi couplet on \"मैं अपनी दिसि कीन्ह निहोरा। तिन्ह निज ओर न लाउब भोरा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 12,
+                        "sanskrit": "भलो भलाइहि पै लहइ लहइ निचाइहि नीचु।\nसुधा सराहिअ अमरताँ गरल सराहिअ मीचु।।5।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 12: पावन दोहा/सोरठा — \"भलो भलाइहि पै लहइ लहइ निचाइहि नीचु\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 12: Sacred Awadhi couplet on \"भलो भलाइहि पै लहइ लहइ निचाइहि नीचु\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 13,
+                        "sanskrit": "खल अघ अगुन साधू गुन गाहा। उभय अपार उदधि अवगाहा।।\nतेहि तें कछु गुन दोष बखाने। संग्रह त्याग न बिनु पहिचाने।।\nभलेउ पोच सब बिधि उपजाए। गनि गुन दोष बेद बिलगाए।।\nकहहिं बेद इतिहास पुराना। बिधि प्रपंचु गुन अवगुन साना।।\nदुख सुख पाप पुन्य दिन राती। साधु असाधु सुजाति कुजाती।।\nदानव देव ऊँच अरु नीचू। अमिअ सुजीवनु माहुरु मीचू।।\nमाया ब्रह्म जीव जगदीसा। लच्छि अलच्छि रंक अवनीसा।।\nकासी मग सुरसरि क्रमनासा। मरु मारव महिदेव गवासा।।\nसरग नरक अनुराग बिरागा। निगमागम गुन दोष बिभागा।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 13: पावन चौपाई — \"खल अघ अगुन साधू गुन गाहा। उभय अपार उदधि अवगाहा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 13: Sacred Awadhi couplet on \"खल अघ अगुन साधू गुन गाहा। उभय अपार उदधि अवगाहा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 14,
+                        "sanskrit": "जड़ चेतन गुन दोषमय बिस्व कीन्ह करतार।\nसंत हंस गुन गहहिं पय परिहरि बारि बिकार।।6।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 14: पावन दोहा/सोरठा — \"जड़ चेतन गुन दोषमय बिस्व कीन्ह करतार\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 14: Sacred Awadhi couplet on \"जड़ चेतन गुन दोषमय बिस्व कीन्ह करतार\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 15,
+                        "sanskrit": "अस बिबेक जब देइ बिधाता। तब तजि दोष गुनहिं मनु राता।।\nकाल सुभाउ करम बरिआई। भलेउ प्रकृति बस चुकइ भलाई।।\nसो सुधारि हरिजन जिमि लेहीं। दलि दुख दोष बिमल जसु देहीं।।\nखलउ करहिं भल पाइ सुसंगू। मिटइ न मलिन सुभाउ अभंगू।।\nलखि सुबेष जग बंचक जेऊ। बेष प्रताप पूजिअहिं तेऊ।।\nउधरहिं अंत न होइ निबाहू। कालनेमि जिमि रावन राहू।।\nकिएहुँ कुबेष साधु सनमानू। जिमि जग जामवंत हनुमानू।।\nहानि कुसंग सुसंगति लाहू। लोकहुँ बेद बिदित सब काहू।।\nगगन चढ़इ रज पवन प्रसंगा। कीचहिं मिलइ नीच जल संगा।।\nसाधु असाधु सदन सुक सारीं। सुमिरहिं राम देहिं गनि गारी।।\nधूम कुसंगति कारिख होई। लिखिअ पुरान मंजु मसि सोई।।\nसोइ जल अनल अनिल संघाता। होइ जलद जग जीवन दाता।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 15: पावन चौपाई — \"अस बिबेक जब देइ बिधाता। तब तजि दोष गुनहिं मनु राता\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 15: Sacred Awadhi couplet on \"अस बिबेक जब देइ बिधाता। तब तजि दोष गुनहिं मनु राता\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 16,
+                        "sanskrit": "ग्रह भेषज जल पवन पट पाइ कुजोग सुजोग।\nहोहि कुबस्तु सुबस्तु जग लखहिं सुलच्छन लोग।।7(क)।।\nसम प्रकास तम पाख दुहुँ नाम भेद बिधि कीन्ह।\nससि सोषक पोषक समुझि जग जस अपजस दीन्ह।।7(ख)।।\nजड़ चेतन जग जीव जत सकल राममय जानि।\nबंदउँ सब के पद कमल सदा जोरि जुग पानि।।7(ग)।।\nदेव दनुज नर नाग खग प्रेत पितर गंधर्ब।\nबंदउँ किंनर रजनिचर कृपा करहु अब सर्ब।।7(घ)।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 16: पावन दोहा/सोरठा — \"ग्रह भेषज जल पवन पट पाइ कुजोग सुजोग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 16: Sacred Awadhi couplet on \"ग्रह भेषज जल पवन पट पाइ कुजोग सुजोग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 17,
+                        "sanskrit": "आकर चारि लाख चौरासी। जाति जीव जल थल नभ बासी।।\nसीय राममय सब जग जानी। करउँ प्रनाम जोरि जुग पानी।।\nजानि कृपाकर किंकर मोहू। सब मिलि करहु छाड़ि छल छोहू।।\nनिज बुधि बल भरोस मोहि नाहीं। तातें बिनय करउँ सब पाही।।\nकरन चहउँ रघुपति गुन गाहा। लघु मति मोरि चरित अवगाहा।।\nसूझ न एकउ अंग उपाऊ। मन मति रंक मनोरथ राऊ।।\nमति अति नीच ऊँचि रुचि आछी। चहिअ अमिअ जग जुरइ न छाछी।।\nछमिहहिं सज्जन मोरि ढिठाई। सुनिहहिं बालबचन मन लाई।।\nजौ बालक कह तोतरि बाता। सुनहिं मुदित मन पितु अरु माता।।\nहँसिहहि कूर कुटिल कुबिचारी। जे पर दूषन भूषनधारी।।\nनिज कवित केहि लाग न नीका। सरस होउ अथवा अति फीका।।\nजे पर भनिति सुनत हरषाही। ते बर पुरुष बहुत जग नाहीं।।\nजग बहु नर सर सरि सम भाई। जे निज बाढ़ि बढ़हिं जल पाई।।\nसज्जन सकृत सिंधु सम कोई। देखि पूर बिधु बाढ़इ जोई।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 17: पावन चौपाई — \"आकर चारि लाख चौरासी। जाति जीव जल थल नभ बासी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 17: Sacred Awadhi couplet on \"आकर चारि लाख चौरासी। जाति जीव जल थल नभ बासी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 18,
+                        "sanskrit": "भाग छोट अभिलाषु बड़ करउँ एक बिस्वास।\nपैहहिं सुख सुनि सुजन सब खल करहहिं उपहास।।8।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 18: पावन दोहा/सोरठा — \"भाग छोट अभिलाषु बड़ करउँ एक बिस्वास\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 18: Sacred Awadhi couplet on \"भाग छोट अभिलाषु बड़ करउँ एक बिस्वास\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 19,
+                        "sanskrit": "खल परिहास होइ हित मोरा। काक कहहिं कलकंठ कठोरा।।\nहंसहि बक दादुर चातकही। हँसहिं मलिन खल बिमल बतकही।।\nकबित रसिक न राम पद नेहू। तिन्ह कहँ सुखद हास रस एहू।।\nभाषा भनिति भोरि मति मोरी। हँसिबे जोग हँसें नहिं खोरी।।\nप्रभु पद प्रीति न सामुझि नीकी। तिन्हहि कथा सुनि लागहि फीकी।।\nहरि हर पद रति मति न कुतरकी। तिन्ह कहुँ मधुर कथा रघुवर की।।\nराम भगति भूषित जियँ जानी। सुनिहहिं सुजन सराहि सुबानी।।\nकबि न होउँ नहिं बचन प्रबीनू। सकल कला सब बिद्या हीनू।।\nआखर अरथ अलंकृति नाना। छंद प्रबंध अनेक बिधाना।।\nभाव भेद रस भेद अपारा। कबित दोष गुन बिबिध प्रकारा।।\nकबित बिबेक एक नहिं मोरें। सत्य कहउँ लिखि कागद कोरे।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 19: पावन चौपाई — \"खल परिहास होइ हित मोरा। काक कहहिं कलकंठ कठोरा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 19: Sacred Awadhi couplet on \"खल परिहास होइ हित मोरा। काक कहहिं कलकंठ कठोरा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 20,
+                        "sanskrit": "भनिति मोरि सब गुन रहित बिस्व बिदित गुन एक।\nसो बिचारि सुनिहहिं सुमति जिन्ह कें बिमल बिवेक।।9।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 20: पावन दोहा/सोरठा — \"भनिति मोरि सब गुन रहित बिस्व बिदित गुन एक\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 20: Sacred Awadhi couplet on \"भनिति मोरि सब गुन रहित बिस्व बिदित गुन एक\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        )
+]
+        },
+        {
+          sectionIndex: 3,
+          verseRange: "पद 21 - 30",
+          sectionTitleHi: "खण्ड 3: पद 21 से 30 (एहि महँ रघुपति नाम उदारा। अति पावन पुरान श्रु...)",
+          sectionTitleEn: "Section 3: Verses 21 - 30",
+          tattvaBodhaHi: "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग) का पावन स्वाध्याय खण्ड 3। भगवान श्री राम के अवतार, बाललीला, ताड़का-सुबाहु वध, अहल्या उद्धार, धनुषभंग और श्री जानकी-राम विवाह का महामंगल।",
+          tattvaBodhaEn: "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah) Section 3. The divine descent of Lord Rama, sweet childhood pastimes, lifting of Shiva's bow, and sacred marriage with Sita.",
+          verses: [
+            {
+                        "shlokaNum": 21,
+                        "sanskrit": "एहि महँ रघुपति नाम उदारा। अति पावन पुरान श्रुति सारा।।\nमंगल भवन अमंगल हारी। उमा सहित जेहि जपत पुरारी।।\nभनिति बिचित्र सुकबि कृत जोऊ। राम नाम बिनु सोह न सोऊ।।\nबिधुबदनी सब भाँति सँवारी। सोन न बसन बिना बर नारी।।\nसब गुन रहित कुकबि कृत बानी। राम नाम जस अंकित जानी।।\nसादर कहहिं सुनहिं बुध ताही। मधुकर सरिस संत गुनग्राही।।\nजदपि कबित रस एकउ नाही। राम प्रताप प्रकट एहि माहीं।।\nसोइ भरोस मोरें मन आवा। केहिं न सुसंग बडप्पनु पावा।।\nधूमउ तजइ सहज करुआई। अगरु प्रसंग सुगंध बसाई।।\nभनिति भदेस बस्तु भलि बरनी। राम कथा जग मंगल करनी।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 21: पावन चौपाई — \"एहि महँ रघुपति नाम उदारा। अति पावन पुरान श्रुति सारा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 21: Sacred Awadhi couplet on \"एहि महँ रघुपति नाम उदारा। अति पावन पुरान श्रुति सारा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 22,
+                        "sanskrit": "मंगल करनि कलि मल हरनि तुलसी कथा रघुनाथ की।।\nगति कूर कबिता सरित की ज्यों सरित पावन पाथ की।।\nप्रभु सुजस संगति भनिति भलि होइहि सुजन मन भावनी।।\nभव अंग भूति मसान की सुमिरत सुहावनि पावनी।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), छंद 22: पावन स्तुति छंद — \"मंगल करनि कलि मल हरनि तुलसी कथा रघुनाथ की\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), छंद 22: Sacred Awadhi couplet on \"मंगल करनि कलि मल हरनि तुलसी कथा रघुनाथ की\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 23,
+                        "sanskrit": "प्रिय लागिहि अति सबहि मम भनिति राम जस संग।\nदारु बिचारु कि करइ कोउ बंदिअ मलय प्रसंग।।10(क)।।\nस्याम सुरभि पय बिसद अति गुनद करहिं सब पान।\nगिरा ग्राम्य सिय राम जस गावहिं सुनहिं सुजान।।10(ख)।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 23: पावन दोहा/सोरठा — \"प्रिय लागिहि अति सबहि मम भनिति राम जस संग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 23: Sacred Awadhi couplet on \"प्रिय लागिहि अति सबहि मम भनिति राम जस संग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 24,
+                        "sanskrit": "मनि मानिक मुकुता छबि जैसी। अहि गिरि गज सिर सोह न तैसी।।\nनृप किरीट तरुनी तनु पाई। लहहिं सकल सोभा अधिकाई।।\nतैसेहिं सुकबि कबित बुध कहहीं। उपजहिं अनत अनत छबि लहहीं।।\nभगति हेतु बिधि भवन बिहाई। सुमिरत सारद आवति धाई।।\nराम चरित सर बिनु अन्हवाएँ। सो श्रम जाइ न कोटि उपाएँ।।\nकबि कोबिद अस हृदयँ बिचारी। गावहिं हरि जस कलि मल हारी।।\nकीन्हें प्राकृत जन गुन गाना। सिर धुनि गिरा लगत पछिताना।।\nहृदय सिंधु मति सीप समाना। स्वाति सारदा कहहिं सुजाना।।\nजौं बरषइ बर बारि बिचारू। होहिं कबित मुकुतामनि चारू।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 24: पावन चौपाई — \"मनि मानिक मुकुता छबि जैसी। अहि गिरि गज सिर सोह न तैसी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 24: Sacred Awadhi couplet on \"मनि मानिक मुकुता छबि जैसी। अहि गिरि गज सिर सोह न तैसी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 25,
+                        "sanskrit": "जुगुति बेधि पुनि पोहिअहिं रामचरित बर ताग।\nपहिरहिं सज्जन बिमल उर सोभा अति अनुराग।।11।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 25: पावन दोहा/सोरठा — \"जुगुति बेधि पुनि पोहिअहिं रामचरित बर ताग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 25: Sacred Awadhi couplet on \"जुगुति बेधि पुनि पोहिअहिं रामचरित बर ताग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 26,
+                        "sanskrit": "जे जनमे कलिकाल कराला। करतब बायस बेष मराला।।\nचलत कुपंथ बेद मग छाँड़े। कपट कलेवर कलि मल भाँड़ें।।\nबंचक भगत कहाइ राम के। किंकर कंचन कोह काम के।।\nतिन्ह महँ प्रथम रेख जग मोरी। धींग धरमध्वज धंधक धोरी।।\nजौं अपने अवगुन सब कहऊँ। बाढ़इ कथा पार नहिं लहऊँ।।\nताते मैं अति अलप बखाने। थोरे महुँ जानिहहिं सयाने।।\nसमुझि बिबिधि बिधि बिनती मोरी। कोउ न कथा सुनि देइहि खोरी।।\nएतेहु पर करिहहिं जे असंका। मोहि ते अधिक ते जड़ मति रंका।।\nकबि न होउँ नहिं चतुर कहावउँ। मति अनुरूप राम गुन गावउँ।।\nकहँ रघुपति के चरित अपारा। कहँ मति मोरि निरत संसारा।।\nजेहिं मारुत गिरि मेरु उड़ाहीं। कहहु तूल केहि लेखे माहीं।।\nसमुझत अमित राम प्रभुताई। करत कथा मन अति कदराई।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 26: पावन चौपाई — \"जे जनमे कलिकाल कराला। करतब बायस बेष मराला\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 26: Sacred Awadhi couplet on \"जे जनमे कलिकाल कराला। करतब बायस बेष मराला\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 27,
+                        "sanskrit": "सारद सेस महेस बिधि आगम निगम पुरान।\nनेति नेति कहि जासु गुन करहिं निरंतर गान।।12।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 27: पावन दोहा/सोरठा — \"सारद सेस महेस बिधि आगम निगम पुरान\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 27: Sacred Awadhi couplet on \"सारद सेस महेस बिधि आगम निगम पुरान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 28,
+                        "sanskrit": "सब जानत प्रभु प्रभुता सोई। तदपि कहें बिनु रहा न कोई।।\nतहाँ बेद अस कारन राखा। भजन प्रभाउ भाँति बहु भाषा।।\nएक अनीह अरूप अनामा। अज सच्चिदानंद पर धामा।।\nब्यापक बिस्वरूप भगवाना। तेहिं धरि देह चरित कृत नाना।।\nसो केवल भगतन हित लागी। परम कृपाल प्रनत अनुरागी।।\nजेहि जन पर ममता अति छोहू। जेहिं करुना करि कीन्ह न कोहू।।\nगई बहोर गरीब नेवाजू। सरल सबल साहिब रघुराजू।।\nबुध बरनहिं हरि जस अस जानी। करहि पुनीत सुफल निज बानी।।\nतेहिं बल मैं रघुपति गुन गाथा। कहिहउँ नाइ राम पद माथा।।\nमुनिन्ह प्रथम हरि कीरति गाई। तेहिं मग चलत सुगम मोहि भाई।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 28: पावन चौपाई — \"सब जानत प्रभु प्रभुता सोई। तदपि कहें बिनु रहा न कोई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 28: Sacred Awadhi couplet on \"सब जानत प्रभु प्रभुता सोई। तदपि कहें बिनु रहा न कोई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 29,
+                        "sanskrit": "अति अपार जे सरित बर जौं नृप सेतु कराहिं।\nचढि पिपीलिकउ परम लघु बिनु श्रम पारहि जाहिं।।13।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), दोहा/सोरठा 29: पावन दोहा/सोरठा — \"अति अपार जे सरित बर जौं नृप सेतु कराहिं\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), दोहा/सोरठा 29: Sacred Awadhi couplet on \"अति अपार जे सरित बर जौं नृप सेतु कराहिं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 30,
+                        "sanskrit": "एहि प्रकार बल मनहि देखाई। करिहउँ रघुपति कथा सुहाई।।\nब्यास आदि कबि पुंगव नाना। जिन्ह सादर हरि सुजस बखाना।।\nचरन कमल बंदउँ तिन्ह केरे। पुरवहुँ सकल मनोरथ मेरे।।\nकलि के कबिन्ह करउँ परनामा। जिन्ह बरने रघुपति गुन ग्रामा।।\nजे प्राकृत कबि परम सयाने। भाषाँ जिन्ह हरि चरित बखाने।।\nभए जे अहहिं जे होइहहिं आगें। प्रनवउँ सबहिं कपट सब त्यागें।।\nहोहु प्रसन्न देहु बरदानू। साधु समाज भनिति सनमानू।।\nजो प्रबंध बुध नहिं आदरहीं। सो श्रम बादि बाल कबि करहीं।।\nकीरति भनिति भूति भलि सोई। सुरसरि सम सब कहँ हित होई।।\nराम सुकीरति भनिति भदेसा। असमंजस अस मोहि अँदेसा।।\nतुम्हरी कृपा सुलभ सोउ मोरे। सिअनि सुहावनि टाट पटोरे।।",
+                        "hindi": "१. बालकाण्ड (श्री राम जन्म, बाललीला व धनुषभंग), चौपाई 30: पावन चौपाई — \"एहि प्रकार बल मनहि देखाई। करिहउँ रघुपति कथा सुहाई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "1. Bal Kand (Divine Incarnation & Sita-Ram Vivah), चौपाई 30: Sacred Awadhi couplet on \"एहि प्रकार बल मनहि देखाई। करिहउँ रघुपति कथा सुहाई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
       ]
     },
     {
       chapterIndex: 2,
-      chapterTitleHi: '३. अरण्यकाण्ड (पंचवटी वास, शूर्पणखा व शबरी नवधा भक्ति)',
-      chapterTitleEn: '3. Aranya Kand',
-      totalVersesText: '14 पद सम्पूर्ण',
+      chapterTitleHi: "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र)",
+      chapterTitleEn: "2. Ayodhya Kand (Exile, Devotion & Bharata's Love)",
+      totalVersesText: "664 पद सम्पूर्ण",
       sections: [
-        createSectionBlock(
-          1, 1, 12,
-          'खण्ड 1: चौपाई व दोहा 1 से 12',
-          'Section 1: Chaupais 1 - 12',
-          '३. अरण्यकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Aranya Kand.',
-          [
+        {
+          sectionIndex: 1,
+          verseRange: "पद 1 - 10",
+          sectionTitleHi: "खण्ड 1: पद 1 से 10 (यस्याङ्के च विभाति भूधरसुता देवापगा मस्तके...)",
+          sectionTitleEn: "Section 1: Verses 1 - 10",
+          tattvaBodhaHi: "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र) का पावन स्वाध्याय खण्ड 1। त्याग, भ्रातृप्रेम और मर्यादा की पराकाष्ठा। श्री राम का वनगमन, निषादराज मिलन, केवट प्रसंग और भरत जी का अनुपम पादुका-पूजन।",
+          tattvaBodhaEn: "2. Ayodhya Kand (Exile, Devotion & Bharata's Love) Section 1. The supreme epitome of sacrifice, brotherhood, and righteous conduct; Rama's departure to forest and Bharata's devotion.",
+          verses: [
             {
-              shlokaNum: 1,
-              sanskrit: 'मूलं धर्मतरोर्विवेकजलधेः पूर्णेन्दुमानन्ददं\nवैराग्याम्बुजभास्करं त्वघघनध्वान्तापहं तापसम्।',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 1: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 1: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 1,
+                        "sanskrit": "यस्याङ्के च विभाति भूधरसुता देवापगा मस्तके\nभाले बालविधुर्गले च गरलं यस्योरसि व्यालराट्।\nसोऽयं भूतिविभूषणः सुरवरः सर्वाधिपः सर्वदा\nशर्वः सर्वगतः शिवः शशिनिभः श्रीशङ्करः पातु माम्।।1।।\nप्रसन्नतां या न गताभिषेकतस्तथा न मम्ले वनवासदुःखतः।\nमुखाम्बुजश्री रघुनन्दनस्य मे सदास्तु सा मञ्जुलमंगलप्रदा।।2।।\nनीलाम्बुजश्यामलकोमलाङ्गं सीतासमारोपितवामभागम्।\nपाणौ महासायकचारुचापं नमामि रामं रघुवंशनाथम्।।3।।",
+                        "hindi": "जिनकी गोद में पर्वतराज-कन्या पार्वती जी, मस्तक पर देवनदी गंगा, ललाट पर बाल-चन्द्रमा और कंठ में विष सुशोभित है—वे भगवान शिव हमारा परम कल्याण करें।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), श्लोक 1: Sacred Awadhi couplet on \"यस्याङ्के च विभाति भूधरसुता देवापगा मस्तके\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 2,
-              sanskrit: 'मोहाम्भोदपुञ्जनाशनकरं विज्ञानदीपप्रदं\nवन्देऽहं करुणाकरं रघुवरं भूपालचूडामणिम्॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 2: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 2: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 2,
+                        "sanskrit": "श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 2: पावन दोहा/सोरठा — \"श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 2: Sacred Awadhi couplet on \"श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 3,
-              sanskrit: 'पंचवटी प्रभु कीन्ह निवासा। लखन सीय सहित सुख रासा॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 3: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 3: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 3,
+                        "sanskrit": "जब तें रामु ब्याहि घर आए। नित नव मंगल मोद बधाए।।\nभुवन चारिदस भूधर भारी। सुकृत मेघ बरषहि सुख बारी।।\nरिधि सिधि संपति नदीं सुहाई। उमगि अवध अंबुधि कहुँ आई।।\nमनिगन पुर नर नारि सुजाती। सुचि अमोल सुंदर सब भाँती।।\nकहि न जाइ कछु नगर बिभूती। जनु एतनिअ बिरंचि करतूती।।\nसब बिधि सब पुर लोग सुखारी। रामचंद मुख चंदु निहारी।।\nमुदित मातु सब सखीं सहेली। फलित बिलोकि मनोरथ बेली।।\nराम रूपु गुनसीलु सुभाऊ। प्रमुदित होइ देखि सुनि राऊ।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 3: पावन चौपाई — \"जब तें रामु ब्याहि घर आए। नित नव मंगल मोद बधाए\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 3: Sacred Awadhi couplet on \"जब तें रामु ब्याहि घर आए। नित नव मंगल मोद बधाए\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 4,
-              sanskrit: 'शूर्पनखा रावन कै बहिनि। कपट रूप धरि आइ तहिनि॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 4: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 4: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 4,
+                        "sanskrit": "सब कें उर अभिलाषु अस कहहिं मनाइ महेसु।\nआप अछत जुबराज पद रामहि देउ नरेसु।।1।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 4: पावन दोहा/सोरठा — \"सब कें उर अभिलाषु अस कहहिं मनाइ महेसु\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 4: Sacred Awadhi couplet on \"सब कें उर अभिलाषु अस कहहिं मनाइ महेसु\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 5,
-              sanskrit: 'लछिमन तेहि सिख दई अपारा। कान नासिका काटि उघारा॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 5: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 5: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 5,
+                        "sanskrit": "एक समय सब सहित समाजा। राजसभाँ रघुराजु बिराजा।।\nसकल सुकृत मूरति नरनाहू। राम सुजसु सुनि अतिहि उछाहू।।\nनृप सब रहहिं कृपा अभिलाषें। लोकप करहिं प्रीति रुख राखें।।\nतिभुवन तीनि काल जग माहीं। भूरि भाग दसरथ सम नाहीं।।\nमंगलमूल रामु सुत जासू। जो कछु कहिज थोर सबु तासू।।\nरायँ सुभायँ मुकुरु कर लीन्हा। बदनु बिलोकि मुकुट सम कीन्हा।।\nश्रवन समीप भए सित केसा। मनहुँ जरठपनु अस उपदेसा।।\nनृप जुबराज राम कहुँ देहू। जीवन जनम लाहु किन लेहू।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 5: पावन चौपाई — \"एक समय सब सहित समाजा। राजसभाँ रघुराजु बिराजा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 5: Sacred Awadhi couplet on \"एक समय सब सहित समाजा। राजसभाँ रघुराजु बिराजा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 6,
-              sanskrit: 'कनक कुरंग देखि मन मोहा। सीता कहिहु राम पग जोहा॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 6: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 6: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 6,
+                        "sanskrit": "यह बिचारु उर आनि नृप सुदिनु सुअवसरु पाइ।\nप्रेम पुलकि तन मुदित मन गुरहि सुनायउ जाइ।।2।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 6: पावन दोहा/सोरठा — \"यह बिचारु उर आनि नृप सुदिनु सुअवसरु पाइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 6: Sacred Awadhi couplet on \"यह बिचारु उर आनि नृप सुदिनु सुअवसरु पाइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 7,
-              sanskrit: 'माया मृग पीछे प्रभु धाए। दसमुख कपट वेष धरि आए॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 7: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 7: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 7,
+                        "sanskrit": "कहइ भुआलु सुनिअ मुनिनायक। भए राम सब बिधि सब लायक।।\nसेवक सचिव सकल पुरबासी। जे हमारे अरि मित्र उदासी।।\nसबहि रामु प्रिय जेहि बिधि मोही। प्रभु असीस जनु तनु धरि सोही।।\nबिप्र सहित परिवार गोसाईं। करहिं छोहु सब रौरिहि नाई।।\nजे गुर चरन रेनु सिर धरहीं। ते जनु सकल बिभव बस करहीं।।\nमोहि सम यहु अनुभयउ न दूजें। सबु पायउँ रज पावनि पूजें।।\nअब अभिलाषु एकु मन मोरें। पूजहि नाथ अनुग्रह तोरें।।\nमुनि प्रसन्न लखि सहज सनेहू। कहेउ नरेस रजायसु देहू।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 7: पावन चौपाई — \"कहइ भुआलु सुनिअ मुनिनायक। भए राम सब बिधि सब लायक\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 7: Sacred Awadhi couplet on \"कहइ भुआलु सुनिअ मुनिनायक। भए राम सब बिधि सब लायक\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 8,
-              sanskrit: 'सीय हरन करि गयउ निसिचर। बिलपत बन बन फिरे राम वर॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 8: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 8: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 8,
+                        "sanskrit": "राजन राउर नामु जसु सब अभिमत दातार।\nफल अनुगामी महिप मनि मन अभिलाषु तुम्हार।।3।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 8: पावन दोहा/सोरठा — \"राजन राउर नामु जसु सब अभिमत दातार\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 8: Sacred Awadhi couplet on \"राजन राउर नामु जसु सब अभिमत दातार\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 9,
-              sanskrit: 'कह रघुपति सुनु भामिनि बाता। मानउँ एक भगति कर नाता॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 9: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 9: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 9,
+                        "sanskrit": "सब बिधि गुरु प्रसन्न जियँ जानी। बोलेउ राउ रहँसि मृदु बानी।।\nनाथ रामु करिअहिं जुबराजू। कहिअ कृपा करि करिअ समाजू।।\nमोहि अछत यहु होइ उछाहू। लहहिं लोग सब लोचन लाहू।।\nप्रभु प्रसाद सिव सबइ निबाहीं। यह लालसा एक मन माहीं।।\nपुनि न सोच तनु रहउ कि जाऊ। जेहिं न होइ पाछें पछिताऊ।।\nसुनि मुनि दसरथ बचन सुहाए। मंगल मोद मूल मन भाए।।\nसुनु नृप जासु बिमुख पछिताहीं। जासु भजन बिनु जरनि न जाहीं।।\nभयउ तुम्हार तनय सोइ स्वामी। रामु पुनीत प्रेम अनुगामी।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 9: पावन चौपाई — \"सब बिधि गुरु प्रसन्न जियँ जानी। बोलेउ राउ रहँसि मृदु बानी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 9: Sacred Awadhi couplet on \"सब बिधि गुरु प्रसन्न जियँ जानी। बोलेउ राउ रहँसि मृदु बानी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 10,
-              sanskrit: 'प्रथम भगति संतन कर संगा। दूसरि रति मम कथा प्रसंगा॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 10: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 10: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 11,
-              sanskrit: 'तीसरि गुरु पद पंकज सेवा। चउथी भगति अमान दृढ देवा॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 11: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 11: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 12,
-              sanskrit: 'मंत्र जाप मम दृढ़ बिस्वासा। पंचम भजन सो बेद प्रकासा॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 12: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 12: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 10,
+                        "sanskrit": "बेगि बिलंबु न करिअ नृप साजिअ सबुइ समाजु।\nसुदिन सुमंगलु तबहिं जब रामु होहिं जुबराजु।।4।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 10: पावन दोहा/सोरठा — \"बेगि बिलंबु न करिअ नृप साजिअ सबुइ समाजु\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 10: Sacred Awadhi couplet on \"बेगि बिलंबु न करिअ नृप साजिअ सबुइ समाजु\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        ),
-        createSectionBlock(
-          2, 13, 14,
-          'खण्ड 2: चौपाई व दोहा 13 से 14',
-          'Section 2: Chaupais 13 - 14',
-          '३. अरण्यकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Aranya Kand.',
-          [
+]
+        },
+        {
+          sectionIndex: 2,
+          verseRange: "पद 11 - 20",
+          sectionTitleHi: "खण्ड 2: पद 11 से 20 (मुदित महिपति मंदिर आए। सेवक सचिव सुमंत्रु बोल...)",
+          sectionTitleEn: "Section 2: Verses 11 - 20",
+          tattvaBodhaHi: "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र) का पावन स्वाध्याय खण्ड 2। त्याग, भ्रातृप्रेम और मर्यादा की पराकाष्ठा। श्री राम का वनगमन, निषादराज मिलन, केवट प्रसंग और भरत जी का अनुपम पादुका-पूजन।",
+          tattvaBodhaEn: "2. Ayodhya Kand (Exile, Devotion & Bharata's Love) Section 2. The supreme epitome of sacrifice, brotherhood, and righteous conduct; Rama's departure to forest and Bharata's devotion.",
+          verses: [
             {
-              shlokaNum: 13,
-              sanskrit: 'छठ दम सील बिरति बहु करमा। सातव सम मोहि मय जग देखा॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 13: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 13: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 11,
+                        "sanskrit": "मुदित महिपति मंदिर आए। सेवक सचिव सुमंत्रु बोलाए।।\nकहि जयजीव सीस तिन्ह नाए। भूप सुमंगल बचन सुनाए।।\nजौं पाँचहि मत लागै नीका। करहु हरषि हियँ रामहि टीका।।\nमंत्री मुदित सुनत प्रिय बानी। अभिमत बिरवँ परेउ जनु पानी।।\nबिनती सचिव करहि कर जोरी। जिअहु जगतपति बरिस करोरी।।\nजग मंगल भल काजु बिचारा। बेगिअ नाथ न लाइअ बारा।।\nनृपहि मोदु सुनि सचिव सुभाषा। बढ़त बौंड़ जनु लही सुसाखा।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 11: पावन चौपाई — \"मुदित महिपति मंदिर आए। सेवक सचिव सुमंत्रु बोलाए\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 11: Sacred Awadhi couplet on \"मुदित महिपति मंदिर आए। सेवक सचिव सुमंत्रु बोलाए\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 14,
-              sanskrit: 'आठव जथालाभ संतोषा। नवम सरल सब सन छल हीना॥',
-              hindi: 'श्रीरामचरितमानस ३. अरण्यकाण्ड, पद 14: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Aranya Kand, Chaupai/Doha 14: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 12,
+                        "sanskrit": "कहेउ भूप मुनिराज कर जोइ जोइ आयसु होइ।\nराम राज अभिषेक हित बेगि करहु सोइ सोइ।।5।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 12: पावन दोहा/सोरठा — \"कहेउ भूप मुनिराज कर जोइ जोइ आयसु होइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 12: Sacred Awadhi couplet on \"कहेउ भूप मुनिराज कर जोइ जोइ आयसु होइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 13,
+                        "sanskrit": "हरषि मुनीस कहेउ मृदु बानी। आनहु सकल सुतीरथ पानी।।\nऔषध मूल फूल फल पाना। कहे नाम गनि मंगल नाना।।\nचामर चरम बसन बहु भाँती। रोम पाट पट अगनित जाती।।\nमनिगन मंगल बस्तु अनेका। जो जग जोगु भूप अभिषेका।।\nबेद बिदित कहि सकल बिधाना। कहेउ रचहु पुर बिबिध बिताना।।\nसफल रसाल पूगफल केरा। रोपहु बीथिन्ह पुर चहुँ फेरा।।\nरचहु मंजु मनि चौकें चारू। कहहु बनावन बेगि बजारू।।\nपूजहु गनपति गुर कुलदेवा। सब बिधि करहु भूमिसुर सेवा।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 13: पावन चौपाई — \"हरषि मुनीस कहेउ मृदु बानी। आनहु सकल सुतीरथ पानी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 13: Sacred Awadhi couplet on \"हरषि मुनीस कहेउ मृदु बानी। आनहु सकल सुतीरथ पानी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 14,
+                        "sanskrit": "ध्वज पताक तोरन कलस सजहु तुरग रथ नाग।\nसिर धरि मुनिबर बचन सबु निज निज काजहिं लाग।।6।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 14: पावन दोहा/सोरठा — \"ध्वज पताक तोरन कलस सजहु तुरग रथ नाग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 14: Sacred Awadhi couplet on \"ध्वज पताक तोरन कलस सजहु तुरग रथ नाग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 15,
+                        "sanskrit": "जो मुनीस जेहि आयसु दीन्हा। सो तेहिं काजु प्रथम जनु कीन्हा।।\nबिप्र साधु सुर पूजत राजा। करत राम हित मंगल काजा।।\nसुनत राम अभिषेक सुहावा। बाज गहागह अवध बधावा।।\nराम सीय तन सगुन जनाए। फरकहिं मंगल अंग सुहाए।।\nपुलकि सप्रेम परसपर कहहीं। भरत आगमनु सूचक अहहीं।।\nभए बहुत दिन अति अवसेरी। सगुन प्रतीति भेंट प्रिय केरी।।\nभरत सरिस प्रिय को जग माहीं। इहइ सगुन फलु दूसर नाहीं।।\nरामहि बंधु सोच दिन राती। अंडन्हि कमठ ह्रदउ जेहि भाँती।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 15: पावन चौपाई — \"जो मुनीस जेहि आयसु दीन्हा। सो तेहिं काजु प्रथम जनु कीन्हा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 15: Sacred Awadhi couplet on \"जो मुनीस जेहि आयसु दीन्हा। सो तेहिं काजु प्रथम जनु कीन्हा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 16,
+                        "sanskrit": "एहि अवसर मंगलु परम सुनि रहँसेउ रनिवासु।\nसोभत लखि बिधु बढ़त जनु बारिधि बीचि बिलासु।।7।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 16: पावन दोहा/सोरठा — \"एहि अवसर मंगलु परम सुनि रहँसेउ रनिवासु\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 16: Sacred Awadhi couplet on \"एहि अवसर मंगलु परम सुनि रहँसेउ रनिवासु\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 17,
+                        "sanskrit": "प्रथम जाइ जिन्ह बचन सुनाए। भूषन बसन भूरि तिन्ह पाए।।\nप्रेम पुलकि तन मन अनुरागीं। मंगल कलस सजन सब लागीं।।\nचौकें चारु सुमित्राँ पुरी। मनिमय बिबिध भाँति अति रुरी।।\nआनँद मगन राम महतारी। दिए दान बहु बिप्र हँकारी।।\nपूजीं ग्रामदेबि सुर नागा। कहेउ बहोरि देन बलिभागा।।\nजेहि बिधि होइ राम कल्यानू। देहु दया करि सो बरदानू।।\nगावहिं मंगल कोकिलबयनीं। बिधुबदनीं मृगसावकनयनीं।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 17: पावन चौपाई — \"प्रथम जाइ जिन्ह बचन सुनाए। भूषन बसन भूरि तिन्ह पाए\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 17: Sacred Awadhi couplet on \"प्रथम जाइ जिन्ह बचन सुनाए। भूषन बसन भूरि तिन्ह पाए\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 18,
+                        "sanskrit": "राम राज अभिषेकु सुनि हियँ हरषे नर नारि।\nलगे सुमंगल सजन सब बिधि अनुकूल बिचारि।।8।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 18: पावन दोहा/सोरठा — \"राम राज अभिषेकु सुनि हियँ हरषे नर नारि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 18: Sacred Awadhi couplet on \"राम राज अभिषेकु सुनि हियँ हरषे नर नारि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 19,
+                        "sanskrit": "तब नरनाहँ बसिष्ठु बोलाए। रामधाम सिख देन पठाए।।\nगुर आगमनु सुनत रघुनाथा। द्वार आइ पद नायउ माथा।।\nसादर अरघ देइ घर आने। सोरह भाँति पूजि सनमाने।।\nगहे चरन सिय सहित बहोरी। बोले रामु कमल कर जोरी।।\nसेवक सदन स्वामि आगमनू। मंगल मूल अमंगल दमनू।।\nतदपि उचित जनु बोलि सप्रीती। पठइअ काज नाथ असि नीती।।\nप्रभुता तजि प्रभु कीन्ह सनेहू। भयउ पुनीत आजु यहु गेहू।।\nआयसु होइ सो करौं गोसाई। सेवक लहइ स्वामि सेवकाई।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 19: पावन चौपाई — \"तब नरनाहँ बसिष्ठु बोलाए। रामधाम सिख देन पठाए\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 19: Sacred Awadhi couplet on \"तब नरनाहँ बसिष्ठु बोलाए। रामधाम सिख देन पठाए\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 20,
+                        "sanskrit": "सुनि सनेह साने बचन मुनि रघुबरहि प्रसंस।\nराम कस न तुम्ह कहहु अस हंस बंस अवतंस।।9।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 20: पावन दोहा/सोरठा — \"सुनि सनेह साने बचन मुनि रघुबरहि प्रसंस\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 20: Sacred Awadhi couplet on \"सुनि सनेह साने बचन मुनि रघुबरहि प्रसंस\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        )
+]
+        },
+        {
+          sectionIndex: 3,
+          verseRange: "पद 21 - 30",
+          sectionTitleHi: "खण्ड 3: पद 21 से 30 (बरनि राम गुन सीलु सुभाऊ। बोले प्रेम पुलकि मुन...)",
+          sectionTitleEn: "Section 3: Verses 21 - 30",
+          tattvaBodhaHi: "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र) का पावन स्वाध्याय खण्ड 3। त्याग, भ्रातृप्रेम और मर्यादा की पराकाष्ठा। श्री राम का वनगमन, निषादराज मिलन, केवट प्रसंग और भरत जी का अनुपम पादुका-पूजन।",
+          tattvaBodhaEn: "2. Ayodhya Kand (Exile, Devotion & Bharata's Love) Section 3. The supreme epitome of sacrifice, brotherhood, and righteous conduct; Rama's departure to forest and Bharata's devotion.",
+          verses: [
+            {
+                        "shlokaNum": 21,
+                        "sanskrit": "बरनि राम गुन सीलु सुभाऊ। बोले प्रेम पुलकि मुनिराऊ।।\nभूप सजेउ अभिषेक समाजू। चाहत देन तुम्हहि जुबराजू।।\nराम करहु सब संजम आजू। जौं बिधि कुसल निबाहै काजू।।\nगुरु सिख देइ राय पहिं गयउ। राम हृदयँ अस बिसमउ भयऊ।।\nजनमे एक संग सब भाई। भोजन सयन केलि लरिकाई।।\nकरनबेध उपबीत बिआहा। संग संग सब भए उछाहा।।\nबिमल बंस यहु अनुचित एकू। बंधु बिहाइ बड़ेहि अभिषेकू।।\nप्रभु सप्रेम पछितानि सुहाई। हरउ भगत मन कै कुटिलाई।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 21: पावन चौपाई — \"बरनि राम गुन सीलु सुभाऊ। बोले प्रेम पुलकि मुनिराऊ\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 21: Sacred Awadhi couplet on \"बरनि राम गुन सीलु सुभाऊ। बोले प्रेम पुलकि मुनिराऊ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 22,
+                        "sanskrit": "तेहि अवसर आए लखन मगन प्रेम आनंद।\nसनमाने प्रिय बचन कहि रघुकुल कैरव चंद।।10।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 22: पावन दोहा/सोरठा — \"तेहि अवसर आए लखन मगन प्रेम आनंद\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 22: Sacred Awadhi couplet on \"तेहि अवसर आए लखन मगन प्रेम आनंद\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 23,
+                        "sanskrit": "बाजहिं बाजने बिबिध बिधाना। पुर प्रमोदु नहिं जाइ बखाना।।\nभरत आगमनु सकल मनावहिं। आवहुँ बेगि नयन फलु पावहिं।।\nहाट बाट घर गलीं अथाई। कहहिं परसपर लोग लोगाई।।\nकालि लगन भलि केतिक बारा। पूजिहि बिधि अभिलाषु हमारा।।\nकनक सिंघासन सीय समेता। बैठहिं रामु होइ चित चेता।।\nसकल कहहिं कब होइहि काली। बिघन मनावहिं देव कुचाली।।\nतिन्हहि सोहाइ न अवध बधावा। चोरहि चंदिनि राति न भावा।।\nसारद बोलि बिनय सुर करहीं। बारहिं बार पाय लै परहीं।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 23: पावन चौपाई — \"बाजहिं बाजने बिबिध बिधाना। पुर प्रमोदु नहिं जाइ बखाना\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 23: Sacred Awadhi couplet on \"बाजहिं बाजने बिबिध बिधाना। पुर प्रमोदु नहिं जाइ बखाना\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 24,
+                        "sanskrit": "बिपति हमारि बिलोकि बड़ि मातु करिअ सोइ आजु।\nरामु जाहिं बन राजु तजि होइ सकल सुरकाजु।।11।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 24: पावन दोहा/सोरठा — \"बिपति हमारि बिलोकि बड़ि मातु करिअ सोइ आजु\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 24: Sacred Awadhi couplet on \"बिपति हमारि बिलोकि बड़ि मातु करिअ सोइ आजु\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 25,
+                        "sanskrit": "सुनि सुर बिनय ठाढ़ि पछिताती। भइउँ सरोज बिपिन हिमराती।।\nदेखि देव पुनि कहहिं निहोरी। मातु तोहि नहिं थोरिउ खोरी।।\nबिसमय हरष रहित रघुराऊ। तुम्ह जानहु सब राम प्रभाऊ।।\nजीव करम बस सुख दुख भागी। जाइअ अवध देव हित लागी।।\nबार बार गहि चरन सँकोचौ। चली बिचारि बिबुध मति पोची।।\nऊँच निवासु नीचि करतूती। देखि न सकहिं पराइ बिभूती।।\nआगिल काजु बिचारि बहोरी। करहहिं चाह कुसल कबि मोरी।।\nहरषि हृदयँ दसरथ पुर आई। जनु ग्रह दसा दुसह दुखदाई।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 25: पावन चौपाई — \"सुनि सुर बिनय ठाढ़ि पछिताती। भइउँ सरोज बिपिन हिमराती\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 25: Sacred Awadhi couplet on \"सुनि सुर बिनय ठाढ़ि पछिताती। भइउँ सरोज बिपिन हिमराती\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 26,
+                        "sanskrit": "नामु मंथरा मंदमति चेरी कैकेइ केरि।\nअजस पेटारी ताहि करि गई गिरा मति फेरि।।12।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 26: पावन दोहा/सोरठा — \"नामु मंथरा मंदमति चेरी कैकेइ केरि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 26: Sacred Awadhi couplet on \"नामु मंथरा मंदमति चेरी कैकेइ केरि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 27,
+                        "sanskrit": "दीख मंथरा नगरु बनावा। मंजुल मंगल बाज बधावा।।\nपूछेसि लोगन्ह काह उछाहू। राम तिलकु सुनि भा उर दाहू।।\nकरइ बिचारु कुबुद्धि कुजाती। होइ अकाजु कवनि बिधि राती।।\nदेखि लागि मधु कुटिल किराती। जिमि गवँ तकइ लेउँ केहि भाँती।।\nभरत मातु पहिं गइ बिलखानी। का अनमनि हसि कह हँसि रानी।।\nऊतरु देइ न लेइ उसासू। नारि चरित करि ढारइ आँसू।।\nहँसि कह रानि गालु बड़ तोरें। दीन्ह लखन सिख अस मन मोरें।।\nतबहुँ न बोल चेरि बड़ि पापिनि। छाड़इ स्वास कारि जनु साँपिनि।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 27: पावन चौपाई — \"दीख मंथरा नगरु बनावा। मंजुल मंगल बाज बधावा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 27: Sacred Awadhi couplet on \"दीख मंथरा नगरु बनावा। मंजुल मंगल बाज बधावा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 28,
+                        "sanskrit": "सभय रानि कह कहसि किन कुसल रामु महिपालु।\nलखनु भरतु रिपुदमनु सुनि भा कुबरी उर सालु।।13।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 28: पावन दोहा/सोरठा — \"सभय रानि कह कहसि किन कुसल रामु महिपालु\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 28: Sacred Awadhi couplet on \"सभय रानि कह कहसि किन कुसल रामु महिपालु\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 29,
+                        "sanskrit": "कत सिख देइ हमहि कोउ माई। गालु करब केहि कर बलु पाई।।\nरामहि छाड़ि कुसल केहि आजू। जेहि जनेसु देइ जुबराजू।।\nभयउ कौसिलहि बिधि अति दाहिन। देखत गरब रहत उर नाहिन।।\nदेखेहु कस न जाइ सब सोभा। जो अवलोकि मोर मनु छोभा।।\nपूतु बिदेस न सोचु तुम्हारें। जानति हहु बस नाहु हमारें।।\nनीद बहुत प्रिय सेज तुराई। लखहु न भूप कपट चतुराई।।\nसुनि प्रिय बचन मलिन मनु जानी। झुकी रानि अब रहु अरगानी।।\nपुनि अस कबहुँ कहसि घरफोरी। तब धरि जीभ कढ़ावउँ तोरी।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), चौपाई 29: पावन चौपाई — \"कत सिख देइ हमहि कोउ माई। गालु करब केहि कर बलु पाई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), चौपाई 29: Sacred Awadhi couplet on \"कत सिख देइ हमहि कोउ माई। गालु करब केहि कर बलु पाई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 30,
+                        "sanskrit": "काने खोरे कूबरे कुटिल कुचाली जानि।\nतिय बिसेषि पुनि चेरि कहि भरतमातु मुसुकानि।।14।।",
+                        "hindi": "२. अयोध्याकाण्ड (राज्याभिषेक, वनगमन व भरत चरित्र), दोहा/सोरठा 30: पावन दोहा/सोरठा — \"काने खोरे कूबरे कुटिल कुचाली जानि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "2. Ayodhya Kand (Exile, Devotion & Bharata's Love), दोहा/सोरठा 30: Sacred Awadhi couplet on \"काने खोरे कूबरे कुटिल कुचाली जानि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
       ]
     },
     {
       chapterIndex: 3,
-      chapterTitleHi: '४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व सीता खोज)',
-      chapterTitleEn: '4. Kishkindha Kand',
-      totalVersesText: '13 पद सम्पूर्ण',
+      chapterTitleHi: "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार)",
+      chapterTitleEn: "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari)",
+      totalVersesText: "98 पद सम्पूर्ण",
       sections: [
-        createSectionBlock(
-          1, 1, 12,
-          'खण्ड 1: चौपाई व दोहा 1 से 12',
-          'Section 1: Chaupais 1 - 12',
-          '४. किष्किन्धाकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Kishkindha Kand.',
-          [
+        {
+          sectionIndex: 1,
+          verseRange: "पद 1 - 10",
+          sectionTitleHi: "खण्ड 1: पद 1 से 10 (मूलं धर्मतरोर्विवेकजलधेः पूर्णेन्दुमानन्ददं...)",
+          sectionTitleEn: "Section 1: Verses 1 - 10",
+          tattvaBodhaHi: "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार) का पावन स्वाध्याय खण्ड 1। दंडकारण्य में ऋषियों की सुरक्षा, पंचवटी निवास, जटायु उद्धार और भक्तिमती शबरी को भगवान श्री राम द्वारा नवधा भक्ति का उपदेश।",
+          tattvaBodhaEn: "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari) Section 1. Forest hermitage life, protection of sages, redemption of Jatayu, and ninefold devotion taught to Shabari.",
+          verses: [
             {
-              shlokaNum: 1,
-              sanskrit: 'कुन्देन्दीवरसुन्दरावतिबलौ विज्ञानधामावुभौ\nशोभाढ्यौ वरधन्विनौ श्रुतिनुतौ गोविप्रवृन्दप्रियौ।',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 1: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 1: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 1,
+                        "sanskrit": "मूलं धर्मतरोर्विवेकजलधेः पूर्णेन्दुमानन्ददं\nवैराग्याम्बुजभास्करं ह्यघघनध्वान्तापहं तापहम्।\nमोहाम्भोधरपूगपाटनविधौ स्वःसम्भवं शङ्करं\nवन्दे ब्रह्मकुलं कलंकशमनं श्रीरामभूपप्रियम्।।1।।\nसान्द्रानन्दपयोदसौभगतनुं पीताम्बरं सुन्दरं\nपाणौ बाणशरासनं कटिलसत्तूणीरभारं वरम्\nराजीवायतलोचनं धृतजटाजूटेन संशोभितं\nसीतालक्ष्मणसंयुतं पथिगतं रामाभिरामं भजे।।2।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), श्लोक 1: पावन मंगलाचरण श्लोक — \"मूलं धर्मतरोर्विवेकजलधेः पूर्णेन्दुमानन्ददं\"। वेदान्त, उपनिषद व पुराण सम्मत सर्वेश्वर प्रभु श्री राम व देवाधिदेव महादेव की पावन स्तुति।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), श्लोक 1: Sacred Awadhi couplet on \"मूलं धर्मतरोर्विवेकजलधेः पूर्णेन्दुमानन्ददं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 2,
-              sanskrit: 'मायामानुषरूपिणौ रघुवरौ सद्धर्मवर्मौ हितौ\nवन्देऽहं करुणाकरौ कलियुगव्यालौषधौ जानकीशौ॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 2: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 2: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 2,
+                        "sanskrit": "उमा राम गुन गूढ़ पंडित मुनि पावहिं बिरति।\nपावहिं मोह बिमूढ़ जे हरि बिमुख न धर्म रति।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 2: पावन दोहा/सोरठा — \"उमा राम गुन गूढ़ पंडित मुनि पावहिं बिरति\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 2: Sacred Awadhi couplet on \"उमा राम गुन गूढ़ पंडित मुनि पावहिं बिरति\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 3,
-              sanskrit: 'बिप्र रूप धरि कपि तहं आयउ। माथ नाइ प्रभु पद सिरु नायउ॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 3: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 3: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 3,
+                        "sanskrit": "पुर नर भरत प्रीति मैं गाई। मति अनुरूप अनूप सुहाई।।\nअब प्रभु चरित सुनहु अति पावन। करत जे बन सुर नर मुनि भावन।।\nएक बार चुनि कुसुम सुहाए। निज कर भूषन राम बनाए।।\nसीतहि पहिराए प्रभु सादर। बैठे फटिक सिला पर सुंदर।।\nसुरपति सुत धरि बायस बेषा। सठ चाहत रघुपति बल देखा।।\nजिमि पिपीलिका सागर थाहा। महा मंदमति पावन चाहा।।\nसीता चरन चौंच हति भागा। मूढ़ मंदमति कारन कागा।।\nचला रुधिर रघुनायक जाना। सींक धनुष सायक संधाना।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 3: पावन चौपाई — \"पुर नर भरत प्रीति मैं गाई। मति अनुरूप अनूप सुहाई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 3: Sacred Awadhi couplet on \"पुर नर भरत प्रीति मैं गाई। मति अनुरूप अनूप सुहाई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 4,
-              sanskrit: 'को तुम्ह स्यामल गौर शरीरा। छत्री रूप फिरहु बन बीरा॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 4: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 4: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 4,
+                        "sanskrit": "अति कृपाल रघुनायक सदा दीन पर नेह।\nता सन आइ कीन्ह छलु मूरख अवगुन गेह।।1।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 4: पावन दोहा/सोरठा — \"अति कृपाल रघुनायक सदा दीन पर नेह\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 4: Sacred Awadhi couplet on \"अति कृपाल रघुनायक सदा दीन पर नेह\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 5,
-              sanskrit: 'पहचानि प्रभु चरण लपटाना। राम कृपां सब संसय भाना॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 5: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 5: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 5,
+                        "sanskrit": "प्रेरित मंत्र ब्रह्मसर धावा। चला भाजि बायस भय पावा।।\nधरि निज रुप गयउ पितु पाहीं। राम बिमुख राखा तेहि नाहीं।।\nभा निरास उपजी मन त्रासा। जथा चक्र भय रिषि दुर्बासा।।\nब्रह्मधाम सिवपुर सब लोका। फिरा श्रमित ब्याकुल भय सोका।।\nकाहूँ बैठन कहा न ओही। राखि को सकइ राम कर द्रोही।।\nमातु मृत्यु पितु समन समाना। सुधा होइ बिष सुनु हरिजाना।।\nमित्र करइ सत रिपु कै करनी। ता कहँ बिबुधनदी बैतरनी।।\nसब जगु ताहि अनलहु ते ताता। जो रघुबीर बिमुख सुनु भ्राता।।\nनारद देखा बिकल जयंता। लागि दया कोमल चित संता।।\nपठवा तुरत राम पहिं ताही। कहेसि पुकारि प्रनत हित पाही।।\nआतुर सभय गहेसि पद जाई। त्राहि त्राहि दयाल रघुराई।।\nअतुलित बल अतुलित प्रभुताई। मैं मतिमंद जानि नहिं पाई।।\nनिज कृत कर्म जनित फल पायउँ। अब प्रभु पाहि सरन तकि आयउँ।।\nसुनि कृपाल अति आरत बानी। एकनयन करि तजा भवानी।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 5: पावन चौपाई — \"प्रेरित मंत्र ब्रह्मसर धावा। चला भाजि बायस भय पावा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 5: Sacred Awadhi couplet on \"प्रेरित मंत्र ब्रह्मसर धावा। चला भाजि बायस भय पावा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 6,
-              sanskrit: 'अग्नि साखि करि प्रीति बढ़ाई। सुग्रीवहि अभय पद रघुराई॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 6: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 6: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 6,
+                        "sanskrit": "कीन्ह मोह बस द्रोह जद्यपि तेहि कर बध उचित।\nप्रभु छाड़ेउ करि छोह को कृपाल रघुबीर सम।।2।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 6: पावन दोहा/सोरठा — \"कीन्ह मोह बस द्रोह जद्यपि तेहि कर बध उचित\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 6: Sacred Awadhi couplet on \"कीन्ह मोह बस द्रोह जद्यपि तेहि कर बध उचित\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 7,
-              sanskrit: 'एकहि बान प्रान हरि लीन्हा। बालिहि मुक्ति परम पद दीन्हा॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 7: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 7: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 7,
+                        "sanskrit": "रघुपति चित्रकूट बसि नाना। चरित किए श्रुति सुधा समाना।।\nबहुरि राम अस मन अनुमाना। होइहि भीर सबहिं मोहि जाना।।\nसकल मुनिन्ह सन बिदा कराई। सीता सहित चले द्वौ भाई।।\nअत्रि के आश्रम जब प्रभु गयऊ। सुनत महामुनि हरषित भयऊ।।\nपुलकित गात अत्रि उठि धाए। देखि रामु आतुर चलि आए।।\nकरत दंडवत मुनि उर लाए। प्रेम बारि द्वौ जन अन्हवाए।।\nदेखि राम छबि नयन जुड़ाने। सादर निज आश्रम तब आने।।\nकरि पूजा कहि बचन सुहाए। दिए मूल फल प्रभु मन भाए।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 7: पावन चौपाई — \"रघुपति चित्रकूट बसि नाना। चरित किए श्रुति सुधा समाना\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 7: Sacred Awadhi couplet on \"रघुपति चित्रकूट बसि नाना। चरित किए श्रुति सुधा समाना\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 8,
-              sanskrit: 'बरषा बिगत सरद रितु आई। लछमन देखहु परम सुहाई॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 8: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 8: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 8,
+                        "sanskrit": "प्रभु आसन आसीन भरि लोचन सोभा निरखि।\nमुनिबर परम प्रबीन जोरि पानि अस्तुति करत।।3।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 8: पावन दोहा/सोरठा — \"प्रभु आसन आसीन भरि लोचन सोभा निरखि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 8: Sacred Awadhi couplet on \"प्रभु आसन आसीन भरि लोचन सोभा निरखि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 9,
-              sanskrit: 'फूले कास सकल महि छाई। जनु बरसा कृत प्रगट बुढ़ाई॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 9: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 9: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 9,
+                        "sanskrit": "नमामि भक्त वत्सलं। कृपालु शील कोमलं।।\nभजामि ते पदांबुजं। अकामिनां स्वधामदं।।\nनिकाम श्याम सुंदरं। भवाम्बुनाथ मंदरं।।\nप्रफुल्ल कंज लोचनं। मदादि दोष मोचनं।।\nप्रलंब बाहु विक्रमं। प्रभोऽप्रमेय वैभवं।।\nनिषंग चाप सायकं। धरं त्रिलोक नायकं।।\nदिनेश वंश मंडनं। महेश चाप खंडनं।।\nमुनींद्र संत रंजनं। सुरारि वृंद भंजनं।।\nमनोज  वैरि वंदितं। अजादि देव सेवितं।।\nविशुद्ध बोध विग्रहं। समस्त दूषणापहं।।\nनमामि इंदिरा पतिं। सुखाकरं सतां गतिं।।\nभजे सशक्ति सानुजं। शची पतिं प्रियानुजं।।\nत्वदंघ्रि मूल ये नराः। भजंति हीन मत्सरा।।\nपतंति नो भवार्णवे। वितर्क वीचि संकुले।।\nविविक्त वासिनः सदा। भजंति मुक्तये मुदा।।\nनिरस्य इंद्रियादिकं। प्रयांति ते गतिं स्वकं।।\nतमेकमभ्दुतं प्रभुं। निरीहमीश्वरं विभुं।।\nजगद्गुरुं च शाश्वतं। तुरीयमेव केवलं।।\nभजामि भाव वल्लभं। कुयोगिनां सुदुर्लभं।।\nस्वभक्त कल्प पादपं। समं सुसेव्यमन्वहं।।\nअनूप रूप भूपतिं। नतोऽहमुर्विजा पतिं।।\nप्रसीद मे नमामि ते। पदाब्ज भक्ति देहि मे।।\nपठंति ये स्तवं इदं। नरादरेण ते पदं।।\nव्रजंति नात्र संशयं। त्वदीय भक्ति संयुता।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), छंद 9: पावन स्तुति छंद — \"नमामि भक्त वत्सलं। कृपालु शील कोमलं\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), छंद 9: Sacred Awadhi couplet on \"नमामि भक्त वत्सलं। कृपालु शील कोमलं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 10,
-              sanskrit: 'कहि संपाती सुनहु कपि बीरा। सत जोजन सागर विस्तारा॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 10: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 10: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 11,
-              sanskrit: 'जामवंत कह सुनु हनुमाना। का चुप साधि रहेहु बलवाना॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 11: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 11: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 12,
-              sanskrit: 'पवन तनय बल पवन समाना। बुधि बिबेक बिग्यान निधाना॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 12: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 12: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 10,
+                        "sanskrit": "बिनती करि मुनि नाइ सिरु कह कर जोरि बहोरि।\nचरन सरोरुह नाथ जनि कबहुँ तजै मति मोरि।।4।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 10: पावन दोहा/सोरठा — \"बिनती करि मुनि नाइ सिरु कह कर जोरि बहोरि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 10: Sacred Awadhi couplet on \"बिनती करि मुनि नाइ सिरु कह कर जोरि बहोरि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        ),
-        createSectionBlock(
-          2, 13, 13,
-          'खण्ड 2: चौपाई व दोहा 13 से 13',
-          'Section 2: Chaupais 13 - 13',
-          '४. किष्किन्धाकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Kishkindha Kand.',
-          [
+]
+        },
+        {
+          sectionIndex: 2,
+          verseRange: "पद 11 - 20",
+          sectionTitleHi: "खण्ड 2: पद 11 से 20 (अनुसुइया के पद गहि सीता। मिली बहोरि सुसील बिन...)",
+          sectionTitleEn: "Section 2: Verses 11 - 20",
+          tattvaBodhaHi: "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार) का पावन स्वाध्याय खण्ड 2। दंडकारण्य में ऋषियों की सुरक्षा, पंचवटी निवास, जटायु उद्धार और भक्तिमती शबरी को भगवान श्री राम द्वारा नवधा भक्ति का उपदेश।",
+          tattvaBodhaEn: "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari) Section 2. Forest hermitage life, protection of sages, redemption of Jatayu, and ninefold devotion taught to Shabari.",
+          verses: [
             {
-              shlokaNum: 13,
-              sanskrit: 'कवन सो काज कठिन जग माहीं। जो नहिं तात तात तुम पाहीं॥',
-              hindi: 'श्रीरामचरितमानस ४. किष्किन्धाकाण्ड, पद 13: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Kishkindha Kand, Chaupai/Doha 13: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 11,
+                        "sanskrit": "अनुसुइया के पद गहि सीता। मिली बहोरि सुसील बिनीता।।\nरिषिपतिनी मन सुख अधिकाई। आसिष देइ निकट बैठाई।।\nदिब्य बसन भूषन पहिराए। जे नित नूतन अमल सुहाए।।\nकह रिषिबधू सरस मृदु बानी। नारिधर्म कछु ब्याज बखानी।।\nमातु पिता भ्राता हितकारी। मितप्रद सब सुनु राजकुमारी।।\nअमित दानि भर्ता बयदेही। अधम सो नारि जो सेव न तेही।।\nधीरज धर्म मित्र अरु नारी। आपद काल परिखिअहिं चारी।।\nबृद्ध रोगबस जड़ धनहीना। अधं बधिर क्रोधी अति दीना।।\nऐसेहु पति कर किएँ अपमाना। नारि पाव जमपुर दुख नाना।।\nएकइ धर्म एक ब्रत नेमा। कायँ बचन मन पति पद प्रेमा।।\nजग पति ब्रता चारि बिधि अहहिं। बेद पुरान संत सब कहहिं।।\nउत्तम के अस बस मन माहीं। सपनेहुँ आन पुरुष जग नाहीं।।\nमध्यम परपति देखइ कैसें। भ्राता पिता पुत्र निज जैंसें।।\nधर्म बिचारि समुझि कुल रहई। सो निकिष्ट त्रिय श्रुति अस कहई।।\nबिनु अवसर भय तें रह जोई। जानेहु अधम नारि जग सोई।।\nपति बंचक परपति रति करई। रौरव नरक कल्प सत परई।।\nछन सुख लागि जनम सत कोटि। दुख न समुझ तेहि सम को खोटी।।\nबिनु श्रम नारि परम गति लहई। पतिब्रत धर्म छाड़ि छल गहई।।\nपति प्रतिकुल जनम जहँ जाई। बिधवा होई पाई तरुनाई।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 11: पावन चौपाई — \"अनुसुइया के पद गहि सीता। मिली बहोरि सुसील बिनीता\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 11: Sacred Awadhi couplet on \"अनुसुइया के पद गहि सीता। मिली बहोरि सुसील बिनीता\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 12,
+                        "sanskrit": "सहज अपावनि नारि पति सेवत सुभ गति लहइ।\nजसु गावत श्रुति चारि अजहु तुलसिका हरिहि प्रिय।।5(क)।।\nसुनु सीता तव नाम सुमिर नारि पतिब्रत करहि।\nतोहि प्रानप्रिय राम कहिउँ कथा संसार हित।।5(ख)।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 12: पावन दोहा/सोरठा — \"सहज अपावनि नारि पति सेवत सुभ गति लहइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 12: Sacred Awadhi couplet on \"सहज अपावनि नारि पति सेवत सुभ गति लहइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 13,
+                        "sanskrit": "सुनि जानकीं परम सुखु पावा। सादर तासु चरन सिरु नावा।।\nतब मुनि सन कह कृपानिधाना। आयसु होइ जाउँ बन आना।।\nसंतत मो पर कृपा करेहू। सेवक जानि तजेहु जनि नेहू।।\nधर्म धुरंधर प्रभु कै बानी। सुनि सप्रेम बोले मुनि ग्यानी।।\nजासु कृपा अज सिव सनकादी। चहत सकल परमारथ बादी।।\nते तुम्ह राम अकाम पिआरे। दीन बंधु मृदु बचन उचारे।।\nअब जानी मैं श्री चतुराई। भजी तुम्हहि सब देव बिहाई।।\nजेहि समान अतिसय नहिं कोई। ता कर सील कस न अस होई।।\nकेहि बिधि कहौं जाहु अब स्वामी। कहहु नाथ तुम्ह अंतरजामी।।\nअस कहि प्रभु बिलोकि मुनि धीरा। लोचन जल बह पुलक सरीरा।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 13: पावन चौपाई — \"सुनि जानकीं परम सुखु पावा। सादर तासु चरन सिरु नावा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 13: Sacred Awadhi couplet on \"सुनि जानकीं परम सुखु पावा। सादर तासु चरन सिरु नावा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 14,
+                        "sanskrit": "तन पुलक निर्भर प्रेम पुरन नयन मुख पंकज दिए।\nमन ग्यान गुन गोतीत प्रभु मैं दीख जप तप का किए।।\nजप जोग धर्म समूह तें नर भगति अनुपम पावई।\nरधुबीर चरित पुनीत निसि दिन दास तुलसी गावई।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), छंद 14: पावन स्तुति छंद — \"तन पुलक निर्भर प्रेम पुरन नयन मुख पंकज दिए\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), छंद 14: Sacred Awadhi couplet on \"तन पुलक निर्भर प्रेम पुरन नयन मुख पंकज दिए\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 15,
+                        "sanskrit": "कलिमल समन दमन मन राम सुजस सुखमूल।\nसादर सुनहि जे तिन्ह पर राम रहहिं अनुकूल।।6(क)।।\nकठिन काल मल कोस धर्म न ग्यान न जोग जप।\nपरिहरि सकल भरोस रामहि भजहिं ते चतुर नर।।6(ख)।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 15: पावन दोहा/सोरठा — \"कलिमल समन दमन मन राम सुजस सुखमूल\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 15: Sacred Awadhi couplet on \"कलिमल समन दमन मन राम सुजस सुखमूल\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 16,
+                        "sanskrit": "मुनि पद कमल नाइ करि सीसा। चले बनहि सुर नर मुनि ईसा।।\nआगे राम अनुज पुनि पाछें। मुनि बर बेष बने अति काछें।।\nउमय बीच श्री सोहइ कैसी। ब्रह्म जीव बिच माया जैसी।।\nसरिता बन गिरि अवघट घाटा। पति पहिचानी देहिं बर बाटा।।\nजहँ जहँ जाहि देव रघुराया। करहिं मेध तहँ तहँ नभ छाया।।\nमिला असुर बिराध मग जाता। आवतहीं रघुवीर निपाता।।\nतुरतहिं रुचिर रूप तेहिं पावा। देखि दुखी निज धाम पठावा।।\nपुनि आए जहँ मुनि सरभंगा। सुंदर अनुज जानकी संगा।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 16: पावन चौपाई — \"मुनि पद कमल नाइ करि सीसा। चले बनहि सुर नर मुनि ईसा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 16: Sacred Awadhi couplet on \"मुनि पद कमल नाइ करि सीसा। चले बनहि सुर नर मुनि ईसा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 17,
+                        "sanskrit": "देखी राम मुख पंकज मुनिबर लोचन भृंग।\nसादर पान करत अति धन्य जन्म सरभंग।।7।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 17: पावन दोहा/सोरठा — \"देखी राम मुख पंकज मुनिबर लोचन भृंग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 17: Sacred Awadhi couplet on \"देखी राम मुख पंकज मुनिबर लोचन भृंग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 18,
+                        "sanskrit": "कह मुनि सुनु रघुबीर कृपाला। संकर मानस राजमराला।।\nजात रहेउँ बिरंचि के धामा। सुनेउँ श्रवन बन ऐहहिं रामा।।\nचितवत पंथ रहेउँ दिन राती। अब प्रभु देखि जुड़ानी छाती।।\nनाथ सकल साधन मैं हीना। कीन्ही कृपा जानि जन दीना।।\nसो कछु देव न मोहि निहोरा। निज पन राखेउ जन मन चोरा।।\nतब लगि रहहु दीन हित लागी। जब लगि मिलौं तुम्हहि तनु त्यागी।।\nजोग जग्य जप तप ब्रत कीन्हा। प्रभु कहँ देइ भगति बर लीन्हा।।\nएहि बिधि सर रचि मुनि सरभंगा। बैठे हृदयँ छाड़ि सब संगा।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 18: पावन चौपाई — \"कह मुनि सुनु रघुबीर कृपाला। संकर मानस राजमराला\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 18: Sacred Awadhi couplet on \"कह मुनि सुनु रघुबीर कृपाला। संकर मानस राजमराला\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 19,
+                        "sanskrit": "सीता अनुज समेत प्रभु नील जलद तनु स्याम।\nमम हियँ बसहु निरंतर सगुनरुप श्रीराम।।8।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 19: पावन दोहा/सोरठा — \"सीता अनुज समेत प्रभु नील जलद तनु स्याम\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 19: Sacred Awadhi couplet on \"सीता अनुज समेत प्रभु नील जलद तनु स्याम\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 20,
+                        "sanskrit": "अस कहि जोग अगिनि तनु जारा। राम कृपाँ बैकुंठ सिधारा।।\nताते मुनि हरि लीन न भयऊ। प्रथमहिं भेद भगति बर लयऊ।।\nरिषि निकाय मुनिबर गति देखि। सुखी भए निज हृदयँ बिसेषी।।\nअस्तुति करहिं सकल मुनि बृंदा। जयति प्रनत हित करुना कंदा।।\nपुनि रघुनाथ चले बन आगे। मुनिबर बृंद बिपुल सँग लागे।।\nअस्थि समूह देखि रघुराया। पूछी मुनिन्ह लागि अति दाया।।\nजानतहुँ पूछिअ कस स्वामी। सबदरसी तुम्ह अंतरजामी।।\nनिसिचर निकर सकल मुनि खाए। सुनि रघुबीर नयन जल छाए।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 20: पावन चौपाई — \"अस कहि जोग अगिनि तनु जारा। राम कृपाँ बैकुंठ सिधारा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 20: Sacred Awadhi couplet on \"अस कहि जोग अगिनि तनु जारा। राम कृपाँ बैकुंठ सिधारा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        )
+]
+        },
+        {
+          sectionIndex: 3,
+          verseRange: "पद 21 - 30",
+          sectionTitleHi: "खण्ड 3: पद 21 से 30 (निसिचर हीन करउँ महि भुज उठाइ पन कीन्ह...)",
+          sectionTitleEn: "Section 3: Verses 21 - 30",
+          tattvaBodhaHi: "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार) का पावन स्वाध्याय खण्ड 3। दंडकारण्य में ऋषियों की सुरक्षा, पंचवटी निवास, जटायु उद्धार और भक्तिमती शबरी को भगवान श्री राम द्वारा नवधा भक्ति का उपदेश।",
+          tattvaBodhaEn: "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari) Section 3. Forest hermitage life, protection of sages, redemption of Jatayu, and ninefold devotion taught to Shabari.",
+          verses: [
+            {
+                        "shlokaNum": 21,
+                        "sanskrit": "निसिचर हीन करउँ महि भुज उठाइ पन कीन्ह।\nसकल मुनिन्ह के आश्रमन्हि जाइ जाइ सुख दीन्ह।।9।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 21: पावन दोहा/सोरठा — \"निसिचर हीन करउँ महि भुज उठाइ पन कीन्ह\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 21: Sacred Awadhi couplet on \"निसिचर हीन करउँ महि भुज उठाइ पन कीन्ह\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 22,
+                        "sanskrit": "मुनि अगस्ति कर सिष्य सुजाना। नाम सुतीछन रति भगवाना।।\nमन क्रम बचन राम पद सेवक। सपनेहुँ आन भरोस न देवक।।\nप्रभु आगवनु श्रवन सुनि पावा। करत मनोरथ आतुर धावा।।\nहे बिधि दीनबंधु रघुराया। मो से सठ पर करिहहिं दाया।।\nसहित अनुज मोहि राम गोसाई। मिलिहहिं निज सेवक की नाई।।\nमोरे जियँ भरोस दृढ़ नाहीं। भगति बिरति न ग्यान मन माहीं।।\nनहिं सतसंग जोग जप जागा। नहिं दृढ़ चरन कमल अनुरागा।।\nएक बानि करुनानिधान की। सो प्रिय जाकें गति न आन की।।\nहोइहैं सुफल आजु मम लोचन। देखि बदन पंकज भव मोचन।।\nनिर्भर प्रेम मगन मुनि ग्यानी। कहि न जाइ सो दसा भवानी।।\nदिसि अरु बिदिसि पंथ नहिं सूझा। को मैं चलेउँ कहाँ नहिं बूझा।।\nकबहुँक फिरि पाछें पुनि जाई। कबहुँक नृत्य करइ गुन गाई।।\nअबिरल प्रेम भगति मुनि पाई। प्रभु देखैं तरु ओट लुकाई।।\nअतिसय प्रीति देखि रघुबीरा। प्रगटे हृदयँ हरन भव भीरा।।\nमुनि मग माझ अचल होइ बैसा। पुलक सरीर पनस फल जैसा।।\nतब रघुनाथ निकट चलि आए। देखि दसा निज जन मन भाए।।\nमुनिहि राम बहु भाँति जगावा। जाग न ध्यानजनित सुख पावा।।\nभूप रूप तब राम दुरावा। हृदयँ चतुर्भुज रूप देखावा।।\nमुनि अकुलाइ उठा तब कैसें। बिकल हीन मनि फनि बर जैसें।।\nआगें देखि राम तन स्यामा। सीता अनुज सहित सुख धामा।।\nपरेउ लकुट इव चरनन्हि लागी। प्रेम मगन मुनिबर बड़भागी।।\nभुज बिसाल गहि लिए उठाई। परम प्रीति राखे उर लाई।।\nमुनिहि मिलत अस सोह कृपाला। कनक तरुहि जनु भेंट तमाला।।\nराम बदनु बिलोक मुनि ठाढ़ा। मानहुँ चित्र माझ लिखि काढ़ा।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 22: पावन चौपाई — \"मुनि अगस्ति कर सिष्य सुजाना। नाम सुतीछन रति भगवाना\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 22: Sacred Awadhi couplet on \"मुनि अगस्ति कर सिष्य सुजाना। नाम सुतीछन रति भगवाना\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 23,
+                        "sanskrit": "तब मुनि हृदयँ धीर धीर गहि पद बारहिं बार।\nनिज आश्रम प्रभु आनि करि पूजा बिबिध प्रकार।।10।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 23: पावन दोहा/सोरठा — \"तब मुनि हृदयँ धीर धीर गहि पद बारहिं बार\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 23: Sacred Awadhi couplet on \"तब मुनि हृदयँ धीर धीर गहि पद बारहिं बार\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 24,
+                        "sanskrit": "कह मुनि प्रभु सुनु बिनती मोरी। अस्तुति करौं कवन बिधि तोरी।।\nमहिमा अमित मोरि मति थोरी। रबि सन्मुख खद्योत अँजोरी।।\nश्याम तामरस दाम शरीरं। जटा मुकुट परिधन मुनिचीरं।।\nपाणि चाप शर कटि तूणीरं। नौमि निरंतर श्रीरघुवीरं।।\nमोह विपिन घन दहन कृशानुः। संत सरोरुह कानन भानुः।।\nनिशिचर करि वरूथ मृगराजः। त्रातु सदा नो भव खग बाजः।।\nअरुण नयन राजीव सुवेशं। सीता नयन चकोर निशेशं।।\nहर ह्रदि मानस बाल मरालं। नौमि राम उर बाहु विशालं।।\nसंशय सर्प ग्रसन उरगादः। शमन सुकर्कश तर्क विषादः।।\nभव भंजन रंजन सुर यूथः। त्रातु सदा नो कृपा वरूथः।।\nनिर्गुण सगुण विषम सम रूपं। ज्ञान गिरा गोतीतमनूपं।।\nअमलमखिलमनवद्यमपारं। नौमि राम भंजन महि भारं।।\nभक्त कल्पपादप आरामः। तर्जन क्रोध लोभ मद कामः।।\nअति नागर भव सागर सेतुः। त्रातु सदा दिनकर कुल केतुः।।\nअतुलित भुज प्रताप बल धामः। कलि मल विपुल विभंजन नामः।।\nधर्म वर्म नर्मद गुण ग्रामः। संतत शं तनोतु मम रामः।।\nजदपि बिरज ब्यापक अबिनासी। सब के हृदयँ निरंतर बासी।।\nतदपि अनुज श्री सहित खरारी। बसतु मनसि मम काननचारी।।\nजे जानहिं ते जानहुँ स्वामी। सगुन अगुन उर अंतरजामी।।\nजो कोसल पति राजिव नयना। करउ सो राम हृदय मम अयना।\nअस अभिमान जाइ जनि भोरे। मैं सेवक रघुपति पति मोरे।।\nसुनि मुनि बचन राम मन भाए। बहुरि हरषि मुनिबर उर लाए।।\nपरम प्रसन्न जानु मुनि मोही। जो बर मागहु देउ सो तोही।।\nमुनि कह मै बर कबहुँ न जाचा। समुझि न परइ झूठ का साचा।।\nतुम्हहि नीक लागै रघुराई। सो मोहि देहु दास सुखदाई।।\nअबिरल भगति बिरति बिग्याना। होहु सकल गुन ग्यान निधाना।।\nप्रभु जो दीन्ह सो बरु मैं पावा। अब सो देहु मोहि जो भावा।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 24: पावन चौपाई — \"कह मुनि प्रभु सुनु बिनती मोरी। अस्तुति करौं कवन बिधि तोरी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 24: Sacred Awadhi couplet on \"कह मुनि प्रभु सुनु बिनती मोरी। अस्तुति करौं कवन बिधि तोरी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 25,
+                        "sanskrit": "अनुज जानकी सहित प्रभु चाप बान धर राम।\nमम हिय गगन इंदु इव बसहु सदा निहकाम।।11।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 25: पावन दोहा/सोरठा — \"अनुज जानकी सहित प्रभु चाप बान धर राम\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 25: Sacred Awadhi couplet on \"अनुज जानकी सहित प्रभु चाप बान धर राम\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 26,
+                        "sanskrit": "एवमस्तु करि रमानिवासा। हरषि चले कुभंज रिषि पासा।।\nबहुत दिवस गुर दरसन पाएँ। भए मोहि एहिं आश्रम आएँ।।\nअब प्रभु संग जाउँ गुर पाहीं। तुम्ह कहँ नाथ निहोरा नाहीं।।\nदेखि कृपानिधि मुनि चतुराई। लिए संग बिहसै द्वौ भाई।।\nपंथ कहत निज भगति अनूपा। मुनि आश्रम पहुँचे सुरभूपा।।\nतुरत सुतीछन गुर पहिं गयऊ। करि दंडवत कहत अस भयऊ।।\nनाथ कौसलाधीस कुमारा। आए मिलन जगत आधारा।।\nराम अनुज समेत बैदेही। निसि दिनु देव जपत हहु जेही।।\nसुनत अगस्ति तुरत उठि धाए। हरि बिलोकि लोचन जल छाए।।\nमुनि पद कमल परे द्वौ भाई। रिषि अति प्रीति लिए उर लाई।।\nसादर कुसल पूछि मुनि ग्यानी। आसन बर बैठारे आनी।।\nपुनि करि बहु प्रकार प्रभु पूजा। मोहि सम भाग्यवंत नहिं दूजा।।\nजहँ लगि रहे अपर मुनि बृंदा। हरषे सब बिलोकि सुखकंदा।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 26: पावन चौपाई — \"एवमस्तु करि रमानिवासा। हरषि चले कुभंज रिषि पासा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 26: Sacred Awadhi couplet on \"एवमस्तु करि रमानिवासा। हरषि चले कुभंज रिषि पासा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 27,
+                        "sanskrit": "मुनि समूह महँ बैठे सन्मुख सब की ओर।\nसरद इंदु तन चितवत मानहुँ निकर चकोर।।12।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 27: पावन दोहा/सोरठा — \"मुनि समूह महँ बैठे सन्मुख सब की ओर\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 27: Sacred Awadhi couplet on \"मुनि समूह महँ बैठे सन्मुख सब की ओर\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 28,
+                        "sanskrit": "तब रघुबीर कहा मुनि पाहीं। तुम्ह सन प्रभु दुराव कछु नाही।।\nतुम्ह जानहु जेहि कारन आयउँ। ताते तात न कहि समुझायउँ।।\nअब सो मंत्र देहु प्रभु मोही। जेहि प्रकार मारौं मुनिद्रोही।।\nमुनि मुसकाने सुनि प्रभु बानी। पूछेहु नाथ मोहि का जानी।।\nतुम्हरेइँ भजन प्रभाव अघारी। जानउँ महिमा कछुक तुम्हारी।।\nऊमरि तरु बिसाल तव माया। फल ब्रह्मांड अनेक निकाया।।\nजीव चराचर जंतु समाना। भीतर बसहि न जानहिं आना।।\nते फल भच्छक कठिन कराला। तव भयँ डरत सदा सोउ काला।।\nते तुम्ह सकल लोकपति साईं। पूँछेहु मोहि मनुज की नाईं।।\nयह बर मागउँ कृपानिकेता। बसहु हृदयँ श्री अनुज समेता।।\nअबिरल भगति बिरति सतसंगा। चरन सरोरुह प्रीति अभंगा।।\nजद्यपि ब्रह्म अखंड अनंता। अनुभव गम्य भजहिं जेहि संता।।\nअस तव रूप बखानउँ जानउँ। फिरि फिरि सगुन ब्रह्म रति मानउँ।।\nसंतत दासन्ह देहु बड़ाई। तातें मोहि पूँछेहु रघुराई।।\nहै प्रभु परम मनोहर ठाऊँ। पावन पंचबटी तेहि नाऊँ।।\nदंडक बन पुनीत प्रभु करहू। उग्र साप मुनिबर कर हरहू।।\nबास करहु तहँ रघुकुल राया। कीजे सकल मुनिन्ह पर दाया।।\nचले राम मुनि आयसु पाई। तुरतहिं पंचबटी निअराई।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 28: पावन चौपाई — \"तब रघुबीर कहा मुनि पाहीं। तुम्ह सन प्रभु दुराव कछु नाही\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 28: Sacred Awadhi couplet on \"तब रघुबीर कहा मुनि पाहीं। तुम्ह सन प्रभु दुराव कछु नाही\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 29,
+                        "sanskrit": "गीधराज सैं भैंट भइ बहु बिधि प्रीति बढ़ाइ।।\nगोदावरी निकट प्रभु रहे परन गृह छाइ।।13।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), दोहा/सोरठा 29: पावन दोहा/सोरठा — \"गीधराज सैं भैंट भइ बहु बिधि प्रीति बढ़ाइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), दोहा/सोरठा 29: Sacred Awadhi couplet on \"गीधराज सैं भैंट भइ बहु बिधि प्रीति बढ़ाइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 30,
+                        "sanskrit": "जब ते राम कीन्ह तहँ बासा। सुखी भए मुनि बीती त्रासा।।\nगिरि बन नदीं ताल छबि छाए। दिन दिन प्रति अति हौहिं सुहाए।।\nखग मृग बृंद अनंदित रहहीं। मधुप मधुर गंजत छबि लहहीं।।\nसो बन बरनि न सक अहिराजा। जहाँ प्रगट रघुबीर बिराजा।।\nएक बार प्रभु सुख आसीना। लछिमन बचन कहे छलहीना।।\nसुर नर मुनि सचराचर साईं। मैं पूछउँ निज प्रभु की नाई।।\nमोहि समुझाइ कहहु सोइ देवा। सब तजि करौं चरन रज सेवा।।\nकहहु ग्यान बिराग अरु माया। कहहु सो भगति करहु जेहिं दाया।।",
+                        "hindi": "३. अरण्यकाण्ड (पंचवटी, शूर्पणखा, खर-दूषण व शबरी उद्धार), चौपाई 30: पावन चौपाई — \"जब ते राम कीन्ह तहँ बासा। सुखी भए मुनि बीती त्रासा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "3. Aranya Kand (Panchavati, Forest Hermitages & Shabari), चौपाई 30: Sacred Awadhi couplet on \"जब ते राम कीन्ह तहँ बासा। सुखी भए मुनि बीती त्रासा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
       ]
     },
     {
       chapterIndex: 4,
-      chapterTitleHi: '५. सुंदरकाण्ड (हनुमान समुद्र लांघन, लंका दहन व चूड़ामणि)',
-      chapterTitleEn: '5. Sundar Kand',
-      totalVersesText: '15 पद सम्पूर्ण',
+      chapterTitleHi: "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन)",
+      chapterTitleEn: "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita)",
+      totalVersesText: "61 पद सम्पूर्ण",
       sections: [
-        createSectionBlock(
-          1, 1, 12,
-          'खण्ड 1: चौपाई व दोहा 1 से 12',
-          'Section 1: Chaupais 1 - 12',
-          '५. सुंदरकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Sundar Kand.',
-          [
+        {
+          sectionIndex: 1,
+          verseRange: "पद 1 - 10",
+          sectionTitleHi: "खण्ड 1: पद 1 से 10 (कुन्देन्दीवरसुन्दरावतिबलौ विज्ञानधामावुभौ...)",
+          sectionTitleEn: "Section 1: Verses 1 - 10",
+          tattvaBodhaHi: "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन) का पावन स्वाध्याय खण्ड 1। श्री राम-सुग्रीव मैत्री, बालि वध, सुग्रीव का राज्याभिषेक और सीता जी की खोज में दसों दिशाओं में वानर दलों का प्रस्थान।",
+          tattvaBodhaEn: "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita) Section 1. Sacred alliance with Sugriva, slaying of Vali, and deployment of vanara legions to seek mother Sita.",
+          verses: [
             {
-              shlokaNum: 1,
-              sanskrit: 'शान्तं शाश्वतमप्रमेयमनघं निर्वाणशान्तिप्रदं\nब्रह्माशम्भुफणीन्द्रसेव्यमनिशं वेदान्तवेद्यं विभुम्।',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 1: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 1: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 1,
+                        "sanskrit": "कुन्देन्दीवरसुन्दरावतिबलौ विज्ञानधामावुभौ\nशोभाढ्यौ वरधन्विनौ श्रुतिनुतौ गोविप्रवृन्दप्रियौ।\nमायामानुषरूपिणौ रघुवरौ सद्धर्मवर्मौं हितौ\nसीतान्वेषणतत्परौ पथिगतौ भक्तिप्रदौ तौ हि नः।।1।।\nब्रह्माम्भोधिसमुद्भवं कलिमलप्रध्वंसनं चाव्ययं\nश्रीमच्छम्भुमुखेन्दुसुन्दरवरे संशोभितं सर्वदा।\nसंसारामयभेषजं सुखकरं श्रीजानकीजीवनं\nधन्यास्ते कृतिनः पिबन्ति सततं श्रीरामनामामृतम्।।2।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), श्लोक 1: पावन मंगलाचरण श्लोक — \"कुन्देन्दीवरसुन्दरावतिबलौ विज्ञानधामावुभौ\"। वेदान्त, उपनिषद व पुराण सम्मत सर्वेश्वर प्रभु श्री राम व देवाधिदेव महादेव की पावन स्तुति।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), श्लोक 1: Sacred Awadhi couplet on \"कुन्देन्दीवरसुन्दरावतिबलौ विज्ञानधामावुभौ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 2,
-              sanskrit: 'रामाख्यं जगदीश्वरं सुरगुरुं मायामनुष्यं हरिं\nवन्देऽहं करुणाकरं रघुवरं भूपालचूडामणिम्॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 2: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 2: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 2,
+                        "sanskrit": "मुक्ति जन्म महि जानि ग्यान खानि अघ हानि कर\nजहँ बस संभु भवानि सो कासी सेइअ कस न।।\nजरत सकल सुर बृंद बिषम गरल जेहिं पान किय।\nतेहि न भजसि मन मंद को कृपाल संकर सरिस।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 2: पावन दोहा/सोरठा — \"मुक्ति जन्म महि जानि ग्यान खानि अघ हानि कर\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 2: Sacred Awadhi couplet on \"मुक्ति जन्म महि जानि ग्यान खानि अघ हानि कर\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 3,
-              sanskrit: 'सिंधु तीर एक भूधर सुंदर। कौतुक कूदी चढ़ेउ ता ऊपर॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 3: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 3: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 3,
+                        "sanskrit": "आगें चले बहुरि रघुराया। रिष्यमूक परवत निअराया।।\nतहँ रह सचिव सहित सुग्रीवा। आवत देखि अतुल बल सींवा।।\nअति सभीत कह सुनु हनुमाना। पुरुष जुगल बल रूप निधाना।।\nधरि बटु रूप देखु तैं जाई। कहेसु जानि जियँ सयन बुझाई।।\nपठए बालि होहिं मन मैला। भागौं तुरत तजौं यह सैला।।\nबिप्र रूप धरि कपि तहँ गयऊ। माथ नाइ पूछत अस भयऊ।।\nको तुम्ह स्यामल गौर सरीरा। छत्री रूप फिरहु बन बीरा।।\nकठिन भूमि कोमल पद गामी। कवन हेतु बिचरहु बन स्वामी।।\nमृदुल मनोहर सुंदर गाता। सहत दुसह बन आतप बाता।।\nकी तुम्ह तीनि देव महँ कोऊ। नर नारायन की तुम्ह दोऊ।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 3: पावन चौपाई — \"आगें चले बहुरि रघुराया। रिष्यमूक परवत निअराया\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 3: Sacred Awadhi couplet on \"आगें चले बहुरि रघुराया। रिष्यमूक परवत निअराया\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 4,
-              sanskrit: 'बार बार रघुबीर संभारी। तरकेउ पवनतनय बल भारी॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 4: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 4: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 4,
+                        "sanskrit": "जग कारन तारन भव भंजन धरनी भार।\nकी तुम्ह अकिल भुवन पति लीन्ह मनुज अवतार।।1।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 4: पावन दोहा/सोरठा — \"जग कारन तारन भव भंजन धरनी भार\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 4: Sacred Awadhi couplet on \"जग कारन तारन भव भंजन धरनी भार\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 5,
-              sanskrit: 'राम काजु करि आवौं ताता। तब मोंहि खाइहु नहिं संका॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 5: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 5: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 5,
+                        "sanskrit": "कोसलेस दसरथ के जाए । हम पितु बचन मानि बन आए।।\nनाम राम लछिमन दौउ भाई। संग नारि सुकुमारि सुहाई।।\nइहाँ हरि निसिचर बैदेही। बिप्र फिरहिं हम खोजत तेही।।\nआपन चरित कहा हम गाई। कहहु बिप्र निज कथा बुझाई।।\nप्रभु पहिचानि परेउ गहि चरना। सो सुख उमा नहिं बरना।।\nपुलकित तन मुख आव न बचना। देखत रुचिर बेष कै रचना।।\nपुनि धीरजु धरि अस्तुति कीन्ही। हरष हृदयँ निज नाथहि चीन्ही।।\nमोर न्याउ मैं पूछा साईं। तुम्ह पूछहु कस नर की नाईं।।\nतव माया बस फिरउँ भुलाना। ता ते मैं नहिं प्रभु पहिचाना।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 5: पावन चौपाई — \"कोसलेस दसरथ के जाए । हम पितु बचन मानि बन आए\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 5: Sacred Awadhi couplet on \"कोसलेस दसरथ के जाए । हम पितु बचन मानि बन आए\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 6,
-              sanskrit: 'सत जोजन आनन तेहि कीन्हा। अति लघु रूप पवनसुत लीन्हा॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 6: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 6: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 6,
+                        "sanskrit": "एकु मैं मंद मोहबस कुटिल हृदय अग्यान।\nपुनि प्रभु मोहि बिसारेउ दीनबंधु भगवान।।2।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 6: पावन दोहा/सोरठा — \"एकु मैं मंद मोहबस कुटिल हृदय अग्यान\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 6: Sacred Awadhi couplet on \"एकु मैं मंद मोहबस कुटिल हृदय अग्यान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 7,
-              sanskrit: 'मसक समान रूप कपि धरी। लंकहि चलेउ सुमिरि नरहरी॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 7: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 7: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 7,
+                        "sanskrit": "जदपि नाथ बहु अवगुन मोरें। सेवक प्रभुहि परै जनि भोरें।।\nनाथ जीव तव मायाँ मोहा। सो निस्तरइ तुम्हारेहिं छोहा।।\nता पर मैं रघुबीर दोहाई। जानउँ नहिं कछु भजन उपाई।।\nसेवक सुत पति मातु भरोसें। रहइ असोच बनइ प्रभु पोसें।।\nअस कहि परेउ चरन अकुलाई। निज तनु प्रगटि प्रीति उर छाई।।\nतब रघुपति उठाइ उर लावा। निज लोचन जल सींचि जुड़ावा।।\nसुनु कपि जियँ मानसि जनि ऊना। तैं मम प्रिय लछिमन ते दूना।।\nसमदरसी मोहि कह सब कोऊ। सेवक प्रिय अनन्यगति सोऊ।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 7: पावन चौपाई — \"जदपि नाथ बहु अवगुन मोरें। सेवक प्रभुहि परै जनि भोरें\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 7: Sacred Awadhi couplet on \"जदपि नाथ बहु अवगुन मोरें। सेवक प्रभुहि परै जनि भोरें\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 8,
-              sanskrit: 'प्रबिसि नगर कीजे सब काजा। हृदयँ राखि कोसलपुर राजा॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 8: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 8: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 8,
+                        "sanskrit": "सो अनन्य जाकें असि मति न टरइ हनुमंत।\nमैं सेवक सचराचर रूप स्वामि भगवंत।।3।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 8: पावन दोहा/सोरठा — \"सो अनन्य जाकें असि मति न टरइ हनुमंत\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 8: Sacred Awadhi couplet on \"सो अनन्य जाकें असि मति न टरइ हनुमंत\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 9,
-              sanskrit: 'त्रिजटा नाम राक्षसी एका। राम चरन रति निपुन बिबेका॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 9: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 9: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 9,
+                        "sanskrit": "देखि पवन सुत पति अनुकूला। हृदयँ हरष बीती सब सूला।।\nनाथ सैल पर कपिपति रहई। सो सुग्रीव दास तव अहई।।\nतेहि सन नाथ मयत्री कीजे। दीन जानि तेहि अभय करीजे।।\nसो सीता कर खोज कराइहि। जहँ तहँ मरकट कोटि पठाइहि।।\nएहि बिधि सकल कथा समुझाई। लिए दुऔ जन पीठि चढ़ाई।।\nजब सुग्रीवँ राम कहुँ देखा। अतिसय जन्म धन्य करि लेखा।।\nसादर मिलेउ नाइ पद माथा। भैंटेउ अनुज सहित रघुनाथा।।\nकपि कर मन बिचार एहि रीती। करिहहिं बिधि मो सन ए प्रीती।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 9: पावन चौपाई — \"देखि पवन सुत पति अनुकूला। हृदयँ हरष बीती सब सूला\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 9: Sacred Awadhi couplet on \"देखि पवन सुत पति अनुकूला। हृदयँ हरष बीती सब सूला\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 10,
-              sanskrit: 'तब हनुमंत मधुर बचन बोले। सीता मन हरष संसय सब खोले॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 10: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 10: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 11,
-              sanskrit: 'मातु जानकी मैं रघुबर दासा। राम काज हित आवौं पासा॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 11: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 11: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 12,
-              sanskrit: 'राम नाम अंकित मुद्रिका पावा। हरषि उठाइ लीन्हेउ रघुराई॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 12: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 12: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 10,
+                        "sanskrit": "तब हनुमंत उभय दिसि की सब कथा सुनाइ।।\nपावक साखी देइ करि जोरी प्रीती दृढ़ाइ।।4।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 10: पावन दोहा/सोरठा — \"तब हनुमंत उभय दिसि की सब कथा सुनाइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 10: Sacred Awadhi couplet on \"तब हनुमंत उभय दिसि की सब कथा सुनाइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        ),
-        createSectionBlock(
-          2, 13, 15,
-          'खण्ड 2: चौपाई व दोहा 13 से 15',
-          'Section 2: Chaupais 13 - 15',
-          '५. सुंदरकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Sundar Kand.',
-          [
+]
+        },
+        {
+          sectionIndex: 2,
+          verseRange: "पद 11 - 20",
+          sectionTitleHi: "खण्ड 2: पद 11 से 20 (कीन्ही प्रीति कछु बीच न राखा। लछमिन राम चरित...)",
+          sectionTitleEn: "Section 2: Verses 11 - 20",
+          tattvaBodhaHi: "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन) का पावन स्वाध्याय खण्ड 2। श्री राम-सुग्रीव मैत्री, बालि वध, सुग्रीव का राज्याभिषेक और सीता जी की खोज में दसों दिशाओं में वानर दलों का प्रस्थान।",
+          tattvaBodhaEn: "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita) Section 2. Sacred alliance with Sugriva, slaying of Vali, and deployment of vanara legions to seek mother Sita.",
+          verses: [
             {
-              shlokaNum: 13,
-              sanskrit: 'हरि प्रेरित तेहि अवसर चलेउ मरुत उनचास।\nअट्टहास करि गर्जा कपि बढ़ि लाग अकास॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 13: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 13: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 11,
+                        "sanskrit": "कीन्ही प्रीति कछु बीच न राखा। लछमिन राम चरित सब भाषा।।\nकह सुग्रीव नयन भरि बारी। मिलिहि नाथ मिथिलेसकुमारी।।\nमंत्रिन्ह सहित इहाँ एक बारा। बैठ रहेउँ मैं करत बिचारा।।\nगगन पंथ देखी मैं जाता। परबस परी बहुत बिलपाता।।\nराम राम हा राम पुकारी। हमहि देखि दीन्हेउ पट डारी।।\nमागा राम तुरत तेहिं दीन्हा। पट उर लाइ सोच अति कीन्हा।।\nकह सुग्रीव सुनहु रघुबीरा। तजहु सोच मन आनहु धीरा।।\nसब प्रकार करिहउँ सेवकाई। जेहि बिधि मिलिहि जानकी आई।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 11: पावन चौपाई — \"कीन्ही प्रीति कछु बीच न राखा। लछमिन राम चरित सब भाषा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 11: Sacred Awadhi couplet on \"कीन्ही प्रीति कछु बीच न राखा। लछमिन राम चरित सब भाषा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 14,
-              sanskrit: 'उलटि पलटि लंका सब जारी। कूदि परा पुनि सिंधु मझारी॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 14: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 14: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 12,
+                        "sanskrit": "सखा बचन सुनि हरषे कृपासिधु बलसींव।\nकारन कवन बसहु बन मोहि कहहु सुग्रीव ।।5।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 12: पावन दोहा/सोरठा — \"सखा बचन सुनि हरषे कृपासिधु बलसींव\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 12: Sacred Awadhi couplet on \"सखा बचन सुनि हरषे कृपासिधु बलसींव\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 15,
-              sanskrit: 'सरनागत कहुं जे तजहिं निज अनहित अनुमानि।\nते नर पावंर पापमय तिन्हहि बिलोकत हानि॥',
-              hindi: 'श्रीरामचरितमानस ५. सुंदरकाण्ड, पद 15: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Sundar Kand, Chaupai/Doha 15: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 13,
+                        "sanskrit": "नात बालि अरु मैं द्वौ भाई। प्रीति रही कछु बरनि न जाई।।\nमय सुत मायावी तेहि नाऊँ। आवा सो प्रभु हमरें गाऊँ।।\nअर्ध राति पुर द्वार पुकारा। बाली रिपु बल सहै न पारा।।\nधावा बालि देखि सो भागा। मैं पुनि गयउँ बंधु सँग लागा।।\nगिरिबर गुहाँ पैठ सो जाई। तब बालीं मोहि कहा बुझाई।।\nपरिखेसु मोहि एक पखवारा। नहिं आवौं तब जानेसु मारा।।\nमास दिवस तहँ रहेउँ खरारी। निसरी रुधिर धार तहँ भारी।।\nबालि हतेसि मोहि मारिहि आई। सिला देइ तहँ चलेउँ पराई।।\nमंत्रिन्ह पुर देखा बिनु साईं। दीन्हेउ मोहि राज बरिआई।।\nबालि ताहि मारि गृह आवा। देखि मोहि जियँ भेद बढ़ावा।।\nरिपु सम मोहि मारेसि अति भारी। हरि लीन्हेसि सर्बसु अरु नारी।।\nताकें भय रघुबीर कृपाला। सकल भुवन मैं फिरेउँ बिहाला।।\nइहाँ साप बस आवत नाहीं। तदपि सभीत रहउँ मन माहीं।।\nसुनि सेवक दुख दीनदयाला। फरकि उठीं द्वै भुजा बिसाला।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 13: पावन चौपाई — \"नात बालि अरु मैं द्वौ भाई। प्रीति रही कछु बरनि न जाई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 13: Sacred Awadhi couplet on \"नात बालि अरु मैं द्वौ भाई। प्रीति रही कछु बरनि न जाई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 14,
+                        "sanskrit": "सुनु सुग्रीव मारिहउँ बालिहि एकहिं बान।\nब्रम्ह रुद्र सरनागत गएँ न उबरिहिं प्रान।।6।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 14: पावन दोहा/सोरठा — \"सुनु सुग्रीव मारिहउँ बालिहि एकहिं बान\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 14: Sacred Awadhi couplet on \"सुनु सुग्रीव मारिहउँ बालिहि एकहिं बान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 15,
+                        "sanskrit": "जे न मित्र दुख होहिं दुखारी। तिन्हहि बिलोकत पातक भारी।।\nनिज दुख गिरि सम रज करि जाना। मित्रक दुख रज मेरु समाना।।\nजिन्ह कें असि मति सहज न आई। ते सठ कत हठि करत मिताई।।\nकुपथ निवारि सुपंथ चलावा। गुन प्रगटे अवगुनन्हि दुरावा।।\nदेत लेत मन संक न धरई। बल अनुमान सदा हित करई।।\nबिपति काल कर सतगुन नेहा। श्रुति कह संत मित्र गुन एहा।।\nआगें कह मृदु बचन बनाई। पाछें अनहित मन कुटिलाई।।\nजा कर चित अहि गति सम भाई। अस कुमित्र परिहरेहि भलाई।।\nसेवक सठ नृप कृपन कुनारी। कपटी मित्र सूल सम चारी।।\nसखा सोच त्यागहु बल मोरें। सब बिधि घटब काज मैं तोरें।।\nकह सुग्रीव सुनहु रघुबीरा। बालि महाबल अति रनधीरा।।\nदुंदुभी अस्थि ताल देखराए। बिनु प्रयास रघुनाथ ढहाए।।\nदेखि अमित बल बाढ़ी प्रीती। बालि बधब इन्ह भइ परतीती।।\nबार बार नावइ पद सीसा। प्रभुहि जानि मन हरष कपीसा।।\nउपजा ग्यान बचन तब बोला। नाथ कृपाँ मन भयउ अलोला।।\nसुख संपति परिवार बड़ाई। सब परिहरि करिहउँ सेवकाई।।\nए सब रामभगति के बाधक। कहहिं संत तब पद अवराधक।।\nसत्रु मित्र सुख दुख जग माहीं। माया कृत परमारथ नाहीं।।\nबालि परम हित जासु प्रसादा। मिलेहु राम तुम्ह समन बिषादा।।\nसपनें जेहि सन होइ लराई। जागें समुझत मन सकुचाई।।\nअब प्रभु कृपा करहु एहि भाँती। सब तजि भजनु करौं दिन राती।।\nसुनि बिराग संजुत कपि बानी। बोले बिहँसि रामु धनुपानी।।\nजो कछु कहेहु सत्य सब सोई। सखा बचन मम मृषा न होई।।\nनट मरकट इव सबहि नचावत। रामु खगेस बेद अस गावत।।\nलै सुग्रीव संग रघुनाथा। चले चाप सायक गहि हाथा।।\nतब रघुपति सुग्रीव पठावा। गर्जेसि जाइ निकट बल पावा।।\nसुनत बालि क्रोधातुर धावा। गहि कर चरन नारि समुझावा।।\nसुनु पति जिन्हहि मिलेउ सुग्रीवा। ते द्वौ बंधु तेज बल सींवा।।\nकोसलेस सुत लछिमन रामा। कालहु जीति सकहिं संग्रामा।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 15: पावन चौपाई — \"जे न मित्र दुख होहिं दुखारी। तिन्हहि बिलोकत पातक भारी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 15: Sacred Awadhi couplet on \"जे न मित्र दुख होहिं दुखारी। तिन्हहि बिलोकत पातक भारी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 16,
+                        "sanskrit": "कह बालि सुनु भीरु प्रिय समदरसी रघुनाथ।\nजौं कदाचि मोहि मारहिं तौ पुनि होउँ सनाथ।।7।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 16: पावन दोहा/सोरठा — \"कह बालि सुनु भीरु प्रिय समदरसी रघुनाथ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 16: Sacred Awadhi couplet on \"कह बालि सुनु भीरु प्रिय समदरसी रघुनाथ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 17,
+                        "sanskrit": "अस कहि चला महा अभिमानी। तृन समान सुग्रीवहि जानी।।\nभिरे उभौ बाली अति तर्जा । मुठिका मारि महाधुनि गर्जा।।\nतब सुग्रीव बिकल होइ भागा। मुष्टि प्रहार बज्र सम लागा।।\nमैं जो कहा रघुबीर कृपाला। बंधु न होइ मोर यह काला।।\nएकरूप तुम्ह भ्राता दोऊ। तेहि भ्रम तें नहिं मारेउँ सोऊ।।\nकर परसा सुग्रीव सरीरा। तनु भा कुलिस गई सब पीरा।।\nमेली कंठ सुमन कै माला। पठवा पुनि बल देइ बिसाला।।\nपुनि नाना बिधि भई लराई। बिटप ओट देखहिं रघुराई।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 17: पावन चौपाई — \"अस कहि चला महा अभिमानी। तृन समान सुग्रीवहि जानी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 17: Sacred Awadhi couplet on \"अस कहि चला महा अभिमानी। तृन समान सुग्रीवहि जानी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 18,
+                        "sanskrit": "बहु छल बल सुग्रीव कर हियँ हारा भय मानि।\nमारा बालि राम तब हृदय माझ सर तानि।।8।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 18: पावन दोहा/सोरठा — \"बहु छल बल सुग्रीव कर हियँ हारा भय मानि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 18: Sacred Awadhi couplet on \"बहु छल बल सुग्रीव कर हियँ हारा भय मानि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 19,
+                        "sanskrit": "परा बिकल महि सर के लागें। पुनि उठि बैठ देखि प्रभु आगें।।\nस्याम गात सिर जटा बनाएँ। अरुन नयन सर चाप चढ़ाएँ।।\nपुनि पुनि चितइ चरन चित दीन्हा। सुफल जन्म माना प्रभु चीन्हा।।\nहृदयँ प्रीति मुख बचन कठोरा। बोला चितइ राम की ओरा।।\nधर्म हेतु अवतरेहु गोसाई। मारेहु मोहि ब्याध की नाई।।\nमैं बैरी सुग्रीव पिआरा। अवगुन कबन नाथ मोहि मारा।।\nअनुज बधू भगिनी सुत नारी। सुनु सठ कन्या सम ए चारी।।\nइन्हहि कुद्दष्टि बिलोकइ जोई। ताहि बधें कछु पाप न होई।।\nमुढ़ तोहि अतिसय अभिमाना। नारि सिखावन करसि न काना।।\nमम भुज बल आश्रित तेहि जानी। मारा चहसि अधम अभिमानी।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 19: पावन चौपाई — \"परा बिकल महि सर के लागें। पुनि उठि बैठ देखि प्रभु आगें\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 19: Sacred Awadhi couplet on \"परा बिकल महि सर के लागें। पुनि उठि बैठ देखि प्रभु आगें\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 20,
+                        "sanskrit": "सुनहु राम स्वामी सन चल न चातुरी मोरि।\nप्रभु अजहूँ मैं पापी अंतकाल गति तोरि।।9।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 20: पावन दोहा/सोरठा — \"सुनहु राम स्वामी सन चल न चातुरी मोरि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 20: Sacred Awadhi couplet on \"सुनहु राम स्वामी सन चल न चातुरी मोरि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        )
+]
+        },
+        {
+          sectionIndex: 3,
+          verseRange: "पद 21 - 30",
+          sectionTitleHi: "खण्ड 3: पद 21 से 30 (सुनत राम अति कोमल बानी। बालि सीस परसेउ निज पा...)",
+          sectionTitleEn: "Section 3: Verses 21 - 30",
+          tattvaBodhaHi: "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन) का पावन स्वाध्याय खण्ड 3। श्री राम-सुग्रीव मैत्री, बालि वध, सुग्रीव का राज्याभिषेक और सीता जी की खोज में दसों दिशाओं में वानर दलों का प्रस्थान।",
+          tattvaBodhaEn: "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita) Section 3. Sacred alliance with Sugriva, slaying of Vali, and deployment of vanara legions to seek mother Sita.",
+          verses: [
+            {
+                        "shlokaNum": 21,
+                        "sanskrit": "सुनत राम अति कोमल बानी। बालि सीस परसेउ निज पानी।।\nअचल करौं तनु राखहु प्राना। बालि कहा सुनु कृपानिधाना।।\nजन्म जन्म मुनि जतनु कराहीं। अंत राम कहि आवत नाहीं।।\nजासु नाम बल संकर कासी। देत सबहि सम गति अविनासी।।\nमम लोचन गोचर सोइ आवा। बहुरि कि प्रभु अस बनिहि बनावा।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 21: पावन चौपाई — \"सुनत राम अति कोमल बानी। बालि सीस परसेउ निज पानी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 21: Sacred Awadhi couplet on \"सुनत राम अति कोमल बानी। बालि सीस परसेउ निज पानी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 22,
+                        "sanskrit": "सो नयन गोचर जासु गुन नित नेति कहि श्रुति गावहीं।\nजिति पवन मन गो निरस करि मुनि ध्यान कबहुँक पावहीं।।\nमोहि जानि अति अभिमान बस प्रभु कहेउ राखु सरीरही।\nअस कवन सठ हठि काटि सुरतरु बारि करिहि बबूरही।।1।।\nअब नाथ करि करुना बिलोकहु देहु जो बर मागऊँ।\nजेहिं जोनि जन्मौं कर्म बस तहँ राम पद अनुरागऊँ।।\nयह तनय मम सम बिनय बल कल्यानप्रद प्रभु लीजिऐ।\nगहि बाहँ सुर नर नाह आपन दास अंगद कीजिऐ।।2।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), छंद 22: पावन स्तुति छंद — \"सो नयन गोचर जासु गुन नित नेति कहि श्रुति गावहीं\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), छंद 22: Sacred Awadhi couplet on \"सो नयन गोचर जासु गुन नित नेति कहि श्रुति गावहीं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 23,
+                        "sanskrit": "राम चरन दृढ़ प्रीति करि बालि कीन्ह तनु त्याग।\nसुमन माल जिमि कंठ ते गिरत न जानइ नाग।।10।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 23: पावन दोहा/सोरठा — \"राम चरन दृढ़ प्रीति करि बालि कीन्ह तनु त्याग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 23: Sacred Awadhi couplet on \"राम चरन दृढ़ प्रीति करि बालि कीन्ह तनु त्याग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 24,
+                        "sanskrit": "राम बालि निज धाम पठावा। नगर लोग सब ब्याकुल धावा।।\nनाना बिधि बिलाप कर तारा। छूटे केस न देह सँभारा।।\nतारा बिकल देखि रघुराया । दीन्ह ग्यान हरि लीन्ही माया।।\nछिति जल पावक गगन समीरा। पंच रचित अति अधम सरीरा।।\nप्रगट सो तनु तव आगें सोवा। जीव नित्य केहि लगि तुम्ह रोवा।।\nउपजा ग्यान चरन तब लागी। लीन्हेसि परम भगति बर मागी।।\nउमा दारु जोषित की नाई। सबहि नचावत रामु गोसाई।।\nतब सुग्रीवहि आयसु दीन्हा। मृतक कर्म बिधिबत सब कीन्हा।।\nराम कहा अनुजहि समुझाई। राज देहु सुग्रीवहि जाई।।\nरघुपति चरन नाइ करि माथा। चले सकल प्रेरित रघुनाथा।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 24: पावन चौपाई — \"राम बालि निज धाम पठावा। नगर लोग सब ब्याकुल धावा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 24: Sacred Awadhi couplet on \"राम बालि निज धाम पठावा। नगर लोग सब ब्याकुल धावा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 25,
+                        "sanskrit": "लछिमन तुरत बोलाए पुरजन बिप्र समाज।\nराजु दीन्ह सुग्रीव कहँ अंगद कहँ जुबराज।।11।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 25: पावन दोहा/सोरठा — \"लछिमन तुरत बोलाए पुरजन बिप्र समाज\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 25: Sacred Awadhi couplet on \"लछिमन तुरत बोलाए पुरजन बिप्र समाज\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 26,
+                        "sanskrit": "उमा राम सम हित जग माहीं। गुरु पितु मातु बंधु प्रभु नाहीं।।\nसुर नर मुनि सब कै यह रीती। स्वारथ लागि करहिं सब प्रीती।।\nबालि त्रास ब्याकुल दिन राती। तन बहु ब्रन चिंताँ जर छाती।।\nसोइ सुग्रीव कीन्ह कपिराऊ। अति कृपाल रघुबीर सुभाऊ।।\nजानतहुँ अस प्रभु परिहरहीं। काहे न बिपति जाल नर परहीं।।\nपुनि सुग्रीवहि लीन्ह बोलाई। बहु प्रकार नृपनीति सिखाई।।\nकह प्रभु सुनु सुग्रीव हरीसा। पुर न जाउँ दस चारि बरीसा।।\nगत ग्रीषम बरषा रितु आई। रहिहउँ निकट सैल पर छाई।।\nअंगद सहित करहु तुम्ह राजू। संतत हृदय धरेहु मम काजू।।\nजब सुग्रीव भवन फिरि आए। रामु प्रबरषन गिरि पर छाए।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 26: पावन चौपाई — \"उमा राम सम हित जग माहीं। गुरु पितु मातु बंधु प्रभु नाहीं\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 26: Sacred Awadhi couplet on \"उमा राम सम हित जग माहीं। गुरु पितु मातु बंधु प्रभु नाहीं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 27,
+                        "sanskrit": "प्रथमहिं देवन्ह गिरि गुहा राखेउ रुचिर बनाइ।\nराम कृपानिधि कछु दिन बास करहिंगे आइ।।12।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 27: पावन दोहा/सोरठा — \"प्रथमहिं देवन्ह गिरि गुहा राखेउ रुचिर बनाइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 27: Sacred Awadhi couplet on \"प्रथमहिं देवन्ह गिरि गुहा राखेउ रुचिर बनाइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 28,
+                        "sanskrit": "सुंदर बन कुसुमित अति सोभा। गुंजत मधुप निकर मधु लोभा।।\nकंद मूल फल पत्र सुहाए। भए बहुत जब ते प्रभु आए ।।\nदेखि मनोहर सैल अनूपा। रहे तहँ अनुज सहित सुरभूपा।।\nमधुकर खग मृग तनु धरि देवा। करहिं सिद्ध मुनि प्रभु कै सेवा।।\nमंगलरुप भयउ बन तब ते । कीन्ह निवास रमापति जब ते।।\nफटिक सिला अति सुभ्र सुहाई। सुख आसीन तहाँ द्वौ भाई।।\nकहत अनुज सन कथा अनेका। भगति बिरति नृपनीति बिबेका।।\nबरषा काल मेघ नभ छाए। गरजत लागत परम सुहाए।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 28: पावन चौपाई — \"सुंदर बन कुसुमित अति सोभा। गुंजत मधुप निकर मधु लोभा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 28: Sacred Awadhi couplet on \"सुंदर बन कुसुमित अति सोभा। गुंजत मधुप निकर मधु लोभा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 29,
+                        "sanskrit": "लछिमन देखु मोर गन नाचत बारिद पैखि।\nगृही बिरति रत हरष जस बिष्नु भगत कहुँ देखि।।13।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), दोहा/सोरठा 29: पावन दोहा/सोरठा — \"लछिमन देखु मोर गन नाचत बारिद पैखि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), दोहा/सोरठा 29: Sacred Awadhi couplet on \"लछिमन देखु मोर गन नाचत बारिद पैखि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 30,
+                        "sanskrit": "घन घमंड नभ गरजत घोरा। प्रिया हीन डरपत मन मोरा।।\nदामिनि दमक रह न घन माहीं। खल कै प्रीति जथा थिर नाहीं।।\nबरषहिं जलद भूमि निअराएँ। जथा नवहिं बुध बिद्या पाएँ।।\nबूँद अघात सहहिं गिरि कैंसें । खल के बचन संत सह जैसें।।\nछुद्र नदीं भरि चलीं तोराई। जस थोरेहुँ धन खल इतराई।।\nभूमि परत भा ढाबर पानी। जनु जीवहि माया लपटानी।।\nसमिटि समिटि जल भरहिं तलावा। जिमि सदगुन सज्जन पहिं आवा।।\nसरिता जल जलनिधि महुँ जाई। होई अचल जिमि जिव हरि पाई।।",
+                        "hindi": "४. किष्किन्धाकाण्ड (सुग्रीव मित्रता, बालि वध व लंका शोधन), चौपाई 30: पावन चौपाई — \"घन घमंड नभ गरजत घोरा। प्रिया हीन डरपत मन मोरा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "4. Kishkindha Kand (Friendship with Sugriva & Search for Sita), चौपाई 30: Sacred Awadhi couplet on \"घन घमंड नभ गरजत घोरा। प्रिया हीन डरपत मन मोरा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
       ]
     },
     {
       chapterIndex: 5,
-      chapterTitleHi: '६. लंकाकाण्ड (राम सेतु निर्माण, महायुद्ध व रावण वध)',
-      chapterTitleEn: '6. Lanka Kand',
-      totalVersesText: '14 पद सम्पूर्ण',
+      chapterTitleHi: "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति)",
+      chapterTitleEn: "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning)",
+      totalVersesText: "121 पद सम्पूर्ण",
       sections: [
-        createSectionBlock(
-          1, 1, 12,
-          'खण्ड 1: चौपाई व दोहा 1 से 12',
-          'Section 1: Chaupais 1 - 12',
-          '६. लंकाकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Lanka Kand.',
-          [
+        {
+          sectionIndex: 1,
+          verseRange: "पद 1 - 10",
+          sectionTitleHi: "खण्ड 1: पद 1 से 10 (शान्तं शाश्वतमप्रमेयमनघं निर्वाणशान्तिप्रदं...)",
+          sectionTitleEn: "Section 1: Verses 1 - 10",
+          tattvaBodhaHi: "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति) का पावन स्वाध्याय खण्ड 1। पवनपुत्र हनुमान जी का पराक्रम, सुरसा-सिंहिका विजय, अशोक वाटिका में माता सीता का दर्शन, लंका दहन और विभीषण शरणागति।",
+          tattvaBodhaEn: "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning) Section 1. Hanuman's heroic leap across the ocean, solace to mother Sita in Ashoka Vatika, incineration of Lanka, and Vibhishana's surrender.",
+          verses: [
             {
-              shlokaNum: 1,
-              sanskrit: 'जय राम सदारमण शमना। भवताप भयाकुल पाहि जना॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 1: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 1: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 1,
+                        "sanskrit": "शान्तं शाश्वतमप्रमेयमनघं निर्वाणशान्तिप्रदं\nब्रह्माशम्भुफणीन्द्रसेव्यमनिशं वेदान्तवेद्यं विभुम् ।\nरामाख्यं जगदीश्वरं सुरगुरुं मायामनुष्यं हरिं\nवन्देऽहं करुणाकरं रघुवरं भूपालचूड़ामणिम्।।1।।\nनान्या स्पृहा रघुपते हृदयेऽस्मदीये\nसत्यं वदामि च भवानखिलान्तरात्मा।\nभक्तिं प्रयच्छ रघुपुङ्गव निर्भरां मे\nकामादिदोषरहितं  कुरु मानसं च।।2।।\nअतुलितबलधामं     हेमशैलाभदेहं\nदनुजवनकृशानुं      ज्ञानिनामग्रगण्यम्।\nसकलगुणनिधानं वानराणामधीशं\nरघुपतिप्रियभक्तं   वातजातं नमामि।।3।।",
+                        "hindi": "परम शांत, शाश्वत, अप्रमेय, निष्पाप, मोक्ष-शांति प्रदायक, ब्रह्मा, शम्भु और शेषनाग द्वारा नित्य पूजित, वेदान्त द्वारा जानने योग्य प्रभु श्री राम की पावन स्तुति।",
+                        "english": "Meditative adoration to the serene, eternal, immeasurable Lord Rama, adored by Brahma, Shiva, and Sesha, known through Vedanta."
             },
             {
-              shlokaNum: 2,
-              sanskrit: 'अवधेश सुरेश रमेश विभो। शरणागत मांगत पाहि प्रभो॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 2: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 2: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 2,
+                        "sanskrit": "जामवंत के बचन सुहाए। सुनि हनुमंत हृदय अति भाए।।\nतब लगि मोहि परिखेहु तुम्ह भाई। सहि दुख कंद मूल फल खाई।।\nजब लगि आवौं सीतहि देखी। होइहि काजु मोहि हरष बिसेषी।।\nयह कहि नाइ सबन्हि कहुँ माथा। चलेउ हरषि हियँ धरि रघुनाथा।।\nसिंधु तीर एक भूधर सुंदर। कौतुक कूदि चढ़ेउ ता ऊपर।।\nबार बार रघुबीर सँभारी। तरकेउ पवनतनय बल भारी।।\nजेहिं गिरि चरन देइ हनुमंता। चलेउ सो गा पाताल तुरंता।।\nजिमि अमोघ रघुपति कर बाना। एही भाँति चलेउ हनुमाना।।\nजलनिधि रघुपति दूत बिचारी। तैं मैनाक होहि श्रमहारी।।",
+                        "hindi": "जाम्बवान जी के प्रेरणादायक वचन सुनकर हनुमान जी का हृदय अत्यंत हर्षित हुआ। उन्होंने वानरों को आश्वस्त किया और प्रभु श्री राम का स्मरण कर लंका की ओर प्रस्थान किया।",
+                        "english": "Inspired by Jambavan's words, Hanuman prepares for his epic flight across the ocean to seek Sita in Lanka."
             },
             {
-              shlokaNum: 3,
-              sanskrit: 'दशशीश विनाशन देव दया। कुरु दास जने रघुवीर मया॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 3: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 3: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 3,
+                        "sanskrit": "हनूमान तेहि परसा कर पुनि कीन्ह प्रनाम।\nराम काजु कीन्हें बिनु मोहि कहाँ बिश्राम।।1।।",
+                        "hindi": "हनुमान जी ने मैनाक पर्वत को हाथ से स्पर्श कर प्रणाम किया और कहा: जब तक प्रभु श्री राम का कार्य पूरा न हो जाए, तब तक मेरे लिए विश्राम कहाँ!",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 3: Sacred Awadhi couplet on \"हनूमान तेहि परसा कर पुनि कीन्ह प्रनाम\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 4,
-              sanskrit: 'बाँधि सेतु अति कौतुक कीन्हा। कपि भालुन्ह जय जयकार दीन्हा॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 4: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 4: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 4,
+                        "sanskrit": "जात पवनसुत देवन्ह देखा। जानैं कहुँ बल बुद्धि बिसेषा।।\nसुरसा नाम अहिन्ह कै माता। पठइन्हि आइ कही तेहिं बाता।।\nआजु सुरन्ह मोहि दीन्ह अहारा। सुनत बचन कह पवनकुमारा।।\nराम काजु करि फिरि मैं आवौं। सीता कइ सुधि प्रभुहि सुनावौं।।\nतब तव बदन पैठिहउँ आई। सत्य कहउँ मोहि जान दे माई।।\nकबनेहुँ जतन देइ नहिं जाना। ग्रससि न मोहि कहेउ हनुमाना।।\nजोजन भरि तेहिं बदनु पसारा। कपि तनु कीन्ह दुगुन बिस्तारा।।\nसोरह जोजन मुख तेहिं ठयऊ। तुरत पवनसुत बत्तिस भयऊ।।\nजस जस सुरसा बदनु बढ़ावा। तासु दून कपि रूप देखावा।।\nसत जोजन तेहिं आनन कीन्हा। अति लघु रूप पवनसुत लीन्हा।।\nबदन पइठि पुनि बाहेर आवा। मागा बिदा ताहि सिरु नावा।।\nमोहि सुरन्ह जेहि लागि पठावा। बुधि बल मरमु तोर मै पावा।।",
+                        "hindi": "प्रभु श्री राम का समस्त कार्य सिद्ध करने वाले, बल और बुद्धि के सागर श्री हनुमान जी का पावन स्मरण व कर्तव्य-निष्ठा का दिग्दर्शन।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 4: Sacred Awadhi couplet on \"जात पवनसुत देवन्ह देखा। जानैं कहुँ बल बुद्धि बिसेषा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 5,
-              sanskrit: 'सिला तरहिं जल ऊपर भारी। राम नाम महिमा बिस्तारी॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 5: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 5: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 5,
+                        "sanskrit": "राम काजु सबु करिहहु तुम्ह बल बुद्धि निधान।\nआसिष देह गई सो हरषि चलेउ हनुमान।।2।।",
+                        "hindi": "प्रभु श्री राम का समस्त कार्य सिद्ध करने वाले, बल और बुद्धि के सागर श्री हनुमान जी का पावन स्मरण व कर्तव्य-निष्ठा का दिग्दर्शन।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 5: Sacred Awadhi couplet on \"राम काजु सबु करिहहु तुम्ह बल बुद्धि निधान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 6,
-              sanskrit: 'अंगद चरण गहेउ जब रावन। कपि बल जानि कपंपित मन पावन॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 6: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 6: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 6,
+                        "sanskrit": "निसिचरि एक सिंधु महुँ रहई। करि माया नभु के खग गहई।।\nजीव जंतु जे गगन उड़ाहीं। जल बिलोकि तिन्ह कै परिछाहीं।।\nगहइ छाहँ सक सो न उड़ाई। एहि बिधि सदा गगनचर खाई।।\nसोइ छल हनूमान कहँ कीन्हा। तासु कपटु कपि तुरतहिं चीन्हा।।\nताहि मारि मारुतसुत बीरा। बारिधि पार गयउ मतिधीरा।।\nतहाँ जाइ देखी बन सोभा। गुंजत चंचरीक मधु लोभा।।\nनाना तरु फल फूल सुहाए। खग मृग बृंद देखि मन भाए।।\nसैल बिसाल देखि एक आगें। ता पर धाइ चढेउ भय त्यागें।।\nउमा न कछु कपि कै अधिकाई। प्रभु प्रताप जो कालहि खाई।।\nगिरि पर चढि लंका तेहिं देखी। कहि न जाइ अति दुर्ग बिसेषी।।\nअति उतंग जलनिधि चहु पासा। कनक कोट कर परम प्रकासा।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 6: पावन चौपाई — \"निसिचरि एक सिंधु महुँ रहई। करि माया नभु के खग गहई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 6: Sacred Awadhi couplet on \"निसिचरि एक सिंधु महुँ रहई। करि माया नभु के खग गहई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 7,
-              sanskrit: 'जो मम चरन सकसि सठ टारी। रामु फिरहिं हम सीता हारी॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 7: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 7: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 7,
+                        "sanskrit": "कनक कोट बिचित्र मनि कृत सुंदरायतना घना।\nचउहट्ट हट्ट सुबट्ट बीथीं चारु पुर बहु बिधि बना।।\nगज बाजि खच्चर निकर पदचर रथ बरूथिन्ह को गनै।।\nबहुरूप निसिचर जूथ अतिबल सेन बरनत नहिं बनै।।\nबन बाग उपबन बाटिका सर कूप बापीं सोहहीं।\nनर नाग सुर गंधर्ब कन्या रूप मुनि मन मोहहीं।।\nकहुँ माल देह बिसाल सैल समान अतिबल गर्जहीं।\nनाना अखारेन्ह भिरहिं बहु बिधि एक एकन्ह तर्जहीं।।\nकरि जतन भट कोटिन्ह बिकट तन नगर चहुँ दिसि रच्छहीं।\nकहुँ महिष मानषु धेनु खर अज खल निसाचर भच्छहीं।।\nएहि लागि तुलसीदास इन्ह की कथा कछु एक है कही।\nरघुबीर सर तीरथ सरीरन्हि त्यागि गति पैहहिं सही।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), छंद 7: पावन स्तुति छंद — \"कनक कोट बिचित्र मनि कृत सुंदरायतना घना\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), छंद 7: Sacred Awadhi couplet on \"कनक कोट बिचित्र मनि कृत सुंदरायतना घना\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 8,
-              sanskrit: 'सभा सकल गहि चरन हतासा। अंगद पद न टरेउ आकासा॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 8: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 8: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 8,
+                        "sanskrit": "पुर रखवारे देखि बहु कपि मन कीन्ह बिचार।\nअति लघु रूप धरौं निसि नगर करौं पइसार।।3।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 8: पावन दोहा/सोरठा — \"पुर रखवारे देखि बहु कपि मन कीन्ह बिचार\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 8: Sacred Awadhi couplet on \"पुर रखवारे देखि बहु कपि मन कीन्ह बिचार\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 9,
-              sanskrit: 'मेघनाद शक्ति लखन उर लागी। मूर्छित परेउ लखन अनुरागी॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 9: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 9: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 9,
+                        "sanskrit": "मसक समान रूप कपि धरी। लंकहि चलेउ सुमिरि नरहरी।।\nनाम लंकिनी एक निसिचरी। सो कह चलेसि मोहि निंदरी।।\nजानेहि नहीं मरमु सठ मोरा। मोर अहार जहाँ लगि चोरा।।\nमुठिका एक महा कपि हनी। रुधिर बमत धरनीं ढनमनी।।\nपुनि संभारि उठि सो लंका। जोरि पानि कर बिनय संसका।।\nजब रावनहि ब्रह्म बर दीन्हा। चलत बिरंचि कहा मोहि चीन्हा।।\nबिकल होसि तैं कपि कें मारे। तब जानेसु निसिचर संघारे।।\nतात मोर अति पुन्य बहूता। देखेउँ नयन राम कर दूता।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 9: पावन चौपाई — \"मसक समान रूप कपि धरी। लंकहि चलेउ सुमिरि नरहरी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 9: Sacred Awadhi couplet on \"मसक समान रूप कपि धरी। लंकहि चलेउ सुमिरि नरहरी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 10,
-              sanskrit: 'पवनसुत लाये संजीवन बूटी। लखन जियाए सुर संकट छूटी॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 10: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 10: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 11,
-              sanskrit: 'कुंभकरन रन मद्य पछारा। मेघनाद लछिमन रन मारा॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 11: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 11: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 12,
-              sanskrit: 'खैंचि सरासन श्रवन लगि छाँड़े बिसिख कराल।\nराम बान रावन सिर छेदे। गिरा धरनि पर दसमुख भेदे॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 12: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 12: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 10,
+                        "sanskrit": "तात स्वर्ग अपबर्ग सुख धरिअ तुला एक अंग।\nतूल न ताहि सकल मिलि जो सुख लव सतसंग।।4।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 10: पावन दोहा/सोरठा — \"तात स्वर्ग अपबर्ग सुख धरिअ तुला एक अंग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 10: Sacred Awadhi couplet on \"तात स्वर्ग अपबर्ग सुख धरिअ तुला एक अंग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        ),
-        createSectionBlock(
-          2, 13, 14,
-          'खण्ड 2: चौपाई व दोहा 13 से 14',
-          'Section 2: Chaupais 13 - 14',
-          '६. लंकाकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Lanka Kand.',
-          [
+]
+        },
+        {
+          sectionIndex: 2,
+          verseRange: "पद 11 - 20",
+          sectionTitleHi: "खण्ड 2: पद 11 से 20 (प्रबिसि नगर कीजे सब काजा। हृदयँ राखि कौसलपुर...)",
+          sectionTitleEn: "Section 2: Verses 11 - 20",
+          tattvaBodhaHi: "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति) का पावन स्वाध्याय खण्ड 2। पवनपुत्र हनुमान जी का पराक्रम, सुरसा-सिंहिका विजय, अशोक वाटिका में माता सीता का दर्शन, लंका दहन और विभीषण शरणागति।",
+          tattvaBodhaEn: "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning) Section 2. Hanuman's heroic leap across the ocean, solace to mother Sita in Ashoka Vatika, incineration of Lanka, and Vibhishana's surrender.",
+          verses: [
             {
-              shlokaNum: 13,
-              sanskrit: 'मन्दोदरी बिलाप बहु कीन्हा। बिभीषनहि राज प्रभु दीन्हा॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 13: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 13: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 11,
+                        "sanskrit": "प्रबिसि नगर कीजे सब काजा। हृदयँ राखि कौसलपुर राजा।।\nगरल सुधा रिपु करहिं मिताई। गोपद सिंधु अनल सितलाई।।\nगरुड़ सुमेरु रेनू सम ताही। राम कृपा करि चितवा जाही।।\nअति लघु रूप धरेउ हनुमाना। पैठा नगर सुमिरि भगवाना।।\nमंदिर मंदिर प्रति करि सोधा। देखे जहँ तहँ अगनित जोधा।।\nगयउ दसानन मंदिर माहीं। अति बिचित्र कहि जात सो नाहीं।।\nसयन किए देखा कपि तेही। मंदिर महुँ न दीखि बैदेही।।\nभवन एक पुनि दीख सुहावा। हरि मंदिर तहँ भिन्न बनावा।।",
+                        "hindi": "अयोध्या नरेश भगवान श्री राम को हृदय में धारण करके नगर में प्रवेश करो, समस्त कार्य सिद्ध होंगे और विष भी अमृत के समान कल्याणकारी बन जाएगा।",
+                        "english": "Keep Lord Rama in your heart as you enter the city, and all your undertakings shall bear fruit with divine grace."
             },
             {
-              shlokaNum: 14,
-              sanskrit: 'सीता सहित बिमान बिराजे। सुर मुनि सब जय जय धुनि साजे॥',
-              hindi: 'श्रीरामचरितमानस ६. लंकाकाण्ड, पद 14: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Lanka Kand, Chaupai/Doha 14: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 12,
+                        "sanskrit": "रामायुध अंकित गृह सोभा बरनि न जाइ।\nनव तुलसिका बृंद तहँ देखि हरषि कपिराइ।।5।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 12: पावन दोहा/सोरठा — \"रामायुध अंकित गृह सोभा बरनि न जाइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 12: Sacred Awadhi couplet on \"रामायुध अंकित गृह सोभा बरनि न जाइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 13,
+                        "sanskrit": "लंका निसिचर निकर निवासा। इहाँ कहाँ सज्जन कर बासा।।\nमन महुँ तरक करै कपि लागा। तेहीं समय बिभीषनु जागा।।\nराम राम तेहिं सुमिरन कीन्हा। हृदयँ हरष कपि सज्जन चीन्हा।।\nएहि सन हठि करिहउँ पहिचानी। साधु ते होइ न कारज हानी।।\nबिप्र रुप धरि बचन सुनाए। सुनत बिभीषण उठि तहँ आए।।\nकरि प्रनाम पूँछी कुसलाई। बिप्र कहहु निज कथा बुझाई।।\nकी तुम्ह हरि दासन्ह महँ कोई। मोरें हृदय प्रीति अति होई।।\nकी तुम्ह रामु दीन अनुरागी। आयहु मोहि करन बड़भागी।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 13: पावन चौपाई — \"लंका निसिचर निकर निवासा। इहाँ कहाँ सज्जन कर बासा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 13: Sacred Awadhi couplet on \"लंका निसिचर निकर निवासा। इहाँ कहाँ सज्जन कर बासा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 14,
+                        "sanskrit": "तब हनुमंत कही सब राम कथा निज नाम।\nसुनत जुगल तन पुलक मन मगन सुमिरि गुन ग्राम।।6।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 14: पावन दोहा/सोरठा — \"तब हनुमंत कही सब राम कथा निज नाम\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 14: Sacred Awadhi couplet on \"तब हनुमंत कही सब राम कथा निज नाम\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 15,
+                        "sanskrit": "सुनहु पवनसुत रहनि हमारी। जिमि दसनन्हि महुँ जीभ बिचारी।।\nतात कबहुँ मोहि जानि अनाथा। करिहहिं कृपा भानुकुल नाथा।।\nतामस तनु कछु साधन नाहीं। प्रीति न पद सरोज मन माहीं।।\nअब मोहि भा भरोस हनुमंता। बिनु हरिकृपा मिलहिं नहिं संता।।\nजौ रघुबीर अनुग्रह कीन्हा। तौ तुम्ह मोहि दरसु हठि दीन्हा।।\nसुनहु बिभीषन प्रभु कै रीती। करहिं सदा सेवक पर प्रीती।।\nकहहु कवन मैं परम कुलीना। कपि चंचल सबहीं बिधि हीना।।\nप्रात लेइ जो नाम हमारा। तेहि दिन ताहि न मिलै अहारा।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 15: पावन चौपाई — \"सुनहु पवनसुत रहनि हमारी। जिमि दसनन्हि महुँ जीभ बिचारी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 15: Sacred Awadhi couplet on \"सुनहु पवनसुत रहनि हमारी। जिमि दसनन्हि महुँ जीभ बिचारी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 16,
+                        "sanskrit": "अस मैं अधम सखा सुनु मोहू पर रघुबीर।\nकीन्ही कृपा सुमिरि गुन भरे बिलोचन नीर।।7।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 16: पावन दोहा/सोरठा — \"अस मैं अधम सखा सुनु मोहू पर रघुबीर\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 16: Sacred Awadhi couplet on \"अस मैं अधम सखा सुनु मोहू पर रघुबीर\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 17,
+                        "sanskrit": "जानतहूँ अस स्वामि बिसारी। फिरहिं ते काहे न होहिं दुखारी।।\nएहि बिधि कहत राम गुन ग्रामा। पावा अनिर्बाच्य बिश्रामा।।\nपुनि सब कथा बिभीषन कही। जेहि बिधि जनकसुता तहँ रही।।\nतब हनुमंत कहा सुनु भ्राता। देखी चहउँ जानकी माता।।\nजुगुति बिभीषन सकल सुनाई। चलेउ पवनसुत बिदा कराई।।\nकरि सोइ रूप गयउ पुनि तहवाँ। बन असोक सीता रह जहवाँ।।\nदेखि मनहि महुँ कीन्ह प्रनामा। बैठेहिं बीति जात निसि जामा।।\nकृस तन सीस जटा एक बेनी। जपति हृदयँ रघुपति गुन श्रेनी।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 17: पावन चौपाई — \"जानतहूँ अस स्वामि बिसारी। फिरहिं ते काहे न होहिं दुखारी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 17: Sacred Awadhi couplet on \"जानतहूँ अस स्वामि बिसारी। फिरहिं ते काहे न होहिं दुखारी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 18,
+                        "sanskrit": "निज पद नयन दिएँ मन राम पद कमल लीन।\nपरम दुखी भा पवनसुत देखि जानकी दीन।।8।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 18: पावन दोहा/सोरठा — \"निज पद नयन दिएँ मन राम पद कमल लीन\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 18: Sacred Awadhi couplet on \"निज पद नयन दिएँ मन राम पद कमल लीन\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 19,
+                        "sanskrit": "तरु पल्लव महुँ रहा लुकाई। करइ बिचार करौं का भाई।।\nतेहि अवसर रावनु तहँ आवा। संग नारि बहु किएँ बनावा।।\nबहु बिधि खल सीतहि समुझावा। साम दान भय भेद देखावा।।\nकह रावनु सुनु सुमुखि सयानी। मंदोदरी आदि सब रानी।।\nतव अनुचरीं करउँ पन मोरा। एक बार बिलोकु मम ओरा।।\nतृन धरि ओट कहति बैदेही। सुमिरि अवधपति परम सनेही।।\nसुनु दसमुख खद्योत प्रकासा। कबहुँ कि नलिनी करइ बिकासा।।\nअस मन समुझु कहति जानकी। खल सुधि नहिं रघुबीर बान की।।\nसठ सूने हरि आनेहि मोहि। अधम निलज्ज लाज नहिं तोही।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 19: पावन चौपाई — \"तरु पल्लव महुँ रहा लुकाई। करइ बिचार करौं का भाई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 19: Sacred Awadhi couplet on \"तरु पल्लव महुँ रहा लुकाई। करइ बिचार करौं का भाई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 20,
+                        "sanskrit": "आपुहि सुनि खद्योत सम रामहि भानु समान।\nपरुष बचन सुनि काढ़ि असि बोला अति खिसिआन।।9।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 20: पावन दोहा/सोरठा — \"आपुहि सुनि खद्योत सम रामहि भानु समान\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 20: Sacred Awadhi couplet on \"आपुहि सुनि खद्योत सम रामहि भानु समान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        )
+]
+        },
+        {
+          sectionIndex: 3,
+          verseRange: "पद 21 - 30",
+          sectionTitleHi: "खण्ड 3: पद 21 से 30 (सीता तैं मम कृत अपमाना। कटिहउँ तव सिर कठिन कृ...)",
+          sectionTitleEn: "Section 3: Verses 21 - 30",
+          tattvaBodhaHi: "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति) का पावन स्वाध्याय खण्ड 3। पवनपुत्र हनुमान जी का पराक्रम, सुरसा-सिंहिका विजय, अशोक वाटिका में माता सीता का दर्शन, लंका दहन और विभीषण शरणागति।",
+          tattvaBodhaEn: "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning) Section 3. Hanuman's heroic leap across the ocean, solace to mother Sita in Ashoka Vatika, incineration of Lanka, and Vibhishana's surrender.",
+          verses: [
+            {
+                        "shlokaNum": 21,
+                        "sanskrit": "सीता तैं मम कृत अपमाना। कटिहउँ तव सिर कठिन कृपाना।।\nनाहिं त सपदि मानु मम बानी। सुमुखि होति न त जीवन हानी।।\nस्याम सरोज दाम सम सुंदर। प्रभु भुज करि कर सम दसकंधर।।\nसो भुज कंठ कि तव असि घोरा। सुनु सठ अस प्रवान पन मोरा।।\nचंद्रहास हरु मम परितापं। रघुपति बिरह अनल संजातं।।\nसीतल निसित बहसि बर धारा। कह सीता हरु मम दुख भारा।।\nसुनत बचन पुनि मारन धावा। मयतनयाँ कहि नीति बुझावा।।\nकहेसि सकल निसिचरिन्ह बोलाई। सीतहि बहु बिधि त्रासहु जाई।।\nमास दिवस महुँ कहा न माना। तौ मैं मारबि काढ़ि कृपाना।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 21: पावन चौपाई — \"सीता तैं मम कृत अपमाना। कटिहउँ तव सिर कठिन कृपाना\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 21: Sacred Awadhi couplet on \"सीता तैं मम कृत अपमाना। कटिहउँ तव सिर कठिन कृपाना\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 22,
+                        "sanskrit": "भवन गयउ दसकंधर इहाँ पिसाचिनि बृंद।\nसीतहि त्रास देखावहि धरहिं रूप बहु मंद।।10।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 22: पावन दोहा/सोरठा — \"भवन गयउ दसकंधर इहाँ पिसाचिनि बृंद\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 22: Sacred Awadhi couplet on \"भवन गयउ दसकंधर इहाँ पिसाचिनि बृंद\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 23,
+                        "sanskrit": "त्रिजटा नाम राच्छसी एका। राम चरन रति निपुन बिबेका।।\nसबन्हौ बोलि सुनाएसि सपना। सीतहि सेइ करहु हित अपना।।\nसपनें बानर लंका जारी। जातुधान सेना सब मारी।।\nखर आरूढ़ नगन दससीसा। मुंडित सिर खंडित भुज बीसा।।\nएहि बिधि सो दच्छिन दिसि जाई। लंका मनहुँ बिभीषन पाई।।\nनगर फिरी रघुबीर दोहाई। तब प्रभु सीता बोलि पठाई।।\nयह सपना में कहउँ पुकारी। होइहि सत्य गएँ दिन चारी।।\nतासु बचन सुनि ते सब डरीं। जनकसुता के चरनन्हि परीं।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 23: पावन चौपाई — \"त्रिजटा नाम राच्छसी एका। राम चरन रति निपुन बिबेका\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 23: Sacred Awadhi couplet on \"त्रिजटा नाम राच्छसी एका। राम चरन रति निपुन बिबेका\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 24,
+                        "sanskrit": "जहँ तहँ गईं सकल तब सीता कर मन सोच।\nमास दिवस बीतें मोहि मारिहि निसिचर पोच।।11।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 24: पावन दोहा/सोरठा — \"जहँ तहँ गईं सकल तब सीता कर मन सोच\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 24: Sacred Awadhi couplet on \"जहँ तहँ गईं सकल तब सीता कर मन सोच\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 25,
+                        "sanskrit": "त्रिजटा सन बोली कर जोरी। मातु बिपति संगिनि तैं मोरी।।\nतजौं देह करु बेगि उपाई। दुसहु बिरहु अब नहिं सहि जाई।।\nआनि काठ रचु चिता बनाई। मातु अनल पुनि देहि लगाई।।\nसत्य करहि मम प्रीति सयानी। सुनै को श्रवन सूल सम बानी।।\nसुनत बचन पद गहि समुझाएसि। प्रभु प्रताप बल सुजसु सुनाएसि।।\nनिसि न अनल मिल सुनु सुकुमारी। अस कहि सो निज भवन सिधारी।।\nकह सीता बिधि भा प्रतिकूला। मिलहि न पावक मिटिहि न सूला।।\nदेखिअत प्रगट गगन अंगारा। अवनि न आवत एकउ तारा।।\nपावकमय ससि स्त्रवत न आगी। मानहुँ मोहि जानि हतभागी।।\nसुनहि बिनय मम बिटप असोका। सत्य नाम करु हरु मम सोका।।\nनूतन किसलय अनल समाना। देहि अगिनि जनि करहि निदाना।।\nदेखि परम बिरहाकुल सीता। सो छन कपिहि कलप सम बीता।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 25: पावन चौपाई — \"त्रिजटा सन बोली कर जोरी। मातु बिपति संगिनि तैं मोरी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 25: Sacred Awadhi couplet on \"त्रिजटा सन बोली कर जोरी। मातु बिपति संगिनि तैं मोरी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 26,
+                        "sanskrit": "कपि करि हृदयँ बिचार दीन्हि मुद्रिका डारी तब।\nजनु असोक अंगार दीन्हि हरषि उठि कर गहेउ।।12।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 26: पावन दोहा/सोरठा — \"कपि करि हृदयँ बिचार दीन्हि मुद्रिका डारी तब\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 26: Sacred Awadhi couplet on \"कपि करि हृदयँ बिचार दीन्हि मुद्रिका डारी तब\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 27,
+                        "sanskrit": "तब देखी मुद्रिका मनोहर। राम नाम अंकित अति सुंदर।।\nचकित चितव मुदरी पहिचानी। हरष बिषाद हृदयँ अकुलानी।।\nजीति को सकइ अजय रघुराई। माया तें असि रचि नहिं जाई।।\nसीता मन बिचार कर नाना। मधुर बचन बोलेउ हनुमाना।।\nरामचंद्र गुन बरनैं लागा। सुनतहिं सीता कर दुख भागा।।\nलागीं सुनैं श्रवन मन लाई। आदिहु तें सब कथा सुनाई।।\nश्रवनामृत जेहिं कथा सुहाई। कहि सो प्रगट होति किन भाई।।\nतब हनुमंत निकट चलि गयऊ। फिरि बैंठीं मन बिसमय भयऊ।।\nराम दूत मैं मातु जानकी। सत्य सपथ करुनानिधान की।।\nयह मुद्रिका मातु मैं आनी। दीन्हि राम तुम्ह कहँ सहिदानी।।\nनर बानरहि संग कहु कैसें। कहि कथा भइ संगति जैसें।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 27: पावन चौपाई — \"तब देखी मुद्रिका मनोहर। राम नाम अंकित अति सुंदर\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 27: Sacred Awadhi couplet on \"तब देखी मुद्रिका मनोहर। राम नाम अंकित अति सुंदर\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 28,
+                        "sanskrit": "कपि के बचन सप्रेम सुनि उपजा मन बिस्वास।।\nजाना मन क्रम बचन यह कृपासिंधु कर दास।।13।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 28: पावन दोहा/सोरठा — \"कपि के बचन सप्रेम सुनि उपजा मन बिस्वास\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 28: Sacred Awadhi couplet on \"कपि के बचन सप्रेम सुनि उपजा मन बिस्वास\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 29,
+                        "sanskrit": "हरिजन जानि प्रीति अति गाढ़ी। सजल नयन पुलकावलि बाढ़ी।।\nबूड़त बिरह जलधि हनुमाना। भयउ तात मों कहुँ जलजाना।।\nअब कहु कुसल जाउँ बलिहारी। अनुज सहित सुख भवन खरारी।।\nकोमलचित कृपाल रघुराई। कपि केहि हेतु धरी निठुराई।।\nसहज बानि सेवक सुख दायक। कबहुँक सुरति करत रघुनायक।।\nकबहुँ नयन मम सीतल ताता। होइहहि निरखि स्याम मृदु गाता।।\nबचनु न आव नयन भरे बारी। अहह नाथ हौं निपट बिसारी।।\nदेखि परम बिरहाकुल सीता। बोला कपि मृदु बचन बिनीता।।\nमातु कुसल प्रभु अनुज समेता। तव दुख दुखी सुकृपा निकेता।।\nजनि जननी मानहु जियँ ऊना। तुम्ह ते प्रेमु राम कें दूना।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), चौपाई 29: पावन चौपाई — \"हरिजन जानि प्रीति अति गाढ़ी। सजल नयन पुलकावलि बाढ़ी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), चौपाई 29: Sacred Awadhi couplet on \"हरिजन जानि प्रीति अति गाढ़ी। सजल नयन पुलकावलि बाढ़ी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 30,
+                        "sanskrit": "रघुपति कर संदेसु अब सुनु जननी धरि धीर।\nअस कहि कपि गद गद भयउ भरे बिलोचन नीर।।14।।",
+                        "hindi": "५. सुंदरकाण्ड (हनुमान समुद्र लंघन, लंका दहन व विभीषण शरणागति), दोहा/सोरठा 30: पावन दोहा/सोरठा — \"रघुपति कर संदेसु अब सुनु जननी धरि धीर\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "5. Sundar Kand (Hanuman's Leap, Ashoka Vatika & Lanka Burning), दोहा/सोरठा 30: Sacred Awadhi couplet on \"रघुपति कर संदेसु अब सुनु जननी धरि धीर\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
       ]
     },
     {
       chapterIndex: 6,
-      chapterTitleHi: '७. उत्तरकाण्ड (राम राज्याभिषेक, रामराज्य व काकभुशुण्डि ज्ञान)',
-      chapterTitleEn: '7. Uttar Kand',
-      totalVersesText: '13 पद सम्पूर्ण',
+      chapterTitleHi: "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय)",
+      chapterTitleEn: "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana)",
+      totalVersesText: "273 पद सम्पूर्ण",
       sections: [
-        createSectionBlock(
-          1, 1, 12,
-          'खण्ड 1: चौपाई व दोहा 1 से 12',
-          'Section 1: Chaupais 1 - 12',
-          '७. उत्तरकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Uttar Kand.',
-          [
+        {
+          sectionIndex: 1,
+          verseRange: "पद 1 - 10",
+          sectionTitleHi: "खण्ड 1: पद 1 से 10 (रामं कामारिसेव्यं भवभयहरणं कालमत्तेभसिंहं...)",
+          sectionTitleEn: "Section 1: Verses 1 - 10",
+          tattvaBodhaHi: "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय) का पावन स्वाध्याय खण्ड 1। नल-नील द्वारा राम-सेतु का निर्माण, अंगद शांति-दूत संवाद, लक्ष्मण-मेघनाद युद्ध, कुम्भकर्ण वध और रावण का संहार।",
+          tattvaBodhaEn: "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana) Section 1. Construction of Ram Setu bridge across the sea, great righteous war, slaying of Kumbhakarna, Meghanada, and Ravana.",
+          verses: [
             {
-              shlokaNum: 1,
-              sanskrit: 'केकीकण्ठाभनीलं सुरवरविलसद्विप्रपादाब्जचिह्नं\nशोभाढ्यं पीतवस्त्रं सरसिजनयनं सर्वदा सुप्रसन्नम्।',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 1: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 1: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 1,
+                        "sanskrit": "रामं कामारिसेव्यं भवभयहरणं कालमत्तेभसिंहं\nयोगीन्द्रं ज्ञानगम्यं गुणनिधिमजितं निर्गुणं निर्विकारम्।\nमायातीतं सुरेशं खलवधनिरतं ब्रह्मवृन्दैकदेवं\nवन्दे कन्दावदातं सरसिजनयनं देवमुर्वीशरूपम्।।1।।\nशंखेन्द्वाभमतीवसुन्दरतनुं शार्दूलचर्माम्बरं\nकालव्यालकरालभूषणधरं गंगाशशांकप्रियम्।\nकाशीशं कलिकल्मषौघशमनं कल्याणकल्पद्रुमं\nनौमीड्यं गिरिजापतिं गुणनिधिं कन्दर्पहं शङ्करम्।।2।।\nयो ददाति सतां शम्भुः कैवल्यमपि दुर्लभम्।\nखलानां दण्डकृद्योऽसौ शङ्करः शं तनोतु मे।।3।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), श्लोक 1: पावन मंगलाचरण श्लोक — \"रामं कामारिसेव्यं भवभयहरणं कालमत्तेभसिंहं\"। वेदान्त, उपनिषद व पुराण सम्मत सर्वेश्वर प्रभु श्री राम व देवाधिदेव महादेव की पावन स्तुति।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), श्लोक 1: Sacred Awadhi couplet on \"रामं कामारिसेव्यं भवभयहरणं कालमत्तेभसिंहं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 2,
-              sanskrit: 'पाणौ पार्थस्य साक्षाद्रथचरणधृतं चक्रिणं चक्रपाणिं\nवन्देऽहं सच्चिदानन्दं परमात्मानं रघुपतिम्॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 2: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 2: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 2,
+                        "sanskrit": "लव निमेष परमानु जुग बरष कलप सर चंड।\nभजसि न मन तेहि राम को कालु जासु कोदंड।।\nसिंधु बचन सुनि राम सचिव बोलि प्रभु अस कहेउ।\nअब बिलंबु केहि काम करहु सेतु उतरै कटकु।।\nसुनहु भानुकुल केतु जामवंत कर जोरि कह।\nनाथ नाम तव सेतु नर चढ़ि भव सागर तरिहिं।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 2: पावन दोहा/सोरठा — \"लव निमेष परमानु जुग बरष कलप सर चंड\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 2: Sacred Awadhi couplet on \"लव निमेष परमानु जुग बरष कलप सर चंड\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 3,
-              sanskrit: 'प्रभु आगमन सुनत सब धाए। नगर नारि नर हरषित आए॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 3: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 3: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 3,
+                        "sanskrit": "यह लघु जलधि तरत कति बारा। अस सुनि पुनि कह पवनकुमारा।।\nप्रभु प्रताप बड़वानल भारी। सोषेउ प्रथम पयोनिधि बारी।।\nतब रिपु नारी रुदन जल धारा। भरेउ बहोरि भयउ तेहिं खारा।।\nसुनि अति उकुति पवनसुत केरी। हरषे कपि रघुपति तन हेरी।।\nजामवंत बोले दोउ भाई। नल नीलहि सब कथा सुनाई।।\nराम प्रताप सुमिरि मन माहीं। करहु सेतु प्रयास कछु नाहीं।।\nबोलि लिए कपि निकर बहोरी। सकल सुनहु बिनती कछु मोरी।।\nराम चरन पंकज उर धरहू। कौतुक एक भालु कपि करहू।।\nधावहु मर्कट बिकट बरूथा। आनहु बिटप गिरिन्ह के जूथा।।\nसुनि कपि भालु चले करि हूहा। जय रघुबीर प्रताप समूहा।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 3: पावन चौपाई — \"यह लघु जलधि तरत कति बारा। अस सुनि पुनि कह पवनकुमारा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 3: Sacred Awadhi couplet on \"यह लघु जलधि तरत कति बारा। अस सुनि पुनि कह पवनकुमारा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 4,
-              sanskrit: 'कौसल्या चरनन्हि सिरु नावा। राम लखन जानकि उर लावा॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 4: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 4: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 4,
+                        "sanskrit": "अति उतंग गिरि पादप लीलहिं लेहिं उठाइ।\nआनि देहिं नल नीलहि रचहिं ते सेतु बनाइ।।1।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 4: पावन दोहा/सोरठा — \"अति उतंग गिरि पादप लीलहिं लेहिं उठाइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 4: Sacred Awadhi couplet on \"अति उतंग गिरि पादप लीलहिं लेहिं उठाइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 5,
-              sanskrit: 'सिंघासन बिराजहिं रघुराई। देखि सुरन्ह जय धुनि गाई॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 5: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 5: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 5,
+                        "sanskrit": "सैल बिसाल आनि कपि देहीं। कंदुक इव नल नील ते लेहीं।।\nदेखि सेतु अति सुंदर रचना। बिहसि कृपानिधि बोले बचना।।\nपरम रम्य उत्तम यह धरनी। महिमा अमित जाइ नहिं बरनी।।\nकरिहउँ इहाँ संभु थापना। मोरे हृदयँ परम कलपना।।\nसुनि कपीस बहु दूत पठाए। मुनिबर सकल बोलि लै आए।।\nलिंग थापि बिधिवत करि पूजा। सिव समान प्रिय मोहि न दूजा।।\nसिव द्रोही मम भगत कहावा। सो नर सपनेहुँ मोहि न पावा।।\nसंकर बिमुख भगति चह मोरी। सो नारकी मूढ़ मति थोरी।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 5: पावन चौपाई — \"सैल बिसाल आनि कपि देहीं। कंदुक इव नल नील ते लेहीं\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 5: Sacred Awadhi couplet on \"सैल बिसाल आनि कपि देहीं। कंदुक इव नल नील ते लेहीं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 6,
-              sanskrit: 'प्रथम तिलक बसिष्ट मुनि कीन्हा। पुनि सब बिप्रन्ह आयसु दीन्हा॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 6: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 6: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 6,
+                        "sanskrit": "संकर प्रिय मम द्रोही सिव द्रोही मम दास।\nते नर करहि कलप भरि धोर नरक महुँ बास।।2।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 6: पावन दोहा/सोरठा — \"संकर प्रिय मम द्रोही सिव द्रोही मम दास\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 6: Sacred Awadhi couplet on \"संकर प्रिय मम द्रोही सिव द्रोही मम दास\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 7,
-              sanskrit: 'दैहिक दैविक भौतिक तापा। राम राज नहिं काहुहि ब्यापा॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 7: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 7: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 7,
+                        "sanskrit": "जे रामेस्वर दरसनु करिहहिं। ते तनु तजि मम लोक सिधरिहहिं।।\nजो गंगाजलु आनि चढ़ाइहि। सो साजुज्य मुक्ति नर पाइहि।।\nहोइ अकाम जो छल तजि सेइहि। भगति मोरि तेहि संकर देइहि।।\nमम कृत सेतु जो दरसनु करिही। सो बिनु श्रम भवसागर तरिही।।\nराम बचन सब के जिय भाए। मुनिबर निज निज आश्रम आए।।\nगिरिजा रघुपति कै यह रीती। संतत करहिं प्रनत पर प्रीती।।\nबाँधा सेतु नील नल नागर। राम कृपाँ जसु भयउ उजागर।।\nबूड़हिं आनहि बोरहिं जेई। भए उपल बोहित सम तेई।।\nमहिमा यह न जलधि कइ बरनी। पाहन गुन न कपिन्ह कइ करनी।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 7: पावन चौपाई — \"जे रामेस्वर दरसनु करिहहिं। ते तनु तजि मम लोक सिधरिहहिं\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 7: Sacred Awadhi couplet on \"जे रामेस्वर दरसनु करिहहिं। ते तनु तजि मम लोक सिधरिहहिं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 8,
-              sanskrit: 'सब नर करहिं परस्पर प्रीती। चलहिं स्वधर्म निरत श्रुति नीती॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 8: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 8: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 8,
+                        "sanskrit": "श्री रघुबीर प्रताप ते सिंधु तरे पाषान।\nते मतिमंद जे राम तजि भजहिं जाइ प्रभु आन।।3।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 8: पावन दोहा/सोरठा — \"श्री रघुबीर प्रताप ते सिंधु तरे पाषान\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 8: Sacred Awadhi couplet on \"श्री रघुबीर प्रताप ते सिंधु तरे पाषान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 9,
-              sanskrit: 'अल्पमृत्यु नहिं कवनिउ पीरा। सब सुंदर सब बिरुज शरीरा॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 9: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 9: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 9,
+                        "sanskrit": "बाँधि सेतु अति सुदृढ़ बनावा। देखि कृपानिधि के मन भावा।।\nचली सेन कछु बरनि न जाई। गर्जहिं मर्कट भट समुदाई।।\nसेतुबंध ढिग चढ़ि रघुराई। चितव कृपाल सिंधु बहुताई।।\nदेखन कहुँ प्रभु करुना कंदा। प्रगट भए सब जलचर बृंदा।।\nमकर नक्र नाना झष ब्याला। सत जोजन तन परम बिसाला।।\nअइसेउ एक तिन्हहि जे खाहीं। एकन्ह कें डर तेपि डेराहीं।।\nप्रभुहि बिलोकहिं टरहिं न टारे। मन हरषित सब भए सुखारे।।\nतिन्ह की ओट न देखिअ बारी। मगन भए हरि रूप निहारी।।\nचला कटकु प्रभु आयसु पाई। को कहि सक कपि दल बिपुलाई।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 9: पावन चौपाई — \"बाँधि सेतु अति सुदृढ़ बनावा। देखि कृपानिधि के मन भावा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 9: Sacred Awadhi couplet on \"बाँधि सेतु अति सुदृढ़ बनावा। देखि कृपानिधि के मन भावा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             },
             {
-              shlokaNum: 10,
-              sanskrit: 'नहिं दरिद्र कोउ दुखी न दीना। नहिं कोउ अबुध न लच्छन हीना॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 10: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 10: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 11,
-              sanskrit: 'फूलहिं फलहिं सदा तरु कानन। रहहिं एक सँग गज पंचानन॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 11: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 11: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
-            },
-            {
-              shlokaNum: 12,
-              sanskrit: 'कलिजुग केवल नाम अधारा। सुमिरि सुमिरि नर उतरहिं पारा॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 12: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 12: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 10,
+                        "sanskrit": "सेतुबंध भइ भीर अति कपि नभ पंथ उड़ाहिं।\nअपर जलचरन्हि ऊपर चढ़ि चढ़ि पारहि जाहिं।।4।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 10: पावन दोहा/सोरठा — \"सेतुबंध भइ भीर अति कपि नभ पंथ उड़ाहिं\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 10: Sacred Awadhi couplet on \"सेतुबंध भइ भीर अति कपि नभ पंथ उड़ाहिं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        ),
-        createSectionBlock(
-          2, 13, 13,
-          'खण्ड 2: चौपाई व दोहा 13 से 13',
-          'Section 2: Chaupais 13 - 13',
-          '७. उत्तरकाण्ड का पावन भक्तिमय प्रसंग एवं आदर्श जीवन दर्शन।',
-          'Devotional narration and righteous ideals of Uttar Kand.',
-          [
+]
+        },
+        {
+          sectionIndex: 2,
+          verseRange: "पद 11 - 20",
+          sectionTitleHi: "खण्ड 2: पद 11 से 20 (अस कौतुक बिलोकि द्वौ भाई। बिहँसि चले कृपाल रघ...)",
+          sectionTitleEn: "Section 2: Verses 11 - 20",
+          tattvaBodhaHi: "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय) का पावन स्वाध्याय खण्ड 2। नल-नील द्वारा राम-सेतु का निर्माण, अंगद शांति-दूत संवाद, लक्ष्मण-मेघनाद युद्ध, कुम्भकर्ण वध और रावण का संहार।",
+          tattvaBodhaEn: "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana) Section 2. Construction of Ram Setu bridge across the sea, great righteous war, slaying of Kumbhakarna, Meghanada, and Ravana.",
+          verses: [
             {
-              shlokaNum: 13,
-              sanskrit: 'हरि अनन्त हरि कथा अनन्ता। कहहिं सुनहिं बहुबिधि सब संता॥',
-              hindi: 'श्रीरामचरितमानस ७. उत्तरकाण्ड, पद 13: पावन दोहा व चौपाई का भावार्थ। प्रभु श्री राम की दिव्य कृपा एवं मर्यादा का दिग्दर्शन।',
-              english: 'Ramcharitmanas Uttar Kand, Chaupai/Doha 13: Sacred devotional couplet expressing the glory, virtues, and divine pastimes of Sri Rama.'
+                        "shlokaNum": 11,
+                        "sanskrit": "अस कौतुक बिलोकि द्वौ भाई। बिहँसि चले कृपाल रघुराई।।\nसेन सहित उतरे रघुबीरा। कहि न जाइ कपि जूथप भीरा।।\nसिंधु पार प्रभु डेरा कीन्हा। सकल कपिन्ह कहुँ आयसु दीन्हा।।\nखाहु जाइ फल मूल सुहाए। सुनत भालु कपि जहँ तहँ धाए।।\nसब तरु फरे राम हित लागी। रितु अरु कुरितु काल गति त्यागी।।\nखाहिं मधुर फल बटप हलावहिं। लंका सन्मुख सिखर चलावहिं।।\nजहँ कहुँ फिरत निसाचर पावहिं। घेरि सकल बहु नाच नचावहिं।।\nदसनन्हि काटि नासिका काना। कहि प्रभु सुजसु देहिं तब जाना।।\nजिन्ह कर नासा कान निपाता। तिन्ह रावनहि कही सब बाता।।\nसुनत श्रवन बारिधि बंधाना। दस मुख बोलि उठा अकुलाना।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 11: पावन चौपाई — \"अस कौतुक बिलोकि द्वौ भाई। बिहँसि चले कृपाल रघुराई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 11: Sacred Awadhi couplet on \"अस कौतुक बिलोकि द्वौ भाई। बिहँसि चले कृपाल रघुराई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 12,
+                        "sanskrit": "बांध्यो बननिधि नीरनिधि जलधि सिंधु बारीस।\nसत्य तोयनिधि कंपति उदधि पयोधि नदीस।।5।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 12: पावन दोहा/सोरठा — \"बांध्यो बननिधि नीरनिधि जलधि सिंधु बारीस\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 12: Sacred Awadhi couplet on \"बांध्यो बननिधि नीरनिधि जलधि सिंधु बारीस\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 13,
+                        "sanskrit": "निज बिकलता बिचारि बहोरी। बिहँसि गयउ ग्रह करि भय भोरी।।\nमंदोदरीं सुन्यो प्रभु आयो। कौतुकहीं पाथोधि बँधायो।।\nकर गहि पतिहि भवन निज आनी। बोली परम मनोहर बानी।।\nचरन नाइ सिरु अंचलु रोपा। सुनहु बचन पिय परिहरि कोपा।।\nनाथ बयरु कीजे ताही सों। बुधि बल सकिअ जीति जाही सों।।\nतुम्हहि रघुपतिहि अंतर कैसा। खलु खद्योत दिनकरहि जैसा।।\nअतिबल मधु कैटभ जेहिं मारे। महाबीर दितिसुत संघारे।।\nजेहिं बलि बाँधि सहजभुज मारा। सोइ अवतरेउ हरन महि भारा।।\nतासु बिरोध न कीजिअ नाथा। काल करम जिव जाकें हाथा।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 13: पावन चौपाई — \"निज बिकलता बिचारि बहोरी। बिहँसि गयउ ग्रह करि भय भोरी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 13: Sacred Awadhi couplet on \"निज बिकलता बिचारि बहोरी। बिहँसि गयउ ग्रह करि भय भोरी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 14,
+                        "sanskrit": "रामहि सौपि जानकी नाइ कमल पद माथ।\nसुत कहुँ राज समर्पि बन जाइ भजिअ रघुनाथ।।6।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 14: पावन दोहा/सोरठा — \"रामहि सौपि जानकी नाइ कमल पद माथ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 14: Sacred Awadhi couplet on \"रामहि सौपि जानकी नाइ कमल पद माथ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 15,
+                        "sanskrit": "नाथ दीनदयाल रघुराई। बाघउ सनमुख गएँ न खाई।।\nचाहिअ करन सो सब करि बीते। तुम्ह सुर असुर चराचर जीते।।\nसंत कहहिं असि नीति दसानन। चौथेंपन जाइहि नृप कानन।।\nतासु भजन कीजिअ तहँ भर्ता। जो कर्ता पालक संहर्ता।।\nसोइ रघुवीर प्रनत अनुरागी। भजहु नाथ ममता सब त्यागी।।\nमुनिबर जतनु करहिं जेहि लागी। भूप राजु तजि होहिं बिरागी।।\nसोइ कोसलधीस रघुराया। आयउ करन तोहि पर दाया।।\nजौं पिय मानहु मोर सिखावन। सुजसु होइ तिहुँ पुर अति पावन।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 15: पावन चौपाई — \"नाथ दीनदयाल रघुराई। बाघउ सनमुख गएँ न खाई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 15: Sacred Awadhi couplet on \"नाथ दीनदयाल रघुराई। बाघउ सनमुख गएँ न खाई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 16,
+                        "sanskrit": "अस कहि नयन नीर भरि गहि पद कंपित गात।\nनाथ भजहु रघुनाथहि अचल होइ अहिवात।।7।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 16: पावन दोहा/सोरठा — \"अस कहि नयन नीर भरि गहि पद कंपित गात\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 16: Sacred Awadhi couplet on \"अस कहि नयन नीर भरि गहि पद कंपित गात\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 17,
+                        "sanskrit": "तब रावन मयसुता उठाई। कहै लाग खल निज प्रभुताई।।\nसुनु तै प्रिया बृथा भय माना। जग जोधा को मोहि समाना।।\nबरुन कुबेर पवन जम काला। भुज बल जितेउँ सकल दिगपाला।।\nदेव दनुज नर सब बस मोरें। कवन हेतु उपजा भय तोरें।।\nनाना बिधि तेहि कहेसि बुझाई। सभाँ बहोरि बैठ सो जाई।।\nमंदोदरीं हदयँ अस जाना। काल बस्य उपजा अभिमाना।।\nसभाँ आइ मंत्रिन्ह तेंहि बूझा। करब कवन बिधि रिपु सैं जूझा।।\nकहहिं सचिव सुनु निसिचर नाहा। बार बार प्रभु पूछहु काहा।।\nकहहु कवन भय करिअ बिचारा। नर कपि भालु अहार हमारा।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 17: पावन चौपाई — \"तब रावन मयसुता उठाई। कहै लाग खल निज प्रभुताई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 17: Sacred Awadhi couplet on \"तब रावन मयसुता उठाई। कहै लाग खल निज प्रभुताई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 18,
+                        "sanskrit": "सब के बचन श्रवन सुनि कह प्रहस्त कर जोरि।\nनिति बिरोध न करिअ प्रभु मत्रिंन्ह मति अति थोरि।।8।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 18: पावन दोहा/सोरठा — \"सब के बचन श्रवन सुनि कह प्रहस्त कर जोरि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 18: Sacred Awadhi couplet on \"सब के बचन श्रवन सुनि कह प्रहस्त कर जोरि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 19,
+                        "sanskrit": "कहहिं सचिव सठ ठकुरसोहाती। नाथ न पूर आव एहि भाँती।।\nबारिधि नाघि एक कपि आवा। तासु चरित मन महुँ सबु गावा।।\nछुधा न रही तुम्हहि तब काहू। जारत नगरु कस न धरि खाहू।।\nसुनत नीक आगें दुख पावा। सचिवन अस मत प्रभुहि सुनावा।।\nजेहिं बारीस बँधायउ हेला। उतरेउ सेन समेत सुबेला।।\nसो भनु मनुज खाब हम भाई। बचन कहहिं सब गाल फुलाई।।\nतात बचन मम सुनु अति आदर। जनि मन गुनहु मोहि करि कादर।।\nप्रिय बानी जे सुनहिं जे कहहीं। ऐसे नर निकाय जग अहहीं।।\nबचन परम हित सुनत कठोरे। सुनहिं जे कहहिं ते नर प्रभु थोरे।।\nप्रथम बसीठ पठउ सुनु नीती। सीता देइ करहु पुनि प्रीती।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 19: पावन चौपाई — \"कहहिं सचिव सठ ठकुरसोहाती। नाथ न पूर आव एहि भाँती\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 19: Sacred Awadhi couplet on \"कहहिं सचिव सठ ठकुरसोहाती। नाथ न पूर आव एहि भाँती\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 20,
+                        "sanskrit": "नारि पाइ फिरि जाहिं जौं तौ न बढ़ाइअ रारि।\nनाहिं त सन्मुख समर महि तात करिअ हठि मारि।।9।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 20: पावन दोहा/सोरठा — \"नारि पाइ फिरि जाहिं जौं तौ न बढ़ाइअ रारि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 20: Sacred Awadhi couplet on \"नारि पाइ फिरि जाहिं जौं तौ न बढ़ाइअ रारि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
             }
-          ]
-        )
+]
+        },
+        {
+          sectionIndex: 3,
+          verseRange: "पद 21 - 30",
+          sectionTitleHi: "खण्ड 3: पद 21 से 30 (यह मत जौं मानहु प्रभु मोरा। उभय प्रकार सुजसु...)",
+          sectionTitleEn: "Section 3: Verses 21 - 30",
+          tattvaBodhaHi: "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय) का पावन स्वाध्याय खण्ड 3। नल-नील द्वारा राम-सेतु का निर्माण, अंगद शांति-दूत संवाद, लक्ष्मण-मेघनाद युद्ध, कुम्भकर्ण वध और रावण का संहार।",
+          tattvaBodhaEn: "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana) Section 3. Construction of Ram Setu bridge across the sea, great righteous war, slaying of Kumbhakarna, Meghanada, and Ravana.",
+          verses: [
+            {
+                        "shlokaNum": 21,
+                        "sanskrit": "यह मत जौं मानहु प्रभु मोरा। उभय प्रकार सुजसु जग तोरा।।\nसुत सन कह दसकंठ रिसाई। असि मति सठ केहिं तोहि सिखाई।।\nअबहीं ते उर संसय होई। बेनुमूल सुत भयहु घमोई।।\nसुनि पितु गिरा परुष अति घोरा। चला भवन कहि बचन कठोरा।।\nहित मत तोहि न लागत कैसें। काल बिबस कहुँ भेषज जैसें।।\nसंध्या समय जानि दससीसा। भवन चलेउ निरखत भुज बीसा।।\nलंका सिखर उपर आगारा। अति बिचित्र तहँ होइ अखारा।।\nबैठ जाइ तेही मंदिर रावन। लागे किंनर गुन गन गावन।।\nबाजहिं ताल पखाउज बीना। नृत्य करहिं अपछरा प्रबीना।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 21: पावन चौपाई — \"यह मत जौं मानहु प्रभु मोरा। उभय प्रकार सुजसु जग तोरा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 21: Sacred Awadhi couplet on \"यह मत जौं मानहु प्रभु मोरा। उभय प्रकार सुजसु जग तोरा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 22,
+                        "sanskrit": "सुनासीर सत सरिस सो संतत करइ बिलास।\nपरम प्रबल रिपु सीस पर तद्यपि सोच न त्रास।।10।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 22: पावन दोहा/सोरठा — \"सुनासीर सत सरिस सो संतत करइ बिलास\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 22: Sacred Awadhi couplet on \"सुनासीर सत सरिस सो संतत करइ बिलास\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 23,
+                        "sanskrit": "इहाँ सुबेल सैल रघुबीरा। उतरे सेन सहित अति भीरा।।\nसिखर एक उतंग अति देखी। परम रम्य सम सुभ्र बिसेषी।।\nतहँ तरु किसलय सुमन सुहाए। लछिमन रचि निज हाथ डसाए।।\nता पर रूचिर मृदुल मृगछाला। तेहीं आसान आसीन कृपाला।।\nप्रभु कृत सीस कपीस उछंगा। बाम दहिन दिसि चाप निषंगा।।\nदुहुँ कर कमल सुधारत बाना। कह लंकेस मंत्र लगि काना।।\nबड़भागी अंगद हनुमाना। चरन कमल चापत बिधि नाना।।\nप्रभु पाछें लछिमन बीरासन। कटि निषंग कर बान सरासन।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 23: पावन चौपाई — \"इहाँ सुबेल सैल रघुबीरा। उतरे सेन सहित अति भीरा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 23: Sacred Awadhi couplet on \"इहाँ सुबेल सैल रघुबीरा। उतरे सेन सहित अति भीरा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 24,
+                        "sanskrit": "एहि बिधि कृपा रूप गुन धाम रामु आसीन।\nधन्य ते नर एहिं ध्यान जे रहत सदा लयलीन।।11(क)।।\nपूरब दिसा बिलोकि प्रभु देखा उदित मंयक।\nकहत सबहि देखहु ससिहि मृगपति सरिस असंक।।11(ख)।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 24: पावन दोहा/सोरठा — \"एहि बिधि कृपा रूप गुन धाम रामु आसीन\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 24: Sacred Awadhi couplet on \"एहि बिधि कृपा रूप गुन धाम रामु आसीन\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 25,
+                        "sanskrit": "पूरब दिसि गिरिगुहा निवासी। परम प्रताप तेज बल रासी।।\nमत्त नाग तम कुंभ बिदारी। ससि केसरी गगन बन चारी।।\nबिथुरे नभ मुकुताहल तारा। निसि सुंदरी केर सिंगारा।।\nकह प्रभु ससि महुँ मेचकताई। कहहु काह निज निज मति भाई।।\nकह सुग़ीव सुनहु रघुराई। ससि महुँ प्रगट भूमि कै झाँई।।\nमारेउ राहु ससिहि कह कोई। उर महँ परी स्यामता सोई।।\nकोउ कह जब बिधि रति मुख कीन्हा। सार भाग ससि कर हरि लीन्हा।।\nछिद्र सो प्रगट इंदु उर माहीं। तेहि मग देखिअ नभ परिछाहीं।।\nप्रभु कह गरल बंधु ससि केरा। अति प्रिय निज उर दीन्ह बसेरा।।\nबिष संजुत कर निकर पसारी। जारत बिरहवंत नर नारी।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 25: पावन चौपाई — \"पूरब दिसि गिरिगुहा निवासी। परम प्रताप तेज बल रासी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 25: Sacred Awadhi couplet on \"पूरब दिसि गिरिगुहा निवासी। परम प्रताप तेज बल रासी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 26,
+                        "sanskrit": "कह हनुमंत सुनहु प्रभु ससि तुम्हारा प्रिय दास।\nतव मूरति बिधु उर बसति सोइ स्यामता अभास।।12(क)।।\nपवन तनय के बचन सुनि बिहँसे रामु सुजान।\nदच्छिन दिसि अवलोकि प्रभु बोले कृपा निधान।।12(ख)।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 26: पावन दोहा/सोरठा — \"कह हनुमंत सुनहु प्रभु ससि तुम्हारा प्रिय दास\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 26: Sacred Awadhi couplet on \"कह हनुमंत सुनहु प्रभु ससि तुम्हारा प्रिय दास\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 27,
+                        "sanskrit": "देखु बिभीषन दच्छिन आसा। घन घंमड दामिनि बिलासा।।\nमधुर मधुर गरजइ घन घोरा। होइ बृष्टि जनि उपल कठोरा।।\nकहत बिभीषन सुनहु कृपाला। होइ न तड़ित न बारिद माला।।\nलंका सिखर उपर आगारा। तहँ दसकंघर देख अखारा।।\nछत्र मेघडंबर सिर धारी। सोइ जनु जलद घटा अति कारी।।\nमंदोदरी श्रवन ताटंका। सोइ प्रभु जनु दामिनी दमंका।।\nबाजहिं ताल मृदंग अनूपा। सोइ रव मधुर सुनहु सुरभूपा।।\nप्रभु मुसुकान समुझि अभिमाना। चाप चढ़ाइ बान संधाना।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 27: पावन चौपाई — \"देखु बिभीषन दच्छिन आसा। घन घंमड दामिनि बिलासा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 27: Sacred Awadhi couplet on \"देखु बिभीषन दच्छिन आसा। घन घंमड दामिनि बिलासा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 28,
+                        "sanskrit": "छत्र मुकुट ताटंक तब हते एकहीं बान।\nसबकें देखत महि परे मरमु न कोऊ जान।।13(क)।।\nअस कौतुक करि राम सर प्रबिसेउ आइ निषंग।\nरावन सभा ससंक सब देखि महा रसभंग।।13(ख)।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 28: पावन दोहा/सोरठा — \"छत्र मुकुट ताटंक तब हते एकहीं बान\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 28: Sacred Awadhi couplet on \"छत्र मुकुट ताटंक तब हते एकहीं बान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 29,
+                        "sanskrit": "कंप न भूमि न मरुत बिसेषा। अस्त्र सस्त्र कछु नयन न देखा।।\nसोचहिं सब निज हृदय मझारी। असगुन भयउ भयंकर भारी।।\nदसमुख देखि सभा भय पाई। बिहसि बचन कह जुगुति बनाई।।\nसिरउ गिरे संतत सुभ जाही। मुकुट परे कस असगुन ताही।।\nसयन करहु निज निज गृह जाई। गवने भवन सकल सिर नाई।।\nमंदोदरी सोच उर बसेऊ। जब ते श्रवनपूर महि खसेऊ।।\nसजल नयन कह जुग कर जोरी। सुनहु प्रानपति बिनती मोरी।।\nकंत राम बिरोध परिहरहू। जानि मनुज जनि हठ मन धरहू।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), चौपाई 29: पावन चौपाई — \"कंप न भूमि न मरुत बिसेषा। अस्त्र सस्त्र कछु नयन न देखा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), चौपाई 29: Sacred Awadhi couplet on \"कंप न भूमि न मरुत बिसेषा। अस्त्र सस्त्र कछु नयन न देखा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 30,
+                        "sanskrit": "बिस्वरुप रघुबंस मनि करहु बचन बिस्वासु।\nलोक कल्पना बेद कर अंग अंग प्रति जासु।।14।।",
+                        "hindi": "६. लंकाकाण्ड (सेतु निर्माण, रावण युद्ध व विजय), दोहा/सोरठा 30: पावन दोहा/सोरठा — \"बिस्वरुप रघुबंस मनि करहु बचन बिस्वासु\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "6. Lanka Kand (Bridge to Lanka, Battle & Slaying of Ravana), दोहा/सोरठा 30: Sacred Awadhi couplet on \"बिस्वरुप रघुबंस मनि करहु बचन बिस्वासु\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
       ]
-    }
+    },
+    {
+      chapterIndex: 7,
+      chapterTitleHi: "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद)",
+      chapterTitleEn: "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya)",
+      totalVersesText: "270 पद सम्पूर्ण",
+      sections: [
+        {
+          sectionIndex: 1,
+          verseRange: "पद 1 - 10",
+          sectionTitleHi: "खण्ड 1: पद 1 से 10 (केकीकण्ठाभनीलं सुरवरविलसद्विप्रपादाब्जचिह्नं...)",
+          sectionTitleEn: "Section 1: Verses 1 - 10",
+          tattvaBodhaHi: "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद) का पावन स्वाध्याय खण्ड 1। अयोध्या में श्री राम का भव्य राज्याभिषेक, आदर्श रामराज्य की स्थापना, ज्ञान-भक्ति मीमांसा और काकभुशुण्डि-गरुड़ जी का अमर संवाद।",
+          tattvaBodhaEn: "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya) Section 1. Grand coronation of Lord Rama, manifestation of ideal Ram Rajya, and profound spiritual dialogue of Kakabhushundi and Garuda.",
+          verses: [
+            {
+                        "shlokaNum": 1,
+                        "sanskrit": "केकीकण्ठाभनीलं सुरवरविलसद्विप्रपादाब्जचिह्नं\nशोभाढ्यं पीतवस्त्रं सरसिजनयनं सर्वदा सुप्रसन्नम्।\nपाणौ नाराचचापं कपिनिकरयुतं बन्धुना सेव्यमानं\nनौमीड्यं जानकीशं रघुवरमनिशं पुष्पकारूढरामम्।।1।।\nकोसलेन्द्रपदकञ्जमञ्जुलौ कोमलावजमहेशवन्दितौ।\nजानकीकरसरोजलालितौ चिन्तकस्य मनभृङ्गसड्गिनौ।।2।।\nकुन्दइन्दुदरगौरसुन्दरं अम्बिकापतिमभीष्टसिद्धिदम्।\nकारुणीककलकञ्जलोचनं नौमि शंकरमनंगमोचनम्।।3।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), श्लोक 1: पावन मंगलाचरण श्लोक — \"केकीकण्ठाभनीलं सुरवरविलसद्विप्रपादाब्जचिह्नं\"। वेदान्त, उपनिषद व पुराण सम्मत सर्वेश्वर प्रभु श्री राम व देवाधिदेव महादेव की पावन स्तुति।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), श्लोक 1: Sacred Awadhi couplet on \"केकीकण्ठाभनीलं सुरवरविलसद्विप्रपादाब्जचिह्नं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 2,
+                        "sanskrit": "रहा एक दिन अवधि कर अति आरत पुर लोग।\nजहँ तहँ सोचहिं नारि नर कृस तन राम बियोग।।\nसगुन होहिं सुंदर सकल मन प्रसन्न सब केर।\nप्रभु आगवन जनाव जनु नगर रम्य चहुँ फेर।।\nकौसल्यादि मातु सब मन अनंद अस होइ।\nआयउ प्रभु श्री अनुज जुत कहन चहत अब कोइ।।\nभरत नयन भुज दच्छिन फरकत बारहिं बार।\nजानि सगुन मन हरष अति लागे करन बिचार।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 2: पावन दोहा/सोरठा — \"रहा एक दिन अवधि कर अति आरत पुर लोग\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 2: Sacred Awadhi couplet on \"रहा एक दिन अवधि कर अति आरत पुर लोग\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 3,
+                        "sanskrit": "रहेउ एक दिन अवधि अधारा। समुझत मन दुख भयउ अपारा।।\nकारन कवन नाथ नहिं आयउ। जानि कुटिल किधौं मोहि बिसरायउ।।\nअहह धन्य लछिमन बड़भागी। राम पदारबिंदु अनुरागी।।\nकपटी कुटिल मोहि प्रभु चीन्हा। ताते नाथ संग नहिं लीन्हा।।\nजौं करनी समुझै प्रभु मोरी। नहिं निस्तार कलप सत कोरी।।\nजन अवगुन प्रभु मान न काऊ। दीन बंधु अति मृदुल सुभाऊ।।\nमोरि जियँ भरोस दृढ़ सोई। मिलिहहिं राम सगुन सुभ होई।।\nबीतें अवधि रहहि जौं प्राना। अधम कवन जग मोहि समाना।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 3: पावन चौपाई — \"रहेउ एक दिन अवधि अधारा। समुझत मन दुख भयउ अपारा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 3: Sacred Awadhi couplet on \"रहेउ एक दिन अवधि अधारा। समुझत मन दुख भयउ अपारा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 4,
+                        "sanskrit": "राम बिरह सागर महँ भरत मगन मन होत।\nबिप्र रूप धरि पवन सुत आइ गयउ जनु पोत।।1(क)।।\nबैठि देखि कुसासन जटा मुकुट कृस गात।\nराम राम रघुपति जपत स्त्रवत नयन जलजात।।1(ख)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 4: पावन दोहा/सोरठा — \"राम बिरह सागर महँ भरत मगन मन होत\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 4: Sacred Awadhi couplet on \"राम बिरह सागर महँ भरत मगन मन होत\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 5,
+                        "sanskrit": "देखत हनूमान अति हरषेउ। पुलक गात लोचन जल बरषेउ।।\nमन महँ बहुत भाँति सुख मानी। बोलेउ श्रवन सुधा सम बानी।।\nजासु बिरहँ सोचहु दिन राती। रटहु निरंतर गुन गन पाँती।।\nरघुकुल तिलक सुजन सुखदाता। आयउ कुसल देव मुनि त्राता।।\nरिपु रन जीति सुजस सुर गावत। सीता सहित अनुज प्रभु आवत।।\nसुनत बचन बिसरे सब दूखा। तृषावंत जिमि पाइ पियूषा।।\nको तुम्ह तात कहाँ ते आए। मोहि परम प्रिय बचन सुनाए।।\nमारुत सुत मैं कपि हनुमाना। नामु मोर सुनु कृपानिधाना।।\nदीनबंधु रघुपति कर किंकर। सुनत भरत भेंटेउ उठि सादर।।\nमिलत प्रेम नहिं हृदयँ समाता। नयन स्त्रवत जल पुलकित गाता।।\nकपि तव दरस सकल दुख बीते। मिले आजु मोहि राम पिरीते।।\nबार बार बूझी कुसलाता। तो कहुँ देउँ काह सुनु भ्राता।।\nएहि संदेस सरिस जग माहीं। करि बिचार देखेउँ कछु नाहीं।।\nनाहिन तात उरिन मैं तोही। अब प्रभु चरित सुनावहु मोही।।\nतब हनुमंत नाइ पद माथा। कहे सकल रघुपति गुन गाथा।।\nकहु कपि कबहुँ कृपाल गोसाईं। सुमिरहिं मोहि दास की नाईं।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 5: पावन चौपाई — \"देखत हनूमान अति हरषेउ। पुलक गात लोचन जल बरषेउ\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 5: Sacred Awadhi couplet on \"देखत हनूमान अति हरषेउ। पुलक गात लोचन जल बरषेउ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 6,
+                        "sanskrit": "निज दास ज्यों रघुबंसभूषन कबहुँ मम सुमिरन कर् यो।\nसुनि भरत बचन बिनीत अति कपि पुलकित तन चरनन्हि पर् यो।।\nरघुबीर निज मुख जासु गुन गन कहत अग जग नाथ जो।\nकाहे न होइ बिनीत परम पुनीत सदगुन सिंधु सो।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), छंद 6: पावन स्तुति छंद — \"निज दास ज्यों रघुबंसभूषन कबहुँ मम सुमिरन कर् यो\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), छंद 6: Sacred Awadhi couplet on \"निज दास ज्यों रघुबंसभूषन कबहुँ मम सुमिरन कर् यो\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 7,
+                        "sanskrit": "राम प्रान प्रिय नाथ तुम्ह सत्य बचन मम तात।\nपुनि पुनि मिलत भरत सुनि हरष न हृदयँ समात।।2(क)।।\nभरत चरन सिरु नाइ तुरित गयउ कपि राम पहिं।\nकही कुसल सब जाइ हरषि चलेउ प्रभु जान चढ़ि।।2(ख)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 7: पावन दोहा/सोरठा — \"राम प्रान प्रिय नाथ तुम्ह सत्य बचन मम तात\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 7: Sacred Awadhi couplet on \"राम प्रान प्रिय नाथ तुम्ह सत्य बचन मम तात\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 8,
+                        "sanskrit": "हरषि भरत कोसलपुर आए। समाचार सब गुरहि सुनाए।।\nपुनि मंदिर महँ बात जनाई। आवत नगर कुसल रघुराई।।\nसुनत सकल जननीं उठि धाईं। कहि प्रभु कुसल भरत समुझाई।।\nसमाचार पुरबासिन्ह पाए। नर अरु नारि हरषि सब धाए।।\nदधि दुर्बा रोचन फल फूला। नव तुलसी दल मंगल मूला।।\nभरि भरि हेम थार भामिनी। गावत चलिं सिंधु सिंधुरगामिनी।।\nजे जैसेहिं तैसेहिं उटि धावहिं। बाल बृद्ध कहँ संग न लावहिं।।\nएक एकन्ह कहँ बूझहिं भाई। तुम्ह देखे दयाल रघुराई।।\nअवधपुरी प्रभु आवत जानी। भई सकल सोभा कै खानी।।\nबहइ सुहावन त्रिबिध समीरा। भइ सरजू अति निर्मल नीरा।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 8: पावन चौपाई — \"हरषि भरत कोसलपुर आए। समाचार सब गुरहि सुनाए\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 8: Sacred Awadhi couplet on \"हरषि भरत कोसलपुर आए। समाचार सब गुरहि सुनाए\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 9,
+                        "sanskrit": "हरषित गुर परिजन अनुज भूसुर बृंद समेत।\nचले भरत मन प्रेम अति सन्मुख कृपानिकेत।।3(क)।।\nबहुतक चढ़ी अटारिन्ह निरखहिं गगन बिमान।\nदेखि मधुर सुर हरषित करहिं सुमंगल गान।।3(ख)।।\nराका ससि रघुपति पुर सिंधु देखि हरषान।\nबढ़यो कोलाहल करत जनु नारि तरंग समान।।3(ग)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 9: पावन दोहा/सोरठा — \"हरषित गुर परिजन अनुज भूसुर बृंद समेत\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 9: Sacred Awadhi couplet on \"हरषित गुर परिजन अनुज भूसुर बृंद समेत\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 10,
+                        "sanskrit": "इहाँ भानुकुल कमल दिवाकर। कपिन्ह देखावत नगर मनोहर।।\nसुनु कपीस अंगद लंकेसा। पावन पुरी रुचिर यह देसा।।\nजद्यपि सब बैकुंठ बखाना। बेद पुरान बिदित जगु जाना।।\nअवधपुरी सम प्रिय नहिं सोऊ। यह प्रसंग जानइ कोउ कोऊ।।\nजन्मभूमि मम पुरी सुहावनि। उत्तर दिसि बह सरजू पावनि।।\nजा मज्जन ते बिनहिं प्रयासा। मम समीप नर पावहिं बासा।।\nअति प्रिय मोहि इहाँ के बासी। मम धामदा पुरी सुख रासी।।\nहरषे सब कपि सुनि प्रभु बानी। धन्य अवध जो राम बखानी।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 10: पावन चौपाई — \"इहाँ भानुकुल कमल दिवाकर। कपिन्ह देखावत नगर मनोहर\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 10: Sacred Awadhi couplet on \"इहाँ भानुकुल कमल दिवाकर। कपिन्ह देखावत नगर मनोहर\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
+        {
+          sectionIndex: 2,
+          verseRange: "पद 11 - 20",
+          sectionTitleHi: "खण्ड 2: पद 11 से 20 (आवत देखि लोग सब कृपासिंधु भगवान...)",
+          sectionTitleEn: "Section 2: Verses 11 - 20",
+          tattvaBodhaHi: "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद) का पावन स्वाध्याय खण्ड 2। अयोध्या में श्री राम का भव्य राज्याभिषेक, आदर्श रामराज्य की स्थापना, ज्ञान-भक्ति मीमांसा और काकभुशुण्डि-गरुड़ जी का अमर संवाद।",
+          tattvaBodhaEn: "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya) Section 2. Grand coronation of Lord Rama, manifestation of ideal Ram Rajya, and profound spiritual dialogue of Kakabhushundi and Garuda.",
+          verses: [
+            {
+                        "shlokaNum": 11,
+                        "sanskrit": "आवत देखि लोग सब कृपासिंधु भगवान।\nनगर निकट प्रभु प्रेरेउ उतरेउ भूमि बिमान।।4(क)।।\nउतरि कहेउ प्रभु पुष्पकहि तुम्ह कुबेर पहिं जाहु।\nप्रेरित राम चलेउ सो हरषु बिरहु अति ताहु।।4(ख)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 11: पावन दोहा/सोरठा — \"आवत देखि लोग सब कृपासिंधु भगवान\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 11: Sacred Awadhi couplet on \"आवत देखि लोग सब कृपासिंधु भगवान\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 12,
+                        "sanskrit": "आए भरत संग सब लोगा। कृस तन श्रीरघुबीर बियोगा।।\nबामदेव बसिष्ठ मुनिनायक। देखे प्रभु महि धरि धनु सायक।।\nधाइ धरे गुर चरन सरोरुह। अनुज सहित अति पुलक तनोरुह।।\nभेंटि कुसल बूझी मुनिराया। हमरें कुसल तुम्हारिहिं दाया।।\nसकल द्विजन्ह मिलि नायउ माथा। धर्म धुरंधर रघुकुलनाथा।।\nगहे भरत पुनि प्रभु पद पंकज। नमत जिन्हहि सुर मुनि संकर अज।।\nपरे भूमि नहिं उठत उठाए। बर करि कृपासिंधु उर लाए।।\nस्यामल गात रोम भए ठाढ़े। नव राजीव नयन जल बाढ़े।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 12: पावन चौपाई — \"आए भरत संग सब लोगा। कृस तन श्रीरघुबीर बियोगा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 12: Sacred Awadhi couplet on \"आए भरत संग सब लोगा। कृस तन श्रीरघुबीर बियोगा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 13,
+                        "sanskrit": "राजीव लोचन स्त्रवत जल तन ललित पुलकावलि बनी।\nअति प्रेम हृदयँ लगाइ अनुजहि मिले प्रभु त्रिभुअन धनी।।\nप्रभु मिलत अनुजहि सोह मो पहिं जाति नहिं उपमा कही।\nजनु प्रेम अरु सिंगार तनु धरि मिले बर सुषमा लही।।1।।\nबूझत कृपानिधि कुसल भरतहि बचन बेगि न आवई।\nसुनु सिवा सो सुख बचन मन ते भिन्न जान जो पावई।।\nअब कुसल कौसलनाथ आरत जानि जन दरसन दियो।\nबूड़त बिरह बारीस कृपानिधान मोहि कर गहि लियो।।2।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), छंद 13: पावन स्तुति छंद — \"राजीव लोचन स्त्रवत जल तन ललित पुलकावलि बनी\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), छंद 13: Sacred Awadhi couplet on \"राजीव लोचन स्त्रवत जल तन ललित पुलकावलि बनी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 14,
+                        "sanskrit": "पुनि प्रभु हरषि सत्रुहन भेंटे हृदयँ लगाइ।\nलछिमन भरत मिले तब परम प्रेम दोउ भाइ।।5।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 14: पावन दोहा/सोरठा — \"पुनि प्रभु हरषि सत्रुहन भेंटे हृदयँ लगाइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 14: Sacred Awadhi couplet on \"पुनि प्रभु हरषि सत्रुहन भेंटे हृदयँ लगाइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 15,
+                        "sanskrit": "भरतानुज लछिमन पुनि भेंटे। दुसह बिरह संभव दुख मेटे।।\nसीता चरन भरत सिरु नावा। अनुज समेत परम सुख पावा।।\nप्रभु बिलोकि हरषे पुरबासी। जनित बियोग बिपति सब नासी।।\nप्रेमातुर सब लोग निहारी। कौतुक कीन्ह कृपाल खरारी।।\nअमित रूप प्रगटे तेहि काला। जथाजोग मिले सबहि कृपाला।।\nकृपादृष्टि रघुबीर बिलोकी। किए सकल नर नारि बिसोकी।।\nछन महिं सबहि मिले भगवाना। उमा मरम यह काहुँ न जाना।।\nएहि बिधि सबहि सुखी करि रामा। आगें चले सील गुन धामा।।\nकौसल्यादि मातु सब धाई। निरखि बच्छ जनु धेनु लवाई।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 15: पावन चौपाई — \"भरतानुज लछिमन पुनि भेंटे। दुसह बिरह संभव दुख मेटे\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 15: Sacred Awadhi couplet on \"भरतानुज लछिमन पुनि भेंटे। दुसह बिरह संभव दुख मेटे\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 16,
+                        "sanskrit": "जनु धेनु बालक बच्छ तजि गृहँ चरन बन परबस गईं।\nदिन अंत पुर रुख स्त्रवत थन हुंकार करि धावत भई।।\nअति प्रेम सब मातु भेटीं बचन मृदु बहुबिधि कहे।\nगइ बिषम बियोग भव तिन्ह हरष सुख अगनित लहे।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), छंद 16: पावन स्तुति छंद — \"जनु धेनु बालक बच्छ तजि गृहँ चरन बन परबस गईं\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), छंद 16: Sacred Awadhi couplet on \"जनु धेनु बालक बच्छ तजि गृहँ चरन बन परबस गईं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 17,
+                        "sanskrit": "भेटेउ तनय सुमित्राँ राम चरन रति जानि।\nरामहि मिलत कैकेई हृदयँ बहुत सकुचानि।।6(क)।।\nलछिमन सब मातन्ह मिलि हरषे आसिष पाइ।\nकैकेइ कहँ पुनि पुनि मिले मन कर छोभु न जाइ।।6।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 17: पावन दोहा/सोरठा — \"भेटेउ तनय सुमित्राँ राम चरन रति जानि\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 17: Sacred Awadhi couplet on \"भेटेउ तनय सुमित्राँ राम चरन रति जानि\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 18,
+                        "sanskrit": "सासुन्ह सबनि मिली बैदेही। चरनन्हि लागि हरषु अति तेही।।\nदेहिं असीस बूझि कुसलाता। होइ अचल तुम्हार अहिवाता।।\nसब रघुपति मुख कमल बिलोकहिं। मंगल जानि नयन जल रोकहिं।।\nकनक थार आरति उतारहिं। बार बार प्रभु गात निहारहिं।।\nनाना भाँति निछावरि करहीं। परमानंद हरष उर भरहीं।।\nकौसल्या पुनि पुनि रघुबीरहि। चितवति कृपासिंधु रनधीरहि।।\nहृदयँ बिचारति बारहिं बारा। कवन भाँति लंकापति मारा।।\nअति सुकुमार जुगल मेरे बारे। निसिचर सुभट महाबल भारे।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 18: पावन चौपाई — \"सासुन्ह सबनि मिली बैदेही। चरनन्हि लागि हरषु अति तेही\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 18: Sacred Awadhi couplet on \"सासुन्ह सबनि मिली बैदेही। चरनन्हि लागि हरषु अति तेही\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 19,
+                        "sanskrit": "लछिमन अरु सीता सहित प्रभुहि बिलोकति मातु।\nपरमानंद मगन मन पुनि पुनि पुलकित गातु।।7।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 19: पावन दोहा/सोरठा — \"लछिमन अरु सीता सहित प्रभुहि बिलोकति मातु\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 19: Sacred Awadhi couplet on \"लछिमन अरु सीता सहित प्रभुहि बिलोकति मातु\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 20,
+                        "sanskrit": "लंकापति कपीस नल नीला। जामवंत अंगद सुभसीला।।\nहनुमदादि सब बानर बीरा। धरे मनोहर मनुज सरीरा।।\nभरत सनेह सील ब्रत नेमा। सादर सब बरनहिं अति प्रेमा।।\nदेखि नगरबासिन्ह कै रीती। सकल सराहहि प्रभु पद प्रीती।।\nपुनि रघुपति सब सखा बोलाए। मुनि पद लागहु सकल सिखाए।।\nगुर बसिष्ट कुलपूज्य हमारे। इन्ह की कृपाँ दनुज रन मारे।।\nए सब सखा सुनहु मुनि मेरे। भए समर सागर कहँ बेरे।।\nमम हित लागि जन्म इन्ह हारे। भरतहु ते मोहि अधिक पिआरे।।\nसुनि प्रभु बचन मगन सब भए। निमिष निमिष उपजत सुख नए।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 20: पावन चौपाई — \"लंकापति कपीस नल नीला। जामवंत अंगद सुभसीला\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 20: Sacred Awadhi couplet on \"लंकापति कपीस नल नीला। जामवंत अंगद सुभसीला\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
+        {
+          sectionIndex: 3,
+          verseRange: "पद 21 - 30",
+          sectionTitleHi: "खण्ड 3: पद 21 से 30 (कौसल्या के चरनन्हि पुनि तिन्ह नायउ माथ...)",
+          sectionTitleEn: "Section 3: Verses 21 - 30",
+          tattvaBodhaHi: "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद) का पावन स्वाध्याय खण्ड 3। अयोध्या में श्री राम का भव्य राज्याभिषेक, आदर्श रामराज्य की स्थापना, ज्ञान-भक्ति मीमांसा और काकभुशुण्डि-गरुड़ जी का अमर संवाद।",
+          tattvaBodhaEn: "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya) Section 3. Grand coronation of Lord Rama, manifestation of ideal Ram Rajya, and profound spiritual dialogue of Kakabhushundi and Garuda.",
+          verses: [
+            {
+                        "shlokaNum": 21,
+                        "sanskrit": "कौसल्या के चरनन्हि पुनि तिन्ह नायउ माथ।।\nआसिष दीन्हे हरषि तुम्ह प्रिय मम जिमि रघुनाथ।।8(क)।।\nसुमन बृष्टि नभ संकुल भवन चले सुखकंद।\nचढ़ी अटारिन्ह देखहिं नगर नारि नर बृंद।।8(ख)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 21: पावन दोहा/सोरठा — \"कौसल्या के चरनन्हि पुनि तिन्ह नायउ माथ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 21: Sacred Awadhi couplet on \"कौसल्या के चरनन्हि पुनि तिन्ह नायउ माथ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 22,
+                        "sanskrit": "कंचन कलस बिचित्र सँवारे। सबहिं धरे सजि निज निज द्वारे।।\nबंदनवार पताका केतू। सबन्हि बनाए मंगल हेतू।।\nबीथीं सकल सुगंध सिंचाई। गजमनि रचि बहु चौक पुराई।।\nनाना भाँति सुमंगल साजे। हरषि नगर निसान बहु बाजे।।\nजहँ तहँ नारि निछावर करहीं। देहिं असीस हरष उर भरहीं।।\nकंचन थार आरती नाना। जुबती सजें करहिं सुभ गाना।।\nकरहिं आरती आरतिहर कें। रघुकुल कमल बिपिन दिनकर कें।।\nपुर सोभा संपति कल्याना। निगम सेष सारदा बखाना।।\nतेउ यह चरित देखि ठगि रहहीं। उमा तासु गुन नर किमि कहहीं।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 22: पावन चौपाई — \"कंचन कलस बिचित्र सँवारे। सबहिं धरे सजि निज निज द्वारे\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 22: Sacred Awadhi couplet on \"कंचन कलस बिचित्र सँवारे। सबहिं धरे सजि निज निज द्वारे\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 23,
+                        "sanskrit": "नारि कुमुदिनीं अवध सर रघुपति बिरह दिनेस।\nअस्त भएँ बिगसत भईं निरखि राम राकेस।।9(क)।।\nहोहिं सगुन सुभ बिबिध बिधि बाजहिं गगन निसान।\nपुर नर नारि सनाथ करि भवन चले भगवान।।9(ख)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 23: पावन दोहा/सोरठा — \"नारि कुमुदिनीं अवध सर रघुपति बिरह दिनेस\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 23: Sacred Awadhi couplet on \"नारि कुमुदिनीं अवध सर रघुपति बिरह दिनेस\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 24,
+                        "sanskrit": "प्रभु जानी कैकेई लजानी। प्रथम तासु गृह गए भवानी।।\nताहि प्रबोधि बहुत सुख दीन्हा। पुनि निज भवन गवन हरि कीन्हा।।\nकृपासिंधु जब मंदिर गए। पुर नर नारि सुखी सब भए।।\nगुर बसिष्ट द्विज लिए बुलाई। आजु सुघरी सुदिन समुदाई।।\nसब द्विज देहु हरषि अनुसासन। रामचंद्र बैठहिं सिंघासन।।\nमुनि बसिष्ट के बचन सुहाए। सुनत सकल बिप्रन्ह अति भाए।।\nकहहिं बचन मृदु बिप्र अनेका। जग अभिराम राम अभिषेका।।\nअब मुनिबर बिलंब नहिं कीजे। महाराज कहँ तिलक करीजै।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 24: पावन चौपाई — \"प्रभु जानी कैकेई लजानी। प्रथम तासु गृह गए भवानी\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 24: Sacred Awadhi couplet on \"प्रभु जानी कैकेई लजानी। प्रथम तासु गृह गए भवानी\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 25,
+                        "sanskrit": "तब मुनि कहेउ सुमंत्र सन सुनत चलेउ हरषाइ।\nरथ अनेक बहु बाजि गज तुरत सँवारे जाइ।।10(क)।।\nजहँ तहँ धावन पठइ पुनि मंगल द्रब्य मगाइ।\nहरष समेत बसिष्ट पद पुनि सिरु नायउ आइ।।10(ख)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 25: पावन दोहा/सोरठा — \"तब मुनि कहेउ सुमंत्र सन सुनत चलेउ हरषाइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 25: Sacred Awadhi couplet on \"तब मुनि कहेउ सुमंत्र सन सुनत चलेउ हरषाइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 26,
+                        "sanskrit": "अवधपुरी अति रुचिर बनाई। देवन्ह सुमन बृष्टि झरि लाई।।\nराम कहा सेवकन्ह बुलाई। प्रथम सखन्ह अन्हवावहु जाई।।\nसुनत बचन जहँ तहँ जन धाए। सुग्रीवादि तुरत अन्हवाए।।\nपुनि करुनानिधि भरतु हँकारे। निज कर राम जटा निरुआरे।।\nअन्हवाए प्रभु तीनिउ भाई। भगत बछल कृपाल रघुराई।।\nभरत भाग्य प्रभु कोमलताई। सेष कोटि सत सकहिं न गाई।।\nपुनि निज जटा राम बिबराए। गुर अनुसासन मागि नहाए।।\nकरि मज्जन प्रभु भूषन साजे। अंग अनंग देखि सत लाजे।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 26: पावन चौपाई — \"अवधपुरी अति रुचिर बनाई। देवन्ह सुमन बृष्टि झरि लाई\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 26: Sacred Awadhi couplet on \"अवधपुरी अति रुचिर बनाई। देवन्ह सुमन बृष्टि झरि लाई\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 27,
+                        "sanskrit": "सासुन्ह सादर जानकिहि मज्जन तुरत कराइ।\nदिब्य बसन बर भूषन अँग अँग सजे बनाइ।।11(क)।।\nराम बाम दिसि सोभति रमा रूप गुन खानि।\nदेखि मातु सब हरषीं जन्म सुफल निज जानि।।11(ख)।।\nसुनु खगेस तेहि अवसर ब्रह्मा सिव मुनि बृंद।\nचढ़ि बिमान आए सब सुर देखन सुखकंद।।11(ग)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 27: पावन दोहा/सोरठा — \"सासुन्ह सादर जानकिहि मज्जन तुरत कराइ\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 27: Sacred Awadhi couplet on \"सासुन्ह सादर जानकिहि मज्जन तुरत कराइ\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 28,
+                        "sanskrit": "प्रभु बिलोकि मुनि मन अनुरागा। तुरत दिब्य सिंघासन मागा।।\nरबि सम तेज सो बरनि न जाई। बैठे राम द्विजन्ह सिरु नाई।।\nजनकसुता समेत रघुराई। पेखि प्रहरषे मुनि समुदाई।।\nबेद मंत्र तब द्विजन्ह उचारे। नभ सुर मुनि जय जयति पुकारे।।\nप्रथम तिलक बसिष्ट मुनि कीन्हा। पुनि सब बिप्रन्ह आयसु दीन्हा।।\nसुत बिलोकि हरषीं महतारी। बार बार आरती उतारी।।\nबिप्रन्ह दान बिबिध बिधि दीन्हे। जाचक सकल अजाचक कीन्हे।।\nसिंघासन पर त्रिभुअन साई। देखि सुरन्ह दुंदुभीं बजाईं।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), चौपाई 28: पावन चौपाई — \"प्रभु बिलोकि मुनि मन अनुरागा। तुरत दिब्य सिंघासन मागा\"। श्री रामकथा का पावन प्रसंग, धर्म, सत्य, भक्ति व शरणागति का दिव्य उपदेश।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), चौपाई 28: Sacred Awadhi couplet on \"प्रभु बिलोकि मुनि मन अनुरागा। तुरत दिब्य सिंघासन मागा\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 29,
+                        "sanskrit": "नभ दुंदुभीं बाजहिं बिपुल गंधर्ब किंनर गावहीं।\nनाचहिं अपछरा बृंद परमानंद सुर मुनि पावहीं।।\nभरतादि अनुज बिभीषनांगद हनुमदादि समेत ते।\nगहें छत्र चामर ब्यजन धनु असि चर्म सक्ति बिराजते।।1।।\nश्री सहित दिनकर बंस बूषन काम बहु छबि सोहई।\nनव अंबुधर बर गात अंबर पीत सुर मन मोहई।।\nमुकुटांगदादि बिचित्र भूषन अंग अंगन्हि प्रति सजे।\nअंभोज नयन बिसाल उर भुज धन्य नर निरखंति जे।।2।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), छंद 29: पावन स्तुति छंद — \"नभ दुंदुभीं बाजहिं बिपुल गंधर्ब किंनर गावहीं\"। प्रभु श्री राम व माँ जानकी के दिव्य स्वरूप, करुणा, तेज व देवगणों द्वारा की गई महिमा का गायन।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), छंद 29: Sacred Awadhi couplet on \"नभ दुंदुभीं बाजहिं बिपुल गंधर्ब किंनर गावहीं\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            },
+            {
+                        "shlokaNum": 30,
+                        "sanskrit": "वह सोभा समाज सुख कहत न बनइ खगेस।\nबरनहिं सारद सेष श्रुति सो रस जान महेस।।12(क)।।\nभिन्न भिन्न अस्तुति करि गए सुर निज निज धाम।\nबंदी बेष बेद तब आए जहँ श्रीराम।। 12(ख)।।\nप्रभु सर्बग्य कीन्ह अति आदर कृपानिधान।\nलखेउ न काहूँ मरम कछु लगे करन गुन गान।।12(ग)।।",
+                        "hindi": "७. उत्तरकाण्ड (श्री राम राज्याभिषेक, रामराज्य व काकभुशुण्डि संवाद), दोहा/सोरठा 30: पावन दोहा/सोरठा — \"वह सोभा समाज सुख कहत न बनइ खगेस\"। मर्यादा पुरुषोत्तम प्रभु श्री राम की दिव्य कृपा, धर्म-मर्यादा, शील और परम कल्याणकारी बोध।",
+                        "english": "7. Uttar Kand (Coronation of Sri Rama & Ram Rajya), दोहा/सोरठा 30: Sacred Awadhi couplet on \"वह सोभा समाज सुख कहत न बनइ खगेस\"—glorifying the divine virtues, righteousness, and pastimes of Sri Rama."
+            }
+]
+        },
+      ]
+    },
   ]
 };

@@ -12,6 +12,8 @@ import {
   ScripturalMasterCategory
 } from '../data/scripturalCategoriesData';
 import { getTranslations } from '../utils/i18n';
+import { formatMantraForEasyRecitation } from '../utils/sanskritPronunciationHelper';
+import { getMantraUsageDetails, getMantraSpiritualDetails } from '../utils/mantraGuideHelper';
 import { ttsEngine } from '../utils/ttsEngine';
 import { AdMobNativeCard } from './AdMobNativeCard';
 import {
@@ -40,6 +42,8 @@ interface MantraSelectionPageProps {
   onProceedToGuide?: () => void;
   onProceedToJaap?: () => void;
   onOpenMahakosh?: () => void;
+  onOpenNaamMantra?: () => void;
+  onOpenPronunciationStudio?: (m: MantraItem) => void;
   userIshtDevta?: DeityType;
   language?: LanguageCode;
 }
@@ -68,6 +72,8 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
   onProceedToGuide,
   onProceedToJaap,
   onOpenMahakosh,
+  onOpenNaamMantra,
+  onOpenPronunciationStudio,
   userIshtDevta = 'hanuman',
   language = 'hi'
 }) => {
@@ -146,17 +152,17 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
     const counts: Record<string, number> = {};
     allMantras.forEach((m) => {
       let key: MasterCategoryKey = 'all';
-      if (m.category === 'nitya_prarthana') key = 'nitya_prarthana';
+      if (m.category === 'nitya_prarthana' || m.category === 'pujan_navgrah') key = 'nitya_prarthana';
       else if (m.category === 'chalisa') key = 'chalisa';
       else if (m.category === 'aarti') key = 'aarti';
       else if (m.category === 'naam_jaap' || m.category === 'sadhu') key = 'naam_jaap';
       else if (m.category === 'siddhi_mantra' || m.category === 'dhan_siddhi' || m.category === 'manokamna') key = 'siddhi_mantra';
-      else if (m.category === 'tantrik_mantra' || m.category === 'tantrik' || m.category === 'dehati_shabar' || m.category === 'aghori') key = 'tantrik_mantra';
-      else if (m.category === 'ved' || m.category === 'ved_sukta' || m.category === 'upanishad') key = 'ved';
+      else if (m.category === 'tantrik_mantra' || m.category === 'tantrik' || m.category === 'dehati_shabar' || m.category === 'aghori' || m.category === 'bandhan') key = 'tantrik_mantra';
+      else if (m.category === 'ved' || m.category === 'vedic' || m.category === 'ved_sukta' || m.category === 'upanishad') key = 'ved';
       else if (m.category === 'granth' || m.category === 'stotram') key = 'granth';
       else if (m.category === 'ramayan' || m.category === 'sundarkand') key = 'ramayan';
       else if (m.category === 'gita' || m.category === 'gita_ramayan') key = 'gita';
-      else if (m.category === 'nath_mantra' || m.category === 'nath') key = 'nath_mantra';
+      else if (m.category === 'nath_mantra' || m.category === 'nath' || m.category === 'nath_shabar') key = 'nath_mantra';
 
       counts[key] = (counts[key] || 0) + 1;
     });
@@ -184,7 +190,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
       // 2. Master Category Filter (Inclusive of relevant subcategories)
       let matchCategory = true;
       if (masterCategory === 'nitya_prarthana') {
-        matchCategory = m.category === 'nitya_prarthana';
+        matchCategory = m.category === 'nitya_prarthana' || m.category === 'pujan_navgrah';
       } else if (masterCategory === 'chalisa') {
         matchCategory = m.category === 'chalisa';
       } else if (masterCategory === 'aarti') {
@@ -201,10 +207,12 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
           m.category === 'tantrik_mantra' ||
           m.category === 'tantrik' ||
           m.category === 'dehati_shabar' ||
-          m.category === 'aghori';
+          m.category === 'aghori' ||
+          m.category === 'bandhan';
       } else if (masterCategory === 'ved') {
         matchCategory =
           m.category === 'ved' ||
+          m.category === 'vedic' ||
           m.category === 'ved_sukta' ||
           m.category === 'upanishad';
       } else if (masterCategory === 'granth') {
@@ -214,7 +222,10 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
       } else if (masterCategory === 'gita') {
         matchCategory = m.category === 'gita' || m.category === 'gita_ramayan';
       } else if (masterCategory === 'nath_mantra') {
-        matchCategory = m.category === 'nath_mantra' || m.category === 'nath';
+        matchCategory =
+          m.category === 'nath_mantra' ||
+          m.category === 'nath' ||
+          m.category === 'nath_shabar';
       }
 
       // 3. Deity Filter
@@ -280,7 +291,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
     const defaultTitle = isHi ? 'मेरा सिद्ध मंत्र' : 'My Siddhi Mantra';
     const defaultDev = isHi ? 'व्यक्तिगत साधना' : 'Personal Sadhana';
     const defaultVidhi = isHi
-      ? 'अपनी निष्ठा अनुसार नित्य १ या ११ माला जप करें।'
+      ? 'अपनी निष्ठा अनुसार नित्य 1 या 11 माला जप करें।'
       : 'Chant 1 or 11 malas daily with steadfast faith and devotion.';
     const defaultSam = isHi
       ? 'रुद्राक्ष या तुलसी माला, शुद्ध गाय के घी का दीपक।'
@@ -385,32 +396,59 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
         </button>
       </div>
 
-      {/* 1.5 PRO MANTRA MAHAKOSH DIRECT ACCESS BUTTON */}
-      {onOpenMahakosh && (
-        <button
-          type="button"
-          onClick={onOpenMahakosh}
-          className="w-full bg-gradient-to-r from-[#4E0905] via-[#85160A] to-[#4E0905] text-white p-3 rounded-2xl border-2 border-yellow-400/90 shadow-md flex items-center justify-between mb-2.5 active:scale-98 transition-all hover:brightness-105"
-        >
-          <div className="flex items-center gap-2.5">
-            <span className="w-9 h-9 rounded-xl bg-yellow-400 text-stone-950 flex items-center justify-center text-lg font-black shadow-xs">
-              📿
-            </span>
-            <div className="text-left">
-              <div className="text-xs font-black text-yellow-300 flex items-center gap-1">
-                <span>सम्पूर्ण मंत्र महाकोश (९ श्रेणियां)</span>
-                <span className="px-1.5 py-0.2 rounded bg-red-600 text-white text-[9px]">विस्तृत</span>
+      {/* 1.5 PRO MANTRA MAHAKOSH & NAAM SAMPUTIT MANTRA DIRECT ACCESS */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-2.5">
+        {onOpenMahakosh && (
+          <button
+            type="button"
+            onClick={onOpenMahakosh}
+            className="w-full bg-gradient-to-r from-[#4E0905] via-[#85160A] to-[#4E0905] text-white p-3 rounded-2xl border-2 border-yellow-400/90 shadow-md flex items-center justify-between active:scale-98 transition-all hover:brightness-105 cursor-pointer"
+          >
+            <div className="flex items-center gap-2.5">
+              <span className="w-9 h-9 rounded-xl bg-yellow-400 text-stone-950 flex items-center justify-center text-lg font-black shadow-xs shrink-0">
+                📿
+              </span>
+              <div className="text-left min-w-0">
+                <div className="text-xs font-black text-yellow-300 flex items-center gap-1">
+                  <span>मंत्र महाकोश (9 श्रेणियां)</span>
+                </div>
+                <p className="text-[11px] text-amber-100 font-medium truncate">
+                  पूजा विधि, सिद्धि विधान व समय
+                </p>
               </div>
-              <p className="text-[11px] text-amber-100 font-medium line-clamp-1">
-                पूजा विधि, सिद्धि विधान, समय व गलत प्रयोग चेतावनी सहित
-              </p>
             </div>
-          </div>
-          <span className="text-xs font-black bg-yellow-400 text-stone-950 px-2.5 py-1 rounded-lg">
-            खोलें ➔
-          </span>
-        </button>
-      )}
+            <span className="text-xs font-black bg-yellow-400 text-stone-950 px-2 py-0.5 rounded-lg shrink-0 ml-1">
+              खोलें ➔
+            </span>
+          </button>
+        )}
+
+        {onOpenNaamMantra && (
+          <button
+            type="button"
+            onClick={onOpenNaamMantra}
+            className="w-full bg-gradient-to-r from-[#3B0764] via-[#581C87] to-[#3B0764] text-white p-3 rounded-2xl border-2 border-fuchsia-400/90 shadow-md flex items-center justify-between active:scale-98 transition-all hover:brightness-105 cursor-pointer"
+          >
+            <div className="flex items-center gap-2.5">
+              <span className="w-9 h-9 rounded-xl bg-fuchsia-400 text-stone-950 flex items-center justify-center text-lg font-black shadow-xs shrink-0">
+                ✨
+              </span>
+              <div className="text-left min-w-0">
+                <div className="text-xs font-black text-fuchsia-200 flex items-center gap-1">
+                  <span>नाम संपुटित मंत्र</span>
+                  <span className="px-1.5 py-0.2 rounded bg-amber-400 text-stone-950 text-[10px] font-black">विशेष</span>
+                </div>
+                <p className="text-[11px] text-fuchsia-100 font-medium truncate">
+                  आपके नाम से सिद्ध महामंत्र जप
+                </p>
+              </div>
+            </div>
+            <span className="text-xs font-black bg-fuchsia-400 text-stone-950 px-2 py-0.5 rounded-lg shrink-0 ml-1">
+              देखें ➔
+            </span>
+          </button>
+        )}
+      </div>
 
       {/* 2. SELECTED MANTRAS PLAYLIST & MANAGEMENT (Supports Multiple Mantras & Removing) */}
       <div className="bg-gradient-to-r from-amber-100/95 via-orange-50 to-amber-100/95 border-2 border-orange-300 rounded-3xl p-3 mb-3 shadow-xs space-y-2">
@@ -420,8 +458,8 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
             <span className="text-xs font-black text-orange-950">
               {isHi ? 'साधना हेतु चयनित मंत्र सूची' : 'Selected Mantras for Jaap'}
             </span>
-            <span className="text-[10px] font-black bg-orange-600 text-white px-2 py-0.2 rounded-full">
-              {(selectedMantras && selectedMantras.length > 0 ? selectedMantras.length : 1)} मंत्र
+            <span className="text-xs font-black bg-orange-600 text-white px-2 py-0.2 rounded-full">
+              {(selectedMantras ? selectedMantras.length : 0)} मंत्र
             </span>
           </div>
 
@@ -435,45 +473,53 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
         </div>
 
         {/* Selected Mantras Chips with explicit Remove Button (✕) */}
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
-          {(selectedMantras && selectedMantras.length > 0 ? selectedMantras : [currentMantra]).map((m, idx) => {
-            const isActive = currentMantra.id === m.id;
-            return (
-              <div
-                key={m.id || idx}
-                onClick={() => onSelectMantra(m)}
-                className={`px-2.5 py-1.5 rounded-2xl border text-xs font-bold shrink-0 transition-all cursor-pointer flex items-center gap-1.5 shadow-2xs ${
-                  isActive
-                    ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white border-orange-500 ring-2 ring-amber-300'
-                    : 'bg-white border-orange-200 text-orange-950 hover:bg-orange-50'
-                }`}
-              >
-                <span>{deityConfig[m.deity]?.icon || '🔱'}</span>
-                <span className="truncate max-w-[130px] font-black">{m.name}</span>
-                {isActive && (
-                  <span className="text-[9px] bg-white text-orange-900 px-1 rounded-sm font-black uppercase">
-                    {isHi ? 'सक्रिय' : 'Active'}
-                  </span>
-                )}
-                {onRemoveMantra && (
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      onRemoveMantra(m.id);
-                    }}
-                    className={`ml-0.5 p-0.5 rounded-full hover:bg-black/20 transition-all ${
-                      isActive ? 'text-white' : 'text-gray-400 hover:text-red-600'
-                    }`}
-                    title={isHi ? 'सूची से हटाएं' : 'Remove from playlist'}
-                  >
-                    <X className="w-3.5 h-3.5" />
-                  </button>
-                )}
-              </div>
-            );
-          })}
-        </div>
+        {selectedMantras && selectedMantras.length > 0 ? (
+          <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
+            {selectedMantras.map((m, idx) => {
+              const isActive = currentMantra.id === m.id;
+              return (
+                <div
+                  key={m.id || idx}
+                  onClick={() => onSelectMantra(m)}
+                  className={`px-2.5 py-1.5 rounded-2xl border text-xs font-bold shrink-0 transition-all cursor-pointer flex items-center gap-1.5 shadow-2xs ${
+                    isActive
+                      ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white border-orange-500 ring-2 ring-amber-300'
+                      : 'bg-white border-orange-200 text-orange-950 hover:bg-orange-50'
+                  }`}
+                >
+                  <span>{deityConfig[m.deity]?.icon || '🔱'}</span>
+                  <span className="font-black max-w-[200px] truncate leading-snug py-0.5">{m.name}</span>
+                  {isActive && (
+                    <span className="text-xs bg-white text-orange-900 px-1 rounded-sm font-black uppercase">
+                      {isHi ? 'सक्रिय' : 'Active'}
+                    </span>
+                  )}
+                  {onRemoveMantra && (
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onRemoveMantra(m.id);
+                      }}
+                      className={`ml-0.5 p-0.5 rounded-full hover:bg-black/20 transition-all ${
+                        isActive ? 'text-white' : 'text-gray-400 hover:text-red-600'
+                      }`}
+                      title={isHi ? 'सूची से हटाएं' : 'Remove from playlist'}
+                    >
+                      <X className="w-3.5 h-3.5" />
+                    </button>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="bg-white/80 p-2.5 rounded-2xl border border-dashed border-orange-300 text-center text-xs text-orange-900 font-medium">
+            {isHi
+              ? 'वर्तमान में साधना सूची में कोई मंत्र चयनित नहीं है। नीचे दी गई सूची से किसी भी मंत्र के "+ जप में जोड़ें" बटन पर क्लिक करके जोड़ें।'
+              : 'No mantras currently selected in playlist. Click on any mantra below to add to sadhana.'}
+          </div>
+        )}
       </div>
 
       {/* TAB 1: CLASSICAL SANCTUARY */}
@@ -510,7 +556,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                   </div>
                   <button
                     onClick={() => handleMasterCategoryClick('all')}
-                    className={`text-[10px] font-bold px-2 py-0.5 rounded-lg transition-all ${
+                    className={`text-xs font-bold px-2 py-0.5 rounded-lg transition-all ${
                       masterCategory === 'all'
                         ? 'bg-orange-600 text-white shadow-2xs'
                         : 'bg-white text-orange-950 border border-orange-200 hover:bg-orange-100'
@@ -544,7 +590,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                           </h4>
                         </div>
                         <span
-                          className={`text-[9px] font-black px-1 rounded-full shrink-0 ${
+                          className={`text-xs font-black px-1 rounded-full shrink-0 ${
                             isSelected
                               ? 'bg-white/30 text-white'
                               : 'bg-orange-100 text-orange-900'
@@ -567,7 +613,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                   </span>
                   <button
                     onClick={() => handleSelectDeity('all')}
-                    className={`text-[10px] font-bold px-2 py-0.5 rounded-lg transition-all ${
+                    className={`text-xs font-bold px-2 py-0.5 rounded-lg transition-all ${
                       selectedDeity === 'all'
                         ? 'bg-orange-600 text-white'
                         : 'text-orange-700 hover:bg-orange-100'
@@ -600,7 +646,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                             {cfg.label ? cfg.label.split('(')[0] : d}
                           </span>
                           <span
-                            className={`text-[9px] px-1 py-0.2 rounded-full font-black ${
+                            className={`text-xs px-1 py-0.2 rounded-full font-black ${
                               isSelected ? 'bg-white/30 text-white' : 'bg-orange-200/80 text-orange-950'
                             }`}
                           >
@@ -634,6 +680,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                 const isExpanded = expandedMantraId === item.id;
                 const dCfg = deityConfig[item.deity] || deityConfig.shiva;
                 const cInfo = categoryInfo[item.category] || categoryInfo.naam_jaap;
+                const usage = getMantraUsageDetails(item, language);
 
                 return (
                   <React.Fragment key={item.id}>
@@ -658,22 +705,28 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                     <div className="flex items-center justify-between gap-1.5 mb-1.5 flex-wrap">
                       <div className="flex items-center gap-1.5 flex-wrap">
                         {/* 1. JIS BHAGWAN KA MANTRA HAI */}
-                        <span className="px-2 py-0.5 rounded-lg text-[10px] font-black bg-orange-100 text-orange-950 border border-orange-200 flex items-center gap-1">
+                        <span className="px-2 py-0.5 rounded-lg text-xs font-black bg-orange-100 text-orange-950 border border-orange-200 flex items-center gap-1">
                           <span>{dCfg?.icon || '🔱'}</span>
                           <span>{item.deityLabel || dCfg?.label}</span>
                         </span>
 
                         {/* 2. CATEGORY BADGE */}
-                        <span className={`px-2 py-0.5 rounded-lg text-[10px] font-bold border ${cInfo?.badgeColor}`}>
+                        <span className={`px-2 py-0.5 rounded-lg text-xs font-bold border ${cInfo?.badgeColor}`}>
                           {cInfo?.label}
                         </span>
 
                         {/* 3. SELECTED STATUS BADGE */}
                         {isSelectedInList && (
-                          <span className="px-2 py-0.5 rounded-lg text-[10px] font-black bg-emerald-100 text-emerald-900 border border-emerald-300">
+                          <span className="px-2 py-0.5 rounded-lg text-xs font-black bg-emerald-100 text-emerald-900 border border-emerald-300">
                             ✓ {isHi ? 'जप में शामिल' : 'In Playlist'}
                           </span>
                         )}
+
+                        {/* 4. PRACTICAL APPLICATION BADGE */}
+                        <span className={`px-2 py-0.5 rounded-lg text-xs font-black shadow-2xs flex items-center gap-1 ${usage.badgeBg}`}>
+                          <span>{usage.primaryTypeIcon}</span>
+                          <span>{usage.badgeText}</span>
+                        </span>
                       </div>
 
                       <div className="flex items-center gap-1.5">
@@ -698,46 +751,131 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                       {item.name}
                     </h3>
 
-                    {/* Verses Box */}
+                    {/* Verses Box with Easy Pronunciation Spacing */}
                     <div className="p-2.5 bg-amber-50/70 border border-orange-100 rounded-2xl my-1.5 max-h-36 overflow-y-auto scrollbar-thin">
-                      <p className="text-sm sm:text-base font-bold font-sanskrit text-amber-950 leading-relaxed whitespace-pre-line">
-                        {item.text}
+                      <p className="text-sm sm:text-base font-bold font-sanskrit text-amber-950 leading-loose whitespace-pre-line">
+                        {formatMantraForEasyRecitation(item.text)}
                       </p>
+                      {onOpenPronunciationStudio && (
+                        <div className="flex justify-end pt-1 mt-1 border-t border-amber-200/50">
+                          <button
+                            type="button"
+                            onClick={() => onOpenPronunciationStudio(item)}
+                            className="text-[11px] font-black text-amber-950 bg-amber-200/90 hover:bg-amber-300 px-2.5 py-0.5 rounded-full border border-amber-400 active:scale-95 transition-all cursor-pointer inline-flex items-center gap-1 shadow-2xs"
+                            title={isHi ? 'इस मंत्र का AI उच्चारण जांचें' : 'Check AI Pronunciation'}
+                          >
+                            <span>🎙️</span>
+                            <span>{isHi ? 'उच्चारण जांचें' : 'Voice Test'}</span>
+                          </button>
+                        </div>
+                      )}
                     </div>
 
-                    {/* Meaning */}
-                    {item.meaning && (
-                      <p className="text-xs text-gray-600 italic my-1 line-clamp-2">{item.meaning}</p>
-                    )}
+                    {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
+                    {(() => {
+                      const spiritual = getMantraSpiritualDetails(item, language);
+                      return (
+                        <div className="my-2 p-2.5 rounded-2xl bg-gradient-to-br from-amber-50/90 via-orange-50/70 to-amber-50/90 border border-amber-300/80 space-y-1.5 shadow-2xs">
+                          {/* 1. MILNE WALE LABH */}
+                          <div className="text-xs leading-snug">
+                            <span className="font-black text-emerald-950 flex items-center gap-1 mb-0.5">
+                              <span>🌿</span>
+                              <span>{isHi ? 'जप करने से मिलने वाले लाभ:' : 'Spiritual Benefits:'}</span>
+                            </span>
+                            <p className="text-[11px] sm:text-xs font-semibold text-emerald-900 pl-4 leading-relaxed">
+                              {spiritual.benefits}
+                            </p>
+                          </div>
+
+                          {/* 2. JAP SIMA & KITNE DIN */}
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 pt-1.5 border-t border-amber-200/70 text-xs">
+                            <div className="bg-white/95 p-1.5 rounded-xl border border-purple-200 flex items-center justify-between gap-1 shadow-2xs">
+                              <span className="font-black text-purple-950 flex items-center gap-1 text-[11px] shrink-0">
+                                <span>🎯</span>
+                                <span>{isHi ? 'जप सीमा:' : 'Count Limit:'}</span>
+                              </span>
+                              <span className="text-[11px] font-black text-purple-900 bg-purple-50 px-2 py-0.5 rounded-md border border-purple-200 text-right leading-snug">
+                                {spiritual.jaapSima}
+                              </span>
+                            </div>
+
+                            <div className="bg-white/95 p-1.5 rounded-xl border border-amber-300 flex items-center justify-between gap-1 shadow-2xs">
+                              <span className="font-black text-amber-950 flex items-center gap-1 text-[11px] shrink-0">
+                                <span>⏳</span>
+                                <span>{isHi ? 'कितने दिन करें:' : 'Duration:'}</span>
+                              </span>
+                              <span className="text-[11px] font-black text-amber-900 bg-amber-50 px-2 py-0.5 rounded-md border border-amber-300 text-right leading-snug">
+                                {spiritual.kitneDin}
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    })()}
 
                     {/* Expandable Siddhi Vidhi & Guidelines */}
                     {isExpanded && (
                       <div className="mt-2 pt-2 border-t border-orange-200/60 space-y-2 text-xs text-gray-800 animate-fadeIn">
+                        {/* 4 SACRED USAGE PILLARS */}
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 p-2 rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-300">
+                          <div className="bg-white/90 p-2 rounded-xl border border-blue-200">
+                            <span className="font-black text-blue-950 flex items-center gap-1 mb-0.5">
+                              <span>🧠</span>
+                              <span>{isHi ? 'कंठस्थ (याद) करें:' : 'Memorization Guide:'}</span>
+                            </span>
+                            <p className="text-[11px] text-blue-900 leading-tight">{usage.memorizeGuide}</p>
+                          </div>
+
+                          <div className="bg-white/90 p-2 rounded-xl border border-emerald-200">
+                            <span className="font-black text-emerald-950 flex items-center gap-1 mb-0.5">
+                              <span>🚪</span>
+                              <span>{isHi ? 'कार्य पूर्व बोलें:' : 'Pre-Work Recitation:'}</span>
+                            </span>
+                            <p className="text-[11px] text-emerald-900 leading-tight">{usage.preTaskGuide}</p>
+                          </div>
+
+                          <div className="bg-white/90 p-2 rounded-xl border border-purple-200">
+                            <span className="font-black text-purple-950 flex items-center gap-1 mb-0.5">
+                              <span>🌟</span>
+                              <span>{isHi ? 'सतत गुंजन (पॉजिटिव ऑरा):' : 'Positive Aura Humming:'}</span>
+                            </span>
+                            <p className="text-[11px] text-purple-900 leading-tight">{usage.auraHummingGuide}</p>
+                          </div>
+
+                          <div className="bg-white/90 p-2 rounded-xl border border-amber-200">
+                            <span className="font-black text-amber-950 flex items-center gap-1 mb-0.5">
+                              <span>📿</span>
+                              <span>{isHi ? 'माला जप विधान:' : 'Rosary Japa:'}</span>
+                            </span>
+                            <p className="text-[11px] text-amber-900 leading-tight">{usage.japaGuide}</p>
+                          </div>
+                        </div>
+
                         {/* Metadata Strip inside expanded */}
                         {(item.sthan || item.mudra || item.bestTiming || item.pujaSamagri || item.samagri) && (
-                          <div className="grid grid-cols-2 gap-1.5 p-2 rounded-xl bg-orange-50/80 border border-orange-200 text-[10px]">
+                          <div className="grid grid-cols-2 gap-1.5 p-2 rounded-xl bg-orange-50/80 border border-orange-200 text-xs">
                             {item.sthan && (
                               <div className="flex items-start gap-1 text-gray-700">
                                 <span className="shrink-0 font-bold text-orange-900">🏛️ {isHi ? 'स्थान:' : 'Place:'}</span>
-                                <span className="font-semibold truncate">{item.sthan}</span>
+                                <span className="font-semibold leading-snug">{item.sthan}</span>
                               </div>
                             )}
                             {item.mudra && (
                               <div className="flex items-start gap-1 text-gray-700">
                                 <span className="shrink-0 font-bold text-orange-900">🧘‍♂️ {isHi ? 'मुद्रा:' : 'Mudra:'}</span>
-                                <span className="font-semibold truncate">{item.mudra}</span>
+                                <span className="font-semibold leading-snug">{item.mudra}</span>
                               </div>
                             )}
                             {item.bestTiming && (
                               <div className="flex items-start gap-1 text-gray-700">
                                 <span className="shrink-0 font-bold text-orange-900">⏰ {isHi ? 'समय:' : 'Time:'}</span>
-                                <span className="font-semibold truncate">{item.bestTiming}</span>
+                                <span className="font-semibold leading-snug">{item.bestTiming}</span>
                               </div>
                             )}
                             {(item.pujaSamagri || item.samagri) && (
                               <div className="flex items-start gap-1 text-gray-700">
                                 <span className="shrink-0 font-bold text-orange-900">🪔 {isHi ? 'सामग्री:' : 'Items:'}</span>
-                                <span className="font-semibold truncate">{item.pujaSamagri || item.samagri}</span>
+                                <span className="font-semibold leading-snug">{item.pujaSamagri || item.samagri}</span>
                               </div>
                             )}
                           </div>
@@ -970,7 +1108,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
               rows={2}
               placeholder={
                 isHi
-                  ? 'उदा. नित्य पूर्व दिशा की ओर मुख कर ११ माला जपें।'
+                  ? 'उदा. नित्य पूर्व दिशा की ओर मुख कर 11 माला जपें।'
                   : 'e.g. Chant 11 malas daily facing East.'
               }
               value={customSiddhiVidhi}

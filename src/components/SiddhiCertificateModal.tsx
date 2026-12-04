@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { UserProfile, MantraItem } from '../types';
 import { DEITY_CONFIG, DEITY_CONFIG_EN } from '../data/mantraDatabase';
 import { getTranslations } from '../utils/i18n';
@@ -46,7 +46,7 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-black/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 select-none animate-fadeIn">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl border-4 border-amber-500/80 shadow-2xl p-5 sm:p-7 relative overflow-hidden flex flex-col text-center">
         {/* Background Auspicious Watermark */}
         <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none text-9xl">
@@ -63,10 +63,16 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
 
         {/* Certificate Outer Border Frame */}
         <div className="border-2 border-dashed border-amber-600/50 p-4 sm:p-5 rounded-2xl bg-gradient-to-b from-amber-50/60 via-orange-50/30 to-amber-50/60">
-          {/* Header */}
-          <div className="text-center mb-3">
-            <span className="text-3xl">🔱</span>
-            <h2 className="text-xl sm:text-2xl font-bold font-sanskrit text-orange-950 mt-1">
+          {/* Header with Satvik App Logo Emblem */}
+          <div className="text-center mb-3 flex flex-col items-center">
+            <div className="w-14 h-14 rounded-2xl p-0.5 bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-500 shadow-md ring-2 ring-yellow-200/90 mb-1.5">
+              <img
+                src="/logo.png?v=5"
+                alt="Aastha Logo"
+                className="w-full h-full object-contain rounded-2xl drop-shadow-md"
+              />
+            </div>
+            <h2 className="text-xl sm:text-2xl font-bold font-sanskrit text-orange-950 mt-0.5">
               {t.certTitle}
             </h2>
             <p className="text-[11px] text-orange-800 font-semibold tracking-wider">
@@ -91,7 +97,7 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
 
           {/* Mantra Box */}
           <div className="bg-white/90 border border-orange-200 rounded-xl p-3 mb-3 shadow-inner">
-            <span className="text-[10px] text-gray-500 block mb-1">
+            <span className="text-xs text-gray-500 block mb-1">
               {t.certMantraChanted}
             </span>
             <p className="text-sm font-bold font-sanskrit text-amber-950">
@@ -102,7 +108,7 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
           {/* Stats Badges */}
           <div className="grid grid-cols-2 gap-2 text-left mb-3">
             <div className="bg-orange-100/70 p-2.5 rounded-xl border border-orange-200">
-              <span className="text-[10px] text-orange-800 block">
+              <span className="text-xs text-orange-800 block">
                 {t.certTotalChants}
               </span>
               <strong className="text-base text-orange-950 font-bold">
@@ -111,7 +117,7 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
             </div>
 
             <div className="bg-amber-100/70 p-2.5 rounded-xl border border-amber-200">
-              <span className="text-[10px] text-amber-800 block">
+              <span className="text-xs text-amber-800 block">
                 {t.certIshtdev}:
               </span>
               <strong className="text-sm text-amber-950 font-bold flex items-center gap-1">

@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { MantraItem, UserProfile, LanguageCode } from '../types';
-import { getDetailedMantraGuide } from '../utils/mantraGuideHelper';
+import { getDetailedMantraGuide, getMantraUsageDetails, getMantraSpiritualDetails } from '../utils/mantraGuideHelper';
 import { ttsEngine } from '../utils/ttsEngine';
 import { KarMalaMudraGuide } from './KarMalaMudraGuide';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import {
   Volume2,
   VolumeX,
@@ -27,6 +28,7 @@ interface MantraGuidePageProps {
   onProceedToSetup: () => void;
   onProceedToJaap: () => void;
   onBackToMantraSelect: () => void;
+  onOpenPronunciationStudio?: (m: MantraItem) => void;
   language?: LanguageCode;
 }
 
@@ -36,9 +38,11 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
   onProceedToSetup,
   onProceedToJaap,
   onBackToMantraSelect,
+  onOpenPronunciationStudio,
   language = 'hi'
 }) => {
-  const isHi = language === 'hi';
+  const { isHi: ctxIsHi, localize } = useAppLanguage();
+  const isHi = language === 'hi' && ctxIsHi;
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [isPlayingDhyan, setIsPlayingDhyan] = useState(false);
   const [guideTab, setGuideTab] = useState<'pujan' | 'siddhi'>('pujan');
@@ -120,7 +124,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
           <span className="px-2.5 py-0.5 rounded-full bg-black/25 backdrop-blur-xs text-[11px] font-black tracking-wide border border-white/20">
             🔱 {mantra.deityLabel}
           </span>
-          <span className="px-2.5 py-0.5 rounded-full bg-amber-400/90 text-orange-950 text-[10px] font-black tracking-wider shadow-xs">
+          <span className="px-2.5 py-0.5 rounded-full bg-amber-400/90 text-orange-950 text-xs font-black tracking-wider shadow-xs">
             {mantra.categoryLabel}
           </span>
         </div>
@@ -135,16 +139,113 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
           <p className="font-sanskrit text-base sm:text-lg text-center leading-relaxed font-bold tracking-wide text-amber-50 drop-shadow-xs whitespace-pre-line">
             {mantra.text}
           </p>
+
+          {onOpenPronunciationStudio && (
+            <div className="flex justify-center mt-3 pt-2 border-t border-amber-300/20">
+              <button
+                type="button"
+                onClick={() => onOpenPronunciationStudio(mantra)}
+                className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:brightness-105 text-stone-950 font-black text-xs shadow-md active:scale-95 transition-all inline-flex items-center gap-1.5 cursor-pointer"
+              >
+                <span>🎙️</span>
+                <span>{isHi ? 'इस मंत्र का AI उच्चारण परखें' : 'Check AI Pronunciation'}</span>
+              </button>
+            </div>
+          )}
         </div>
 
-        {/* Meaning */}
-        {mantra.meaning && (
-          <div className="mt-3 pt-2.5 border-t border-white/20 text-xs leading-relaxed text-amber-100/95 font-medium bg-black/15 p-2.5 rounded-xl">
-            <strong className="text-amber-200 block mb-0.5 font-bold">✨ {isHi ? 'पावन अर्थ व महात्म्य:' : 'Sacred Meaning:'}</strong>
-            <p>{mantra.meaning}</p>
-          </div>
-        )}
+        {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
+        {(() => {
+          const spiritual = getMantraSpiritualDetails(mantra, language);
+          return (
+            <div className="mt-3 pt-2.5 border-t border-white/20 text-xs leading-relaxed text-amber-100/95 font-medium bg-black/25 p-3 rounded-2xl space-y-2 border border-amber-300/20">
+              <div>
+                <span className="text-emerald-300 font-black flex items-center gap-1 mb-0.5">
+                  <span>🌿</span>
+                  <span>{isHi ? 'जप करने से मिलने वाले लाभ:' : 'Spiritual Benefits:'}</span>
+                </span>
+                <p className="text-stone-200 pl-4 font-medium leading-relaxed">
+                  {localize(spiritual.benefits)}
+                </p>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2 border-t border-white/10 text-xs">
+                <div className="bg-black/30 p-2 rounded-xl border border-purple-400/30">
+                  <span className="text-purple-300 font-black block">🎯 {isHi ? 'जप सीमा:' : 'Count Limit:'}</span>
+                  <span className="text-amber-200 font-semibold">{localize(spiritual.jaapSima)}</span>
+                </div>
+                <div className="bg-black/30 p-2 rounded-xl border border-amber-400/30">
+                  <span className="text-amber-300 font-black block">⏳ {isHi ? 'कितने दिन करना चाहिए:' : 'Duration:'}</span>
+                  <span className="text-amber-200 font-semibold">{localize(spiritual.kitneDin)}</span>
+                </div>
+              </div>
+            </div>
+          );
+        })()}
       </div>
+
+      {/* 2.5 SACRED MANTRA APPLICATION & AURA GUIDANCE */}
+      {(() => {
+        const usage = getMantraUsageDetails(mantra, language);
+        return (
+          <div className="mb-3 p-3.5 bg-gradient-to-br from-amber-50 to-orange-50 border-2 border-amber-300 rounded-3xl shadow-sm space-y-2.5">
+            <div className="flex items-center justify-between flex-wrap gap-1">
+              <span className="text-xs font-black text-amber-950 flex items-center gap-1.5">
+                <span>{usage.primaryTypeIcon}</span>
+                <span>{isHi ? 'मंत्र साधना एवं व्यावहारिक उपयोग निर्देश:' : 'Sacred Application & Aura Guide:'}</span>
+              </span>
+              <span className={`text-[11px] font-black px-2.5 py-0.5 rounded-full shadow-2xs ${usage.badgeBg}`}>
+                {usage.badgeText}
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              {/* 1. कंठस्थ (याद) करने योग्य */}
+              <div className="bg-white/95 p-2.5 rounded-2xl border border-blue-200 shadow-2xs space-y-1">
+                <div className="font-black text-blue-950 flex items-center gap-1">
+                  <span>🧠</span>
+                  <span>{isHi ? 'कंठस्थ (याद) करने का विधान:' : 'Memorization Guide:'}</span>
+                </div>
+                <p className="text-[11px] text-blue-900 leading-relaxed font-medium">
+                  {localize(usage.memorizeGuide)}
+                </p>
+              </div>
+
+              {/* 2. कार्य पूर्व मानसिक स्मरण */}
+              <div className="bg-white/95 p-2.5 rounded-2xl border border-emerald-200 shadow-2xs space-y-1">
+                <div className="font-black text-emerald-950 flex items-center gap-1">
+                  <span>🚪</span>
+                  <span>{isHi ? 'कार्य पूर्व मानसिक स्मरण:' : 'Pre-Work Mental Recitation:'}</span>
+                </div>
+                <p className="text-[11px] text-emerald-900 leading-relaxed font-medium">
+                  {localize(usage.preTaskGuide)}
+                </p>
+              </div>
+
+              {/* 3. सतत गुंजन व ऑरा सुरक्षा */}
+              <div className="bg-white/95 p-2.5 rounded-2xl border border-purple-200 shadow-2xs space-y-1">
+                <div className="font-black text-purple-950 flex items-center gap-1">
+                  <span>🌟</span>
+                  <span>{isHi ? 'सतत गुंजन (पॉजिटिव ऑरा कवच):' : 'Aura & Positive Energy Humming:'}</span>
+                </div>
+                <p className="text-[11px] text-purple-900 leading-relaxed font-medium">
+                  {localize(usage.auraHummingGuide)}
+                </p>
+              </div>
+
+              {/* 4. माला पर नित्य जप */}
+              <div className="bg-white/95 p-2.5 rounded-2xl border border-amber-200 shadow-2xs space-y-1">
+                <div className="font-black text-amber-950 flex items-center gap-1">
+                  <span>📿</span>
+                  <span>{isHi ? 'माला जप विधान:' : 'Rosary Japa Rules:'}</span>
+                </div>
+                <p className="text-[11px] text-amber-900 leading-relaxed font-medium">
+                  {localize(usage.japaGuide)}
+                </p>
+              </div>
+            </div>
+          </div>
+        );
+      })()}
 
       {/* 3. DUAL WORKFLOW TABS: PUJAN & DHYAN vs SIDDHI ANUSHTHAN */}
       <div className="w-full grid grid-cols-2 gap-1.5 p-1.5 bg-orange-100/90 rounded-2xl border border-orange-300/80 mb-3 text-xs font-black">
@@ -186,9 +287,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '१. पवित्रीकरण एवं आचमन विधि' : '1. Purification & Achaman'}
+                  {isHi ? '1. पवित्रीकरण एवं आचमन विधि' : '1. Purification & Achaman'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'जप से पूर्व बाह्य व आंतरिक शुद्धि का विधान' : 'Purifying body and mind before chanting'}
                 </p>
               </div>
@@ -196,7 +297,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
 
             <div className="space-y-2 text-xs">
               <div className="bg-orange-50/70 p-2.5 rounded-xl border border-orange-200">
-                <span className="text-[10px] font-bold text-orange-800 uppercase block mb-1">
+                <span className="text-xs font-bold text-orange-800 uppercase block mb-1">
                   {isHi ? 'पवित्रीकरण मंत्र (जल अपने ऊपर छिड़कें):' : 'Purification Mantra:'}
                 </span>
                 <p className="font-sanskrit font-bold text-orange-950 text-sm leading-relaxed">
@@ -205,8 +306,8 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </div>
 
               <div className="bg-amber-50/70 p-2.5 rounded-xl border border-amber-200">
-                <span className="text-[10px] font-bold text-amber-800 uppercase block mb-1">
-                  {isHi ? 'आचमन विधि (दाहिने हाथ से ३ बार जल ग्रहण):' : 'Achaman Ritual:'}
+                <span className="text-xs font-bold text-amber-800 uppercase block mb-1">
+                  {isHi ? 'आचमन विधि (दाहिने हाथ से 3 बार जल ग्रहण):' : 'Achaman Ritual:'}
                 </span>
                 <p className="font-medium text-orange-950 whitespace-pre-line leading-relaxed text-[11px]">
                   {guide.achamanVidhi}
@@ -223,9 +324,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '२. दीप प्रज्ज्वलन एवं आसन वंदना' : '2. Lighting Lamp & Asan Prayer'}
+                  {isHi ? '2. दीप प्रज्ज्वलन एवं आसन वंदना' : '2. Lighting Lamp & Asan Prayer'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'साक्षी दीपक व पृथ्वी माता की प्रार्थना' : 'Invoking divine light and sacred ground'}
                 </p>
               </div>
@@ -233,7 +334,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
 
             <div className="space-y-2 text-xs">
               <div className="bg-amber-50/70 p-2.5 rounded-xl border border-amber-200">
-                <span className="text-[10px] font-bold text-amber-800 uppercase block mb-1">
+                <span className="text-xs font-bold text-amber-800 uppercase block mb-1">
                   {isHi ? 'दीप ज्योति मंत्र (दीपक जलाते समय बोलें):' : 'Lamp Invocation:'}
                 </span>
                 <p className="font-sanskrit font-bold text-amber-950 text-sm leading-relaxed">
@@ -242,7 +343,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </div>
 
               <div className="bg-orange-50/70 p-2.5 rounded-xl border border-orange-200">
-                <span className="text-[10px] font-bold text-orange-800 uppercase block mb-1">
+                <span className="text-xs font-bold text-orange-800 uppercase block mb-1">
                   {isHi ? 'भूमि व आसन प्रार्थना:' : 'Earth & Seating Prayer:'}
                 </span>
                 <p className="font-sanskrit font-bold text-orange-950 text-sm leading-relaxed">
@@ -260,9 +361,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '३. दैनिक स्वनाम व गोत्र संकल्प' : '3. Personalized Daily Sankalp'}
+                  {isHi ? '3. दैनिक स्वनाम व गोत्र संकल्प' : '3. Personalized Daily Sankalp'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'बिना संकल्प के जप का फल पूर्ण नहीं होता' : 'Sanctifying your chanting with personal intent'}
                 </p>
               </div>
@@ -291,9 +392,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
                 </span>
                 <div>
                   <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                    {isHi ? '४. इष्टदेव ध्यान श्लोक एवं स्वरूप चिंतन' : '4. Deity Dhyan & Inner Visualization'}
+                    {isHi ? '4. इष्टदेव ध्यान श्लोक एवं स्वरूप चिंतन' : '4. Deity Dhyan & Inner Visualization'}
                   </h3>
-                  <p className="text-[10px] text-gray-500">
+                  <p className="text-xs text-gray-500">
                     {isHi ? 'नेत्र बंद कर हृदय में इष्टदेव का साक्षात दर्शन करें' : 'Visualizing the divine form in your spiritual heart'}
                   </p>
                 </div>
@@ -322,9 +423,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '५. जप समर्पण एवं क्षमा प्रार्थना' : '5. Jap Samarpan & Forgiveness'}
+                  {isHi ? '5. जप समर्पण एवं क्षमा प्रार्थना' : '5. Jap Samarpan & Forgiveness'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'जप समाप्ति पर माला को मस्तक से लगाकर बोलें' : 'Dedication and seeking forgiveness at completion'}
                 </p>
               </div>
@@ -332,7 +433,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
 
             <div className="space-y-2 text-xs">
               <div className="bg-emerald-50/60 p-2.5 rounded-xl border border-emerald-200">
-                <span className="text-[10px] font-bold text-emerald-800 uppercase block mb-1">
+                <span className="text-xs font-bold text-emerald-800 uppercase block mb-1">
                   {isHi ? 'जप समर्पण श्लोक (प्रभु चरणों में जप अर्पण):' : 'Samarpan Shloka:'}
                 </span>
                 <p className="font-sanskrit font-bold text-emerald-950 text-sm leading-relaxed whitespace-pre-line">
@@ -341,7 +442,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </div>
 
               <div className="bg-orange-50/60 p-2.5 rounded-xl border border-orange-200">
-                <span className="text-[10px] font-bold text-orange-800 uppercase block mb-1">
+                <span className="text-xs font-bold text-orange-800 uppercase block mb-1">
                   {isHi ? 'क्षमा प्रार्थना (त्रुटियों हेतु क्षमा याचना):' : 'Kshama Prarthana:'}
                 </span>
                 <p className="font-sanskrit font-bold text-orange-950 text-sm leading-relaxed whitespace-pre-line">
@@ -362,9 +463,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '१. साधना स्थान, आसन व ध्यान मुद्रा' : '1. Sacred Place, Asan & Mudra'}
+                  {isHi ? '1. साधना स्थान, आसन व ध्यान मुद्रा' : '1. Sacred Place, Asan & Mudra'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'शास्त्र सम्मत स्थान, मुद्रा व ऊर्जा संचय हेतु आसन' : 'Scriptural place, mudra, and direction'}
                 </p>
               </div>
@@ -372,7 +473,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
               <div className="bg-orange-50/70 p-2.5 rounded-xl border border-orange-100">
-                <span className="text-[10px] font-bold text-orange-800 uppercase block mb-0.5">
+                <span className="text-xs font-bold text-orange-800 uppercase block mb-0.5">
                   🏛️ {isHi ? 'साधना का श्रेष्ठ स्थान:' : 'Sacred Place:'}
                 </span>
                 <p className="font-bold text-orange-950">
@@ -381,7 +482,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </div>
 
               <div className="bg-amber-50/70 p-2.5 rounded-xl border border-amber-100">
-                <span className="text-[10px] font-bold text-amber-800 uppercase block mb-0.5">
+                <span className="text-xs font-bold text-amber-800 uppercase block mb-0.5">
                   🧘‍♂️ {isHi ? 'ध्यान मुद्रा व बैठने की स्थिति:' : 'Mudra & Posture:'}
                 </span>
                 <p className="font-bold text-amber-950">
@@ -390,22 +491,22 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </div>
 
               <div className="bg-orange-50/70 p-2.5 rounded-xl border border-orange-100">
-                <span className="text-[10px] font-bold text-orange-800 uppercase block mb-0.5">
+                <span className="text-xs font-bold text-orange-800 uppercase block mb-0.5">
                   🪑 {isHi ? 'उपयुक्त आसन व रंग:' : 'Asan & Color:'}
                 </span>
                 <p className="font-bold text-orange-950">{guide.aasan}</p>
-                <span className="text-[10px] text-gray-500 mt-0.5 block">
+                <span className="text-xs text-gray-500 mt-0.5 block">
                   {isHi ? `पसंदीदा रंग: ${guide.aasanColor}` : `Color: ${guide.aasanColor}`}
                 </span>
               </div>
 
               <div className="bg-amber-50/70 p-2.5 rounded-xl border border-amber-100">
-                <span className="text-[10px] font-bold text-amber-800 uppercase block mb-0.5 flex items-center gap-1">
+                <span className="text-xs font-bold text-amber-800 uppercase block mb-0.5 flex items-center gap-1">
                   <Compass className="w-3 h-3 text-amber-700" />
                   <span>{isHi ? 'मुख की दिशा:' : 'Facing Direction:'}</span>
                 </span>
                 <p className="font-bold text-amber-950">{guide.disha}</p>
-                <span className="text-[10px] text-gray-500 mt-0.5 block">
+                <span className="text-xs text-gray-500 mt-0.5 block">
                   {isHi ? 'रीढ़ की हड्डी सीधी रखकर बैठें' : 'Keep spine straight'}
                 </span>
               </div>
@@ -418,7 +519,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               className="mt-3 w-full py-2.5 px-3 rounded-xl bg-gradient-to-r from-orange-600 via-amber-600 to-orange-700 text-white font-black text-xs shadow hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-1.5 ring-1 ring-orange-400"
             >
               <span>🖐️</span>
-              <span>{isHi ? '१०८ करमाला, ४ दिव्य आसन व ८ मुद्रा सचित्र गाइड देखें ❯' : 'View Illustrated 108 Kar-Mala, 4 Asanas & 8 Mudras Guide ❯'}</span>
+              <span>{isHi ? '108 करमाला, 4 दिव्य आसन व 8 मुद्रा सचित्र गाइड देखें ❯' : 'View Illustrated 108 Kar-Mala, 4 Asanas & 8 Mudras Guide ❯'}</span>
             </button>
           </div>
 
@@ -430,9 +531,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '२. सर्वोत्तम समय व शुभ मुहूर्त' : '2. Best Timing & Muhurat'}
+                  {isHi ? '2. सर्वोत्तम समय व शुभ मुहूर्त' : '2. Best Timing & Muhurat'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'जब मंत्र जप का फल सहस्त्र गुना बढ़ जाता है' : 'When mantra chanting yields highest power'}
                 </p>
               </div>
@@ -469,9 +570,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '३. मंत्र सिद्धि ज्ञान व जप संख्या' : '3. Mantra Siddhi Target & Chants'}
+                  {isHi ? '3. मंत्र सिद्धि ज्ञान व जप संख्या' : '3. Mantra Siddhi Target & Chants'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'मंत्र को जाग्रत व चैतन्य करने का शास्त्र सम्मत विधान' : 'Scriptural method to awaken the mantra'}
                 </p>
               </div>
@@ -480,14 +581,14 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
             <div className="space-y-2 text-xs">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 <div className="bg-purple-50/70 p-2.5 rounded-xl border border-purple-100">
-                  <span className="text-[10px] font-bold text-purple-800 uppercase block mb-0.5">
+                  <span className="text-xs font-bold text-purple-800 uppercase block mb-0.5">
                     {isHi ? 'सिद्धि हेतु कुल जप:' : 'Total Siddhi Chants:'}
                   </span>
                   <p className="font-bold text-purple-950">{guide.siddhiCount}</p>
                 </div>
 
                 <div className="bg-indigo-50/70 p-2.5 rounded-xl border border-indigo-100">
-                  <span className="text-[10px] font-bold text-indigo-800 uppercase block mb-0.5">
+                  <span className="text-xs font-bold text-indigo-800 uppercase block mb-0.5">
                     {isHi ? 'अनुष्ठान अवधि:' : 'Anushthan Duration:'}
                   </span>
                   <p className="font-bold text-indigo-950">{guide.anushthanDays}</p>
@@ -522,9 +623,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '४. साधना के अनिवार्य नियम (यम-नियम)' : '4. Essential Discipline'}
+                  {isHi ? '4. साधना के अनिवार्य नियम (यम-नियम)' : '4. Essential Discipline'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'नियम पालन से ही मंत्र में तेज और शीघ्र फल की प्राप्ति होती है' : 'Discipline unlocks divine potency'}
                 </p>
               </div>
@@ -548,9 +649,9 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               </span>
               <div>
                 <h3 className="text-xs sm:text-sm font-black text-orange-950">
-                  {isHi ? '५. उपयुक्त माला व पूजन सामग्री' : '5. Sacred Mala & Offerings'}
+                  {isHi ? '5. उपयुक्त माला व पूजन सामग्री' : '5. Sacred Mala & Offerings'}
                 </h3>
-                <p className="text-[10px] text-gray-500">
+                <p className="text-xs text-gray-500">
                   {isHi ? 'मनकों की शक्ति और शुद्ध सामग्रियां' : 'Proper beads and sacred offerings'}
                 </p>
               </div>

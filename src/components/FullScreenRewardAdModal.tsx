@@ -51,7 +51,7 @@ export const FullScreenRewardAdModal: React.FC<FullScreenRewardAdModalProps> = (
         <div className="flex items-center gap-2">
           <span className="text-xl">🪔</span>
           <div>
-            <span className="text-[10px] font-black uppercase tracking-widest text-amber-300 block">
+            <span className="text-xs font-black uppercase tracking-widest text-amber-300 block">
               {language === 'hi' ? 'प्रायोजित विज्ञापन • साधना अनलॉक' : 'SPONSORED AD • UNLOCKING SADHANA'}
             </span>
             <h3 className="text-xs sm:text-sm font-bold text-orange-200">
@@ -94,14 +94,14 @@ export const FullScreenRewardAdModal: React.FC<FullScreenRewardAdModalProps> = (
               <span className="text-xs text-amber-200 font-bold mt-2">दिव्य रुद्राक्ष</span>
             </div>
           )}
-          <div className="absolute top-2 right-2 px-2.5 py-0.5 rounded-full bg-amber-500 text-amber-950 text-[10px] font-black uppercase tracking-wider shadow">
+          <div className="absolute top-2 right-2 px-2.5 py-0.5 rounded-full bg-amber-500 text-amber-950 text-xs font-black uppercase tracking-wider shadow">
             {product.badge || (language === 'hi' ? 'विशेष सात्विक' : 'Special')}
           </div>
         </div>
 
         <div className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-orange-900/40 border border-orange-600/40 text-amber-300 text-xs font-bold mb-2">
           <ShieldCheck className="w-3.5 h-3.5 text-green-400" />
-          <span>{language === 'hi' ? '१००% शुद्ध एवं प्राण-प्रतिष्ठित सामग्री' : '100% Authentic Sacred Essentials'}</span>
+          <span>{language === 'hi' ? '100% शुद्ध एवं प्राण-प्रतिष्ठित सामग्री' : '100% Authentic Sacred Essentials'}</span>
         </div>
 
         <h2 className="text-lg sm:text-xl font-bold text-amber-100 mb-1 leading-snug">
@@ -137,8 +137,13 @@ export const FullScreenRewardAdModal: React.FC<FullScreenRewardAdModalProps> = (
       {/* Bottom Unlock Button */}
       <div className="pt-2 border-t border-orange-500/30">
         <button
-          onClick={onRewardComplete}
-          className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 via-teal-600 to-green-700 text-white font-black text-base shadow-2xl hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2 ring-2 ring-emerald-400"
+          onClick={() => { if (canSkip) onRewardComplete(); }}
+          disabled={!canSkip}
+          className={`w-full py-3.5 rounded-2xl text-white font-black text-base shadow-2xl transition-all flex items-center justify-center gap-2 ring-2 ${
+            canSkip
+              ? 'bg-gradient-to-r from-emerald-600 via-teal-600 to-green-700 hover:brightness-105 active:scale-95 ring-emerald-400 cursor-pointer'
+              : 'bg-gray-600/70 ring-gray-500/40 cursor-not-allowed opacity-75'
+          }`}
         >
           <Sparkles className="w-5 h-5 text-amber-300" />
           <span>{language === 'hi' ? 'साधना कक्ष में प्रवेश करें 🔱' : 'Enter Sacred Jaap Sanctuary 🔱'}</span>

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+﻿import React, { useState, useEffect, useRef } from 'react';
 import { X, Calendar, Clock, Flame, CheckCircle2, Award, Sparkles, TrendingUp, RefreshCw, ChevronRight, Download, Upload, ShieldCheck, Database } from 'lucide-react';
 import { sadhanaHistoryManager, JapaHistoryEntry, ActiveSankalp } from '../utils/sadhanaHistoryManager';
 import { UserProfile, LanguageCode } from '../types';
@@ -120,7 +120,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/70 backdrop-blur-md animate-fadeIn">
-      <div className="relative w-full max-w-lg bg-gradient-to-b from-[#180A2D] via-[#100620] to-[#0A0414] text-white rounded-3xl border border-amber-500/30 shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+      <div className="relative w-full max-w-lg bg-gradient-to-b from-[#180A2D] via-[#100620] to-[#0A0414] text-white rounded-3xl border border-amber-500/30 shadow-2xl overflow-hidden flex flex-col h-full">
         
         {/* Modal Top Header */}
         <div className="relative px-5 pt-5 pb-4 bg-gradient-to-r from-orange-900/40 via-amber-900/30 to-purple-950/50 border-b border-amber-500/20 flex items-center justify-between">
@@ -130,7 +130,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-[10px] font-black uppercase tracking-widest text-amber-400 bg-amber-950/60 px-2 py-0.5 rounded-full border border-amber-500/30">
+                <span className="text-xs font-black uppercase tracking-widest text-amber-400 bg-amber-950/60 px-2 py-0.5 rounded-full border border-amber-500/30">
                   {isHi ? 'साधना पंजिका' : 'SADHANA JOURNAL'}
                 </span>
                 <span className="flex items-center gap-1 text-[11px] text-emerald-400 font-bold">
@@ -139,7 +139,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                 </span>
               </div>
               <h2 className="text-lg font-black text-amber-100 mt-0.5">
-                {userProfile.name} {isHi ? 'जी का जाप इतिहास' : "'s Chanting History"}
+                {userProfile.name} {isHi ? 'का जाप इतिहास' : "'s Chanting History"}
               </h2>
             </div>
           </div>
@@ -154,27 +154,27 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
         {/* Quick KPI Cards Bar */}
         <div className="p-4 grid grid-cols-3 gap-2 bg-black/30 border-b border-white/5">
           <div className="bg-amber-950/30 border border-amber-500/25 rounded-2xl p-2.5 text-center">
-            <span className="text-[10px] text-amber-300/80 font-bold block">{isHi ? 'आज का जाप' : 'Today'}</span>
+            <span className="text-xs text-amber-300/80 font-bold block">{isHi ? 'आज का जाप' : 'Today'}</span>
             <span className="text-xl font-black text-amber-300 font-mono mt-0.5 block">
               {todayStats.malas} <span className="text-xs font-medium text-amber-400/80">{isHi ? 'माला' : 'malas'}</span>
             </span>
-            <span className="text-[9px] text-amber-200/60">({todayStats.beads} {isHi ? 'मंत्र' : 'beads'})</span>
+            <span className="text-xs text-amber-200/60">({todayStats.beads} {isHi ? 'मंत्र' : 'beads'})</span>
           </div>
 
           <div className="bg-orange-950/30 border border-orange-500/25 rounded-2xl p-2.5 text-center">
-            <span className="text-[10px] text-orange-300/80 font-bold block">{isHi ? 'कुल मालाएं' : 'Total Malas'}</span>
+            <span className="text-xs text-orange-300/80 font-bold block">{isHi ? 'कुल मालाएं' : 'Total Malas'}</span>
             <span className="text-xl font-black text-orange-300 font-mono mt-0.5 block">
               {userProfile.totalMalasCompletedAllTime}
             </span>
-            <span className="text-[9px] text-orange-200/60">{isHi ? 'आजीवन' : 'All-time'}</span>
+            <span className="text-xs text-orange-200/60">{isHi ? 'आजीवन' : 'All-time'}</span>
           </div>
 
           <div className="bg-emerald-950/30 border border-emerald-500/25 rounded-2xl p-2.5 text-center">
-            <span className="text-[10px] text-emerald-300/80 font-bold block">{isHi ? 'कुल मंत्र' : 'Total Chants'}</span>
+            <span className="text-xs text-emerald-300/80 font-bold block">{isHi ? 'कुल मंत्र' : 'Total Chants'}</span>
             <span className="text-xl font-black text-emerald-300 font-mono mt-0.5 block">
               {userProfile.totalBeadsAllTime.toLocaleString('en-IN')}
             </span>
-            <span className="text-[9px] text-emerald-200/60">{isHi ? 'पुण्य संचय' : 'Punya'}</span>
+            <span className="text-xs text-emerald-200/60">{isHi ? 'पुण्य संचय' : 'Punya'}</span>
           </div>
         </div>
 
@@ -243,7 +243,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                   </p>
                   <p className="text-xs text-amber-300/60 mt-1">
                     {isHi
-                      ? 'जाप पृष्ठ पर जाकर माला फेरें, आपकी प्रत्येक पूर्ण माला यहाँ सुरक्षित हो जाएगी।'
+                      ? 'जाप शुरू कर माला फेरें, आपकी प्रत्येक पूर्ण माला यहाँ सुरक्षित हो जाएगी।'
                       : 'Begin chanting in the Jaap screen to automatically log your sacred sessions here.'}
                   </p>
                 </div>
@@ -261,7 +261,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                         <div className="flex items-center gap-2">
                           <h4 className="text-sm font-black text-amber-200">{item.mantraName}</h4>
                           {item.completed && (
-                            <span className="inline-flex items-center gap-0.5 text-[9px] font-black text-emerald-400 bg-emerald-950/60 px-1.5 py-0.5 rounded border border-emerald-500/30">
+                            <span className="inline-flex items-center gap-0.5 text-xs font-black text-emerald-400 bg-emerald-950/60 px-1.5 py-0.5 rounded border border-emerald-500/30">
                               <CheckCircle2 className="w-2.5 h-2.5" />
                               {isHi ? 'सम्पन्न' : 'Done'}
                             </span>
@@ -281,7 +281,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                           <span>📅 {item.date} • {item.timeString}</span>
                         </div>
                         {item.sankalpPlan && (
-                          <span className="inline-block mt-1 text-[10px] text-orange-300/80 bg-orange-950/40 px-2 py-0.5 rounded-full border border-orange-500/20">
+                          <span className="inline-block mt-1 text-xs text-orange-300/80 bg-orange-950/40 px-2 py-0.5 rounded-full border border-orange-500/20">
                             🚩 {item.sankalpPlan}
                           </span>
                         )}
@@ -379,7 +379,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
             <div className="space-y-4">
               <div className="p-4 rounded-2xl bg-[#20103A] border border-amber-500/25">
                 <h4 className="text-xs font-black text-amber-300 uppercase tracking-wider mb-3">
-                  📊 {isHi ? 'गत ७ दिवस की दैनिक जप निरंतरता' : 'Past 7 Days Chanting Trend'}
+                  📊 {isHi ? 'गत 7 दिवस की दैनिक जप निरंतरता' : 'Past 7 Days Chanting Trend'}
                 </h4>
                 <div className="grid grid-cols-7 gap-1.5 pt-2">
                   {weeklySummary.map((day, idx) => (
@@ -390,16 +390,16 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                             className="w-full rounded-lg bg-gradient-to-t from-orange-600 via-amber-500 to-amber-300 flex items-center justify-center transition-all duration-500"
                             style={{ height: `${Math.min(100, Math.max(25, day.malas * 25))}%` }}
                           >
-                            <span className="text-[10px] font-black text-slate-950 font-mono">
+                            <span className="text-xs font-black text-slate-950 font-mono">
                               {day.malas}M
                             </span>
                           </div>
                         ) : (
-                          <span className="text-[10px] text-white/20 mb-1">-</span>
+                          <span className="text-xs text-white/20 mb-1">-</span>
                         )}
                       </div>
-                      <span className="text-[10px] font-bold text-amber-200 mt-1.5">{day.dayLabel}</span>
-                      <span className="text-[9px] text-amber-300/60 font-mono">{day.date}</span>
+                      <span className="text-xs font-bold text-amber-200 mt-1.5">{day.dayLabel}</span>
+                      <span className="text-xs text-amber-300/60 font-mono">{day.date}</span>
                       {day.targetDone && (
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-0.5"></span>
                       )}
@@ -413,7 +413,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                   💡 {isHi ? 'शास्त्र सम्मत निरंतरता नियम:' : 'Sacred Consistency Rule:'}
                 </span>
                 {isHi
-                  ? 'शास्त्रों में कहा गया है कि जप में एक दिन का भी विराम आने से पूर्व संचित तप का तेज क्षीण होता है। यदि समय कम हो तो भी कम से कम १ माला नित्य अवश्य फेरें।'
+                  ? 'शास्त्रों में कहा गया है कि जप में एक दिन का भी विराम आने से पूर्व संचित तप का तेज क्षीण होता है। यदि समय कम हो तो भी कम से कम 1 माला नित्य अवश्य फेरें।'
                   : 'Tradition dictates maintaining an unbroken daily rhythm. Even on busy days, completing at least 1 mala sustains spiritual momentum.'}
               </div>
             </div>
@@ -426,7 +426,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                 <div className="p-4 rounded-2xl bg-gradient-to-br from-[#281347] to-[#190B2E] border border-amber-500/30 shadow-lg space-y-3">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className="text-[10px] font-black text-amber-400 uppercase tracking-wider bg-amber-950/60 px-2 py-0.5 rounded border border-amber-500/30">
+                      <span className="text-xs font-black text-amber-400 uppercase tracking-wider bg-amber-950/60 px-2 py-0.5 rounded border border-amber-500/30">
                         🚩 {activeSankalp.status === 'completed' ? (isHi ? 'सम्पन्न संकल्प' : 'Completed') : (isHi ? 'प्रगतिशील संकल्प' : 'Active Sankalp')}
                       </span>
                       <h4 className="text-base font-black text-amber-100 mt-1">{activeSankalp.planName}</h4>
@@ -457,13 +457,13 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
 
                   <div className="grid grid-cols-2 gap-2 text-xs pt-1">
                     <div className="p-2.5 rounded-xl bg-black/30 border border-white/5">
-                      <span className="text-[10px] text-amber-300/70 block">{isHi ? 'दैनिक लक्ष्य' : 'Daily Quota'}</span>
+                      <span className="text-xs text-amber-300/70 block">{isHi ? 'दैनिक लक्ष्य' : 'Daily Quota'}</span>
                       <span className="text-sm font-bold text-amber-200 font-mono">
                         {activeSankalp.dailyTargetMalas} {isHi ? 'माला / दिन' : 'malas/day'}
                       </span>
                     </div>
                     <div className="p-2.5 rounded-xl bg-black/30 border border-white/5">
-                      <span className="text-[10px] text-amber-300/70 block">{isHi ? 'कुल संचित मंत्र' : 'Chants Done'}</span>
+                      <span className="text-xs text-amber-300/70 block">{isHi ? 'कुल संचित मंत्र' : 'Chants Done'}</span>
                       <span className="text-sm font-bold text-emerald-300 font-mono">
                         {activeSankalp.totalChantsCompleted}
                       </span>
@@ -478,7 +478,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                   </h4>
                   <p className="text-xs text-amber-300/70 max-w-xs mx-auto">
                     {isHi
-                      ? 'सुझाव पृष्ठ से ११, २१ अथवा ४१ दिवसीय अनुष्ठान संकल्प धारण करें और प्रभु कृपा के भागी बनें।'
+                      ? 'दिव्य सुझाव से 11, 21 अथवा 41 दिवसीय अनुष्ठान संकल्प धारण करें और प्रभु कृपा के भागी बनें।'
                       : 'Choose an 11, 21 or 41 days sadhana sankalp from the Divine Suggestions to activate real-time tracking.'}
                   </p>
                 </div>

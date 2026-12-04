@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { UserProfile, LanguageCode } from '../types';
 import { getTranslations } from '../utils/i18n';
-import { Bell, User } from 'lucide-react';
+import { useAppLanguage } from '../contexts/LanguageContext';
+import { APP_LANGUAGES_META } from '../utils/indicScriptEngine';
+import { Bell, User, Globe } from 'lucide-react';
 
 interface HeaderProps {
   userProfile: UserProfile;
@@ -26,48 +28,96 @@ export const Header: React.FC<HeaderProps> = ({
 }) => {
   const lang: LanguageCode = userProfile.language || 'hi';
   const t = getTranslations(lang);
+  const { preferredLanguage, meta, localize, onSelectLanguage } = useAppLanguage();
+  const [showLangMenu, setShowLangMenu] = useState(false);
 
   return (
-    <header className="w-full bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] border-b-2 border-amber-400/90 shadow-[0_4px_20px_rgba(0,0,0,0.3)] text-white sticky top-0 z-40 select-none">
+    <header className="w-full bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] border-b-2 border-amber-400/90 shadow-[0_4px_20px_rgba(124,45,18,0.3)] text-white sticky top-0 z-40 select-none pt-[env(safe-area-inset-top,0px)]">
       <div className="max-w-xl mx-auto px-3.5 sm:px-4 py-2 sm:py-2.5 flex items-center justify-between">
         {/* High Contrast Ultra-Recognizable Sanatan Logo & Branding */}
-        <div className="flex items-center gap-2.5 sm:gap-3">
-          {/* Logo with Radiant 24K Gold Aura Frame */}
-          <div className="p-0.5 rounded-2xl bg-gradient-to-br from-yellow-300 via-amber-400 to-yellow-500 shadow-[0_0_14px_rgba(245,158,11,0.6)] ring-2 ring-yellow-200/90 shrink-0 transition-transform active:scale-95">
+        <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+          {/* Pro 3D Satvik Logo Emblem with 24K Gold Bezel */}
+          <div className="relative shrink-0 transition-transform active:scale-95">
             <img
-              src="/logo.svg"
+              src="/logo.png?v=5"
               alt="Aastha : Puja Jaap"
-              className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-[14px] bg-[#140202]"
+              className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-2xl drop-shadow-[0_4px_14px_rgba(0,0,0,0.5)] filter contrast-105"
             />
           </div>
-          <div className="flex flex-col justify-center">
-            <div className="flex items-center gap-1.5 leading-none">
-              <h1 className="text-xl sm:text-2xl font-black tracking-wide text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)]">
-                {lang === 'hi' ? 'आस्था' : 'Aastha'}
+          <div className="flex flex-col justify-center min-w-0">
+            <div className="flex items-center gap-1.5 leading-normal">
+              <h1 className="text-xl sm:text-2xl font-black tracking-wide text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-tight">
+                {localize('आस्था', 'Aastha')}
               </h1>
-              <span className="px-2 py-0.5 rounded-full bg-gradient-to-r from-yellow-300 via-amber-400 to-amber-500 text-stone-950 font-black text-[10px] tracking-wider shadow-sm border border-yellow-200 uppercase">
-                {lang === 'hi' ? 'पूजा जाप' : 'Puja Jaap'}
+              <span className="px-1.5 py-0.5 rounded-full bg-gradient-to-r from-yellow-300 via-amber-400 to-amber-500 text-stone-950 font-black text-[10px] sm:text-xs tracking-wider shadow-sm border border-yellow-200 uppercase shrink-0 leading-tight">
+                {localize('पूजा जाप', 'Puja Jaap')}
               </span>
             </div>
-            <p className="text-[10px] sm:text-[11px] font-bold text-amber-200/90 tracking-widest mt-1">
-              {lang === 'hi' ? 'सनातन नित्य साधना व अंक ज्ञान' : 'Sanatan Sadhana & Vedic Samhita'}
-            </p>
           </div>
         </div>
 
-        {/* High Contrast Notification, Seva & Profile Buttons */}
-        <div className="flex items-center gap-1.5 sm:gap-2">
+        {/* High Contrast Language, Notification, Seva & Profile Buttons */}
+        <div className="flex items-center gap-1.5 sm:gap-2 relative">
+          {/* Primary Language Switcher */}
+          <button
+            type="button"
+            onClick={() => setShowLangMenu((v) => !v)}
+            className="px-2 py-2 rounded-2xl bg-black/25 hover:bg-black/40 border border-amber-300/60 text-amber-100 transition-all active:scale-95 shadow-sm flex items-center gap-1 text-[11px] font-black"
+            title={localize('भाषा बदलें', 'Change Language')}
+            aria-label="Change Language"
+          >
+            <Globe className="w-4 h-4 text-amber-300" />
+            <span className="hidden xs:inline uppercase">{preferredLanguage}</span>
+          </button>
+
+          {showLangMenu && (
+            <>
+              <div
+                className="fixed inset-0 z-40"
+                onClick={() => setShowLangMenu(false)}
+              />
+              <div className="absolute right-0 top-12 z-50 w-56 max-h-80 overflow-y-auto bg-white text-gray-900 rounded-2xl shadow-2xl border-2 border-amber-400 p-1.5 grid grid-cols-1 gap-1">
+                {APP_LANGUAGES_META.map((item) => {
+                  const active = item.id === preferredLanguage;
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() => {
+                        onSelectLanguage(item.id);
+                        setShowLangMenu(false);
+                      }}
+                      className={`w-full px-3 py-2 rounded-xl text-left text-xs font-bold flex items-center justify-between transition-colors ${
+                        active
+                          ? 'bg-orange-600 text-white'
+                          : 'hover:bg-amber-50 text-gray-800'
+                      }`}
+                    >
+                      <span className="flex items-center gap-2">
+                        <span>{item.flag}</span>
+                        <span>{item.nativeName}</span>
+                      </span>
+                      <span className={`text-[10px] ${active ? 'text-amber-200' : 'text-gray-400'}`}>
+                        {item.englishName}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </>
+          )}
+
           {/* Seva / Donation / Rating Button */}
           {onOpenSeva && (
             <button
               type="button"
               onClick={onOpenSeva}
               className="p-2 sm:p-2.5 rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-stone-950 font-black text-xs transition-all active:scale-95 shadow-md border border-yellow-200 flex items-center gap-1"
-              title={lang === 'hi' ? 'धर्म सेवा, दान व सहयोग' : 'Seva & Support'}
+              title={localize('धर्म सेवा, दान व सहयोग', 'Seva & Support')}
               aria-label="Seva"
             >
               <span className="text-sm">🪔</span>
-              <span className="hidden sm:inline text-[11px] font-black">सेवा</span>
+              <span className="hidden sm:inline text-[11px] font-black">{localize('सेवा', 'Seva')}</span>
             </button>
           )}
 
@@ -82,7 +132,7 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <Bell className="w-5 h-5 text-amber-300 stroke-[2.4]" />
               {unreadNotificationsCount > 0 && (
-                <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-red-600 text-white text-[10px] font-black flex items-center justify-center shadow-md ring-2 ring-white">
+                <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-red-600 text-white text-[10px] font-black leading-none flex items-center justify-center shadow-md ring-2 ring-white">
                   {unreadNotificationsCount}
                 </span>
               )}

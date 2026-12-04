@@ -5,7 +5,7 @@ const MEMORY_CACHE = new Map<string, ScriptureChapter>();
 
 export class CloudScriptureLoader {
   private getCacheKey(bookId: string, chapterNum: number): string {
-    return `aastha_cloud_scripture_${bookId}_ch_${chapterNum}`;
+    return `aastha_cloud_scripture_v3_${bookId}_ch_${chapterNum}`;
   }
 
   /**
@@ -53,49 +53,43 @@ export class CloudScriptureLoader {
     chapterNum: number,
     bundledFallback?: ScriptureChapter
   ): Promise<ScriptureChapter> {
-    // 1. Check local cache
+    // 1. Check local memory or localStorage cache
     const cached = this.getCachedChapter(bookId, chapterNum);
     if (cached) {
       return cached;
     }
 
-    // 2. If chapter 1 and bundledFallback exists, cache and return immediately
-    if (chapterNum === 1 && bundledFallback) {
-      this.saveToCache(bookId, chapterNum, bundledFallback);
-      return bundledFallback;
-    }
-
-    // 3. Fetch from GitHub Raw CDN
-    const githubUrl = `${GITHUB_RAW_BASE}/${bookId}/chapter_${chapterNum}.json`;
+    // 2. Try local asset first (instant 0ms offline), then GitHub Raw CDN
     const localUrl = `/data/scriptures/${bookId}/chapter_${chapterNum}.json`;
+    const githubUrl = `${GITHUB_RAW_BASE}/${bookId}/chapter_${chapterNum}.json`;
 
     try {
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 6000);
+      // Try local asset first
+      let response = await fetch(localUrl).catch(() => null);
 
-      // Try GitHub CDN first
-      let response = await fetch(githubUrl, {
-        signal: controller.signal,
-        cache: 'no-cache'
-      }).catch(() => null);
-
-      clearTimeout(timeoutId);
-
-      // Fallback to local server if GitHub fails or in sandbox
+      // If local asset not found, fetch from GitHub Raw CDN
       if (!response || !response.ok) {
-        response = await fetch(localUrl).catch(() => null);
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 6000);
+        response = await fetch(githubUrl, {
+          signal: controller.signal,
+          cache: 'no-cache'
+        }).catch(() => null);
+        clearTimeout(timeoutId);
       }
 
       if (response && response.ok) {
         const chapterData = (await response.json()) as ScriptureChapter;
-        this.saveToCache(bookId, chapterNum, chapterData);
-        return chapterData;
+        if (chapterData && chapterData.sections && chapterData.sections.length > 0) {
+          this.saveToCache(bookId, chapterNum, chapterData);
+          return chapterData;
+        }
       }
     } catch (e) {
       console.warn(`Cloud fetch failed for ${bookId} chapter ${chapterNum}:`, e);
     }
 
-    // 4. Return bundled fallback if available
+    // 3. Return bundled fallback if available
     if (bundledFallback) {
       this.saveToCache(bookId, chapterNum, bundledFallback);
       return bundledFallback;

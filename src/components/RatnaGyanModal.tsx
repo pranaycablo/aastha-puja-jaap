@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import {
   X,
   Search,
@@ -43,11 +43,18 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
   });
   const [activeTab, setActiveTab] = useState<'tests' | 'wearing' | 'science'>('tests');
 
+  React.useEffect(() => {
+    if (initialGemstoneId) {
+      const found = NAVARATNA_SCIENCE_COLLECTION.find((g) => g.id === initialGemstoneId);
+      if (found) setSelectedGemstone(found);
+    }
+  }, [initialGemstoneId, isOpen]);
+
   if (!isOpen) return null;
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-md animate-fadeIn">
-      <div className="relative w-full max-w-2xl bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF5E5] rounded-3xl shadow-2xl border-2 border-amber-400 max-h-[92vh] flex flex-col overflow-hidden text-stone-900">
+      <div className="relative w-full max-w-2xl bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF5E5] rounded-3xl shadow-2xl border-2 border-amber-400 h-full flex flex-col overflow-hidden text-stone-900">
         
         {/* HEADER */}
         <div className="px-4 py-3.5 bg-gradient-to-r from-[#1E293B] via-[#0F172A] to-[#1E293B] text-white flex items-center justify-between border-b-2 border-amber-400/80 shrink-0">
@@ -59,9 +66,9 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
               <h2 className="text-base sm:text-lg font-black tracking-wide text-amber-200">
                 {isHi ? 'रत्न विज्ञान एवं असली-नकली पहचान' : 'Gemstone Science & Authenticity'}
               </h2>
-              <p className="text-[10.5px] text-amber-100/90 font-bold">
+              <p className="text-xs text-amber-100/90 font-bold">
                 {isHi
-                  ? '९ महा-रत्न • ५-सूत्रीय परीक्षण • धारण विधि व सावधानियां'
+                  ? '9 महा-रत्न • 5-सूत्रीय परीक्षण • धारण विधि व सावधानियां'
                   : 'Navaratna 5-Point Authenticity Testing & Wearing Rituals'}
               </p>
             </div>
@@ -121,10 +128,10 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
 
             <div className="flex-1 text-center sm:text-left space-y-1">
               <div className="flex items-center justify-center sm:justify-start gap-2">
-                <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300">
+                <span className="text-xs font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300">
                   {selectedGemstone.planetHi} ({selectedGemstone.planet})
                 </span>
-                <span className="text-[10px] font-bold text-gray-500">
+                <span className="text-xs font-bold text-gray-500">
                   अधिष्ठाता: {selectedGemstone.deityHi}
                 </span>
               </div>
@@ -138,7 +145,7 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
               </p>
 
               {/* Rashi & Lagna compatibility pills */}
-              <div className="pt-1 flex flex-wrap gap-1.5 justify-center sm:justify-start text-[10.5px]">
+              <div className="pt-1 flex flex-wrap gap-1.5 justify-center sm:justify-start text-xs">
                 <span className="font-bold text-stone-700">अनुकूल लग्न:</span>
                 {selectedGemstone.lagnaHi.map((l, i) => (
                   <span
@@ -194,13 +201,13 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
             </button>
           </div>
 
-          {/* TAB 1: AUTHENTICITY TESTS (५-सूत्रीय पहचान) */}
+          {/* TAB 1: AUTHENTICITY TESTS (5-सूत्रीय पहचान) */}
           {activeTab === 'tests' && (
             <div className="space-y-3">
               <div className="p-3 bg-red-50/70 border border-red-200 rounded-2xl text-xs text-red-950 font-bold flex items-center gap-2">
                 <AlertTriangle className="w-4 h-4 text-red-600 shrink-0" />
                 <p>
-                  बाजार में ९०% कांच व सिंथेटिक रत्न बेचे जाते हैं। असली प्राकृतिक {selectedGemstone.nameHi.split('(')[0]} की पहचान हेतु निम्न घरेलू व वैज्ञानिक परीक्षण अवश्य करें:
+                  बाजार में 90% कांच व सिंथेटिक रत्न बेचे जाते हैं। असली प्राकृतिक {selectedGemstone.nameHi.split('(')[0]} की पहचान हेतु निम्न घरेलू व वैज्ञानिक परीक्षण अवश्य करें:
                 </p>
               </div>
 
@@ -251,19 +258,19 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
               {/* Wearing Specification Grid */}
               <div className="grid grid-cols-2 gap-2 text-xs">
                 <div className="p-3 rounded-2xl bg-white border border-amber-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">💍 श्रेष्ठ धातु</span>
+                  <span className="text-xs font-bold text-gray-500 block">💍 श्रेष्ठ धातु</span>
                   <span className="font-black text-amber-950">{selectedGemstone.wearingMetalHi}</span>
                 </div>
                 <div className="p-3 rounded-2xl bg-white border border-amber-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">👆 निर्धारित उंगली</span>
+                  <span className="text-xs font-bold text-gray-500 block">👆 निर्धारित उंगली</span>
                   <span className="font-black text-amber-950">{selectedGemstone.wearingFingerHi}</span>
                 </div>
                 <div className="p-3 rounded-2xl bg-white border border-amber-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">⏰ शुभ दिन व समय</span>
+                  <span className="text-xs font-bold text-gray-500 block">⏰ शुभ दिन व समय</span>
                   <span className="font-black text-amber-950">{selectedGemstone.wearingDayHi}</span>
                 </div>
                 <div className="p-3 rounded-2xl bg-white border border-amber-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">🌌 शुभ नक्षत्र / तिथि</span>
+                  <span className="text-xs font-bold text-gray-500 block">🌌 शुभ नक्षत्र / तिथि</span>
                   <span className="font-black text-amber-950">{selectedGemstone.wearingTithiNakshatraHi}</span>
                 </div>
               </div>
@@ -312,15 +319,15 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
             <div className="space-y-3">
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
                 <div className="p-3 rounded-2xl bg-white border border-sky-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">कठोरता (Mohs Scale)</span>
+                  <span className="text-xs font-bold text-gray-500 block">कठोरता (Mohs Scale)</span>
                   <span className="font-black text-sky-950">{selectedGemstone.hardnessMohs}</span>
                 </div>
                 <div className="p-3 rounded-2xl bg-white border border-sky-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">विशिष्ट घनत्व (Gravity)</span>
+                  <span className="text-xs font-bold text-gray-500 block">विशिष्ट घनत्व (Gravity)</span>
                   <span className="font-black text-sky-950">{selectedGemstone.specificGravity}</span>
                 </div>
                 <div className="p-3 rounded-2xl bg-white border border-sky-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">अपवर्तनांक (R.I.)</span>
+                  <span className="text-xs font-bold text-gray-500 block">अपवर्तनांक (R.I.)</span>
                   <span className="font-black text-sky-950">{selectedGemstone.refractiveIndex}</span>
                 </div>
               </div>
@@ -338,10 +345,10 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
           {/* 💎 CONTEXTUAL ADMOB AD CARD FOR CERTIFIED GEMSTONES (REVENUE BOOSTER) */}
           <div className="p-3.5 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 rounded-3xl text-white shadow-lg space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-white/20 border border-white/30 text-amber-100">
-                AdMob Sponsored • १००% शुद्ध लैब-प्रमाणित
+              <span className="text-xs font-black uppercase px-2 py-0.5 rounded-full bg-white/20 border border-white/30 text-amber-100">
+                AdMob Sponsored • 100% शुद्ध लैब-प्रमाणित
               </span>
-              <span className="text-[10px] font-bold text-amber-200">GIA / IGI Certified</span>
+              <span className="text-xs font-bold text-amber-200">GIA / IGI Certified</span>
             </div>
             <div className="flex items-center justify-between gap-2">
               <div>

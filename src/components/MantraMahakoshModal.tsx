@@ -1,11 +1,14 @@
-import React, { useState, useMemo } from 'react';
+﻿import React, { useState, useMemo } from 'react';
 import { MantraItem, LanguageCode } from '../types';
 import {
   MAHAKOSH_CATEGORIES,
   CANONICAL_MAHAKOSH_MANTRAS
 } from '../data/canonicalMantraMahakoshData';
 import { ttsEngine } from '../utils/ttsEngine';
+import { formatMantraForEasyRecitation } from '../utils/sanskritPronunciationHelper';
+import { getMantraSpiritualDetails } from '../utils/mantraGuideHelper';
 import { AdMobNativeCard } from './AdMobNativeCard';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import {
   BookOpen,
   Search,
@@ -39,6 +42,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
   onSelectMantraAndChant,
   language = 'hi'
 }) => {
+  const { localize } = useAppLanguage();
   const isHi = language === 'hi';
   const [selectedCategory, setSelectedCategory] = useState<string>('naam_jaap');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -84,14 +88,19 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
           (m.benefits && m.benefits.toLowerCase().includes(q))
       );
     }
-    return list.filter((m) => m.category === selectedCategory);
+    return list.filter((m) => {
+      if (selectedCategory === 'pujan_navgrah') {
+        return m.category === 'pujan_navgrah' || m.category === 'nitya_prarthana';
+      }
+      return m.category === selectedCategory;
+    });
   }, [selectedCategory, searchQuery]);
 
   if (!isOpen) return null;
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-md animate-fadeIn">
-      <div className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-gradient-to-b from-[#1C0603] via-[#2B0B07] to-[#120202] text-amber-50 rounded-3xl border-2 border-amber-500/80 shadow-[0_10px_50px_rgba(0,0,0,0.9)] overflow-hidden">
+      <div className="relative w-full max-w-4xl h-full flex flex-col bg-gradient-to-b from-[#1C0603] via-[#2B0B07] to-[#120202] text-amber-50 rounded-3xl border-2 border-amber-500/80 shadow-[0_10px_50px_rgba(0,0,0,0.9)] overflow-hidden">
         {/* Header Bar */}
         <div className="p-4 sm:p-5 bg-gradient-to-r from-amber-950 via-red-950 to-amber-950 border-b border-amber-600/40 flex items-center justify-between shrink-0">
           <div className="flex items-center gap-3">
@@ -104,7 +113,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                   {isHi ? 'सम्पूर्ण सनातन व शाबर मंत्र महाकोश' : 'Sanatan & Shabar Mantra Mahakosh'}
                 </h2>
                 <span className="px-2 py-0.5 rounded-full bg-amber-500/30 text-amber-300 text-xs font-bold border border-amber-400/50">
-                  ९ श्रेणियां
+                  9 श्रेणियां
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-amber-300/80">
@@ -209,23 +218,23 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                   {/* Card Header: Category & Deity */}
                   <div className="flex items-center justify-between gap-2 mb-2">
                     <span className="px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 text-[11px] font-bold border border-amber-400/40">
-                      {mantra.categoryLabel}
+                      {localize(mantra.categoryLabel)}
                     </span>
                     <span className="text-xs font-semibold text-amber-300/80 flex items-center gap-1">
                       <span>🚩</span>
-                      <span>{mantra.deityLabel}</span>
+                      <span>{localize(mantra.deityLabel)}</span>
                     </span>
                   </div>
 
                   {/* Mantra Title */}
                   <h4 className="text-lg sm:text-xl font-black text-yellow-200 mb-2">
-                    {mantra.name}
+                    {localize(mantra.name)}
                   </h4>
 
-                  {/* Sacred Mantra Text Box */}
+                  {/* Sacred Mantra Text Box with Easy Pronunciation Spacing */}
                   <div className="p-3.5 sm:p-4 rounded-xl bg-black/60 border border-amber-600/40 mb-3 relative group">
-                    <p className="text-base sm:text-lg font-serif text-amber-100 leading-relaxed whitespace-pre-line select-text">
-                      {mantra.text}
+                    <p className="text-base sm:text-lg font-serif text-amber-100 leading-loose whitespace-pre-line select-text">
+                      {localize(formatMantraForEasyRecitation(mantra.text))}
                     </p>
                     <div className="mt-2.5 flex items-center justify-between pt-2 border-t border-amber-900/40">
                       <button
@@ -237,30 +246,48 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                         }`}
                       >
                         {isPlaying ? <VolumeX className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
-                        <span>{isPlaying ? 'ध्वनि रोकें' : 'मंत्र उच्चारण सुनें'}</span>
+                        <span>
+                          {isPlaying
+                            ? localize('ध्वनि रोकें', 'Stop Audio')
+                            : localize('मंत्र उच्चारण सुनें', 'Listen Chant')}
+                        </span>
                       </button>
                       {mantra.siddhiDays && (
                         <span className="text-[11px] text-amber-300/70 flex items-center gap-1">
                           <Clock className="w-3 h-3 text-amber-400" />
-                          <span>अवधि: {mantra.siddhiDays}</span>
+                          <span>{localize('अवधि:', 'Duration:')} {localize(mantra.siddhiDays)}</span>
                         </span>
                       )}
                     </div>
                   </div>
 
-                  {/* Short Meaning & Benefits preview */}
-                  <div className="text-xs sm:text-sm text-stone-300 mb-3 space-y-1">
-                    <p>
-                      <strong className="text-amber-300">भावार्थ: </strong>
-                      {mantra.meaning}
-                    </p>
-                    {mantra.benefits && (
-                      <p>
-                        <strong className="text-emerald-400">फल व लाभ: </strong>
-                        {mantra.benefits}
-                      </p>
-                    )}
-                  </div>
+                  {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
+                  {(() => {
+                    const spiritual = getMantraSpiritualDetails(mantra, language);
+                    return (
+                      <div className="text-xs sm:text-sm text-stone-200 mb-3 space-y-2 bg-black/40 p-3 rounded-xl border border-amber-500/30">
+                        <div className="leading-snug">
+                          <span className="text-emerald-300 font-black flex items-center gap-1 mb-0.5">
+                            <span>🌿</span>
+                            <span>{localize('जप करने से मिलने वाले लाभ:', 'Spiritual Benefits:')}</span>
+                          </span>
+                          <p className="text-stone-300 pl-4 font-medium leading-relaxed">
+                            {localize(spiritual.benefits)}
+                          </p>
+                        </div>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 pt-1.5 border-t border-amber-900/40 text-xs">
+                          <div className="bg-black/30 p-1.5 rounded-lg border border-purple-500/30">
+                            <span className="text-purple-300 font-black block">🎯 {localize('जप सीमा:', 'Count Limit:')}</span>
+                            <span className="text-amber-200 font-semibold">{localize(spiritual.jaapSima)}</span>
+                          </div>
+                          <div className="bg-black/30 p-1.5 rounded-lg border border-amber-500/30">
+                            <span className="text-amber-300 font-black block">⏳ {language === 'hi' ? 'कितने दिन करना चाहिए:' : 'Duration:'}</span>
+                            <span className="text-amber-200 font-semibold">{spiritual.kitneDin}</span>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })()}
 
                   {/* 3 Action Buttons requested by User */}
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2 border-t border-amber-900/50">
@@ -292,7 +319,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                       className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-yellow-500 via-amber-400 to-yellow-500 hover:brightness-110 text-stone-950 text-xs sm:text-sm font-black flex items-center justify-center gap-1.5 transition-all active:scale-95 shadow-md ring-1 ring-yellow-200"
                     >
                       <Play className="w-4 h-4 fill-stone-950 text-stone-950" />
-                      <span>१०८ माला जप करें</span>
+                      <span>108 माला जप करें</span>
                     </button>
                   </div>
                 </div>
@@ -331,8 +358,8 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
             <div className="flex-1 overflow-y-auto p-4 space-y-3.5 text-sm">
               <div className="p-3 rounded-xl bg-black/40 border border-amber-700/40">
                 <h4 className="text-amber-300 font-bold text-sm mb-1">{activeSiddhiMantra.name}</h4>
-                <p className="font-serif text-xs text-amber-100 leading-relaxed">
-                  {activeSiddhiMantra.text}
+                <p className="font-serif text-sm sm:text-base text-amber-100 leading-loose">
+                  {formatMantraForEasyRecitation(activeSiddhiMantra.text)}
                 </p>
               </div>
 
@@ -344,7 +371,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                     <span>सिद्धि समय अवधि:</span>
                   </div>
                   <div className="text-xs text-white font-semibold mt-0.5">
-                    {activeSiddhiMantra.siddhiDays || '२१ से ४१ दिन'}
+                    {activeSiddhiMantra.siddhiDays || '21 से 41 दिन'}
                   </div>
                 </div>
 
@@ -354,7 +381,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                     <span>लक्ष्य जप संख्या:</span>
                   </div>
                   <div className="text-xs text-white font-semibold mt-0.5">
-                    {activeSiddhiMantra.targetCountSiddhi || '११,००० या १,२५,०००'}
+                    {activeSiddhiMantra.targetCountSiddhi || '11,000 या 1,25,000'}
                   </div>
                 </div>
               </div>

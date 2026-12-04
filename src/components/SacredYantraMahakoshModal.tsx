@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+﻿import React, { useState, useMemo } from 'react';
 import {
   X,
   Search,
@@ -20,6 +20,7 @@ import {
   YantraCategory
 } from '../data/yantraMahakoshData';
 import { LanguageCode } from '../types';
+import { useAppLanguage } from '../contexts/LanguageContext';
 
 interface SacredYantraMahakoshModalProps {
   isOpen: boolean;
@@ -37,6 +38,10 @@ const YantraGeometrySvg: React.FC<{
   const [imageError, setImageError] = useState(false);
   const strokeColor = yantra.accentColor || '#D97706';
   const imgUrl = `/images/yantras/${yantra.id}.svg`;
+
+  React.useEffect(() => {
+    setImageError(false);
+  }, [yantra.id]);
 
   return (
     <div
@@ -63,14 +68,9 @@ const YantraGeometrySvg: React.FC<{
       ) : (
         <div className="w-full h-full flex flex-col items-center justify-center p-2 text-center bg-amber-50">
           <span className="text-3xl">🔯</span>
-          <span className="text-[10px] font-bold text-amber-900 mt-1">{yantra.nameHi}</span>
+          <span className="text-xs font-bold text-amber-900 mt-1">{yantra.nameHi}</span>
         </div>
       )}
-      {/* Corner Watermarks */}
-      <span className="absolute top-1 left-1.5 text-[9px] font-bold text-amber-800/60 pointer-events-none">卐</span>
-      <span className="absolute top-1 right-1.5 text-[9px] font-bold text-amber-800/60 pointer-events-none">ॐ</span>
-      <span className="absolute bottom-1 left-1.5 text-[9px] font-bold text-amber-800/60 pointer-events-none">ॐ</span>
-      <span className="absolute bottom-1 right-1.5 text-[9px] font-bold text-amber-800/60 pointer-events-none">卐</span>
     </div>
   );
 };
@@ -81,7 +81,8 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
   language,
   initialYantraId
 }) => {
-  const isHi = language === 'hi';
+  const { isHi: ctxIsHi, localize } = useAppLanguage();
+  const isHi = language === 'hi' && ctxIsHi;
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<YantraCategory | 'all'>('all');
   const [activeYantra, setActiveYantra] = useState<SacredYantraItem | null>(() => {
@@ -92,6 +93,13 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
   });
   const [copiedMantra, setCopiedMantra] = useState(false);
   const [showDarshanModal, setShowDarshanModal] = useState(false);
+
+  React.useEffect(() => {
+    if (initialYantraId) {
+      const found = SACRED_YANTRAS_COLLECTION.find((y) => y.id === initialYantraId);
+      if (found) setActiveYantra(found);
+    }
+  }, [initialYantraId, isOpen]);
 
   // Filtered Yantras
   const filteredYantras = useMemo(() => {
@@ -122,7 +130,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-md animate-fadeIn">
-      <div className="relative w-full max-w-2xl bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF5E5] rounded-3xl shadow-2xl border-2 border-amber-400 max-h-[92vh] flex flex-col overflow-hidden text-stone-900">
+      <div className="relative w-full max-w-2xl bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF5E5] rounded-3xl shadow-2xl border-2 border-amber-400 h-full flex flex-col overflow-hidden text-stone-900">
         
         {/* MODAL HEADER */}
         <div className="px-4 py-3.5 bg-gradient-to-r from-[#7A160A] via-[#A02812] to-[#7A160A] text-white flex items-center justify-between border-b-2 border-amber-400/80 shrink-0">
@@ -134,9 +142,9 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
               <h2 className="text-base sm:text-lg font-black tracking-wide text-amber-200">
                 {isHi ? 'सम्पूर्ण सिद्ध यन्त्र महाकोश' : 'Sacred Yantra Mahakosh'}
               </h2>
-              <p className="text-[10.5px] text-amber-100/90 font-bold">
+              <p className="text-xs text-amber-100/90 font-bold">
                 {isHi
-                  ? '३१ सिद्ध यन्त्र • दैनिक कागज पर निर्माण विधि • धारण व स्थापना'
+                  ? '31 सिद्ध यन्त्र • दैनिक कागज पर निर्माण विधि • धारण व स्थापना'
                   : '31 Vedic, Tantrik & Daivik Yantras with Daily Drawing Vidhi'}
               </p>
             </div>
@@ -179,25 +187,25 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
                 <button
                   type="button"
                   onClick={() => setShowDarshanModal(true)}
-                  className="px-2.5 py-1 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 text-[10.5px] font-black border border-amber-300 flex items-center gap-1 active:scale-95 transition-all cursor-pointer shadow-2xs"
+                  className="px-2.5 py-1 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 text-xs font-black border border-amber-300 flex items-center gap-1 active:scale-95 transition-all cursor-pointer shadow-2xs"
                 >
                   <span>🔍</span>
                   <span>{isHi ? 'विस्तृत दर्शन / डाउनलोड' : 'Full Darshan / View'}</span>
                 </button>
               </div>
               <div className="flex-1 text-center sm:text-left space-y-1.5 min-w-0">
-                <span className="text-[10px] font-black uppercase text-orange-800 tracking-wider">
-                  {activeYantra.deityOrPlanet}
+                <span className="text-xs font-black uppercase text-orange-800 tracking-wider">
+                  {localize(activeYantra.deityOrPlanet)}
                 </span>
                 <h3 className="text-lg sm:text-xl font-black text-amber-950">
-                  {activeYantra.nameHi}
+                  {isHi ? localize(activeYantra.nameHi, activeYantra.nameEn) : activeYantra.nameEn}
                 </h3>
                 <p className="text-xs text-gray-700 font-medium leading-relaxed">
-                  {activeYantra.purposeHi}
+                  {localize(activeYantra.purposeHi)}
                 </p>
 
                 {/* Associated Signs & Doshas */}
-                <div className="pt-1 flex flex-wrap gap-1.5 justify-center sm:justify-start text-[10.5px]">
+                <div className="pt-1 flex flex-wrap gap-1.5 justify-center sm:justify-start text-xs">
                   {activeYantra.associatedSigns.map((s, i) => (
                     <span
                       key={i}
@@ -223,12 +231,12 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
               <div className="flex items-center justify-between">
                 <span className="text-[11px] font-black text-orange-900 flex items-center gap-1">
                   <span>📿</span>
-                  <span>{isHi ? 'सिद्ध बीज मंत्र (नित्य २१ या १०८ जप):' : 'Beej Mantra:'}</span>
+                  <span>{isHi ? 'सिद्ध बीज मंत्र (नित्य 21 या 108 जप):' : 'Beej Mantra:'}</span>
                 </span>
                 <button
                   type="button"
                   onClick={() => handleCopyMantra(activeYantra.beejMantra)}
-                  className="px-2 py-1 rounded-lg bg-white border border-orange-300 text-[10px] font-bold text-orange-950 hover:bg-orange-100 flex items-center gap-1 transition-all"
+                  className="px-2 py-1 rounded-lg bg-white border border-orange-300 text-xs font-bold text-orange-950 hover:bg-orange-100 flex items-center gap-1 transition-all"
                 >
                   {copiedMantra ? (
                     <>
@@ -264,14 +272,14 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
                     <h4 className="text-xs sm:text-sm font-black text-red-950">
                       {isHi ? 'दैनिक कागज पर यन्त्र निर्माण विधि (चमत्कारी सुधार)' : 'Daily Paper Drawing Ritual'}
                     </h4>
-                    <p className="text-[10px] text-red-800 font-bold">
+                    <p className="text-xs text-red-800 font-bold">
                       {isHi
                         ? 'कुण्डली दोष शांति व त्वरित फल हेतु नित्य अपने हाथों से बनाएं'
                         : 'Draw daily with prescribed sacred ink for rapid planetary relief'}
                     </p>
                   </div>
                 </div>
-                <span className="text-[10.5px] font-black px-2.5 py-1 rounded-full bg-red-600 text-white shadow-2xs">
+                <span className="text-xs font-black px-2.5 py-1 rounded-full bg-red-600 text-white shadow-2xs">
                   विशेष उपाय
                 </span>
               </div>
@@ -280,7 +288,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
                 {/* Ink Color */}
                 <div className="p-2.5 rounded-xl bg-white border border-red-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">
+                  <span className="text-xs font-bold text-gray-500 block">
                     🎨 {isHi ? 'निर्धारित स्याही / रंग:' : 'Prescribed Ink:'}
                   </span>
                   <div className="flex items-center gap-1.5">
@@ -296,7 +304,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
 
                 {/* Paper Type */}
                 <div className="p-2.5 rounded-xl bg-white border border-red-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">
+                  <span className="text-xs font-bold text-gray-500 block">
                     📜 {isHi ? 'पत्र / कागज:' : 'Paper / Leaf:'}
                   </span>
                   <span className="font-black text-stone-900 text-xs line-clamp-1">
@@ -306,7 +314,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
 
                 {/* Day / Muhurat */}
                 <div className="p-2.5 rounded-xl bg-white border border-red-200 shadow-2xs space-y-1">
-                  <span className="text-[10px] font-bold text-gray-500 block">
+                  <span className="text-xs font-bold text-gray-500 block">
                     ⏰ {isHi ? 'शुभ दिन व समय:' : 'Auspicious Day/Time:'}
                   </span>
                   <span className="font-black text-stone-900 text-xs line-clamp-1">
@@ -348,15 +356,15 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
 
               <div className="grid grid-cols-2 gap-2 text-xs">
                 <div className="p-2 rounded-xl bg-amber-50/60 border border-amber-200">
-                  <span className="text-[10px] font-bold text-amber-900 block">श्रेष्ठ धातु</span>
+                  <span className="text-xs font-bold text-amber-900 block">श्रेष्ठ धातु</span>
                   <span className="font-black text-stone-900">{activeYantra.dharanMetal}</span>
                 </div>
                 <div className="p-2 rounded-xl bg-amber-50/60 border border-amber-200">
-                  <span className="text-[10px] font-bold text-amber-900 block">शुभ मुहूर्त/नक्षत्र</span>
+                  <span className="text-xs font-bold text-amber-900 block">शुभ मुहूर्त/नक्षत्र</span>
                   <span className="font-black text-stone-900">{activeYantra.dharanDay}</span>
                 </div>
                 <div className="p-2 rounded-xl bg-amber-50/60 border border-amber-200 col-span-2">
-                  <span className="text-[10px] font-bold text-amber-900 block">स्थापना स्थल</span>
+                  <span className="text-xs font-bold text-amber-900 block">स्थापना स्थल</span>
                   <span className="font-black text-stone-900">{activeYantra.installationPlacement}</span>
                 </div>
               </div>
@@ -413,7 +421,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
             {/* Category Filter Pills */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
               {[
-                { id: 'all', label: isHi ? 'सभी (३१)' : 'All (31)' },
+                { id: 'all', label: isHi ? 'सभी (31)' : 'All (31)' },
                 { id: 'grah', label: isHi ? '🪐 नवग्रह यन्त्र' : 'Navagraha' },
                 { id: 'devi', label: isHi ? '🌸 देवी यन्त्र' : 'Devi Yantras' },
                 { id: 'devta', label: isHi ? '🔱 देवता यन्त्र' : 'Devta Yantras' },
@@ -438,7 +446,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
             {/* Quick Info Strip */}
             <div className="p-2 rounded-xl bg-amber-50 border border-amber-200 text-[11px] text-amber-950 font-bold flex items-center justify-between">
               <span>🔯 {isHi ? `कुल ${filteredYantras.length} सिद्ध यन्त्र उपलब्ध हैं` : `${filteredYantras.length} Yantras Available`}</span>
-              <span className="text-[10px] text-orange-700">कागज पर बनाने के रंग व विधि सहित</span>
+              <span className="text-xs text-orange-700">कागज पर बनाने के रंग व विधि सहित</span>
             </div>
 
             {/* Yantra Cards Grid */}
@@ -453,7 +461,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
                   <YantraGeometrySvg yantra={item} size={68} />
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-1">
-                      <span className="text-[9.5px] font-bold text-orange-800 uppercase line-clamp-1">
+                      <span className="text-xs font-bold text-orange-800 uppercase line-clamp-1">
                         {item.categoryLabelHi}
                       </span>
                       <span
@@ -465,10 +473,10 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
                     <h4 className="text-xs sm:text-sm font-black text-amber-950 line-clamp-1 group-hover:text-orange-700 transition-colors">
                       {item.nameHi}
                     </h4>
-                    <p className="text-[10.5px] text-gray-600 font-medium line-clamp-2 mt-0.5">
+                    <p className="text-xs text-gray-600 font-medium line-clamp-2 mt-0.5">
                       {item.purposeHi}
                     </p>
-                    <div className="flex items-center justify-between pt-1.5 mt-1 border-t border-amber-100 text-[10px]">
+                    <div className="flex items-center justify-between pt-1.5 mt-1 border-t border-amber-100 text-xs">
                       <span className="font-bold text-red-700 line-clamp-1">
                         स्याही: {item.drawingInkColor.split('/')[0]}
                       </span>
@@ -500,7 +508,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
 
         {/* FULLSCREEN YANTRA DARSHAN / ZOOM MODAL */}
         {showDarshanModal && activeYantra && (
-          <div className="fixed inset-0 z-60 bg-black/90 backdrop-blur-md flex items-center justify-center p-3 animate-fadeIn">
+          <div className="fixed inset-0 z-60 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
             <div className="relative w-full max-w-lg bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF5E5] rounded-3xl border-3 border-amber-400 p-4 sm:p-6 shadow-2xl flex flex-col items-center gap-3.5 text-stone-900">
               <button
                 type="button"
@@ -511,7 +519,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
               </button>
 
               <div className="text-center space-y-0.5">
-                <span className="text-[10px] font-black text-orange-800 uppercase tracking-wider">
+                <span className="text-xs font-black text-orange-800 uppercase tracking-wider">
                   {activeYantra.deityOrPlanet}
                 </span>
                 <h3 className="text-base sm:text-lg font-black text-amber-950">

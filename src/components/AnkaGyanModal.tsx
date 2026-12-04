@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+﻿import React, { useState, useMemo, useEffect } from 'react';
 import { UserProfile, LanguageCode } from '../types';
 import {
   analyzeLast4Digits,
@@ -10,7 +10,6 @@ import {
   MobileAnalysisResult
 } from '../utils/ankaJyotishEngine';
 import { generateAndDownloadVedicReport } from '../utils/vedicReportPdfEngine';
-import { openPrintableAnkaReport } from '../utils/ankaGyanPdfGenerator';
 import {
   X,
   Search,
@@ -65,21 +64,21 @@ const TIER_PRICING: TierPricing[] = [
     id: 'tier1_free',
     price: 0,
     expectedPages: 5,
-    labelHi: 'अंतिम ४ अंक जांच (निःशुल्क)',
+    labelHi: 'अंतिम 4 अंक जांच (निःशुल्क)',
     labelEn: 'Last 4 Digits Check (Free)',
     badgeHi: 'मुफ़्त • इन-ऐप',
     icon: '⚡',
-    descHi: 'अंतिम ४ अंकों का सूक्ष्म ऊर्जा व प्रभाव विश्लेषण (दांपत्य, स्वास्थ्य, साख व धन)।'
+    descHi: 'अंतिम 4 अंकों का सूक्ष्म ऊर्जा व प्रभाव विश्लेषण (दांपत्य, स्वास्थ्य, साख व धन)।'
   },
   {
     id: 'tier2_mobile',
     price: 19,
     expectedPages: 5,
-    labelHi: 'सम्पूर्ण १० अंक मोबाइल विश्लेषण',
+    labelHi: 'सम्पूर्ण 10 अंक मोबाइल विश्लेषण',
     labelEn: 'Complete 10-Digit Mobile Analysis',
-    badgeHi: '₹19 • ५ पृष्ठ PDF',
+    badgeHi: '₹19 • अंक फलादेश',
     icon: '📱',
-    descHi: 'D1 से D10 स्थान-वार फल, १३-३१, १४-४१, १७-७१, १८-८१ गुप्त जोड़े एवं अचूक वैदिक उपाय।'
+    descHi: 'D1 से D10 स्थान-वार फल, 13-31, 14-41, 17-71, 18-81 गुप्त जोड़े एवं अचूक वैदिक उपाय।'
   },
   {
     id: 'tier3_life',
@@ -87,7 +86,7 @@ const TIER_PRICING: TierPricing[] = [
     expectedPages: 11,
     labelHi: 'सम्पूर्ण कुण्डली, वेद, शास्त्र, गुरु व अंकशास्त्र फलादेश',
     labelEn: 'Complete Kundali, Veda, Shastra & Numerology',
-    badgeHi: '₹91 • ११ पृष्ठ PDF',
+    badgeHi: '₹91 • विस्तृत रिपोर्ट',
     icon: '🕉️',
     descHi: 'सम्पूर्ण कुण्डली, वेद, शास्त्र, गुरु कृपा एवं अंकशास्त्र (DOB + जन्म समय + मोबाइल) का महा-विश्लेषण।'
   },
@@ -97,9 +96,9 @@ const TIER_PRICING: TierPricing[] = [
     expectedPages: 21,
     labelHi: 'नाम अंक, कार्य, धन व भाग्य चक्र',
     labelEn: 'Name, Career, Wealth & Luck',
-    badgeHi: '₹197 • २१ पृष्ठ PDF',
+    badgeHi: '₹197 • सम्पूर्ण रिपोर्ट',
     icon: '💰',
-    descHi: 'चालडियन नाम सुधार, धन आकर्षण अंक, अनुकूल कार्य/बिजनेस व ३६५ दिवसीय भाग्य चक्र।'
+    descHi: 'चालडियन नाम सुधार, धन आकर्षण अंक, अनुकूल कार्य/बिजनेस व 365 दिवसीय भाग्य चक्र।'
   },
   {
     id: 'tier5_vip',
@@ -107,7 +106,7 @@ const TIER_PRICING: TierPricing[] = [
     expectedPages: 51,
     labelHi: 'VIP पूर्ण व्यक्तिगत अंक परामर्श व महा-सुझाव',
     labelEn: 'VIP Master Consultation & Suggestions',
-    badgeHi: 'VIP ₹1970 • ५१ पृष्ठ PDF',
+    badgeHi: 'VIP ₹1970 • महा-रिपोर्ट',
     icon: '👑',
     descHi: 'नया मोबाइल नंबर सुझाव (कौन सा नंबर लें), कार्य/व्यापार सुझाव, नाम वर्तनी सुधार व VIP महा-संहिता।'
   }
@@ -211,7 +210,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
   // Handle Free 4-Digit Scan
   const handleTriggerFreeScan = () => {
     setIsScanning(true);
-    setScanStepText('अंतिम ४ अंकों का वैदिक ऊर्जा स्कैन शुरू...');
+    setScanStepText('अंतिम 4 अंकों का वैदिक ऊर्जा स्कैन शुरू...');
 
     setTimeout(() => {
       setScanStepText('D7 दांपत्य एवं D8 स्वास्थ्य स्थिति की गणना...');
@@ -259,7 +258,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
   // Launch the Apple-grade live generation & automatic PDF download
   const startPdfGeneration = async (tierMeta: TierPricing) => {
     if (!mobileInput || mobileInput.replace(/\D/g, '').length < 10) {
-      alert(isHi ? 'कृपया रिपोर्ट बनाने के लिए अपना १० अंकों का मोबाइल नंबर दर्ज करें।' : 'Please enter your 10-digit mobile number to generate report.');
+      alert(isHi ? 'कृपया रिपोर्ट बनाने के लिए अपना 10 अंकों का मोबाइल नंबर दर्ज करें।' : 'Please enter your 10-digit mobile number to generate report.');
       return;
     }
     if (!customDob || !customDob.trim()) {
@@ -307,23 +306,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
     }
   };
 
-  // Open printable report view
-  const handleOpenPrintableView = (tierId: AnkaTier) => {
-    const tierMeta = TIER_PRICING.find((t) => t.id === tierId) || TIER_PRICING[1];
-    openPrintableAnkaReport({
-      tier: tierId as any,
-      titleHi: tierMeta.labelHi,
-      subtitleHi: tierMeta.descHi,
-      userName: userNameInput || userProfile.name,
-      phone: mobileInput || userProfile.phone || '',
-      dob: customDob || userProfile.dob,
-      birthTime,
-      ishtDevta: ishtDevtaInput,
-      mobileAnalysis: mobile10Result
-    });
-  };
-
-  const handleCopyUPI = (upiId: string = 'aasthajaap@upi') => {
+  const handleCopyUPI = (upiId: string = 'aasthapoojajap@naviaxis') => {
     try {
       navigator.clipboard.writeText(upiId);
       setCopiedUpi(true);
@@ -334,8 +317,8 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-2 sm:p-4 animate-fadeIn">
-      <div className="bg-[#FFFDF9] border-2 border-orange-300 rounded-3xl max-w-2xl w-full max-h-[95vh] flex flex-col shadow-2xl overflow-hidden select-none">
+    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+      <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
         
         {/* MODAL HEADER */}
         <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white flex items-center justify-between shadow-md shrink-0">
@@ -344,12 +327,12 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
             <div>
               <h2 className="text-sm sm:text-base font-black tracking-wide flex items-center gap-2">
                 <span>{isHi ? 'वैदिक अंक ज्ञान व मोबाइल अंक शास्त्र' : 'Vedic Anka Gyan & Numerology'}</span>
-                <span className="text-[10px] bg-amber-400 text-orange-950 px-2 py-0.5 rounded-full font-black">
+                <span className="text-xs bg-amber-400 text-orange-950 px-2 py-0.5 rounded-full font-black">
                   शास्त्र सम्मत
                 </span>
               </h2>
               <p className="text-[11px] text-amber-100 font-medium">
-                {isHi ? '४ अंक मुफ़्त जांच, १० अंक महा-विश्लेषण, जीवन अंक कुंडली एवं VIP परामर्श' : 'Free 4 Digits & Complete Pro Reports'}
+                {isHi ? '4 अंक मुफ़्त जांच, 10 अंक महा-विश्लेषण, जीवन अंक कुंडली एवं VIP परामर्श' : 'Free 4 Digits & Complete Pro Reports'}
               </p>
             </div>
           </div>
@@ -370,7 +353,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                 <p className="text-xs font-black text-orange-950 truncate">
                   {isHi ? 'सटीक वैदिक रिपोर्ट हेतु जन्म विवरण भरें' : 'Enter birth details for accurate report'}
                 </p>
-                <p className="text-[10px] text-orange-800 line-clamp-1">
+                <p className="text-xs text-orange-800 line-clamp-1">
                   {isHi ? 'नाम, जन्म तिथि व समय के अनुसार ही प्रामाणिक PDF रिपोर्ट तैयार होगी।' : 'Accurate reports require your birth date & time.'}
                 </p>
               </div>
@@ -403,9 +386,9 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                 }`}
               >
                 <span>{tier.icon}</span>
-                <span>{tier.price === 0 ? (isHi ? 'मुफ़्त जांच' : 'Free Check') : `₹${tier.price} (${tier.expectedPages}p)`}</span>
+                <span>{tier.price === 0 ? (isHi ? 'मुफ़्त जांच' : 'Free Check') : `₹${tier.price}`}</span>
                 {tier.price > 0 && (
-                  <span className="text-[10px] opacity-90">
+                  <span className="text-xs opacity-90">
                     {isUnlocked ? <Unlock className="w-3 h-3 inline text-emerald-300" /> : <Lock className="w-3 h-3 inline text-amber-200" />}
                   </span>
                 )}
@@ -425,7 +408,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
               {/* MOBILE INPUT BOX */}
               <div className="bg-white border-2 border-orange-200 rounded-2xl p-3 shadow-2xs space-y-2">
                 <label className="text-[11px] font-bold text-orange-950 block">
-                  📱 {isHi ? 'अपना मोबाइल नंबर दर्ज करें (१० अंक):' : 'Enter 10-Digit Mobile Number:'}
+                  📱 {isHi ? 'अपना मोबाइल नंबर दर्ज करें (10 अंक):' : 'Enter 10-Digit Mobile Number:'}
                 </label>
                 <div className="flex items-center gap-2">
                   <div className="flex items-center gap-1 px-2.5 py-1.5 bg-orange-50 border border-orange-300 rounded-xl font-bold text-orange-900 text-xs">
@@ -439,7 +422,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                       const digits = e.target.value.replace(/\D/g, '');
                       setMobileInput(digits);
                     }}
-                    placeholder={isHi ? '१० अंकों का मोबाइल नंबर' : '10-digit mobile number'}
+                    placeholder={isHi ? '10 अंकों का मोबाइल नंबर' : '10-digit mobile number'}
                     className="flex-1 px-3 py-1.5 border border-orange-300 rounded-xl font-mono font-bold text-sm text-orange-950 tracking-wider focus:outline-none focus:ring-1 focus:ring-orange-500 bg-orange-50/40"
                   />
                   <button
@@ -466,9 +449,9 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                   <div className="bg-white border-2 border-orange-200 rounded-2xl p-3 space-y-2">
                     <div className="flex items-center justify-between border-b border-orange-100 pb-2">
                       <span className="font-black text-orange-950 text-sm">
-                        अंतिम ४ अंक: <span className="font-mono text-orange-600 tracking-wider">...{last4Analysis.rawDigits}</span>
+                        अंतिम 4 अंक: <span className="font-mono text-orange-600 tracking-wider">...{last4Analysis.rawDigits}</span>
                       </span>
-                      <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">
+                      <span className="text-xs font-black px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">
                         {last4Analysis.verdictHi}
                       </span>
                     </div>
@@ -476,13 +459,13 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                     <div className="grid grid-cols-2 gap-2 pt-1">
                       {last4Analysis.positions.map((pos) => (
                         <div key={pos.position} className="p-2 bg-orange-50/60 rounded-xl border border-orange-100">
-                          <span className="text-[10px] font-bold text-orange-800 block">
+                          <span className="text-xs font-bold text-orange-800 block">
                             {pos.posCode} ({pos.labelHi}):
                           </span>
                           <span className="text-base font-black text-orange-950 font-mono">
                             {pos.digit}
                           </span>
-                          <p className="text-[10px] text-gray-700 leading-tight mt-0.5">
+                          <p className="text-xs text-gray-700 leading-tight mt-0.5">
                             {pos.impactHi}
                           </p>
                         </div>
@@ -495,17 +478,17 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                     <div>
                       <h4 className="text-xs font-black flex items-center gap-1">
                         <span>📱</span>
-                        <span>सम्पूर्ण १० अंकों का D1 से D10 महा-विश्लेषण</span>
+                        <span>सम्पूर्ण 10 अंकों का D1 से D10 महा-विश्लेषण</span>
                       </h4>
-                      <p className="text-[10px] text-amber-100 mt-0.5">
-                        १३-३१, १४-४१, १७-७१, १८-८१ गुप्त प्रभाव व ५ पृष्ठों की अधिकृत PDF रिपोर्ट
+                      <p className="text-xs text-amber-100 mt-0.5">
+                        13-31, 14-41, 17-71, 18-81 गुप्त प्रभाव व अधिकृत PDF रिपोर्ट
                       </p>
                     </div>
                     <button
                       onClick={() => handleInitiateUnlock(TIER_PRICING[1])}
                       className="px-3.5 py-2 rounded-xl bg-white text-orange-950 font-black text-xs shadow-md hover:bg-amber-50 active:scale-95 shrink-0"
                     >
-                      मात्र ₹19 • ५p PDF ➔
+                      मात्र ₹19 • रिपोर्ट प्राप्त करें ➔
                     </button>
                   </div>
                 </div>
@@ -518,7 +501,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                     🔢
                   </div>
                   <h4 className="font-black text-orange-950 text-sm">
-                    {isHi ? 'अंतिम ४ अंकों की वैदिक ऊर्जा जांचें' : 'Check Last 4 Digits Energy'}
+                    {isHi ? 'अंतिम 4 अंकों की वैदिक ऊर्जा जांचें' : 'Check Last 4 Digits Energy'}
                   </h4>
                   <p className="text-xs text-gray-600 max-w-sm mx-auto">
                     {isHi
@@ -547,7 +530,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                       </div>
 
                       <div>
-                        <span className="text-[10px] font-black uppercase text-orange-800 bg-orange-100 px-2.5 py-0.5 rounded-full border border-orange-200">
+                        <span className="text-xs font-black uppercase text-orange-800 bg-orange-100 px-2.5 py-0.5 rounded-full border border-orange-200">
                           {currentTier.badgeHi}
                         </span>
                         <h3 className="text-base font-black text-orange-950 mt-1">
@@ -561,11 +544,11 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                       <div className="p-3 bg-white/90 border border-orange-200 rounded-2xl max-w-md mx-auto text-left space-y-1.5 shadow-2xs text-[11px]">
                         <p className="text-orange-950 font-bold flex items-center gap-1.5">
                           <span>📄</span>
-                          <span><strong>अधिकृत पृष्ठ संख्या:</strong> {currentTier.expectedPages} पृष्ठों की सम्पूर्ण भरी हुई PDF रिपोर्ट</span>
+                          <span><strong>अधिकृत स्वरूप:</strong> सम्पूर्ण प्रामाणिक PDF रिपोर्ट</span>
                         </p>
                         <p className="text-orange-950 flex items-center gap-1.5">
                           <span>⏱️</span>
-                          <span><strong>समय:</strong> १ से २ मिनट का समय लेकर गहन वैदिक गणना</span>
+                          <span><strong>समय:</strong> 1 से 2 मिनट का समय लेकर गहन वैदिक गणना</span>
                         </p>
                         <p className="text-orange-950 flex items-center gap-1.5">
                           <span>📜</span>
@@ -578,7 +561,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                         className="w-full max-w-sm mx-auto py-3 rounded-2xl bg-gradient-to-r from-orange-600 via-amber-600 to-orange-600 text-white font-black text-sm shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2"
                       >
                         <Unlock className="w-4 h-4" />
-                        <span>मात्र ₹{currentTier.price} में अनलॉक करें ({currentTier.expectedPages}p PDF)</span>
+                        <span>मात्र ₹{currentTier.price} में अनलॉक करें</span>
                       </button>
                     </div>
                   );
@@ -597,7 +580,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                             {currentTier.icon}
                           </span>
                           <div>
-                            <span className="text-[10px] font-black text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-md flex items-center gap-1 w-fit mb-0.5">
+                            <span className="text-xs font-black text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-md flex items-center gap-1 w-fit mb-0.5">
                               <CheckCircle2 className="w-3 h-3 text-emerald-600" />
                               <span>अधिकृत रिपोर्ट अनलॉक</span>
                             </span>
@@ -607,26 +590,26 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                           </div>
                         </div>
                         <span className="text-xs font-mono font-black text-amber-900 bg-amber-100 px-3 py-1 rounded-xl border border-amber-300">
-                          {currentTier.expectedPages} पृष्ठ PDF
+                          अधिकृत PDF
                         </span>
                       </div>
 
                       {/* NATIVE RECORD METRICS */}
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 bg-amber-50/50 p-2.5 rounded-2xl border border-amber-200 text-center text-xs">
                         <div>
-                          <span className="text-[10px] text-gray-500 font-bold block">जातक:</span>
+                          <span className="text-xs text-gray-500 font-bold block">जातक:</span>
                           <span className="font-black text-orange-950 truncate block">{userNameInput || userProfile.name}</span>
                         </div>
                         <div>
-                          <span className="text-[10px] text-gray-500 font-bold block">मोबाइल:</span>
+                          <span className="text-xs text-gray-500 font-bold block">मोबाइल:</span>
                           <span className="font-black text-orange-950 font-mono block">...{mobileInput.slice(-4)}</span>
                         </div>
                         <div>
-                          <span className="text-[10px] text-gray-500 font-bold block">मूलांक / भाग्यांक:</span>
+                          <span className="text-xs text-gray-500 font-bold block">मूलांक / भाग्यांक:</span>
                           <span className="font-black text-orange-950 font-mono block">{moolank} / {bhagyank}</span>
                         </div>
                         <div>
-                          <span className="text-[10px] text-gray-500 font-bold block">ऊर्जा स्कोर:</span>
+                          <span className="text-xs text-gray-500 font-bold block">ऊर्जा स्कोर:</span>
                           <span className="font-black text-emerald-700 font-mono block">{mobile10Result.compatibilityScorePercent}%</span>
                         </div>
                       </div>
@@ -639,34 +622,23 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                           className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-white font-black text-sm shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2 border border-amber-300"
                         >
                           <Download className="w-5 h-5 fill-current" />
-                          <span>📥 सम्पूर्ण {currentTier.expectedPages} पृष्ठों की अधिकृत PDF डाउनलोड करें</span>
+                          <span>📥 सम्पूर्ण अधिकृत PDF डाउनलोड करें</span>
                         </button>
 
-                        <div className="flex items-center gap-2">
-                          <button
-                            type="button"
-                            onClick={() => handleOpenPrintableView(currentTier.id)}
-                            className="flex-1 py-2 rounded-xl bg-orange-100 hover:bg-orange-200 text-orange-950 font-bold text-xs border border-orange-300 active:scale-95 transition-all flex items-center justify-center gap-1.5"
-                          >
-                            <FileText className="w-3.5 h-3.5" />
-                            <span>🖨️ प्रिंट / व्यू विंडो खोलें</span>
-                          </button>
-
-                          <button
-                            type="button"
-                            onClick={() => startPdfGeneration(currentTier)}
-                            className="px-3.5 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 font-bold text-xs border border-amber-200 active:scale-95 transition-all"
-                            title="पुनः संकलित करें"
-                          >
-                            🔄 पुनः बनाएं
-                          </button>
-                        </div>
+                        <button
+                          type="button"
+                          onClick={() => startPdfGeneration(currentTier)}
+                          className="w-full py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 font-bold text-xs border border-amber-200 active:scale-95 transition-all flex items-center justify-center gap-1.5"
+                          title="पुनः संकलित करें"
+                        >
+                          🔄 PDF पुनः बनाएं
+                        </button>
                       </div>
 
-                      <p className="text-[10px] text-gray-500 text-center leading-tight">
+                      <p className="text-xs text-gray-500 text-center leading-tight">
                         {isHi
-                          ? `नोट: यह विस्तृत रिपोर्ट पूर्णतः A4 आकार में ${currentTier.expectedPages} पृष्ठों की सघन वैदिक जानकारी से सुसज्जित है। डाउनलोड के बाद इसे किसी भी PDF रीडर में खोलें।`
-                          : `Note: Official ${currentTier.expectedPages}-page high-resolution PDF with deep Vedic remedies.`}
+                          ? 'नोट: यह विस्तृत रिपोर्ट पूर्णतः A4 आकार में सघन वैदिक जानकारी से सुसज्जित है। डाउनलोड के बाद इसे किसी भी PDF रीडर में खोलें।'
+                          : 'Note: Official high-resolution PDF with deep Vedic remedies.'}
                       </p>
                     </div>
                   </div>
@@ -682,7 +654,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
             <span>⚖️</span>
             <span>{isHi ? 'शास्त्रोक्त एवं वैधानिक अस्वीकरण (Legal Disclaimer):' : 'Legal & Numerological Disclaimer:'}</span>
           </div>
-          <p className="text-[10px] text-amber-900/80 leading-relaxed">
+          <p className="text-xs text-amber-900/80 leading-relaxed">
             {isHi
               ? 'यह अंक ज्योतिष विश्लेषण चालडियन एवं वैदिक अंक विद्या के प्राचीन सूत्रों पर आधारित एक व्यक्तिगत व शैक्षणिक मार्गदर्शन है। यह किसी भी वित्तीय, चिकित्सीय या कानूनी सलाह का विकल्प नहीं है।'
               : 'This numerology analysis is based on classical Chaldean and Vedic principles for personal enrichment and spiritual guidance only.'}
@@ -708,7 +680,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
       {/* AUTHENTIC SANSTHA PAYMENT MODAL */}
       {/* ========================================================= */}
       {showPaymentModal && pendingTier && (
-        <div className="fixed inset-0 z-60 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 animate-fadeIn">
+        <div className="fixed inset-0 z-60 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-orange-400 rounded-3xl max-w-sm w-full p-4 shadow-2xl space-y-3.5 text-center relative select-none">
             <button
               onClick={() => setShowPaymentModal(false)}
@@ -725,28 +697,28 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                 {pendingTier.labelHi}
               </h3>
               <div className="inline-block px-3 py-1 rounded-full bg-orange-100 text-orange-950 font-black text-base border border-orange-300 mt-1">
-                सहयोग राशि: ₹{pendingTier.price} • {pendingTier.expectedPages} पृष्ठ PDF
+                सहयोग राशि: ₹{pendingTier.price} • सम्पूर्ण रिपोर्ट
               </div>
             </div>
 
-            {/* SANSTHA QR CODE */}
+            {/* SANSTHA DYNAMIC QR CODE */}
             <div className="p-2.5 bg-white border-2 border-orange-300 rounded-2xl shadow-sm inline-block mx-auto">
               <img
-                src="/sanstha_donation_qr.jpg"
+                src={`https://api.qrserver.com/v1/create-qr-code/?size=250x250&margin=8&data=${encodeURIComponent(`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Anka%20Gyan%20${pendingTier.id}&cu=INR`)}`}
                 alt="Sanstha Donation UPI QR Code"
                 className="w-48 h-48 object-contain mx-auto rounded-xl"
               />
-              <span className="text-[10px] font-bold text-gray-500 block mt-1">
-                {isHi ? 'किसी भी UPI ऐप से स्कैन करें' : 'Scan via Any UPI App'}
+              <span className="text-xs font-bold text-gray-500 block mt-1">
+                {isHi ? 'किसी भी UPI ऐप से स्कैन करें (राशि स्वतः भरी रहेगी)' : 'Scan via Any UPI App (Pre-filled Amount)'}
               </span>
             </div>
 
             {/* UPI ID */}
             <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
-              <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthajaap@upi</span>
+              <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthapoojajap@naviaxis</span>
               <button
-                onClick={() => handleCopyUPI('aasthajaap@upi')}
-                className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-[10px] text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
+                onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
+                className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
               >
                 {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
                 <span>{copiedUpi ? (isHi ? 'कॉपी हुआ' : 'Copied') : (isHi ? 'कॉपी' : 'Copy')}</span>
@@ -756,7 +728,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
             {/* ACTIONS */}
             <div className="space-y-2 pt-1">
               <a
-                href={`upi://pay?pa=aasthajaap@upi&pn=Aastha%20Puja%20Sanstha&am=${pendingTier.price}&tn=Anka%20Gyan%20${pendingTier.id}&cu=INR`}
+                href={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Anka%20Gyan%20${pendingTier.id}&cu=INR`}
                 className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-sm hover:from-emerald-700 hover:to-green-700 active:scale-95 transition-all flex items-center justify-center gap-1.5"
               >
                 <QrCode className="w-4 h-4" />
@@ -772,7 +744,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
               </button>
             </div>
 
-            <p className="text-[10px] text-gray-500 leading-tight">
+            <p className="text-xs text-gray-500 leading-tight">
               {isHi
                 ? 'यह राशि संस्था के आध्यात्मिक प्रकल्प, वेद पाठशाला एवं गौ सेवा में प्रयुक्त होती है।'
                 : '100% offline access. Donation supports Sanatan spiritual mission.'}
@@ -785,7 +757,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
       {/* APPLE-GRADE REALISTIC PDF GENERATION OVERLAY (1-2 Minutes) */}
       {/* ========================================================= */}
       {isGeneratingPdf && activeGeneratingTier && (
-        <div className="fixed inset-0 z-70 bg-black/85 backdrop-blur-md flex items-center justify-center p-4 animate-fadeIn">
+        <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-md w-full p-6 shadow-2xl text-center space-y-4 select-none relative overflow-hidden">
             <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-amber-400 via-orange-500 to-amber-600 flex items-center justify-center text-4xl shadow-lg ring-4 ring-amber-200/80 mx-auto animate-pulse">
               ☸️
@@ -799,7 +771,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                 {activeGeneratingTier.labelHi}
               </h3>
               <p className="text-xs text-orange-800 font-bold">
-                {activeGeneratingTier.expectedPages} {isHi ? 'विस्तृत पृष्ठों की अधिकृत PDF तैयार हो रही है' : 'Pages Detailed PDF Compiling'}
+                {isHi ? 'विस्तृत अधिकृत PDF तैयार हो रही है' : 'Detailed PDF Compiling'}
               </p>
             </div>
 
@@ -830,7 +802,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
       {/* DOWNLOAD SUCCESS MODAL */}
       {/* ========================================================= */}
       {downloadSuccessModal && activeGeneratingTier && (
-        <div className="fixed inset-0 z-70 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 animate-fadeIn">
+        <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-emerald-400 rounded-3xl max-w-sm w-full p-5 shadow-2xl text-center space-y-3.5 select-none relative">
             <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto shadow-md border-2 border-emerald-300">
               ✓
@@ -841,7 +813,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                 {isHi ? 'रिपोर्ट सफलतापूर्वक तैयार!' : 'Report Successfully Created!'}
               </h3>
               <p className="text-xs text-emerald-800 font-bold mt-0.5">
-                {activeGeneratingTier.expectedPages} {isHi ? 'पृष्ठों की विस्तृत वैदिक PDF डाउनलोड हो चुकी है।' : 'Pages Detailed Vedic PDF Downloaded.'}
+                {isHi ? 'विस्तृत वैदिक PDF डाउनलोड हो चुकी है।' : 'Detailed Vedic PDF Downloaded.'}
               </p>
             </div>
 
@@ -853,17 +825,6 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
               >
                 <Download className="w-4 h-4" />
                 <span>{isHi ? '📥 PDF पुनः डाउनलोड करें' : 'Download PDF Again'}</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  handleOpenPrintableView(activeGeneratingTier.id);
-                }}
-                className="w-full py-2 rounded-xl bg-amber-100 hover:bg-amber-200 border border-amber-300 text-amber-950 font-bold text-xs active:scale-95 transition-all flex items-center justify-center gap-1.5"
-              >
-                <FileText className="w-4 h-4" />
-                <span>{isHi ? '🖨️ प्रिंट / व्यू विंडो खोलें' : 'Open Printable View'}</span>
               </button>
 
               <button

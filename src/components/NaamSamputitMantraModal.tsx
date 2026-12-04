@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { X, Sparkles, User, Play, Clock, ShieldCheck, Heart } from 'lucide-react';
 import { UserProfile, MantraItem } from '../types';
 import { NAAM_SAMPUTIT_TEMPLATES, NaamSamputitTemplate } from '../data/naamSamputitMantraData';
@@ -58,8 +58,8 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 select-none animate-fadeIn">
-      <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden flex flex-col max-h-[92vh]">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
+      <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden flex flex-col h-full">
         {/* HEADER */}
         <div className="p-4 bg-gradient-to-r from-[#7C1D13] via-[#9A3412] to-[#7C1D13] text-white flex items-center justify-between shadow-md shrink-0 border-b border-amber-400/50">
           <div className="flex items-center gap-2.5">
@@ -68,10 +68,10 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
             </span>
             <div>
               <div className="flex items-center gap-1.5">
-                <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-400 text-stone-950">
+                <span className="text-xs font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-400 text-stone-950">
                   {isHi ? 'शास्त्र सम्मत संपुट' : 'Personalized'}
                 </span>
-                <span className="text-[10px] text-amber-200 font-bold">
+                <span className="text-xs text-amber-200 font-bold">
                   {isHi ? 'शीघ्र फलदायी' : 'Fast Manifestation'}
                 </span>
               </div>
@@ -95,7 +95,7 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
             <strong className="block font-black text-amber-900 mb-0.5 text-xs">
               ⚡ नाम संपुटित जप का शास्त्रीय रहस्य:
             </strong>
-            सनातन ऋषि परम्परा के अनुसार, जब साधक किसी बीज अथवा महामंत्र में अपना नाम संपुटित करके १०८ बार जप करता है, तो मंत्र का कंपन सीधे उसके सूक्ष्म शरीर और आभा मंडल से जुड़ जाता है। इससे प्रारब्ध दोष शीघ्र कटते हैं और संकल्प का फल अति शीघ्र प्राप्त होता है।
+            सनातन ऋषि परम्परा के अनुसार, जब साधक किसी बीज अथवा महामंत्र में अपना नाम संपुटित करके 108 बार जप करता है, तो मंत्र का कंपन सीधे उसके सूक्ष्म शरीर और आभा मंडल से जुड़ जाता है। इससे प्रारब्ध दोष शीघ्र कटते हैं और संकल्प का फल अति शीघ्र प्राप्त होता है।
           </div>
 
           {/* NAME INPUT BOX */}
@@ -105,7 +105,7 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
                 <User className="w-3.5 h-3.5 text-orange-600" />
                 <span>{isHi ? 'मंत्र में संपुटित होने वाला आपका नाम:' : 'Your Name for Mantra:'}</span>
               </span>
-              <span className="text-[10px] text-orange-700 font-semibold">
+              <span className="text-xs text-orange-700 font-semibold">
                 (बदलने हेतु टैप करें)
               </span>
             </label>
@@ -152,7 +152,7 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
 
           {/* ENERGIZED GOLDEN MANTRA DISPLAY CARD */}
           <div className="bg-gradient-to-br from-[#2D0905] via-[#4A0E08] to-[#2D0905] border-2 border-yellow-400 rounded-3xl p-4 sm:p-5 text-center text-white shadow-xl relative overflow-hidden">
-            <div className="text-[10px] font-black uppercase tracking-widest text-yellow-300 mb-1">
+            <div className="text-xs font-black uppercase tracking-widest text-yellow-300 mb-1">
               ॥ सिद्ध नाम-संपुटित महामंत्र ॥
             </div>
 
@@ -165,29 +165,35 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
               {renderedMantra}
             </div>
 
-            {/* MEANING */}
-            <p className="text-[11px] text-amber-200/90 mt-3 italic leading-relaxed">
-              <strong>भावार्थ:</strong> {renderedMeaning}
-            </p>
           </div>
 
-          {/* BENEFIT & TIMING */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-            <div className="p-3 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-950">
+          {/* BENEFIT, JAP SIMA & DURATION */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+            <div className="p-2.5 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-950 sm:col-span-1">
               <div className="flex items-center gap-1 font-black mb-0.5 text-emerald-900">
                 <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
-                <span>शीघ्र फलश्रुति:</span>
+                <span>मिलने वाले लाभ:</span>
               </div>
               <p className="leading-snug font-medium text-[11px]">{selectedTemplate.benefitsHi}</p>
             </div>
 
-            <div className="p-3 rounded-2xl bg-amber-50 border border-amber-300 text-amber-950">
+            <div className="p-2.5 rounded-2xl bg-purple-50 border border-purple-300 text-purple-950">
+              <div className="flex items-center gap-1 font-black mb-0.5 text-purple-900">
+                <span>🎯</span>
+                <span>जप सीमा:</span>
+              </div>
+              <p className="leading-snug font-bold text-[11px]">
+                नित्य 108 जप (1 माला)
+              </p>
+            </div>
+
+            <div className="p-2.5 rounded-2xl bg-amber-50 border border-amber-300 text-amber-950">
               <div className="flex items-center gap-1 font-black mb-0.5 text-amber-900">
                 <Clock className="w-3.5 h-3.5 text-amber-600" />
-                <span>श्रेष्ठ समय व माला:</span>
+                <span>कितने दिन करें:</span>
               </div>
-              <p className="leading-snug font-medium text-[11px]">
-                {selectedTemplate.timingHi} • {selectedTemplate.malaTypeHi}
+              <p className="leading-snug font-bold text-[11px]">
+                21 दिन अथवा 41 दिवसीय संकल्प
               </p>
             </div>
           </div>
@@ -201,7 +207,7 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
             className="flex-1 py-3.5 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 via-green-600 to-teal-700 text-white font-black text-sm shadow-xl hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2 ring-2 ring-emerald-300 cursor-pointer"
           >
             <Play className="w-4 h-4 fill-current" />
-            <span>📿 इस नाम मन्त्र को १०८ माला काउंटर पर जपें</span>
+            <span>📿 इस नाम मन्त्र को 108 माला काउंटर पर जपें</span>
           </button>
         </div>
       </div>

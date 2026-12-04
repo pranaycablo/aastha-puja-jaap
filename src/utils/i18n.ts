@@ -264,7 +264,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
 
     // Counter Main
     malaLabel: 'माला',
-    beadOutOf: 'मनके / १०८',
+    beadOutOf: 'मनके / 108',
     totalChantsInSession: 'इस सत्र में कुल जाप',
     completedMalas: 'माला संपन्न',
     targetMalaLabel: 'माला लक्ष्य',
@@ -280,13 +280,13 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     speakerModeSpeaking: '📢 पावन वाणी उच्चारण चालू...',
     speakerModeStop: '⏹️ वाणी उच्चारण रोकें',
 
-    resetBtn: 'पुनः आरंभ (०)',
+    resetBtn: 'पुनः आरंभ (0)',
     changeMantraBtn: 'मंत्र बदलें',
     targetChangeBtn: 'माला लक्ष्य बदलें',
     intervalChangeBtn: 'समयांतराल बदलें',
     soundSettingsBtn: 'ध्वनि व संगीत',
     volumeControlBtn: 'वॉल्यूम सेटिंग्स',
-    musicStylesBtn: '१० पवित्र संगीत शैलियाँ',
+    musicStylesBtn: '10 पवित्र संगीत शैलियाँ',
     changeMusicBtn: 'संगीत बदलें',
     changeVolumeBtn: 'वॉल्यूम सेट करें',
     currentBellLabel: 'घंटी',
@@ -296,8 +296,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     sankalpCompleteTitle: 'संकल्प पूर्ण हुआ! 🚩',
     sankalpCompleteSub: 'आपकी साधना सफल रही। पुण्य का संचय आपके जीवन में शांति लाए।',
     viewCertificateBtn: '📜 दिव्य सिद्धि प्रमाण पत्र देखें',
-    malaCompleteBanner: 'दिव्य शंखनाद! १०८ मनकों की माला पूर्ण हुई।',
-    punyaAccumulated: '१०८ मनके संपन्न • आपके खाते में पावन पुण्य संचित हुआ',
+    malaCompleteBanner: 'दिव्य शंखनाद! 108 मनकों की माला पूर्ण हुई।',
+    punyaAccumulated: '108 मनके संपन्न • आपके खाते में पावन पुण्य संचित हुआ',
 
     // Mala Bead Selector
     beadSelectorTitle: 'पावन जाप माला का स्वरूप',
@@ -311,7 +311,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     ambienceModalTitle: 'पार्श्व ध्यान वातावरण (Ambience)',
     ambienceModalSub: 'जाप करते समय मन को एकाग्र करने वाली सूक्ष्म आध्यात्मिक ध्वनि:',
     ambienceOff: 'मूक (बंद)',
-    ambienceOm: 'अखंड ४३२Hz ॐकार',
+    ambienceOm: 'अखंड 432Hz ॐकार',
     ambienceOmDesc: 'गहरी आंतरिक शांति व एकाग्रता हेतु पावन नाद',
     ambienceTanpura: 'शास्त्रीय साधना तानपुरा',
     ambienceTanpuraDesc: 'साधना के वातावरण को ध्यानमय बनाने वाला तानपुरा सुर',
@@ -335,9 +335,9 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
 
     // Sound Settings Modal
     soundModalTitle: 'ध्वनि, संगीत व स्पीकर सेटिंग्स',
-    soundModalSub: 'वॉल्यूम नियंत्रण व १० प्रकार के दिव्य शंख व घंटी संगीत',
+    soundModalSub: 'वॉल्यूम नियंत्रण व 10 प्रकार के दिव्य शंख व घंटी संगीत',
     tabVolumes: 'वॉल्यूम व गति',
-    tabStyles: '१० पवित्र संगीत शैलियाँ',
+    tabStyles: '10 पवित्र संगीत शैलियाँ',
     masterSoundToggle: 'ध्वनि प्रभाव (Sound)',
     hapticToggle: 'मनका कम्पन (Vibration)',
     voiceVolumeLabel: 'पावन वाणी वॉल्यूम:',
@@ -351,13 +351,13 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     voiceSpeedSlow: 'धीमी (शांत)',
     voiceSpeedNormal: 'सामान्य (मध्यम)',
     voiceSpeedFast: 'तीव्र (शीघ्र)',
-    bellSoundsHeading: '🔔 ५ प्रकार की मंदिर घंटियाँ (Bell Styles)',
-    shankhSoundsHeading: '🐚 ५ प्रकार के पवित्र शंखनाद (Conch Styles)',
+    bellSoundsHeading: '🔔 5 प्रकार की मंदिर घंटियाँ (Bell Styles)',
+    shankhSoundsHeading: '🐚 5 प्रकार के पवित्र शंखनाद (Conch Styles)',
     soundPreviewBtn: 'बजाएं',
     soundPlayingBtn: 'बज रहा है...',
 
     // Mantra Library
-    libraryTitle: 'दिव्य सिद्ध मंत्र संग्रह (५०+ मंत्र)',
+    libraryTitle: 'दिव्य सिद्ध मंत्र संग्रह (50+ मंत्र)',
     librarySub: 'सम्पूर्ण सिद्धि विधि, शुभ मुहूर्त, सामग्री, नियम व फल सहित',
     searchPlaceholder: 'मंत्र अथवा देवता के नाम से खोजें...',
     allCategoriesTab: 'सभी श्रेणियां',

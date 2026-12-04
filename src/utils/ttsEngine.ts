@@ -181,9 +181,9 @@ export function cleanScriptureForShlokaChanting(rawText: string): string {
     // Remove parenthetical notes
     .replace(/\([^)]*\)/g, ' ')
     .replace(/\[[^\]]*\]/g, ' ')
-    // Remove numbered verse endings like ॥१॥, ॥२८॥, [१], 1., 2.
-    .replace(/[॥।]\s*[०-९0-9]+\s*[॥।]/g, ' ॥ ')
-    .replace(/\b[०-९0-9]+\.?\b/g, ' ')
+    // Remove numbered verse endings like ॥1॥, ॥28॥, [1], 1., 2.
+    .replace(/[॥।]\s*[0-90-9]+\s*[॥।]/g, ' ॥ ')
+    .replace(/\b[0-90-9]+\.?\b/g, ' ')
     // Remove avagraha 'ऽ'
     .replace(/ऽ/g, '')
     // Remove bullet markers, hyphens, dashes, asterisks
@@ -224,12 +224,12 @@ export function cleanMantraTextForSpeech(rawText: string): string {
     .replace(/\|\|[^\|\r\n]*\|\|/g, ' ')
     // Remove speaker dialogue lines ending with 'उवाच'
     .replace(/[^\n।॥]*उवाच\s*[-—:]?/g, ' ')
-    // Remove parenthetical guidance like (११ बार), (१०८ बार), (दोहा), (चौपाई), (१ बार), [१]
+    // Remove parenthetical guidance like (11 बार), (108 बार), (दोहा), (चौपाई), (1 बार), [1]
     .replace(/\([^)]*\)/g, ' ')
     .replace(/\[[^\]]*\]/g, ' ')
-    // Remove numbered verse markers like '१.', '२.', '1.', '2.', '॥ १ ॥', '|| 1 ||'
+    // Remove numbered verse markers like '1.', '2.', '1.', '2.', '॥ 1 ॥', '|| 1 ||'
     .replace(/\b\d+\.?\b/g, ' ')
-    .replace(/[०-९]+\.?/g, ' ')
+    .replace(/[0-9]+\.?/g, ' ')
     // Replace danda and double danda with comma for a natural sacred breathing cadence
     .replace(/[॥।]/g, ', ')
     // Remove Sanskrit avagraha 'ऽ' so it does not speak "avagraha"

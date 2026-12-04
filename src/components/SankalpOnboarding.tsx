@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { UserProfile, LanguageCode } from '../types';
+import { UserProfile, LanguageCode, AppLanguageId } from '../types';
+import { APP_LANGUAGES_META } from '../utils/indicScriptEngine';
 import {
   User,
   Calendar,
@@ -22,28 +23,7 @@ interface SankalpOnboardingProps {
   redirectReason?: VerificationRedirectTarget;
 }
 
-interface LanguageOption {
-  id: string;
-  code: LanguageCode;
-  nativeName: string;
-  englishName: string;
-  flag: string;
-}
-
-const LANGUAGES: LanguageOption[] = [
-  { id: 'hi', code: 'hi', nativeName: 'हिन्दी', englishName: 'Hindi', flag: '🕉️' },
-  { id: 'en', code: 'en', nativeName: 'English', englishName: 'English', flag: '🌐' },
-  { id: 'sa', code: 'hi', nativeName: 'संस्कृतम्', englishName: 'Sanskrit', flag: '🪔' },
-  { id: 'gu', code: 'hi', nativeName: 'ગુજરાતી', englishName: 'Gujarati', flag: '🌸' },
-  { id: 'mr', code: 'hi', nativeName: 'मराठी', englishName: 'Marathi', flag: '🚩' },
-  { id: 'bn', code: 'hi', nativeName: 'বাংলা', englishName: 'Bengali', flag: '🪷' },
-  { id: 'te', code: 'hi', nativeName: 'తెలుగు', englishName: 'Telugu', flag: '✨' },
-  { id: 'ta', code: 'hi', nativeName: 'தமிழ்', englishName: 'Tamil', flag: '🔱' },
-  { id: 'pa', code: 'hi', nativeName: 'ਪੰਜਾਬੀ', englishName: 'Punjabi', flag: '🌾' },
-  { id: 'kn', code: 'hi', nativeName: 'ಕನ್ನಡ', englishName: 'Kannada', flag: '🔔' },
-  { id: 'ml', code: 'hi', nativeName: 'മലയാളം', englishName: 'Malayalam', flag: '🥥' },
-  { id: 'or', code: 'hi', nativeName: 'ଓଡ଼ିଆ', englishName: 'Odia', flag: '☸️' }
-];
+const LANGUAGES = APP_LANGUAGES_META;
 
 export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
   onSaveProfile,
@@ -57,7 +37,8 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
   const [errorMessage, setErrorMessage] = useState<string>('');
 
   // Language State
-  const [selectedLangId, setSelectedLangId] = useState<string>(() => {
+  const [selectedLangId, setSelectedLangId] = useState<AppLanguageId>(() => {
+    if (initialProfile?.preferredLanguage) return initialProfile.preferredLanguage;
     return initialProfile?.language === 'en' ? 'en' : 'hi';
   });
   const [language, setLanguage] = useState<LanguageCode>(initialProfile?.language || 'hi');
@@ -75,6 +56,47 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
     initialProfile?.birthTime && initialProfile.birthTime !== '06:00' ? initialProfile.birthTime : ''
   );
   const [birthPlace, setBirthPlace] = useState(initialProfile?.birthPlace || initialProfile?.address || '');
+  const [showPlaceSuggestions, setShowPlaceSuggestions] = useState(false);
+  const [placeSuggestions, setPlaceSuggestions] = useState<string[]>([]);
+  const [isSearchingPlace, setIsSearchingPlace] = useState(false);
+
+  React.useEffect(() => {
+    const q = birthPlace.trim();
+    if (q.length < 2) {
+      setPlaceSuggestions([]);
+      setIsSearchingPlace(false);
+      return;
+    }
+
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      setIsSearchingPlace(true);
+      try {
+        const res = await fetch(
+          `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=10&language=en&format=json`,
+          { signal: controller.signal }
+        );
+        if (!res.ok) throw new Error('Geocoding failed');
+        const data = await res.json();
+        const results: string[] = (data.results || []).map((item: any) => {
+          const parts = [item.name, item.admin1, item.country].filter(Boolean);
+          return parts.join(', ');
+        });
+        setPlaceSuggestions(Array.from(new Set(results)));
+      } catch (err: any) {
+        if (err?.name !== 'AbortError') {
+          setPlaceSuggestions([]);
+        }
+      } finally {
+        setIsSearchingPlace(false);
+      }
+    }, 300);
+
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [birthPlace]);
   const [phone, setPhone] = useState(initialProfile?.phone || '');
   const [gender, setGender] = useState<'male' | 'female' | 'other'>(
     initialProfile?.gender || 'male'
@@ -82,27 +104,38 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
   const [gotra, setGotra] = useState<string>(initialProfile?.gotra || '');
   const [kulDevta, setKulDevta] = useState<string>(initialProfile?.kulDevta || '');
   const [ishtDevta, setIshtDevta] = useState<any>(initialProfile?.ishtDevta || 'shiva');
+  const [fieldErrors, setFieldErrors] = useState<{ name?: boolean; phone?: boolean; dob?: boolean }>({});
 
-  const handleSelectLanguage = (langOpt: LanguageOption) => {
+  const handleSelectLanguage = (langOpt: (typeof LANGUAGES)[number]) => {
     setSelectedLangId(langOpt.id);
     setLanguage(langOpt.code);
   };
 
   const handleSaveAndContinue = () => {
     setErrorMessage('');
+    const errors: { name?: boolean; phone?: boolean; dob?: boolean } = {};
+
     if (!name.trim()) {
-      setErrorMessage(language === 'hi' ? '⚠️ कृपया आगे बढ़ने के लिए अपना शुभ नाम दर्ज करें।' : '⚠️ Please enter your name.');
-      return;
+      errors.name = true;
     }
 
     const cleanPhone = phone.replace(/\D/g, '');
     if (!cleanPhone || cleanPhone.length < 10) {
-      setErrorMessage(language === 'hi' ? '⚠️ कृपया आगे बढ़ने के लिए १० अंकों का मोबाइल नंबर दर्ज करें।' : '⚠️ Please enter valid 10-digit mobile number.');
-      return;
+      errors.phone = true;
     }
 
     if (!dob.trim()) {
-      setErrorMessage(language === 'hi' ? '⚠️ कृपया आगे बढ़ने के लिए अपनी जन्म तिथि अवश्य चुनें।' : '⚠️ Please select date of birth.');
+      errors.dob = true;
+    }
+
+    setFieldErrors(errors);
+
+    if (errors.name || errors.phone || errors.dob) {
+      setErrorMessage(
+        language === 'hi'
+          ? '⚠️ कृपया लाल रंग में हाइलाइट किए गए बॉक्स भरें।'
+          : '⚠️ Please fill highlighted fields in red.'
+      );
       return;
     }
 
@@ -119,10 +152,11 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
       ishtDevta: ishtDevta,
       isProfileSet: true,
       language: language,
+      preferredLanguage: selectedLangId,
       totalMalasCompletedAllTime: initialProfile?.totalMalasCompletedAllTime || 0,
       totalBeadsAllTime: initialProfile?.totalBeadsAllTime || 0,
-      dailyStreak: initialProfile?.dailyStreak || 1,
-      lastJaapDate: initialProfile?.lastJaapDate || new Date().toISOString()
+      dailyStreak: initialProfile?.dailyStreak || 0,
+      lastJaapDate: initialProfile?.lastJaapDate
     };
     onSaveProfile(updatedProfile);
   };
@@ -141,10 +175,11 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
       ishtDevta: ishtDevta,
       isProfileSet: Boolean(name.trim()),
       language: language,
+      preferredLanguage: selectedLangId,
       totalMalasCompletedAllTime: initialProfile?.totalMalasCompletedAllTime || 0,
       totalBeadsAllTime: initialProfile?.totalBeadsAllTime || 0,
-      dailyStreak: initialProfile?.dailyStreak || 1,
-      lastJaapDate: initialProfile?.lastJaapDate || new Date().toISOString()
+      dailyStreak: initialProfile?.dailyStreak || 0,
+      lastJaapDate: initialProfile?.lastJaapDate
     };
     onSaveProfile(defaultProfile);
   };
@@ -155,11 +190,21 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
         {/* ================= PAGE 1: LANGUAGE SELECTION ================= */}
         {currentStep === 0 && (
           <div className="flex flex-col">
-            {/* Top Simple Header */}
-            <div className="text-center mb-4">
-              <h1 className="text-2xl font-black text-gray-900 tracking-tight">
-                Language
+            {/* Top Satvik Logo & Header */}
+            <div className="text-center mb-4 flex flex-col items-center">
+              <div className="w-16 h-16 rounded-2xl p-0.5 bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-500 shadow-md ring-2 ring-yellow-200/90 mb-2">
+                <img
+                  src="/logo.png?v=5"
+                  alt="Aastha Logo"
+                  className="w-full h-full object-contain rounded-2xl drop-shadow-md"
+                />
+              </div>
+              <h1 className="text-xl sm:text-2xl font-black text-gray-900 tracking-tight">
+                Language / भाषा चुनें
               </h1>
+              <p className="text-xs text-amber-800 font-bold mt-0.5">
+                आस्था : पूजा जाप
+              </p>
             </div>
 
             {/* Language Options Grid */}
@@ -267,7 +312,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                     {redirectReason === 'mantra' && (language === 'hi' ? 'मंत्र चयन व साधना हेतु विवरण आवश्यक है' : 'Details required for Mantra Selection')}
                     {redirectReason === 'aaj_ka_din' && (language === 'hi' ? 'आज का दिन व्यक्तिगत फलादेश हेतु विवरण आवश्यक है' : 'Birth details required for Today\'s Outlook')}
                   </h3>
-                  <p className="text-[10px] text-amber-800 leading-tight mt-0.5">
+                  <p className="text-xs text-amber-800 leading-tight mt-0.5">
                     {language === 'hi'
                       ? 'सनातन शास्त्रानुसार वास्तविक जन्म तिथि व नाम से ही पंचांग, शुभ अंक व ग्रह फलादेश सत्य सिद्ध होते हैं।'
                       : 'According to Shastras, genuine personalized astrological outlook requires authentic details.'}
@@ -278,73 +323,86 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
 
             {/* Error Message if Validation Fails */}
             {errorMessage && (
-              <div className="mb-3 p-2.5 bg-rose-50 border border-rose-200 rounded-xl text-rose-800 text-xs font-bold flex items-center gap-2">
+              <div className="mb-3 p-2.5 bg-rose-50 border border-rose-200 rounded-xl text-rose-800 text-xs font-bold flex items-center gap-2 animate-shake">
                 <span>⚠️</span>
                 <span>{errorMessage}</span>
               </div>
             )}
 
-            {/* Compulsory Fields Guidance Note */}
-            <div className="mb-2.5 p-2 bg-amber-50/80 border border-amber-300 rounded-xl text-[10.5px] text-amber-950 font-medium">
-              ℹ️ <strong>{language === 'hi' ? 'सूचना:' : 'Note:'}</strong> {language === 'hi' ? 'नाम, मोबाइल नंबर और जन्म तिथि अनिवार्य हैं। अन्य विवरण वैकल्पिक हैं।' : 'Name, Mobile and Date of Birth are mandatory. Other details are optional.'}
-            </div>
-
             {/* Form Fields */}
             <div className="space-y-3 max-h-[50vh] overflow-y-auto pr-1 scrollbar-thin">
-              {/* 1. Name (Mandatory) */}
+              {/* 1. Name */}
               <div>
-                <label className="text-xs font-bold text-gray-700 mb-1 flex items-center justify-between">
-                  <span>{language === 'hi' ? 'शुभ नाम *' : 'Full Name *'}</span>
-                  <span className="text-[10px] text-red-600 font-bold">{language === 'hi' ? '(अनिवार्य)' : '(Required)'}</span>
+                <label className="text-xs font-bold text-gray-700 mb-1 block">
+                  {language === 'hi' ? 'शुभ नाम' : 'Full Name'}
                 </label>
                 <div className="relative">
-                  <User className="w-4 h-4 text-amber-500 stroke-[2.75] absolute left-3 top-3" />
+                  <User className={`w-4 h-4 stroke-[2.75] absolute left-3 top-3 ${fieldErrors.name ? 'text-red-500' : 'text-amber-500'}`} />
                   <input
                     type="text"
                     value={name}
-                    onChange={(e) => setName(e.target.value)}
+                    onChange={(e) => {
+                      setName(e.target.value);
+                      if (fieldErrors.name) setFieldErrors((prev) => ({ ...prev, name: false }));
+                    }}
                     placeholder={language === 'hi' ? 'आपका नाम दर्ज करें' : 'Enter your name'}
-                    className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-gray-200 text-sm font-semibold text-gray-900 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 bg-gray-50/50"
+                    className={`w-full pl-9 pr-3 py-2.5 rounded-xl border text-sm font-semibold transition-all focus:outline-none ${
+                      fieldErrors.name
+                        ? 'border-red-500 ring-2 ring-red-400 bg-red-50/70 text-red-950 placeholder-red-400'
+                        : 'border-gray-200 text-gray-900 bg-gray-50/50 focus:border-orange-500 focus:ring-1 focus:ring-orange-500'
+                    }`}
                   />
                 </div>
               </div>
 
-              {/* 2. Mobile Number (Mandatory) */}
+              {/* 2. Mobile Number */}
               <div>
-                <label className="text-xs font-bold text-gray-700 mb-1 flex items-center justify-between">
-                  <span>{language === 'hi' ? 'मोबाइल नंबर *' : 'Mobile Number *'}</span>
-                  <span className="text-[10px] text-red-600 font-bold">{language === 'hi' ? '(अनिवार्य)' : '(Required)'}</span>
+                <label className="text-xs font-bold text-gray-700 mb-1 block">
+                  {language === 'hi' ? 'मोबाइल नंबर' : 'Mobile Number'}
                 </label>
                 <div className="relative">
-                  <Phone className="w-4 h-4 text-amber-500 stroke-[2.75] absolute left-3 top-3" />
+                  <Phone className={`w-4 h-4 stroke-[2.75] absolute left-3 top-3 ${fieldErrors.phone ? 'text-red-500' : 'text-amber-500'}`} />
                   <input
                     type="tel"
                     maxLength={15}
                     value={phone}
-                    onChange={(e) => setPhone(e.target.value)}
-                    placeholder={language === 'hi' ? '१० अंकों का मोबाइल नंबर' : '10-digit mobile number'}
-                    className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-gray-200 text-sm font-semibold text-gray-900 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 bg-gray-50/50"
+                    onChange={(e) => {
+                      setPhone(e.target.value);
+                      if (fieldErrors.phone) setFieldErrors((prev) => ({ ...prev, phone: false }));
+                    }}
+                    placeholder={language === 'hi' ? '10 अंकों का मोबाइल नंबर' : '10-digit mobile number'}
+                    className={`w-full pl-9 pr-3 py-2.5 rounded-xl border text-sm font-semibold transition-all focus:outline-none ${
+                      fieldErrors.phone
+                        ? 'border-red-500 ring-2 ring-red-400 bg-red-50/70 text-red-950 placeholder-red-400'
+                        : 'border-gray-200 text-gray-900 bg-gray-50/50 focus:border-orange-500 focus:ring-1 focus:ring-orange-500'
+                    }`}
                   />
                 </div>
               </div>
 
-              {/* 3. DOB (Mandatory) & Birth Time (Optional) */}
+              {/* 3. DOB & Birth Time */}
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-xs font-bold text-gray-700 mb-1 flex items-center justify-between">
-                    <span>{language === 'hi' ? 'जन्म तिथि *' : 'Birth Date *'}</span>
-                    <span className="text-[10px] text-red-600 font-bold">*</span>
+                  <label className="text-xs font-bold text-gray-700 mb-1 block">
+                    {language === 'hi' ? 'जन्म तिथि' : 'Birth Date'}
                   </label>
                   <div className="relative">
-                    <Calendar className="w-4 h-4 text-amber-500 stroke-[2.75] absolute left-3 top-3 pointer-events-none" />
+                    <Calendar className={`w-4 h-4 stroke-[2.75] absolute left-3 top-3 pointer-events-none ${fieldErrors.dob ? 'text-red-500' : 'text-amber-500'}`} />
                     <input
                       type="date"
                       value={dob}
-                      onChange={(e) => setDob(e.target.value)}
-                      className="w-full pl-9 pr-2 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm font-normal text-gray-500 focus:text-gray-900 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 bg-gray-50/50"
+                      onChange={(e) => {
+                        setDob(e.target.value);
+                        if (fieldErrors.dob) setFieldErrors((prev) => ({ ...prev, dob: false }));
+                      }}
+                      className={`w-full pl-9 pr-2 py-2.5 rounded-xl border text-xs sm:text-sm font-normal transition-all focus:outline-none ${
+                        fieldErrors.dob
+                          ? 'border-red-500 ring-2 ring-red-400 bg-red-50/70 text-red-950'
+                          : 'border-gray-200 text-gray-500 focus:text-gray-900 bg-gray-50/50 focus:border-orange-500 focus:ring-1 focus:ring-orange-500'
+                      }`}
                     />
                   </div>
-                  <span className="text-[10px] text-gray-400 font-normal block mt-0.5 pl-1">
+                  <span className="text-xs text-gray-400 font-normal block mt-0.5 pl-1">
                     DD/MM/YYYY
                   </span>
                 </div>
@@ -362,13 +420,10 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                       className="w-full pl-9 pr-2 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm font-normal text-gray-500 focus:text-gray-900 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 bg-gray-50/50"
                     />
                   </div>
-                  <span className="text-[10px] text-gray-400 font-normal block mt-0.5 pl-1">
-                    (वैकल्पिक)
-                  </span>
                 </div>
               </div>
 
-              {/* 4. Gender (लिंग - NEW FIELD) */}
+              {/* 4. Gender (लिंग) */}
               <div>
                 <label className="text-xs font-bold text-gray-700 mb-1 block">
                   {language === 'hi' ? 'लिंग (Gender):' : 'Gender:'}
@@ -396,11 +451,10 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                 </div>
               </div>
 
-              {/* 5. Gotra (गोत्र - NEW FIELD) */}
+              {/* 5. Gotra (गोत्र) */}
               <div>
-                <label className="text-xs font-bold text-gray-700 mb-1 flex items-center justify-between">
-                  <span>{language === 'hi' ? 'गोत्र (Gotra):' : 'Gotra:'}</span>
-                  <span className="text-[10px] text-gray-500">{language === 'hi' ? '(वैकल्पिक)' : '(Optional)'}</span>
+                <label className="text-xs font-bold text-gray-700 mb-1 block">
+                  {language === 'hi' ? 'गोत्र (Gotra):' : 'Gotra:'}
                 </label>
                 <input
                   type="text"
@@ -411,11 +465,10 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                 />
               </div>
 
-              {/* 6. Kul Devta (कुलदेवता / कुलदेवी - NEW FIELD) */}
+              {/* 6. Kul Devta (कुलदेवता / कुलदेवी) */}
               <div>
-                <label className="text-xs font-bold text-gray-700 mb-1 flex items-center justify-between">
-                  <span>{language === 'hi' ? 'कुलदेवता / कुलदेवी:' : 'Kul Devta / Devi:'}</span>
-                  <span className="text-[10px] text-gray-500">{language === 'hi' ? '(वैकल्पिक)' : '(Optional)'}</span>
+                <label className="text-xs font-bold text-gray-700 mb-1 block">
+                  {language === 'hi' ? 'कुलदेवता / कुलदेवी:' : 'Kul Devta / Devi:'}
                 </label>
                 <input
                   type="text"
@@ -426,25 +479,24 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                 />
               </div>
 
-              {/* 7. Isht Devta (इष्ट देवता / देवी - NEW FIELD) */}
+              {/* 7. Isht Devta (इष्ट देवता / देवी) */}
               <div>
-                <label className="text-xs font-bold text-gray-700 mb-1 flex items-center justify-between">
-                  <span>{language === 'hi' ? 'इष्ट देवता / देवी:' : 'Isht Devta:'}</span>
-                  <span className="text-[10px] text-gray-500">{language === 'hi' ? '(वैकल्पिक)' : '(Optional)'}</span>
+                <label className="text-xs font-bold text-gray-700 mb-1 block">
+                  {language === 'hi' ? 'इष्ट देवता / देवी:' : 'Isht Devta:'}
                 </label>
                 <div className="grid grid-cols-3 gap-1.5 max-h-28 overflow-y-auto pr-1">
                   {[
-                    { id: 'shiva', nameHi: 'शिव जी', icon: '🔱' },
-                    { id: 'hanuman', nameHi: 'हनुमान जी', icon: '🚩' },
-                    { id: 'krishna', nameHi: 'श्री कृष्ण', icon: '🦚' },
-                    { id: 'ram', nameHi: 'श्री राम', icon: '🏹' },
-                    { id: 'durga_kali', nameHi: 'माँ दुर्गा/काली', icon: '🌺' },
-                    { id: 'ganesha', nameHi: 'श्री गणेश', icon: '🐘' },
-                    { id: 'vishnu', nameHi: 'श्री विष्णु', icon: '🐚' },
-                    { id: 'lakshmi_kuber', nameHi: 'माँ लक्ष्मी', icon: '🌸' },
-                    { id: 'saraswati', nameHi: 'माँ सरस्वती', icon: '🪕' },
-                    { id: 'baglamukhi', nameHi: 'माँ बगलामुखी', icon: '⚔️' },
-                    { id: 'bhairav', nameHi: 'कालभैरव', icon: '🕉️' }
+                    { id: 'shiva', nameHi: 'श्री शिव जी', icon: '🔱' },
+                    { id: 'hanuman', nameHi: 'श्री हनुमान जी', icon: '🚩' },
+                    { id: 'krishna', nameHi: 'श्री कृष्ण जी', icon: '🦚' },
+                    { id: 'ram', nameHi: 'श्री राम जी', icon: '🏹' },
+                    { id: 'durga_kali', nameHi: 'श्री दुर्गा जी', icon: '🌺' },
+                    { id: 'ganesha', nameHi: 'श्री गणेश जी', icon: '🐘' },
+                    { id: 'vishnu', nameHi: 'श्री विष्णु जी', icon: '🐚' },
+                    { id: 'lakshmi_kuber', nameHi: 'श्री महालक्ष्मी जी', icon: '🌸' },
+                    { id: 'saraswati', nameHi: 'श्री सरस्वती जी', icon: '🪕' },
+                    { id: 'baglamukhi', nameHi: 'श्री बगलामुखी माता जी', icon: '⚔️' },
+                    { id: 'bhairav', nameHi: 'श्री काल भैरव जी', icon: '🕉️' }
                   ].map((d) => (
                     <button
                       key={d.id}
@@ -463,22 +515,70 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                 </div>
               </div>
 
-              {/* 8. Location (City / Place - Optional) */}
-              <div>
-                <label className="text-xs font-bold text-gray-700 mb-1 flex items-center justify-between">
-                  <span>{language === 'hi' ? 'जन्म स्थान / शहर' : 'City / Place'}</span>
-                  <span className="text-[10px] text-gray-500">{language === 'hi' ? '(वैकल्पिक)' : '(Optional)'}</span>
+              {/* 8. Location (City / Place) */}
+              <div className="relative">
+                <label className="text-xs font-bold text-gray-700 mb-1 block">
+                  {language === 'hi' ? 'जन्म स्थान / शहर' : 'City / Place'}
                 </label>
                 <div className="relative">
                   <MapPin className="w-4 h-4 text-amber-500 stroke-[2.75] absolute left-3 top-3" />
                   <input
                     type="text"
                     value={birthPlace}
-                    onChange={(e) => setBirthPlace(e.target.value)}
-                    placeholder={language === 'hi' ? 'शहर या राज्य' : 'City or State'}
+                    onFocus={() => setShowPlaceSuggestions(true)}
+                    onBlur={() => setTimeout(() => setShowPlaceSuggestions(false), 180)}
+                    onChange={(e) => {
+                      setBirthPlace(e.target.value);
+                      setShowPlaceSuggestions(true);
+                    }}
+                    placeholder={language === 'hi' ? 'शहर या राज्य चुनें / लिखें' : 'Select or type City / State'}
                     className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-gray-200 text-sm font-semibold text-gray-900 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 bg-gray-50/50"
                   />
                 </div>
+                {showPlaceSuggestions && (() => {
+                  const defaultCities = [
+                    'Varanasi, Uttar Pradesh, India',
+                    'Ayodhya, Uttar Pradesh, India',
+                    'New Delhi, Delhi, India',
+                    'Mumbai, Maharashtra, India',
+                    'Jaipur, Rajasthan, India',
+                    'Ujjain, Madhya Pradesh, India',
+                    'Haridwar, Uttarakhand, India',
+                    'Prayagraj, Uttar Pradesh, India',
+                    'Kolkata, West Bengal, India',
+                    'Bengaluru, Karnataka, India',
+                  ];
+                  const q = birthPlace.trim();
+                  const listToShow = q.length >= 2 ? placeSuggestions : defaultCities;
+
+                  if (!isSearchingPlace && listToShow.length === 0) return null;
+
+                  return (
+                    <div className="absolute left-0 right-0 bottom-full mb-1 max-h-44 overflow-y-auto bg-white border border-amber-300 rounded-xl shadow-xl z-50 divide-y divide-amber-100">
+                      {isSearchingPlace && (
+                        <div className="px-3 py-2 text-xs font-semibold text-amber-700 flex items-center gap-2">
+                          <span className="animate-spin inline-block w-3 h-3 border-2 border-amber-500 border-t-transparent rounded-full" />
+                          <span>{language === 'hi' ? 'दुनिया भर में शहर खोज रहे हैं...' : 'Searching cities globally...'}</span>
+                        </div>
+                      )}
+                      {listToShow.map((city) => (
+                        <button
+                          key={city}
+                          type="button"
+                          onMouseDown={(e) => {
+                            e.preventDefault();
+                            setBirthPlace(city);
+                            setShowPlaceSuggestions(false);
+                          }}
+                          className="w-full text-left px-3 py-2 text-xs font-semibold text-gray-800 hover:bg-amber-50 hover:text-orange-900 flex items-center gap-2 transition-colors"
+                        >
+                          <MapPin className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                          <span className="truncate">{city}</span>
+                        </button>
+                      ))}
+                    </div>
+                  );
+                })()}
               </div>
             </div>
 

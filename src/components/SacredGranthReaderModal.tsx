@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect, useRef } from 'react';
+﻿import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { MantraItem, LanguageCode } from '../types';
 import {
   SCRIPTURE_CANON_CATEGORIES,
@@ -20,6 +20,15 @@ import { AdMobNativeCard } from './AdMobNativeCard';
 import { DivineDeityDarshanCard } from './DivineDeityDarshanCard';
 import { EbookDakshinaDownloadModal } from './EbookDakshinaDownloadModal';
 import { cloudScriptureLoader } from '../utils/cloudScriptureLoader';
+import {
+  ScriptureDisplayLanguage,
+  SCRIPTURE_LANGUAGE_OPTIONS,
+  getSingleLanguageVerseContent,
+  getScriptureDisplayLanguageForApp,
+  devanagariToBengali,
+  devanagariToTamil
+} from '../utils/indicScriptEngine';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import {
   ArrowLeft,
   Volume2,
@@ -45,7 +54,7 @@ import {
 
 export type ScriptureCategory = string;
 
-export type ReaderLanguageMode = 'pure_sanskrit' | 'pure_hindi' | 'pure_english' | 'bilingual';
+export type ReaderLanguageMode = ScriptureDisplayLanguage;
 
 interface SacredGranthReaderModalProps {
   isOpen: boolean;
@@ -62,6 +71,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   onSelectMantraAndChant,
   language = 'hi'
 }) => {
+  const { preferredLanguage, localize } = useAppLanguage();
   const isHi = language === 'hi';
 
   // 1. Navigation State
@@ -69,8 +79,14 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   const [selectedBookId, setSelectedBookId] = useState<string>('gita_complete');
   const [selectedChapterIndex, setSelectedChapterIndex] = useState<number>(0);
 
-  // 2. Reader Mode: Strict Language Separation
-  const [langMode, setLangMode] = useState<ReaderLanguageMode>('bilingual');
+  // 2. Reader Mode: Automatically syncs with user's chosen primary language
+  const [langMode, setLangMode] = useState<ReaderLanguageMode>(() =>
+    getScriptureDisplayLanguageForApp(preferredLanguage, language)
+  );
+
+  useEffect(() => {
+    setLangMode(getScriptureDisplayLanguageForApp(preferredLanguage, language));
+  }, [preferredLanguage, language]);
   const [fontSizeOffset, setFontSizeOffset] = useState<number>(0); // -2 to +6
 
   // 3. Audio & Bookmark state
@@ -222,7 +238,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         sections: [
           {
             sectionIndex: 1,
-            verseRange: 'श्लोक १ - १२',
+            verseRange: 'श्लोक 1 - 12',
             sectionTitleHi: 'प्रथम खण्ड: आरम्भिक श्लोक',
             sectionTitleEn: 'Section 1: Initial Verses',
             tattvaBodhaHi: 'भगवान श्रीकृष्ण का अर्जुन को दिव्य बोध।',
@@ -263,6 +279,41 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       }));
     }
 
+    // Support legacy/missing-canon books that store `sections` directly
+    const legacySections = (currentBook as any).sections;
+    if (Array.isArray(legacySections) && legacySections.length > 0) {
+      const mappedChapters: ScriptureChapter[] = [];
+      legacySections.forEach((sec: any, sIdx: number) => {
+        if (Array.isArray(sec.chapters) && sec.chapters.length > 0) {
+          sec.chapters.forEach((ch: any, cIdx: number) => {
+            mappedChapters.push({
+              chapterIndex: mappedChapters.length + 1,
+              chapterTitleHi: ch.titleHi || sec.titleHi || currentBook.titleHi,
+              chapterTitleEn: ch.titleEn || sec.titleEn || currentBook.titleEn,
+              totalVersesText: currentBook.totalVersesEstimate || 'पावन पाठ',
+              sections: [
+                {
+                  sectionIndex: cIdx + 1,
+                  verseRange: `खण्ड ${sIdx + 1}.${cIdx + 1}`,
+                  sectionTitleHi: ch.titleHi || sec.titleHi || currentBook.titleHi,
+                  sectionTitleEn: ch.titleEn || sec.titleEn || currentBook.titleEn,
+                  tattvaBodhaHi: currentBook.descriptionHi,
+                  tattvaBodhaEn: currentBook.descriptionEn,
+                  verses: (ch.verses || []).map((v: any, vIdx: number) => ({
+                    shlokaNum: v.verseNumber || vIdx + 1,
+                    sanskrit: v.sanskrit || '',
+                    hindi: v.hindi || currentBook.descriptionHi,
+                    english: v.english || currentBook.descriptionEn
+                  }))
+                }
+              ]
+            });
+          });
+        }
+      });
+      if (mappedChapters.length > 0) return mappedChapters;
+    }
+
     // Generic default single chapter
     return [
       {
@@ -273,7 +324,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         sections: [
           {
             sectionIndex: 1,
-            verseRange: 'खण्ड १ (सम्पूर्ण सार)',
+            verseRange: 'खण्ड 1 (सम्पूर्ण सार)',
             sectionTitleHi: 'प्रथम खण्ड: मूल पाठ व व्याख्या',
             sectionTitleEn: 'Section 1: Sacred Text & Exposition',
             tattvaBodhaHi: currentBook.descriptionHi,
@@ -303,8 +354,8 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
   useEffect(() => {
     let isCancelled = false;
-    const targetChapterNum = safeChapterIndex + 1;
     const bundledFallback = availableChapters[safeChapterIndex];
+    const targetChapterNum = bundledFallback?.chapterIndex || (safeChapterIndex + 1);
 
     // 1. Check if already cached
     const cached = cloudScriptureLoader.getCachedChapter(currentBook.id, targetChapterNum);
@@ -315,15 +366,12 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       return;
     }
 
-    // 2. If chapter 1, load immediately from bundled data
-    if (targetChapterNum === 1 && bundledFallback) {
+    // 2. Set bundledFallback immediately as instant preview so UI is never blank
+    if (bundledFallback && bundledFallback.sections && bundledFallback.sections.length > 0) {
       setLoadedChapter(bundledFallback);
-      setIsLoadingCloudChapter(false);
-      cloudScriptureLoader.preloadNextChapter(currentBook.id, 2);
-      return;
     }
 
-    // 3. Cloud fetch from GitHub raw CDN / local cache
+    // 3. Cloud / Local asset fetch (loads complete chapters with all continuous verses)
     setIsLoadingCloudChapter(true);
     cloudScriptureLoader
       .loadChapter(currentBook.id, targetChapterNum, bundledFallback)
@@ -434,27 +482,44 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       ttsEngine.stop();
       setIsPlayingAudio(true);
 
-      // Collect all text based on selected language mode
+      // Collect pure text based on selected single language
       let textToChant = '';
-      if (langMode === 'pure_sanskrit' || langMode === 'bilingual') {
+      let targetLang = 'hi';
+      let isChant = false;
+
+      if (langMode === 'sanskrit') {
         textToChant = currentChapter.sections
           .flatMap((s) => s.verses.map((v) => v.sanskrit))
           .join('\n\n');
-      } else if (langMode === 'pure_hindi') {
+        targetLang = 'hi';
+        isChant = true;
+      } else if (langMode === 'hindi') {
         textToChant = currentChapter.sections
-          .flatMap((s) => s.verses.map((v) => v.hindi))
+          .flatMap((s) => s.verses.map((v) => v.hindi || v.sanskrit))
           .join('\n\n');
-      } else {
+        targetLang = 'hi';
+      } else if (langMode === 'english') {
         textToChant = currentChapter.sections
-          .flatMap((s) => s.verses.map((v) => v.english))
+          .flatMap((s) => s.verses.map((v) => v.english || v.hindi || v.sanskrit))
           .join('\n\n');
+        targetLang = 'en';
+      } else if (langMode === 'bengali') {
+        textToChant = currentChapter.sections
+          .flatMap((s) => s.verses.map((v) => getSingleLanguageVerseContent(v, 'bengali').primaryText))
+          .join('\n\n');
+        targetLang = 'bn';
+      } else if (langMode === 'tamil') {
+        textToChant = currentChapter.sections
+          .flatMap((s) => s.verses.map((v) => getSingleLanguageVerseContent(v, 'tamil').primaryText))
+          .join('\n\n');
+        targetLang = 'ta';
       }
 
       ttsEngine.speakMantra(textToChant, {
-        rate: langMode === 'pure_sanskrit' ? 0.84 : 0.88,
+        rate: langMode === 'sanskrit' ? 0.82 : 0.88,
         volume: 1,
-        isShlokaChant: langMode === 'pure_sanskrit',
-        lang: langMode === 'pure_english' ? 'en' : 'hi',
+        isShlokaChant: isChant,
+        lang: targetLang,
         onStart: () => setIsPlayingAudio(true),
         onEnd: () => setIsPlayingAudio(false),
         onError: () => setIsPlayingAudio(false)
@@ -468,7 +533,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col text-amber-950 select-none animate-fadeIn">
       
       {/* 1. TOP ROYAL BAR */}
-      <header className="bg-gradient-to-r from-orange-900 via-amber-800 to-orange-950 text-white shadow-md sticky top-0 z-30 px-3 py-2.5 flex items-center justify-between">
+      <header className="bg-gradient-to-r from-orange-900 via-amber-800 to-orange-950 text-white shadow-md sticky top-0 z-30 px-3 py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))] flex items-center justify-between">
         <div className="flex items-center gap-2.5 min-w-0">
           <button
             type="button"
@@ -482,14 +547,14 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           >
             <ArrowLeft className="w-5 h-5" />
           </button>
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1">
             <div className="flex items-center gap-1.5">
               <span className="text-base">{currentBook.icon}</span>
-              <h1 className="text-sm sm:text-base font-black truncate text-amber-100">
+              <h1 className="text-sm sm:text-base font-black text-amber-100 leading-snug line-clamp-1 py-0.5">
                 {currentBook.titleHi}
               </h1>
             </div>
-            <p className="text-[10.5px] text-amber-200/90 truncate">
+            <p className="text-xs text-amber-200/90 leading-snug line-clamp-1 pb-0.5">
               {currentChapter.chapterTitleHi}
             </p>
           </div>
@@ -523,7 +588,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             >
               A-
             </button>
-            <span className="text-[10px] text-amber-300/60 px-0.5">•</span>
+            <span className="text-xs text-amber-300/60 px-0.5">•</span>
             <button
               type="button"
               onClick={() => setFontSizeOffset((prev) => Math.min(6, prev + 1))}
@@ -540,10 +605,10 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             type="button"
             onClick={() => setShowEbookDakshinaModal(true)}
             className="p-1.5 sm:px-2.5 sm:py-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 text-slate-950 font-black text-xs shadow-md border border-amber-300 hover:brightness-105 active:scale-95 transition-all flex items-center gap-1"
-            title="सम्पूर्ण ई-बुक PDF डाउनलोड करें (₹११ दक्षिणा)"
+            title="सम्पूर्ण ई-बुक PDF डाउनलोड करें (₹11 दक्षिणा)"
           >
             <Download className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">ई-बुक (₹११)</span>
+            <span className="hidden sm:inline">ई-बुक (₹11)</span>
           </button>
 
           {/* Ad-Free Reading Toggle */}
@@ -593,7 +658,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
       {/* 3. BOOK SELECTOR CAROUSEL WITHIN ACTIVE CATEGORY */}
       <div className="bg-[#190B2C] border-b border-white/5 px-3 py-2 flex items-center gap-2 overflow-x-auto scrollbar-none shrink-0">
-        <span className="text-[10.5px] font-bold text-amber-400/80 shrink-0 uppercase tracking-wider flex items-center gap-1">
+        <span className="text-xs font-bold text-amber-400/80 shrink-0 uppercase tracking-wider flex items-center gap-1">
           <BookOpen className="w-3.5 h-3.5" />
           {isHi ? 'ग्रन्थ चुनें:' : 'Books:'}
         </span>
@@ -637,62 +702,35 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           >
             {availableChapters.map((ch, idx) => (
               <option key={idx} value={idx}>
-                {ch.chapterTitleHi}
+                {langMode === 'english'
+                  ? ch.chapterTitleEn
+                  : langMode === 'bengali'
+                  ? devanagariToBengali(ch.chapterTitleHi)
+                  : langMode === 'tamil'
+                  ? devanagariToTamil(ch.chapterTitleHi)
+                  : ch.chapterTitleHi}
               </option>
             ))}
           </select>
         </div>
 
-        {/* 4 STRICT LANGUAGE VIEWS: Sanskrit Only | Hindi Only | English Only | Bilingual */}
-        <div className="flex items-center bg-orange-200/80 rounded-xl p-0.5 border border-orange-300 text-[11px] font-bold">
-          <button
-            type="button"
-            onClick={() => setLangMode('pure_sanskrit')}
-            className={`px-2 py-1 rounded-lg transition-all ${
-              langMode === 'pure_sanskrit'
-                ? 'bg-orange-600 text-white shadow-xs font-black'
-                : 'text-orange-950 hover:bg-white/40'
-            }`}
-            title="केवल मूल संस्कृत श्लोक"
-          >
-            🕉️ केवल संस्कृत
-          </button>
-          <button
-            type="button"
-            onClick={() => setLangMode('pure_hindi')}
-            className={`px-2 py-1 rounded-lg transition-all ${
-              langMode === 'pure_hindi'
-                ? 'bg-orange-600 text-white shadow-xs font-black'
-                : 'text-orange-950 hover:bg-white/40'
-            }`}
-            title="केवल सरल हिन्दी अनुवाद"
-          >
-            🇮🇳 केवल हिन्दी
-          </button>
-          <button
-            type="button"
-            onClick={() => setLangMode('pure_english')}
-            className={`px-2 py-1 rounded-lg transition-all ${
-              langMode === 'pure_english'
-                ? 'bg-orange-600 text-white shadow-xs font-black'
-                : 'text-orange-950 hover:bg-white/40'
-            }`}
-            title="Only English Translation"
-          >
-            🌍 English
-          </button>
-          <button
-            type="button"
-            onClick={() => setLangMode('bilingual')}
-            className={`px-2 py-1 rounded-lg transition-all ${
-              langMode === 'bilingual'
-                ? 'bg-orange-600 text-white shadow-xs font-black'
-                : 'text-orange-950 hover:bg-white/40'
-            }`}
-            title="संस्कृत + हिन्दी दोनों"
-          >
-            📖 समन्वित
-          </button>
+        {/* 5 STRICT SINGLE-LANGUAGE TABS (ZERO MIXING!): Sanskrit | Hindi | English | Bengali | Tamil */}
+        <div className="flex items-center bg-orange-200/90 rounded-xl p-0.5 border border-orange-300 text-[11px] font-bold overflow-x-auto max-w-full">
+          {SCRIPTURE_LANGUAGE_OPTIONS.map((opt) => (
+            <button
+              key={opt.key}
+              type="button"
+              onClick={() => setLangMode(opt.key)}
+              className={`px-2.5 py-1 rounded-lg transition-all whitespace-nowrap ${
+                langMode === opt.key
+                  ? 'bg-orange-600 text-white shadow-xs font-black'
+                  : 'text-orange-950 hover:bg-white/40'
+              }`}
+              title={opt.label}
+            >
+              {opt.icon} {opt.nativeName}
+            </button>
+          ))}
         </div>
 
       </div>
@@ -703,7 +741,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           <div className="flex items-center gap-2 min-w-0">
             <span className="text-lg shrink-0">📌</span>
             <div className="min-w-0">
-              <span className="text-[10px] uppercase font-black tracking-wider text-slate-900 block">
+              <span className="text-xs uppercase font-black tracking-wider text-slate-900 block">
                 {isHi ? 'आपकी पिछली पढ़ाई यहाँ रुकी थी:' : 'Last Reading Checkpoint:'}
               </span>
               <span className="text-xs font-black truncate block">
@@ -742,7 +780,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         {/* Book Header Intro Card */}
         <div className="p-4 rounded-3xl bg-gradient-to-r from-orange-100/90 to-amber-100/80 border-2 border-orange-300/80 shadow-sm space-y-1.5">
           <div className="flex items-center justify-between">
-            <span className="text-[10px] font-black uppercase tracking-wider text-orange-900 bg-orange-200/90 px-2 py-0.5 rounded-full border border-orange-300">
+            <span className="text-xs font-black uppercase tracking-wider text-orange-900 bg-orange-200/90 px-2 py-0.5 rounded-full border border-orange-300">
               🚩 {currentBook.badge}
             </span>
             <span className="text-xs font-bold text-orange-950 font-mono">
@@ -752,7 +790,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           <h2 className="text-lg font-black text-orange-950">{currentChapter.chapterTitleHi}</h2>
           <p className="text-xs text-orange-900/90 leading-relaxed">{currentBook.descriptionHi}</p>
           <div className="pt-1 text-[11px] text-amber-900/70 italic">
-            💡 {isHi ? 'निर्देश: किसी भी श्लोक पर ०.५ सेकंड तक उंगली दबाकर रखने (Long Press) से वह श्लोक स्वतः मार्क हो जाता है।' : 'Tip: Long press any shloka card to bookmark it instantly.'}
+            💡 {isHi ? 'निर्देश: किसी भी श्लोक पर 0.5 सेकंड तक उंगली दबाकर रखने (Long Press) से वह श्लोक स्वतः मार्क हो जाता है।' : 'Tip: Long press any shloka card to bookmark it instantly.'}
           </div>
         </div>
 
@@ -802,7 +840,15 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                     {section.sectionIndex}
                   </span>
                   <div>
-                    <h3 className="text-sm font-black text-orange-950">{section.sectionTitleHi}</h3>
+                    <h3 className="text-sm font-black text-orange-950">
+                      {langMode === 'english'
+                        ? section.sectionTitleEn
+                        : langMode === 'bengali'
+                        ? devanagariToBengali(section.sectionTitleHi)
+                        : langMode === 'tamil'
+                        ? devanagariToTamil(section.sectionTitleHi)
+                        : section.sectionTitleHi}
+                    </h3>
                     <span className="text-[11px] font-bold text-amber-700 font-mono">
                       {section.verseRange}
                     </span>
@@ -811,7 +857,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
                 {/* Bookmark indicator badge */}
                 {isSectionBookmarked && (
-                  <span className="inline-flex items-center gap-1 text-[10.5px] font-black text-emerald-800 bg-emerald-100 px-2.5 py-1 rounded-full border border-emerald-400">
+                  <span className="inline-flex items-center gap-1 text-xs font-black text-emerald-800 bg-emerald-100 px-2.5 py-1 rounded-full border border-emerald-400">
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
                     <span>{isHi ? 'वर्तमान पठन विराम' : 'Bookmarked'}</span>
                   </span>
@@ -822,9 +868,15 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
               {section.tattvaBodhaHi && (
                 <div className="p-3 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border border-orange-200 text-xs text-orange-950 leading-relaxed italic">
                   <span className="font-bold not-italic text-orange-900 block mb-0.5">
-                    ✨ {isHi ? 'स्वाध्याय तत्त्व बोध:' : 'Spiritual Essence:'}
+                    ✨ {langMode === 'english' ? 'Spiritual Essence:' : langMode === 'bengali' ? 'আধ্যাত্মিক তত্ত্ব বোধ:' : langMode === 'tamil' ? 'ஆன்மீக தத்துவ விளக்கம்:' : 'स्वाध्याय तत्त्व बोध:'}
                   </span>
-                  {section.tattvaBodhaHi}
+                  {langMode === 'english'
+                    ? (section.tattvaBodhaEn || section.tattvaBodhaHi)
+                    : langMode === 'bengali'
+                    ? devanagariToBengali(section.tattvaBodhaHi)
+                    : langMode === 'tamil'
+                    ? devanagariToTamil(section.tattvaBodhaHi)
+                    : section.tattvaBodhaHi}
                 </div>
               )}
 
@@ -841,95 +893,36 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
                   return (
                     <React.Fragment key={verse.shlokaNum}>
-                      <div
-                        onContextMenu={(e) => {
-                          e.preventDefault();
-                          handleSetBookmark(section.sectionIndex, `${section.verseRange} • श्लोक ${verse.shlokaNum}`, verse.shlokaNum);
-                        }}
-                        onTouchStart={() =>
-                          handleTouchStartLongPress(section.sectionIndex, section.verseRange, verse.shlokaNum)
-                        }
-                        onTouchEnd={handleTouchEndLongPress}
-                        onMouseDown={() =>
-                          handleTouchStartLongPress(section.sectionIndex, section.verseRange, verse.shlokaNum)
-                        }
-                        onMouseUp={handleTouchEndLongPress}
-                        className={`p-3.5 rounded-2xl transition-all space-y-2 cursor-pointer ${
-                          isThisShlokaBookmarked
-                            ? 'bg-amber-50/95 border-2 border-emerald-500 shadow-md ring-2 ring-emerald-300/40'
-                            : 'bg-[#FFFDF7] border border-orange-200/80 hover:border-amber-400 hover:shadow-xs'
-                        }`}
-                        title={isHi ? 'विराम लगाने के लिए टैप करें' : 'Tap to bookmark'}
-                      >
-                        {/* Verse Number Badge & One-Tap Pause Button */}
-                        <div className="flex items-center justify-between text-[11px] font-mono text-amber-800 font-bold border-b border-orange-100 pb-1">
+                      <div className="p-3.5 rounded-2xl bg-[#FFFDF7] border border-orange-200/80 shadow-2xs space-y-2">
+                        {/* Clean Verse Number Header */}
+                        <div className="flex items-center justify-between text-xs font-mono text-amber-800 font-bold border-b border-orange-100 pb-1">
                           <span className="flex items-center gap-1.5">
                             <span>॥ श्लोक / पद {verse.shlokaNum} ॥</span>
-                            {isThisShlokaBookmarked && (
-                              <span className="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[9.5px] font-sans font-bold shadow-2xs">
-                                ✓ {isHi ? 'यहाँ पठन विराम है' : 'Resumed Here'}
-                              </span>
-                            )}
                           </span>
-                          <button
-                            type="button"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              handleSetBookmark(section.sectionIndex, `${section.verseRange} • श्लोक ${verse.shlokaNum}`, verse.shlokaNum);
-                            }}
-                            className={`text-[10px] font-sans font-bold px-2 py-0.5 rounded-lg flex items-center gap-1 transition-all ${
-                              isThisShlokaBookmarked
-                                ? 'bg-emerald-600 text-white shadow-xs'
-                                : 'bg-orange-100 text-orange-950 hover:bg-orange-200 border border-orange-200'
-                            }`}
-                            title={isHi ? 'इस श्लोक पर पठन विराम दें' : 'Pause at this shloka'}
-                          >
-                            <Bookmark className="w-3 h-3" />
-                            <span>
-                              {isThisShlokaBookmarked
-                                ? (isHi ? 'विराम सुरक्षित' : 'Bookmarked')
-                                : (isHi ? '⏸️ यहाँ पॉज करें' : 'Pause')}
-                            </span>
-                          </button>
+                          <span className="text-[10px] text-amber-700/80 font-sans font-semibold">
+                            {langMode === 'sanskrit' && 'संस्कृतम्'}
+                            {langMode === 'hindi' && 'हिन्दी'}
+                            {langMode === 'english' && 'English'}
+                            {langMode === 'bengali' && 'বাংলা'}
+                            {langMode === 'tamil' && 'தமிழ்'}
+                          </span>
                         </div>
 
-                      {/* 1. PURE SANSKRIT VIEW */}
-                      {(langMode === 'pure_sanskrit' || langMode === 'bilingual') && (
-                        <p
-                          className="font-sanskrit font-bold text-amber-950 leading-relaxed whitespace-pre-line text-center"
-                          style={{ fontSize: `${16 + fontSizeOffset}px` }}
-                        >
-                          {verse.sanskrit}
-                        </p>
-                      )}
-
-                      {/* 2. PURE HINDI VIEW */}
-                      {(langMode === 'pure_hindi' || langMode === 'bilingual') && (
-                        <div className="pt-1">
-                          {langMode === 'bilingual' && (
-                            <span className="text-[10px] font-bold text-amber-900/70 block mb-0.5">
-                              सरल हिन्दी भावार्थ:
-                            </span>
-                          )}
-                          <p
-                            className="text-gray-900 font-medium leading-relaxed"
-                            style={{ fontSize: `${14 + fontSizeOffset}px` }}
-                          >
-                            {verse.hindi}
-                          </p>
-                        </div>
-                      )}
-
-                      {/* 3. PURE ENGLISH VIEW */}
-                      {langMode === 'pure_english' && (
-                        <p
-                          className="text-gray-900 leading-relaxed font-sans"
-                          style={{ fontSize: `${14 + fontSizeOffset}px` }}
-                        >
-                          {verse.english}
-                        </p>
-                      )}
-                    </div>
+                        {/* PURE SINGLE-LANGUAGE VERSE (ZERO MIXING!) */}
+                        {(() => {
+                          const { primaryText, scriptFontClass } = getSingleLanguageVerseContent(verse, langMode);
+                          return (
+                            <div className="pt-0.5">
+                              <p
+                                className={`${scriptFontClass} leading-relaxed whitespace-pre-line text-left`}
+                                style={{ fontSize: `${(langMode === 'sanskrit' ? 16 : 14.5) + fontSizeOffset}px` }}
+                              >
+                                {primaryText}
+                              </p>
+                            </div>
+                          );
+                        })()}
+                      </div>
 
                     {/* DYNAMIC PROGRESSIVE AD CADENCE: As user reads deeper (Section 2+), show native ad after 6 shlokas */}
                     {!isAdFreePassActive && section.sectionIndex >= 2 && vIdx === 5 && (
@@ -956,7 +949,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                   <Bookmark className="w-4 h-4" />
                   <span>
                     {isSectionBookmarked
-                      ? (isHi ? '✅ पठन विराम स्थापित (श्लोक १-१२)' : '✅ Bookmarked Here')
+                      ? (isHi ? '✅ पठन विराम स्थापित (श्लोक 1-12)' : '✅ Bookmarked Here')
                       : (isHi
                           ? `⏸️ यहाँ विश्राम लें (${section.verseRange})`
                           : `⏸️ Pause Reading Here (${section.verseRange})`)}
@@ -977,7 +970,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                   }}
                   className="flex-1 py-3 px-4 rounded-2xl bg-gradient-to-r from-orange-600 via-amber-600 to-orange-700 text-white font-black text-xs shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
                 >
-                  <span>{isHi ? '📖 अगला पृष्ठ लोड करें ❯' : '📖 Load Next Page ❯'}</span>
+                  <span>{isHi ? '📖 आगे पढ़ें ❯' : '📖 Continue Reading ❯'}</span>
                 </button>
               </div>
 
@@ -1030,7 +1023,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             disabled={safeChapterIndex >= availableChapters.length - 1}
             className="flex-1 py-3 px-4 rounded-2xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs disabled:opacity-40 shadow-md hover:brightness-105 transition-all flex items-center justify-center gap-1.5"
           >
-            <span>{isHi ? 'अगला पृष्ठ / अध्याय लोड करें ❯' : 'Load Next Page / Chapter ❯'}</span>
+            <span>{isHi ? 'अगला अध्याय लोड करें ❯' : 'Next Chapter ❯'}</span>
             <ChevronRight className="w-4 h-4" />
           </button>
         </div>
@@ -1044,7 +1037,15 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           onClose={() => setShowEbookDakshinaModal(false)}
           book={currentBook}
           chapters={availableChapters}
-          languageMode={langMode}
+          languageMode={
+            langMode === 'sanskrit' ||
+            langMode === 'hindi' ||
+            langMode === 'english' ||
+            langMode === 'bengali' ||
+            langMode === 'tamil'
+              ? langMode
+              : 'hindi'
+          }
         />
       )}
 

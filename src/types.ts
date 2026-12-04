@@ -76,10 +76,32 @@ export interface MantraItem {
   targetCountSiddhi?: string;// सिद्धि हेतु जप संख्या
   usageGuide?: string;       // कब और कैसे प्रयोग करें (सात्विक उपयोग)
   warning?: string;          // ⚠️ गलत प्रयोग का परिणाम व कठोर चेतावनी
+  chantingType?: 'memorize' | 'japa_mala' | 'pre_task' | 'aura_humming' | 'all';
+  memorizeGuide?: string;     // कंठस्थ करने योग्य (याद रखने की विधि व महत्व)
+  preTaskGuide?: string;      // कार्य पूर्व मानसिक स्मरण (घर से निकलते या कार्य आरंभ पूर्व मन में बोलने की विधि)
+  auraHummingGuide?: string;  // नित्य गुंजन व ऑरा सुरक्षा (सकारात्मक ऊर्जा व सुरक्षा चक्र बनाने की विधि)
   isCustom?: boolean;
 }
 
 export type LanguageCode = 'hi' | 'en';
+
+export type AppLanguageId =
+  | 'hi'
+  | 'en'
+  | 'sa'
+  | 'gu'
+  | 'mr'
+  | 'bn'
+  | 'as'
+  | 'ne'
+  | 'mai'
+  | 'kok'
+  | 'te'
+  | 'ta'
+  | 'pa'
+  | 'kn'
+  | 'ml'
+  | 'or';
 
 export type MalaBeadVisualType = 'rudraksha' | 'tulsi' | 'sphatik' | 'kamalgatta' | 'chandan';
 
@@ -99,6 +121,7 @@ export interface UserProfile {
   gender?: 'male' | 'female' | 'other';
   isProfileSet: boolean;
   language: LanguageCode;
+  preferredLanguage?: AppLanguageId;
   selectedMalaType?: MalaBeadVisualType;
   totalMalasCompletedAllTime: number;
   totalBeadsAllTime: number;

@@ -222,6 +222,10 @@ class DivineAudioEngine {
     return this.noiseBuffer;
   }
 
+  public playBell(style: BellSoundType = 'kashi_brass', volume: number = 0.85) {
+    this.playTempleBell(style, volume);
+  }
+
   /**
    * 1 से 5 प्रकार की प्रामाणिक मंदिर पीतल घंटी बजाना
    * (Authentic Temple Brass Bell with double-strike clapper 'तन-तन' impact & lingering harmonic gunj)
@@ -360,6 +364,10 @@ class DivineAudioEngine {
     } catch (e) {
       console.warn('Bell audio error:', e);
     }
+  }
+
+  public playShankh(style: ShankhSoundType = 'panchjanya', volume: number = 1.0) {
+    this.playShankhSound(style, volume);
   }
 
   /**
@@ -780,12 +788,139 @@ class DivineAudioEngine {
   }
 
   /**
+   * जल अभिषेक ध्वनि (Water streaming & gentle splash)
+   */
+  public playJalAbhishek(durationSec: number = 2.5) {
+    try {
+      const ctx = this.getContext();
+      const now = ctx.currentTime;
+      const buffer = this.getNoiseBuffer(ctx);
+      const noise = ctx.createBufferSource();
+      noise.buffer = buffer;
+
+      const filter = ctx.createBiquadFilter();
+      filter.type = 'bandpass';
+      filter.frequency.setValueAtTime(650, now);
+      filter.frequency.linearRampToValueAtTime(1100, now + 1.0);
+      filter.frequency.linearRampToValueAtTime(750, now + durationSec);
+      filter.Q.setValueAtTime(3.5, now);
+
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.4, now + 0.3);
+      gain.gain.setValueAtTime(0.35, now + durationSec - 0.5);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + durationSec);
+
+      noise.connect(filter);
+      filter.connect(gain);
+      gain.connect(ctx.destination);
+      noise.start(now);
+      noise.stop(now + durationSec);
+
+      // Sparkling water drop bubbling tones
+      [320, 480, 620, 840, 520, 710].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const oscGain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now + i * 0.3);
+        osc.frequency.exponentialRampToValueAtTime(freq * 1.5, now + i * 0.3 + 0.18);
+        oscGain.gain.setValueAtTime(0.06, now + i * 0.3);
+        oscGain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.3 + 0.2);
+        osc.connect(oscGain);
+        oscGain.connect(ctx.destination);
+        osc.start(now + i * 0.3);
+        osc.stop(now + i * 0.3 + 0.22);
+      });
+    } catch {}
+  }
+
+  /**
+   * पुष्प वर्षा ध्वनि (Delicate crystal floral wind-chime arpeggio)
+   */
+  public playFlowerShower() {
+    try {
+      const ctx = this.getContext();
+      const now = ctx.currentTime;
+      const notes = [1318.5, 1567.98, 1975.53, 2093.0, 2637.02, 3135.96, 3520.0];
+      notes.forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now + i * 0.07);
+        gain.gain.setValueAtTime(0.0001, now + i * 0.07);
+        gain.gain.linearRampToValueAtTime(0.14, now + i * 0.07 + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.07 + 1.1);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + i * 0.07);
+        osc.stop(now + i * 0.07 + 1.2);
+      });
+    } catch {}
+  }
+
+  /**
+   * चन्दन तिलक अर्पण ध्वनि (Pure resonant Tibetan bowl & gentle chime)
+   */
+  public playChandanTilak() {
+    try {
+      const ctx = this.getContext();
+      const now = ctx.currentTime;
+      [880, 1320, 1760].forEach((freq, idx) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = idx === 0 ? 'sine' : 'triangle';
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.18 / (idx + 1), now);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.8);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 1.9);
+      });
+    } catch {}
+  }
+
+  /**
+   * दीप / आरती ध्वनि (Warm aarti flame resonance + soft rhythmic bell)
+   */
+  public playDiyaAarti() {
+    try {
+      this.playTempleBell('ayodhya_gold', 0.65);
+    } catch {}
+  }
+
+  /**
+   * दान पात्र सिक्का ध्वनि (Metallic brass coins dropping into donation box)
+   */
+  public playCoinDrop() {
+    try {
+      const ctx = this.getContext();
+      const now = ctx.currentTime;
+      const coinTones = [2800, 3600, 3200, 4400];
+      coinTones.forEach((f, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(f, now + i * 0.08);
+        gain.gain.setValueAtTime(0.22, now + i * 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.35);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + i * 0.08);
+        osc.stop(now + i * 0.08 + 0.4);
+      });
+    } catch {}
+  }
+
+  /**
    * Haptic vibration
    */
-  public triggerVibration(type: 'bead' | 'malaComplete') {
+  public triggerVibration(type: 'bead' | 'malaComplete' | number) {
     if (typeof window !== 'undefined' && 'vibrate' in navigator) {
       try {
-        if (type === 'bead') {
+        if (typeof type === 'number') {
+          navigator.vibrate(type);
+        } else if (type === 'bead') {
           navigator.vibrate(35);
         } else if (type === 'malaComplete') {
           navigator.vibrate([120, 60, 240]);

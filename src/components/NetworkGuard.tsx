@@ -110,7 +110,7 @@ export const NetworkGuard: React.FC<NetworkGuardProps> = ({ children }) => {
             <button
               type="button"
               onClick={() => setAllowOfflineSession(false)}
-              className="text-[10px] bg-amber-800 hover:bg-amber-700 active:scale-95 px-2.5 py-0.5 rounded text-amber-100 font-bold border border-amber-600/60 cursor-pointer"
+              className="text-xs bg-amber-800 hover:bg-amber-700 active:scale-95 px-2.5 py-0.5 rounded text-amber-100 font-bold border border-amber-600/60 cursor-pointer"
             >
               नेटवर्क जोड़ें
             </button>
@@ -136,13 +136,17 @@ export const NetworkGuard: React.FC<NetworkGuardProps> = ({ children }) => {
         <div className="absolute -top-12 -right-12 w-44 h-44 rounded-full bg-amber-500/20 blur-3xl pointer-events-none" />
         <div className="absolute -bottom-12 -left-12 w-44 h-44 rounded-full bg-orange-600/20 blur-3xl pointer-events-none" />
 
-        {/* Sacred Icon Badge */}
-        <div className="relative mb-4">
-          <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-amber-500 via-orange-600 to-red-600 flex items-center justify-center text-3xl shadow-lg shadow-orange-950/60 border-2 border-amber-300">
-            <WifiOff className="w-10 h-10 text-white animate-pulse" />
+        {/* Sacred App Logo with Alert Badge */}
+        <div className="relative mb-3 flex items-center justify-center">
+          <div className="w-16 h-16 rounded-2xl p-0.5 bg-gradient-to-br from-amber-400 via-yellow-400 to-amber-500 shadow-lg border border-amber-300/80">
+            <img
+              src="/logo.png?v=5"
+              alt="Aastha"
+              className="w-full h-full object-contain rounded-2xl drop-shadow-md"
+            />
           </div>
-          <span className="absolute -bottom-2 -right-2 w-7 h-7 rounded-full bg-red-600 border-2 border-slate-900 flex items-center justify-center text-xs">
-            ⚠️
+          <span className="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-red-600 border-2 border-slate-900 flex items-center justify-center text-[10px] text-white shadow-md">
+            <WifiOff className="w-3.5 h-3.5" />
           </span>
         </div>
 

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { LanguageCode } from '../types';
 import {
   X,
@@ -18,7 +18,7 @@ import {
   ThumbsUp
 } from 'lucide-react';
 
-export type SevaTab = 'donation' | 'rating' | 'share' | 'feedback';
+export type SevaTab = 'donation' | 'policy' | 'rating' | 'share' | 'feedback';
 
 interface SevaCommunityModalProps {
   isOpen: boolean;
@@ -54,15 +54,31 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
   const [feedbackText, setFeedbackText] = useState<string>('');
   const [feedbackEmail, setFeedbackEmail] = useState<string>('');
   const [feedbackSubmitted, setFeedbackSubmitted] = useState<boolean>(false);
+  const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
+
+  React.useEffect(() => {
+    if (initialTab) {
+      setActiveTab(initialTab);
+    }
+  }, [initialTab, isOpen]);
+
+  React.useEffect(() => {
+    if (isOpen) {
+      if (scrollContainerRef.current) {
+        scrollContainerRef.current.scrollTop = 0;
+      }
+      window.scrollTo(0, 0);
+    }
+  }, [isOpen, activeTab]);
 
   if (!isOpen) return null;
 
-  const upiId = 'divyajaap@upi';
+  const upiId = 'aasthapoojajap@naviaxis';
   const effectiveAmount = customAmount && Number(customAmount) > 0 ? Number(customAmount) : donationAmount;
-  const upiNote = encodeURIComponent('Dharma Seva Dakshina - Aastha Puja Jaap');
-  const upiUrl = `upi://pay?pa=${upiId}&pn=Aastha%20Puja%20Jaap&am=${effectiveAmount}&cu=INR&tn=${upiNote}`;
+  const upiNote = encodeURIComponent('Dharma Seva Dakshina - Aastha Pooja Jap');
+  const upiUrl = `upi://pay?pa=${upiId}&pn=Aastha%20Pooja%20Jap&am=${effectiveAmount}&cu=INR&tn=${upiNote}`;
 
-  const shareText = `🚩 *आस्था : पूजा जाप* — सनातन धर्म का सम्पूर्ण महा-ऐप!\n\n✨ चार वेद, प्रमुख उपनिषद, १८ महापुराण\n✨ २७ सम्पूर्ण चालीसा पाठ (ऑडियो सहित)\n✨ वैदिक कुण्डली, अंकज्योतिष व नाम जप\n✨ हस्तरेखा व समस्या समाधान\n\nअभी निःशुल्क डाउनलोड करें:\nhttps://play.google.com/store/apps/details?id=com.divyajaap.app\n\nजय श्री राम! हर हर महादेव! 🕉️`;
+  const shareText = `🚩 *आस्था : पूजा जाप* — सनातन धर्म का सम्पूर्ण महा-ऐप!\n\n✨ चार वेद, प्रमुख उपनिषद, 18 महापुराण\n✨ 27 सम्पूर्ण चालीसा पाठ (ऑडियो सहित)\n✨ वैदिक कुण्डली, अंकज्योतिष व नाम जप\n✨ हस्तरेखा व समस्या समाधान\n\nअभी निःशुल्क डाउनलोड करें:\nhttps://play.google.com/store/apps/details?id=com.divyajaap.app\n\nजय श्री राम! हर हर महादेव! 🕉️`;
 
   const handleCopyUpi = () => {
     navigator.clipboard?.writeText(upiId);
@@ -130,8 +146,8 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 select-none animate-fadeIn">
-      <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-lg w-full shadow-2xl overflow-hidden flex flex-col max-h-[94vh]">
+    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
+      <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-lg w-full shadow-2xl overflow-hidden flex flex-col h-full">
         
         {/* HEADER */}
         <div className="p-4 bg-gradient-to-r from-amber-700 via-orange-600 to-amber-800 text-white flex items-center justify-between shadow-md shrink-0">
@@ -154,10 +170,11 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
           </button>
         </div>
 
-        {/* 4 NAV TABS */}
-        <div className="grid grid-cols-4 gap-1 p-2 bg-orange-100/90 border-b border-orange-200 text-xs font-bold shrink-0">
+        {/* 5 NAV TABS */}
+        <div className="grid grid-cols-5 gap-1 p-2 bg-orange-100/90 border-b border-orange-200 text-xs font-bold shrink-0">
           {[
-            { id: 'donation', icon: '🪔', labelHi: 'दान / दक्षिणा' },
+            { id: 'donation', icon: '🪔', labelHi: 'दान सेवा' },
+            { id: 'policy', icon: '🛡️', labelHi: 'मुफ़्त नीति' },
             { id: 'rating', icon: '⭐', labelHi: 'रेटिंग दें' },
             { id: 'share', icon: '🚩', labelHi: 'शेयर करें' },
             { id: 'feedback', icon: '💬', labelHi: 'सुझाव दें' }
@@ -173,13 +190,13 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
               }`}
             >
               <span className="text-base">{tab.icon}</span>
-              <span className="text-[10.5px] truncate">{tab.labelHi}</span>
+              <span className="text-xs truncate">{tab.labelHi}</span>
             </button>
           ))}
         </div>
 
         {/* TAB CONTENTS */}
-        <div className="p-4 overflow-y-auto space-y-4 text-amber-950 text-xs flex-1">
+        <div ref={scrollContainerRef} className="p-4 overflow-y-auto space-y-4 text-amber-950 text-xs flex-1">
           
           {/* TAB 1: DONATION / DAKSHINA */}
           {activeTab === 'donation' && (
@@ -237,7 +254,7 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
               <div className="p-3.5 rounded-2xl bg-[#FFFDF7] border-2 border-dashed border-amber-400 space-y-3 text-center">
                 <div className="flex items-center justify-between text-xs font-bold text-orange-950 border-b border-orange-200 pb-2">
                   <span>समर्पण राशि:</span>
-                  <span className="text-base font-black text-amber-700">₹{effectiveAmount}.००</span>
+                  <span className="text-base font-black text-amber-700">₹{effectiveAmount}.00</span>
                 </div>
 
                 {/* Instant Pay with Apps */}
@@ -269,9 +286,80 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
                 <div className="p-3 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-900 text-center space-y-1">
                   <span className="text-xl">🙏</span>
                   <div className="font-black text-xs">सच्चे मन से दी गई दक्षिणा हेतु कोटि-कोटि धन्यवाद!</div>
-                  <div className="text-[10.5px]">प्रभु श्री राम व महादेव की कृपा आप पर व आपके परिवार पर सदा बनी रहे।</div>
+                  <div className="text-xs">प्रभु श्री राम व महादेव की कृपा आप पर व आपके परिवार पर सदा बनी रहे।</div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* TAB 1.5: FREE PROMISE & AD POLICY */}
+          {activeTab === 'policy' && (
+            <div className="space-y-3.5 animate-fadeIn">
+              <div className="p-3.5 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-300 text-center space-y-1">
+                <span className="text-2xl">🛡️</span>
+                <h3 className="text-sm font-black text-orange-950">
+                  {isHi ? 'हमारा 100% आजीवन निःशुल्क संकल्प एवं विज्ञापन नीति' : 'Free Promise & Ethical Ad Policy'}
+                </h3>
+                <p className="text-[11px] text-amber-900 leading-relaxed">
+                  {isHi
+                    ? 'सनातन धर्म की दैनिक साधना प्रत्येक भक्त के लिए सदा निःशुल्क, पवित्र व बाधारहित रहेगी।'
+                    : 'Daily spiritual devotion remains 100% free, pure and uninterrupted forever.'}
+                </p>
+              </div>
+
+              {/* 100% Free List */}
+              <div className="bg-white rounded-2xl p-3 border border-orange-200 shadow-xs space-y-2">
+                <div className="text-xs font-black text-emerald-800 flex items-center gap-1.5">
+                  <Check className="w-4 h-4 text-emerald-600" />
+                  <span>{isHi ? 'ये सभी सेवाएँ आपके लिए सदा 100% मुफ़्त हैं:' : '100% Lifetime Free Features:'}</span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px] text-gray-700">
+                  <div className="bg-emerald-50/60 p-2 rounded-xl border border-emerald-100">
+                    📿 <strong>नित्य जप व डिजिटल माला:</strong> 108 मनके, ध्वनि, कंपन व सिद्धि सांख्यिकी।
+                  </div>
+                  <div className="bg-emerald-50/60 p-2 rounded-xl border border-emerald-100">
+                    🛕 <strong>धाम व मंदिर दर्शन:</strong> चार धाम, ज्योतिर्लिंग, जल-पुष्प अर्पण।
+                  </div>
+                  <div className="bg-emerald-50/60 p-2 rounded-xl border border-emerald-100">
+                    🚩 <strong>सम्पूर्ण चालीसा व आरती:</strong> 30+ देवी-देवताओं के सस्वर पाठ।
+                  </div>
+                  <div className="bg-emerald-50/60 p-2 rounded-xl border border-emerald-100">
+                    📅 <strong>दैनिक पंचांग व आज का दिन:</strong> मुहूर्त, राहुकाल व दिन का मंत्र।
+                  </div>
+                  <div className="bg-emerald-50/60 p-2 rounded-xl border border-emerald-100">
+                    📖 <strong>सनातन धर्मग्रंथ:</strong> श्रीमद्भगवद्गीता के 18 अध्याय व सुंदरकांड।
+                  </div>
+                  <div className="bg-emerald-50/60 p-2 rounded-xl border border-emerald-100">
+                    ✋ <strong>हस्तरेखा व कुण्डली बेसिक:</strong> ऑन-स्क्रीन फलादेश व ग्रह स्थिति।
+                  </div>
+                </div>
+              </div>
+
+              {/* Zero Ad Policy */}
+              <div className="bg-white rounded-2xl p-3 border border-orange-200 shadow-xs space-y-1.5">
+                <div className="text-xs font-black text-orange-950 flex items-center gap-1.5">
+                  <span>🚫</span>
+                  <span>{isHi ? 'शून्य बाधा विज्ञापन गारंटी (Zero-Irritation Guarantee):' : 'Zero Interruption Ad Guarantee:'}</span>
+                </div>
+                <p className="text-[11px] text-gray-600 leading-relaxed">
+                  {isHi
+                    ? 'जाप, आरती या मंदिर दर्शन के दौरान कभी भी कोई अचानक पॉपअप या आवाज़ वाला विज्ञापन नहीं आएगा। आपकी एकाग्रता व भक्ति हमारे लिए सर्वोपरि है।'
+                    : 'No popup or audio ads will ever interrupt your active Jaap, Aarti or Temple prayers.'}
+                </p>
+              </div>
+
+              {/* Micro-Donations & Reports Explanation */}
+              <div className="bg-gradient-to-r from-amber-100/60 to-orange-100/70 rounded-2xl p-3 border border-amber-300 space-y-1.5">
+                <div className="text-xs font-black text-amber-950 flex items-center gap-1.5">
+                  <span>📜</span>
+                  <span>{isHi ? 'विस्तृत रिपोर्ट्स (₹19 / ₹97 / ₹197) का औचित्य:' : 'Why Deep Reports have Micro-fees:'}</span>
+                </div>
+                <p className="text-[11px] text-amber-900 leading-relaxed">
+                  {isHi
+                    ? '51-पेज कुण्डली व 31-पेज हस्तरेखा जैसी महा-संहिता रिपोर्ट्स वैदिक विद्वानों द्वारा तैयार की जाती हैं। नाममात्र ₹19, ₹97 व ₹197 का शुल्क सर्वर संधारण, तकनीकी विकास एवं गौशाला सेवा में समर्पित होता है।'
+                    : 'Detailed 51-page Kundali and 31-page Palmistry reports have nominal micro-fees to support app servers and Vedic community seva.'}
+                </p>
+              </div>
             </div>
           )}
 
@@ -285,7 +373,7 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
                 </h3>
                 <p className="text-[11.5px] text-amber-900/90 leading-relaxed max-w-sm mx-auto">
                   {isHi
-                    ? 'आपका ५-स्टार रेटिंग सनातन धर्म के प्रचार में लाखों सनातन प्रेमियों तक इस पावन ऐप को पहुँचाने में सहायता करेगा।'
+                    ? 'आपका 5-स्टार रेटिंग सनातन धर्म के प्रचार में लाखों सनातन प्रेमियों तक इस पावन ऐप को पहुँचाने में सहायता करेगा।'
                     : 'Your 5-star rating helps millions of spiritual seekers discover this sacred application.'}
                 </p>
 
@@ -309,7 +397,7 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
                   ))}
                 </div>
                 <div className="text-xs font-black text-amber-800">
-                  {ratingStars === 5 ? '🌟 सर्वोत्तम अनुभव (५ स्टार)' : `${ratingStars} स्टार रेटिंग`}
+                  {ratingStars === 5 ? '🌟 सर्वोत्तम अनुभव (5 स्टार)' : `${ratingStars} स्टार रेटिंग`}
                 </div>
               </div>
 
@@ -319,7 +407,7 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
                 className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-slate-950 font-black text-sm shadow-md active:scale-98 transition-all flex items-center justify-center gap-2 border border-amber-400"
               >
                 <ThumbsUp className="w-4 h-4" />
-                <span>Play Store पर ५ स्टार रेटिंग दें ⭐</span>
+                <span>Play Store पर 5 स्टार रेटिंग दें ⭐</span>
               </button>
 
               {hasSubmittedRating && (
@@ -431,7 +519,7 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
         </div>
 
         {/* FOOTER */}
-        <div className="p-3 bg-orange-100/70 border-t border-orange-200 text-center text-[10.5px] text-orange-900 font-bold">
+        <div className="p-3 bg-orange-100/70 border-t border-orange-200 text-center text-xs text-orange-900 font-bold">
           🚩 सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः • आस्था : पूजा जाप
         </div>
       </div>

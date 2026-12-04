@@ -99,7 +99,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
               <h2 className="text-base sm:text-lg font-black tracking-wide">
                 {isHi ? 'वैदिक व चालडियन अंक ज्योतिष' : 'Vedic Numerology'}
               </h2>
-              <span className="text-[10px] bg-amber-400 text-orange-950 font-black px-1.5 py-0.5 rounded uppercase">
+              <span className="text-xs bg-amber-400 text-orange-950 font-black px-1.5 py-0.5 rounded uppercase">
                 {isHi ? 'अंक शास्त्र' : 'Shastric'}
               </span>
             </div>
@@ -117,7 +117,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
         <div className="flex items-center gap-2">
           <span>🎂</span>
           <span>
-            {isHi ? 'आपकी जन्म तिथि:' : 'DOB:'} <strong>{userProfile.dob || '०१-०१-१९९५'}</strong>
+            {isHi ? 'आपकी जन्म तिथि:' : 'DOB:'} <strong>{userProfile.dob || '01-01-1995'}</strong>
           </span>
         </div>
         <div className="flex items-center gap-2">
@@ -168,7 +168,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
           <div className="bg-white rounded-3xl border-2 border-orange-200 p-3.5 sm:p-4 shadow-sm space-y-3">
             <label className="block text-xs font-black text-orange-950 flex items-center gap-1.5">
               <span>📱</span>
-              <span>{isHi ? 'अपना १० अंकों का मोबाइल नंबर दर्ज करें:' : 'Enter 10-Digit Mobile Number:'}</span>
+              <span>{isHi ? 'अपना 10 अंकों का मोबाइल नंबर दर्ज करें:' : 'Enter 10-Digit Mobile Number:'}</span>
             </label>
 
             <form onSubmit={handleAnalyzeMobile} className="flex gap-2">
@@ -177,7 +177,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                 maxLength={15}
                 value={mobileInput}
                 onChange={(e) => setMobileInput(e.target.value)}
-                placeholder={isHi ? '१० अंकों का मोबाइल नंबर' : '10-digit mobile number'}
+                placeholder={isHi ? '10 अंकों का मोबाइल नंबर' : '10-digit mobile number'}
                 className="flex-1 px-3.5 py-2.5 rounded-2xl border-2 border-orange-200 text-gray-900 font-black text-sm tracking-widest focus:outline-none focus:ring-2 focus:ring-orange-500 bg-orange-50/30"
               />
               <button
@@ -194,7 +194,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
             <div className="bg-white rounded-3xl border-2 border-orange-200 p-6 shadow-sm text-center space-y-2">
               <div className="text-3xl">📱</div>
               <p className="text-xs font-bold text-orange-950">
-                {isHi ? 'कृपया अपना वास्तविक १० अंकों का मोबाइल नंबर दर्ज कर "जांचें" पर टैप करें।' : 'Please enter your real 10-digit mobile number and tap Check.'}
+                {isHi ? 'कृपया अपना वास्तविक 10 अंकों का मोबाइल नंबर दर्ज कर "जांचें" पर टैप करें।' : 'Please enter your real 10-digit mobile number and tap Check.'}
               </p>
             </div>
           ) : (
@@ -213,14 +213,14 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
 
               <div className="flex items-center gap-2">
                 <div className="text-center px-3 py-1.5 rounded-xl bg-white border border-orange-200 shadow-2xs">
-                  <span className="text-[10px] text-gray-500 block">{isHi ? 'कुल योग' : 'Sum'}</span>
+                  <span className="text-xs text-gray-500 block">{isHi ? 'कुल योग' : 'Sum'}</span>
                   <span className="text-lg font-black text-orange-900">
                     {analyzedMobile.compoundTotal}
                   </span>
                 </div>
 
                 <div className="text-center px-3 py-1.5 rounded-xl bg-orange-600 text-white shadow-2xs">
-                  <span className="text-[10px] text-amber-200 block">{isHi ? 'एकल मूलांक' : 'Root'}</span>
+                  <span className="text-xs text-amber-200 block">{isHi ? 'एकल मूलांक' : 'Root'}</span>
                   <span className="text-lg font-black">{analyzedMobile.singleRoot}</span>
                 </div>
 
@@ -235,7 +235,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                       : 'bg-rose-600 text-white'
                   }`}
                 >
-                  <span className="text-[10px] block opacity-80">{isHi ? 'अनुकूलता' : 'Score'}</span>
+                  <span className="text-xs block opacity-80">{isHi ? 'अनुकूलता' : 'Score'}</span>
                   <span className="text-base">{analyzedMobile.compatibilityScorePercent}%</span>
                 </div>
               </div>
@@ -336,7 +336,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                   <h4 className="text-xs sm:text-sm font-black text-orange-950">
                     मोबाइल नंबर सुधार व शांति के शास्त्रोक्त उपाय
                   </h4>
-                  <p className="text-[10px] text-gray-600">
+                  <p className="text-xs text-gray-600">
                     यदि नंबर बदलना संभव न हो, तो यह सूक्ष्म उपाय नंबर की ऊर्जा को शुभ बना देंगे
                   </p>
                 </div>
@@ -395,7 +395,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                     <h4 className="text-xs sm:text-sm font-black text-orange-950">
                       {isHi ? 'नया नंबर चयन: D1 से D10 स्थान-वार अंक व भविष्य फल' : 'New Number: D1-D10 Position Guide'}
                     </h4>
-                    <p className="text-[10.5px] text-orange-800 font-bold">
+                    <p className="text-xs text-orange-800 font-bold">
                       {isHi ? 'नया सिम लेते समय प्रत्येक स्थान (D1-D10) पर सही अंक का चयन व आने वाले समय पर असर' : 'Best digits for D1 to D10 and future impact'}
                     </p>
                   </div>
@@ -413,82 +413,82 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                   <div className="grid grid-cols-1 gap-2">
                     {[
                       {
-                        code: 'D1 (स्थान १)',
+                        code: 'D1 (स्थान 1)',
                         area: 'स्वयं व आत्मबल (Self)',
-                        best: '९, ८, ७ (या १, ३, ५)',
-                        avoid: '०',
+                        best: '9, 8, 7 (या 1, 3, 5)',
+                        avoid: '0',
                         impact: 'आत्मबल, ओजस्वी व्यक्तित्व और दृढ़ निर्णय क्षमता। समाज में आपका प्रभाव स्थापित होगा।',
                         future: 'आत्मविश्वास बढ़ेगा, हीनभावना समाप्त होगी और प्रत्येक कार्य में नेतृत्वकारी भूमिका मिलेगी।'
                       },
                       {
-                        code: 'D2 (स्थान २)',
+                        code: 'D2 (स्थान 2)',
                         area: 'निर्णय क्षमता (Decisions)',
-                        best: '१, ३, ५',
-                        avoid: '४, ८',
+                        best: '1, 3, 5',
+                        avoid: '4, 8',
                         impact: 'त्वरित व सटीक निर्णय, मानसिक द्वंद्व व भ्रम से मुक्ति, बौद्धिक संतुलन।',
                         future: 'जल्दबाजी में गलत वित्तीय समझौतों से बचाव होगा, भविष्य की योजनाएं सफल होंगी।'
                       },
                       {
-                        code: 'D3 (स्थान ३)',
+                        code: 'D3 (स्थान 3)',
                         area: 'करियर की नींव (Career)',
-                        best: '१, ३, ५, ६',
-                        avoid: '४, ७',
+                        best: '1, 3, 5, 6',
+                        avoid: '4, 7',
                         impact: 'कार्यक्षेत्र में स्थिरता, काम में एकाग्रता और नई जिम्मेदारियों को उठाने की शक्ति।',
                         future: 'बार-बार नौकरी या काम बदलने का भटकाव खत्म होगा, व्यापार में स्थायी ग्राहक बनेंगे।'
                       },
                       {
-                        code: 'D4 (स्थान ४)',
+                        code: 'D4 (स्थान 4)',
                         area: 'करियर प्रगति गति (Growth)',
-                        best: '३, ५, ६',
-                        avoid: '४, ८',
+                        best: '3, 5, 6',
+                        avoid: '4, 8',
                         impact: 'अचानक आने वाली कार्य-बाधाओं का शमन, वरिष्ठ अधिकारियों का निरंतर समर्थन।',
                         future: 'आगामी वर्षों में आजीविका में तेजी से उछाल, नई परियोजनाओं में निर्बाध उन्नति।'
                       },
                       {
-                        code: 'D5 (स्थान ५)',
+                        code: 'D5 (स्थान 5)',
                         area: 'संतान व बुद्धि (Creativity)',
-                        best: '१, ३, ५',
-                        avoid: '८',
+                        best: '1, 3, 5',
+                        avoid: '8',
                         impact: 'तीव्र स्मरण शक्ति, रचनात्मक सोच, मानसिक शांति व संतान के साथ प्रगाढ़ प्रेम।',
                         future: 'संतान की ओर से मान-सम्मान व शुभ समाचार, व्यापार में आधुनिक विचारों से प्रचुर लाभ।'
                       },
                       {
-                        code: 'D6 (स्थान ६)',
+                        code: 'D6 (स्थान 6)',
                         area: 'पारिवारिक संबंध (Family)',
-                        best: '२, ३, ५, ६',
-                        avoid: '१, ७',
+                        best: '2, 3, 5, 6',
+                        avoid: '1, 7',
                         impact: 'घर-परिवार में मिठास, परिजनों के बीच आपसी समझ, गृह-कलह से पूर्ण मुक्ति।',
                         future: 'घर में सुख, शांति व सौहार्द का स्थायी वास रहेगा, आपसी विवाद समाप्त होकर परिवार एकजुट रहेगा।'
                       },
                       {
-                        code: 'D7 (स्थान ७)',
+                        code: 'D7 (स्थान 7)',
                         area: 'विवाह व दांपत्य (Spouse)',
-                        best: '२, ३, ६',
-                        avoid: '१, ७, ८',
+                        best: '2, 3, 6',
+                        avoid: '1, 7, 8',
                         impact: 'जीवनसाथी के साथ गहरा तालमेल, समर्पण, भावनात्मक जुड़ाव व साझेदारी में विश्वास।',
                         future: 'वैवाहिक जीवन में प्रेम व स्थिरता बनी रहेगी, साझेदारी व्यापार में निरंतर लाभ व वृद्धि।'
                       },
                       {
-                        code: 'D8 (स्थान ८)',
+                        code: 'D8 (स्थान 8)',
                         area: 'स्वास्थ्य ऊर्जा (Health)',
-                        best: '१, ३, ५, ९',
-                        avoid: '४, ८',
+                        best: '1, 3, 5, 9',
+                        avoid: '4, 8',
                         impact: 'शारीरिक स्फूर्ति, रोग प्रतिरोधक क्षमता में वृद्धि, मानसिक तनाव व आलस्य से मुक्ति।',
                         future: 'दीर्घकालिक स्वास्थ्य सुरक्षा, दवाओं पर व्यर्थ खर्च बंद, दिनभर सक्रिय व ऊर्जावान रहेंगे।'
                       },
                       {
-                        code: 'D9 (स्थान ९)',
+                        code: 'D9 (स्थान 9)',
                         area: 'सामाजिक प्रतिष्ठा (Reputation)',
-                        best: '१, ३, ५, ६',
-                        avoid: '४',
+                        best: '1, 3, 5, 6',
+                        avoid: '4',
                         impact: 'समाज व बिरादरी में मान-सम्मान, जनसंपर्क का तीव्र विस्तार, लोग आपकी बात सुनेंगे।',
                         future: 'सामाजिक साख व प्रभाव में भारी वृद्धि, बड़े व्यापारिक व सामाजिक सौदों में सफलता।'
                       },
                       {
-                        code: 'D10 (स्थान १०)',
+                        code: 'D10 (स्थान 10)',
                         area: 'धन संचय व बरकत (Wealth)',
-                        best: '१, ३, ५, ६ (श्रेष्ठ ५, ६)',
-                        avoid: '०, ४, ८',
+                        best: '1, 3, 5, 6 (श्रेष्ठ 5, 6)',
+                        avoid: '0, 4, 8',
                         impact: 'धन का संचय, फिजूलखर्ची पर स्वतः रोक, बैंक बैलेंस में निरंतर वृद्धि।',
                         future: 'सुदृढ़ बैंक बैलेंस का निर्माण, आर्थिक संकट से स्थायी मुक्ति, घर में निरंतर धन की बरकत।'
                       }
@@ -500,15 +500,15 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                         <div className="flex items-center justify-between">
                           <div className="flex items-center gap-1.5">
                             <span className="font-black text-orange-950 text-xs">{pos.code}</span>
-                            <span className="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.2 rounded-full">
+                            <span className="text-xs font-bold text-amber-800 bg-amber-100 px-2 py-0.2 rounded-full">
                               {pos.area}
                             </span>
                           </div>
                           <div className="flex items-center gap-1">
-                            <span className="text-[10px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 rounded">
+                            <span className="text-xs font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 rounded">
                               श्रेष्ठ: {pos.best}
                             </span>
-                            <span className="text-[9.5px] font-bold text-rose-700 bg-rose-50 border border-rose-200 px-1.5 py-0.5 rounded">
+                            <span className="text-xs font-bold text-rose-700 bg-rose-50 border border-rose-200 px-1.5 py-0.5 rounded">
                               त्याज्य: {pos.avoid}
                             </span>
                           </div>
@@ -517,7 +517,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                         <p className="text-[11px] text-gray-700 leading-tight">
                           <strong>असर:</strong> {pos.impact}
                         </p>
-                        <p className="text-[10.5px] text-amber-900 font-medium leading-tight">
+                        <p className="text-xs text-amber-900 font-medium leading-tight">
                           🔮 <strong>भविष्य फल:</strong> {pos.future}
                         </p>
                       </div>
@@ -530,7 +530,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                       🌟 कुल योग व भविष्य फल:
                     </strong>
                     <p>
-                      सम्पूर्ण १० अंकों का कुल योग सदैव <strong>१, ३, ५ या ६</strong> (जैसे २४, ३२, ३३, ३७, ४१, ४२, ४५) पर लाएं। यह नया नंबर लेने के ४५-९० दिनों में ऊर्जा संतुलित कर आने वाले ३ वर्षों में आजीविका, धन संचय व पारिवारिक शांति प्रदान करेगा।
+                      सम्पूर्ण 10 अंकों का कुल योग सदैव <strong>1, 3, 5 या 6</strong> (जैसे 24, 32, 33, 37, 41, 42, 45) पर लाएं। यह नया नंबर लेने के 45-90 दिनों में ऊर्जा संतुलित कर आने वाले 3 वर्षों में आजीविका, धन संचय व पारिवारिक शांति प्रदान करेगा।
                     </p>
                   </div>
                 </div>
@@ -594,7 +594,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                     className="flex flex-col items-center bg-orange-50/80 border border-orange-200 rounded-xl px-2 py-1 min-w-[32px]"
                   >
                     <span className="text-xs font-black text-orange-950">{item.char}</span>
-                    <span className="text-[10px] font-bold text-orange-600">{item.value}</span>
+                    <span className="text-xs font-bold text-orange-600">{item.value}</span>
                   </div>
                 ))}
               </div>
@@ -603,7 +603,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
             {/* Total Compound and Root Score Cards */}
             <div className="flex items-center justify-between p-3 bg-gradient-to-r from-orange-50 to-amber-50 rounded-2xl border border-orange-200">
               <div>
-                <span className="text-[10px] text-gray-500 font-bold block mb-0.5">
+                <span className="text-xs text-gray-500 font-bold block mb-0.5">
                   {isHi ? 'संयुक्त नामांक (Compound Name):' : 'Compound:'}
                 </span>
                 <h3 className="text-base font-black text-orange-950">
@@ -613,14 +613,14 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
 
               <div className="flex items-center gap-2">
                 <div className="text-center px-3 py-1.5 rounded-xl bg-white border border-orange-200 shadow-2xs">
-                  <span className="text-[10px] text-gray-500 block">{isHi ? 'कुल योग' : 'Total'}</span>
+                  <span className="text-xs text-gray-500 block">{isHi ? 'कुल योग' : 'Total'}</span>
                   <span className="text-lg font-black text-orange-900">
                     {analyzedName.compoundTotal}
                   </span>
                 </div>
 
                 <div className="text-center px-3 py-1.5 rounded-xl bg-orange-600 text-white shadow-2xs">
-                  <span className="text-[10px] text-amber-200 block">{isHi ? 'नामांक' : 'Root'}</span>
+                  <span className="text-xs text-amber-200 block">{isHi ? 'नामांक' : 'Root'}</span>
                   <span className="text-lg font-black">{analyzedName.singleRoot}</span>
                 </div>
               </div>
@@ -707,7 +707,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                   <h4 className="text-xs sm:text-sm font-black text-orange-950">
                     {isHi ? 'नाम में संशोधन व सुधार (Spelling Correction)' : 'Name Spelling Correction'}
                   </h4>
-                  <p className="text-[10px] text-gray-600">{analyzedName.correctionReasonHi}</p>
+                  <p className="text-xs text-gray-600">{analyzedName.correctionReasonHi}</p>
                 </div>
               </div>
 
@@ -721,7 +721,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                       <strong className="text-orange-950 font-black text-sm tracking-wide">
                         {sug.suggestedSpelling}
                       </strong>
-                      <span className="bg-emerald-600 text-white font-black text-[10px] px-2 py-0.5 rounded-full">
+                      <span className="bg-emerald-600 text-white font-black text-xs px-2 py-0.5 rounded-full">
                         नया योग: {sug.newCompoundTotal} (अंक {sug.newSingleRoot})
                       </span>
                     </div>
@@ -751,19 +751,19 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
             {/* Lucky Attributes */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-center">
               <div className="bg-orange-50/80 p-2 rounded-xl border border-orange-200">
-                <span className="text-[10px] text-gray-500 block font-bold">शुभ वार</span>
+                <span className="text-xs text-gray-500 block font-bold">शुभ वार</span>
                 <strong className="text-orange-950">{analyzedName.luckyAttributes.luckyDayHi}</strong>
               </div>
               <div className="bg-amber-50/80 p-2 rounded-xl border border-amber-200">
-                <span className="text-[10px] text-gray-500 block font-bold">शुभ रंग</span>
+                <span className="text-xs text-gray-500 block font-bold">शुभ रंग</span>
                 <strong className="text-orange-950">{analyzedName.luckyAttributes.luckyColorHi}</strong>
               </div>
               <div className="bg-orange-50/80 p-2 rounded-xl border border-orange-200">
-                <span className="text-[10px] text-gray-500 block font-bold">शुभ रत्न</span>
+                <span className="text-xs text-gray-500 block font-bold">शुभ रत्न</span>
                 <strong className="text-orange-950">{analyzedName.luckyAttributes.luckyStoneHi}</strong>
               </div>
               <div className="bg-amber-50/80 p-2 rounded-xl border border-amber-200">
-                <span className="text-[10px] text-gray-500 block font-bold">इष्ट देव</span>
+                <span className="text-xs text-gray-500 block font-bold">इष्ट देव</span>
                 <strong className="text-orange-950">{analyzedName.luckyAttributes.deityHi.split('(')[0]}</strong>
               </div>
             </div>

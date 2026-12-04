@@ -103,19 +103,19 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
         title="स्पर्श करें या जाप आगे बढ़ाएं"
       >
         {/* Center Sacred Sanctum Dial */}
-        <div className="w-40 h-40 sm:w-44 sm:h-44 rounded-full bg-gradient-to-b from-[#FFFDF9] via-amber-50/90 to-orange-100/90 border-4 border-amber-300 shadow-2xl flex flex-col items-center justify-center p-3 text-center relative overflow-hidden backdrop-blur-xs ring-4 ring-orange-500/20">
+        <div className="w-48 h-48 sm:w-52 sm:h-52 rounded-full bg-gradient-to-b from-[#FFFDF9] via-amber-50/95 to-orange-100/95 border-3 border-amber-300 shadow-2xl flex flex-col items-center justify-center p-2.5 text-center relative overflow-hidden backdrop-blur-xs ring-4 ring-orange-500/20">
           {/* Circular Countdown Progress Stroke around the Dial */}
           {isAutoRunning && (
             <svg className="absolute inset-0 w-full h-full pointer-events-none -rotate-90">
               <circle
                 cx="50%"
                 cy="50%"
-                r="74"
+                r="88"
                 fill="none"
                 stroke="#f59e0b"
-                strokeWidth="4"
-                strokeDasharray={2 * Math.PI * 74}
-                strokeDashoffset={2 * Math.PI * 74 * (1 - progressRatio)}
+                strokeWidth="3.5"
+                strokeDasharray={2 * Math.PI * 88}
+                strokeDashoffset={2 * Math.PI * 88 * (1 - progressRatio)}
                 strokeLinecap="round"
                 className="transition-all duration-100"
               />
@@ -128,46 +128,40 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
           </span>
 
           {/* Active Status Badge */}
-          <div className="relative z-10 flex items-center gap-1.5 mb-1">
+          <div className="relative z-10 flex items-center gap-1 mb-0.5">
             <span
-              className={`w-2 h-2 rounded-full ${
+              className={`w-1.5 h-1.5 rounded-full ${
                 isAutoRunning || isSpeaking ? 'bg-emerald-500 animate-ping' : 'bg-orange-500'
               }`}
             />
-            <span className="text-[10px] font-black uppercase tracking-widest text-amber-900 bg-amber-200/70 px-2 py-0.5 rounded-full">
+            <span className="text-[10px] font-black uppercase tracking-wider text-amber-900 bg-amber-200/80 px-2 py-0.5 rounded-full shadow-2xs">
               {isAutoRunning ? `समय: ${timerSecondsLeft}s` : isSpeaking ? 'वाणी पाठ' : 'कर माला स्पर्श'}
             </span>
           </div>
 
-          {/* Large Glorious Current Bead Counter */}
+          {/* Large Current Bead Counter */}
           <div className="relative z-10 my-0.5">
-            <span className="text-4xl sm:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 tracking-tight font-mono">
+            <span className="text-3xl sm:text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 tracking-tight font-mono">
               {String(currentBead === 0 && completedMalas > 0 ? 108 : currentBead).padStart(3, '0')}
             </span>
-            <span className="text-xs font-black text-orange-900/60 block -mt-1 tracking-widest">
-              / १०८ मणके
+            <span className="text-[10px] font-black text-orange-900/70 block -mt-0.5 tracking-wider">
+              / 108 मणके
             </span>
           </div>
 
-          {/* Completed Mala & Target Counter */}
-          <div className="relative z-10 mt-1 pt-1 border-t border-orange-300/60 w-full flex items-center justify-around text-xs">
-            <div className="flex flex-col items-center">
-              <span className="text-[10px] text-amber-950/70 font-black">पूर्ण माला</span>
-              <span className="text-sm font-black text-orange-950 font-mono">
-                {completedMalas}
-              </span>
-            </div>
-            <span className="text-orange-400 font-bold">|</span>
-            <div className="flex flex-col items-center">
-              <span className="text-[10px] text-amber-950/70 font-black">लक्ष्य</span>
-              <span className="text-sm font-black text-amber-700 font-mono">
-                {targetMalas}
-              </span>
-            </div>
+          {/* Completed Mala & Target Counter - Compact Horizontal Pill */}
+          <div className="relative z-10 mt-1 px-2.5 py-0.5 bg-amber-100/90 border border-amber-300/80 rounded-full flex items-center justify-center gap-2 text-[10px] sm:text-[11px] font-bold text-orange-950 shadow-2xs">
+            <span>
+              पूर्ण माला: <strong className="font-mono text-orange-900 font-black">{completedMalas}</strong>
+            </span>
+            <span className="text-orange-400 font-bold">•</span>
+            <span>
+              लक्ष्य: <strong className="font-mono text-amber-800 font-black">{targetMalas}</strong>
+            </span>
           </div>
 
           {/* Subtle touch prompt */}
-          <span className="text-[9px] font-black text-orange-700 mt-1 animate-pulse tracking-wide">
+          <span className="relative z-10 text-[10px] font-black text-orange-700 mt-1 animate-pulse tracking-wide">
             👆 स्पर्श करें
           </span>
         </div>

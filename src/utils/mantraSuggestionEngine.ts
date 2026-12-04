@@ -158,7 +158,7 @@ const DEITY_SADHANA_MAP: Record<string, DeitySadhanaProfile> = {
     meaningHi: 'पवनपुत्र संकटमोचन हनुमान जी का अमोघ एकाक्षरी बीज मंत्र। यह भय, रोग, संकट और नकारात्मक ऊर्जा को तत्काल शांत करता है।',
     primaryPaathTitleHi: 'श्री हनुमान चालीसा',
     paathType: 'chalisa',
-    paathSignificanceHi: 'गोस्वामी तुलसीदास कृत ४० पावन चौपाइयां। नित्य १ या ३ पाठ समस्त भयों को हरकर आत्मबल प्रदान करते हैं।'
+    paathSignificanceHi: 'गोस्वामी तुलसीदास कृत 40 पावन चौपाइयां। नित्य 1 या 3 पाठ समस्त भयों को हरकर आत्मबल प्रदान करते हैं।'
   },
   shiva: {
     primaryMantraNameHi: 'ॐ नमः शिवाय',
@@ -203,7 +203,7 @@ const DEITY_SADHANA_MAP: Record<string, DeitySadhanaProfile> = {
     meaningHi: 'प्रथम पूज्य भगवान गणेश का बीज मंत्र। किसी भी कार्य के आरंभ में जप करने से समस्त विघ्न व रुकावटें दूर होती हैं।',
     primaryPaathTitleHi: 'श्री गणेश चालीसा',
     paathType: 'chalisa',
-    paathSignificanceHi: 'बुद्धि, विवेक और कार्य सिद्धि हेतु प्रतिदिन प्रातःकाल १ पाठ अत्यंत फलदायी है।'
+    paathSignificanceHi: 'बुद्धि, विवेक और कार्य सिद्धि हेतु प्रतिदिन प्रातःकाल 1 पाठ अत्यंत फलदायी है।'
   },
   vishnu: {
     primaryMantraNameHi: 'ॐ नमो भगवते वासुदेवाय',
@@ -272,7 +272,7 @@ export function getPersonalizedSadhanaPlan(
     {
       days: 0, // Nitya
       labelHi: 'नित्य दैनिक नियम (आजीवन)',
-      subtitleHi: 'प्रतिदिन १ माला (१०८ जप) • लगभग ७-१० मिनट',
+      subtitleHi: 'प्रतिदिन 1 माला (108 जप) • लगभग 7-10 मिनट',
       purposeHi: 'नित्य मानसिक शांति, आंतरिक शुद्धि और इष्टदेव की अविरल कृपा हेतु जीवनभर का नियम।',
       malasPerDay: 1,
       totalBeads: 108,
@@ -281,24 +281,24 @@ export function getPersonalizedSadhanaPlan(
     },
     {
       days: 11,
-      labelHi: '११ दिवसीय लघु शांति अनुष्ठान',
-      subtitleHi: 'प्रतिदिन ३ माला (३२४ जप) • कुल ३३ माला',
+      labelHi: '11 दिवसीय लघु शांति अनुष्ठान',
+      subtitleHi: 'प्रतिदिन 3 माला (324 जप) • कुल 33 माला',
       purposeHi: 'अचानक उत्पन्न हुई मानसिक अशांति, भय, पारिवारिक तनाव या स्वास्थ्य चिंता के तत्काल शमन हेतु।',
       malasPerDay: 3,
       totalBeads: 3564
     },
     {
       days: 21,
-      labelHi: '२१ दिवसीय कार्य-सिद्धि संकल्प',
-      subtitleHi: 'प्रतिदिन ५ माला (५४० जप) • कुल १०५ माला',
+      labelHi: '21 दिवसीय कार्य-सिद्धि संकल्प',
+      subtitleHi: 'प्रतिदिन 5 माला (540 जप) • कुल 105 माला',
       purposeHi: 'नौकरी, व्यापार, परीक्षा, कोर्ट-कचहरी या किसी विशेष अटके हुए कार्य की निर्विघ्न सिद्धि हेतु।',
       malasPerDay: 5,
       totalBeads: 11340
     },
     {
       days: 41,
-      labelHi: '४१ दिवसीय महा-साधना (मंडल अनुष्ठान)',
-      subtitleHi: 'प्रतिदिन ११ माला (१,१८६ जप) • कुल ४५१ माला',
+      labelHi: '41 दिवसीय महा-साधना (मंडल अनुष्ठान)',
+      subtitleHi: 'प्रतिदिन 11 माला (1,186 जप) • कुल 451 माला',
       purposeHi: 'इष्टदेव की साक्षात कृपा, गंभीर ग्रह-दोष मुक्ति, वास्तु शांति और आत्मिक सिद्धि हेतु सर्वोच्च शास्त्रोक्त मंडल।',
       malasPerDay: 11,
       totalBeads: 48708
@@ -307,16 +307,16 @@ export function getPersonalizedSadhanaPlan(
 
   const sadhanaPlanGuide: SadhanaPlanGuide = {
     dailyRuleTitleHi: 'एक साधे सब सधै — साधना का स्वर्ण नियम',
-    dailyRuleDescHi: 'शास्त्रों का स्पष्ट आदेश है कि एक समय में ५-६ अलग-अलग मंत्रों में मन भटकाने के बजाय अपने केवल १ मुख्य इष्ट मंत्र का नित्य एकाग्र भाव से १०८ बार जप करें। इसी से वास्तविक सिद्धि और कृपा जाग्रत होती है।',
+    dailyRuleDescHi: 'शास्त्रों का स्पष्ट आदेश है कि एक समय में 5-6 अलग-अलग मंत्रों में मन भटकाने के बजाय अपने केवल 1 मुख्य इष्ट मंत्र का नित्य एकाग्र भाव से 108 बार जप करें। इसी से वास्तविक सिद्धि और कृपा जाग्रत होती है।',
     beadsPerDay: 108,
-    recommendedTimeHi: 'प्रातःकाल (ब्रह्म मुहूर्त ५:०० - ६:३०) अथवा सांध्य वेला (६:०० - ७:३०)',
+    recommendedTimeHi: 'प्रातःकाल (ब्रह्म मुहूर्त 5:00 - 6:30) अथवा सांध्य वेला (6:00 - 7:30)',
     goldenRuleHi: 'दिशा: पूर्व या उत्तर मुख। आसन: कुशा या ऊनी कम्बल। मन में पूर्ण निष्कपट भाव।',
     durationOptions
   };
 
   // Optional Day Alignment (Gentle recommendation for today, without forcing multiple chalisas)
   let optionalBeej = 'ॐ नमो नारायणाय';
-  let optionalNote = 'आज गुरुवार है। समय मिलने पर नित्य इष्ट जप के अतिरिक्त १ बार भगवान विष्णु का ध्यान कर सकते हैं।';
+  let optionalNote = 'आज गुरुवार है। समय मिलने पर नित्य इष्ट जप के अतिरिक्त 1 बार भगवान विष्णु का ध्यान कर सकते हैं।';
   if (dayIdx === 1) {
     optionalBeej = 'ॐ नमः शिवाय';
     optionalNote = 'आज सोमवार है। भोलेनाथ पर जल अर्पित कर शिव स्मरण विशेष शुभ है।';
@@ -349,14 +349,14 @@ export function getPersonalizedSadhanaPlan(
       sanskritText: ishtProfile.sanskritText,
       type: ishtProfile.type,
       meaningHi: ishtProfile.meaningHi,
-      dailyTargetCount: 'नित्य १०८ जप (१ माला)',
+      dailyTargetCount: 'नित्य 108 जप (1 माला)',
       mantraItem: primaryMantraItem
     },
     primaryIshtPaath: {
       id: `paath-${ishtKey}`,
       titleHi: ishtProfile.primaryPaathTitleHi,
       type: ishtProfile.paathType,
-      frequencyHi: 'नित्य प्रतिदिन १ पाठ',
+      frequencyHi: 'नित्य प्रतिदिन 1 पाठ',
       significanceHi: ishtProfile.paathSignificanceHi
     },
     sadhanaPlanGuide,

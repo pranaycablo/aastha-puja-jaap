@@ -1,466 +1,266 @@
 /**
- * ebookPdfGenerator.ts
- * Generates and downloads a beautifully styled, print-perfect E-Book / PDF
- * with guaranteed zero text overflow, royal Sanatan branding, and bottom voluntary Dakshina QR.
+ * EBOOK PDF GENERATOR (सनातन ई-बुक महाग्रंथ PDF Engine)
+ * Generates and downloads print-perfect, authentic Sanatan E-Book PDF
+ * with guaranteed zero text overflow, royal borders, single-language segregation, and single-click download.
+ * Supports Sanskrit, Hindi, English, Bengali (বাংলা), and Tamil (தமிழ்).
  */
 
+import jsPDF from 'jspdf';
+import { downloadPdfWithNotification } from './pdfDownloadHelper';
+import html2canvas from 'html2canvas';
 import { ScriptureBook, ScriptureChapter } from '../data/grandScriptureCanonData';
+import {
+  ScriptureDisplayLanguage,
+  getSingleLanguageVerseContent,
+  devanagariToBengali,
+  devanagariToTamil
+} from './indicScriptEngine';
 
-export function generateAndDownloadScriptureEbook(
+export type EbookLanguageMode =
+  | 'sanskrit'
+  | 'hindi'
+  | 'english'
+  | 'bengali'
+  | 'tamil'
+  | 'pure_sanskrit'
+  | 'pure_hindi'
+  | 'pure_english'
+  | 'bilingual';
+
+export async function generateAndDownloadScriptureEbook(
   book: ScriptureBook,
   chapters: ScriptureChapter[],
-  languageMode: 'pure_sanskrit' | 'pure_hindi' | 'pure_english' | 'bilingual' = 'bilingual'
-) {
+  languageMode: EbookLanguageMode = 'hindi',
+  onProgress?: (pct: number, status: string) => void
+): Promise<void> {
   const dateStr = new Date().toLocaleDateString('hi-IN', {
     day: 'numeric',
     month: 'long',
     year: 'numeric'
   });
 
-  const langLabel =
-    languageMode === 'pure_sanskrit'
-      ? 'केवल मूल संस्कृत (देवनागरी)'
-      : languageMode === 'pure_hindi'
-      ? 'केवल सरल हिन्दी अनुवाद'
-      : languageMode === 'pure_english'
-      ? 'English Translation'
-      : 'संस्कृत मूल एवं हिन्दी अनुवाद (द्विभाषी)';
+  // Normalize language mode
+  const normalizedLang: ScriptureDisplayLanguage =
+    languageMode === 'sanskrit' || languageMode === 'pure_sanskrit'
+      ? 'sanskrit'
+      : languageMode === 'english' || languageMode === 'pure_english'
+      ? 'english'
+      : languageMode === 'bengali'
+      ? 'bengali'
+      : languageMode === 'tamil'
+      ? 'tamil'
+      : 'hindi';
 
-  let chaptersHtml = '';
+  const langLabelMap: Record<ScriptureDisplayLanguage, string> = {
+    sanskrit: 'केवल मूल संस्कृत (देवनागरी)',
+    hindi: 'केवल सरल हिन्दी अनुवाद व भावार्थ',
+    english: 'English Translation Edition',
+    bengali: 'খাঁটি বাংলা সংস্করণ (শ্লোক ও অনুবাদ)',
+    tamil: 'தூய தமிழ் பதிப்பு (ஸ்லோகம் & விளக்கம்)'
+  };
+  const langLabel = langLabelMap[normalizedLang];
 
+  onProgress?.(10, 'ग्रंथ पृष्ठ संकलित हो रहे हैं...');
+
+  // Build Pages Array with Apple-Grade Royal Layout
+  const pageSections: string[] = [];
+
+  // PAGE 1: TITLE & COVER MANGLACHARAN
+  pageSections.push(`
+    <div style="text-align: center; margin-top: 30px;">
+      <div style="font-size: 38px; color: #b45309; line-height: 1; margin-bottom: 6px;">ॐ</div>
+      <div style="font-size: 14px; color: #78350f; font-style: italic; margin-bottom: 20px;">
+        "नमो भगवते वासुदेवाय • धर्मो रक्षति रक्षितः"
+      </div>
+
+      <div style="background: linear-gradient(135deg, #78350f 0%, #c2410c 50%, #9a3412 100%); color: white; padding: 24px 20px; border-radius: 16px; margin: 0 auto 24px; box-shadow: 0 4px 16px rgba(180, 83, 9, 0.25);">
+        <div style="font-size: 26px; font-weight: 900; letter-spacing: 0.5px;">${book.titleHi}</div>
+        <div style="font-size: 13px; color: #fde047; margin-top: 4px; font-weight: 700;">${book.titleEn}</div>
+        <div style="font-size: 11px; color: #fed7aa; margin-top: 8px;">
+          ${book.categoryNameHi} • ${langLabel}
+        </div>
+      </div>
+
+      <div style="background: #fffbeb; border: 1.5px solid #fde68a; border-radius: 12px; padding: 14px 18px; margin-bottom: 20px; text-align: justify; font-size: 11px; line-height: 1.6; color: #451a03;">
+        ${book.descriptionHi}
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 10px; text-align: left; margin-bottom: 25px;">
+        <div style="background: white; border: 1px solid #fed7aa; padding: 10px; border-radius: 8px;">
+          <strong style="color: #9a3412;">कुल अध्याय/काण्ड:</strong> ${chapters.length || book.totalChaptersCount || 1}
+        </div>
+        <div style="background: white; border: 1px solid #fed7aa; padding: 10px; border-radius: 8px;">
+          <strong style="color: #9a3412;">प्रकाशन तिथि:</strong> ${dateStr}
+        </div>
+      </div>
+
+      <div style="font-size: 10px; color: #94a3b8;">
+        आस्था सनातन धर्म पीठ • प्रामाणिक डिजिटल ई-बुक संस्करण
+      </div>
+    </div>
+  `);
+
+  // CHAPTER PAGES
   chapters.forEach((chapter) => {
-    let sectionsHtml = '';
+    let sectionsContent = '';
+
+    const chTitle =
+      normalizedLang === 'english'
+        ? chapter.chapterTitleEn
+        : normalizedLang === 'bengali'
+        ? devanagariToBengali(chapter.chapterTitleHi)
+        : normalizedLang === 'tamil'
+        ? devanagariToTamil(chapter.chapterTitleHi)
+        : chapter.chapterTitleHi;
 
     chapter.sections.forEach((section) => {
-      let versesHtml = '';
+      let versesContent = '';
+
+      const secTitle =
+        normalizedLang === 'english'
+          ? section.sectionTitleEn
+          : normalizedLang === 'bengali'
+          ? devanagariToBengali(section.sectionTitleHi)
+          : normalizedLang === 'tamil'
+          ? devanagariToTamil(section.sectionTitleHi)
+          : section.sectionTitleHi;
+
+      const tattvaText =
+        normalizedLang === 'english'
+          ? section.tattvaBodhaEn
+          : normalizedLang === 'bengali'
+          ? devanagariToBengali(section.tattvaBodhaHi)
+          : normalizedLang === 'tamil'
+          ? devanagariToTamil(section.sectionTitleHi)
+          : section.tattvaBodhaHi;
 
       section.verses.forEach((verse) => {
-        let sanskritPart = '';
-        let hindiPart = '';
-        let englishPart = '';
+        const { primaryText } = getSingleLanguageVerseContent(verse, normalizedLang);
 
-        if (languageMode === 'pure_sanskrit' || languageMode === 'bilingual') {
-          sanskritPart = `<div class="verse-sanskrit">${verse.sanskrit.replace(/\n/g, '<br/>')}</div>`;
-        }
-        if (languageMode === 'pure_hindi' || languageMode === 'bilingual') {
-          hindiPart = `<div class="verse-hindi"><strong>भावार्थ:</strong> ${verse.hindi}</div>`;
-        }
-        if (languageMode === 'pure_english') {
-          englishPart = `<div class="verse-english"><strong>Meaning:</strong> ${verse.english}</div>`;
-        }
-
-        versesHtml += `
-          <div class="verse-card">
-            <div class="verse-num">॥ श्लोक / पद ${verse.shlokaNum} ॥</div>
-            ${sanskritPart}
-            ${hindiPart}
-            ${englishPart}
+        versesContent += `
+          <div style="background: #fffdfa; border: 1px solid #fed7aa; border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; page-break-inside: avoid; break-inside: avoid; word-break: break-word; overflow-wrap: break-word;">
+            <div style="font-size: 9px; font-weight: 800; color: #c2410c; margin-bottom: 3px;">॥ पद / श्लोक ${verse.shlokaNum} ॥</div>
+            <div style="font-size: 11px; font-weight: 600; color: #3b1d0c; line-height: 1.6; white-space: pre-line;">${primaryText.replace(/\n/g, '<br/>')}</div>
           </div>
         `;
       });
 
-      sectionsHtml += `
-        <div class="section-container">
-          <div class="section-title">
-            <span>खण्ड ${section.sectionIndex}: ${section.sectionTitleHi}</span>
-            <span class="verse-range">(${section.verseRange})</span>
+      sectionsContent += `
+        <div style="margin-bottom: 14px;">
+          <div style="font-size: 11.5px; font-weight: 900; color: #9a3412; border-bottom: 1.5px solid #fed7aa; padding-bottom: 3px; margin-bottom: 6px;">
+            ${secTitle} <span style="font-size: 9.5px; color: #78350f; font-weight: normal;">(${section.verseRange})</span>
           </div>
           ${
-            section.tattvaBodhaHi
-              ? `<div class="tattva-bodha"><strong>✨ तत्त्व बोध:</strong> ${section.tattvaBodhaHi}</div>`
+            tattvaText
+              ? `<div style="background: #f0fdf4; border: 1px solid #bbf7d0; padding: 6px 10px; border-radius: 6px; font-size: 10px; color: #166534; line-height: 1.4; margin-bottom: 8px;"><strong>✨ तत्त्व बोध:</strong> ${tattvaText}</div>`
               : ''
           }
-          <div class="verses-list">
-            ${versesHtml}
-          </div>
+          <div>${versesContent}</div>
         </div>
       `;
     });
 
-    chaptersHtml += `
-      <div class="chapter-block">
-        <h2 class="chapter-title">${chapter.chapterTitleHi}</h2>
-        <div class="chapter-sub">${chapter.chapterTitleEn} • ${chapter.totalVersesText}</div>
-        ${sectionsHtml}
+    pageSections.push(`
+      <div>
+        <div style="background: #fff7ed; border-left: 4px solid #ea580c; padding: 10px 14px; border-radius: 0 8px 8px 0; margin-bottom: 16px;">
+          <h2 style="font-size: 15px; font-weight: 900; color: #9a3412; margin: 0;">${chTitle}</h2>
+          <div style="font-size: 10px; color: #c2410c; margin-top: 2px;">${chapter.totalVersesText}</div>
+        </div>
+        ${sectionsContent}
       </div>
-    `;
+    `);
   });
 
-  const upiQrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=4&data=upi%3A%2F%2Fpay%3Fpa%3Ddivyajaap%40upi%26pn%3DAastha%2520Puja%2520Jaap%26am%3D11%26cu%3DINR%26tn%3DEbook%2520Dakshina`;
-
-  const fullHtml = `<!DOCTYPE html>
-<html lang="hi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${book.titleHi} - सम्पूर्ण ई-बुक | आस्था : पूजा जाप</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    @page {
-      size: A4 portrait;
-      margin: 12mm 14mm 16mm 14mm;
-    }
-    html, body {
-      width: 100%;
-      max-width: 100%;
-      overflow-x: hidden;
-      font-family: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      color: #2D1402;
-      background: #FFFDF9;
-      line-height: 1.6;
-      word-wrap: break-word;
-      overflow-wrap: break-word;
-    }
-    body {
-      padding: 20px 24px;
-    }
-
-    /* Royal Golden Border Envelope */
-    .page-wrapper {
-      max-width: 820px;
-      margin: 0 auto;
-      border: 2px solid #D97706;
-      border-radius: 18px;
-      padding: 24px 28px;
-      background: #FFFFFF;
-      box-shadow: 0 4px 24px rgba(180, 83, 9, 0.08);
-      position: relative;
-    }
-
-    /* Header Banner */
-    .header-banner {
-      text-align: center;
-      border: 2px solid #B45309;
-      background: linear-gradient(135deg, #FEF3C7 0%, #FFFBEB 50%, #FEF3C7 100%);
-      padding: 22px 20px;
-      border-radius: 14px;
-      margin-bottom: 24px;
-      position: relative;
-      box-shadow: inset 0 0 16px rgba(245, 158, 11, 0.15);
-    }
-    .banner-corner-left {
-      position: absolute;
-      top: 8px;
-      left: 12px;
-      font-size: 20px;
-      color: #B45309;
-    }
-    .banner-corner-right {
-      position: absolute;
-      top: 8px;
-      right: 12px;
-      font-size: 20px;
-      color: #B45309;
-    }
-    .om-symbol {
-      font-size: 42px;
-      color: #D97706;
-      line-height: 1;
-      margin-bottom: 6px;
-      text-shadow: 0 2px 4px rgba(180, 83, 9, 0.2);
-    }
-    .main-title {
-      font-size: 26px;
-      font-weight: 900;
-      color: #78350F;
-      margin: 4px 0 6px 0;
-      letter-spacing: 0.5px;
-    }
-    .subtitle {
-      font-size: 13px;
-      color: #92400E;
-      font-weight: 700;
-    }
-    .meta-bar {
-      font-size: 11px;
-      color: #B45309;
-      margin-top: 10px;
-      border-top: 1px dashed #D97706;
-      padding-top: 8px;
-      font-weight: 600;
-    }
-
-    /* Chapter and Section Styles */
-    .chapter-block {
-      page-break-before: always;
-      break-before: page;
-      margin-top: 28px;
-    }
-    .chapter-block:first-child {
-      page-break-before: avoid;
-      break-before: avoid;
-      margin-top: 10px;
-    }
-    .chapter-title {
-      font-size: 20px;
-      font-weight: 900;
-      color: #9A3412;
-      border-bottom: 2px solid #F97316;
-      padding-bottom: 6px;
-      margin-bottom: 4px;
-      text-align: center;
-    }
-    .chapter-sub {
-      text-align: center;
-      font-size: 12px;
-      color: #78350F;
-      margin-bottom: 18px;
-      font-weight: bold;
-    }
-    .section-container {
-      margin-bottom: 20px;
-      border: 1px solid #FED7AA;
-      border-radius: 12px;
-      padding: 14px 16px;
-      background: #FFFDF9;
-      break-inside: auto;
-    }
-    .section-title {
-      font-size: 14px;
-      font-weight: bold;
-      color: #C2410C;
-      margin-bottom: 10px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px dotted #FB923C;
-      padding-bottom: 4px;
-    }
-    .verse-range {
-      font-size: 11px;
-      color: #9A3412;
-      font-weight: 600;
-    }
-    .tattva-bodha {
-      background: #FEF3C7;
-      border-left: 3px solid #D97706;
-      padding: 8px 12px;
-      font-size: 12px;
-      color: #78350F;
-      margin-bottom: 14px;
-      border-radius: 0 8px 8px 0;
-      line-height: 1.5;
-    }
-    .verse-card {
-      background: #FFFFFF;
-      border: 1px solid #FDE68A;
-      border-radius: 10px;
-      padding: 12px 14px;
-      margin-bottom: 12px;
-      page-break-inside: avoid;
-      break-inside: avoid;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
-    }
-    .verse-num {
-      font-size: 11px;
-      font-weight: bold;
-      color: #B45309;
-      text-align: center;
-      margin-bottom: 6px;
-      border-bottom: 1px solid #FEF3C7;
-      padding-bottom: 2px;
-    }
-    .verse-sanskrit {
-      font-size: 16px;
-      font-weight: bold;
-      color: #431407;
-      text-align: center;
-      line-height: 1.8;
-      margin: 8px 0;
-      letter-spacing: 0.3px;
-      word-break: break-word;
-    }
-    .verse-hindi {
-      font-size: 13px;
-      color: #1F2937;
-      margin-top: 6px;
-      line-height: 1.55;
-      word-break: break-word;
-    }
-    .verse-english {
-      font-size: 12.5px;
-      color: #374151;
-      margin-top: 6px;
-      line-height: 1.5;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      word-break: break-word;
-    }
-
-    /* Bottom Sacred Voluntary Dakshina & Donation QR Card */
-    .dakshina-box {
-      margin-top: 36px;
-      border: 2px solid #D97706;
-      background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
-      border-radius: 16px;
-      padding: 20px;
-      text-align: center;
-      page-break-inside: avoid;
-      break-inside: avoid;
-      box-shadow: 0 4px 16px rgba(217, 119, 6, 0.12);
-    }
-    .dakshina-badge {
-      display: inline-block;
-      background: #78350F;
-      color: #FEF3C7;
-      font-size: 11px;
-      font-weight: 900;
-      padding: 3px 12px;
-      border-radius: 20px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 10px;
-    }
-    .dakshina-title {
-      font-size: 17px;
-      font-weight: 900;
-      color: #78350F;
-      margin-bottom: 6px;
-    }
-    .dakshina-desc {
-      font-size: 12px;
-      color: #92400E;
-      line-height: 1.5;
-      max-width: 520px;
-      margin: 0 auto 14px auto;
-    }
-    .qr-container {
-      display: inline-block;
-      padding: 8px;
-      background: #FFFFFF;
-      border: 2px solid #F59E0B;
-      border-radius: 14px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-      margin-bottom: 10px;
-    }
-    .qr-img {
-      width: 140px;
-      height: 140px;
-      display: block;
-      object-fit: contain;
-    }
-    .upi-id {
-      font-size: 13px;
-      font-weight: 900;
-      color: #78350F;
-      letter-spacing: 0.5px;
-      background: #FFFFFF;
-      display: inline-block;
-      padding: 4px 14px;
-      border-radius: 8px;
-      border: 1px solid #FCD34D;
-      margin-bottom: 6px;
-    }
-    .dakshina-sub {
-      font-size: 11px;
-      color: #B45309;
-      font-weight: 600;
-    }
-
-    /* Footer Bar */
-    .footer-bar {
-      margin-top: 24px;
-      text-align: center;
-      font-size: 11px;
-      color: #78350F;
-      border-top: 2px double #D97706;
-      padding-top: 12px;
-      font-weight: 700;
-    }
-
-    @media print {
-      body {
-        padding: 0;
-        background: #FFFFFF;
-      }
-      .page-wrapper {
-        border: none;
-        padding: 0;
-        box-shadow: none;
-        max-width: 100%;
-      }
-      .no-print {
-        display: none !important;
-      }
-    }
-  </style>
-</head>
-<body>
-  <div class="page-wrapper">
-    <!-- Header Banner -->
-    <div class="header-banner">
-      <div class="banner-corner-left">卐</div>
-      <div class="banner-corner-right">卐</div>
-      <div class="om-symbol">🕉️</div>
-      <h1 class="main-title">${book.titleHi}</h1>
-      <div class="subtitle">${book.categoryNameHi} • ${book.badge} • ${langLabel}</div>
-      <div class="meta-bar">
-        सनातन धर्म स्वाध्याय ई-बुक • आस्था : पूजा जाप ऐप • संस्करण तिथि: ${dateStr}
+  // FINAL BLESSING PAGE
+  pageSections.push(`
+    <div style="text-align: center; margin-top: 60px;">
+      <div style="font-size: 34px; color: #b45309; margin-bottom: 12px;">ॐ शान्तिः शान्तिः शान्तिः</div>
+      <div style="font-size: 13px; font-weight: bold; color: #78350f; line-height: 1.8; margin-bottom: 24px;">
+        सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः।<br/>
+        सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत्॥
+      </div>
+      <div style="background: #fffbeb; border: 1px dashed #d97706; padding: 18px; border-radius: 12px; margin: 0 auto; max-width: 420px; font-size: 11px; color: #78350f; line-height: 1.6;">
+        सनातन धर्म के ज्ञान का स्वाध्याय ही सर्वोच्च साधना है। इस ग्रंथ के नित्य पठन से आपके परिवार में सुख, शांति, समृद्धि और भगवत्कृपा का वास हो।
+      </div>
+      <div style="margin-top: 40px; font-size: 11px; color: #94a3b8;">
+        © आस्था पूजा जप • सर्वाधिकार सुरक्षित
       </div>
     </div>
+  `);
 
-    <!-- All Canonical Chapters & Sections -->
-    <div class="chapters-container">
-      ${chaptersHtml}
-    </div>
+  onProgress?.(30, 'दिव्य पृष्ठों का मुद्रण हो रहा है...');
 
-    <!-- Sacred Voluntary Dakshina & Donation QR Card at the bottom -->
-    <div class="dakshina-box">
-      <span class="dakshina-badge">🪔 सनातन धर्म सेवा व संरक्षण दक्षिणा 🪔</span>
-      <h3 class="dakshina-title">धर्म प्रचार व ऐप संचालन हेतु ऐच्छिक दक्षिणा</h3>
-      <p class="dakshina-desc">
-        यदि इस पावन ग्रन्थ के पठन से आपके जीवन में शांति व आध्यात्मिक लाभ हुआ हो, तो सनातन धर्म के प्रचार-प्रसार तथा ऐप के अनवरत निःशुल्क संचालन हेतु ₹11, ₹21 या इच्छानुसार पावन दक्षिणा देकर सहभागी बनें।
-      </p>
+  // Create Hidden Container for Rendering
+  const container = document.createElement('div');
+  container.style.position = 'absolute';
+  container.style.left = '-9999px';
+  container.style.top = '0';
+  container.style.width = '595px'; // Exact A4 Width at 72dpi
+  container.style.background = '#ffffff';
+  container.style.color = '#1e293b';
+  container.style.fontFamily = "'Segoe UI', Roboto, 'Mukta', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Tamil', sans-serif";
+  document.body.appendChild(container);
 
-      <div class="qr-container">
-        <img
-          src="${upiQrUrl}"
-          alt="UPI Donation QR Code"
-          class="qr-img"
-        />
+  // Initialize jsPDF (A4 Portrait, mm)
+  const pdf = new jsPDF({
+    orientation: 'portrait',
+    unit: 'mm',
+    format: 'a4',
+    compress: true
+  });
+
+  const pdfWidth = pdf.internal.pageSize.getWidth();
+  const pdfHeight = pdf.internal.pageSize.getHeight();
+
+  for (let i = 0; i < pageSections.length; i++) {
+    const pct = Math.round(30 + ((i + 1) / pageSections.length) * 60);
+    onProgress?.(pct, `अध्याय ${i + 1} / ${pageSections.length} तैयार हो रहा है...`);
+
+    container.innerHTML = `
+      <div style="width: 595px; min-height: 842px; padding: 40px 36px 36px; box-sizing: border-box; position: relative; background: #fffdfa; border: 8px double #fde68a;">
+        <!-- Top Border Header -->
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #fed7aa; padding-bottom: 6px; margin-bottom: 16px; font-size: 9px; color: #b45309; font-weight: bold;">
+          <span>🕉️ आस्था सनातन ई-बुक</span>
+          <span>${book.titleHi} (${langLabel})</span>
+        </div>
+
+        <!-- Main Body -->
+        ${pageSections[i]}
+
+        <!-- Bottom Border Footer -->
+        <div style="position: absolute; bottom: 20px; left: 36px; right: 36px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #fed7aa; padding-top: 6px; font-size: 9px; color: #94a3b8;">
+          <span>धर्मो रक्षति रक्षितः</span>
+          <span>खण्ड / प्रसंग ${i + 1}</span>
+          <span>आस्था पूजा जप</span>
+        </div>
       </div>
+    `;
 
-      <div>
-        <div class="upi-id">UPI ID: divyajaap@upi</div>
-      </div>
-      <div class="dakshina-sub">
-        (PhonePe / Google Pay / Paytm / BHIM किसी भी UPI ऐप से स्कैन करें)
-      </div>
-    </div>
+    // Render Container to Canvas with html2canvas
+    const canvas = await html2canvas(container, {
+      scale: 1.5,
+      useCORS: true,
+      logging: false,
+      backgroundColor: '#fffdfa'
+    });
 
-    <!-- Final Footer Bar -->
-    <div class="footer-bar">
-      🚩 ॐ तत्सत् • आस्था : पूजा जाप (Aastha : Puja Jaap) — भारत का सम्पूर्ण सनातन ग्रन्थ, चालीसा व साधना ऐप 🚩
-    </div>
-  </div>
+    const imgData = canvas.toDataURL('image/jpeg', 0.88);
 
-  <script>
-    window.onload = function() {
-      // Auto-trigger print to PDF for quick download
-      setTimeout(function() {
-        window.print();
-      }, 500);
-    };
-  </script>
-</body>
-</html>`;
-
-  // Create downloadable Blob
-  const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = `${book.id}_complete_ebook.html`;
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-
-  // Also open in new window so user can directly Print -> Save as PDF
-  const printWindow = window.open(url, '_blank');
-  if (printWindow) {
-    printWindow.focus();
+    if (i > 0) {
+      pdf.addPage();
+    }
+    pdf.addImage(imgData, 'JPEG', 0, 0, pdfWidth, pdfHeight);
   }
+
+  // Cleanup Container
+  document.body.removeChild(container);
+
+  onProgress?.(95, 'PDF फाइल सुरक्षित की जा रही है...');
+
+  // Safe Filename
+  const safeTitle = (book.titleHi || 'sanatan_granth').replace(/\s+/g, '_');
+  const blob = pdf.output('blob');
+  await downloadPdfWithNotification(blob, `Aastha_${safeTitle}_${normalizedLang}.pdf`, String(normalizedLang).startsWith('hi'));
+
+  onProgress?.(100, 'डाउनलोड पूर्ण हुआ! 🙏');
 }

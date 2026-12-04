@@ -26,7 +26,7 @@ const ACTIVE_SANKALP_KEY = 'aastha_active_sankalp_plan_v1';
 
 export interface ActiveSankalp {
   id: string;
-  planName: string; // e.g. "११ दिवसीय शांति संकल्प" or "दैनिक नित्य नियम"
+  planName: string; // e.g. "11 दिवसीय शांति संकल्प" or "दैनिक नित्य नियम"
   targetDays: number;
   dailyTargetMalas: number;
   mantraId: string;
