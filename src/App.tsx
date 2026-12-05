@@ -100,6 +100,7 @@ import { scrollToTop } from './utils/scrollHelper';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { getAppLanguageMeta } from './utils/indicScriptEngine';
 import { admobService } from './utils/admobService';
+import { verifyAppIntegrity } from './utils/securityGuard';
 
 const DEFAULT_PROFILE: UserProfile = {
   name: '',
@@ -414,8 +415,15 @@ export const App: React.FC = () => {
     try { localStorage.setItem('divya_jaap_ambience', activeAmbience); } catch (e) {}
   }, [activeAmbience]);
 
-  // Auto-Update & AdMob Engine: initialize on app launch
+  // Auto-Update, Security Guard & AdMob Engine: initialize on app launch
   useEffect(() => {
+    verifyAppIntegrity().then((status) => {
+      if (!status.trusted) {
+        try {
+          localStorage.removeItem('divya_jaap_ad_free_pass');
+        } catch {}
+      }
+    });
     admobService.initialize();
     updateEngine.onUpdateAvailable((res) => {
       setAvailableUpdate(res);

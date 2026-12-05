@@ -40,6 +40,7 @@
     @android.webkit.JavascriptInterface <methods>;
 }
 
-# 7. Preserve Local Custom Widget
+# 7. Preserve Local Custom Widget & Security Guard
 -keep class com.divyajaap.app.AasthaPanchangWidgetProvider { *; }
 -keep class com.divyajaap.app.WidgetPinPlugin { *; }
+-keep class com.divyajaap.app.SecurityGuardPlugin { *; }
