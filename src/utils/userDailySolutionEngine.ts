@@ -911,11 +911,10 @@ export const NAVATARA_DEFINITIONS: Record<number, {
  * Calculates current real Gochar Moon Nakshatra using sidereal ephemeris
  */
 export function getGocharMoonNakshatra(targetDate: Date = new Date()): { index: number; name: string; lordHi: string } {
-  const daysSinceEpoch = Math.floor(targetDate.getTime() / (1000 * 60 * 60 * 24));
-  const moonDailyMotion = 13.17639;
-  const day = targetDate.getUTCDate();
-  const hours = targetDate.getUTCHours() + 5.5; // IST offset
-  const rawMoonLong = (daysSinceEpoch * moonDailyMotion) + (day * 3.75) + (hours * 0.548);
+  const daysSinceEpoch = targetDate.getTime() / (1000 * 60 * 60 * 24);
+  const moonDailyMotion = 13.176396;
+  // Accurate sidereal Moon offset at Unix epoch (1970-01-01 00:00 UTC) ~ 183.4 deg
+  const rawMoonLong = 183.4 + daysSinceEpoch * moonDailyMotion;
   const moonLongitude = ((rawMoonLong % 360) + 360) % 360;
   const nakshatraIndex = Math.floor((moonLongitude / 360) * 27) % 27;
   const nakData = NAKSHATRAS[nakshatraIndex] || NAKSHATRAS[0];
@@ -1126,47 +1125,55 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     ? `${rashiCfg.healthFocus} आज ${navatara.taraNameHi} अनुसार ${navatara.guidanceHi} प्रातःकाल 10 मिनट अपने इष्ट देव का ध्यान करने से आपकी आभा मंडल (Aura) प्रखर व संरक्षित रहेगी।`
     : `प्रातःकाल ताजी वायु और ध्यान से स्वास्थ्य उत्तम रहेगा।`;
 
-  // 7. Kya Kare (What to DO) customized to User's Navatara + Moolank + Rashi + Transit
+  // 7. Kya Kare (What to DO) customized to User's Navatara + Moolank + Bhagyank + Rashi + Day + Active Dasha
+  const todoIdx = (new Date().getDate() + moolank + bhagyank) % Math.max(1, rashiCfg.whatToDoList.length);
+  const pickedTodo = rashiCfg.whatToDoList[todoIdx] || rashiCfg.whatToDoList[0];
+  const dashaPlanet = (currentMahadashaHi || rashiCfg.lordHi).replace(' महादशा', '').trim();
+
   const whatToDo = [
     {
       title: `नवतारा कर्म: ${navatara.actionHi}`,
-      description: `आज आपकी जन्म तारा ${navatara.taraNameHi} के प्रभाव से यह कार्य त्वरित और निर्विघ्न संपन्न होगा।`,
+      description: `आज आपकी जन्म तारा ${navatara.taraNameHi} व भाग्यांक ${bhagyank} के प्रभाव से यह कार्य त्वरित और निर्विघ्न संपन्न होगा।`,
       timing: 'प्रातः अथवा दोपहर पूर्व'
     },
     {
-      title: rashiCfg.whatToDoList[0].title,
-      description: rashiCfg.whatToDoList[0].desc,
-      timing: rashiCfg.whatToDoList[0].timing
+      title: pickedTodo.title,
+      description: pickedTodo.desc,
+      timing: pickedTodo.timing
     },
     {
       title: `शुभ रंग वस्त्र धारण करें: ${rashiCfg.luckyColorName.split('(')[0].trim()}`,
-      description: `आपकी ${rashiCfg.nameHi.split('(')[0].trim()} राशि के स्वामी ${rashiCfg.lordHi} व मूलांक ${moolank} का यह पावन रंग आपकी मानसिक शांति व आभा को प्रखर करेगा।`,
+      description: `आपकी ${rashiCfg.nameHi.split('(')[0].trim()} राशि के स्वामी ${rashiCfg.lordHi}, मूलांक ${moolank} व ${todayBase.nameHi.split('(')[0].trim()} के अनुसार यह रंग आभा प्रखर करेगा।`,
       timing: 'पूरे दिन प्रभावी'
     },
     {
-      title: `महत्वपूर्ण कार्य शुभ मुहूर्त में संपन्न करें`,
-      description: `नवीन अनुबंध, धन लेन-देन अथवा शुभ संकल्प इसी अमृत वेला में करें।`,
+      title: `${dashaPlanet} दशा व ${todayBase.nameHi.split('(')[0].trim()} विशेष संकल्प`,
+      description: `${rashiCfg.daan} (शुभ मुहूर्त: ${todayBase.luckyTime} में मुख्य कार्य आरंभ करें)।`,
       timing: todayBase.luckyTime
     }
   ];
 
-  // 8. Kya Na Kare (What to AVOID) customized to Navatara Warning + Rahu Kaal + Disha Shool
+  // 8. Kya Na Kare (What to AVOID) customized to Navatara Warning + Weak/Challenging Planet + Moolank + Rashi + Disha Shool
+  const avoidIdx = (new Date().getDate() + moolank + bhagyank) % Math.max(1, rashiCfg.whatToAvoidList.length);
+  const pickedAvoid = rashiCfg.whatToAvoidList[avoidIdx] || rashiCfg.whatToAvoidList[0];
+  const challengingPl = dashaPlanet || rashiCfg.lordHi;
+
   const whatToAvoid = [
     {
       title: `नवतारा सतर्कता: ${navatara.avoidHi}`,
       reason: `${navatara.taraNameHi} के काल में ऊर्जा क्षय और गलत निर्णय से बचना सबसे बड़ा सुरक्षा कवच है।`
     },
     {
-      title: `राहुकाल (${todayBase.rahuKaal}) में शुभ कार्य या बड़ा निवेश न करें`,
-      reason: `राहु के प्रभाव काल में किए गए आर्थिक निर्णय, हस्ताक्षर अथवा अनुबंध अटक सकते हैं।`
+      title: pickedAvoid.title,
+      reason: `${pickedAvoid.reason} (आपकी राशि व मूलांक ${moolank} / भाग्यांक ${bhagyank} अनुसार विशेष सावधानी)`
+    },
+    {
+      title: `${challengingPl} संतुलन: जल्दबाजी व अकारण विवाद से बचें`,
+      reason: `आज राहुकाल (${todayBase.rahuKaal}) में ${challengingPl} से जुड़े बड़े आर्थिक सौदे, गारंटी या उग्र संवाद न करें।`
     },
     {
       title: `दिशाशूल: ${todayBase.dishaShool} में अकारण यात्रा से बचें`,
       reason: todayBase.dishaRemedy
-    },
-    {
-      title: rashiCfg.whatToAvoidList[0].title,
-      reason: rashiCfg.whatToAvoidList[0].reason
     }
   ];
 
@@ -1248,9 +1255,9 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     todaysYantraKavach: {
       nameHi: rashiCfg.yantraName,
       imagePath: rashiCfg.yantraImg,
-      darshanVidhi: `प्रातःकाल 1 मिनट अपनी ${rashiCfg.nameHi.split('(')[0].trim()} राशि के इस सिद्ध यन्त्र के केंद्र पर एकाग्र दृष्टि से दर्शन करें और बीज मंत्र का मानसिक जप करें।`,
-      paperDrawingVidhi: `कागज पर लाल/पीली स्याही से इस यन्त्र का स्वरूप बनाकर अपने बटुए (Wallet) अथवा पूजा स्थल पर रखें।`,
-      benefitsHi: `आपकी राशि के अनुसार समस्त अनिष्ट ग्रहों का शमन व धन-धान्य का अचूक आकर्षण।`
+      darshanVidhi: `प्रातःकाल 1 मिनट अपनी ${rashiCfg.nameHi.split('(')[0].trim()} राशि (स्वामी ${rashiCfg.lordHi}) के इस ${rashiCfg.yantraName} के केंद्र पर एकाग्र दृष्टि से दर्शन करें और "${rashiCfg.audioMantraText}" का जप करें।`,
+      paperDrawingVidhi: `कागज पर ${rashiCfg.palmPen} से "${rashiCfg.yantraName}" का स्वरूप व अंक ${moolank}-${bhagyank} बनाकर अपने पूजा स्थल या बटुए में रखें।`,
+      benefitsHi: `आपकी ${rashiCfg.nameHi.split('(')[0].trim()} राशि व ${dashaPlanet} दशा के अनुसार अवरोधों का शमन, मानसिक बल एवं शुभ लाभ।`
     },
 
     magicPalmRemedy: {
@@ -1258,8 +1265,8 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
       penColor: rashiCfg.palmPen,
       penColorHex: rashiCfg.palmPenHex,
       codeOrWord: palmCodeCombined,
-      procedure: `${targetHand} पर ${rashiCfg.palmPen} से अंक "${palmCodeCombined}" लिखें। 1 मिनट आंखें मूंदकर कार्यसिद्धि का ध्यान करें।`,
-      magicalEffect: `${rashiCfg.palmEffect} मूलांक ${moolank} की शक्ति से मनोवांछित फल मिलता है।`
+      procedure: `${targetHand} पर ${rashiCfg.palmPen} से कोड ${palmCodeCombined} लिखें (${rashiCfg.palmProcedure})। 1 मिनट शांत रहकर कार्यसिद्धि का ध्यान करें।`,
+      magicalEffect: `${rashiCfg.palmEffect} मूलांक ${moolank} व भाग्यांक ${bhagyank} के समन्वय से शुभ फल मिलता है।`
     },
 
     luckyColorName: rashiCfg.luckyColorName,

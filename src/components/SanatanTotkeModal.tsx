@@ -25,7 +25,9 @@ export const SanatanTotkeModal: React.FC<SanatanTotkeModalProps> = ({
     { id: 'klesh', label: localize('गृह क्लेश शांति', 'Peace at Home'), icon: '🏡' },
     { id: 'swasthya', label: localize('रोग व स्वास्थ्य', 'Health'), icon: '🌿' },
     { id: 'vivah', label: localize('शीघ्र विवाह', 'Marriage'), icon: '💍' },
-    { id: 'shiksha', label: localize('विद्या व बुद्धि', 'Education'), icon: '📚' }
+    { id: 'shiksha', label: localize('विद्या व बुद्धि', 'Education'), icon: '📚' },
+    { id: 'raksha', label: localize('रक्षा व शांति', 'Protection'), icon: '🛡️' },
+    { id: 'parivar', label: localize('गृह व परिवार', 'Family'), icon: '🪔' }
   ];
 
   const filteredTotke = selectedCategory === 'all'
@@ -33,7 +35,7 @@ export const SanatanTotkeModal: React.FC<SanatanTotkeModalProps> = ({
     : SANATAN_TOTKE_DATA.filter(t => t.category === selectedCategory);
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
+    <div className="fixed inset-0 z-[70] bg-black/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4 pb-16 overflow-y-auto select-none animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden flex flex-col h-full">
         {/* MODAL HEADER */}
         <div className="p-4 bg-gradient-to-r from-[#7C1D13] via-[#9A3412] to-[#7C1D13] text-white flex items-center justify-between shadow-md shrink-0 border-b border-amber-400/50">

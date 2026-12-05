@@ -270,8 +270,17 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
     if (kundali.doshAnalysis.sadeSatiStatus && (kundali.doshAnalysis.sadeSatiStatus.includes('साढ़ेसाती') || kundali.doshAnalysis.sadeSatiStatus.includes('ढैय्या'))) {
       doshas.push('शनि साढ़ेसाती');
     }
-    return getYantrasForKundali(kundali.lagnaSign, kundali.moonSign, doshas);
-  }, [kundali]);
+    if (kundali.doshAnalysis.hasGuruChandal) doshas.push('गुरु चांडाल');
+    if (kundali.doshAnalysis.hasPitraDosh) doshas.push('पितृ दोष');
+    const naamRashiObj = getNaamRashiFromName(userProfile.name);
+    return getYantrasForKundali(
+      kundali.lagnaSign,
+      kundali.moonSign,
+      doshas,
+      kundali.vimshottariDasha.currentMahadasha,
+      naamRashiObj?.rashiShortHi
+    );
+  }, [kundali, userProfile.name]);
 
   // Specific tailored Gemstone (Bhagya Ratna) recommendation
   const gemstoneRecommendation = useMemo<any | null>(() => {
@@ -1088,29 +1097,105 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     </div>
                   </div>
 
-                  {/* 1. CURRENT LIFE STATUS & 2026-2027 */}
+                  {/* 1. PAST, PRESENT & FUTURE TIMELINE + PERSONAL MANTRA-YANTRA-TANTRA */}
                   {(activeLifeSection === 'all' || activeLifeSection === 'status') && (
-                    <div className="bg-white border border-amber-200 rounded-2xl p-3 shadow-2xs space-y-2">
-                      <div className="flex items-center justify-between">
-                        <strong className="text-xs font-black text-amber-950 flex items-center gap-1">
-                          <span>🧭</span>
-                          <span>{lifeNarrative.currentLifeStatus.heading}</span>
-                        </strong>
-                        <span className="text-xs font-black px-2 py-0.5 rounded-full bg-emerald-600 text-white">
-                          सक्रिय कालखंड
-                        </span>
-                      </div>
-                      <p className="text-xs text-stone-700 leading-relaxed font-medium bg-amber-50/50 p-2.5 rounded-xl border border-amber-200/60">
-                        {lifeNarrative.currentLifeStatus.summary}
-                      </p>
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-                        <div className="p-2 rounded-xl bg-blue-50/70 border border-blue-200">
-                          <strong className="text-blue-900 block font-bold text-[11px] mb-0.5">🧠 मानसिक व शारीरिक स्थिति:</strong>
-                          <span className="text-stone-700 font-medium text-[11px]">{lifeNarrative.currentLifeStatus.mentalPhysicalState}</span>
+                    <div className="space-y-2.5">
+                      {/* PAST (भूतकाल) */}
+                      <div className="bg-stone-50 border border-stone-200 rounded-2xl p-3 shadow-2xs space-y-1.5">
+                        <div className="flex items-center justify-between gap-2 flex-wrap">
+                          <strong className="text-xs font-black text-stone-900 flex items-center gap-1">
+                            <span>🕰️</span>
+                            <span>{lifeNarrative.pastLifeSummary.heading}</span>
+                          </strong>
+                          <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-stone-200 text-stone-800">
+                            भूतकाल (Past)
+                          </span>
                         </div>
-                        <div className="p-2 rounded-xl bg-amber-50/70 border border-amber-200">
-                          <strong className="text-amber-900 block font-bold text-[11px] mb-0.5">💼 वित्तीय व करियर दिशा:</strong>
-                          <span className="text-stone-700 font-medium text-[11px]">{lifeNarrative.currentLifeStatus.financialCareerTrend}</span>
+                        <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                          {lifeNarrative.pastLifeSummary.summary}
+                        </p>
+                        <p className="text-[11px] text-amber-900 bg-amber-50/80 border border-amber-200 rounded-xl p-2 font-medium">
+                          <strong>अतीत की सीख:</strong> {lifeNarrative.pastLifeSummary.lessonsLearned}
+                        </p>
+                      </div>
+
+                      {/* PRESENT (वर्तमानकाल) */}
+                      <div className="bg-white border-2 border-emerald-300 rounded-2xl p-3 shadow-2xs space-y-2">
+                        <div className="flex items-center justify-between gap-2 flex-wrap">
+                          <strong className="text-xs font-black text-amber-950 flex items-center gap-1">
+                            <span>🧭</span>
+                            <span>{lifeNarrative.currentLifeStatus.heading}</span>
+                          </strong>
+                          <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-emerald-600 text-white">
+                            वर्तमान (सक्रिय)
+                          </span>
+                        </div>
+                        <p className="text-xs text-stone-700 leading-relaxed font-medium bg-amber-50/50 p-2.5 rounded-xl border border-amber-200/60">
+                          {lifeNarrative.currentLifeStatus.summary}
+                        </p>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                          <div className="p-2 rounded-xl bg-blue-50/70 border border-blue-200">
+                            <strong className="text-blue-900 block font-bold text-[11px] mb-0.5">🧠 मानसिक व शारीरिक स्थिति:</strong>
+                            <span className="text-stone-700 font-medium text-[11px]">{lifeNarrative.currentLifeStatus.mentalPhysicalState}</span>
+                          </div>
+                          <div className="p-2 rounded-xl bg-amber-50/70 border border-amber-200">
+                            <strong className="text-amber-900 block font-bold text-[11px] mb-0.5">💼 वित्तीय व करियर दिशा:</strong>
+                            <span className="text-stone-700 font-medium text-[11px]">{lifeNarrative.currentLifeStatus.financialCareerTrend}</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* FUTURE (भविष्यकाल व सुधार उपाय) */}
+                      <div className="bg-gradient-to-br from-amber-50 to-orange-50 border border-orange-300 rounded-2xl p-3 shadow-2xs space-y-2">
+                        <div className="flex items-center justify-between gap-2 flex-wrap">
+                          <strong className="text-xs font-black text-orange-950 flex items-center gap-1">
+                            <span>🌅</span>
+                            <span>{lifeNarrative.futureLifeSummary.heading}</span>
+                          </strong>
+                          <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-orange-600 text-white">
+                            आने वाला समय
+                          </span>
+                        </div>
+                        <p className="text-xs text-stone-800 leading-relaxed font-medium">
+                          {lifeNarrative.futureLifeSummary.summary}
+                        </p>
+                        <div className="bg-white/90 border border-orange-200 rounded-xl p-2.5 space-y-1">
+                          <strong className="text-[11px] font-black text-orange-950 block">
+                            ✨ आने वाला समय और बेहतर बनाने हेतु आपके विशेष नियम:
+                          </strong>
+                          {lifeNarrative.futureLifeSummary.howToImproveFuture.map((tip, i) => (
+                            <p key={i} className="text-[11px] text-stone-700 font-medium leading-snug">
+                              • {tip}
+                            </p>
+                          ))}
+                        </div>
+                      </div>
+
+                      {/* PERSONALIZED MANTRA, YANTRA, SATVIK TANTRA & VASTU */}
+                      <div className="bg-purple-50/70 border-2 border-purple-300 rounded-2xl p-3 shadow-2xs space-y-2">
+                        <strong className="text-xs font-black text-purple-950 flex items-center gap-1">
+                          <span>🔱</span>
+                          <span>आपके लिए विशेष मंत्र • यंत्र • सात्विक तंत्र व वास्तु</span>
+                        </strong>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px]">
+                          <div className="bg-white border border-purple-200 rounded-xl p-2">
+                            <strong className="text-purple-900 block">📿 व्यक्तिगत सिद्ध मंत्र:</strong>
+                            <span className="text-stone-800 font-bold block mt-0.5">{lifeNarrative.tantraMantraYantra.personalMantra}</span>
+                            <span className="text-stone-600 block mt-0.5">{lifeNarrative.tantraMantraYantra.mantraVidhi}</span>
+                          </div>
+                          <div className="bg-white border border-purple-200 rounded-xl p-2">
+                            <strong className="text-purple-900 block">☸️ व्यक्तिगत यंत्र:</strong>
+                            <span className="text-stone-800 font-bold block mt-0.5">{lifeNarrative.tantraMantraYantra.personalYantra}</span>
+                            <span className="text-stone-600 block mt-0.5">{lifeNarrative.tantraMantraYantra.yantraVidhi}</span>
+                          </div>
+                          <div className="bg-white border border-purple-200 rounded-xl p-2">
+                            <strong className="text-purple-900 block">🪔 सात्विक वैदिक तंत्र/दान:</strong>
+                            <span className="text-stone-700 block mt-0.5">{lifeNarrative.tantraMantraYantra.satvikTantra}</span>
+                          </div>
+                          <div className="bg-white border border-purple-200 rounded-xl p-2">
+                            <strong className="text-purple-900 block">🏛️ व्यक्तिगत वास्तु सुधार:</strong>
+                            <span className="text-stone-700 block mt-0.5">{lifeNarrative.tantraMantraYantra.vastuTip}</span>
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -1272,51 +1357,33 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                             </div>
                             {!has197Plus && (
                               <p className="text-[10px] font-bold text-amber-900 bg-amber-100/80 px-2.5 py-1 rounded-lg border border-amber-200">
-                                💡 फ्री में केवल इस वर्ष ({currentYear}) का दिखेगा • ₹19 में 5 वर्ष • ₹97 में 10 वर्ष • ₹197+ में 80 वर्ष की आयु तक ({lifeRemainingYears} वर्ष) का सम्पूर्ण भविष्यफल अनलॉक होता है।
+                                💡 फ्री में केवल इस वर्ष ({currentYear}) का दिखेगा • ₹19 में 5 वर्ष • ₹97 में सम्पूर्ण 10–80 वर्ष का भविष्यफल अनलॉक होता है।
                               </p>
                             )}
                             <div className="space-y-2 max-h-96 overflow-y-auto pr-0.5">
-                              {yearsList.map((yr, idx) => {
-                                const seed = (kundali.moonSign.length + kundali.lagnaSign.length + yr + idx) % 5;
-                                const yearThemes = [
-                                  {
-                                    life: 'करियर व धन में नई शुरुआत और उन्नति के प्रबल योग। रुके हुए काम बनेंगे और परिवार में सुख-शांति बढ़ेगी।',
-                                    puja: 'प्रत्येक गुरुवार भगवान विष्णु व केले के वृक्ष की पूजा करें, तथा गाय को गुड़-चना खिलाएं।',
-                                    mantra: 'ॐ नमो भगवते वासुदेवाय (रोज़ 1 माला / 108 बार)',
-                                    savdhani: 'जल्दबाजी में बड़ा आर्थिक निवेश न करें और वाणी में मधुरता बनाए रखें।'
-                                  },
-                                  {
-                                    life: 'मेहनत का पूरा फल मिलेगा, मान-सम्मान और पदोन्नति के योग। स्वास्थ्य में सुधार और आत्मविश्वास में वृद्धि।',
-                                    puja: 'प्रत्येक मंगलवार व शनिवार हनुमान चालीसा का पाठ करें और चमेली के तेल का दीपक जलाएं।',
-                                    mantra: 'ॐ हं हनुमते नमः (रोज़ 108 बार)',
-                                    savdhani: 'क्रोध, तनाव और अनावश्यक विवादों से दूर रहें; वाहन चलाते समय सावधानी बरतें।'
-                                  },
-                                  {
-                                    life: 'व्यापार, शिक्षा व संपत्ति से जुड़े कार्यों में विशेष सफलता। नए लोगों से लाभकारी संपर्क बनेंगे।',
-                                    puja: 'बुधवार को भगवान गणेश को दूर्वा अर्पित करें और शुक्रवार को माँ लक्ष्मी की आरती करें।',
-                                    mantra: 'ॐ गं गणपतये नमः एवं ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद',
-                                    savdhani: 'किसी पर भी आँख बंद करके भरोसा न करें; कागज़ात पढ़कर ही हस्ताक्षर करें।'
-                                  },
-                                  {
-                                    life: 'आध्यात्मिक उन्नति, यात्राओं से लाभ और मानसिक शांति का वर्ष। जीवन में सकारात्मक बदलाव आएंगे।',
-                                    puja: 'सोमवार को शिवलिंग पर जल व बेलपत्र चढ़ाएं और महामृत्युंजय का स्मरण करें।',
-                                    mantra: 'ॐ नमः शिवाय (रोज़ 108 बार)',
-                                    savdhani: 'खान-पान और नींद का ध्यान रखें; आलस्य को अपने ऊपर हावी न होने दें।'
-                                  },
-                                  {
-                                    life: 'आर्थिक स्थिरता, पारिवारिक सुख और लंबे समय से अटके लक्ष्यों की पूर्ति का शुभ वर्ष।',
-                                    puja: 'रविवार को सूर्य देव को तांबे के लोटे से अर्घ्य दें और माँ दुर्गा के सामने घी का दीपक जलाएं।',
-                                    mantra: 'ॐ घृणि सूर्याय नमः एवं गायत्री मंत्र (24 या 108 बार)',
-                                    savdhani: 'अनावश्यक खर्चों पर नियंत्रण रखें और घर के बड़ों की सलाह से ही बड़े निर्णय लें।'
-                                  }
-                                ];
-                                const info = yearThemes[seed];
+                              {yearsList.map((yr) => {
+                                const yrDasha = kundali.vimshottariDasha.dashaTimeline.find(
+                                  (d) => yr >= d.startYear && yr <= d.endYear
+                                );
+                                const dashaLordForYr = yrDasha?.planetHi || kundali.vimshottariDasha.currentMahadasha;
+                                const DASHA_YEAR_MAP: Record<string, { life: string; puja: string; mantra: string; savdhani: string; badge: string }> = {
+                                  'सूर्य': { life: `${dashaLordForYr} महादशा के प्रभाव से पद-प्रतिष्ठा, प्रशासनिक कार्य व आत्मविश्वास में वृद्धि होगी।`, puja: 'प्रातः तांबे के लोटे से सूर्य को जल अर्पित करें।', mantra: 'ॐ घृणि सूर्याय नमः (108 बार)', savdhani: 'अहंकार और पिता/वरिष्ठों से मतभेद से बचें।', badge: 'तेज व उन्नति वर्ष' },
+                                  'चन्द्रमा': { life: `${dashaLordForYr} महादशा में मानसिक शांति, रचनात्मक कार्य, यात्राएं और पारिवारिक सुख बढ़ेगा।`, puja: 'सोमवार को शिवलिंग पर कच्चा दूध व जल चढ़ाएं।', mantra: 'ॐ नमः शिवाय (108 बार)', savdhani: 'भावनाओं में बहकर जल्दबाजी में निर्णय न लें।', badge: 'शांति व सौम्य वर्ष' },
+                                  'मंगल': { life: `${dashaLordForYr} महादशा में पराक्रम, भूमि-भवन निर्माण व रुके हुए कार्यों में तीव्र गति आएगी।`, puja: 'मंगलवार को हनुमान चालीसा का पाठ करें।', mantra: 'ॐ हं हनुमते नमः (108 बार)', savdhani: 'क्रोध, उतावलेपन और वाहन चलाते समय लापरवाही से बचें।', badge: 'पराक्रम व भूमि योग' },
+                                  'बुध': { life: `${dashaLordForYr} महादशा में व्यापार, शिक्षा, संवाद व आर्थिक निवेश से विशेष लाभ मिलेगा।`, puja: 'बुधवार को श्री गणेश जी को दूर्वा अर्पित करें।', mantra: 'ॐ गं गणपतये नमः (108 बार)', savdhani: 'बिना पढ़े किसी कानूनी कागज़ पर हस्ताक्षर न करें।', badge: 'व्यापार व बुद्धि वर्ष' },
+                                  'गुरु': { life: `${dashaLordForYr} महादशा में भाग्य उदय, धर्म-कर्म, संतान सुख व दीर्घकालिक धन वृद्धि के प्रबल योग हैं।`, puja: 'गुरुवार को श्री हरि विष्णु व केले के वृक्ष का पूजन करें।', mantra: 'ॐ नमो भगवते वासुदेवाय (108 बार)', savdhani: 'गुरुजनों के प्रति आदर बनाए रखें व अपव्यय रोकें।', badge: 'परम सौभाग्य वर्ष' },
+                                  'शुक्र': { life: `${dashaLordForYr} महादशा में वैवाहिक सुख, वाहन-ऐश्वर्य, कला व लक्ष्मी कृपा प्राप्त होगी।`, puja: 'शुक्रवार को माँ महालक्ष्मी के सम्मुख घी का दीपक जलाएं।', mantra: 'ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद', savdhani: 'दिखावे के अनावश्यक खर्च और अनैतिक प्रलोभनों से बचें।', badge: 'ऐश्वर्य व समृद्धि वर्ष' },
+                                  'शनि': { life: `${dashaLordForYr} महादशा में परिश्रम का स्थायी फल, कर्म-सिद्धि व दीर्घकालिक संपत्ति निर्माण होगा।`, puja: 'शनिवार को पीपल के नीचे सरसों तेल का दीपक जलाएं।', mantra: 'ॐ शं शनैश्चराय नमः (108 बार)', savdhani: 'आलस्य, शॉर्टकट व किसी निर्धन के अपमान से पूरी तरह बचें।', badge: 'कर्म व स्थिरता वर्ष' },
+                                  'राहु': { life: `${dashaLordForYr} महादशा में आकस्मिक अवसर, विदेश/तकनीकी संपर्क व नए प्रयोगों से लाभ संभव है।`, puja: 'शनिवार को भगवान शिव व काल भैरव का स्मरण करें।', mantra: 'ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः', savdhani: 'भ्रम, सट्टेबाजी व अनजान लोगों की चिकनी बातों में न आएं।', badge: 'सतर्क परिवर्तन वर्ष' },
+                                  'केतु': { life: `${dashaLordForYr} महादशा में आध्यात्मिक गहराई, शोध व गुप्त विद्याओं में प्रगति होगी।`, puja: 'गणपति व भैरव उपासना कर श्वान को रोटी दें।', mantra: 'ॐ स्रां स्रीं स्रौं सः केतवे नमः', savdhani: 'व्यर्थ चिंता और संदेह से दूर रहें; स्वास्थ्य पर ध्यान दें।', badge: 'आध्यात्मिक शुद्धि वर्ष' },
+                                };
+                                const info = DASHA_YEAR_MAP[dashaLordForYr] || DASHA_YEAR_MAP['गुरु'];
                                 return (
                                   <div key={yr} className="bg-white/95 border border-amber-200 rounded-xl p-2.5 space-y-1.5 text-[11px] shadow-2xs">
                                     <div className="flex items-center justify-between border-b border-amber-100 pb-1">
-                                      <span className="font-black text-orange-900 text-xs">✨ वर्ष {yr}</span>
+                                      <span className="font-black text-orange-900 text-xs">✨ वर्ष {yr} ({dashaLordForYr} दशा)</span>
                                       <span className="text-[10px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
-                                        सकारात्मक प्रगति वर्ष
+                                        {info.badge}
                                       </span>
                                     </div>
                                     <p className="text-stone-800 leading-snug">
@@ -1379,7 +1446,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                                         <span className="text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full font-black text-xs">
                                           सक्रिय
                                         </span>
-                                      ) : d.endYear < nowYr ? (
+                                      ) : d.endYear <= nowYr ? (
                                         <span className="text-stone-400 text-xs">व्यतीत</span>
                                       ) : (
                                         <span className="text-amber-800 text-xs font-bold">आगामी</span>
@@ -1851,7 +1918,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     {isHi ? 'सम्पूर्ण कुण्डली व वेद-शास्त्र फलादेश रिपोर्ट' : 'Complete Vedic Kundali PDF Report'}
                   </h4>
                   <p className="text-xs text-amber-100">
-                    {isHi ? '₹91 में सम्पूर्ण विस्तृत फलादेश रिपोर्ट तुरंत पाएं' : 'Get complete report for ₹91'}
+                    {isHi ? '₹19 में सम्पूर्ण विस्तृत फलादेश रिपोर्ट तुरंत पाएं' : 'Get complete report for ₹19'}
                   </p>
                 </div>
                 <button
@@ -1860,7 +1927,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                   className="px-3 py-1.5 rounded-xl bg-white text-orange-950 font-black text-xs hover:bg-amber-50 active:scale-95 transition-all shadow-xs shrink-0 flex items-center gap-1"
                 >
                   <Download className="w-3.5 h-3.5 text-orange-600" />
-                  <span>{isHi ? '₹91 रिपोर्ट लें' : 'Get ₹91 PDF'}</span>
+                  <span>{isHi ? '₹19 रिपोर्ट लें' : 'Get ₹19 PDF'}</span>
                 </button>
               </div>
               </>
@@ -2076,7 +2143,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       {/* AUTHENTIC SANSTHA PAYMENT MODAL FOR KUNDALI */}
       {/* ========================================================= */}
       {showPaymentModal && pendingTier && (
-        <div className="fixed inset-0 z-60 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+        <div className="fixed inset-0 z-[75] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 overflow-y-auto animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-orange-400 rounded-3xl max-w-sm w-full p-4 shadow-2xl space-y-3.5 text-center relative select-none">
             <button
               onClick={() => setShowPaymentModal(false)}
@@ -2153,7 +2220,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       {/* APPLE-GRADE REALISTIC PDF GENERATION OVERLAY (1-2 Minutes) */}
       {/* ========================================================= */}
       {isGeneratingPdf && activeGeneratingTier && (
-        <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+        <div className="fixed inset-0 z-[80] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 overflow-y-auto animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-md w-full p-6 shadow-2xl text-center space-y-4 select-none relative overflow-hidden">
             <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-amber-400 via-orange-500 to-amber-600 flex items-center justify-center text-4xl shadow-lg ring-4 ring-amber-200/80 mx-auto animate-pulse">
               ☸️
@@ -2198,7 +2265,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       {/* DOWNLOAD SUCCESS MODAL */}
       {/* ========================================================= */}
       {downloadSuccessModal && activeGeneratingTier && (
-        <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+        <div className="fixed inset-0 z-[80] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 overflow-y-auto animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-emerald-400 rounded-3xl max-w-sm w-full p-5 shadow-2xl text-center space-y-3.5 select-none relative">
             <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto shadow-md border-2 border-emerald-300">
               ✓

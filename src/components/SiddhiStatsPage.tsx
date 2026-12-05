@@ -94,18 +94,22 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
         {/* Current Daily Streak */}
         <div className="bg-gradient-to-br from-amber-100/90 to-orange-100/90 border-2 border-amber-400 rounded-2xl p-4 shadow-sm flex flex-col items-center text-center col-span-2">
           <div className="flex items-center gap-2">
-            <Flame className="w-6 h-6 text-orange-600 fill-orange-500 animate-pulse" />
+            <Flame className={`w-6 h-6 text-orange-600 fill-orange-500 ${(userProfile.totalBeadsAllTime || 0) > 0 ? 'animate-pulse' : 'opacity-40'}`} />
             <span className="text-3xl font-black text-orange-900 font-mono">
-              {userProfile.dailyStreak || 1} {isHindi ? 'दिन' : 'Days'}
+              {(userProfile.totalBeadsAllTime || 0) > 0 ? (userProfile.dailyStreak || 1) : 0} {isHindi ? 'दिन' : 'Days'}
             </span>
           </div>
           <span className="text-xs font-bold text-orange-950 mt-1">
             {isHindi ? 'अखंड दैनिक साधना निरंतरता' : 'Unbroken Daily Streak'}
           </span>
           <p className="text-[11px] text-orange-900 font-medium mt-1 max-w-xs break-words">
-            {isHindi
-              ? 'आपकी साधना निरंतर चल रही है। नित्य 1 माला पूर्ण कर इसे अखंड बनाए रखें।'
-              : 'Your sacred chanting streak is active. Keep it unbroken daily!'}
+            {(userProfile.totalBeadsAllTime || 0) > 0
+              ? (isHindi
+                  ? 'आपकी साधना निरंतर चल रही है। नित्य 1 माला पूर्ण कर इसे अखंड बनाए रखें।'
+                  : 'Your sacred chanting streak is active. Keep it unbroken daily!')
+              : (isHindi
+                  ? 'आज अपनी पहली माला पूर्ण कर साधना निरंतरता प्रारंभ करें।'
+                  : 'Complete your first sacred mala today to begin your streak.')}
           </p>
         </div>
       </div>

@@ -117,7 +117,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
         <div className="flex items-center gap-2">
           <span>🎂</span>
           <span>
-            {isHi ? 'आपकी जन्म तिथि:' : 'DOB:'} <strong>{userProfile.dob || '01-01-1995'}</strong>
+            {isHi ? 'आपकी जन्म तिथि:' : 'DOB:'} <strong>{userProfile.dob || (isHi ? 'दर्ज नहीं' : 'Not Set')}</strong>
           </span>
         </div>
         <div className="flex items-center gap-2">
@@ -530,7 +530,7 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                       🌟 कुल योग व भविष्य फल:
                     </strong>
                     <p>
-                      सम्पूर्ण 10 अंकों का कुल योग सदैव <strong>1, 3, 5 या 6</strong> (जैसे 24, 32, 33, 37, 41, 42, 45) पर लाएं। यह नया नंबर लेने के 45-90 दिनों में ऊर्जा संतुलित कर आने वाले 3 वर्षों में आजीविका, धन संचय व पारिवारिक शांति प्रदान करेगा।
+                      आपके मूलांक <strong>{userMoolank}</strong> व भाग्यांक <strong>{userBhagyank}</strong> के अनुसार अपने मोबाइल नंबर के 10 अंकों का कुल योग अपने मित्र अंकों पर लाना सर्वोत्तम है। यह नया नंबर लेने के 45-90 दिनों में ऊर्जा संतुलित कर आजीविका, धन संचय व पारिवारिक शांति प्रदान करता है।
                     </p>
                   </div>
                 </div>

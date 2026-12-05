@@ -361,7 +361,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 <>
                   <span>•</span>
                   <span className="px-2 py-0.5 rounded-full bg-orange-100 text-orange-950 border border-orange-300 font-black">
-                    जन्म राशि: {dailySolution.userRashiHi}
+                    {selectedRashiNum !== undefined ? 'चयनित राशि:' : 'जन्म राशि:'} {dailySolution.userRashiHi}
                   </span>
                   {dailySolution.userNaamRashiHi && (
                     <span className="px-2 py-0.5 rounded-full bg-rose-100 text-rose-950 border border-rose-300 font-black">
@@ -947,10 +947,10 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         </div>
 
         {/* BOTTOM QUICK CALL-TO-ACTION FOR COMPLETE KUNDALI */}
-        <div className="flex items-center justify-between text-xs text-amber-900 pt-1 border-t border-amber-200/80 relative z-10">
-          <span className="font-medium text-[11px]">
+        <div className="flex items-center justify-between gap-2 text-xs text-amber-900 pt-1 border-t border-amber-200/80 relative z-10">
+          <span className="font-medium text-[11px] min-w-0">
             {hasUserDetailsForKundali
-              ? `${userProfile.name}, आज गौ माता को ${dailySolution.dailyDaanSevaHi.split('अथवा')[0].trim()} अर्पित करें।`
+              ? `${userProfile.name}, आज का दान व सेवा संकल्प: ${dailySolution.dailyDaanSevaHi}`
               : 'जन्म कुण्डली व सम्पूर्ण महा-फलादेश देखने हेतु क्लिक करें।'}
           </span>
           <button

@@ -342,38 +342,10 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
             </div>
           )}
 
-          {/* 💎 CONTEXTUAL ADMOB AD CARD FOR CERTIFIED GEMSTONES (REVENUE BOOSTER) */}
-          <div className="p-3.5 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 rounded-3xl text-white shadow-lg space-y-2">
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-black uppercase px-2 py-0.5 rounded-full bg-white/20 border border-white/30 text-amber-100">
-                AdMob Sponsored • 100% शुद्ध लैब-प्रमाणित
-              </span>
-              <span className="text-xs font-bold text-amber-200">GIA / IGI Certified</span>
-            </div>
-            <div className="flex items-center justify-between gap-2">
-              <div>
-                <h4 className="text-sm font-black text-white">
-                  {selectedGemstone.adTitleHi}
-                </h4>
-                <p className="text-[11px] text-amber-100 font-medium">
-                  {selectedGemstone.adSubtitleHi}
-                </p>
-              </div>
-              <button
-                type="button"
-                onClick={() => alert(`प्राकृतिक एवं अभिमंत्रित ${selectedGemstone.nameHi.split('(')[0]} रत्न उपलब्धता की जानकारी जल्द ही उपलब्ध होगी।`)}
-                className="px-3 py-1.5 rounded-xl bg-white text-orange-950 font-black text-xs hover:bg-amber-50 active:scale-95 transition-all shadow-xs shrink-0 flex items-center gap-1 cursor-pointer"
-              >
-                <span>रत्न देखें</span>
-                <ExternalLink className="w-3 h-3 text-orange-600" />
-              </button>
-            </div>
-          </div>
-
         </div>
 
         {/* FOOTER */}
-        <div className="px-4 py-2.5 bg-amber-100/70 border-t border-amber-300/80 flex items-center justify-between text-[11px] text-amber-950 font-bold shrink-0">
+        <div className="px-4 py-2.5 pb-16 bg-amber-100/70 border-t border-amber-300/80 flex items-center justify-between text-[11px] text-amber-950 font-bold shrink-0">
           <span>💎 प्रामाणिक वैदिक रत्न विज्ञान</span>
           <span>आस्था पूजा व जाप</span>
         </div>

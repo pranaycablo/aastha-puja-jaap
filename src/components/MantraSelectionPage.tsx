@@ -233,7 +233,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
 
       return matchCategory && matchDeity;
     });
-  }, [searchQuery, masterCategory, selectedDeity]);
+  }, [searchQuery, masterCategory, selectedDeity, allMantras]);
 
   const handleSelectDeity = (deity: DeityType | 'all') => {
     setSelectedDeity(deity);

@@ -193,13 +193,15 @@ export function reduceToSingleDigit(num: number): number {
   return sum === 0 ? 9 : sum;
 }
 
-// Calculate Moolank (Root) from Date of Birth day
+// Calculate Moolank (Root) from Date of Birth day (supports YYYY-MM-DD, DD-MM-YYYY, DD/MM/YYYY)
 export function calculateMoolank(dobString?: string): number {
   if (!dobString) return 1;
   try {
-    const parts = dobString.split('-');
-    if (parts.length >= 3) {
-      const day = parseInt(parts[2], 10);
+    const clean = dobString.trim();
+    const sep = clean.includes('/') ? '/' : '-';
+    const parts = clean.split(sep).map((p) => parseInt(p, 10));
+    if (parts.length >= 3 && !parts.some((n) => Number.isNaN(n))) {
+      const day = parts[0] > 1000 ? parts[2] : parts[0];
       return reduceToSingleDigit(day);
     }
   } catch (e) {
@@ -922,7 +924,9 @@ export function analyzeNameNumerology(nameInput: string, userDob?: string): Name
   
   // We want to find subtle modifications (e.g. adding 'A', 'E', 'I', 'N', 'R' or repeating a letter)
   // that land exactly on one of the AUSPICIOUS_TARGET_COMPOUNDS
-  const lettersToTry = ['A', 'E', 'I', 'N', 'R', 'H', 'S'];
+  // Skip English letter-append suggestions if input is non-Latin (e.g. Devanagari Hindi)
+  const hasLatinLetters = /[a-zA-Z]/.test(nameInput);
+  const lettersToTry = hasLatinLetters ? ['A', 'E', 'I', 'N', 'R', 'H', 'S'] : [];
 
   for (const letter of lettersToTry) {
     const letterVal = CHALDEAN_MAP[letter] || 1;
