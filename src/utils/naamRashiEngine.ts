@@ -120,7 +120,7 @@ const NAAM_RASHI_RULES: RashiRule[] = [
     rashiEn: 'Pisces',
     lordHi: 'बृहस्पति',
     hiPrefixes: ['दी', 'दू', 'थ', 'झ', 'ञ', 'दे', 'दो', 'चा', 'ची'],
-    enPrefixes: ['cha', 'chi', 'tha', 'jha', 'nya', 'di', 'du', 'de', 'do'],
+    enPrefixes: ['dee', 'doo', 'cha', 'chi', 'tha', 'jha', 'nya', 'di', 'du', 'de', 'do'],
   },
 ];
 
