@@ -34,6 +34,11 @@ subprojects {
                 }
             }
         }
+        project.tasks.configureEach { task ->
+            if (task.class.name.contains("KotlinCompile")) {
+                task.kotlinOptions.jvmTarget = "17"
+            }
+        }
     }
 }
 
