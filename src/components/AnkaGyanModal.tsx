@@ -680,7 +680,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
       {/* AUTHENTIC SANSTHA PAYMENT MODAL */}
       {/* ========================================================= */}
       {showPaymentModal && pendingTier && (
-        <div className="fixed inset-0 z-60 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+        <div className="fixed inset-0 z-[75] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 overflow-y-auto animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-orange-400 rounded-3xl max-w-sm w-full p-4 shadow-2xl space-y-3.5 text-center relative select-none">
             <button
               onClick={() => setShowPaymentModal(false)}
@@ -757,7 +757,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
       {/* APPLE-GRADE REALISTIC PDF GENERATION OVERLAY (1-2 Minutes) */}
       {/* ========================================================= */}
       {isGeneratingPdf && activeGeneratingTier && (
-        <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+        <div className="fixed inset-0 z-[80] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 overflow-y-auto animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-md w-full p-6 shadow-2xl text-center space-y-4 select-none relative overflow-hidden">
             <div className="w-20 h-20 rounded-3xl bg-gradient-to-br from-amber-400 via-orange-500 to-amber-600 flex items-center justify-center text-4xl shadow-lg ring-4 ring-amber-200/80 mx-auto animate-pulse">
               ☸️
@@ -802,7 +802,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
       {/* DOWNLOAD SUCCESS MODAL */}
       {/* ========================================================= */}
       {downloadSuccessModal && activeGeneratingTier && (
-        <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+        <div className="fixed inset-0 z-[80] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 overflow-y-auto animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-emerald-400 rounded-3xl max-w-sm w-full p-5 shadow-2xl text-center space-y-3.5 select-none relative">
             <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto shadow-md border-2 border-emerald-300">
               ✓

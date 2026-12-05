@@ -518,9 +518,9 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           <button
             type="button"
             onClick={() => {
-              const allOn = !isBellEnabled || !isShankhEnabled;
-              onToggleBell(allOn);
-              onToggleShankh(allOn);
+              const shouldEnable = !isBellEnabled && !isShankhEnabled;
+              onToggleBell(shouldEnable);
+              onToggleShankh(shouldEnable);
             }}
             className={`px-2.5 py-1 rounded-xl text-xs font-bold border transition-all ${
               !isBellEnabled && !isShankhEnabled

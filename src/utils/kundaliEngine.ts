@@ -182,7 +182,37 @@ export const KNOWN_CITIES: Record<string, { lat: number; lng: number }> = {
   'रांची': { lat: 23.3441, lng: 85.3096 },
   'ranchi': { lat: 23.3441, lng: 85.3096 },
   'चंडीगढ़': { lat: 30.7333, lng: 76.7794 },
-  'chandigarh': { lat: 30.7333, lng: 76.7794 }
+  'chandigarh': { lat: 30.7333, lng: 76.7794 },
+  'सूरत': { lat: 21.1702, lng: 72.8311 },
+  'surat': { lat: 21.1702, lng: 72.8311 },
+  'नागपुर': { lat: 21.1458, lng: 79.0882 },
+  'nagpur': { lat: 21.1458, lng: 79.0882 },
+  'कानपुर': { lat: 26.4499, lng: 80.3319 },
+  'kanpur': { lat: 26.4499, lng: 80.3319 },
+  'आगरा': { lat: 27.1767, lng: 78.0081 },
+  'agra': { lat: 27.1767, lng: 78.0081 },
+  'नासिक': { lat: 19.9975, lng: 73.7898 },
+  'nashik': { lat: 19.9975, lng: 73.7898 },
+  'वडोदरा': { lat: 22.3072, lng: 73.1812 },
+  'vadodara': { lat: 22.3072, lng: 73.1812 },
+  'गुवाहाटी': { lat: 26.1445, lng: 91.7362 },
+  'guwahati': { lat: 26.1445, lng: 91.7362 },
+  'कोच्चि': { lat: 9.9312, lng: 76.2673 },
+  'kochi': { lat: 9.9312, lng: 76.2673 },
+  'भुवनेश्वर': { lat: 20.2961, lng: 85.8245 },
+  'bhubaneswar': { lat: 20.2961, lng: 85.8245 },
+  'रायपुर': { lat: 21.2514, lng: 81.6296 },
+  'raipur': { lat: 21.2514, lng: 81.6296 },
+  'जोधपुर': { lat: 26.2389, lng: 73.0243 },
+  'jodhpur': { lat: 26.2389, lng: 73.0243 },
+  'उदयपुर': { lat: 24.5854, lng: 73.7125 },
+  'udaipur': { lat: 24.5854, lng: 73.7125 },
+  'देहरादून': { lat: 30.3165, lng: 78.0322 },
+  'dehradun': { lat: 30.3165, lng: 78.0322 },
+  'लुधियाना': { lat: 30.9010, lng: 75.8573 },
+  'ludhiana': { lat: 30.9010, lng: 75.8573 },
+  'अमृतसर': { lat: 31.6340, lng: 74.8723 },
+  'amritsar': { lat: 31.6340, lng: 74.8723 }
 };
 
 export function lookupCityCoordinates(placeName: string): { lat: number; lng: number } {
@@ -339,16 +369,26 @@ export function computeRealPanchang(date: Date = new Date()): {
   };
 }
 
+function parseDobYMD(dobString: string): { year: number; month: number; day: number } {
+  const clean = (dobString || '').trim();
+  const sep = clean.includes('/') ? '/' : '-';
+  const parts = clean.split(sep).map((p) => parseInt(p, 10));
+  if (parts.length === 3 && !parts.some((n) => Number.isNaN(n))) {
+    if (parts[0] > 1000) {
+      return { year: parts[0], month: parts[1], day: parts[2] };
+    }
+    return { year: parts[2], month: parts[1], day: parts[0] };
+  }
+  return { year: 2000, month: 1, day: 1 };
+}
+
 export function generateOfflineKundali(
   name: string,
   dobString: string = new Date().toISOString().split('T')[0],
   timeString: string = '06:00',
   placeString: string = 'वाराणसी (काशी)'
 ): KundaliAnalysis {
-  const parts = dobString.split('-');
-  const year = parseInt(parts[0] || '2000', 10);
-  const month = parseInt(parts[1] || '1', 10);
-  const day = parseInt(parts[2] || '1', 10);
+  const { year, month, day } = parseDobYMD(dobString);
 
   const timeParts = timeString.split(':');
   const hour = parseInt(timeParts[0] || '6', 10);
@@ -366,7 +406,7 @@ export function generateOfflineKundali(
   // 2. Surya Rashi (True Geocentric Sun)
   const sunSayanaLong = getSunTropicalLong(T);
   const sunNirayanaLong = posMod(sunSayanaLong - ayanamsaDegree, 360);
-  const sunSignIndex = Math.floor(sunNirayanaLong / 30);
+  const sunSignIndex = Math.floor(sunNirayanaLong / 30) % 12;
   const sunSign = ZODIAC_SIGNS[sunSignIndex] || ZODIAC_SIGNS[0];
   const sunDegreeInSign = Number((sunNirayanaLong % 30).toFixed(2));
 
@@ -380,7 +420,7 @@ export function generateOfflineKundali(
     360
   );
   const lagnaLongitude = posMod(ascTropical - ayanamsaDegree, 360);
-  const lagnaSignIndex = Math.floor(lagnaLongitude / 30);
+  const lagnaSignIndex = Math.floor(lagnaLongitude / 30) % 12;
   const lagnaSign = ZODIAC_SIGNS[lagnaSignIndex] || ZODIAC_SIGNS[0];
   const lagnaNumber = lagnaSign.num;
   const lagnaDegree = Number((lagnaLongitude % 30).toFixed(2));
@@ -388,11 +428,11 @@ export function generateOfflineKundali(
   // 4. Chandra Rashi (True Geocentric Moon), Nakshatra & Charan
   const moonTropical = getMoonTropicalLong(T);
   const moonLongitude = posMod(moonTropical - ayanamsaDegree, 360);
-  const moonSignIndex = Math.floor(moonLongitude / 30);
+  const moonSignIndex = Math.floor(moonLongitude / 30) % 12;
   const moonSign = ZODIAC_SIGNS[moonSignIndex] || ZODIAC_SIGNS[0];
   const moonDegreeInSign = Number((moonLongitude % 30).toFixed(2));
 
-  const nakshatraIndex = Math.floor((moonLongitude / 360) * 27);
+  const nakshatraIndex = Math.floor((moonLongitude / 360) * 27) % 27;
   const nakshatraData = NAKSHATRAS[nakshatraIndex] || NAKSHATRAS[0];
   const nakshatra = nakshatraData.name;
   const nakshatraLordHi = nakshatraData.lordHi;
@@ -559,13 +599,27 @@ export function generateOfflineKundali(
     : 'कालसर्प दोष मुक्त';
 
   const saturnH = planets.find((p) => p.name === 'Saturn')?.house || 1;
-  const diffSatMoon = (saturnH - moonHouse + 12) % 12;
+  // Real-time Transit Saturn calculation for current Sade Sati / Dhaiya
+  const transitDate = new Date();
+  const nowJd = toJulianDay(transitDate.getFullYear(), transitDate.getMonth() + 1, transitDate.getDate(), 12);
+  const nowT = (nowJd - 2451545.0) / 36525.0;
+  const nowAyanamsa = getLahiriAyanamsa(nowT);
+  const nowSunTrop = getSunTropicalLong(nowT);
+  const transitSatTrop = getPlanetGeocentricTropicalLong('Saturn', nowJd, nowSunTrop);
+  const transitSatNir = posMod(transitSatTrop - nowAyanamsa, 360);
+  const transitSatSignIndex = Math.floor(transitSatNir / 30) % 12;
+  const diffTransitSatMoon = (transitSatSignIndex - moonSignIndex + 12) % 12;
+
   const sadeSatiStatus =
-    diffSatMoon === 11 || diffSatMoon === 0 || diffSatMoon === 1
-      ? 'शनि साढ़ेसाती का प्रभाव (सचेत व नित्य जप आवश्यक)'
-      : diffSatMoon === 3 || diffSatMoon === 9
-      ? 'शनि ढैय्या का प्रभाव'
-      : 'शनि अनुकूल (साढ़ेसाती मुक्त)';
+    diffTransitSatMoon === 11
+      ? 'शनि साढ़ेसाती प्रथम चरण (उदय — सतर्कता व जप आवश्यक)'
+      : diffTransitSatMoon === 0
+      ? 'शनि साढ़ेसाती द्वितीय चरण (शिखर — हनुमान व शनि साधना आवश्यक)'
+      : diffTransitSatMoon === 1
+      ? 'शनि साढ़ेसाती तृतीय चरण (अस्त — क्रमिक राहत)'
+      : diffTransitSatMoon === 3 || diffTransitSatMoon === 9
+      ? 'शनि ढैय्या का प्रभाव (मंगलवार/शनिवार उपाय करें)'
+      : 'शनि गोचर अनुकूल (साढ़ेसाती मुक्त)';
 
   const hasGuruChandal = jupHouse === rahuH;
   if (hasGuruChandal) {
@@ -587,64 +641,140 @@ export function generateOfflineKundali(
     });
   }
 
-  // 10. Shastric Remedies
-  const remedies = [
-    {
-      title: 'भगवान सूर्य को प्रातः पावन अर्घ्य विधान',
+  // 10. Dynamic Chart-Specific Shastric Remedies (NOT generic all-9-planets dump)
+  const challengingPlanetsList = planets
+    .filter((p) => [6, 8, 12].includes(p.house) || p.isRetrograde)
+    .map((p) => p.hindiName);
+
+  const favorablePlanetText = `${lagnaSign.lordHi} (लग्नेश) व ${moonSign.lordHi} (राशि स्वामी)`;
+  const challengingPlanetText = isManglik
+    ? `मंगल (मांगलिक भाव ${marsH})`
+    : hasKaalSarp
+    ? 'राहु-केतु (कालसर्प अक्ष)'
+    : challengingPlanetsList.length > 0
+    ? challengingPlanetsList.slice(0, 2).join(' व ')
+    : `${currentAntardashaName} (दशा-संतुलन हेतु)`;
+
+  const PLANET_REMEDY_MAP: Record<string, {
+    title: string; deity: string; timing: string; vessel: string; ingredients: string; procedure: string; timeframe: string; benefits: string;
+  }> = {
+    'सूर्य': {
+      title: `${lagnaSign.nameHi.split('(')[0].trim()} लग्न / सूर्य बल हेतु प्रातः अर्घ्य विधान`,
       deity: 'भगवान सूर्य नारायण',
-      timing: 'प्रातः सूर्योदय वेला से लेकर पूर्वाह्न 11:00 बजे से पहले',
-      vessel: 'तांबे का पात्र (अथवा कांच का पात्र - शुक्र-सूर्य योग हेतु / स्टील पात्र - मंगल शांति हेतु)',
-      ingredients: 'शुद्ध जल, रोली/लाल चन्दन, अक्षत (अखंड चावल), सुवासित इत्र व लाल पुष्प',
-      procedure:
-        'अर्घ्य सदा पूर्व दिशा में दोनों हाथों को सिर से ऊपर उठाकर दें ताकि जल की धार से सूर्य की किरणें शरीर पर पड़ें। कांच के पात्र में जल, चन्दन, चावल व इत्र मिलाकर अर्घ्य देने से तेज व दांपत्य शांति मिलती है। स्टील के पात्र में जल व लाल पुष्प से मंगल दोष शांत होता है। तांबे का पात्र सूर्य को सर्वाधिक प्रिय है।',
-      timeframe: 'नित्य 41 दिन निरंतर',
-      benefits: 'आत्मविश्वास, तेज, पिता का सुख, सरकारी कार्यों में सफलता, नेत्र व हृदय रोग निवारण।'
+      timing: 'प्रातः सूर्योदय के 1 घंटे के भीतर',
+      vessel: 'तांबे का लोटा',
+      ingredients: 'शुद्ध जल, लाल चन्दन, अक्षत व लाल पुष्प',
+      procedure: 'पूर्व दिशा में मुख कर "ॐ घृणि सूर्याय नमः" जपते हुए अर्घ्य दें। पिता का सम्मान करें।',
+      timeframe: 'नित्य 41 दिन',
+      benefits: 'आत्मविश्वास, पद-प्रतिष्ठा, सरकारी कार्य सिद्धि व नेत्र-हृदय बल।'
     },
-    {
-      title: 'शनिवार पीपल वृक्ष त्रि-तत्व अर्पण साधना',
-      deity: 'न्यायाधीश शनिदेव व पिप्पलाद मुनि',
-      timing: 'प्रत्येक शनिवार सूर्योदय के 1 घंटे के भीतर अथवा सूर्यास्त के समय',
-      vessel: 'लोहे, कांसे अथवा तांबे का लोटा',
-      ingredients: 'शुद्ध जल, काले तिल, कच्चा गाय का दूध, गुड़ की डली व सरसों के तेल का दीपक',
-      procedure:
-        'शनिवार को पीपल की जड़ में काले तिल और कच्चा दूध मिश्रित जल अर्पित करें। ॐ शं शनैश्चराय नमः का 108 बार जप करें। 7 बार परिक्रमा कर शाम को चौमुखा सरसों के तेल का दीपक जलाएं।',
-      timeframe: '7 शनिवार अथवा 21 शनिवार',
-      benefits: 'शनि साढ़ेसाती, ढैय्या, दुर्घटना भय, असाध्य रोग, दरिद्रता व कोर्ट-कचहरी बाधा से तत्काल मुक्ति।'
-    },
-    {
-      title: 'चन्द्रमा व मन की स्थिरता हेतु शिव दुग्धाभिषेक',
+    'चन्द्रमा': {
+      title: `${moonSign.nameHi.split('(')[0].trim()} चन्द्र बल हेतु शिव दुग्धाभिषेक`,
       deity: 'देवाधिदेव महादेव',
       timing: 'सोमवार प्रातःकाल अथवा प्रदोष काल',
       vessel: 'चांदी अथवा पीतल का पात्र',
-      ingredients: 'कच्चा दूध, गंगाजल, सफेद चन्दन, मिश्री व बिल्वपत्र',
-      procedure:
-        'शिवलिंग पर "ॐ नमः शिवाय" जपते हुए दूध व गंगाजल की पतली धार अर्पित करें। सफेद चन्दन का लेप लगाएं। माता का चरण स्पर्श कर आशीर्वाद लें।',
+      ingredients: 'कच्चा दूध, गंगाजल, सफेद चन्दन व बिल्वपत्र',
+      procedure: 'शिवलिंग पर "ॐ नमः शिवाय" जपते हुए दूध व जल अर्पित करें। माता का आशीर्वाद लें।',
       timeframe: '11 सोमवार',
-      benefits: 'मानसिक तनाव, अनिद्रा, डिप्रेशन, चित्त की चंचलता व माता के कष्टों का शमन।'
+      benefits: 'मानसिक शांति, निर्णय क्षमता, माता का सुख व अनिद्रा/तनाव निवारण।'
     },
-    {
-      title: 'मंगल व ऋण मुक्ति हेतु सुंदरकांड / हनुमान साधना',
+    'मंगल': {
+      title: isManglik ? `मांगलिक दोष (भाव ${marsH}) शांति व हनुमान साधना` : 'मंगल बल व ऋण मुक्ति हेतु हनुमान साधना',
       deity: 'संकटमोचन श्री हनुमान जी',
-      timing: 'मंगलवार सायं काल (संध्या वेला)',
+      timing: 'मंगलवार सायं काल',
       vessel: 'मिट्टी अथवा तांबे का दीपक',
-      ingredients: 'चमेली का तेल, सिंदूर, गुड़-चना, तुलसी पत्र व लाल पुष्प',
-      procedure:
-        'हनुमान जी के सम्मुख चमेली के तेल का सिंदूरी दीपक प्रज्वलित कर हनुमान चालीसा के 7 पाठ अथवा कवन सो काज संपुट चौपाई का 108 जप करें।',
+      ingredients: 'चमेली का तेल, सिंदूर, गुड़-चना व लाल पुष्प',
+      procedure: 'हनुमान चालीसा का पाठ व "ॐ क्रां क्रीं क्रौं सः भौमाय नमः" की 1 माला जपें।',
       timeframe: '21 मंगलवार',
-      benefits: 'भूमि-भवन लाभ, रक्त विकार निवारण, भयंकर कर्ज (ऋण) से मुक्ति व शत्रुओं पर विजय।'
+      benefits: 'मांगलिक दोष शांति, दांपत्य सामंजस्य, भूमि-भवन लाभ व शत्रु विजय।'
     },
-    {
-      title: 'गुरु बृहस्पति व भाग्य वृद्धि हेतु पीत पूजन',
+    'बुध': {
+      title: 'बुध व वाणी-व्यापार वृद्धि हेतु गणपति दूर्वा साधना',
+      deity: 'श्री गणेश जी एवं भगवान विष्णु',
+      timing: 'बुधवार प्रातःकाल',
+      vessel: 'तांबे या कांच का पात्र',
+      ingredients: '21 दूर्वा की गांठ, हरी मूंग, मोदक व तुलसी दल',
+      procedure: 'गणपति को दूर्वा अर्पित कर "ॐ गं गणपतये नमः" व "ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः" जपें।',
+      timeframe: '11 बुधवार',
+      benefits: 'तीक्ष्ण बुद्धि, व्यापार-नौकरी में उन्नति, वाणी प्रभाव व आर्थिक स्थिरता।'
+    },
+    'गुरु': {
+      title: 'बृहस्पति व सौभाग्य वृद्धि हेतु श्री हरि पीत पूजन',
       deity: 'देवगुरु बृहस्पति व श्री हरि विष्णु',
       timing: 'गुरुवार प्रातःकाल',
       vessel: 'पीतल का पात्र',
-      ingredients: 'चने की दाल, गुड़, हल्दी की गांठ, पीले पुष्प व केले का फल',
-      procedure:
-        'केले के वृक्ष की जड़ में जल व हल्दी अर्पित करें। माथे पर केसर या हल्दी का तिलक लगाएं। गुरुजनों व संतों का आदर करें।',
+      ingredients: 'चने की दाल, गुड़, हल्दी, पीले पुष्प व केला',
+      procedure: 'केले के वृक्ष में हल्दी मिश्रित जल अर्पित कर "ॐ नमो भगवते वासुदेवाय" 108 बार जपें।',
       timeframe: '16 गुरुवार',
-      benefits: 'विद्या, उच्च पद, विवाह में आ रही अड़चनों का नाश, ज्ञान व संतान सुख।'
+      benefits: 'विवाह, संतान, उच्च ज्ञान, धन-समृद्धि व भाग्य का पूर्ण उदय।'
+    },
+    'शुक्र': {
+      title: 'शुक्र बल व दांपत्य-ऐश्वर्य हेतु श्री महालक्ष्मी साधना',
+      deity: 'माँ महालक्ष्मी',
+      timing: 'शुक्रवार सायं काल',
+      vessel: 'चांदी या स्फटिक पात्र',
+      ingredients: 'कमलगट्टा, गुलाब इत्र, सफेद मिठाई व घी का दीपक',
+      procedure: 'महालक्ष्मी के सम्मुख घी का दीपक जलाकर "ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद" जपें।',
+      timeframe: '11 शुक्रवार',
+      benefits: 'वैवाहिक सुख, वाहन-भवन, आकर्षण, कला व अखंड लक्ष्मी कृपा।'
+    },
+    'शनि': {
+      title: sadeSatiStatus.includes('मुक्त') ? 'शनि अनुकूलता व कर्म सिद्धि हेतु पीपल सेवा' : `${sadeSatiStatus.split('(')[0].trim()} शांति उपाय`,
+      deity: 'न्यायाधीश शनिदेव व हनुमान जी',
+      timing: 'शनिवार सूर्यास्त के बाद',
+      vessel: 'लोहे या मिट्टी का दीपक',
+      ingredients: 'सरसों का तेल, काले तिल, काली उड़द व नीले पुष्प',
+      procedure: 'पीपल के नीचे सरसों तेल का दीपक जलाएं और "ॐ शं शनैश्चराय नमः" की 1 माला जपें।',
+      timeframe: '11 या 21 शनिवार',
+      benefits: 'साढ़ेसाती/ढैय्या से रक्षा, कार्यक्षेत्र में स्थिरता व आकस्मिक बाधाओं से बचाव।'
+    },
+    'राहु': {
+      title: hasKaalSarp ? `${kaalSarpType} निवारण हेतु राहु-शिव साधना` : 'राहु छाया व भ्रम निवारण हेतु भैरव/शिव आराधना',
+      deity: 'भगवान शिव एवं काल भैरव',
+      timing: 'शनिवार अथवा प्रदोष काल',
+      vessel: 'तांबे या चांदी का पात्र',
+      ingredients: 'बिल्वपत्र, काले तिल, जौ व चन्दन',
+      procedure: 'शिवलिंग पर जल में काले तिल डालकर चढ़ाएं व "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः" जपें।',
+      timeframe: '18 शनिवार',
+      benefits: 'कालसर्प/राहु दोष शांति, भ्रम-चिंता से मुक्ति व आकस्मिक रुकावटों का नाश।'
+    },
+    'केतु': {
+      title: 'केतु संतुलन व आध्यात्मिक रक्षा हेतु गणपति-भैरव उपासना',
+      deity: 'श्री गणेश जी एवं भैरव नाथ',
+      timing: 'मंगलवार या शनिवार प्रातः',
+      vessel: 'मिट्टी का दीपक',
+      ingredients: 'सफेद-काला तिल, गुड़ व कुशा',
+      procedure: '"ॐ स्रां स्रीं स्रौं सः केतवे नमः" का जप करें व श्वान को रोटी दें।',
+      timeframe: '11 मंगलवार',
+      benefits: 'गुप्त शत्रु रक्षा, मानसिक स्पष्टता व मोक्षकारी आध्यात्मिक उन्नति।'
     }
-  ];
+  };
+
+  const remedies: KundaliAnalysis['remedies'] = [];
+  const addedKeys = new Set<string>();
+  const pushPlanetRemedy = (planetHi: string) => {
+    const clean = planetHi.trim();
+    if (!addedKeys.has(clean) && PLANET_REMEDY_MAP[clean]) {
+      addedKeys.add(clean);
+      remedies.push(PLANET_REMEDY_MAP[clean]);
+    }
+  };
+
+  // Priority 1: Active Mahadasha Lord (current life phase)
+  pushPlanetRemedy(currentMahadasha);
+  // Priority 2: Active Antardasha Lord
+  pushPlanetRemedy(currentAntardashaName);
+  // Priority 3: Specific Doshas (Manglik / Kaal Sarp / Sade Sati / Guru Chandal / Pitra)
+  if (isManglik) pushPlanetRemedy('मंगल');
+  if (hasKaalSarp || hasGuruChandal) pushPlanetRemedy('राहु');
+  if (!sadeSatiStatus.includes('मुक्त')) pushPlanetRemedy('शनि');
+  if (hasPitraDosh) pushPlanetRemedy('सूर्य');
+  // Priority 4: Lagna Lord for core vitality
+  pushPlanetRemedy(lagnaSign.lordHi);
+  // Priority 5: First challenging planet in 6/8/12 if room left
+  if (remedies.length < 4 && challengingPlanetsList.length > 0) {
+    pushPlanetRemedy(challengingPlanetsList[0]);
+  }
 
   return {
     name: name.trim() || 'जातक',
@@ -681,9 +811,9 @@ export function generateOfflineKundali(
       sadeSatiStatus,
       hasGuruChandal,
       hasPitraDosh,
-      favorablePlanet: 'गुरु (बृहस्पति) व इष्टदेव',
-      challengingPlanet: isManglik ? 'मंगल' : 'शनि / राहु'
+      favorablePlanet: favorablePlanetText,
+      challengingPlanet: challengingPlanetText
     },
-    remedies
+    remedies: remedies.slice(0, 4)
   };
 }

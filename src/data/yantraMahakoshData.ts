@@ -675,46 +675,76 @@ export const SACRED_YANTRAS_COLLECTION: SacredYantraItem[] = [
   }
 ];
 
-export function getYantrasForKundali(lagnaSign?: string, moonSign?: string, doshas?: string[]): SacredYantraItem[] {
-  const normalizedLagna = (lagnaSign || '').split('(')[0].trim();
-  const normalizedMoon = (moonSign || '').split('(')[0].trim();
+const normalizeRashiToken = (val?: string): string =>
+  (val || '').split('(')[0].trim().replace(/कुम्भ/g, 'कुंभ');
+
+export function getYantrasForKundali(
+  lagnaSign?: string,
+  moonSign?: string,
+  doshas?: string[],
+  activeDashaPlanet?: string,
+  naamRashi?: string
+): SacredYantraItem[] {
+  const normalizedLagna = normalizeRashiToken(lagnaSign);
+  const normalizedMoon = normalizeRashiToken(moonSign);
+  const normalizedNaam = normalizeRashiToken(naamRashi);
   const joinedDoshas = (doshas || []).join(' ');
+  const dasha = (activeDashaPlanet || '').trim();
 
   const matched: SacredYantraItem[] = [];
+  const addById = (id: string) => {
+    if (matched.length >= 4 || matched.some((m) => m.id === id)) return;
+    const found = SACRED_YANTRAS_COLLECTION.find((y) => y.id === id);
+    if (found) matched.push(found);
+  };
 
-  // 1. Dosh Based Priority
-  if (joinedDoshas.includes('मांगलिक') || joinedDoshas.includes('मंगल')) {
-    const mangal = SACRED_YANTRAS_COLLECTION.find((y) => y.id === 'mangal_yantra');
-    if (mangal) matched.push(mangal);
-  }
-  if (joinedDoshas.includes('कालसर्प')) {
-    const kalsarp = SACRED_YANTRAS_COLLECTION.find((y) => y.id === 'kalsarp_yantra');
-    if (kalsarp) matched.push(kalsarp);
-  }
-  if (joinedDoshas.includes('साढ़ेसाती') || joinedDoshas.includes('ढैय्या') || joinedDoshas.includes('शनि')) {
-    const shani = SACRED_YANTRAS_COLLECTION.find((y) => y.id === 'shani_yantra');
-    if (shani) matched.push(shani);
+  // 1. Dosh Based Priority (only if actually present in this user's Kundali)
+  if (joinedDoshas.includes('मांगलिक') || joinedDoshas.includes('मंगल')) addById('mangal_yantra');
+  if (joinedDoshas.includes('कालसर्प')) addById('kalsarp_yantra');
+  if (joinedDoshas.includes('साढ़ेसाती') || joinedDoshas.includes('ढैय्या')) addById('shani_yantra');
+  if (joinedDoshas.includes('गुरु चांडाल') || joinedDoshas.includes('राहु')) addById('rahu_yantra');
+  if (joinedDoshas.includes('पितृ')) addById('surya_yantra');
+
+  // 2. Active Mahadasha Planet Yantra
+  const dashaYantraMap: Record<string, string> = {
+    'सूर्य': 'surya_yantra',
+    'चन्द्रमा': 'chandra_yantra',
+    'मंगल': 'mangal_yantra',
+    'बुध': 'budh_yantra',
+    'गुरु': 'guru_yantra',
+    'शुक्र': 'shukra_yantra',
+    'शनि': 'shani_yantra',
+    'राहु': 'rahu_yantra',
+    'केतु': 'ketu_yantra',
+  };
+  if (dasha && dashaYantraMap[dasha]) {
+    addById(dashaYantraMap[dasha]);
   }
 
-  // 2. Lagna / Rashi based
+  // 3. Lagna / Moon Sign / Naam Rashi based (normalized without parentheses & कुम्भ->कुंभ)
   for (const y of SACRED_YANTRAS_COLLECTION) {
+    if (matched.length >= 3) break;
     if (matched.some((m) => m.id === y.id)) continue;
 
-    const matchesLagna = y.associatedLagnas.some((l) => normalizedLagna.includes(l));
-    const matchesSign = y.associatedSigns.some((s) => normalizedMoon.includes(s));
+    const matchesLagna = y.associatedLagnas.some((l) => {
+      const nl = normalizeRashiToken(l);
+      return nl && (normalizedLagna === nl || normalizedLagna.includes(nl));
+    });
+    const matchesSign = y.associatedSigns.some((s) => {
+      const ns = normalizeRashiToken(s);
+      return ns && (normalizedMoon === ns || normalizedNaam === ns || normalizedMoon.includes(ns) || normalizedNaam.includes(ns));
+    });
 
     if (matchesLagna || matchesSign) {
       matched.push(y);
     }
-    if (matched.length >= 3) break;
   }
 
   // Fallback defaults if none matched
   if (matched.length === 0) {
-    const defaultSri = SACRED_YANTRAS_COLLECTION.find((y) => y.id === 'sri_yantra')!;
-    const defaultSurya = SACRED_YANTRAS_COLLECTION.find((y) => y.id === 'surya_yantra')!;
-    matched.push(defaultSri, defaultSurya);
+    addById('sri_yantra');
+    addById('surya_yantra');
   }
 
-  return matched;
+  return matched.slice(0, 3);
 }

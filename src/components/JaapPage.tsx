@@ -150,6 +150,11 @@ export const JaapPage: React.FC<JaapPageProps> = ({
 
   // Track if user is in Sadhana Selection mode (Default true if user hasn't explicitly chosen yet)
   const [isSelectingSadhana, setIsSelectingSadhana] = useState<boolean>(!hasChosenMantra);
+  useEffect(() => {
+    if (hasChosenMantra) {
+      setIsSelectingSadhana(false);
+    }
+  }, [hasChosenMantra]);
   const plan = React.useMemo(() => getPersonalizedSadhanaPlan(userProfile, language), [userProfile, language]);
 
   const [currentBead, setCurrentBead] = useState<number>(0);

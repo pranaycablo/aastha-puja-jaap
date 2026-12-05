@@ -61,6 +61,12 @@ export interface SadeSatiPhaseItem {
 }
 
 export interface LifeGuidanceResult {
+  pastLifeSummary: {
+    heading: string;
+    completedDashas: string;
+    summary: string;
+    lessonsLearned: string;
+  };
   currentLifeStatus: {
     heading: string;
     summary: string;
@@ -68,6 +74,21 @@ export interface LifeGuidanceResult {
     financialCareerTrend: string;
     activeDashaName: string;
     activeDashaPeriod: string;
+  };
+  futureLifeSummary: {
+    heading: string;
+    nextDashaName: string;
+    nextDashaPeriod: string;
+    summary: string;
+    howToImproveFuture: string[];
+  };
+  tantraMantraYantra: {
+    personalMantra: string;
+    mantraVidhi: string;
+    personalYantra: string;
+    yantraVidhi: string;
+    satvikTantra: string;
+    vastuTip: string;
   };
   mistakesToAvoid: {
     title: string;
@@ -164,12 +185,54 @@ export function calculateAvakahadaDetails(kundali: KundaliAnalysis, dob: string)
     vashya = 'द्विपद (मनुष्य)';
   }
 
-  // Dasha Bhogya calculation
-  const remYears = kundali.vimshottariDasha.balanceYearsAtBirth || 6;
-  const dashaLord = kundali.nakshatraLordHi.slice(0, 3) || 'बुध';
-  const dashaBhogya = `${dashaLord} ${remYears} वर्ष 1 माह 18 दिन`;
+  // Dasha Bhogya calculation (clean years, months, days)
+  const remTotalYears = Number(kundali.vimshottariDasha.balanceYearsAtBirth || 6);
+  const remY = Math.floor(remTotalYears);
+  const remTotalMonths = (remTotalYears - remY) * 12;
+  const remM = Math.floor(remTotalMonths);
+  const remD = Math.round((remTotalMonths - remM) * 30);
+  const dashaLord = kundali.nakshatraLordHi || 'बुध';
+  const dashaBhogya = `${dashaLord} ${remY} वर्ष ${remM} माह ${remD} दिन`;
 
-  // Anukool & Ghatak points tailored to Lagna & Moon Sign
+  // Compute Bhagyank from DOB safely
+  const dobDigits = (dob || '').replace(/\D/g, '');
+  let bhagyank = 1;
+  if (dobDigits.length > 0) {
+    let sum = dobDigits.split('').reduce((acc, ch) => acc + parseInt(ch, 10), 0);
+    while (sum > 9) {
+      sum = sum.toString().split('').reduce((acc, ch) => acc + parseInt(ch, 10), 0);
+    }
+    bhagyank = sum || 1;
+  }
+
+  const RASHI_NAMES_ORDER = ['मेष', 'वृषभ', 'मिथुन', 'कर्क', 'सिंह', 'कन्या', 'तुला', 'वृश्चिक', 'धनु', 'मकर', 'कुंभ', 'मीन'];
+  const moonClean = kundali.moonSign.split('(')[0].trim().replace(/कुम्भ/g, 'कुंभ');
+  const mIdx = Math.max(0, RASHI_NAMES_ORDER.findIndex((r) => moonClean.includes(r)));
+
+  const RASHI_AVAKAHADA_TABLE: Record<number, {
+    shubhAnk: string; ashubhAnk: string; shubhDin: string; mitraRashi: string;
+    shubhLagna: string; shubhDhatu: string; shubhRatna: string;
+    ghatakDin: string; ghatakLagna: string; ghatakNakshatra: string; ghatakRashi: string; ghatakTithi: string;
+  }> = {
+    0: { shubhAnk: '1, 3, 9', ashubhAnk: '4, 8', shubhDin: 'मंगलवार, रविवार, गुरुवार', mitraRashi: 'सिंह, धनु, कर्क', shubhLagna: 'मेष, सिंह, धनु', shubhDhatu: 'तांबा व सुवर्ण', shubhRatna: 'लाल मूंगा, माणिक्य', ghatakDin: 'रविवार (अपराह्न)', ghatakLagna: 'मेष / कन्या', ghatakNakshatra: 'मघा', ghatakRashi: 'कन्या', ghatakTithi: '1, 6, 11' },
+    1: { shubhAnk: '2, 6, 7', ashubhAnk: '3, 9', shubhDin: 'शुक्रवार, बुधवार, शनिवार', mitraRashi: 'मकर, कन्या, कुंभ', shubhLagna: 'वृषभ, कन्या, मकर', shubhDhatu: 'चांदी व प्लैटिनम', shubhRatna: 'ओपल/हीरा, पन्ना', ghatakDin: 'शनिवार', ghatakLagna: 'वृश्चिक / धनु', ghatakNakshatra: 'हस्त', ghatakRashi: 'कन्या / धनु', ghatakTithi: '5, 10, 15' },
+    2: { shubhAnk: '3, 5, 6', ashubhAnk: '2, 8', shubhDin: 'बुधवार, शुक्रवार', mitraRashi: 'तुला, कुंभ, कन्या', shubhLagna: 'मिथुन, तुला, कुंभ', shubhDhatu: 'कांसा व चांदी', shubhRatna: 'पन्ना, हीरा', ghatakDin: 'सोमवार', ghatakLagna: 'वृश्चिक / मकर', ghatakNakshatra: 'स्वाती', ghatakRashi: 'कुंभ', ghatakTithi: '2, 7, 12' },
+    3: { shubhAnk: '2, 4, 7', ashubhAnk: '6, 8', shubhDin: 'सोमवार, मंगलवार, गुरुवार', mitraRashi: 'वृश्चिक, मीन, मेष', shubhLagna: 'कर्क, वृश्चिक, मीन', shubhDhatu: 'चांदी व मोती-स्वर्ण', shubhRatna: 'सफेद मोती, पुखराज', ghatakDin: 'बुधवार', ghatakLagna: 'मकर / कुंभ', ghatakNakshatra: 'अनुराधा', ghatakRashi: 'मकर', ghatakTithi: '2, 7, 12' },
+    4: { shubhAnk: '1, 4, 5', ashubhAnk: '6, 8', shubhDin: 'रविवार, मंगलवार, गुरुवार', mitraRashi: 'मेष, धनु, वृश्चिक', shubhLagna: 'सिंह, मेष, धनु', shubhDhatu: 'सुवर्ण व तांबा', shubhRatna: 'माणिक्य, मूंगा', ghatakDin: 'शनिवार', ghatakLagna: 'कुंभ / मकर', ghatakNakshatra: 'मूल', ghatakRashi: 'मकर / कुंभ', ghatakTithi: '3, 8, 13' },
+    5: { shubhAnk: '5, 6, 3', ashubhAnk: '1, 9', shubhDin: 'बुधवार, शुक्रवार', mitraRashi: 'वृषभ, मकर, मिथुन', shubhLagna: 'कन्या, वृषभ, मकर', shubhDhatu: 'चांदी व पीतल', shubhRatna: 'पन्ना, ओपल', ghatakDin: 'शनिवार', ghatakLagna: 'मीन / मेष', ghatakNakshatra: 'श्रवण', ghatakRashi: 'वृषभ / मीन', ghatakTithi: '5, 10, 15' },
+    6: { shubhAnk: '6, 5, 8', ashubhAnk: '1, 9', shubhDin: 'शुक्रवार, शनिवार, बुधवार', mitraRashi: 'मिथुन, कुंभ, वृषभ', shubhLagna: 'तुला, मिथुन, कुंभ', shubhDhatu: 'चांदी व स्टील', shubhRatna: 'हीरा/ओपल, नीलम', ghatakDin: 'गुरुवार', ghatakLagna: 'मेष / मीन', ghatakNakshatra: 'शतभिषा', ghatakRashi: 'मीन / मेष', ghatakTithi: '4, 9, 14' },
+    7: { shubhAnk: '1, 2, 9', ashubhAnk: '5, 6', shubhDin: 'मंगलवार, सोमवार, गुरुवार', mitraRashi: 'कर्क, मीन, मेष', shubhLagna: 'वृश्चिक, कर्क, मीन', shubhDhatu: 'तांबा व सुवर्ण', shubhRatna: 'लाल मूंगा, पुखराज', ghatakDin: 'शुक्रवार', ghatakLagna: 'वृषभ / तुला', ghatakNakshatra: 'रेवती', ghatakRashi: 'वृषभ / कुंभ', ghatakTithi: '1, 6, 11' },
+    8: { shubhAnk: '3, 9, 1', ashubhAnk: '6, 8', shubhDin: 'गुरुवार, रविवार, मंगलवार', mitraRashi: 'मेष, सिंह, मीन', shubhLagna: 'धनु, मेष, सिंह', shubhDhatu: 'सुवर्ण व पीतल', shubhRatna: 'पीला पुखराज, मूंगा', ghatakDin: 'शुक्रवार', ghatakLagna: 'मिथुन / कन्या', ghatakNakshatra: 'भरणी', ghatakRashi: 'कन्या / तुला', ghatakTithi: '3, 8, 13' },
+    9: { shubhAnk: '8, 4, 6', ashubhAnk: '1, 2', shubhDin: 'शनिवार, शुक्रवार, बुधवार', mitraRashi: 'वृषभ, कन्या, कुंभ', shubhLagna: 'मकर, वृषभ, कन्या', shubhDhatu: 'लोहा, चांदी व पंचधातु', shubhRatna: 'नीलम/जमुनिया, पन्ना', ghatakDin: 'मंगलवार', ghatakLagna: 'कर्क / सिंह', ghatakNakshatra: 'रोहिणी', ghatakRashi: 'सिंह', ghatakTithi: '4, 9, 14' },
+    10: { shubhAnk: '8, 5, 6', ashubhAnk: '1, 9', shubhDin: 'शनिवार, शुक्रवार, बुधवार', mitraRashi: 'मिथुन, तुला, मकर', shubhLagna: 'कुंभ, मिथुन, तुला', shubhDhatu: 'पंचधातु व चांदी', shubhRatna: 'नीलम/नीली, ओपल', ghatakDin: 'गुरुवार', ghatakLagna: 'सिंह / कर्क', ghatakNakshatra: 'आर्द्रा', ghatakRashi: 'कर्क', ghatakTithi: '4, 9, 14' },
+    11: { shubhAnk: '3, 7, 2', ashubhAnk: '4, 8', shubhDin: 'गुरुवार, सोमवार, मंगलवार', mitraRashi: 'कर्क, वृश्चिक, धनु', shubhLagna: 'मीन, कर्क, वृश्चिक', shubhDhatu: 'सुवर्ण व पीतल', shubhRatna: 'पीला पुखराज, मोती', ghatakDin: 'शुक्रवार', ghatakLagna: 'कन्या / कुंभ', ghatakNakshatra: 'आश्लेषा', ghatakRashi: 'सिंह / कुंभ', ghatakTithi: '5, 10, 15' },
+  };
+  const rMeta = RASHI_AVAKAHADA_TABLE[mIdx] || RASHI_AVAKAHADA_TABLE[0];
+  const shubhYears = [bhagyank, bhagyank + 9, bhagyank + 18, bhagyank + 27, bhagyank + 36, bhagyank + 45]
+    .filter((y) => y >= 18)
+    .slice(0, 5)
+    .join(', ');
+
   return {
     paya,
     varna,
@@ -180,256 +243,341 @@ export function calculateAvakahadaDetails(kundali: KundaliAnalysis, dob: string)
     dashaBhogya,
     lagnaSign: kundali.lagnaSign.split('(')[0].trim(),
     lagnaLord: kundali.lagnaLord,
-    moonSign: kundali.moonSign.split('(')[0].trim(),
+    moonSign: moonClean,
     moonLord: kundali.moonSignLord,
     nakshatraName: kundali.nakshatra,
     nakshatraPada: kundali.charan || 3,
     nakshatraLord: kundali.nakshatraLordHi,
     anukoolBindu: {
-      bhagyank: 4,
-      shubhAnk: '2, 4, 5, 8',
-      ashubhAnk: '1, 7, 9',
-      shubhVarsh: '13, 22, 31, 40, 49, 58',
-      shubhDin: 'गुरुवार, मंगलवार, शुक्रवार',
-      shubhGraha: `${kundali.lagnaLord}, ${kundali.moonSignLord}, गुरु`,
-      mitraRashi: 'कर्क, मीन, मेष, धनु',
-      shubhLagna: 'वृषभ, धनु, मीन, मकर',
-      shubhDhatu: 'सुवर्ण (सोना) व तांबा',
-      shubhRatna: 'लाल मूंगा, पुखराज, हीरा/ओपल'
+      bhagyank,
+      shubhAnk: rMeta.shubhAnk,
+      ashubhAnk: rMeta.ashubhAnk,
+      shubhVarsh: shubhYears || '21, 28, 35, 42, 49',
+      shubhDin: rMeta.shubhDin,
+      shubhGraha: `${kundali.lagnaLord}, ${kundali.moonSignLord}`,
+      mitraRashi: rMeta.mitraRashi,
+      shubhLagna: rMeta.shubhLagna,
+      shubhDhatu: rMeta.shubhDhatu,
+      shubhRatna: rMeta.shubhRatna
     },
     ghatakBindu: {
-      ashubhDin: 'शुक्रवार / शनिवार (संधिकाल)',
-      ashubhLagna: 'वृश्चिक / तुला',
-      ashubhNakshatra: 'रेवती, विशाखा',
-      ashubhRashi: 'मेष / कुंभ',
-      ashubhTithi: '1, 6, 11 (रिक्ता व नंदा तिथियां)',
-      ashubhPrahar: 'प्रथम प्रहर',
-      ashubhGraha: kundali.doshAnalysis.isManglik ? 'अशुभ राहु / केतु' : 'नीच के ग्रह'
+      ashubhDin: rMeta.ghatakDin,
+      ashubhLagna: rMeta.ghatakLagna,
+      ashubhNakshatra: rMeta.ghatakNakshatra,
+      ashubhRashi: rMeta.ghatakRashi,
+      ashubhTithi: `${rMeta.ghatakTithi} (घातक तिथियां)`,
+      ashubhPrahar: 'प्रथम / संधिकाल प्रहर',
+      ashubhGraha: kundali.doshAnalysis.challengingPlanet
     }
   };
 }
 
 export function calculateSadeSatiTimeline(moonSign: string, dobString: string): SadeSatiPhaseItem[] {
-  let birthYear = 1990;
-  try {
-    const yr = new Date(dobString).getFullYear();
-    if (!isNaN(yr) && yr > 1900 && yr < 2100) birthYear = yr;
-  } catch (e) {}
+  const RASHI_NAMES_ORDER = ['मेष', 'वृषभ', 'मिथुन', 'कर्क', 'सिंह', 'कन्या', 'तुला', 'वृश्चिक', 'धनु', 'मकर', 'कुंभ', 'मीन'];
+  const cleanMoon = (moonSign || '').split('(')[0].trim().replace(/कुम्भ/g, 'कुंभ');
+  const moonIdx = Math.max(0, RASHI_NAMES_ORDER.findIndex((r) => cleanMoon.includes(r)));
 
-  // 3 cycles of Sade Sati & Dhaiya spanning ~90 years
-  const list: SadeSatiPhaseItem[] = [
-    {
-      index: 1,
-      type: 'साढ़े साती',
-      shaniRashi: 'तुला (12वां भाव)',
-      startDate: `15/11/${birthYear + 22}`,
-      endDate: `15/05/${birthYear + 25}`,
-      charan: 'उदय',
-      isCurrent: false
-    },
-    {
-      index: 2,
-      type: 'साढ़े साती',
-      shaniRashi: 'वृश्चिक (चन्द्र राशि)',
-      startDate: `03/11/${birthYear + 25}`,
-      endDate: `26/01/${birthYear + 28}`,
-      charan: 'शिखर',
-      isCurrent: false
-    },
-    {
-      index: 3,
-      type: 'साढ़े साती',
-      shaniRashi: 'धनु (द्वितीय भाव)',
-      startDate: `27/01/${birthYear + 28}`,
-      endDate: `23/01/${birthYear + 31}`,
-      charan: 'अस्त',
-      isCurrent: false
-    },
-    {
-      index: 4,
-      type: 'छोटी पनौती (ढैय्या)',
-      shaniRashi: 'कुंभ (चतुर्थ भाव)',
-      startDate: `29/04/${birthYear + 33}`,
-      endDate: `29/03/${birthYear + 36}`,
-      charan: 'ढैय्या',
-      isCurrent: true
-    },
-    {
-      index: 5,
-      type: 'छोटी पनौती (ढैय्या)',
-      shaniRashi: 'मिथुन (अष्टम भाव)',
-      startDate: `31/05/${birthYear + 43}`,
-      endDate: `12/07/${birthYear + 45}`,
-      charan: 'ढैय्या',
-      isCurrent: false
-    },
-    {
-      index: 6,
-      type: 'साढ़े साती',
-      shaniRashi: 'तुला (द्वितीय चक्र)',
-      startDate: `28/01/${birthYear + 52}`,
-      endDate: `11/12/${birthYear + 54}`,
-      charan: 'उदय',
-      isCurrent: false
-    },
-    {
-      index: 7,
-      type: 'साढ़े साती',
-      shaniRashi: 'वृश्चिक (द्वितीय चक्र)',
-      startDate: `12/12/${birthYear + 54}`,
-      endDate: `07/12/${birthYear + 57}`,
-      charan: 'शिखर',
-      isCurrent: false
-    },
-    {
-      index: 8,
-      type: 'साढ़े साती',
-      shaniRashi: 'धनु (द्वितीय चक्र)',
-      startDate: `08/12/${birthYear + 57}`,
-      endDate: `06/03/${birthYear + 60}`,
-      charan: 'अस्त',
-      isCurrent: false
+  let birthYear = 1995;
+  try {
+    const cleanDob = (dobString || '').trim();
+    const parts = cleanDob.split(cleanDob.includes('/') ? '/' : '-').map((n) => parseInt(n, 10));
+    if (parts.length === 3) {
+      const y = parts[0] > 1000 ? parts[0] : parts[2];
+      if (!isNaN(y) && y > 1900 && y < 2100) birthYear = y;
     }
+  } catch {
+    // ignore
+  }
+
+  const MEEN_INGRESS_YEAR = 2025.25;
+  const SATURN_SIGN_YEARS = 29.46 / 12;
+  const nowYear = new Date().getFullYear() + new Date().getMonth() / 12;
+
+  const formatApproxDate = (decimalYr: number) => {
+    const yr = Math.floor(decimalYr);
+    const mo = Math.min(12, Math.max(1, Math.floor((decimalYr - yr) * 12) + 1));
+    return `01/${String(mo).padStart(2, '0')}/${yr}`;
+  };
+
+  const targetOffsets: Array<{ offset: number; type: 'साढ़े साती' | 'छोटी पनौती (ढैय्या)'; charan: 'ढैय्या' | 'उदय' | 'शिखर' | 'अस्त'; labelSuffix: string }> = [
+    { offset: 11, type: 'साढ़े साती', charan: 'उदय', labelSuffix: '(12वां भाव)' },
+    { offset: 0, type: 'साढ़े साती', charan: 'शिखर', labelSuffix: '(चन्द्र राशि)' },
+    { offset: 1, type: 'साढ़े साती', charan: 'अस्त', labelSuffix: '(द्वितीय भाव)' },
+    { offset: 3, type: 'छोटी पनौती (ढैय्या)', charan: 'ढैय्या', labelSuffix: '(चतुर्थ भाव)' },
+    { offset: 7, type: 'छोटी पनौती (ढैय्या)', charan: 'ढैय्या', labelSuffix: '(अष्टम भाव)' },
   ];
 
-  return list;
+  const phases: Array<{ start: number; end: number; type: 'साढ़े साती' | 'छोटी पनौती (ढैय्या)'; shaniRashi: string; charan: 'ढैय्या' | 'उदय' | 'शिखर' | 'अस्त' }> = [];
+  for (let cycle = -2; cycle <= 3; cycle++) {
+    for (const t of targetOffsets) {
+      const satSignIdx = (moonIdx + t.offset) % 12;
+      const stepsFromMeen = satSignIdx - 11 + cycle * 12;
+      const start = MEEN_INGRESS_YEAR + stepsFromMeen * SATURN_SIGN_YEARS;
+      const end = start + SATURN_SIGN_YEARS;
+      if (end >= birthYear && start <= birthYear + 85) {
+        phases.push({
+          start,
+          end,
+          type: t.type,
+          shaniRashi: `${RASHI_NAMES_ORDER[satSignIdx]} ${t.labelSuffix}`,
+          charan: t.charan,
+        });
+      }
+    }
+  }
+
+  phases.sort((a, b) => a.start - b.start);
+
+  return phases.slice(0, 10).map((p, idx) => ({
+    index: idx + 1,
+    type: p.type,
+    shaniRashi: p.shaniRashi,
+    startDate: formatApproxDate(p.start),
+    endDate: formatApproxDate(p.end),
+    charan: p.charan,
+    isCurrent: nowYear >= p.start && nowYear < p.end,
+  }));
 }
 
 export function getLifeGuidanceNarrative(kundali: KundaliAnalysis, name: string): LifeGuidanceResult {
-  const currentDasha = kundali.vimshottariDasha.currentMahadasha || 'सूर्य महादशा';
-  const currentAntar = kundali.vimshottariDasha.currentAntardasha || 'गुरु अंतर्दशा';
+  const timeline = kundali.vimshottariDasha.dashaTimeline || [];
+  const currentIdx = Math.max(0, timeline.findIndex((d) => d.isCurrent));
+  const currentDashaObj = timeline[currentIdx];
+  const pastDashaObjs = timeline.slice(0, currentIdx);
+  const nextDashaObj = timeline[currentIdx + 1] || timeline[0];
+
+  const currentDasha = kundali.vimshottariDasha.currentMahadasha || currentDashaObj?.planetHi || 'सूर्य';
+  const currentAntar = kundali.vimshottariDasha.currentAntardasha || `${currentDasha} अंतरदशा`;
+  const activePeriodStr = currentDashaObj
+    ? `वर्ष ${currentDashaObj.startYear} से ${currentDashaObj.endYear}`
+    : 'वर्तमान सक्रिय चरण';
+
   const lagna = kundali.lagnaSign.split('(')[0].trim();
   const moon = kundali.moonSign.split('(')[0].trim();
+  const challenging = kundali.doshAnalysis.challengingPlanet || 'शनि / राहु';
+  const favorable = kundali.doshAnalysis.favorablePlanet || kundali.lagnaLord;
+  const avakahada = calculateAvakahadaDetails(kundali, kundali.dob);
+
+  const PLANET_TMT_MAP: Record<string, { mantra: string; vidhi: string; yantra: string; yantraVidhi: string; tantra: string; vastu: string }> = {
+    'सूर्य': {
+      mantra: 'ॐ घृणि सूर्याय नमः (या आदित्य हृदय स्तोत्र)',
+      vidhi: 'प्रातः सूर्योदय वेला में पूर्व मुख कर तांबे के लोटे से जल अर्पित करते हुए 108 जप करें।',
+      yantra: 'श्री सूर्य यंत्र (ताम्र पत्र पर)',
+      yantraVidhi: 'रविवार प्रातः लाल चन्दन लगाकर घर के पूर्व कोण में स्थापित करें।',
+      tantra: 'रविवार को गुड़ व गेहूं का दान करें तथा पिता/वरिष्ठों का चरण स्पर्श कर आशीर्वाद लें।',
+      vastu: 'घर की पूर्व दिशा को खुला, रोशन व स्वच्छ रखें — भारी कबाड़ पूर्व में न रखें।'
+    },
+    'चन्द्रमा': {
+      mantra: 'ॐ सों सोमाय नमः / ॐ नमः शिवाय',
+      vidhi: 'सोमवार प्रातः या रात्रि में सफेद आसन पर बैठकर रुद्राक्ष/मोती माला से 108 जप करें।',
+      yantra: 'श्री चन्द्र यंत्र (चांदी या भोजपत्र पर)',
+      yantraVidhi: 'सोमवार को कच्चे दूध व गंगाजल से स्नान कराकर उत्तर-पश्चिम (वायव्य) में रखें।',
+      tantra: 'सोमवार को शिवलिंग पर कच्चा दूध अर्पित करें और चांदी के गिलास में जल पिएं।',
+      vastu: 'घर के उत्तर-पश्चिम व ईशान कोण में जल-स्रोत स्वच्छ रखें, टपकते नल तुरंत ठीक कराएं।'
+    },
+    'मंगल': {
+      mantra: 'ॐ क्रां क्रीं क्रौं सः भौमाय नमः / हनुमान चालीसा',
+      vidhi: 'मंगलवार सायं लाल आसन पर बैठकर चमेली तेल का दीपक जलाकर 108 जप करें।',
+      yantra: 'श्री मंगल (ऋणमोचक / भूमि) यंत्र',
+      yantraVidhi: 'मंगलवार को सिंदूर का तिलक लगाकर पूजा स्थल की दक्षिण दिशा में स्थापित करें।',
+      tantra: 'मंगलवार को बंदरों/गाय को गुड़-चना खिलाएं और सुंदरकांड का पाठ करें।',
+      vastu: 'दक्षिण दिशा में लाल रंग या तांबे का पिरामिड रखें; दक्षिण में मुख्य जल टंकी न रखें।'
+    },
+    'बुध': {
+      mantra: 'ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः / ॐ गं गणपतये नमः',
+      vidhi: 'बुधवार प्रातः हरे वस्त्र या कुशा आसन पर बैठकर 108 बार शांत मन से जप करें।',
+      yantra: 'श्री बुध यंत्र / गणेश लक्ष्मी यंत्र',
+      yantraVidhi: 'बुधवार को दूर्वा अर्पित कर उत्तर दिशा के पूजा पटल या कार्य डेस्क पर रखें।',
+      tantra: 'बुधवार को गौ माता को हरा चारा (पालक) खिलाएं व कन्याओं को मिश्री-इलायची दें।',
+      vastu: 'घर की उत्तर दिशा व अध्ययन/व्यापार टेबल को व्यवस्थित और हरा-भरा (तुलसी/मनी प्लांट) रखें।'
+    },
+    'गुरु': {
+      mantra: 'ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः / ॐ नमो भगवते वासुदेवाय',
+      vidhi: 'गुरुवार प्रातः हल्दी/केसर का तिलक लगाकर पीले आसन पर 108 बार तुलसी माला से जप करें।',
+      yantra: 'श्री बृहस्पति यंत्र / श्री यंत्र',
+      yantraVidhi: 'गुरुवार को हल्दी से पूजन कर ईशान कोण (उत्तर-पूर्व) में स्थापित करें।',
+      tantra: 'गुरुवार को केले के वृक्ष में हल्दी मिश्रित जल चढ़ाएं और पीली वस्तु/चने की दाल का दान करें।',
+      vastu: 'ईशान कोण (उत्तर-पूर्व) में पूजा घर व भारी कीमती ग्रंथ रखें — जूते-चप्पल इस कोने में न रखें।'
+    },
+    'शुक्र': {
+      mantra: 'ॐ द्रां द्रीं द्रौं सः शुक्राय नमः / श्री सूक्त',
+      vidhi: 'शुक्रवार सायं शुद्ध इत्र लगाकर स्फटिक माला से 108 बार जप करें।',
+      yantra: 'श्री शुक्र यंत्र / महा-श्री यंत्र',
+      yantraVidhi: 'शुक्रवार को गुलाब पुष्प अर्पित कर तिजोरी या आग्नेय कोण में स्थापित करें।',
+      tantra: 'शुक्रवार को सफेद मिठाई या खीर का कन्याओं को भोग लगाएं व जीवनसाथी का सम्मान करें।',
+      vastu: 'आग्नेय कोण (दक्षिण-पूर्व) को स्वच्छ व सुगंधित रखें; बेडरूम में टूटे शीशे न रखें।'
+    },
+    'शनि': {
+      mantra: 'ॐ शं शनैश्चराय नमः / महामृत्युंजय मंत्र',
+      vidhi: 'शनिवार सूर्यास्त के बाद सरसों तेल का दीपक जलाकर नीले/काले आसन पर 108 जप करें।',
+      yantra: 'श्री शनि रक्षा यंत्र / नवग्रह संतुलन यंत्र',
+      yantraVidhi: 'शनिवार सायं सरसों तेल का तिलक कर पश्चिम दिशा में स्थापित करें।',
+      tantra: 'शनिवार को पीपल के नीचे चौमुखी सरसों तेल का दीपक जलाएं व निर्धन को अन्न/काले तिल दान करें।',
+      vastu: 'पश्चिम दिशा में अंधेरा व गंदगी न होने दें; घर में बंद घड़ियां व जंक लोहा तुरंत हटाएं।'
+    },
+    'राहु': {
+      mantra: 'ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः / श्री कालभैरव अष्टक',
+      vidhi: 'शनिवार सायं चंदन धूप जलाकर 108 बार जप करें व शिवलिंग पर जल चढ़ाएं।',
+      yantra: 'श्री राहु शांति / कालसर्प निवारण यंत्र',
+      yantraVidhi: 'शनिवार को गोमूत्र/गंगाजल से शुद्ध कर नैऋत्य कोण (दक्षिण-पश्चिम) में रखें।',
+      tantra: 'पक्षियों को सप्तधान्य (7 अनाज) डालें व काले श्वान को रोटी दें।',
+      vastu: 'नैऋत्य कोण (दक्षिण-पश्चिम) को भारी व बंद रखें; मुख्य द्वार के सामने कूड़ादान न रखें।'
+    },
+    'केतु': {
+      mantra: 'ॐ स्रां स्रीं स्रौं सः केतवे नमः / श्री गणेश अथर्वशीर्ष',
+      vidhi: 'मंगलवार या शनिवार प्रातः गणपति के सम्मुख 108 बार जप करें।',
+      yantra: 'श्री केतु यंत्र / श्री गणेश कवच यंत्र',
+      yantraVidhi: 'मंगलवार को केसर तिलक कर पूजा स्थल पर स्थापित करें।',
+      tantra: 'दो रंग के श्वान को मीठी रोटी दें व मंदिर में तिकोना ध्वज चढ़ाएं।',
+      vastu: 'घर के ब्रह्मस्थान (मध्य भाग) को खाली व स्वच्छ रखें।'
+    }
+  };
+  const tmt = PLANET_TMT_MAP[currentDasha] || PLANET_TMT_MAP[kundali.lagnaLord] || PLANET_TMT_MAP['गुरु'];
+
+  const mistakes: LifeGuidanceResult['mistakesToAvoid'] = [
+    {
+      title: `${lagna} लग्न व ${moon} चन्द्र के अनुसार आवेग में निर्णय न लें`,
+      reason: `आपकी कुण्डली में वर्तमान ${currentDasha} महादशा (${activePeriodStr}) और ${challenging} का प्रभाव जल्दबाजी में लिए गए फैसलों से हानि करा सकता है।`,
+      precaution: `किसी भी बड़े आर्थिक या पारिवारिक निर्णय पर कम से कम 24 घंटे रुककर और अपने शुभ दिन (${avakahada.anukoolBindu.shubhDin}) में ही मुहर लगाएं।`
+    },
+    ...(kundali.doshAnalysis.isManglik
+      ? [{
+          title: 'क्रोध, वाणी की कठोरता व बिना कुण्डली मिलान के विवाद से बचें',
+          reason: `आपकी पत्रिका में ${kundali.doshAnalysis.manglikSeverity} सक्रिय है, जो संबंधों व साझेदारी में अनावश्यक टकराव पैदा कर सकता है।`,
+          precaution: 'मंगलवार को किसी से उग्र बहस न करें, और नए व्यवसाय या विवाह में लिखित व शांत संवाद को प्राथमिकता दें।'
+        }]
+      : []),
+    ...(kundali.doshAnalysis.hasKaalSarp || kundali.doshAnalysis.hasGuruChandal
+      ? [{
+          title: 'शॉर्टकट, सट्टेबाजी व भ्रामक योजनाओं में पूंजी न फँसाएं',
+          reason: `कुण्डली में ${kundali.doshAnalysis.hasKaalSarp ? kundali.doshAnalysis.kaalSarpType : 'गुरु चांडाल योग'} का प्रभाव आकस्मिक लोभ दिखाकर धन अटका सकता है।`,
+          precaution: 'बिना जांच-पड़ताल के किसी की गारंटी न लें और केवल सुरक्षित (भूमि, सोना, एफडी) निवेश ही चुनें।'
+        }]
+      : [{
+          title: 'दूसरों के वित्तीय संकट की गारंटी (Surety) कतई न लें',
+          reason: `आपकी ${currentDasha} महादशा में ${challenging} के संतुलन हेतु अनजान/उधार लेन-देन से दूर रहना अनिवार्य है।`,
+          precaution: 'मित्र या रिश्तेदार कितने भी करीबी हों, बैंक लोन या उधार के कागज़ पर व्यक्तिगत गारंटर न बनें।'
+        }]),
+    ...(!kundali.doshAnalysis.sadeSatiStatus.includes('मुक्त')
+      ? [{
+          title: `${kundali.doshAnalysis.sadeSatiStatus.split('(')[0].trim()} में आलस्य व नियमों की अनदेखी न करें`,
+          reason: 'वर्तमान शनि गोचर परिश्रम की परीक्षा लेता है — शॉर्टकट या कानूनी लापरवाही से देरी होती है।',
+          precaution: 'शनिवार को किसी निर्धन/श्रमिक का अपमान न करें और वाहन चलाते समय पूर्ण सतर्कता रखें।'
+        }]
+      : [{
+          title: 'कार्यस्थल पर गुप्त योजनाएं समय से पहले उजागर न करें',
+          reason: `${moon} राशि और ${kundali.nakshatra} नक्षत्र वालों को काम पूरा होने से पहले चर्चा करने पर नजर/बाधा का सामना करना पड़ता है।`,
+          precaution: 'जब तक कार्य पूर्ण न हो जाए, अपनी योजनाओं को गोपनीय रखें और प्रतिदिन प्रातः इष्ट मंत्र से दिन आरंभ करें।'
+        }])
+  ];
+
+  const decisions: LifeGuidanceResult['decisionGuidance'] = [
+    {
+      category: `करियर व आर्थिक उन्नति (${lagna} लग्न अनुसार)`,
+      whenToDecide: `${avakahada.anukoolBindu.shubhDin} तथा शुक्ल पक्ष में नए अनुबंध व पद परिवर्तन करें।`,
+      whatToAvoid: `${currentDasha} महादशा में बिना दूसरा पक्का विकल्प रखे वर्तमान नौकरी या व्यवसाय अचानक न छोड़ें।`,
+      shastricRule: `दशम भाव व लग्नेश ${kundali.lagnaLord} को बल देने हेतु "${tmt.mantra}" का नित्य जप करें।`
+    },
+    {
+      category: `भूमि, वाहन व बड़ा निवेश (${moon} राशि अनुसार)`,
+      whenToDecide: 'अपने शुभ वार में, कागजात की पूर्ण जांच के बाद ही अग्रिम राशि दें।',
+      whatToAvoid: kundali.doshAnalysis.isManglik
+        ? 'मंगलवार को विवादित भूमि या बिना टाइटल जांच के प्रॉपर्टी में पैसा न फँसाएं।'
+        : `राहुकाल एवं अपने घातक दिन (${avakahada.ghatakBindu.ashubhDin}) में संपत्ति का बयाना या बड़ा कर्ज लेन-देन न करें।`,
+      shastricRule: `चतुर्थ भाव की स्थिरता हेतु ${tmt.vastu}`
+    },
+    {
+      category: 'विवाह, परिवार व मानसिक शांति',
+      whenToDecide: 'परिवार के बड़ों के आशीर्वाद व धैर्यपूर्वक संवाद से ही संवेदनशील विषय सुलझाएं।',
+      whatToAvoid: kundali.doshAnalysis.isManglik || kundali.doshAnalysis.hasPitraDosh
+        ? 'अहंकार, संदेह या पितृ-वरिष्ठों की उपेक्षा कर कोई बड़ा पारिवारिक निर्णय न लें।'
+        : 'क्रोध के क्षण में कटु वचन बोलने और देर रात तक अनावश्यक तनाव लेने से बचें।',
+      shastricRule: `${tmt.tantra}`
+    }
+  ];
+
+  const keyPlanetNames = Array.from(new Set([
+    currentDasha,
+    kundali.lagnaLord,
+    ...kundali.planets.filter((p) => [6, 8, 12].includes(p.house) || p.isRetrograde).map((p) => p.hindiName),
+  ])).slice(0, 4);
+
+  const LAL_KITAB_REMEDY_BY_PLANET: Record<string, { caution: string; simpleRemedy: string }> = {
+    'सूर्य': { caution: 'अहंकार व पिता से मतभेद न बढ़ाएं; सरकारी नियमों का पालन करें।', simpleRemedy: 'तांबे का सिक्का बहते जल में प्रवाहित करें व गुड़ खाकर कार्य पर निकलें।' },
+    'चन्द्रमा': { caution: 'माता के स्वास्थ्य व मानसिक अस्थिरता की अनदेखी न करें।', simpleRemedy: 'चांदी के गिलास में जल पिएं व चावल-दूध का दान करें।' },
+    'मंगल': { caution: 'क्रोध में आकर भाई-बंधुओं या जीवनसाथी से रिश्ता न बिगाड़ें।', simpleRemedy: 'मीठी रोटी कुत्ते/गाय को खिलाएं व जेब में लाल रूमाल रखें।' },
+    'बुध': { caution: 'बहन-बेटी का दिल न दुखाएं और झूठे वादे न करें।', simpleRemedy: 'फिटकरी से दांत साफ करें व कन्याओं को हरे फल दें।' },
+    'गुरु': { caution: 'गुरुजनों का अपमान और स्वर्ण का लापरवाह प्रदर्शन न करें।', simpleRemedy: 'नाभि व माथे पर केसर/हल्दी का तिलक लगाएं।' },
+    'शुक्र': { caution: 'फटे/गंदे वस्त्र न पहनें और चरित्र में पूर्ण शुचिता रखें।', simpleRemedy: 'गाय को हरा चारा या ज्वार खिलाएं व इत्र का प्रयोग करें।' },
+    'शनि': { caution: 'श्रमिकों का शोषण व मांस-मदिरा का सेवन हरगिज न करें।', simpleRemedy: 'शनिवार को कटोरी में सरसों का तेल भरकर उसमें मुख देख दान करें।' },
+    'राहु': { caution: 'ससुराल पक्ष से विवाद व घर की छत पर कबाड़ इकट्ठा न करें।', simpleRemedy: 'जौ को दूध से धोकर बहते जल में प्रवाहित करें।' },
+    'केतु': { caution: 'संतान के प्रति कठोर न बनें और कान/रीढ़ की उपेक्षा न करें।', simpleRemedy: 'श्वान की सेवा करें व मंदिर में कंबल दान करें।' }
+  };
+
+  const lalKitabCautions = keyPlanetNames.map((pName) => {
+    const pObj = kundali.planets.find((p) => p.hindiName === pName);
+    const meta = LAL_KITAB_REMEDY_BY_PLANET[pName] || LAL_KITAB_REMEDY_BY_PLANET['गुरु'];
+    return {
+      graha: pObj ? `${pName} (${pObj.signName.split('(')[0].trim()})` : pName,
+      house: pObj?.house || 1,
+      caution: meta.caution,
+      simpleRemedy: meta.simpleRemedy
+    };
+  });
+
+  const pastCompletedText = pastDashaObjs.length > 0
+    ? pastDashaObjs.map((d) => `${d.planetHi} (${d.startYear}–${d.endYear})`).join(', ')
+    : `${kundali.nakshatraLordHi} जन्म महादशा का आरंभिक चरण`;
 
   return {
-    currentLifeStatus: {
-      heading: `वर्तमान जीवन स्थिति: ${currentDasha} में ${currentAntar} का प्रभाव`,
-      summary: `${name}, वर्तमान समय में आपकी पत्रिका पर ${currentDasha} सक्रिय है। यह कालखंड आपके जीवन में कर्म, सामाजिक उत्तरदायित्व और आत्म-चिंतन का दौर है। इस समय की गई मेहनत का फल तत्काल मिलने के बजाय दीर्घकालिक आधारशिला का निर्माण करेगा।`,
-      mentalPhysicalState: 'मानसिक रूप से कभी-कभी विचारों का अति-प्रवाह या अनिद्रा की स्थिति बन सकती है। स्वास्थ्य में विशेष रूप से सिरदर्द, पाचन अथवा रक्त संचार पर ध्यान देने की आवश्यकता है। नित्य 15 मिनट प्राणायाम अत्यधिक शांति देगा।',
-      financialCareerTrend: 'आर्थिक रूप से धन का आगमन बना रहेगा, परंतु अनपेक्षित खर्चों व पारिवारिक आवश्यकताओं पर व्यय अधिक हो सकता है। नए व्यापारिक सौदों में जल्दबाजी न करें, दस्तावेजों की जांच अत्यंत आवश्यक है।',
-      activeDashaName: `${currentDasha} / ${currentAntar}`,
-      activeDashaPeriod: 'वर्ष 2023 से 2029 (परिवर्तनकारी चरण)'
+    pastLifeSummary: {
+      heading: `भूतकाल विश्लेषण (व्यतीत समय: ${pastDashaObjs.length > 0 ? pastDashaObjs[pastDashaObjs.length - 1].planetHi + ' महादशा' : 'प्रारंभिक काल'})`,
+      completedDashas: pastCompletedText,
+      summary: `${name}, आपके अतीत के वर्षों में ${pastCompletedText} का प्रभाव रहा। इस कालखंड ने आपको जीवन की वास्तविक परिस्थितियों, संबंधों की परख और संघर्ष से निखरने का अनुभव दिया।`,
+      lessonsLearned: `पिछले समय की सबसे बड़ी सीख यह रही कि ${lagna} लग्न और ${moon} राशि के जातकों को बिना सोचे भरोसा करने के बजाय अपने कर्म और ${favorable} की कृपा पर विश्वास रखना चाहिए।`
     },
-    mistakesToAvoid: [
-      {
-        title: 'सट्टेबाजी, शेयर में जल्दबाजी व लॉटरी से 100% दूर रहें',
-        reason: 'आपकी पत्रिका में अष्टम व द्वादश भाव का प्रभाव आकस्मिक लालच में पूंजी डूबने का संकेत देता है।',
-        precaution: 'शॉर्टकट से अमीर बनने के प्रलोभन में कभी न पड़ें। केवल स्थिर, सुरक्षित एवं दीर्घकालिक संपत्तियों (भूमि, गोल्ड, एफडी) में ही निवेश करें।'
-      },
-      {
-        title: 'किसी की वित्तीय गारंटी (Surety) या जमानत कतई न लें',
-        reason: 'शनि और राहु का प्रभाव दिखाता है कि दूसरों के वित्तीय संकट को अपने सिर लेने पर भारी आर्थिक व कानूनी अपमान झेलना पड़ सकता है।',
-        precaution: 'मित्र या सगे संबंधी कितने भी नजदीकी हों, बैंक ऋण या कानूनी दस्तावेजों पर अपनी व्यक्तिगत गारंटी देने से विनम्रतापूर्वक मना कर दें।'
-      },
-      {
-        title: 'साझेदारी (Partnership) में मौखिक वादों पर भरोसा न करें',
-        reason: 'सप्तम भाव में ग्रहों की दृष्टि के कारण व्यावसायिक साझेदारों से मतभेद व लाभ वितरण में विवाद का जोखिम रहता है।',
-        precaution: 'व्यापार में कोई भी निर्णय स्पष्ट कानूनी अनुबंध, लिखित समझौतों और दोनों पक्षों के हस्ताक्षर के बाद ही अंतिम रूप दें।'
-      },
-      {
-        title: 'वाणी में कटुता, अहंकार एवं व्यर्थ वाद-विवाद से बचें',
-        reason: 'अग्नि व वायु तत्वों के प्रभाव से क्रोध की स्थिति में बोले गए तीखे शब्द वर्षों पुराने रिश्तों को एक क्षण में तोड़ सकते हैं।',
-        precaution: 'जब भी किसी मुद्दे पर आवेश या गुस्सा आए, तुरंत निर्णय या उत्तर देने से बचें। 10 सेकंड शांत रहकर मौन धारण करना ही आपकी सबसे बड़ी विजय सिद्ध होगा।'
-      },
-      {
-        title: 'अनैतिक प्रलोभनों एवं गलत संगति से अपनी प्रतिष्ठा की रक्षा करें',
-        reason: 'आपकी साख और मान-सम्मान समाज में बहुत मूल्यवान है। किसी भी अवैध काम से बदनामी का योग बन सकता है।',
-        precaution: 'हमेशा नियमों, कानून और धर्म का पालन करें। जिस कार्य में थोड़ी भी शंका हो, उससे तुरंत कदम पीछे खींच लें।'
-      }
-    ],
-    decisionGuidance: [
-      {
-        category: 'करियर व नौकरी में बदलाव (Job & Career Shift)',
-        whenToDecide: 'जब चन्द्रमा का गोचर आपके 3रे, 6ठे, 10वें या 11वें भाव में हो तथा गुरु की शुभ दृष्टि बनी रहे।',
-        whatToAvoid: 'वर्तमान नौकरी में किसी तात्कालिक कहा-सुनी या गुस्से में आकर त्यागपत्र (Resignation) कभी न दें। हाथ में दूसरा पक्का अवसर होने पर ही कदम उठाएं।',
-        shastricRule: 'दशमेश ग्रह की स्थिति के अनुसार प्रशासनिक, तकनीकी, भूमि, रियल एस्टेट व परामर्श क्षेत्र में स्थिरता पहले जांचें।'
-      },
-      {
-        category: 'भूमि, भवन व अचल संपत्ति क्रय-विक्रय (Real Estate Deals)',
-        whenToDecide: 'मंगलवार या गुरुवार के शुभ नक्षत्र (रोहिणी, मृगशिरा, हस्त, उत्तराभाद्रपद) में ही रजिस्ट्री या अग्रिम भुगतान करें।',
-        whatToAvoid: 'विवादित संपत्ति, बिना टाइटल क्लियर भूमि या जल्दबाजी के लालच में दिया गया बयाना अटक सकता है।',
-        shastricRule: 'चतुर्थ भाव व मंगल की स्थिति भूमि लाभ दर्शाती है, परंतु कानूनी जांच के उपरांत ही आगे बढ़ना श्रेयस्कर है।'
-      },
-      {
-        category: 'विवाह, दांपत्य व पारिवारिक निर्णय (Marriage & Relationships)',
-        whenToDecide: 'पारस्परिक बातचीत, धैर्य और बड़ों के आशीर्वाद से ही पारिवारिक विवादों का समाधान निकालें।',
-        whatToAvoid: 'जीवनसाथी पर शक, अनावश्यक नुक्ताचीनी या बाहर के लोगों के भड़काने पर वैवाहिक शांति भंग न करें।',
-        shastricRule: 'सप्तम भाव की शांति हेतु शुक्रवार को देवी दुर्गा/लक्ष्मी जी की आराधना करें व जीवनसाथी का सम्मान बनाए रखें।'
-      },
-      {
-        category: 'बड़े वित्तीय सौदे एवं कर्ज लेन-देन (Loans & Big Investments)',
-        whenToDecide: 'शुक्ल पक्ष की शुभ तिथियों (द्वितीया, पंचमी, दशमी, एकादशी) में धन का विनिमय करें।',
-        whatToAvoid: 'मंगलवार व शनिवार को किसी को भारी कर्ज न दें और न ही अनियंत्रित ब्याज पर ऋण लें।',
-        shastricRule: 'द्वितीय व एकादश भाव के स्वामी को पुष्ट करने हेतु श्री सूक्त का नित्य पाठ करें।'
-      }
-    ],
-    betterFutureRoadmap: {
-      dailySpiritualRule: 'प्रतिदिन सूर्योदय के समय तांबे के लोटे में रोली, अक्षत व लाल पुष्प डालकर भगवान सूर्य को अर्घ्य दें। इसके उपरांत ॐ नमो भगवते वासुदेवाय अथवा ॐ नमः शिवाय का 108 जप करें।',
-      lifestyleSecret: 'सत्यवादी बनें, बड़ों व संतों का नित्य चरण स्पर्श करें। पक्षियों को दाना-पानी दें और शनिवार को किसी जरूरतमंद को काले तिल या भोजन का दान करें।',
-      financialMantra: 'अपनी शुद्ध मासिक आय का न्यूनतम 5% हिस्सा धर्म, गौ सेवा व असहायों की सहायता में लगाएं। यह गुप्त दान आपकी संपत्ति को अक्षय समृद्धि प्रदान करेगा।',
-      socialConduct: 'सुनें सबकी, परंतु निर्णय अपनी अंतरात्मा और शास्त्रोक्त विवेक से लें। समाज में आपकी प्रतिष्ठा आपकी विनम्रता से ही कई गुना बढ़ेगी।',
-      auspiciousHabits: [
-        'प्रातःकाल उठते ही अपनी दोनों हथेलियों का दर्शन कर "कराग्रे वसते लक्ष्मी" श्लोक का स्मरण करें।',
-        'घर के ईशान कोण (उत्तर-पूर्व) को सदा स्वच्छ, हल्का एवं सुगंधित रखें।',
-        'माथे पर प्रतिदिन शुद्ध केसर या चंदन का तिलक धारण करें।',
-        'क्रोध और उतावलेपन पर संयम रखने हेतु चांदी के पात्र में जल पीने का नियम बनाएं।'
+    currentLifeStatus: {
+      heading: `वर्तमान स्थिति (${activePeriodStr}): ${currentAntar}`,
+      summary: `${name}, वर्तमान में आपकी कुण्डली में ${currentDasha} की महादशा (${activePeriodStr}) और ${currentAntar} सक्रिय है। यह समय आपके ${lagna} लग्न के अनुसार कर्म को स्थिर दिशा देने और ${challenging} से जुड़े अवरोधों को उपाय द्वारा शांत करने का है।`,
+      mentalPhysicalState: `${moon} चन्द्र राशि व ${kundali.nakshatra} नक्षत्र के कारण संवेदनशीलता अधिक रह सकती है। नित्य 15 मिनट अनुलोम-विलोम व "${tmt.mantra}" का जप मानसिक स्पष्टता व ऊर्जा देगा।`,
+      financialCareerTrend: `वर्तमान ${currentDasha} दशा में आय के स्रोत बने रहेंगे, परंतु ${challenging} के प्रभाव से अनचाहे खर्च रोकना और लिखित दस्तावेजों की जांच करना आवश्यक है।`,
+      activeDashaName: currentAntar,
+      activeDashaPeriod: activePeriodStr
+    },
+    futureLifeSummary: {
+      heading: `भविष्यकाल विश्लेषण (आगामी महादशा: ${nextDashaObj ? nextDashaObj.planetHi : 'गुरु'} • ${nextDashaObj ? `${nextDashaObj.startYear}–${nextDashaObj.endYear}` : 'आगामी चरण'})`,
+      nextDashaName: `${nextDashaObj?.planetHi || 'गुरु'} महादशा`,
+      nextDashaPeriod: nextDashaObj ? `वर्ष ${nextDashaObj.startYear} से ${nextDashaObj.endYear}` : 'आगामी कालखंड',
+      summary: `वर्तमान ${currentDasha} महादशा पूर्ण होने के पश्चात् ${nextDashaObj?.planetHi || 'गुरु'} की महादशा (${nextDashaObj?.startYear || ''}–${nextDashaObj?.endYear || ''}) आपके जीवन में नए अवसर, पद-प्रतिष्ठा और आर्थिक स्थिरता का द्वार खोलेगी।`,
+      howToImproveFuture: [
+        `नित्य मंत्र: "${tmt.mantra}" — ${tmt.vidhi}`,
+        `यंत्र स्थापना: ${tmt.yantra} — ${tmt.yantraVidhi}`,
+        `सात्विक तंत्र/दान: ${tmt.tantra}`,
+        `वास्तु सुधार: ${tmt.vastu}`
       ]
     },
-    lalKitabCautions: [
-      {
-        graha: 'सूर्य (Sun)',
-        house: 7,
-        caution: 'भोजन में नमक की अत्यधिक मात्रा कम करें। किसी भी शुभ काम से पहले थोड़ा मीठा खाकर ऊपर से जल पिएं।',
-        simpleRemedy: 'रोटी का पहला टुकड़ा अग्नि अथवा गौ माता को समर्पित करें। काली बिना सींग वाली गाय की सेवा करें।'
-      },
-      {
-        graha: 'चन्द्र (Moon)',
-        house: 7,
-        caution: 'दूध या पानी का व्यवसाय लालच में न करें। अपनी माता जी को सदा प्रसन्न रखें, उनका आशीर्वाद ही साक्षात भाग्य है।',
-        simpleRemedy: 'चांदी का एक चौकोर टुकड़ा सदा अपने बटुए (Wallet) में रखें। विवाह में ससुराल से चांदी व चावल आशीर्वाद रूप में लें।'
-      },
-      {
-        graha: 'मंगल (Mars)',
-        house: 6,
-        caution: 'भाई-बहनों से संबंध मधुर रखें। उतावलेपन में वाहन चलाने या आग-बिजली से सावधानी बरतें।',
-        simpleRemedy: 'कन्याओं को मीठा खिलाएं और संकटमोचन श्री हनुमान जी के चरणों में सिंदूर व लाल पुष्प अर्पित करें।'
-      },
-      {
-        graha: 'बुध (Mercury)',
-        house: 7,
-        caution: 'सट्टेबाजी, जुआ या कपटपूर्ण व्यापार से दूर रहें। पार्टनरशिप में धोखा न दें और न ही अंधी आस्था रखें।',
-        simpleRemedy: 'हरा मूंग पक्षियों को डालें। बुधवार के दिन साबुत फिटकरी से दांत साफ करने से बुध दोष शांत होता है।'
-      },
-      {
-        graha: 'बृहस्पति (Jupiter)',
-        house: 2,
-        caution: 'संतों, गुरुजनों व ब्राह्मणों का कभी अपमान न करें। मंदिर या धर्म स्थल में नतमस्तक होकर आशीर्वाद लें।',
-        simpleRemedy: 'माथे व नाभि पर प्रतिदिन केसर-हल्दी का तिलक लगाएं। पीले वस्त्र व केले के फल का दान करें।'
-      },
-      {
-        graha: 'शुक्र (Venus)',
-        house: 8,
-        caution: 'चरित्र को अत्यंत उज्ज्वल रखें। किसी की जमानत या अनैतिक आकर्षण में अपनी गृहस्थी को दांव पर न लगाएं।',
-        simpleRemedy: 'नियमित रूप से मंदिर जाएं। चांदी का ठोस छल्ला अथवा सफेद चंदन का इत्र शुक्रवार को उपयोग करें।'
-      },
-      {
-        graha: 'शनि (Saturn)',
-        house: 8,
-        caution: 'मदिरापान व मांसाहार से पूर्णतः परहेज रखें। आलस्य त्यागें और कर्म के प्रति ईमानदार रहें।',
-        simpleRemedy: 'शनिवार की संध्या समय पीपल वृक्ष के नीचे सरसों तेल का चौमुखी दीपक प्रज्वलित करें।'
-      },
-      {
-        graha: 'राहु (Rahu)',
-        house: 9,
-        caution: 'धर्म के प्रति संशय या नास्तिकता से बचें। ससुराल पक्ष से कटुता न रखें।',
-        simpleRemedy: 'प्रतिदिन चंदन का तिलक लगाएं। बहते जल में 400 ग्राम जौ या नारियल प्रवाहित करें।'
-      },
-      {
-        graha: 'केतु (Ketu)',
-        house: 3,
-        caution: 'व्यर्थ की चिंता, वहम व भूत-प्रेत के अंधविश्वास में न पड़ें। यात्रा के समय सतर्क रहें।',
-        simpleRemedy: 'काले-सफेद कुत्ते को भोजन खिलाएं। दो-रंगी कंबल किसी असहाय साधु को दान करें।'
-      }
-    ]
+    tantraMantraYantra: {
+      personalMantra: tmt.mantra,
+      mantraVidhi: tmt.vidhi,
+      personalYantra: tmt.yantra,
+      yantraVidhi: tmt.yantraVidhi,
+      satvikTantra: tmt.tantra,
+      vastuTip: tmt.vastu
+    },
+    mistakesToAvoid: mistakes,
+    decisionGuidance: decisions,
+    betterFutureRoadmap: {
+      dailySpiritualRule: `${tmt.vidhi} (आपकी ${currentDasha} महादशा व ${lagna} लग्न के अनुसार सर्वोत्तम नियम)`,
+      lifestyleSecret: `${tmt.tantra}`,
+      financialMantra: `अपनी शुद्ध आय का कुछ अंश गौ सेवा/अन्नदान में समर्पित करें तथा केवल अपने शुभ वार (${avakahada.anukoolBindu.shubhDin}) में बड़े निवेश करें।`,
+      socialConduct: `${moon} राशि की स्वाभाविक संवेदनशीलता को संयम में बदलें — शांत वाणी और समयबद्ध कार्य ही आपकी प्रतिष्ठा बढ़ाएगा।`,
+      auspiciousHabits: [
+        `प्रतिदिन प्रातः "${tmt.mantra}" का न्यूनतम 11 या 108 बार स्मरण करें।`,
+        tmt.vastu,
+        `अपने अनुकूल दिन (${avakahada.anukoolBindu.shubhDin}) को महत्वपूर्ण कार्यों के लिए चुनें।`,
+        `अशुभ/घातक दिन (${avakahada.ghatakBindu.ashubhDin}) को नए बड़े आर्थिक सौदों से बचें।`
+      ]
+    },
+    lalKitabCautions
   };
 }
