@@ -25,6 +25,7 @@ public class MainActivity extends BridgeActivity {
         }
 
         registerPlugin(WidgetPinPlugin.class);
+        registerPlugin(SecurityGuardPlugin.class);
         super.onCreate(savedInstanceState);
 
         // Ensure status bar & navigation bar are permanently visible, solid colored, and icons are white
