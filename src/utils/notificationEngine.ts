@@ -4,23 +4,37 @@ import { DEITY_CONFIG, DEITY_CONFIG_EN } from '../data/mantraDatabase';
 import { getPersonalizedSadhanaPlan } from './mantraSuggestionEngine';
 import { sadhanaHistoryManager } from './sadhanaHistoryManager';
 
-export type NotificationCategory = 'all' | 'muhurta' | 'sadhana' | 'astrology';
+export type NotificationCategory = 'all' | 'muhurta' | 'sadhana' | 'astrology' | 'report';
+
+export interface SavedPdfReportPayload {
+  reportType: 'hast_rekha';
+  tier: 19 | 197;
+  title: string;
+  userName: string;
+  generatedAt: string;
+  summaryLines: string[];
+  analysisData: any;
+  rightHandImage?: string | null;
+  leftHandImage?: string | null;
+}
 
 export interface DivineNotification {
   id: number;
   title: string;
   body: string;
-  category: 'muhurta' | 'sadhana' | 'astrology';
-  muhurtaType: 'brahma' | 'madhyahna' | 'sandhya' | 'shayan' | 'streak' | 'special';
+  category: 'muhurta' | 'sadhana' | 'astrology' | 'report';
+  muhurtaType: 'brahma' | 'madhyahna' | 'sandhya' | 'shayan' | 'streak' | 'special' | 'pdf_report';
   timestamp: string;
   read: boolean;
   deityIcon: string;
   actionLabel?: string;
-  actionType?: 'jaap' | 'aaj_ka_din' | 'kundali' | 'chalisa';
+  actionType?: 'jaap' | 'aaj_ka_din' | 'kundali' | 'chalisa' | 'pdf_report';
   suggestedMantra?: MantraItem;
+  pdfReportPayload?: SavedPdfReportPayload;
 }
 
 const NOTIFICATION_HISTORY_KEY = 'aastha_jaap_notification_history';
+const SAVED_PDF_REPORTS_KEY = 'aastha_saved_pdf_reports';
 
 class NotificationEngine {
   private hasPermission: boolean = false;
@@ -63,6 +77,18 @@ class NotificationEngine {
    * Schedule recurring divine notifications customized for the user's Isht Devta & Name
    */
   async scheduleDailyDivineReminders(profile: UserProfile): Promise<void> {
+    if (!profile.isProfileSet) {
+      try {
+        const pending = await LocalNotifications.getPending();
+        if (pending.notifications.length > 0) {
+          await LocalNotifications.cancel({ notifications: pending.notifications });
+        }
+      } catch {
+        // Ignore on web
+      }
+      return;
+    }
+
     const isHindi = profile.language === 'hi';
     const deityList = isHindi ? DEITY_CONFIG : DEITY_CONFIG_EN;
     const deity = (deityList && deityList[profile.ishtDevta]) ? deityList[profile.ishtDevta] : (deityList ? deityList.shiva : { label: 'महादेव' });
@@ -299,10 +325,55 @@ class NotificationEngine {
     return true;
   }
 
+  getSavedPdfReportNotifications(): DivineNotification[] {
+    try {
+      const saved = localStorage.getItem(SAVED_PDF_REPORTS_KEY);
+      if (saved) return JSON.parse(saved);
+    } catch {
+      // ignore
+    }
+    return [];
+  }
+
+  addSavedPdfReportNotification(payload: SavedPdfReportPayload): DivineNotification {
+    const newNotif: DivineNotification = {
+      id: Date.now(),
+      title: `📜 ${payload.title} (₹${payload.tier})`,
+      body: `${payload.userName} के लिए तैयार हस्तरेखा रिपोर्ट ऐप में सेव हो चुकी है। आप इसे कभी भी ऐप में पढ़ सकते हैं या जितनी बार चाहें PDF डाउनलोड कर सकते हैं।`,
+      category: 'report',
+      muhurtaType: 'pdf_report',
+      timestamp: payload.generatedAt,
+      read: false,
+      deityIcon: '📜',
+      actionLabel: '📖 ऐप में पढ़ें / डाउनलोड',
+      actionType: 'pdf_report',
+      pdfReportPayload: payload,
+    };
+
+    try {
+      const existingReports = this.getSavedPdfReportNotifications();
+      const updatedReports = [newNotif, ...existingReports].slice(0, 20);
+      localStorage.setItem(SAVED_PDF_REPORTS_KEY, JSON.stringify(updatedReports));
+
+      const history = this.getNotificationHistory().filter((n) => n.id !== newNotif.id);
+      localStorage.setItem(NOTIFICATION_HISTORY_KEY, JSON.stringify([newNotif, ...history]));
+    } catch (e) {
+      console.warn(e);
+    }
+    return newNotif;
+  }
+
   /**
    * Populate notification history for in-app Divine Notification Center
    */
   populateNotificationHistory(profile: UserProfile): DivineNotification[] {
+    const savedReports = this.getSavedPdfReportNotifications();
+
+    // Do NOT generate Jaap/Muhurta notifications if user has not entered their profile data
+    if (!profile.isProfileSet) {
+      return savedReports;
+    }
+
     const isHindi = profile.language === 'hi';
     const plan = getPersonalizedSadhanaPlan(profile, profile.language);
     const hasName = Boolean(plan.userName && plan.userName.trim() !== '' && plan.userName !== 'साधक');
@@ -418,18 +489,23 @@ class NotificationEngine {
       const todayDateKey = new Date().toDateString();
       const existingDate = localStorage.getItem('aastha_notification_date_key');
       if (existingDate !== todayDateKey) {
+        const merged = [...savedReports, ...sampleNotifications];
         localStorage.setItem('aastha_notification_date_key', todayDateKey);
-        localStorage.setItem(NOTIFICATION_HISTORY_KEY, JSON.stringify(sampleNotifications));
-        return sampleNotifications;
+        localStorage.setItem(NOTIFICATION_HISTORY_KEY, JSON.stringify(merged));
+        return merged;
       }
       const existing = localStorage.getItem(NOTIFICATION_HISTORY_KEY);
       if (!existing) {
-        localStorage.setItem(NOTIFICATION_HISTORY_KEY, JSON.stringify(sampleNotifications));
-        return sampleNotifications;
+        const merged = [...savedReports, ...sampleNotifications];
+        localStorage.setItem(NOTIFICATION_HISTORY_KEY, JSON.stringify(merged));
+        return merged;
       }
-      return JSON.parse(existing);
+      const parsed: DivineNotification[] = JSON.parse(existing);
+      const existingIds = new Set(parsed.map((p) => p.id));
+      const missingReports = savedReports.filter((r) => !existingIds.has(r.id));
+      return [...missingReports, ...parsed];
     } catch {
-      return sampleNotifications;
+      return [...savedReports, ...sampleNotifications];
     }
   }
 

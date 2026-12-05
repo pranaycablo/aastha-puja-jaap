@@ -178,12 +178,20 @@ export const App: React.FC = () => {
   const [showSiddhiCertModal, setShowSiddhiCertModal] = useState<boolean>(false);
 
   // 4. Modals State
-  const [showOnboarding, setShowOnboarding] = useState<boolean>(!userProfile.isProfileSet);
+  const [showOnboarding, setShowOnboarding] = useState<boolean>(() => {
+    try {
+      const langChosen = localStorage.getItem('divya_jaap_language_chosen') === 'true';
+      if (langChosen || userProfile.isProfileSet) return false;
+    } catch {
+      // ignore
+    }
+    return !userProfile.isProfileSet;
+  });
   const [isEditingProfile, setIsEditingProfile] = useState<boolean>(false);
   const [showRewardAd, setShowRewardAd] = useState<boolean>(false);
   const [showNotifications, setShowNotifications] = useState<boolean>(false);
   const [unreadNotifications, setUnreadNotifications] = useState<number>(() => {
-    return notificationEngine.getUnreadCount() || 2;
+    return notificationEngine.getUnreadCount();
   });
   const [showKundaliModal, setShowKundaliModal] = useState<boolean>(false);
   const [kundaliInitialTab, setKundaliInitialTab] = useState<JyotishTabType>('kundali');
@@ -1207,13 +1215,15 @@ export const App: React.FC = () => {
           )}
         </main>
 
-        {/* Fixed 5-Tab Royal Spiritual Bottom Navigation Bar */}
-        <BottomNavBar
-          activeTab={activeTab}
-          onTabChange={handleTabChange}
-          language={userProfile.language}
-          unreadAlertsCount={2}
-        />
+        {/* Fixed 5-Tab Royal Spiritual Bottom Navigation Bar (hidden during onboarding) */}
+        {!showOnboarding && !isEditingProfile && (
+          <BottomNavBar
+            activeTab={activeTab}
+            onTabChange={handleTabChange}
+            language={userProfile.language}
+            unreadAlertsCount={unreadNotifications}
+          />
+        )}
 
         {/* Intermediate Gate: Full Screen Rewarded Ad */}
         {showRewardAd && (

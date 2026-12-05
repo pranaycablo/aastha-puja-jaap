@@ -66,19 +66,27 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
 
   const getChalisaSiddhiMantra = (deity?: string, id?: string) => {
     const key = `${deity || ''} ${id || ''}`.toLowerCase();
+    if (key.includes('gayatri')) return '॥ ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात् ॥';
+    if (key.includes('bhairav')) return '॥ ॐ ह्रीं बं बटुकाय आपदुद्धारणाय कुरु कुरु बटुकाय ह्रीं ॥';
     if (key.includes('hanuman')) return '॥ श्री राम जय राम जय जय राम ॥';
     if (key.includes('shiva') || key.includes('rudra') || key.includes('gorakh')) return '॥ ॐ नमः शिवाय ॥';
     if (key.includes('ganesh')) return '॥ ॐ गं गणपतये नमः ॥';
-    if (key.includes('durga') || key.includes('devi') || key.includes('kali') || key.includes('santoshi') || key.includes('sheetla') || key.includes('tulsi') || key.includes('ganga')) return '॥ सर्वमंगल मांगल्ये शिवे सर्वार्थ साधिके । शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तुते ॥';
+    if (key.includes('baglamukhi')) return '॥ ॐ ह्लीं बगलामुखी सर्वदुष्टानां वाचं मुखं पदं स्तम्भय जिह्वां कीलय बुद्धिं विनाशय ह्लीं ॐ स्वाहा ॥';
+    if (key.includes('tulsi')) return '॥ ॐ नमो भगवते तुलसीदेव्यै नमः ॥';
+    if (key.includes('durga') || key.includes('devi') || key.includes('kali') || key.includes('santoshi') || key.includes('sheetla') || key.includes('ganga')) return '॥ सर्वमंगल मांगल्ये शिवे सर्वार्थ साधिके । शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तुते ॥';
     if (key.includes('lakshmi')) return '॥ ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद ॥';
     if (key.includes('saraswati')) return '॥ ॐ ऐं सरस्वत्यै नमः ॥';
-    if (key.includes('shani')) return '॥ ॐ शं शनैश्चराय नमः ॥';
     if (key.includes('surya')) return '॥ ॐ घृणि सूर्याय नमः ॥';
+    if (key.includes('shani')) return '॥ ॐ शं शनैश्चराय नमः ॥';
+    if (key.includes('navgraha')) return '॥ ॐ ब्रह्मा मुरारिस्त्रिपुरान्तकारी भानुः शशी भूमिसुतो बुधश्च ॥';
     if (key.includes('khatu')) return '॥ ॐ श्री श्याम देवाय नमः ॥';
-    if (key.includes('krishna') || key.includes('radha')) return '॥ ॐ नमो भगवते वासुदेवाय ॥';
+    if (key.includes('vishwakarma')) return '॥ ॐ विश्वकर्मणे नमः ॥';
+    if (key.includes('parashuram')) return '॥ ॐ जामदग्न्याय विद्महे महावीराय धीमहि तन्नो परशुरामः प्रचोदयात् ॥';
+    if (key.includes('dattatreya')) return '॥ ॐ द्रां दत्तात्रेयाय नमः ॥';
+    if (key.includes('krishna') || key.includes('radha') || key.includes('vishnu')) return '॥ ॐ नमो भगवते वासुदेवाय ॥';
     if (key.includes('ram')) return '॥ श्री राम जय राम जय जय राम ॥';
     if (key.includes('kuber')) return '॥ ॐ यक्षाय कुबेराय वैश्रवणाय धनधान्याधिपतये नमः ॥';
-    return '॥ ॐ नमो भगवते वासुदेवाय ॥';
+    return '॥ ॐ तत् सत् ॥';
   };
 
   const isKatha = activeChalisa?.id?.startsWith('katha-');
@@ -175,25 +183,25 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
             />
           </div>
 
-          {/* Quick Horizontal Chips */}
-          <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
-            {filteredList.map((c) => {
-              const isSelected = c.id === selectedChalisaId;
-              return (
-                <button
-                  key={c.id}
-                  onClick={() => handleSelectChalisa(c)}
-                  className={`px-2.5 py-1 rounded-xl text-xs font-bold shrink-0 transition-all flex items-center gap-1 ${
-                    isSelected
-                      ? 'bg-orange-600 text-white shadow-xs ring-1 ring-orange-400'
-                      : 'bg-white text-orange-950 border border-orange-200 hover:bg-orange-100'
-                  }`}
-                >
-                  <span>🔱</span>
-                  <span className="truncate max-w-[120px]">{c.name.replace('श्री ', '').replace(' चालीसा', '')}</span>
-                </button>
-              );
-            })}
+          {/* Dropdown Selector so all Chalisas are clearly visible */}
+          <div>
+            <label className="text-[11px] font-black text-orange-900 block mb-1">
+              {isHi ? `चालीसा चुनें (${filteredList.length} उपलब्ध):` : `Select Chalisa (${filteredList.length} available):`}
+            </label>
+            <select
+              value={activeChalisa?.id || ''}
+              onChange={(e) => {
+                const found = filteredList.find((c) => c.id === e.target.value);
+                if (found) handleSelectChalisa(found);
+              }}
+              className="w-full px-3 py-2 rounded-xl border-2 border-orange-300 bg-white text-xs sm:text-sm font-black text-orange-950 focus:outline-none focus:ring-2 focus:ring-orange-500 shadow-2xs"
+            >
+              {filteredList.map((c) => (
+                <option key={c.id} value={c.id}>
+                  🔱 {c.name}
+                </option>
+              ))}
+            </select>
           </div>
         </div>
 

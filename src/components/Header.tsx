@@ -33,23 +33,23 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="w-full bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] border-b-2 border-amber-400/90 shadow-[0_4px_20px_rgba(124,45,18,0.3)] text-white sticky top-0 z-40 select-none pt-[env(safe-area-inset-top,0px)]">
-      <div className="max-w-xl mx-auto px-3.5 sm:px-4 py-2 sm:py-2.5 flex items-center justify-between">
+      <div className="max-w-xl mx-auto px-2.5 sm:px-4 py-2 sm:py-2.5 flex items-center justify-between gap-2">
         {/* High Contrast Ultra-Recognizable Sanatan Logo & Branding */}
-        <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <div className="flex items-center gap-2 sm:gap-3 flex-1 min-w-0 overflow-hidden">
           {/* Pro 3D Satvik Logo Emblem with 24K Gold Bezel */}
           <div className="relative shrink-0 transition-transform active:scale-95">
             <img
               src="/logo.png?v=5"
               alt="Aastha : Puja Jaap"
-              className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-2xl drop-shadow-[0_4px_14px_rgba(0,0,0,0.5)] filter contrast-105"
+              className="w-9 h-9 sm:w-11 sm:h-11 object-contain rounded-2xl drop-shadow-[0_4px_14px_rgba(0,0,0,0.5)] filter contrast-105"
             />
           </div>
-          <div className="flex flex-col justify-center min-w-0">
-            <div className="flex items-center gap-1.5 leading-normal">
-              <h1 className="text-xl sm:text-2xl font-black tracking-wide text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-tight">
+          <div className="flex flex-col justify-center min-w-0 overflow-hidden">
+            <div className="flex items-center gap-1 sm:gap-1.5 leading-normal min-w-0">
+              <h1 className="text-base sm:text-2xl font-black tracking-wide text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] leading-tight truncate">
                 {localize('आस्था', 'Aastha')}
               </h1>
-              <span className="px-1.5 py-0.5 rounded-full bg-gradient-to-r from-yellow-300 via-amber-400 to-amber-500 text-stone-950 font-black text-[10px] sm:text-xs tracking-wider shadow-sm border border-yellow-200 uppercase shrink-0 leading-tight">
+              <span className="px-1.5 py-0.5 rounded-full bg-gradient-to-r from-yellow-300 via-amber-400 to-amber-500 text-stone-950 font-black text-[9px] sm:text-xs tracking-wider shadow-sm border border-yellow-200 uppercase shrink-0 leading-tight whitespace-nowrap">
                 {localize('पूजा जाप', 'Puja Jaap')}
               </span>
             </div>
@@ -57,7 +57,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* High Contrast Language, Notification, Seva & Profile Buttons */}
-        <div className="flex items-center gap-1.5 sm:gap-2 relative">
+        <div className="flex items-center gap-1 sm:gap-2 relative shrink-0">
           {/* Primary Language Switcher */}
           <button
             type="button"
