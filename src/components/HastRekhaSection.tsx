@@ -8,6 +8,7 @@ import {
 import { UserProfile } from '../types';
 import { analyzeHands, HandScanAnalysisResult } from '../utils/hastRekhaEngine';
 import { generateHastRekhaPdfReport } from '../utils/hastRekhaPdfEngine';
+import { notificationEngine } from '../utils/notificationEngine';
 import { admobService } from '../utils/admobService';
 import { audioEngine } from '../utils/audioEngine';
 import {
@@ -29,7 +30,11 @@ import {
   Zap,
   Lock,
   ArrowRight,
-  X
+  X,
+  QrCode,
+  Copy,
+  Check,
+  Unlock
 } from 'lucide-react';
 
 interface HastRekhaSectionProps {
@@ -62,6 +67,9 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
 
   // PDF Purchase & Generation Modal State
   const [selectedTier, setSelectedTier] = useState<19 | 197 | null>(null);
+  const [pendingPaymentTier, setPendingPaymentTier] = useState<19 | 197 | null>(null);
+  const [showPaymentModal, setShowPaymentModal] = useState<boolean>(false);
+  const [copiedUpi, setCopiedUpi] = useState<boolean>(false);
   const [isPdfGenerating, setIsPdfGenerating] = useState<boolean>(false);
   const [pdfProgress, setPdfProgress] = useState<number>(0);
   const [pdfStatusText, setPdfStatusText] = useState<string>('');
@@ -156,8 +164,24 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
     audioEngine.playShankh('panchjanya', 0.7);
   };
 
-  // Trigger PDF Generation
+  const handleInitiatePdfPayment = (tier: 19 | 197) => {
+    setPendingPaymentTier(tier);
+    setShowPaymentModal(true);
+  };
+
+  const handleCopyUpi = () => {
+    try {
+      navigator.clipboard?.writeText('aasthapoojajap@naviaxis');
+      setCopiedUpi(true);
+      setTimeout(() => setCopiedUpi(false), 2500);
+    } catch {
+      // ignore
+    }
+  };
+
+  // Trigger PDF Generation after Payment Page confirmation
   const handleGeneratePdf = async (tier: 19 | 197) => {
+    setShowPaymentModal(false);
     let currentAnalysis = analysisResult;
     if (!currentAnalysis) {
       currentAnalysis = analyzeHands(rightHandImage, leftHandImage, userProfile);
@@ -171,7 +195,6 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
     audioEngine.playTempleBell();
 
     try {
-      await admobService.showRewardedAd(async () => {});
       await generateHastRekhaPdfReport({
         tierPrice: tier,
         userProfile,
@@ -183,6 +206,33 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
           setPdfStatusText(msg);
         }
       });
+
+      // Save report into In-App Notification Center for unlimited reading & re-download
+      const userName = userProfile?.name?.trim() || 'साधक';
+      const title = tier === 197 ? 'सम्पूर्ण हस्तरेखा महा-संहिता' : 'विस्तृत हस्तरेखा फलदीपिका';
+      const summaryLines: string[] = [
+        `हस्त तत्व: ${currentAnalysis.elementNameHi} (${currentAnalysis.handTypeHi}) • कर्म-प्रारब्ध संतुलन: ${currentAnalysis.karmaVsDestinyScore}%`,
+        currentAnalysis.karmaNarrativeHi ? `दायाँ हाथ (कर्म): ${currentAnalysis.karmaNarrativeHi}` : '',
+        currentAnalysis.destinyNarrativeHi ? `बायाँ हाथ (प्रारब्ध): ${currentAnalysis.destinyNarrativeHi}` : '',
+        currentAnalysis.lifeLine?.descriptionHi ? `जीवन रेखा (${currentAnalysis.lifeLine.vitalityScore}%): ${currentAnalysis.lifeLine.descriptionHi}` : '',
+        currentAnalysis.headLine?.descriptionHi ? `मस्तिष्क रेखा (${currentAnalysis.headLine.focusScore}%): ${currentAnalysis.headLine.descriptionHi}` : '',
+        currentAnalysis.heartLine?.descriptionHi ? `हृदय रेखा (${currentAnalysis.heartLine.emotionalScore}%): ${currentAnalysis.heartLine.descriptionHi}` : '',
+        currentAnalysis.fateLine?.descriptionHi ? `भाग्य रेखा (${currentAnalysis.fateLine.fortuneScore}%): ${currentAnalysis.fateLine.descriptionHi}` : '',
+        currentAnalysis.lifeLine?.remedyHi ? `प्रमुख उपाय: ${currentAnalysis.lifeLine.remedyHi}` : 'नित्य प्रातः सूर्य को जल अर्पित करें एवं इष्ट मंत्र का जप करें।'
+      ].filter(Boolean);
+
+      notificationEngine.addSavedPdfReportNotification({
+        reportType: 'hast_rekha',
+        tier,
+        title,
+        userName,
+        generatedAt: new Date().toLocaleString('hi-IN'),
+        summaryLines,
+        analysisData: currentAnalysis,
+        rightHandImage,
+        leftHandImage,
+      });
+
       setDownloadReady(true);
       audioEngine.playShankh('panchjanya', 0.7);
     } catch (err) {
@@ -327,66 +377,8 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
               </button>
             </div>
 
-            {/* DUAL HAND UPLOAD GRID */}
+            {/* DUAL HAND UPLOAD GRID (Left on Left side, Right on Right side) */}
             <div className="grid grid-cols-2 gap-3">
-              {/* RIGHT HAND CARD */}
-              <div className="bg-white rounded-xl border-2 border-dashed border-orange-300 p-2.5 flex flex-col items-center text-center relative overflow-hidden group">
-                <span className="text-xs font-black uppercase tracking-wider text-orange-900 bg-orange-100 px-2 py-0.5 rounded-full mb-1">
-                  ✋ {isHi ? 'दायाँ हाथ (Right)' : 'Right Hand'}
-                </span>
-                <span className="text-xs text-orange-700 font-medium mb-2">
-                  {isHi ? 'कर्म • वर्तमान जीवन' : 'Karma & Present'}
-                </span>
-
-                {rightHandImage ? (
-                  <div className="relative w-full aspect-[3/4] rounded-lg overflow-hidden border border-orange-200 mb-2">
-                    <img
-                      src={rightHandImage}
-                      alt="Right Palm"
-                      className="w-full h-full object-cover"
-                    />
-                    <button
-                      type="button"
-                      onClick={() => setRightHandImage(null)}
-                      className="absolute top-1 right-1 bg-black/60 hover:bg-black/80 text-white rounded-full p-1"
-                      title="हटाएं"
-                    >
-                      <X className="w-3.5 h-3.5" />
-                    </button>
-                  </div>
-                ) : (
-                  <div
-                    onClick={() => rightInputRef.current?.click()}
-                    className="w-full aspect-[3/4] bg-orange-50/50 hover:bg-orange-100/50 rounded-lg border border-dashed border-orange-200 flex flex-col items-center justify-center p-2 cursor-pointer transition-all mb-2"
-                  >
-                    <Camera className="w-6 h-6 text-orange-500 mb-1" />
-                    <span className="text-xs font-bold text-orange-900">
-                      {isHi ? 'कैमरा / गैलरी' : 'Camera / Gallery'}
-                    </span>
-                    <span className="text-xs text-orange-600 mt-0.5">
-                      {isHi ? 'टैप करके चुनें' : 'Tap to upload'}
-                    </span>
-                  </div>
-                )}
-
-                <input
-                  type="file"
-                  ref={rightInputRef}
-                  accept="image/*"
-                  capture="environment"
-                  className="hidden"
-                  onChange={(e) => handleImageFileChange(e, 'right')}
-                />
-
-                <button
-                  type="button"
-                  onClick={() => rightInputRef.current?.click()}
-                  className="w-full text-xs font-bold bg-orange-50 hover:bg-orange-100 text-orange-900 py-1 rounded border border-orange-200"
-                >
-                  {rightHandImage ? (isHi ? 'फोटो बदलें' : 'Change') : (isHi ? 'फोटो अपलोड' : 'Upload')}
-                </button>
-              </div>
-
               {/* LEFT HAND CARD */}
               <div className="bg-white rounded-xl border-2 border-dashed border-sky-300 p-2.5 flex flex-col items-center text-center relative overflow-hidden group">
                 <span className="text-xs font-black uppercase tracking-wider text-sky-900 bg-sky-100 px-2 py-0.5 rounded-full mb-1">
@@ -442,6 +434,64 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
                   className="w-full text-xs font-bold bg-sky-50 hover:bg-sky-100 text-sky-900 py-1 rounded border border-sky-200"
                 >
                   {leftHandImage ? (isHi ? 'फोटो बदलें' : 'Change') : (isHi ? 'फोटो अपलोड' : 'Upload')}
+                </button>
+              </div>
+
+              {/* RIGHT HAND CARD */}
+              <div className="bg-white rounded-xl border-2 border-dashed border-orange-300 p-2.5 flex flex-col items-center text-center relative overflow-hidden group">
+                <span className="text-xs font-black uppercase tracking-wider text-orange-900 bg-orange-100 px-2 py-0.5 rounded-full mb-1">
+                  ✋ {isHi ? 'दायाँ हाथ (Right)' : 'Right Hand'}
+                </span>
+                <span className="text-xs text-orange-700 font-medium mb-2">
+                  {isHi ? 'कर्म • वर्तमान जीवन' : 'Karma & Present'}
+                </span>
+
+                {rightHandImage ? (
+                  <div className="relative w-full aspect-[3/4] rounded-lg overflow-hidden border border-orange-200 mb-2">
+                    <img
+                      src={rightHandImage}
+                      alt="Right Palm"
+                      className="w-full h-full object-cover"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setRightHandImage(null)}
+                      className="absolute top-1 right-1 bg-black/60 hover:bg-black/80 text-white rounded-full p-1"
+                      title="हटाएं"
+                    >
+                      <X className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                ) : (
+                  <div
+                    onClick={() => rightInputRef.current?.click()}
+                    className="w-full aspect-[3/4] bg-orange-50/50 hover:bg-orange-100/50 rounded-lg border border-dashed border-orange-200 flex flex-col items-center justify-center p-2 cursor-pointer transition-all mb-2"
+                  >
+                    <Camera className="w-6 h-6 text-orange-500 mb-1" />
+                    <span className="text-xs font-bold text-orange-900">
+                      {isHi ? 'कैमरा / गैलरी' : 'Camera / Gallery'}
+                    </span>
+                    <span className="text-xs text-orange-600 mt-0.5">
+                      {isHi ? 'टैप करके चुनें' : 'Tap to upload'}
+                    </span>
+                  </div>
+                )}
+
+                <input
+                  type="file"
+                  ref={rightInputRef}
+                  accept="image/*"
+                  capture="environment"
+                  className="hidden"
+                  onChange={(e) => handleImageFileChange(e, 'right')}
+                />
+
+                <button
+                  type="button"
+                  onClick={() => rightInputRef.current?.click()}
+                  className="w-full text-xs font-bold bg-orange-50 hover:bg-orange-100 text-orange-900 py-1 rounded border border-orange-200"
+                >
+                  {rightHandImage ? (isHi ? 'फोटो बदलें' : 'Change') : (isHi ? 'फोटो अपलोड' : 'Upload')}
                 </button>
               </div>
             </div>
@@ -809,7 +859,7 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
                     <button
                       type="button"
                       disabled={isPdfGenerating}
-                      onClick={() => handleGeneratePdf(19)}
+                      onClick={() => handleInitiatePdfPayment(19)}
                       className="w-full py-2 px-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-black text-xs shadow-xs transition-all flex items-center justify-center gap-1.5 active:scale-98"
                     >
                       <Download className="w-3.5 h-3.5" />
@@ -848,13 +898,84 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
                     <button
                       type="button"
                       disabled={isPdfGenerating}
-                      onClick={() => handleGeneratePdf(197)}
+                      onClick={() => handleInitiatePdfPayment(197)}
                       className="w-full py-2.5 px-3 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white font-black text-xs shadow-md transition-all flex items-center justify-center gap-1.5 active:scale-98"
                     >
                       <Sparkles className="w-3.5 h-3.5 text-amber-200" />
                       <span>{isHi ? '₹197 में सम्पूर्ण रिपोर्ट प्राप्त करें' : 'Get Complete Treatise for ₹197'}</span>
                     </button>
                   </div>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* PAYMENT MODAL BEFORE PDF GENERATION */}
+          {showPaymentModal && pendingPaymentTier && (
+            <div className="fixed inset-0 z-[70] bg-black/75 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn">
+              <div className="bg-[#FFFDF9] border-2 border-orange-400 rounded-3xl max-w-sm w-full p-5 shadow-2xl space-y-3.5 text-center relative select-none">
+                <button
+                  type="button"
+                  onClick={() => setShowPaymentModal(false)}
+                  className="absolute top-3 right-3 p-1 rounded-full hover:bg-orange-100 text-gray-500"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+
+                <div>
+                  <span className="text-xs font-black uppercase text-orange-800 tracking-wider">
+                    {isHi ? 'सनातन आध्यात्मिक सेवा' : 'Sanstha Seva & Unlock'}
+                  </span>
+                  <h3 className="text-base font-black text-orange-950 mt-0.5">
+                    {pendingPaymentTier === 197
+                      ? (isHi ? 'सम्पूर्ण हस्तरेखा महा-संहिता' : 'Complete Master Palm Treatise')
+                      : (isHi ? 'विस्तृत हस्तरेखा फलदीपिका' : 'Detailed Palmistry Report')}
+                  </h3>
+                  <div className="inline-block px-3 py-1 rounded-full bg-orange-100 text-orange-950 font-black text-sm border border-orange-300 mt-1">
+                    {isHi ? `सहयोग राशि: ₹${pendingPaymentTier} • सम्पूर्ण PDF` : `Fee: ₹${pendingPaymentTier} • Full PDF`}
+                  </div>
+                </div>
+
+                <div className="p-2.5 bg-white border-2 border-orange-300 rounded-2xl shadow-sm inline-block mx-auto">
+                  <img
+                    src={`https://api.qrserver.com/v1/create-qr-code/?size=250x250&margin=8&data=${encodeURIComponent(`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingPaymentTier}&tn=HastRekha%20Report&cu=INR`)}`}
+                    alt="UPI QR Code"
+                    className="w-44 h-44 object-contain mx-auto rounded-xl"
+                  />
+                  <span className="text-[11px] font-bold text-gray-500 block mt-1">
+                    {isHi ? 'किसी भी UPI ऐप से स्कैन करें' : 'Scan via Any UPI App'}
+                  </span>
+                </div>
+
+                <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
+                  <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthapoojajap@naviaxis</span>
+                  <button
+                    type="button"
+                    onClick={handleCopyUpi}
+                    className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1"
+                  >
+                    {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
+                    <span>{copiedUpi ? (isHi ? 'कॉपी हुआ' : 'Copied') : (isHi ? 'कॉपी' : 'Copy')}</span>
+                  </button>
+                </div>
+
+                <div className="space-y-2 pt-1">
+                  <a
+                    href={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingPaymentTier}&tn=HastRekha%20Report&cu=INR`}
+                    className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-sm hover:from-emerald-700 hover:to-green-700 active:scale-95 transition-all flex items-center justify-center gap-1.5"
+                  >
+                    <QrCode className="w-4 h-4" />
+                    <span>{isHi ? `UPI ऐप से ₹${pendingPaymentTier} सहयोग करें` : `Pay ₹${pendingPaymentTier} via UPI`}</span>
+                  </a>
+
+                  <button
+                    type="button"
+                    onClick={() => handleGeneratePdf(pendingPaymentTier)}
+                    className="w-full py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-md hover:from-orange-700 hover:to-amber-700 active:scale-95 transition-all flex items-center justify-center gap-1.5"
+                  >
+                    <Unlock className="w-4 h-4" />
+                    <span>{isHi ? 'सहयोग पूर्ण • PDF डाउनलोड व ऐप में सेव करें' : 'Payment Done • Download & Save PDF'}</span>
+                  </button>
                 </div>
               </div>
             </div>

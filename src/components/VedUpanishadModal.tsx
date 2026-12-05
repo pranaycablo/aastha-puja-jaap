@@ -148,28 +148,26 @@ export const VedUpanishadModal: React.FC<VedUpanishadModalProps> = ({
           </button>
         </div>
 
-        {/* HORIZONTAL HYMNS SELECTOR */}
-        <div className="p-2 bg-orange-50 border-b border-orange-200 flex items-center gap-1.5 overflow-x-auto scrollbar-none">
-          {currentList.map((item) => {
-            const isSelected = item.id === selectedItemId;
-            return (
-              <button
-                key={item.id}
-                onClick={() => {
-                  ttsEngine.stop();
-                  setIsPlayingAudio(false);
-                  setSelectedItemId(item.id);
-                }}
-                className={`px-2.5 py-1 rounded-xl text-xs font-bold shrink-0 transition-all ${
-                  isSelected
-                    ? 'bg-orange-600 text-white shadow-xs ring-1 ring-orange-400'
-                    : 'bg-white text-orange-950 border border-orange-200 hover:bg-orange-100'
-                }`}
-              >
-                <span className="truncate max-w-[140px]">{item.name}</span>
-              </button>
-            );
-          })}
+        {/* DROPDOWN HYMNS SELECTOR */}
+        <div className="p-2.5 bg-orange-50 border-b border-orange-200">
+          <label className="text-[11px] font-black text-orange-900 block mb-1">
+            {isHi ? `वेद सूक्त / उपनिषद चुनें (${currentList.length} उपलब्ध):` : `Select Ved / Upanishad (${currentList.length} available):`}
+          </label>
+          <select
+            value={selectedItemId}
+            onChange={(e) => {
+              ttsEngine.stop();
+              setIsPlayingAudio(false);
+              setSelectedItemId(e.target.value);
+            }}
+            className="w-full px-3 py-2 rounded-xl border-2 border-orange-300 bg-white text-xs sm:text-sm font-black text-orange-950 focus:outline-none focus:ring-2 focus:ring-orange-500 shadow-2xs"
+          >
+            {currentList.map((item) => (
+              <option key={item.id} value={item.id}>
+                🕉️ {item.name}
+              </option>
+            ))}
+          </select>
         </div>
 
         {/* VED / UPANISHAD CONTENT VIEWER */}

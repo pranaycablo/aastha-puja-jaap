@@ -1,6 +1,7 @@
 ﻿import React, { useState, useEffect } from 'react';
 import { UserProfile, LanguageCode, MantraItem } from '../types';
-import { notificationEngine, DivineNotification, NotificationCategory } from '../utils/notificationEngine';
+import { notificationEngine, DivineNotification, NotificationCategory, SavedPdfReportPayload } from '../utils/notificationEngine';
+import { generateHastRekhaPdfReport } from '../utils/hastRekhaPdfEngine';
 import { AdMobNativeCard } from './AdMobNativeCard';
 import {
   Bell,
@@ -12,7 +13,9 @@ import {
   ShieldCheck,
   Clock,
   Trash2,
-  CheckCircle2
+  CheckCircle2,
+  Download,
+  BookOpen
 } from 'lucide-react';
 
 interface NotificationCenterModalProps {
@@ -37,6 +40,8 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
   const [activeCategory, setActiveCategory] = useState<NotificationCategory>('all');
   const [permissionGranted, setPermissionGranted] = useState<boolean>(true);
   const [isRequesting, setIsRequesting] = useState<boolean>(false);
+  const [activeReportViewer, setActiveReportViewer] = useState<SavedPdfReportPayload | null>(null);
+  const [isRedownloading, setIsRedownloading] = useState<boolean>(false);
 
   useEffect(() => {
     // Load notification history
@@ -72,6 +77,10 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
   const handleNotificationClick = (item: DivineNotification) => {
     notificationEngine.markAsRead(item.id);
     setNotifications((prev) => prev.map((n) => (n.id === item.id ? { ...n, read: true } : n)));
+    if (item.actionType === 'pdf_report' && item.pdfReportPayload) {
+      setActiveReportViewer(item.pdfReportPayload);
+      return;
+    }
     onClose();
     if (item.actionType === 'aaj_ka_din' && onOpenAajKaDin) {
       onOpenAajKaDin();
@@ -79,6 +88,23 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
       onOpenChalisa();
     } else {
       onStartJaapFromNotification(item.suggestedMantra);
+    }
+  };
+
+  const handleRedownloadPdf = async (payload: SavedPdfReportPayload) => {
+    try {
+      setIsRedownloading(true);
+      await generateHastRekhaPdfReport({
+        userProfile,
+        analysis: payload.analysisData,
+        tierPrice: payload.tier,
+        rightHandImage: payload.rightHandImage || null,
+        leftHandImage: payload.leftHandImage || null,
+      });
+    } catch {
+      alert(isHindi ? 'PDF डाउनलोड करने में समस्या आई।' : 'Failed to re-download PDF.');
+    } finally {
+      setIsRedownloading(false);
     }
   };
 
@@ -177,6 +203,18 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
           >
             🪐 {isHindi ? 'पंचांग व ग्रह' : 'Astrology'}
           </button>
+
+          <button
+            type="button"
+            onClick={() => setActiveCategory('report')}
+            className={`px-3 py-1.5 rounded-xl font-black text-xs shrink-0 transition-all ${
+              activeCategory === 'report'
+                ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white shadow-xs'
+                : 'bg-white/80 text-orange-950 border border-amber-200 hover:bg-orange-100/50'
+            }`}
+          >
+            📜 {isHindi ? 'मेरी PDF रिपोर्ट' : 'Saved PDFs'}
+          </button>
         </div>
 
         {/* Permission Banner if not enabled */}
@@ -237,10 +275,14 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
         {/* Notifications Scroll List */}
         <div className="flex-1 overflow-y-auto p-3 sm:p-4 space-y-3 scrollbar-thin">
           {filteredNotifications.length === 0 ? (
-            <div className="text-center py-12 space-y-2">
+            <div className="text-center py-12 space-y-2 px-4">
               <span className="text-4xl block">🪔</span>
-              <p className="text-xs font-bold text-gray-500">
-                {isHindi ? 'इस श्रेणी में कोई नई सूचना नहीं है।' : 'No notifications in this category.'}
+              <p className="text-xs font-bold text-gray-600 leading-relaxed">
+                {!userProfile.isProfileSet && activeCategory !== 'report'
+                  ? (isHindi
+                      ? 'अभी आपका प्रोफ़ाइल विवरण दर्ज नहीं है। जब आप अपना नाम, जन्म विवरण व इष्ट देव दर्ज करेंगे, तब आपके लिए जाप व मुहूर्त सूचनाएं सक्रिय होंगी।'
+                      : 'Profile details are not set yet. Personalized Jaap & Muhurta notifications activate once you enter your details.')
+                  : (isHindi ? 'इस श्रेणी में कोई नई सूचना नहीं है।' : 'No notifications in this category.')}
               </p>
             </div>
           ) : (
@@ -278,7 +320,7 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
                     {item.body}
                   </p>
 
-                  <div className="flex items-center justify-between border-t border-amber-200/60 pt-2.5">
+                  <div className="flex items-center justify-between gap-2 border-t border-amber-200/60 pt-2.5 flex-wrap">
                     <span className="text-xs font-black px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300/60 uppercase tracking-wider">
                       {item.muhurtaType === 'brahma'
                         ? (isHindi ? 'ब्रह्म मुहूर्त' : 'Brahma Muhurta')
@@ -290,15 +332,39 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
                         ? (isHindi ? 'अखंड साधना' : 'Streak Guard')
                         : item.muhurtaType === 'shayan'
                         ? (isHindi ? 'रात्रि शांति' : 'Night Peace')
+                        : item.muhurtaType === 'pdf_report'
+                        ? (isHindi ? 'सेव की गई PDF' : 'Saved PDF')
                         : (isHindi ? 'ग्रह-गोचर' : 'Astrology')}
                     </span>
 
-                    <button
-                      onClick={() => handleNotificationClick(item)}
-                      className="flex items-center gap-1 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-xs hover:brightness-105 active:scale-95 transition-all"
-                    >
-                      <span>{item.actionLabel || (isHindi ? 'अभी शुरू करें ❯' : 'Open ❯')}</span>
-                    </button>
+                    {item.actionType === 'pdf_report' && item.pdfReportPayload ? (
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => handleNotificationClick(item)}
+                          className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 font-black text-xs border border-amber-300 active:scale-95 transition-all"
+                        >
+                          <BookOpen className="w-3.5 h-3.5" />
+                          <span>{isHindi ? 'ऐप में पढ़ें' : 'Read'}</span>
+                        </button>
+                        <button
+                          type="button"
+                          disabled={isRedownloading}
+                          onClick={() => handleRedownloadPdf(item.pdfReportPayload!)}
+                          className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-xs hover:brightness-105 active:scale-95 transition-all"
+                        >
+                          <Download className="w-3.5 h-3.5" />
+                          <span>{isHindi ? 'PDF डाउनलोड' : 'Download'}</span>
+                        </button>
+                      </div>
+                    ) : (
+                      <button
+                        onClick={() => handleNotificationClick(item)}
+                        className="flex items-center gap-1 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-xs hover:brightness-105 active:scale-95 transition-all"
+                      >
+                        <span>{item.actionLabel || (isHindi ? 'अभी शुरू करें ❯' : 'Open ❯')}</span>
+                      </button>
+                    )}
                   </div>
                 </div>
 
@@ -328,6 +394,58 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
           </button>
         </div>
       </div>
+
+      {/* IN-APP SAVED PDF REPORT READER MODAL */}
+      {activeReportViewer && (
+        <div className="fixed inset-0 z-[70] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 animate-fadeIn">
+          <div className="bg-[#FFFDF9] w-full max-w-lg max-h-[88dvh] rounded-3xl border-2 border-amber-400 shadow-2xl flex flex-col overflow-hidden">
+            <div className="bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white p-4 flex items-center justify-between">
+              <div className="min-w-0">
+                <h3 className="text-sm sm:text-base font-black truncate">
+                  📜 {activeReportViewer.title}
+                </h3>
+                <p className="text-[11px] text-amber-200 font-bold">
+                  {activeReportViewer.userName} • {activeReportViewer.generatedAt}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setActiveReportViewer(null)}
+                className="p-1.5 rounded-full hover:bg-white/20 text-amber-200 shrink-0"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            <div className="flex-1 overflow-y-auto p-4 space-y-2.5 text-xs sm:text-sm text-stone-800 leading-relaxed">
+              {activeReportViewer.summaryLines.map((line, i) => (
+                <div key={i} className="p-3 rounded-2xl bg-amber-50/90 border border-amber-200 font-medium">
+                  {line}
+                </div>
+              ))}
+            </div>
+
+            <div className="p-3 bg-orange-50 border-t border-amber-200 flex items-center justify-between gap-2">
+              <button
+                type="button"
+                onClick={() => setActiveReportViewer(null)}
+                className="px-4 py-2 rounded-xl bg-white border border-orange-300 text-orange-950 font-black text-xs"
+              >
+                {isHindi ? 'बंद करें' : 'Close'}
+              </button>
+              <button
+                type="button"
+                disabled={isRedownloading}
+                onClick={() => handleRedownloadPdf(activeReportViewer)}
+                className="px-4 py-2 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-md flex items-center gap-1.5 active:scale-95"
+              >
+                <Download className="w-4 h-4" />
+                <span>{isRedownloading ? (isHindi ? 'बन रहा है...' : 'Generating...') : (isHindi ? 'PDF डाउनलोड करें' : 'Download PDF')}</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

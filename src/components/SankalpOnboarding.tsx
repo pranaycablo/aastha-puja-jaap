@@ -185,21 +185,21 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 select-none animate-fadeIn">
-      <div className="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-orange-200 overflow-hidden flex flex-col p-5 sm:p-6">
+    <div className="fixed inset-0 z-[80] overflow-y-auto bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] select-none animate-fadeIn">
+      <div className="bg-white w-full max-w-md max-h-[88dvh] rounded-3xl shadow-2xl border border-orange-200 overflow-hidden flex flex-col p-4 sm:p-6">
         {/* ================= PAGE 1: LANGUAGE SELECTION ================= */}
         {currentStep === 0 && (
-          <div className="flex flex-col">
+          <div className="flex flex-col min-h-0 flex-1">
             {/* Top Satvik Logo & Header */}
-            <div className="text-center mb-4 flex flex-col items-center">
-              <div className="w-16 h-16 rounded-2xl p-0.5 bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-500 shadow-md ring-2 ring-yellow-200/90 mb-2">
+            <div className="text-center mb-3 flex flex-col items-center shrink-0">
+              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl p-0.5 bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-500 shadow-md ring-2 ring-yellow-200/90 mb-2">
                 <img
                   src="/logo.png?v=5"
                   alt="Aastha Logo"
                   className="w-full h-full object-contain rounded-2xl drop-shadow-md"
                 />
               </div>
-              <h1 className="text-xl sm:text-2xl font-black text-gray-900 tracking-tight">
+              <h1 className="text-lg sm:text-2xl font-black text-gray-900 tracking-tight">
                 Language / भाषा चुनें
               </h1>
               <p className="text-xs text-amber-800 font-bold mt-0.5">
@@ -208,7 +208,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
             </div>
 
             {/* Language Options Grid */}
-            <div className="grid grid-cols-2 gap-2 max-h-[58vh] overflow-y-auto pr-1 scrollbar-thin">
+            <div className="grid grid-cols-2 gap-2 flex-1 min-h-0 max-h-[48dvh] overflow-y-auto pr-1 scrollbar-thin">
               {LANGUAGES.map((item) => {
                 const isSelected = selectedLangId === item.id;
                 return (
@@ -243,14 +243,21 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
               })}
             </div>
 
-            {/* Bottom Next Button */}
-            <div className="pt-4 mt-2 border-t border-gray-100">
+            {/* Bottom Next Button - Always pinned and visible */}
+            <div className="pt-3 mt-2 border-t border-gray-100 shrink-0 bg-white">
               <button
                 type="button"
-                onClick={() => setCurrentStep(1)}
+                onClick={() => {
+                  try {
+                    localStorage.setItem('divya_jaap_language_chosen', 'true');
+                  } catch {
+                    // ignore
+                  }
+                  setCurrentStep(1);
+                }}
                 className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-sm shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-1.5"
               >
-                <span>Next</span>
+                <span>{language === 'hi' ? 'आगे बढ़ें (Next)' : 'Next'}</span>
                 <ChevronRight className="w-4 h-4 stroke-[3]" />
               </button>
             </div>
@@ -380,11 +387,11 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                 </div>
               </div>
 
-              {/* 3. DOB & Birth Time */}
-              <div className="grid grid-cols-2 gap-2">
-                <div>
+              {/* 3. DOB & Birth Time (Stacked on mobile so Year & AM/PM are 100% visible) */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div className="min-w-0">
                   <label className="text-xs font-bold text-gray-700 mb-1 block">
-                    {language === 'hi' ? 'जन्म तिथि' : 'Birth Date'}
+                    {language === 'hi' ? 'जन्म तिथि (DD/MM/YYYY)' : 'Birth Date (DD/MM/YYYY)'}
                   </label>
                   <div className="relative">
                     <Calendar className={`w-4 h-4 stroke-[2.75] absolute left-3 top-3 pointer-events-none ${fieldErrors.dob ? 'text-red-500' : 'text-amber-500'}`} />
@@ -395,21 +402,18 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                         setDob(e.target.value);
                         if (fieldErrors.dob) setFieldErrors((prev) => ({ ...prev, dob: false }));
                       }}
-                      className={`w-full pl-9 pr-2 py-2.5 rounded-xl border text-xs sm:text-sm font-normal transition-all focus:outline-none ${
+                      className={`w-full min-w-0 pl-9 pr-3 py-2.5 rounded-xl border text-sm font-semibold transition-all focus:outline-none ${
                         fieldErrors.dob
                           ? 'border-red-500 ring-2 ring-red-400 bg-red-50/70 text-red-950'
-                          : 'border-gray-200 text-gray-500 focus:text-gray-900 bg-gray-50/50 focus:border-orange-500 focus:ring-1 focus:ring-orange-500'
+                          : 'border-gray-300 text-gray-900 bg-white focus:border-orange-500 focus:ring-1 focus:ring-orange-500'
                       }`}
                     />
                   </div>
-                  <span className="text-xs text-gray-400 font-normal block mt-0.5 pl-1">
-                    DD/MM/YYYY
-                  </span>
                 </div>
 
-                <div>
+                <div className="min-w-0">
                   <label className="text-xs font-bold text-gray-700 mb-1 block">
-                    {language === 'hi' ? 'जन्म समय' : 'Birth Time'}
+                    {language === 'hi' ? 'जन्म समय (AM / PM)' : 'Birth Time (AM / PM)'}
                   </label>
                   <div className="relative">
                     <Clock className="w-4 h-4 text-amber-500 stroke-[2.75] absolute left-3 top-3 pointer-events-none" />
@@ -417,7 +421,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                       type="time"
                       value={birthTime}
                       onChange={(e) => setBirthTime(e.target.value)}
-                      className="w-full pl-9 pr-2 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm font-normal text-gray-500 focus:text-gray-900 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 bg-gray-50/50"
+                      className="w-full min-w-0 pl-9 pr-3 py-2.5 rounded-xl border border-gray-300 text-sm font-semibold text-gray-900 bg-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500"
                     />
                   </div>
                 </div>
