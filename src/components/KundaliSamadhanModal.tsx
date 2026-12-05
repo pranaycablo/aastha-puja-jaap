@@ -1,6 +1,7 @@
 ﻿import React, { useState, useMemo } from 'react';
 import { UserProfile, MantraItem, LanguageCode } from '../types';
 import { generateOfflineKundali, KundaliAnalysis } from '../utils/kundaliEngine';
+import { getNaamRashiFromName } from '../utils/naamRashiEngine';
 import { analyzeMobileNumber } from '../utils/ankaJyotishEngine';
 import {
   SAMASYA_SAMADHAN_ITEMS,
@@ -693,26 +694,56 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                 </button>
               </div>
 
-              {/* RASHI & NAKSHATRA HIGHLIGHT PILLS */}
-              <div className="grid grid-cols-3 gap-1.5 text-center">
-                <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
-                  <span className="text-xs font-bold text-gray-500 uppercase block">{isHi ? 'लग्न' : 'Ascendant'}</span>
-                  <span className="text-xs font-black text-orange-950 block">{kundali.lagnaSign.split('(')[0]}</span>
-                  <span className="text-xs text-orange-700 font-bold">{isHi ? `स्वामी: ${kundali.lagnaLord}` : kundali.lagnaLord}</span>
-                </div>
+              {/* RASHI & NAKSHATRA HIGHLIGHT PILLS (Including Naam Rashi & Janma Chandra Rashi) */}
+              {(() => {
+                const naamRashi = getNaamRashiFromName(userProfile.name);
+                return (
+                  <div className="space-y-1.5">
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 text-center">
+                      {naamRashi && (
+                        <div className="bg-amber-50 border-2 border-amber-400 rounded-2xl p-2 shadow-xs">
+                          <span className="text-[10px] font-black text-amber-800 uppercase block">
+                            {isHi ? 'प्रचलित नाम राशि' : 'Naam Rashi'}
+                          </span>
+                          <span className="text-xs font-black text-orange-950 block">
+                            {naamRashi.rashiShortHi}
+                          </span>
+                          <span className="text-[11px] text-amber-800 font-bold">
+                            {isHi ? `स्वामी: ${naamRashi.lordHi}` : naamRashi.rashiEn}
+                          </span>
+                        </div>
+                      )}
 
-                <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
-                  <span className="text-xs font-bold text-gray-500 uppercase block">{isHi ? 'चन्द्र राशि' : 'Moon Sign'}</span>
-                  <span className="text-xs font-black text-orange-950 block">{kundali.moonSign.split('(')[0]}</span>
-                  <span className="text-xs text-orange-700 font-bold">{isHi ? `स्वामी: ${kundali.moonSignLord}` : kundali.moonSignLord}</span>
-                </div>
+                      <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
+                        <span className="text-[10px] font-bold text-gray-500 uppercase block">
+                          {isHi ? 'जन्म (चन्द्र) राशि' : 'Moon Sign (DOB)'}
+                        </span>
+                        <span className="text-xs font-black text-orange-950 block">{kundali.moonSign.split('(')[0]}</span>
+                        <span className="text-[11px] text-orange-700 font-bold">{isHi ? `स्वामी: ${kundali.moonSignLord}` : kundali.moonSignLord}</span>
+                      </div>
 
-                <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
-                  <span className="text-xs font-bold text-gray-500 uppercase block">{isHi ? 'नक्षत्र' : 'Nakshatra'}</span>
-                  <span className="text-xs font-black text-orange-950 block">{kundali.nakshatra}</span>
-                  <span className="text-xs text-orange-700 font-bold">{isHi ? `चरण: ${kundali.charan}` : `Padas: ${kundali.charan}`}</span>
-                </div>
-              </div>
+                      <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
+                        <span className="text-[10px] font-bold text-gray-500 uppercase block">{isHi ? 'लग्न' : 'Ascendant'}</span>
+                        <span className="text-xs font-black text-orange-950 block">{kundali.lagnaSign.split('(')[0]}</span>
+                        <span className="text-[11px] text-orange-700 font-bold">{isHi ? `स्वामी: ${kundali.lagnaLord}` : kundali.lagnaLord}</span>
+                      </div>
+
+                      <div className="bg-white border border-orange-200 rounded-2xl p-2 shadow-xs">
+                        <span className="text-[10px] font-bold text-gray-500 uppercase block">{isHi ? 'नक्षत्र' : 'Nakshatra'}</span>
+                        <span className="text-xs font-black text-orange-950 block">{kundali.nakshatra}</span>
+                        <span className="text-[11px] text-orange-700 font-bold">{isHi ? `चरण: ${kundali.charan}` : `Padas: ${kundali.charan}`}</span>
+                      </div>
+                    </div>
+                    {naamRashi && (
+                      <p className="text-[11px] text-orange-900/85 bg-orange-50/80 border border-orange-200 rounded-xl px-2.5 py-1 text-center font-medium">
+                        {isHi
+                          ? `नोट: "${userProfile.name}" नाम से आपकी प्रचलित नाम राशि "${naamRashi.rashiShortHi}" है, तथा जन्म तिथि/समय के आधार पर चन्द्र राशि "${kundali.moonSign.split('(')[0].trim()}" है।`
+                          : `Note: Your Naam Rashi for "${userProfile.name}" is ${naamRashi.rashiEn}, while your birth Moon Sign (DOB/Time) is ${kundali.moonSign}.`}
+                      </p>
+                    )}
+                  </div>
+                );
+              })()}
 
               {/* ======================================================== */}
               {/* DEDICATED VEDIC KUNDALI & ANKASHASTRA PDF REPORT HUB */}
