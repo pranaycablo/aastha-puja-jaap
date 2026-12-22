@@ -1,24 +1,84 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "गर्ग संहिता",
-  "chapterTitleEn": "Garga Samhita",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "garga_samhita",
+  "chapterNum": 1,
+  "titleHi": "गर्ग संहिता — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE",
+  "sourceTitle": "गर्गसंहिता",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T12:17:35.731Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 10,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "खण्ड 1",
-      "sectionTitleHi": "गर्ग संहिता",
-      "sectionTitleEn": "Garga Samhita",
-      "tattvaBodhaHi": "गर्ग संहिता में गोलोक खण्ड, वृन्दावन खण्ड, गिरिराज खण्ड और श्रीराधा-कृष्ण की दिव्य रासलीला का वर्णन है।",
-      "tattvaBodhaEn": "Garga Samhita narrates Goloka, Vrindavana, Giriraja Govardhana, and the divine Rasa Leela.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "राधाकृष्णौ नमाम्यहं गोलोकधामवासिनौ।",
-          "hindi": "गोलोक धाम में निवास करने वाले श्रीराधा और श्रीकृष्ण को मैं प्रणाम करता हूँ।",
-          "english": "I bow to Shri Radha and Shri Krishna, eternal dwellers of Goloka Dhama."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "type=fulltext prefix=गर्गसंहिता break=no width=10 searchbuttonlabel=गर्गसंहिता शोधः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "२. वृन्दावनखण्डः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "३. गिरिराजखण्डः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "४. माधुर्यखण्डः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "६. द्वारकाखण्डः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "७. विश्वजित्खण्डः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "८. बलभद्रखण्डः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "९. विज्ञानखण्डः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "१०. अश्वमेधखण्डः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "विषयानुक्रमणिका॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
