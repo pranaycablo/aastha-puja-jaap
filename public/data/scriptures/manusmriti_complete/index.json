@@ -1,7 +1,24 @@
 {
   "id": "manusmriti_complete",
-  "titleHi": "मनुस्मृति (मानव धर्मशास्त्र)",
-  "titleEn": "Manusmriti (Sacred Law & Ethics)",
-  "totalChapters": 1,
-  "categoryKey": "smritis"
+  "titleHi": "मनुस्मृति (सम्पूर्ण १२ अध्याय — संस्कृत पाठ)",
+  "titleEn": "Manusmriti (12 Chapters - Sanskrit Text)",
+  "totalChapters": 12,
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "totalVerses": 1641,
+  "categoryKey": "smritis",
+  "status": "sanskrit_complete_translation_pending",
+  "source": "sa.wikisource.org (CC-BY-SA-4.0 / Public Domain)"
 }

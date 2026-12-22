@@ -1,14 +1,10 @@
 {
   "id": "valmiki_ramayana",
-  "titleHi": "श्रीमद्वाल्मीकि रामायण (सम्पूर्ण ७ काण्ड)",
-  "titleEn": "Srimad Valmiki Ramayana (Complete 7 Kandas)",
-  "chapters": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    7
-  ],
-  "totalVerses": 17753
+  "titleHi": "श्रीमद्वाल्मीकि रामायण (सम्पूर्ण ७ काण्ड — संस्कृत पाठ)",
+  "titleEn": "Srimad Valmiki Ramayana (Complete 7 Kandas - Sanskrit)",
+  "chapters": [1, 2, 3, 4, 5, 6, 7],
+  "totalChapters": 7,
+  "totalVerses": 23915,
+  "status": "sanskrit_complete_hindi_translation_pending",
+  "note": "Kanda 6 (Yuddha Kanda, 128/128 sargas, 6162 shlokas) fetched from sa.wikisource.org (CC-BY-SA-4.0 / Public Domain)."
 }
