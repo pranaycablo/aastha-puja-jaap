@@ -1,24 +1,140 @@
 {
-  "chapterIndex": 2,
-  "chapterTitleHi": "अग्नि पुराण — अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन",
-  "chapterTitleEn": "Agni Purana — Chapter 2: Cosmic Creation & Panchalakshana",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "agni_purana",
+  "chapterNum": 2,
+  "titleHi": "अग्नि पुराण — अध्याय 2",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8",
+  "sourceTitle": "अग्निपुराणम्/अध्यायः २",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:41:41.462Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 18,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 2 • श्लोक 1",
-      "sectionTitleHi": "अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन",
-      "sectionTitleEn": "Chapter 2: Cosmic Creation & Panchalakshana",
-      "tattvaBodhaHi": "अग्नि पुराण के अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Agni Purana (Chapter 2: Cosmic Creation & Panchalakshana).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च। वंशानुचरितं चैव पुराणं पञ्चलक्षणम्॥",
-          "hindi": "सृष्टि (सर्ग), प्रलय के बाद पुनः सृष्टि (प्रतिसर्ग), देव-ऋषि वंश, मन्वन्तर और राजवंशों का चरित्र — ये पाँच पुराण के मुख्य लक्षण हैं।",
-          "english": "Primary creation, secondary dissolution and renewal, divine lineages, cosmic eras (Manvantaras), and royal dynasties are the five hallmarks of a Purana."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "वसिष्ठ उवाच मत्स्यादिरूपिणं विष्णुं ब्रूहि सर्गादिकारणम् । पुराणं ब्रह्म चाग्नेयं यथा विष्णोः पुरा श्रुतम् ।। १ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "अग्निरुवाच मत्स्यावतारं वक्ष्येऽहं वसिष्ठ श्रृणु वै हरेः । अवतारक्रिया दुष्टनष्ट्यै सत्पालनाय हि ।। २ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "आसीदतीतकल्पान्ते ब्राह्मो नैमित्तिको लयः । समुद्रोपप्लुतास्तत्र लोका भूरादिका मुने ।। ३ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "मनुर्वैवस्वतस्तेपे तपो वै भुक्तिमुक्तये। एकदा कृतमालायां कुर्वतो जलतर्पणम् ।। ४ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "तस्याञ्चल्युदके मत्स्यः स्वल्प एकोऽभ्यपद्यत। क्षेप्तुकामं जले प्राह न मां क्षिप नरोत्तम ।। ५ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "ग्राहादिभ्यो भयं मेऽद्यतच्छ्रुत्वा कलशेऽक्षिपत्। स तु वृद्धः पुनर्मत्स्यः प्राह तं देहि मे बृहत् ।। ६ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "स्थानमेतद्वचः श्रुत्वा राजाऽथोदञ्चनेऽक्षिपत्। तत्र वृद्धोऽब्रवीद् भूपं पृथु देहि पदं मनो ।। ७ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "सरोवरे पुनः क्षिप्तो ववृधे तत्प्रमाणवान् । ऊचे देहि बृहत् स्थानप्राक्षिपच्चाम्बुधौ ततः।। ८ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "लक्षयोजनविस्तीर्णः क्षणमात्रेण सोऽभवत्। मत्स्यं तमद्‌भुतं दृष्ट्वा विस्मितः प्राव्रवीन्‌ मनुः ।। ९ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "को भवान्ननु वै विष्णुः नारायण नमोऽस्तुते। मायया मोहयसि मां किमर्थं त्वं जनार्दन ।। १० ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "मनुनोक्तोऽब्रवीन्मत्स्यो मनुं वै पालने रतम्। अवतीर्णो भवायास्य जगतो दुष्टनष्टये।। ११ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "सप्तमे दिवसे त्वव्धिः प्लावयिप्यति वै जगत् । उपस्थितायां नावि त्वं बीजादीनि विधाय च ।। १२ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "सप्तर्षिभिः परिवृतो निशां ब्राह्मीं चरिष्यसि। उपस्थितस्य मे श्रृङ्गे निबध्नीहि महाहिना ।। १३ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "इत्युक्त्वान्तर्दृधे मत्स्यो मनुः कालप्रतीक्षकः । स्थितः समुद्र उद्वेले नावमारुरुहे तदा ।। १४ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "एकश्रृङ्गधरो मत्स्यो हैमो नियुतयोजनः। नालम्बबन्ध तच्छृङ्गे मत्स्याख्यं च पुराणकम् ।। १५ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "शुश्राव मत्स्यात्पापघ्नं संस्तुवन् स्तुतिभिश्च तम् । ब्रह्मवेदप्रहर्त्तारं हयग्रीवञ्च दानवम् ।। १६ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "अवधीद् वेदमन्त्नाद्यान् पालयामास केशवः। प्राप्ते कल्पेऽथ बाराहे कूर्म्मरूपोऽभवद्धरिः ।। १७ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "इत्यादिमहापुराणे आग्नेये मत्स्यावतारो नाम द्वितीयोऽध्यायः ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

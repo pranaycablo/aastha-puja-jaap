@@ -1,24 +1,168 @@
 {
-  "chapterIndex": 4,
-  "chapterTitleHi": "अग्नि पुराण — अध्याय ४: पावन तीर्थ, दान व सदाचार",
-  "chapterTitleEn": "Agni Purana — Chapter 4: Sacred Pilgrimages, Charity & Righteous Conduct",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "agni_purana",
+  "chapterNum": 4,
+  "titleHi": "अग्नि पुराण — अध्याय 4",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AA",
+  "sourceTitle": "अग्निपुराणम्/अध्यायः ४",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:41:42.445Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 22,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 4 • श्लोक 1",
-      "sectionTitleHi": "अध्याय ४: पावन तीर्थ, दान व सदाचार",
-      "sectionTitleEn": "Chapter 4: Sacred Pilgrimages, Charity & Righteous Conduct",
-      "tattvaBodhaHi": "अग्नि पुराण के अध्याय ४: पावन तीर्थ, दान व सदाचार का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Agni Purana (Chapter 4: Sacred Pilgrimages, Charity & Righteous Conduct).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "तीर्थयात्रा तपः शौचं सत्यं दानं दया क्षमा। एते धर्मस्य पन्थानः सर्वपापप्रणाशनाः॥",
-          "hindi": "तीर्थ सेवन, तप, पवित्रता, सत्य, दान, दया और क्षमा — ये सभी सनातन धर्म के मार्ग हैं जो समस्त पापों का नाश कर देते हैं।",
-          "english": "Pilgrimage, austerity, purity, truthfulness, charity, compassion, and forgiveness are the sacred paths of Dharma that purify the soul."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "अग्निरुवाच अवतारं वराहस्य वक्ष्येऽहं पापनाशनम् । हिरण्याक्षोऽसुरेशोऽभूद् देवान् जित्वा दिवि स्थितः ।। १ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "देवैर्गत्वा स्तुतो विष्णुर्यज्ञरूपो वराहकः । अभूत् तं दानवं हत्वा दैत्यैः साकञ्च कण्टकम् ।। २ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "धर्मदेवादिरक्षाकृतं ततः सोऽन्तर्द्दधे हरिः। हिरण्याक्षस्य वै भ्राता हिरण्यकशिपुस्तथा ।। ३ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "जितदेवयज्ञभागः सर्वदेवाधिकारकृत्। नारसिंहवपुः कृत्वा तं जघान सुरैः सह ।। ४ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "स्वपदस्थान् सुरांश्चक्रे नारसिंहः सुरैः स्तुतः। देवासुरे पुरा युद्धे बलिप्रभृतिभिः सुराः ।। ५ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "जिताः स्वर्गात्परिभ्रप्टा हरिं वै शरणं गताः। सुराणाममयं दत्त्वा अदित्या कश्यपेन च ।। ६ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "स्तुतोऽसौ वामनो भूत्वा ह्यदित्यां स क्रतुं ययौ। बलेः श्रीयजमानस्य, राजद्वारेऽगृणात् श्रुतिम् ।। ७ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "वेदान् पठन्तं तं श्रुत्वा वामनं वरदोऽब्रवीत्। निवारितोऽपि शुक्रेण बलिर्ब्रूहि यदिच्छसि ।। ८ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "त्तत्तेऽहं सम्प्रदास्यामि,वामनो बलिमब्रवीत्। पदत्रयं हि गुर्वर्थं देहि दास्ये तमब्रवीत् ।। ९ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "तोये तु पतिते हस्ते वामनोऽभूदवामनः। भूर्लोकं स भुवर्लोकं स्वर्लेकञ्च पदत्रयम् ।। १० ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "चक्रे बलिञ्च सुतलं तच्छक्राय ददौ हरिः। शक्रो देवैर्हरिं स्तुत्वा भुवनेशः सुखीं त्वभूत् ।। ११ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "वक्ष्ये परशुरामस्य चावतारं श्रृणु द्विज। उद्वतान् क्षत्रियान् मत्वा भूभारहाणाय सः ।। १२ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "अवतीर्णो हरिः शान्त्यै देवविप्रादिपालकः। जमदग्ने रेणुकायां भार्गवः शस्त्रपारगः ।। १३ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "दत्तात्रेयप्रसादेन कार्त्तवीर्यो नृपस्त्वभूत्। सहस्त्रबाहुः सर्वोर्वीपतिः स मृगयां गतः ।। १४ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "श्रान्तो निमन्त्रितोऽरण्ये मुनिना जमदग्निना। कामधेनुप्रभावेण भोजितः सबलो नृपः ।। १५ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "अप्रार्थयत् कामधेनुं यदा स न ददौ तदा। हृतवानथ रामेण शिरश्छित्त्वा निपातितः ।। १६ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "युद्धे परशुना राजा धेनुः स्वाश्रममाययौ । कार्त्तवीर्यस्य पुत्रस्तु जमदग्निर्निपातितः ।। १७ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "रामे वनं गते वैरादथ रामः समागतः। पितरं निहतं दृष्ट्वा पितृनाशाभिमर्षितः ।।१८।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "त्रिः सप्तकृत्वः पृथिवीं निःक्षत्रामकरोद्विभुः। कुरुश्रेत्रे पञ्च कुण्डान् कृत्वा सन्तर्प्य वै पितृन् ।। १९ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "काश्यपाय महीं दत्त्वा महेन्द्रे पर्वते स्थितः। कूर्म्मस्य च वराहस्य नृसिंहस्य च वामनम् ।। २० ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "अवतारं च रामस्य श्रुत्वा याति दिवं नरः ।। २१ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "इत्यादिमहापुराणे आग्नेये वराहनृसिंहाद्यवतारो नाम चतुर्थोऽध्यायः ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

@@ -1,24 +1,308 @@
 {
-  "chapterIndex": 2,
-  "chapterTitleHi": "मत्स्य पुराण — अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन",
-  "chapterTitleEn": "Matsya Purana — Chapter 2: Cosmic Creation & Panchalakshana",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "matsya_purana",
+  "chapterNum": 2,
+  "titleHi": "मत्स्य पुराण — अध्याय 2",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8",
+  "sourceTitle": "मत्स्यपुराणम्/अध्यायः २",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:41:44.416Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 42,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 2 • श्लोक 1",
-      "sectionTitleHi": "अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन",
-      "sectionTitleEn": "Chapter 2: Cosmic Creation & Panchalakshana",
-      "tattvaBodhaHi": "मत्स्य पुराण के अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Matsya Purana (Chapter 2: Cosmic Creation & Panchalakshana).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च। वंशानुचरितं चैव पुराणं पञ्चलक्षणम्॥",
-          "hindi": "सृष्टि (सर्ग), प्रलय के बाद पुनः सृष्टि (प्रतिसर्ग), देव-ऋषि वंश, मन्वन्तर और राजवंशों का चरित्र — ये पाँच पुराण के मुख्य लक्षण हैं।",
-          "english": "Primary creation, secondary dissolution and renewal, divine lineages, cosmic eras (Manvantaras), and royal dynasties are the five hallmarks of a Purana."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "मत्स्य-मनुसंवादवर्णनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "सूत उवाच। एवमुक्तो मनुस्तेन पप्रच्छ मधुसूदनम्। भगवन्! कियद्भिर्वर्षैर्भविष्यत्यन्तरक्षयः।। २.१ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "सत्वानि च कथं नाथ! रक्षिष्ये मधुसूदन!। त्वया सह पुनर्योगः कथं वा भविता मम।। २.२ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "मत्स्य उवाच। अद्य प्रभृत्यनावृष्टिर्भविष्यति महीतले। यावद्वर्षशतं साग्रं दुर्भिक्षमशुभावहम्।। २.३ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "ततोऽल्पसत्वक्षयदा रश्मयः सप्तदारुणाः। सतसतेर्भविष्यन्ति प्रतप्ताङ्गारवर्णिनः।। २.४ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "(१) सुषुम्ण, (२) हरिकेश, (३) विश्वकर्मा, (४) विश्वव्यचा, (५) सम्यग्वसु, (६) उदग्वलुः (७) सुराहः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "और्वानलोऽपि विकृतिङ्गमिष्यति युगक्षये। विषाग्निश्चापि पातालात् सङ्कर्षणमुखच्युतः।। भवस्यापि ललाटोत्थ तृतीयनयनानलः।। २.५ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "त्रिजगन्निर्दहन् क्षोभं समेष्यति महामुने!। एवं दग्धा मही सर्वा यदास्याद् भस्मसन्निभा।। २.६ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "आकाशमूष्मणा तप्तं भविष्यति परन्तप!। ततः सदेवनक्षत्रं जगद्यास्यति संक्षयम्‌।। २.७ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "संवर्तो भीमनादश्च द्रोणश्चण्डो बलाहकः। विद्युत्पताकः शोणस्तु सप्तैते लयवारिदाः।। २.८ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "अग्निप्रस्वेदसम्भूतां प्लावयिष्यन्ति मेदिनीम्। समुद्राः क्षोभमागत्य चैकत्वेन व्यवस्थिताः।। २.९ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "एतदेकार्णवं सर्वं करिष्यन्ति जगत्त्रयम्। वेदनावमिमां गृह्य सत्वबीजानि सर्वशः।। २.१० ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "आरोप्य रज्जुयोगेन मत्‌प्रदत्तेन सुव्रत। संयम्य नावं मच्छृङ्गे मत्प्रभावाभिरक्षितः।। २.११ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "एकः स्थास्यसि देवेषु दग्धेष्वपि परन्तप!। सोमसूर्यावहं ब्रह्मा चतुर्लोक समन्वितः।। २.१२ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "नर्मदा च नदीपुण्या मार्कण्डेयो महान् ऋषिः। भवो वेदाः पुराणाश्च विद्याभिः सर्वतोवृतम्।। २.१३ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "त्वया सार्द्धमिदं विश्वं स्थास्यत्यन्तरसंक्षये। एवमेकार्णवे जाते चाक्षुषान्तरसंक्षये।। २.१४ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "वेदान् प्रवर्तयिष्यामि त्वत्सर्गादौ महीपते। एवमुक्त्वा स भगवांस्तत्रैवान्तरधीयत।। २.१५ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "मनुरप्यास्थितो योगं वासुदेवप्रसादजम्। अभ्यसन् यावदाभूत संप्लवं पूर्वसूचितम्।। २.१६ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "काले यथोक्ते संजाते वासुदेवमुखोद्गते। श्रृङ्गी प्रादुर्बबूवाथ मत्स्यरूपी जनार्दनः।। २.१७ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "भुजङ्गोरज्जुरूपेण मनोः पार्श्वमुपागमत्। भूतान्‌ सर्वान्‌ समाकृष्य योगेनारोप्य धर्म्मवित्।। २.१८ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "भुजङ्गरज्वा मत्स्यस्य श्रृङ्गे नावमयोजयत्। उपर्य्युपस्थितस्तस्याः प्रणिपत्य जनार्दनम्।। २.१९ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "आभूतसंप्लवे तस्मिन्नतीते योगशायिना। पृष्टेन मनुना प्रोक्तं पुराणं मत्स्यरूपिणा।। २.२० ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "तदिदानीं प्रवक्ष्यामि श्रृणुध्वमृषिसत्तमाः।। यद्भवद्भिः पुरा पृष्टः सृष्ट्यादिकमहँ द्विजाः।। २.२१ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "मनुरुवाच। उत्पत्ति प्रलयञ्चैव वंशान्मन्वन्तराणि च। वंश्यानुचरितञ्चैव भुवनस्य च विस्तरम्।। २.२२ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "दानधर्म्मविधिञ्चैव श्राद्धकल्पञ्च शाश्वतम्। वर्णाश्रमविभागञ्च तथेष्टापूर्त्तसंज्ञितम्।। २.२३ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "देवतानां प्रतिष्ठादि यच्चान्यद्विद्यते भुवि। तत्सर्वं विस्तरेण त्वं धर्म्मव्याख्यातुमर्हसि।। २.२४ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "महाप्रलयकालान्त एतदासीत्तमोमयम्। प्रसुप्तमिव चातर्क्यमप्रज्ञातमलक्षणम्।। २.२५।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "अविज्ञेयमविज्ञातं जगत् स्थास्नु चरिष्णु च। ततः स्वयम्भूरव्यक्तः प्रभवः पुण्यकर्म्मणाम्।। २.२६ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "यः शरीरादभिध्याय सिसृक्षुर्विविधं जगत्। नारायण इति ख्यातः स एकः स्वयमुद्‌बभौ।। २.२७ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "अथ एव ससर्जादौ तासु बीजमवासृजत्।। २.२८ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "तदेवाण्डं् समभवद् हेमरूप्यमयं महत्। संवत्सरसहस्रेण सूर्य्यायुतसमप्रभम्।। २.२९ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "प्रविश्यान्तर्महातेजाः स्वयमेवात्मसम्भवः। प्रभावादपि तद्‌व्याप्त्या विष्णुत्वमगमत्पुनः।। २.३० ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "तदन्तर्भगवानेष सूर्य्यः समभवत् पुरा। आदित्यश्चादिभूतत्वात् ब्रह्माब्रह्मपठन्नभूत्।। २.३१ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "दिवं भूमिं समकरोत्तदण्डशकलद्वयम्। सचाकरोद्दिशः सर्व्वा मध्ये व्योम च शाश्वतम्।। २.३२ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "जरायुर्मेरुमुख्याश्च शैलास्तस्याभवंस्तदा। यदुल्बं तदभून्मेघस्तडित्‌सङ्घातमण्डलम्।। २.३३ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "नद्योऽण्डनाम्नः सम्भूताः पितरो मनवस्तथा। सप्त येऽमी समुद्राश्च तेऽपि चान्तर्जलोद्भवाः।। २.३४ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "लवणेक्षुसुराद्याश्च नानारत्नसमन्विताः।। ३५ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "स सिसृक्षुरभूद्देवः प्रजापतिररिन्दम। तत्तेजसश्च तत्रैष मार्तण्डःि समजायत।। २.३६ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "मृतेऽण्डेच जायते यस्मान्मार्तण्डस्तेन संस्मृतः। रजोगुणमयं यत्तद्रूपं तस्य महात्मनः।। २.३७ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "चतुर्मुखः स भगवानभूल्लोकपितामहः।। ३८ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "येन सृष्टं जगत्सर्वं सदेवासुरमानुषम्। तमवेहि रजोरूपं महत्‌ सत्वमुदाहृतम्।। २.३९ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "इति श्रीमत्स्यपुराणे मत्स्यमनु संवादवर्णनं नाम द्वितीयोऽध्यायः।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
