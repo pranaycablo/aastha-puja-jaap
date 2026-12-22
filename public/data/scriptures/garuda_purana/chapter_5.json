@@ -1,24 +1,294 @@
 {
-  "chapterIndex": 5,
-  "chapterTitleHi": "गरुड़ पुराण (धर्म व प्रेत कल्प) — अध्याय ५: नवधा भक्ति व मोक्ष फलश्रुति",
-  "chapterTitleEn": "Garuda Purana — Chapter 5: Ninefold Devotion & Liberation",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "garuda_purana",
+  "chapterNum": 5,
+  "titleHi": "गरुड पुराण — अध्याय 5",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%B0%E0%A5%81%E0%A4%A1%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%86%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AB",
+  "sourceTitle": "गरुडपुराणम्/आचारकाण्डः/अध्यायः ५",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:41:37.496Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 40,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 5 • श्लोक 1",
-      "sectionTitleHi": "अध्याय ५: नवधा भक्ति व मोक्ष फलश्रुति",
-      "sectionTitleEn": "Chapter 5: Ninefold Devotion & Liberation",
-      "tattvaBodhaHi": "गरुड़ पुराण (धर्म व प्रेत कल्प) के अध्याय ५: नवधा भक्ति व मोक्ष फलश्रुति का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Garuda Purana (Chapter 5: Ninefold Devotion & Liberation).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्। अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्॥",
-          "hindi": "भगवान की कथा सुनना, कीर्तन करना, स्मरण, चरण-सेवा, पूजन, वंदन, दास्य, सख्य और आत्म-समर्पण — ये नवधा भक्ति मोक्ष प्रदान करती है।",
-          "english": "Hearing, chanting, remembering, serving, worshipping, bowing, servitude, friendship, and complete surrender constitute ninefold devotion leading to liberation."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "।। हरिरुवाच ।। कृत्वेहामुत्रसंस्थानं प्रजासर्गं तु मानसम् ।। अथासृजत्प्रजाकर्तॄन्भानसांस्तनयान्प्रभुः ।। 5.1 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "धर्मं रुद्रं मनुं चैव सनकं च सनातनम् ।। भृगुं सनत्कुमारं च रुचिं श्रद्धां तथैव च ।। 5.2 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "मरीचिमत्र्यङ्गिरसौ पुलस्त्यं पुलहं क्रतुम् ।। वसिष्ठं नारदं चैव पितॄन्बर्हिषदस्तथा ।। 5.3 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "अग्निष्वात्तांश्च कव्यादानाज्यपांश्च सुकालिनः ।। उपहूतांस्तथा दीप्यां (प्रा) स्त्रींश्च मूर्तिविवर्ज्जितान् ।। 5.4 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "चतुरो मूर्त्तियुक्तांश्च अंगुष्ठाद्दक्षमीश्वरम् ।। वामां गुष्ठात्तस्य भार्य्यामसृजत्पद्मसम्भवः ।। 5.5 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "तस्यां तु जनयामास दक्षो दुहितरः शुभाः ।। ददौ ता ब्रह्मपुत्रेभ्यः सतीं रुद्राय दत्तवान् ।। 5.6 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "रुद्र पुत्रा बभूवुर्हि असंख्याता महाबलाः ।। भृगवे च ददौ ख्यातिं रूपेणाप्रतिमां शुभाम् ।। 5.7 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "भृगोर्धाताविधातारौ जनयामास सा शुभा ।। श्रियं च जनयामास पत्नी नारायणस्य या ।। 5.8 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "तस्यां वै जनयामास बलोन्मादौ हरिः स्वयम् ।। आयतिर्नियतिश्चैव मनोः कन्ये महात्मनः ।। 5.9 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "धाताविधात्रोस्ते भार्य्ये तयोर्जातौ सुतावुभौ ।। प्राणश्चैव मृकण्डुश्च मार्कण्डेयो मृकण्डुतः ।। 5.10 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "पत्नी मरीचेः सम्भूतिः पौर्णमासमसूयत ।। विरजः सर्वगश्चैव तस्य पुत्रौ महात्मनः ।। 5.11 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "स्मृतेश्चांङ्गिरसः पुत्राः प्रसूताः कन्यकास्तथा ।। सिनीबाली कुहूश्चैव राका चानुमतिस्तथा ।। 5.12 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "अनसूया तथैवात्रेर्जज्ञे पुत्रानकल्मषान् ।। सोमं दुर्वाससं चैव दत्तात्रेयं च योगिनम् ।। 5.13 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "प्रीत्यां पुलस्त्यभार्य्यायां दत्तोलिस्तत्सुतोऽभवत् ।। कर्म्मशश्चार्थवीरश्च सहिष्णुश्च सुतत्रयम् ।। 5.14 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "क्षमा तु सुषुवे भार्य्या पुलहस्य प्रजापतेः ।। क्रतोश्च सुमतिर्भार्य्या बालखिल्यानसूयत ।। 5.15 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "षष्टिर्यानि सहस्त्राणि ऋषीणामूर्द्धरेतसाम् ।। अंगुष्ठपर्वमात्राणां ज्वलद्भास्करवर्चसाम् ।। 5.16 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "ऊर्ज्जायां तु वसिष्टस्य सप्ताजायन्त वै सुताः ।। रजोगात्रोर्द्धबाहुश्च शरणश्चानघस्तथा ।। 5.17 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "सुतपाः शुक्र इत्येते सर्वे सप्तर्षयोऽमताः ।। स्वाहां प्रादात्स दक्षोऽपि स शरीराय वह्नये ।। 5.18 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "तस्मात्स्वाहा सुताँल्लेभे त्रीनुदारौजसो हर ! ।। पावकं पवमानं च शुचिं चापि जलाशिनः ।। 5.19 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "पितृभ्यश्च स्वधा जज्ञे मेनां वैतरणीं तथा ।। ते उभे ब्रह्मवादिन्यौ मेनायां तु हिमाचलः ।। 5.20 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "मैनाकं जनयामास गौरीं पूर्वं तु या सती ।। ततो ब्रह्मात्मसम्भूतं पूर्वं स्वायंभुवं प्रभुः ।। 5.21 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "आत्मानमेव कृतवान्प्रजापाल्यं मनुं हर ! ।। शतरूपां च तां नारीं तपोनिहतकल्मषाम् ।। 5.22 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "स्वायम्भुवो मनुर्देवः पत्नीत्वे जगृहे विभुः ।। तस्माच्च पुरुषाद्देवी शतरूपा व्यजायत ।। 5.23 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "प्रियव्रतोत्तानपादौ प्रसूत्याकूतिसंज्ञिते ।। देवहूतिं मनुस्तासु आकूतिं रुचये ददौ ।। 5.24 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "प्रसूतिं चैव दक्षाय दवहूतिं च कर्दमे ।। रुचेर्यज्ञो दक्षिणाभूद्दक्षिणायां च यज्ञतः ।। 5.25 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "अभवन्द्वादश सुता यामो नाम महाबलाः ।। चतुर्विंशतिकन्याश्च सृष्टवान्दक्ष उत्तमाः ।। 5.26 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "श्रद्धा चला धृतिस्तुष्टिः पुष्टिर्मेधा क्रिया तथा ।। बुद्धिर्लज्जा वपुः शान्तिर्ऋद्धिः कीर्त्तिस्त्रयोदशी ।। 5.27 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "पत्न्यर्थं प्रतिजग्राह धर्मो दाक्षायणीप्रभुः ।। ख्यतिः सत्यथ सम्भूतिः स्मृतिः प्रीतिः क्षमा तथा ।। 5.28 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "सन्नतिश्चानसूया च ऊर्ज्जा स्वाहा स्वधा तथा ।। भृगुर्भवो मरीचिश्च तथा चैवांगिरा मुनिः ।। 5.29 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "पुलस्त्यः पुलहश्चैव क्रतुश्चर्षिवरस्तथा ।। आत्रिर्वसिष्ठो वह्निश्च पितरश्च यथाक्रमम् ।। 5.30 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "ख्यात्याद्या जगृहुः कन्या मुनयो मुनिसत्तमाः ।। श्रद्धा कामं चला दर्पं नियमं धृतिरात्मजम् ।। 5.31 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "सन्तोषं च तथा तुष्टिर्लोभं पुष्टिरसूयत ।। मेधा श्रुतं क्रिया दण्डं लयं विनयमेव च ।। 5.32 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "बोधं बुद्धिस्तथा लज्जा विनयं वपुरात्मजम् ।। व्यवसायं प्रजज्ञे वै क्षेमं शान्तिरसूयत ।। 5.33 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "सुखमृद्धिर्यशः कीर्त्तिरित्येते धर्मसूनवः ।। कामस्य च रतिर्भार्य्या तत्पुत्रो हर्ष उच्यते ।। 5.34 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "ईजे कदाचिद्यज्ञेन हयमेधेन दक्षकः ।। तस्य जामातरः सर्वे यज्ञं जग्मुर्निमन्त्रिताः ।। 5.35 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "भार्य्यभिः सहिताः सर्वे रुद्रं देवीं सतीं विना ।। अनाहूता सती प्राप्ता दक्षेणैवावमानिता ।। 5.36 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "त्यक्ता देहं पुनर्जाता मेनायां तु हिमालयात् ।। शम्भोर्भार्य्याभवद्गौरी तस्यां जज्ञे विनायकः ।। 5.37 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "कुमारश्चैव भृंगीशः क्रुद्धो रुद्रः प्रतापवान् ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "विध्वंस्य यज्ञं दक्षं तु तं शशाप पिनाकधृक् ।। ध्रुवस्यान्वयसम्भूतो मनुष्यस्त्वं भविष्यसि ।। 5.38 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "।।इति श्रीगारुडे महापुराणे पूर्वखण्डे प्रथमांशाख्ये आचारकाण्डे प्रजाकर्त्रादिसृष्टिर्नाम पञ्चमोऽध्यायः ।। 5 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

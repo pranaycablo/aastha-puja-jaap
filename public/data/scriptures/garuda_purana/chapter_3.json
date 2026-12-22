@@ -1,24 +1,84 @@
 {
-  "chapterIndex": 3,
-  "chapterTitleHi": "गरुड़ पुराण (धर्म व प्रेत कल्प) — अध्याय ३: अवतार महिमा व धर्म-संस्थापन",
-  "chapterTitleEn": "Garuda Purana — Chapter 3: Divine Incarnations & Protection of Dharma",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "garuda_purana",
+  "chapterNum": 3,
+  "titleHi": "गरुड पुराण — अध्याय 3",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%B0%E0%A5%81%E0%A4%A1%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%86%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A9",
+  "sourceTitle": "गरुडपुराणम्/आचारकाण्डः/अध्यायः ३",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:41:36.185Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 10,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 3 • श्लोक 1",
-      "sectionTitleHi": "अध्याय ३: अवतार महिमा व धर्म-संस्थापन",
-      "sectionTitleEn": "Chapter 3: Divine Incarnations & Protection of Dharma",
-      "tattvaBodhaHi": "गरुड़ पुराण (धर्म व प्रेत कल्प) के अध्याय ३: अवतार महिमा व धर्म-संस्थापन का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Garuda Purana (Chapter 3: Divine Incarnations & Protection of Dharma).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। तदात्मानं सृजाम्यहम् परित्राणाय साधूनाम्॥",
-          "hindi": "जब-जब धर्म की हानि होती है और अधर्म बढ़ता है, तब-तब सज्जनों की रक्षा और धर्म की स्थापना के लिए भगवान दिव्य अवतार ग्रहण करते हैं।",
-          "english": "Whenever righteousness declines and unrighteousness prevails, the Supreme Lord manifests to protect the virtuous and restore eternal Dharma."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "।।सूत उवाच ।। इति रुद्राब्जजौ विष्णोः शुश्राव ब्रह्मणो मुनिः ।। व्यासो व्यासादहं वक्ष्येहं ते शौनक नैमिषे ।। 3.1 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "मुनीनां श्रृण्वतां मध्ये सर्गाद्यं देवपूजनम् ।। तीर्थं भुवनकोशं च मन्वन्तरमिहोच्यते ।। 3.2 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "वर्णाश्रमादिधर्माश्च दानराज्यादिधर्मकाः ।। व्यवहारो व्रतं वंशा वैद्यकं सनिदानकम् ।। 3.3 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "अंगानि प्रलयो धर्मकामार्थज्ञानमुत्तमम् ।। सप्रपञ्चं निष्प्रपञ्चं कृतं विष्णोर्निगद्यते ।। 3.4 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "पुराणे गारुडे सर्वं गरुडो भगवानथ ।। वासुदेवप्रसादेन सामर्थ्यातिशयैर्युतः ।। 3.5 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "भुत्वा हरेर्वाहनं च सर्गादीनां च कारणम् ।। देवान्विजित्य गरुडो ह्यमृताहरणं तथा ।। 3.6 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "चक्रे क्षुधा हृतं यस्य ब्रह्माण्डमुदरे हरेः ।। यं दृष्ट्वा स्मृतमात्रेण नागादीनां च संक्षयम् ।। 3.7 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "कश्यपो गारुडाद्वृक्षं दग्धं चाजीवयद्यतः ।। गरुडः स हरिस्तेन प्रोक्तं श्रीकश्यपाय च ।। 3.8 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "तच्छ्रीमद्रारुडं पुण्यं सर्वदं पठतस्तव ।। वक्ष्ये व्यासं नमस्कृत्य श्रृणु शौनक तद्यथा ।। 3.9 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "।।इति श्रीगारुडे महापुराणे पूर्वखण्डे प्रथमांशाख्ये आचारकाण्डे विषयनिरूपणं नाम तृतीयोऽध्यायः ।। 3 ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
