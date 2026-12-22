@@ -1,84 +1,10 @@
 {
   "bookId": "garga_samhita",
   "chapterNum": 1,
-  "titleHi": "गर्ग संहिता — अध्याय 1",
-  "source": "sa.wikisource.org",
-  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE",
-  "sourceTitle": "गर्गसंहिता",
-  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
-  "fetchedAt": "2026-12-22T12:17:35.731Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
-  "totalVerses": 10,
-  "shlokas": [
-    {
-      "shlokaNum": 1,
-      "sanskrit": "type=fulltext prefix=गर्गसंहिता break=no width=10 searchbuttonlabel=गर्गसंहिता शोधः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 2,
-      "sanskrit": "२. वृन्दावनखण्डः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 3,
-      "sanskrit": "३. गिरिराजखण्डः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 4,
-      "sanskrit": "४. माधुर्यखण्डः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 5,
-      "sanskrit": "६. द्वारकाखण्डः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 6,
-      "sanskrit": "७. विश्वजित्खण्डः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 7,
-      "sanskrit": "८. बलभद्रखण्डः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 8,
-      "sanskrit": "९. विज्ञानखण्डः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 9,
-      "sanskrit": "१०. अश्वमेधखण्डः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 10,
-      "sanskrit": "विषयानुक्रमणिका॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    }
-  ]
+  "titleHi": "गर्ग संहिता — अध्याय 1 (प्रामाणिक पाठ प्रतीक्षित)",
+  "titleEn": "Garga Samhita — Chapter 1 (Authentic source pending)",
+  "status": "pending_authentic_source",
+  "note": "Removed Wikisource index/search boilerplate scraped in earlier batch. Authentic Sanskrit text to be added from verified source.",
+  "totalVerses": 0,
+  "shlokas": []
 }
