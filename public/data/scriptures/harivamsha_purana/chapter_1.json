@@ -1,42 +1,10 @@
 {
   "bookId": "harivamsha_purana",
   "chapterNum": 1,
-  "titleHi": "हरिवंश पुराण — अध्याय 1",
-  "source": "sa.wikisource.org",
-  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%82%E0%A4%B6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D",
-  "sourceTitle": "हरिवंशपुराणम्",
-  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
-  "fetchedAt": "2026-12-22T12:17:36.838Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
-  "totalVerses": 4,
-  "shlokas": [
-    {
-      "shlokaNum": 1,
-      "sanskrit": "type=fulltext prefix=हरिवंशपुराणम् break=no width=10 searchbuttonlabel=हरिवंशपुराणम्ः शोधः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 2,
-      "sanskrit": "माहात्म्यम् (पद्मपुराणोक्त)॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 3,
-      "sanskrit": "संतानगोपाल मन्त्र-स्तोत्रम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    },
-    {
-      "shlokaNum": 4,
-      "sanskrit": "[https://drive.google.com/file/d/19JTJ4ijXwh_X9jDV34BMpqUOMtXozHmI/view?usp=sharing हरिवंशपुराणस्य एकलसञ्चिका]॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
-    }
-  ]
+  "titleHi": "हरिवंश पुराण — अध्याय 1 (प्रामाणिक पाठ प्रतीक्षित)",
+  "titleEn": "Harivamsha Purana — Chapter 1 (Authentic source pending)",
+  "status": "pending_authentic_source",
+  "note": "Removed Wikisource index/search boilerplate scraped in earlier batch. Authentic Sanskrit text to be added from verified source.",
+  "totalVerses": 0,
+  "shlokas": []
 }
