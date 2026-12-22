@@ -1,24 +1,105 @@
 {
-  "chapterIndex": 3,
-  "chapterTitleHi": "अध्यात्म रामायण — अध्याय ३: नित्य साधना, नियम व अनुशासन",
-  "chapterTitleEn": "Adhyatma Ramayana — Chapter 3: Daily Practice, Discipline & Rules",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "adhyatma_ramayana",
+  "chapterNum": 3,
+  "titleHi": "अध्यात्म रामायण — अध्याय 3",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+  "sourceTitle": "अध्यात्मरामायणम्",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T12:14:03.321Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 13,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 3 • श्लोक 1",
-      "sectionTitleHi": "अध्याय ३: नित्य साधना, नियम व अनुशासन",
-      "sectionTitleEn": "Chapter 3: Daily Practice, Discipline & Rules",
-      "tattvaBodhaHi": "अध्यात्म रामायण के अध्याय ३: नित्य साधना, नियम व अनुशासन का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Adhyatma Ramayana (Chapter 3: Daily Practice, Discipline & Rules).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु। युक्तस्वप्नावबोधस्य योगो भवति दुःखहा॥",
-          "hindi": "जिसका आहार-विहार, कर्म, शयन और जागरण संयमित एवं संतुलित होता है, उसकी साधना समस्त दुःखों को हरने वाली होती है।",
-          "english": "For one who is regulated in food, recreation, action, sleep, and wakefulness, spiritual discipline removes all sorrow."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "अत्रोत्तरं किं विदितं भवद्भिस्तद् ब्रूत मे संशयभेदि वाक्यम् ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "श्रीमहादेव उवाच- धन्यासि भक्तासि परात्मनस्त्वं यज्ज्ञातुमिच्छा तव रामतत्त्वम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "पुरा न केनाप्यभिचोदितोऽहं वक्तुं रहस्यं परमं निगूढम् ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "त्वयाद्य भक्त्या परिनोदितोऽहं वक्ष्ये नमस्कॄत्य रघूत्तमं ते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "रामः परात्मा प्रकृतेरनादिरानन्द एकः पुरुषोत्तमो हि ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "स्वमायया कृत्स्नमिदं हि सृष्ट्वा नभोवदन्तर्बहिरास्थितो यः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "सर्वान्तरस्थोऽपि निगूढ आत्मा स्वमायया सृष्टमिदं विचष्टे ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "जगन्ति नित्यं परितो भ्रमन्ति यत्सन्निधौ चुम्बकलोहवद्धि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "एतन्न जानन्ति विमूढचित्ताः स्वाविद्यया संवृतमानसा ये ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "स्वाज्ञानमप्यात्मनि शुद्धबु स्वारोपयन्तीह निरस्तमाये॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "संसारमेवानुसरन्ति ते वै पुत्रादिसक्ताः पुरुकर्मयुक्ताः ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "यथाऽप्रकाशो न तु विद्यते रवौ ज्योतिःस्वभावे परमेश्वरे तथा . विशुद्धविज्ञानघने रघूत्तमेऽविद्या कथं स्यात्परतः परात्मनि .. २१.. यथा हि चाक्ष्णा भ्रमता गृहादिकं विनष्टदृष्टेर्भ्रमतीव दृश्यते . तथैव देहेन्द्रियकर्तुरात्मनः कृते परेऽध्यस्य जनो विमुह्यति .. २२.. नाहो न रात्रिः सवितुर्यथा भवेत् प्राकाशरूपाव्यभिचारतः क्वचित् . ज्ञानं तथाज्ञनमिदं द्वयं हरौ रामे कथं स्थास्यति शुद्धचिद्घने .. २३.. तस्मात्परानन्दमये रघूत्तमे विज्ञानरूपे हि न विद्यते तमः . अज्ञानसाक्षिण्यरविन्दलोचने मायाश्रयत्वान्न हि मोहकारणम् .. २४.. अत्र ते कथयिष्यामि रहस्यमपि दुर्लभम् . सीताराममरुत्सूनुसंवादं मोक्षसाधनम् .. २५.. पुरा रामायणे रामे रावणं देवकण्टकम् . हत्वा रणे रणश्लाघी सपुत्रबलवाहनम् .. २६.. सीतया सह सुग्रीवलक्ष्मणाभ्यां समन्वितः . अयोध्यामगमद्रामो हनूमत्प्रमुखैर्वृतः .. २७.. अभिषिक्तः परिवृतो वसिष्ठाद्यैर्महात्मभिः . सिंहासने समासीनः कोटिसूर्यसमप्रभः .. २८.. दृष्ट्वा तदा हनूमन्तं प्राञ्जलिं पुरतः स्थितम् . कृतकार्यं निराकाङ्क्षं ज्ञानापेक्षं महामतिम् .. २९.. रामः सीतामुवाचेदं ब्रूहि तत्त्वं हनूमते . निष्कल्मषोऽयं ज्ञानस्यपात्रंनो नित्यभक्तिमान् .. ३०.. तथेति जानकी प्राह तत्त्वं रामस्य निश्चितम् . हनूमते प्रपन्नाय सीता लोकविमोहिनी .. ३१.. सीतोवाच- रामं विद्धि परं ब्रह्म सच्चिदानन्दमद्वयम् . सर्वोपाधिविनिर्मुक्तं सत्तामात्रमगोचरम् .. ३२.. आनन्दं निर्मलं शान्तं निर्विकारं निरञ्जनम् . सर्वव्यापिनमात्मानं स्वप्रकाशमकल्मषम् .. ३३.. मां विद्धि मूलप्रकृतिं सर्गस्थित्यन्तकारिणीम् . तस्य सन्निधिमात्रेण सृजामीदमतन्द्रिता .. ३४.. तत्सान्निध्यान्मया सृष्टं तस्मिन्नारोप्यतेऽबुधैः . अयोध्यानगरे जन्म रघुवंशेऽतिनिर्मले .. ३५.. विश्वामित्रसहायत्वं मखसंरक्षणं ततः . अहल्याशापशमनं चापभङ्गो महेशितुः .. ३६.. मत्पाणिग्रहणं पश्चाभार्गवस्य मदक्षयः . अयोध्यानगरे वासो मया द्वादशवार्षिकः .. ३७.. दण्डकारण्यगमनं विराधवध एव च . मायामारीचमरणं मायासीताहृतिस्तथा .. ३८.. जटायुषो मोक्षलाभः कबन्धस्य तथैव च . शबर्याः पूजनं पश्चात्सुग्रीवेण समागमः .. ३९.. वालिनश्च वधः पश्चात्सीतान्वेषणमेव च . सेतुबन्धश्च जलधौ लङ्कायाश्च निरोधनम् .. ४०.. रावणस्य वधो युद्धे सुपुत्रस्य दुरात्मनः . विभीषणे राज्यदानं पुष्पकेण मया सह .. ४१.. अयोध्यागमनं पश्चाद्राज्ये रामाभिषेचनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "एवमादीनि कर्माणि मयैवाचरितान्यपि आरोपयन्ति रामेऽस्मिन्निर्विकारेऽखिलात्मनि .. ४२.. रामो न गच्छति न तिष्ठति नानुशोचत्याकाङ्क्षते त्यजति नो न करोति किञ्चित्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
