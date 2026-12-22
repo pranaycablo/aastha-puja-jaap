@@ -1,24 +1,42 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "हरिवंश पुराण",
-  "chapterTitleEn": "Harivamsha Purana",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "harivamsha_purana",
+  "chapterNum": 1,
+  "titleHi": "हरिवंश पुराण — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%82%E0%A4%B6%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+  "sourceTitle": "हरिवंशपुराणम्",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T12:17:36.838Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 4,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "खण्ड 1",
-      "sectionTitleHi": "हरिवंश पुराण",
-      "sectionTitleEn": "Harivamsha Purana",
-      "tattvaBodhaHi": "हरिवंश पुराण में यदुवंश, भगवान श्रीकृष्ण के जन्म से लेकर द्वारका लीलाओं और भविष्य पर्व का वर्णन है।",
-      "tattvaBodhaEn": "Harivamsha Purana narrates the Yadava dynasty and the complete life and leelas of Lord Krishna.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "जयति पराशरसूनुः सत्यवतीहृदयनन्दनो व्यासः। यस्यास्यकमलगलितं वाङ्मयममृतं जगत्पिबति॥",
-          "hindi": "सत्यवती के हृदय को आनंदित करने वाले महर्षि व्यास की जय हो, जिनके मुखकमल से निकली वाणी का अमृत सारा जगत पीता है।",
-          "english": "Victory to Sage Vyasa, whose ambrosial words are drunk by the entire world."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "type=fulltext prefix=हरिवंशपुराणम् break=no width=10 searchbuttonlabel=हरिवंशपुराणम्ः शोधः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "माहात्म्यम् (पद्मपुराणोक्त)॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "संतानगोपाल मन्त्र-स्तोत्रम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "[https://drive.google.com/file/d/19JTJ4ijXwh_X9jDV34BMpqUOMtXozHmI/view?usp=sharing हरिवंशपुराणस्य एकलसञ्चिका]॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

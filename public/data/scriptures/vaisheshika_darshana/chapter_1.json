@@ -1,24 +1,2597 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "वैशेषिक दर्शन (महर्षि कणाद)",
-  "chapterTitleEn": "Vaisheshika Darshana (Kanada)",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "vaisheshika_darshana",
+  "chapterNum": 1,
+  "titleHi": "वैशेषिक दर्शन — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A5%88%E0%A4%B6%E0%A5%87%E0%A4%B7%E0%A4%BF%E0%A4%95%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D",
+  "sourceTitle": "वैशेषिकसूत्रम्",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T12:17:29.451Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 369,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "खण्ड 1",
-      "sectionTitleHi": "वैशेषिक दर्शन (महर्षि कणाद)",
-      "sectionTitleEn": "Vaisheshika Darshana (Kanada)",
-      "tattvaBodhaHi": "महर्षि कणाद प्रणीत वैशेषिक दर्शन में द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय और अभाव का वैज्ञानिक विश्लेषण है।",
-      "tattvaBodhaEn": "Vaisheshika by Sage Kanada analyzes physical reality, atoms, and the definition of Dharma.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "अथातो धर्मं व्याख्यास्यामः। यतोऽभ्युदयनिःश्रेयससिद्धिः स धर्मः॥",
-          "hindi": "जिससे इस लोक में अभ्युदय (उन्नति) और परलोक में निःश्रेयस (मोक्ष) की सिद्धि हो, वही धर्म है।",
-          "english": "Dharma is that from which results both worldly prosperity and supreme spiritual liberation."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "अथातो धर्मं व्याख्यास्यामः । वैशेषिक-१,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "यतोऽभ्युदयनिःश्रेयससिद्धिः स धर्मः । वैशेषिक-१,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "तद्वचनादाम्नायस्य प्रामाण्यम् । वैशेषिक-१,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "धर्मविशेष प्रसूतात् द्रव्यगुणकर्मसामान्य विशेषसमवायानां पदार्थानां साधर्म्यवैधर्म्याभ्यां तत्त्वज्ञानान्निःश्रेयसम् । वैशेषिक-१,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "पृथिव्यापस्तेजो वायुराकाशं कालो दिगात्मा मन इति द्रव्याणि । वैशेषिक-१,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "रूपरसगन्धस्पर्शाः संख्याः परिमाणानि पृथक्त्वं संयोगविभागौ परत्वाऽपरत्वे बुद्धयः सुखदुःख इच्छाद्वेषौ प्रयत्नाश्च गुणाः । वैशेषिक-१,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "उत्क्षेपणमवक्षेपणं आकुञ्चनं प्रसारणं गमनमिति कर्माणि । वैशेषिक-१,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "सदनित्यं द्रव्यवत् कार्यं कारणं सामान्यविशेषवदिति द्रव्यगुणकर्मणामविशेषः । वैशेषिक-१,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "द्रव्यगुणयोः सजातीयारम्भकत्वं साधर्म्यम् । वैशेषिक-१,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "द्रव्याणि द्रव्यान्तरमारभन्ते गुणाश्च गुणान्तरम् । वैशेषिक-१,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "कर्म कर्मसाध्यं न विद्यते । वैशेषिक-१,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "न द्रव्यं कार्यं कारणं च वधति । वैशेषिक-१,१.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "उभयथा गुणाः । वैशेषिक-१,१.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "कार्यविरोधि कर्म । वैशेषिक-१,१.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "क्रियागुणवत् समवायिकारणमिति द्रव्यलक्षणम् । वैशेषिक-१,१.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "द्रव्याश्रय्यगुणवान् संयोगविभागेष्वकारणमनपेक्ष इति गुणलक्षणम् । वैशेषिक-१,१.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "एकद्रव्यमगुणं संयोगविभागेष्वनपेक्ष कारणमिति कर्मलक्षणम् । वैशेषिक-१,१.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "द्रव्यगुणकर्मणां द्रव्यं कारणं सामान्यम् । वैशेषिक-१,१.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "तथा गुणः । वैशेषिक-१,१.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "संयोगविभागवेगानां कर्म समानम् । वैशेषिक-१,१.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "न द्रव्याणां कर्म । वैशेषिक-१,१.२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "व्यतिरेकात् । वैशेषिक-१,१.२२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "द्रव्याणां द्रव्यं कार्यं सामान्यम् । वैशेषिक-१,१.२३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "गुणवैधर्म्यान्न कर्मणां कर्म । वैशेषिक-१,१.२४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "द्वित्वप्रभृतयः संख्याः पृथक्त्व संयोग विभागाश्च । वैशेषिक-१,१.२५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "असमवायात् सामान्यकार्यं कर्म न विद्यते । वैशेषिक-१,१.२६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "संयोगानां द्रव्यम् । वैशेषिक-१,१.२७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "रूपाणां रूपम् । वैशेषिक-१,१.२८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "गुरुत्वप्रयत्नसंयोगानामुत्क्षेपणम् । वैशेषिक-१,१.२९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "संयोगविभागाश्च कर्मणाम् । वैशेषिक-१,१.३०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "कारणसामान्ये द्रव्यकर्मणां कर्माकारणमुक्तम् । वैशेषिक-१,१.३१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "कारणाभावात् कार्याभावः । वैशेषिक-१,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "न तु कार्याभावात् कारणाभावः । वैशेषिक-१,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "सामान्यं विशेष इति बुद्ध्यपेक्षम् । वैशेषिक-१,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "भावोऽनुवृत्तेरेव हेतुत्वात् सामान्यमेव । वैशेषिक-१,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "द्रव्यत्वं गुणत्वं कर्मत्वं च सामान्यानि विशेषाश्च । वैशेषिक-१,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "अन्यत्रान्त्येभ्यो विशेषेभ्यः । वैशेषिक-१,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "सदिति यतो द्रव्यगुणकर्मसु सा सत्ता । वैशेषिक-१,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "द्रव्यगुणकर्मभ्योर्ऽथान्तरं सत्ता । वैशेषिक-१,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "गुणकर्मसु च भावान्न कर्म न गुणः । वैशेषिक-१,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "सामान्यविशेषाभावेन च । वैशेषिक-१,२.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "अनेकद्रव्यवत्त्वेन द्रव्यत्वमुक्तम् । वैशेषिक-१,२.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "सामान्यविशेषाभावेन च । वैशेषिक-१,२.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "तथा गुणेषु भावाद्गुणत्वमुक्तम् । वैशेषिक-१,२.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "सामान्यविशेषाभावेन च । वैशेषिक-१,२.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "कर्मसु भावात्कर्मत्वमुक्तम् । वैशेषिक-१,२.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "सामान्यविशेषाभावेन च । वैशेषिक-१,२.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "सदिति लिङ्गाविशेषात् विशेषलिङ्गाभावाच्चैको भावः । वैशेषिक-१,२.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "रूपरसगन्धस्पर्शवती पृथिवी । वैशेषिक-२,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "रूपरसस्पर्शवत्य आपो द्रवाः स्निग्धाः । वैशेषिक-२,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "तेजो रूपस्पर्शवत् । वैशेषिक-२,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "स्पर्शवान् वायुः । वैशेषिक-२,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "त आकाशे न विद्यन्ते । वैशेषिक-२,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "सर्पिर्जतुमधूच्छिष्टानां अग्निसंयोगाद्द्रवत्वमद्भिः सामान्यम् । वैशेषिक-२,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "त्रपुसीस लोह रजत सुवर्णानामग्निसंयोगाद्द्रवत्वमद्भिः सामान्यम् । वैशेषिक-२,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "विषाणी ककुद्मान् प्रान्तेवालधिः सास्नावान् इति गोत्वे दृष्टं लिङ्गम् । वैशेषिक-२,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "स्पर्शश्च वायोः । वैशेषिक-२,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "न च दृष्टानां स्पर्श इत्यदृष्टलिङ्गो वायुः । वैशेषिक-२,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "अद्रव्यवत्त्वेन द्रव्यम् । वैशेषिक-२,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "क्रियावत्त्वात् गुणवत्त्वाच्च । वैशेषिक-२,१.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "अद्रव्यत्वेन नित्यत्वमुक्तम् । वैशेषिक-२,१.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "वायोर्वायुसंमूर्छनं नानात्वलिङ्गम् । वैशेषिक-२,१.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "वायुसन्निकर्षे प्रत्यक्षाभावात् दृष्टं लिङ्गं न विद्यते । वैशेषिक-२,१.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "सामान्यतो दृष्टाच्चाविशेषः । वैशेषिक-२,१.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "तस्मादागमिकम् । वैशेषिक-२,१.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "संज्ञाकर्म त्वस्मद्विशिष्टानां लिङ्गम् । वैशेषिक-२,१.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "प्रत्यक्षप्रवृत्तत्वात् संज्ञाकर्मणः । वैशेषिक-२,१.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "निष्क्रमणं प्रवेशनमित्याकाशस्य लिङ्गम् । वैशेषिक-२,१.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "तदलिङ्गमेकद्रव्यत्वात् कर्मणः । वैशेषिक-२,१.२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "कारणान्तरानुकिप्ति वैधर्म्याच्च । वैशेषिक-२,१.२२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "संयोगादभावः कर्मणः । वैशेषिक-२,१.२३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 72,
+      "sanskrit": "कारणगुणपूर्वकः कार्यगुणो दृष्टः । वैशेषिक-२,१.२४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 73,
+      "sanskrit": "कार्यान्तराप्रादुर्भावाच्च शब्दः स्पर्शवतामगुणः । वैशेषिक-२,१.२५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 74,
+      "sanskrit": "परत्र समवायात् प्रत्यक्षत्वाच्च नात्मगुणो न मनोगुणः । वैशेषिक-२,१.२६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 75,
+      "sanskrit": "परिशेषाल्लिङ्गमाकाशस्य । वैशेषिक-२,१.२७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 76,
+      "sanskrit": "द्रव्यत्वनित्यत्वे वायुना व्याख्याते । वैशेषिक-२,१.२८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 77,
+      "sanskrit": "तत्त्वम्भावेन । वैशेषिक-२,१.२९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 78,
+      "sanskrit": "शब्दालिङ्गाविशेषाद्विशेषलिङ्गाभावाच्च । वैशेषिक-२,१.३०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 79,
+      "sanskrit": "तदनुविधानादेकपृथक्त्वञ्चेति । वैशेषिक-२,१.३१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 80,
+      "sanskrit": "पुष्पवस्त्रयोः सति सन्निकर्षे गुणान्तराप्रादुर्भावो वस्त्रे गन्धाभावलिङ्गम् । वैशेषिक-२,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 81,
+      "sanskrit": "व्यवस्थितः पृथिव्यां गन्धः । वैशेषिक-२,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 82,
+      "sanskrit": "एतेनोष्णता व्याख्याता । वैशेषिक-२,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 83,
+      "sanskrit": "तेजस उष्णता । वैशेषिक-२,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 84,
+      "sanskrit": "अप्सु शीतता । वैशेषिक-२,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 85,
+      "sanskrit": "अपरस्मिन्नपरं युगपत् चिरं क्षिप्रमिति काललिङ्गानि । वैशेषिक-२,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 86,
+      "sanskrit": "द्रव्यत्व नित्यत्वे वायुना व्याख्याते । वैशेषिक-२,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 87,
+      "sanskrit": "तत्त्वम्भावेन । वैशेषिक-२,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 88,
+      "sanskrit": "नित्येष्व​भावादनित्येषु भावात् कारणे कालाख्येति । वैशेषिक-२,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 89,
+      "sanskrit": "इत इदमिति यतस्तद्दिश्यं लिङ्गम् । वैशेषिक-२,२.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 90,
+      "sanskrit": "द्रव्यत्व नित्यत्वे वायुना व्याख्याते । वैशेषिक-२,२.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 91,
+      "sanskrit": "तत्त्वम्भावेन । वैशेषिक-२,२.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 92,
+      "sanskrit": "कार्यविशेषेण नानात्वम् । वैशेषिक-२,२.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 93,
+      "sanskrit": "आदित्यसंयोगात् भूतपूर्वात् भविष्यतो भूताच्च प्राची । वैशेषिक-२,२.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 94,
+      "sanskrit": "तथा दक्षिणा प्रतीची उदीची च । वैशेषिक-२,२.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 95,
+      "sanskrit": "एतेन दिगन्तरालानि व्याख्यातानि । वैशेषिक-२,२.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 96,
+      "sanskrit": "सामान्यप्रत्यक्षाद्विशेषस्मृतेश्च संशयः । वैशेषिक-२,२.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 97,
+      "sanskrit": "दृष्टञ्च दृष्टवत् । वैशेषिक-२,२.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 98,
+      "sanskrit": "यथादृष्टमयथादृष्टत्वाच्च । वैशेषिक-२,२.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 99,
+      "sanskrit": "विद्याविद्यातश्च संशयः । वैशेषिक-२,२.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 100,
+      "sanskrit": "श्रोत्रग्रहणो योर्ऽथः स शब्दः । वैशेषिक-२,२.२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 101,
+      "sanskrit": "तुल्यजातीयेष्वर्थान्तरभूतेषु विशेषस्य उभयथा दृष्टत्वात् । वैशेषिक-२,२.२२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 102,
+      "sanskrit": "एकद्रव्यत्वान्न द्रव्यम् । वैशेषिक-२,२.२३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 103,
+      "sanskrit": "नापि कर्माचाक्षुषत्वात् । वैशेषिक-२,२.२४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 104,
+      "sanskrit": "गुणस्य सतोऽपवर्गः कर्मभिः साधर्म्यम् । वैशेषिक-२,२.२५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 105,
+      "sanskrit": "सतो लिङ्गाभावात् । वैशेषिक-२,२.२६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 106,
+      "sanskrit": "नित्यवैधर्म्यात् । वैशेषिक-२,२.२७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 107,
+      "sanskrit": "अनित्यश्चायं कारणतः । वैशेषिक-२,२.२८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 108,
+      "sanskrit": "ज चासिद्धं विकारात् । वैशेषिक-२,२.२९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 109,
+      "sanskrit": "अभिव्यक्तौ दोषात् । वैशेषिक-२,२.३०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 110,
+      "sanskrit": "संयोगाद्विभागाच्च शब्दाच्च शब्दनिष्पत्तिः । वैशेषिक-२,२.३१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 111,
+      "sanskrit": "लिङ्गाच्चानित्यः शब्दः । वैशेषिक-२,२.३२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 112,
+      "sanskrit": "द्वयोस्तु प्रवृत्त्योरभावात् । वैशेषिक-२,२.३३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 113,
+      "sanskrit": "प्रथमाशब्दात् । वैशेषिक-२,२.३४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 114,
+      "sanskrit": "सम्प्रतिपत्तिभावाच्च । वैशेषिक-२,२.३५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 115,
+      "sanskrit": "सन्दिग्धाः सति बहुत्वे । वैशेषिक-२,२.३६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 116,
+      "sanskrit": "संख्याभावः सामान्यतः । वैशेषिक-२,२.३७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 117,
+      "sanskrit": "प्रसिद्धा इन्द्रियार्थाः । वैशेषिक-३,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 118,
+      "sanskrit": "इन्द्रियार्थाप्रसिद्धिरिन्द्रियार्थेभ्योर्ऽथान्तरस्य हेतुः । वैशेषिक-३,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 119,
+      "sanskrit": "सोऽनपदेशः । वैशेषिक-३,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 120,
+      "sanskrit": "कारणाज्ञानात् । वैशेषिक-३,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 121,
+      "sanskrit": "कार्येषु ज्ञानात् । वैशेषिक-३,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 122,
+      "sanskrit": "अज्ञानाच्च । वैशेषिक-३,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 123,
+      "sanskrit": "अन्यदेव हेतुरित्यनपदेशः । वैशेषिक-३,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 124,
+      "sanskrit": "अर्थान्तरं ह्यर्थान्तरस्यानपदेशः । वैशेषिक-३,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 125,
+      "sanskrit": "संयोगि समवाय्येकार्थसमवायि विरोधि च । वैशेषिक-३,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 126,
+      "sanskrit": "कार्यं कार्यान्तरस्य । वैशेषिक-३,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 127,
+      "sanskrit": "विरोध्यभूतं भूतस्य । वैशेषिक-३,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 128,
+      "sanskrit": "भूतमभूतस्य । वैशेषिक-३,१.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 129,
+      "sanskrit": "भूतो भूतस्य । वैशेषिक-३,१.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 130,
+      "sanskrit": "प्रसिद्धिपूर्वकत्वादपदेशस्य । वैशेषिक-३,१.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 131,
+      "sanskrit": "अप्रसिद्धोऽनपदेशोऽसन् सन्दिग्धश्चानपदेशः । वैशेषिक-३,१.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 132,
+      "sanskrit": "यस्माद्विषाणी तस्मादश्वः । वैशेषिक-३,१.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 133,
+      "sanskrit": "यस्माद्विषाणी तस्माद्गौरितिचानैकान्तिकस्योदाहरणम् । वैशेषिक-३,१.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 134,
+      "sanskrit": "आत्मेन्द्रियार्थसन्निकर्षाद्यन्निष्पद्यते तदन्यत् । वैशेषिक-३,१.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 135,
+      "sanskrit": "प्रवृत्तिनिवृत्ती च प्रत्यगात्मनि दृष्टे परत्र लिङ्गम् । वैशेषिक-३,१.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 136,
+      "sanskrit": "आत्मेन्द्रियार्थसन्निकर्षज्ञानस्य भावोऽभावश्च मनसो लिङ्गम् । वैशेषिक-३,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 137,
+      "sanskrit": "तस्य द्रव्यत्व नित्यत्वे वायुना व्याख्याते । वैशेषिक-३,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 138,
+      "sanskrit": "प्रयत्नायौगपद्याज्ज्ञानायौगपद्याच्चैकम् । वैशेषिक-३,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 139,
+      "sanskrit": "प्राणाऽपाननिमेषोन्मेषजीवनमनोगतीन्द्रियान्तर विकाराः सुखदुःखेच्छाद्वेष प्रयत्नाश्चात्मनो लिङ्गानि । वैशेषिक-३,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 140,
+      "sanskrit": "तस्य द्रव्यत्वनित्यत्वे वायुना व्याख्याते । वैशेषिक-३,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 141,
+      "sanskrit": "यज्ञदत्त इति सन्निकर्षे प्रत्यक्षाभावात् दृष्टं लिङ्गं न विद्यते । वैशेषिक-३,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 142,
+      "sanskrit": "सामान्यतो दृष्टाच्चाविशेषः । वैशेषिक-३,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 143,
+      "sanskrit": "तस्मादागमिकः । वैशेषिक-३,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 144,
+      "sanskrit": "अहमिति शब्दस्य व्यतिरेकान्नागमिकम् । वैशेषिक-३,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 145,
+      "sanskrit": "यदि दृष्टमन्वक्षमहं देवदत्तोऽहं यज्ञदत्त इति । वैशेषिक-३,२.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 146,
+      "sanskrit": "दृष्ट्यात्मनि लिङ्गे एक एव दृढत्वात् प्रत्यक्षवत् प्रत्ययः । वैशेषिक-३,२.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 147,
+      "sanskrit": "देवदत्तो गच्छति यज्ञदत्तो गच्छतीत्युपचाराच्छरीरे प्रत्ययः । वैशेषिक-३,२.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 148,
+      "sanskrit": "सन्दिग्धास्तूपचाराः । वैशेषिक-३,२.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 149,
+      "sanskrit": "अहमिति प्रत्यगात्मनि भावात् परत्राभावादर्थान्तर प्रत्यक्षः । वैशेषिक-३,२.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 150,
+      "sanskrit": "देवदत्तो गच्छतीत्युपचारादभिमानात्तावच्छरीरप्रत्यक्षोऽहङ्कारः । वैशेषिक-३,२.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 151,
+      "sanskrit": "सन्दिग्धस्तूपचारः । वैशेषिक-३,२.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 152,
+      "sanskrit": "न तु शरीरविशेषाद्यज्ञदत्त विष्णुमित्रयोर्ज्ञानविषयः । वैशेषिक-३,२.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 153,
+      "sanskrit": "अहमिति मुख्ययोग्याभ्यां शब्दवद्व्यतिरेकाव्यभिचाराद्विशेष सिद्धेर्नागमिकः । वैशेषिक-३,२.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 154,
+      "sanskrit": "सुखदुःख ज्ञाननिष्पत्त्यविशेषादैकात्म्यम् । वैशेषिक-३,२.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 155,
+      "sanskrit": "व्यवस्थातो नाना । वैशेषिक-३,२.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 156,
+      "sanskrit": "शास्त्रसामर्थ्याच्च । वैशेषिक-३,२.२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 157,
+      "sanskrit": "सदकारणवन्नित्यम् । वैशेषिक-४,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 158,
+      "sanskrit": "तस्य कार्यं लिङ्गम् । वैशेषिक-४,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 159,
+      "sanskrit": "कारणभावात् कार्यभावः । वैशेषिक-४,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 160,
+      "sanskrit": "अनित्य इति विशेषतः प्रतिषेधभावः । वैशेषिक-४,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 161,
+      "sanskrit": "अविद्या । वैशेषिक-४,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 162,
+      "sanskrit": "महत्यनेकद्रव्यवत्त्वात् रूपाच्चोपलब्धिः । वैशेषिक-४,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 163,
+      "sanskrit": "सत्यपि द्रव्यत्वे महत्त्वे रूपसंस्काराभावाद्वायोरनुपलब्धिः । वैशेषिक-४,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 164,
+      "sanskrit": "अनेकद्रव्यसमवायात् रूपविशेषाच्च रूपोपलब्धिः । वैशेषिक-४,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 165,
+      "sanskrit": "तेन रसगन्धस्पर्शेषु ज्ञानं व्याख्यातम् । वैशेषिक-४,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 166,
+      "sanskrit": "तस्याभावादव्यभिचारः । वैशेषिक-४,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 167,
+      "sanskrit": "संख्याः परिमाणानि पृथक्त्वं संयोग विभागौ परत्वापरत्वे कर्म च रूपद्रव्यसमवायात् चाक्षुषाणि । वैशेषिक-४,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 168,
+      "sanskrit": "अरूपिष्वचाक्षुषाणि । वैशेषिक-४,१.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 169,
+      "sanskrit": "एतेन गुणत्वे भावे च सर्वेन्द्रियं ज्ञानं व्याख्यातम् । वैशेषिक-४,१.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 170,
+      "sanskrit": "तत्पुनः पृथिव्यादिकार्यद्रव्यं त्रिविधं शरीरेन्द्रियविषयसंज्ञकम् । वैशेषिक-४,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 171,
+      "sanskrit": "प्रत्यक्षाप्रत्यक्षाणां संयोगस्याप्रत्यक्षत्वात् पञ्चात्मकं न विद्यते । वैशेषिक-४,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 172,
+      "sanskrit": "गुणान्तराप्रादुर्भावाच्च न त्र्यात्मकम् । वैशेषिक-४,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 173,
+      "sanskrit": "अणुसंयोगस्त्वप्रतिषिद्धः । वैशेषिक-४,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 174,
+      "sanskrit": "तत्र शरीरं द्विविधं योनिजमयोनिजं च । वैशेषिक-४,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 175,
+      "sanskrit": "अनियतदिग्देशपूर्वकत्वात् । वैशेषिक-४,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 176,
+      "sanskrit": "धर्मविशेषाच्च । वैशेषिक-४,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 177,
+      "sanskrit": "समाख्याभावाच्च । वैशेषिक-४,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 178,
+      "sanskrit": "संज्ञाया आदित्वात् । वैशेषिक-४,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 179,
+      "sanskrit": "सन्त्ययोनिजाः । वैशेषिक-४,२.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 180,
+      "sanskrit": "वेदलिङ्गाच्च । वैशेषिक-४,२.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 181,
+      "sanskrit": "आत्मसंयोग प्रयत्नाभ्यां हस्ते कर्म । वैशेषिक-५,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 182,
+      "sanskrit": "तथा हस्तसंयोगाच्च मुसले कर्म । वैशेषिक-५,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 183,
+      "sanskrit": "अभिघातजे मुसलादौ कर्मणि व्यतिरेकादकारणं हस्तसंयोगः । वैशेषिक-५,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 184,
+      "sanskrit": "तथात्मसंयोगो हस्तकर्मणि । वैशेषिक-५,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 185,
+      "sanskrit": "अभिघातान्मुसलसंयोगाद्धस्ते कर्म । वैशेषिक-५,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 186,
+      "sanskrit": "आत्मकर्म हस्तसंयोगाच्च । वैशेषिक-५,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 187,
+      "sanskrit": "संयोगाभावे गुरुत्वात् पतनम् । वैशेषिक-५,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 188,
+      "sanskrit": "नोदनविशेषाभावान्नोर्ध्वं न तिर्यग्गमनम् । वैशेषिक-५,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 189,
+      "sanskrit": "प्रयत्नविशेषान्नोदन विशेषः । वैशेषिक-५,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 190,
+      "sanskrit": "नोदनविशेषादुदसनविशेषः । वैशेषिक-५,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 191,
+      "sanskrit": "हस्तकर्मणा दारककर्म व्याख्यातम् । वैशेषिक-५,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 192,
+      "sanskrit": "तथा दग्धस्य विस्फोटने । वैशेषिक-५,१.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 193,
+      "sanskrit": "यत्नाभावे प्रसुप्तस्य चलनम् । वैशेषिक-५,१.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 194,
+      "sanskrit": "तृणे कर्म वायुसंयोगात् । वैशेषिक-५,१.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 195,
+      "sanskrit": "मणिगमनं सूच्यभिसर्पणमदृष्टकारणम् । वैशेषिक-५,१.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 196,
+      "sanskrit": "इषावयुगपत् संयोगविशेषाः कर्मान्यत्वे हेतुः । वैशेषिक-५,१.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 197,
+      "sanskrit": "नोदनादाद्यमिषोः कर्म तत्कर्मकारिताच्च संस्कारादुत्तरं तथोत्तरमुत्तरं च । वैशेषिक-५,१.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 198,
+      "sanskrit": "संस्काराभावे गुरुत्वात् पतनम् । वैशेषिक-५,१.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 199,
+      "sanskrit": "नोदनाभिघातात् संयुक्तसंयोगाच्च पृथिव्यां कर्म । वैशेषिक-५,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 200,
+      "sanskrit": "तद्विशेषेणादृष्टकारितम् । वैशेषिक-५,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 201,
+      "sanskrit": "अपां संयोगाभावे गुरुत्वात् पतनम् । वैशेषिक-५,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 202,
+      "sanskrit": "द्रवत्वात् स्यन्दनम् । वैशेषिक-५,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 203,
+      "sanskrit": "नाड्या वायुसंयोगादारोहणम् । वैशेषिक-५,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 204,
+      "sanskrit": "नोदनापीडनात् संयुक्तसंयोगाच्च । वैशेषिक-५,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 205,
+      "sanskrit": "वृक्षाभिसर्पणमित्यदृष्टकारितम् । वैशेषिक-५,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 206,
+      "sanskrit": "अपां सङ्घातो विलयनं च तेजः संयोगात् । वैशेषिक-५,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 207,
+      "sanskrit": "तत्र विस्फूर्जतुर्लिङ्गम् । वैशेषिक-५,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 208,
+      "sanskrit": "वैदिकं च । वैशेषिक-५,२.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 209,
+      "sanskrit": "अपां संयोगाद्विभागाच्च स्तनयित्नोः । वैशेषिक-५,२.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 210,
+      "sanskrit": "पृथिवीकर्मणा तेजः कर्म वायुकर्म च व्याख्यातम् । वैशेषिक-५,२.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 211,
+      "sanskrit": "अग्नेरूर्ध्वज्वलनं वायोस्तिर्यग्गमनं अणूनां मनसश्चाद्यं कर्मादृष्टकारितम् । वैशेषिक-५,२.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 212,
+      "sanskrit": "हस्तकर्मणा मनसः कर्म व्याख्यातम् । वैशेषिक-५,२.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 213,
+      "sanskrit": "आत्मेन्द्रियमनोर्ऽथसन्निकर्षात् सुख दुःखे । वैशेषिक-५,२.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 214,
+      "sanskrit": "तदनारम्भ आत्मस्थे मनसि शरीरस्य दुःखाभावः संयोगः । वैशेषिक-५,२.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 215,
+      "sanskrit": "अपसर्पणमुपसर्पणमशित पीतसंयोगाः कार्यान्तर संयोगाश्चेत्यदृष्टकारितानि । वैशेषिक-५,२.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 216,
+      "sanskrit": "तदभावे संयोगाभावोऽप्रादुर्भावश्च मोक्षः । वैशेषिक-५,२.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 217,
+      "sanskrit": "द्रव्यगुणकर्मनिष्पत्तिवैधर्म्यादभावस्तमः । वैशेषिक-५,२.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 218,
+      "sanskrit": "तेजसो द्रव्यान्तरेणावरणाच्च । वैशेषिक-५,२.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 219,
+      "sanskrit": "दिक्कालावाकाशं च क्रियावद्वैधर्म्यान्निष्क्रियाणि । वैशेषिक-५,२.२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 220,
+      "sanskrit": "एतेन कर्माणि गुणाश्च व्याख्याताः । वैशेषिक-५,२.२२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 221,
+      "sanskrit": "निष्क्रियाणां समवायः कर्मभ्यो निषिद्धः । वैशेषिक-५,२.२३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 222,
+      "sanskrit": "कारणं त्वसमवायिनो गुणाः । वैशेषिक-५,२.२४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 223,
+      "sanskrit": "गुणैर्दिक् व्याख्याता । वैशेषिक-५,२.२५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 224,
+      "sanskrit": "कारणेन कालः । वैशेषिक-५,२.२६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 225,
+      "sanskrit": "बुद्धिपूर्वा वाक्यकृतिर्वेदे । वैशेषिक-६,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 226,
+      "sanskrit": "ब्राह्मणे संज्ञाकर्म सिद्धिलिङ्गम् । वैशेषिक-६,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 227,
+      "sanskrit": "बुद्धिपूर्वो ददातिः । वैशेषिक-६,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 228,
+      "sanskrit": "तथा प्रतिग्रहः । वैशेषिक-६,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 229,
+      "sanskrit": "आत्मान्तरगुणानामात्मान्तरेऽकारणत्वात् । वैशेषिक-६,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 230,
+      "sanskrit": "तद्दुष्टभोजने न विद्यते । वैशेषिक-६,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 231,
+      "sanskrit": "दुष्टं हिंसायाम् । वैशेषिक-६,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 232,
+      "sanskrit": "तस्य समभिव्याहारतो दोषः । वैशेषिक-६,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 233,
+      "sanskrit": "तददुष्टे न विद्यते । वैशेषिक-६,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 234,
+      "sanskrit": "पुनर्विशिष्टे प्रवृत्तिः । वैशेषिक-६,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 235,
+      "sanskrit": "समे हीने वा प्रवृत्तिः । वैशेषिक-६,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 236,
+      "sanskrit": "एतेन हीनसमविशिष्ट धार्मिकेभ्यः परस्वादानं व्याख्यातम् । वैशेषिक-६,१.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 237,
+      "sanskrit": "तथा विरुद्धानां त्यागः । वैशेषिक-६,१.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 238,
+      "sanskrit": "हीने परे त्यागः । वैशेषिक-६,१.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 239,
+      "sanskrit": "समे आत्मत्यागः परत्यागो वा । वैशेषिक-६,१.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 240,
+      "sanskrit": "विशिष्टे आत्मत्याग इति । वैशेषिक-६,१.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 241,
+      "sanskrit": "दृष्टादृष्ट प्रयोजनानां दृष्टाभावे प्रयोजनमभ्युदयाय । वैशेषिक-६,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 242,
+      "sanskrit": "अभिषेचनोपवास ब्रह्मचर्यगुरुकुलवासवानप्रस्थ यज्ञदान प्रोक्षणदिङ्नक्षत्रमन्त्रकालनियमाश्चादृष्टाय । वैशेषिक-६,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 243,
+      "sanskrit": "चातुराश्रम्यमुपधा अनुपधाश्च । वैशेषिक-६,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 244,
+      "sanskrit": "भावदोष उपधादोषोऽनुपधा । वैशेषिक-६,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 245,
+      "sanskrit": "यदिष्टरूपरसगन्धस्पर्शं प्रोक्षितमभ्युक्षितं च तच्छुचि । वैशेषिक-६,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 246,
+      "sanskrit": "अशुचीति शुचिप्रतिषेधः । वैशेषिक-६,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 247,
+      "sanskrit": "अर्थान्तरं च । वैशेषिक-६,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 248,
+      "sanskrit": "अयतस्य शुचिभोजनादभ्युदयो न विद्यते नियमाभावाद् विद्यते वार्ऽथान्तरत्वाद् यमस्य । वैशेषिक-६,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 249,
+      "sanskrit": "असति चाभावात् । वैशेषिक-६,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 250,
+      "sanskrit": "सुखाद्रागः । वैशेषिक-६,२.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 251,
+      "sanskrit": "तन्मयत्वाच्च । वैशेषिक-६,२.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 252,
+      "sanskrit": "अदृष्टाच्च । वैशेषिक-६,२.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 253,
+      "sanskrit": "जातिविशेषाच्च । वैशेषिक-६,२.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 254,
+      "sanskrit": "इच्छाद्वेषपूर्विका धर्माधर्म प्रवृत्तिः । वैशेषिक-६,२.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 255,
+      "sanskrit": "तत्संयोगो विभागः । वैशेषिक-६,२.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 256,
+      "sanskrit": "आत्मकर्मसु मोक्षो व्याख्यातः । वैशेषिक-६,२.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 257,
+      "sanskrit": "उक्ता गुणाः । वैशेषिक-७,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 258,
+      "sanskrit": "पृथिव्यादि रूपरसगन्धस्पर्शा द्रव्यानित्यत्वादनित्याश्च । वैशेषिक-७,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 259,
+      "sanskrit": "एतेन नित्येषु नित्यत्वमुक्तम् । वैशेषिक-७,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 260,
+      "sanskrit": "अप्सु तेजसि वायौ च नित्या द्रव्यनित्यवात् । वैशेषिक-७,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 261,
+      "sanskrit": "अनित्येष्वनित्या द्रव्यानित्यत्वात् । वैशेषिक-७,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 262,
+      "sanskrit": "कारणगुणपूर्वकाः पृथिव्यां पाकजाः । वैशेषिक-७,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 263,
+      "sanskrit": "एकद्रव्यत्वात् । वैशेषिक-७,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 264,
+      "sanskrit": "अणोर्महतश्चोपलब्ध्यनुपलब्धी नित्ये व्याख्याते । वैशेषिक-७,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 265,
+      "sanskrit": "कारण बहुत्वाच्च । वैशेषिक-७,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 266,
+      "sanskrit": "अतो विपरितमणु । वैशेषिक-७,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 267,
+      "sanskrit": "अणु महदिति तस्मिन् विशेषभावात् विशेषाभावाच्च । वैशेषिक-७,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 268,
+      "sanskrit": "एककालत्वात् । वैशेषिक-७,१.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 269,
+      "sanskrit": "दृष्टान्ताच्च । वैशेषिक-७,१.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 270,
+      "sanskrit": "अणुत्वमहत्त्वयोरणुत्वमहत्त्वाभावः कर्मगुणैर्व्याख्यातः । वैशेषिक-७,१.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 271,
+      "sanskrit": "कर्मभिः कर्माणि गुणैश्च गुणा व्याख्याताः । वैशेषिक-७,१.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 272,
+      "sanskrit": "अणुत्वमहत्त्वाभ्यां कर्मगुणाश्च व्याख्याताः । वैशेषिक-७,१.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 273,
+      "sanskrit": "एतेन दीर्घत्व ह्रस्वत्वे व्याख्याते । वैशेषिक-७,१.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 274,
+      "sanskrit": "अनित्येऽनित्यम् । वैशेषिक-७,१.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 275,
+      "sanskrit": "नित्ये नित्यम् । वैशेषिक-७,१.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 276,
+      "sanskrit": "नित्यं परिमण्डलम् । वैशेषिक-७,१.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 277,
+      "sanskrit": "अविद्या च विद्यालिङ्गम् । वैशेषिक-७,१.२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 278,
+      "sanskrit": "विभवान्महानाकाशः तथा चात्मा । वैशेषिक-७,१.२२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 279,
+      "sanskrit": "तदभावादणु मनः । वैशेषिक-७,१.२३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 280,
+      "sanskrit": "गुणैर्दिग्व्याख्याता । वैशेषिक-७,१.२४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 281,
+      "sanskrit": "कारणेन कालः । वैशेषिक-७,१.२५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 282,
+      "sanskrit": "रुपरसगन्धस्पर्शव्यतिरेकादर्थान्तरमेकत्वम् । वैशेषिक-७,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 283,
+      "sanskrit": "तथा पृथक्त्वम् । वैशेषिक-७,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 284,
+      "sanskrit": "एकत्वैकपृथक्त्वयोरेकत्वैकपृथक्त्वाभावोऽणुत्वमहत्त्वाभ्यां व्याख्यातः । वैशेषिक-७,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 285,
+      "sanskrit": "निः संख्यत्वात् कर्मगुणानां सर्वैकत्वं न विद्यते । वैशेषिक-७,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 286,
+      "sanskrit": "भ्रान्तं तत् । वैशेषिक-७,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 287,
+      "sanskrit": "एकत्वाभावाद्भक्तिस्तु न विद्यते । वैशेषिक-७,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 288,
+      "sanskrit": "कार्यकारणयोरेकत्वैकपृथक्त्वाभावादेकत्वैकपृथक्त्वं न विद्यते । वैशेषिक-७,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 289,
+      "sanskrit": "एतदनित्ययोर्व्याख्यातम् । वैशेषिक-७,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 290,
+      "sanskrit": "अन्यतरकर्मज उभकर्मजः संयोगजश्च संयोगः । वैशेषिक-७,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 291,
+      "sanskrit": "एतेन विभागो व्याख्यातः । वैशेषिक-७,२.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 292,
+      "sanskrit": "संयोगविभागयोः संयोगविभागाभावः अणुत्वमहत्त्वाभ्यां व्याख्यातः । वैशेषिक-७,२.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 293,
+      "sanskrit": "कर्मभिः कर्माणि गुणैर्गुणा अणुत्व महत्त्वाभ्यामिति । वैशेषिक-७,२.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 294,
+      "sanskrit": "युतसिद्ध्यभावात् कार्यकारणयोः संयोगविभागौ न विद्येते । वैशेषिक-७,२.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 295,
+      "sanskrit": "गुणत्वात् । वैशेषिक-७,२.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 296,
+      "sanskrit": "गुणोऽपि विभाव्यते । वैशेषिक-७,२.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 297,
+      "sanskrit": "निष्क्रियत्वात् । वैशेषिक-७,२.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 298,
+      "sanskrit": "असति नास्तीति च प्रयोगात् । वैशेषिक-७,२.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 299,
+      "sanskrit": "शब्दार्थावसम्बन्धौ । वैशेषिक-७,२.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 300,
+      "sanskrit": "संयोगिनो दण्डात् समवायिनो विशेषाच्च । वैशेषिक-७,२.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 301,
+      "sanskrit": "सामयिकः शब्दादर्थप्रत्ययः । वैशेषिक-७,२.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 302,
+      "sanskrit": "एकदिक्काभ्यामेककालाभ्यां सन्निकृष्टविप्रकृष्टाभ्यां परमपरञ्च । वैशेषिक-७,२.२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 303,
+      "sanskrit": "कारणपरत्वात् कारणापरत्वाच्च । वैशेषिक-७,२.२२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 304,
+      "sanskrit": "परत्वापरत्वयोः परत्वापरत्वाभावोऽणुत्वमहत्त्वाभ्यां व्याख्यातः । वैशेषिक-७,२.२३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 305,
+      "sanskrit": "कर्मभिः कर्माणि । वैशेषिक-७,२.२४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 306,
+      "sanskrit": "गुणैर्गुणाः । वैशेषिक-७,२.२५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 307,
+      "sanskrit": "इहेदमिति यतः कार्यकारणयोः स समवायः । वैशेषिक-७,२.२६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 308,
+      "sanskrit": "तत्त्वम्भावेन । वैशेषिक-७,२.२७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 309,
+      "sanskrit": "द्रव्येषु ज्ञानं व्याख्यातम् । वैशेषिक-८,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 310,
+      "sanskrit": "तत्रात्मा मनश्चाप्रत्यक्षे । वैशेषिक-८,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 311,
+      "sanskrit": "ज्ञाननिर्देशे ज्ञाननिष्पत्तिविधिरुक्तः । वैशेषिक-८,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 312,
+      "sanskrit": "गुणकर्मसु सन्निकृष्टेषु ज्ञाननिष्पत्तेः द्रव्यं कारणम् । वैशेषिक-८,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 313,
+      "sanskrit": "सामान्यविशेषेषु सामान्यविशेषाभावात् तदेव ज्ञानम् । वैशेषिक-८,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 314,
+      "sanskrit": "सामान्यविशेषापेक्षं द्रव्यगुणकर्मसु । वैशेषिक-८,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 315,
+      "sanskrit": "द्रव्ये द्रव्यगुणकर्मापेक्षम् । वैशेषिक-८,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 316,
+      "sanskrit": "गुणकर्मसु गुणकर्माभावात् गुणकर्मापेक्षं न विद्यते । वैशेषिक-८,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 317,
+      "sanskrit": "समवायिनः श्वैत्याच्छ्वैत्य बुद्धेश्च श्वेते बुद्विस्ते एते कार्यकारणभूते । वैशेषिक-८,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 318,
+      "sanskrit": "द्रव्येष्वनितरेतरकारणाः । वैशेषिक-८,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 319,
+      "sanskrit": "कारणायौगपद्यात् कारणक्रमाच्च घटपटादिबुद्धीनां क्रमो न हेतुफलभावात् । वैशेषिक-८,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 320,
+      "sanskrit": "अयमेष त्वया कृतं भोजयैनं इति बुद्ध्यपेक्षम् । वैशेषिक-८,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 321,
+      "sanskrit": "दृष्टेषु भावाददृष्टेष्वभावात् । वैशेषिक-८,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 322,
+      "sanskrit": "अर्थ इति द्रव्यगुणकर्मसु । वैशेषिक-८,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 323,
+      "sanskrit": "द्रव्येषु पञ्चात्मकत्वं प्रतिषिद्धम् । वैशेषिक-८,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 324,
+      "sanskrit": "भूयस्त्वात् गन्धवत्त्वाच्च पृथिवी गन्धज्ञाने प्रकृतिः । वैशेषिक-८,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 325,
+      "sanskrit": "तथापस्तेजो वायुश्च रसरूपस्पर्शाविशेषात् । वैशेषिक-८,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 326,
+      "sanskrit": "क्रियागुणव्यपदेशाभावात् प्रागसत् । वैशेषिक-९,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 327,
+      "sanskrit": "सदसत् । वैशेषिक-९,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 328,
+      "sanskrit": "असतः क्रियागुणव्यपदेशाभावादर्थान्तरम् । वैशेषिक-९,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 329,
+      "sanskrit": "सच्चासत् । वैशेषिक-९,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 330,
+      "sanskrit": "यच्चान्यदसदतस्तदसत् । वैशेषिक-९,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 331,
+      "sanskrit": "असदिति भूतप्रत्यक्षाभावात् भूतस्मृतेर्विरोधिप्रत्यक्षवत् । वैशेषिक-९,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 332,
+      "sanskrit": "तथाभावे भावप्रत्यक्षाच्च । वैशेषिक-९,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 333,
+      "sanskrit": "एतेनाघटोऽगौरधर्मश्च व्याख्याताः । वैशेषिक-९,१.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 334,
+      "sanskrit": "अभूतं नास्तीत्यनर्थान्तरम् । वैशेषिक-९,१.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 335,
+      "sanskrit": "नास्ति घटो गेह इति सतो घटस्य गेहसंसर्गप्रतिषेधः । वैशेषिक-९,१.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 336,
+      "sanskrit": "आत्मन्यात्ममनसोः संयोगादात्मप्रत्यक्षम् । वैशेषिक-९,१.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 337,
+      "sanskrit": "तथा द्रव्यान्तरेषु प्रत्यक्षम् । वैशेषिक-९,१.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 338,
+      "sanskrit": "असमाहितान्तः करणा उपसंहृतसमाधयस्तेषाञ्च । वैशेषिक-९,१.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 339,
+      "sanskrit": "तत्समवायात्कर्मगुणेषु । वैशेषिक-९,१.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 340,
+      "sanskrit": "आत्मसमवायादात्मगुणेषु । वैशेषिक-९,१.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 341,
+      "sanskrit": "अस्येदं कार्यं कारणं संयोगि विरोधि समवायि चेति लैङ्गिकम् । वैशेषिक-९,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 342,
+      "sanskrit": "अस्येदं कार्य कारणसम्बन्धश्चावयवाद्भवति । वैशेषिक-९,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 343,
+      "sanskrit": "एतेन शाब्दं व्याख्यातम् । वैशेषिक-९,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 344,
+      "sanskrit": "हेतुरपदेशो लिङ्गं प्रमाणं करणमित्यनर्थान्तरम् । वैशेषिक-९,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 345,
+      "sanskrit": "अस्येदमिति बुद्ध्यपेक्षितत्वात् । वैशेषिक-९,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 346,
+      "sanskrit": "आत्मनः संयोगविशेषात् संस्काराच्च स्मृतिः । वैशेषिक-९,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 347,
+      "sanskrit": "तथा स्वप्नः । वैशेषिक-९,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 348,
+      "sanskrit": "स्वप्नान्तिकम् । वैशेषिक-९,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 349,
+      "sanskrit": "धर्माच्च । वैशेषिक-९,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 350,
+      "sanskrit": "इन्द्रियदोषात्संस्कारदोषाच्चाविद्या । वैशेषिक-९,२.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 351,
+      "sanskrit": "तद्दुष्टज्ञानम् । वैशेषिक-९,२.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 352,
+      "sanskrit": "अदुष्टं विद्या । वैशेषिक-९,२.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 353,
+      "sanskrit": "आर्षं सिद्धदर्शनं च धर्मेभ्यः । वैशेषिक-९,२.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 354,
+      "sanskrit": "इष्टानिष्टकारणविशेषाद्विरोधाच्च मिथः सुखदुःखयोर्थान्तरभावः । वैशेषिक-१०,१.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 355,
+      "sanskrit": "संशयनिर्णयान्तराभावश्च ज्ञानान्तरत्वे हेतुः । वैशेषिक-१०,१.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 356,
+      "sanskrit": "तयोर्निष्पत्तिः प्रत्यक्षलैङ्गिकाभ्याम् । वैशेषिक-१०,१.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 357,
+      "sanskrit": "अभूदित्यपि । वैशेषिक-१०,१.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 358,
+      "sanskrit": "सति च कार्यादर्शनात् । वैशेषिक-१०,१.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 359,
+      "sanskrit": "एकार्थसमवायि कारणान्तरेषु दृष्टत्वात् । वैशेषिक-१०,१.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 360,
+      "sanskrit": "एकदेशे इत्येकस्मिन् शिरः पृष्ठमुदरं मर्माणि तद्विशेषस्तद्विशेषेभ्यः । वैशेषिक-१०,१.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 361,
+      "sanskrit": "कारणमिति द्रव्ये कार्यसमवायात् । वैशेषिक-१०,२.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 362,
+      "sanskrit": "संयोगाद्वा । वैशेषिक-१०,२.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 363,
+      "sanskrit": "कारणे समवायात् कर्माणि । वैशेषिक-१०,२.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 364,
+      "sanskrit": "तथा रूपे कारणैकार्थसमवायाच्च । वैशेषिक-१०,२.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 365,
+      "sanskrit": "कारणसमवायात् संयोगः पटस्य । वैशेषिक-१०,२.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 366,
+      "sanskrit": "कारणाकारणसमवायाच्च । वैशेषिक-१०,२.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 367,
+      "sanskrit": "संयुक्तसमवायादग्नेर्वैशेषिक-म् । वैशेषिक-१०,२.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 368,
+      "sanskrit": "दृष्टानां दृष्टप्रयोजनानां दृष्टाभावे प्रयोगोऽभ्युदयाय । वैशेषिक-१०,२.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 369,
+      "sanskrit": "तद्वचनादाम्नायस्य प्रमाण्यमिति । वैशेषिक-१०,२.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
