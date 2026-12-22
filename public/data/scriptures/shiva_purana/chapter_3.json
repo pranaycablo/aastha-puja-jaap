@@ -1,24 +1,399 @@
 {
-  "chapterIndex": 3,
-  "chapterTitleHi": "शिव महापुराण — अध्याय ३: अवतार महिमा व धर्म-संस्थापन",
-  "chapterTitleEn": "Shiva Mahapurana — Chapter 3: Divine Incarnations & Protection of Dharma",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "shiva_purana",
+  "chapterNum": 3,
+  "titleHi": "शिव महापुराण — अध्याय 3",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE_%E0%A5%A7_(%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE)%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%A9",
+  "sourceTitle": "शिवपुराणम्/संहिता १ (विश्वेश्वरसंहिता)/अध्यायः ०३",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:44:15.304Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 55,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 3 • श्लोक 1",
-      "sectionTitleHi": "अध्याय ३: अवतार महिमा व धर्म-संस्थापन",
-      "sectionTitleEn": "Chapter 3: Divine Incarnations & Protection of Dharma",
-      "tattvaBodhaHi": "शिव महापुराण के अध्याय ३: अवतार महिमा व धर्म-संस्थापन का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Shiva Mahapurana (Chapter 3: Divine Incarnations & Protection of Dharma).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। तदात्मानं सृजाम्यहम् परित्राणाय साधूनाम्॥",
-          "hindi": "जब-जब धर्म की हानि होती है और अधर्म बढ़ता है, तब-तब सज्जनों की रक्षा और धर्म की स्थापना के लिए भगवान दिव्य अवतार ग्रहण करते हैं।",
-          "english": "Whenever righteousness declines and unrighteousness prevails, the Supreme Lord manifests to protect the virtuous and restore eternal Dharma."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "इत्याकर्ण्य वचः सौतं प्रोचुस्ते परमर्षयः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "वेदांतसारसर्वस्वं पुराणं श्रावयाद्भुतम् १॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "इति श्रुत्वा मुनीनां स वचनं सुप्रहर्षितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "संस्मरञ्छंकरं सूतः प्रोवाच मुनिसत्तमान् २॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "शृण्वंतु ऋषयः सर्वे स्मृत्वा शिवमनामयम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "पुराणप्रवणं शैवं पुराणं वेदसारजम् ३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "यत्र गीतं त्रिकं प्रीत्या भक्तिज्ञानविरागकम् ४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "वेदांतवेद्यं सद्वस्तु विशेषेण प्रवर्णितम् ५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "शृण्वंतु ऋषयः सर्वे पुराणं वेदसारजम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "पुरा कालेन महता कल्पेऽतीते पुनःपुनः ६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "अस्मिन्नुपस्थिते कल्पे प्रवृत्ते सृष्टिकर्मणि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "मुनीनां षट्कुलीनानां ब्रुवतामितरेतरम् ७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "इदं परमिदं नेति विवादः सुमहानभूत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "तेऽभिजग्मुर्विधातारं ब्रह्माणं प्रष्टुमव्ययम् ८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "वाग्भिर्विनयगर्भाभिः सर्वे प्रांजलयोऽब्रुवन्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "त्वं हि सर्वजगद्धाता सर्वकारणकारणम् ९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "कः पुमान्सर्वतत्त्वेभ्यः पुराणः परतः परः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "यतो वाचो निवर्तंते अप्राप्य मनसा सह 1.3.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "यस्मात्सर्वमिदं ब्रह्मविष्णुरुद्रे द्रं! पूर्वकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "सहभूतेंद्रि यैः सर्वैः प्रथमं संप्रसूयते ११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "एष देवो महादेवः सर्वज्ञो जगदीश्वरः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "अयं तु परया भक्त्या दृश्यते नाऽन्यथा क्वचित् १२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "रुद्रो हरिर्हरश्चैव तथान्ये च सुरेश्वराः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "भक्त्या परमया तस्य नित्यं दर्शनकांक्षिणः १३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "बहुनात्र किमुक्तेन शिवे भक्त्या विमुच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "प्रसादाद्देवताभक्तिः प्रसादो भक्तिसंभवः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "यथेहांकुरतो बीजं बीजतो वा यथांकुरः १४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "तस्मादीशप्रसादार्थं यूयं गत्वा भुवं द्विजाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "दीर्घसत्रं समाकृध्वं यूयं वर्षसहस्रकम् १५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "अमुष्यैवाध्वरेशस्य शिवस्यैव प्रसादतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "वेदोक्तविद्यासारं तु ज्ञायते साध्यसाधनं १६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "अथ किं परमं साध्यं किंवा तत्साधनं परम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "साधकः कीदृशस्तत्र तदिदं ब्रूहि तत्त्वतः १७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "साध्यं शिवपदप्राप्तिः साधनं तस्य सेवनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "साधकस्तत्प्रसादाद्योऽनित्यादिफलनिःस्पृहः १८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "कर्म कृत्वा तु वेदोक्तं तदर्पितमहाफलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "परमेशपदप्राप्तः सालोक्यादिक्रमात्ततः १९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "तत्तद्भक्त्यनुसारेण सर्वेषां परमं फलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "तत्साधनं बहुविधं साक्षादीशेन बोधितम् 1.3.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "संक्षिप्य तत्र वः सारं साधनं प्रब्रवीम्यहम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "श्रोत्रेण श्रवणं तस्य वचसा कीर्तनं तथा २१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "मनसा मननं तस्य महासाधनमुच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "श्रोतव्यः कीर्तितव्यश्च मन्तव्यश्च महेश्वरः २२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "इति श्रुतिप्रमाणं नः साधनेनाऽमुना परम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "साध्यं व्रजत सर्वार्थसाधनैकपरायणाः २३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "प्रत्यक्षं चक्षुषा दृष्ट्वा तत्र लोकः प्रवर्तते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "अप्रत्यक्षं हि सर्वत्र ज्ञात्वा श्रोत्रेण चेष्टते २४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "तस्माच्छ्रवणमेवादौ श्रुत्वा गुरुमुखाद्बुधः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "ततः संसाधयेदन्यत्कीर्तनं मननं सुधीः २५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "क्रमान्मननपर्यंते साधनेऽस्मिन्सुसाधिते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "शिवयोगो भवेत्तेन सालोक्यादिक्रमाच्छनैः २६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "सर्वांगव्याधयः पश्चात्सर्वानंदश्च लीयते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "अभ्यासात्क्लेशमेतद्वै पश्चादाद्यंतमंगलम् २७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "इति श्रीशिवमहापुराणे विद्येश्वरसंहितायां साध्यसाधनखण्डे॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "तृतीयोऽध्यायः ३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

@@ -1,24 +1,966 @@
 {
-  "chapterIndex": 2,
-  "chapterTitleHi": "शिव महापुराण — अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन",
-  "chapterTitleEn": "Shiva Mahapurana — Chapter 2: Cosmic Creation & Panchalakshana",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "shiva_purana",
+  "chapterNum": 2,
+  "titleHi": "शिव महापुराण — अध्याय 2",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE_%E0%A5%A7_(%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE)%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%A8",
+  "sourceTitle": "शिवपुराणम्/संहिता १ (विश्वेश्वरसंहिता)/अध्यायः ०२",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:44:14.689Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 136,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 2 • श्लोक 1",
-      "sectionTitleHi": "अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन",
-      "sectionTitleEn": "Chapter 2: Cosmic Creation & Panchalakshana",
-      "tattvaBodhaHi": "शिव महापुराण के अध्याय २: सृष्टि-क्रम व पंचलक्षण वर्णन का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Shiva Mahapurana (Chapter 2: Cosmic Creation & Panchalakshana).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च। वंशानुचरितं चैव पुराणं पञ्चलक्षणम्॥",
-          "hindi": "सृष्टि (सर्ग), प्रलय के बाद पुनः सृष्टि (प्रतिसर्ग), देव-ऋषि वंश, मन्वन्तर और राजवंशों का चरित्र — ये पाँच पुराण के मुख्य लक्षण हैं।",
-          "english": "Primary creation, secondary dissolution and renewal, divine lineages, cosmic eras (Manvantaras), and royal dynasties are the five hallmarks of a Purana."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "साधुपृष्टं साधवो वस्त्रैलोक्यहितकारकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "गुरुं स्मृत्वा भवत्स्नेहाद्वक्ष्ये तच्छृणुतादरात् १॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "वेदांतसारसर्वस्वं पुराणं शैवमुत्तमम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "सर्वाघौघोद्धारकरं परत्र परमार्थदम् २॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "कलिकल्मषविध्वंसि यस्मिञ्छिवयशः परम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "विजृम्भते सदा विप्राश्चतुर्वर्गफलप्रदम् ३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "तस्याध्ययनमात्रेण पुराणस्य द्विजोत्तमाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "सर्वोत्तमस्य शैवस्य ते यास्यंति सुसद्गतिम् ४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "तावद्विजृंभते पापं ब्रह्महत्यापुरस्सरम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति जगत्यहो ५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "तावत्कलिमहोत्पाताः संचरिष्यंति निर्भयाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति जगत्यहो ६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "तावत्सर्वाणि शास्त्राणि विवदंति परस्परम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति जगत्यहो ७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "तावत्स्वरूपं दुर्बोधं शिवस्य महतामपि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "यावच्छिवपुराणं हि नो देष्यति जगत्यहो ८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "तावद्यमभटाः क्रूराः संचरिष्यंति निर्भयाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति जगत्यहो ९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "तावत्सर्वपुराणानि प्रगर्जंति महीतले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति जगत्यहो 1.2.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "तावत्सर्वाणि तीर्थानि विवदंति महीतले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति जगत्यहो ११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "तावत्सर्वाणि मंत्राणि विवदंति महीतले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति महीतले १२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "तावत्सर्वाणि क्षेत्राणि विवदंति महीतले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति महीतले १३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "तावत्सर्वाणि पीठानि विवदंति महीतले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति महीतले १४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "तावत्सर्वाणि दानानि विवदंति महीतले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति महीतले १५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "तावत्सर्वे च ते देवा विवदंति महीतले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति महीतले १६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "तावत्सर्वे च सिद्धान्ता विवदंति महीतले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "यावच्छिवपुराणं हि नोदेष्यति महीतले १७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "अस्य शैवपुराणस्य कीर्तनश्रवणाद्द्विजाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "फलं वक्तुं न शक्नोमि कार्त्स्न्येन मुनिसत्तमाः १८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "तथापि तस्य माहात्म्यं वक्ष्ये किंचित्तु वोनघाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "चित्तमाधाय शृणुत व्यासेनोक्तं पुरा मम १९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "एतच्छिवपुराणं हि श्लोकं श्लोकार्द्धमेव च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "यः पठेद्भक्तिसंयुक्तस्स पापान्मुच्यते क्षणात् 1.2.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "एतच्छिवपुराणं हि यः प्रत्यहमतंद्रि तः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "यथाशक्ति पठेद्भक्त्या स जीवन्मुक्त उच्यते २१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "एतच्छिवपुराणं हि यो भक्त्यार्चयते सदा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "दिने दिनेऽश्वमेधस्य फलं प्राप्नोत्यसंशयम् २२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "एतच्छिवपुराणं यस्साधारणपदेच्छया॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "अन्यतः शृणुयात्सोऽपि मत्तो मुच्येत पातकात् २३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "एतच्छिवपुराणं यो नमस्कुर्याददूरतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "सर्वदेवार्चनफलं स प्राप्नोति न संशयः २४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "एतच्छिवपुराणं वै लिखित्वा पुस्तकं स्वयम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "यो दद्याच्छिवभक्तेभ्यस्तस्य पुण्यफलं शृणु २५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "अधीतेषु च शास्त्रेषु वेदेषु व्याकृतेषु च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "यत्फलं दुर्लभं लोके तत्फलं तस्य संभवेत् २६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "एतच्छिवपुराणं हि चतुर्दश्यामुपोषितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "शिवभक्तसभायां यो व्याकरोति स उत्तमः २७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "प्रत्यक्षरं तु गायत्रीपुरश्चर्य्याफलं लभेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "इह भुक्त्वाखिलान्कामानं ते निर्वाणतां व्रजेत् २८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "उपोषितश्चतुर्दश्यां रात्रौ जागरणान्वितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "यः पठेच्छृणुयाद्वापि तस्य पुण्यं वदाम्यहम् २९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "कुरुक्षेत्रादिनिखिलपुण्यतीर्थेष्वनेकशः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "आत्मतुल्यधनं सूर्य्यग्रहणे सर्वतोमुखे 1.2.३०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "विप्रेभ्यो व्यासमुख्येभ्यो दत्त्वायत्फलमश्नुते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "तत्फलं संभवेत्तस्य सत्यं सत्यं न संशयः ३१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "एतच्छिवपुराणं हि गायते योप्यहर्निशम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "आज्ञां तस्य प्रतीक्षेरन्देवा इन्द्र पुरो गमाः ३२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "एतच्छिवपुराणं यः पठञ्छृण्वन्हि नित्यशः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "यद्यत्करोति सत्कर्म तत्कोटिगुणितं भवेत् ३३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "समाहितः पठेद्यस्तु तत्र श्रीरुद्र संहिताम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "स ब्रह्मघ्नोऽपि पूतात्मा त्रिभिरेवादिनैर्भवेत् ३४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "तां रुद्र संहितां यस्तु भैरवप्रतिमांतिके॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "त्रिः पठेत्प्रत्यहं मौनी स कामानखिलाँ ल्लभेत् ३५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "तां रुद्र संहितां यस्तु सपठेद्वटबिल्वयोः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 72,
+      "sanskrit": "प्रदक्षिणां प्रकुर्वाणो ब्रह्महत्या निवर्तते ३६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 73,
+      "sanskrit": "कैलाससंहिता तत्र ततोऽपि परमस्मृता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 74,
+      "sanskrit": "ब्रह्मस्वरूपिणी साक्षात्प्रणवार्थप्रकाशिका ३७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 75,
+      "sanskrit": "कैलाससंहितायास्तु माहात्म्यं वेत्ति शंकरः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 76,
+      "sanskrit": "कृत्स्नं तदर्द्धं व्यासश्च तदर्द्धं वेद्म्यहं द्विजाः ३८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 77,
+      "sanskrit": "तत्र किंचित्प्रवक्ष्यामि कृत्स्नं वक्तुं न शक्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 78,
+      "sanskrit": "यज्ज्ञात्वा तत्क्षणाल्लोकश्चित्तशुद्धिमवाप्नुयात् ३९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 79,
+      "sanskrit": "न नाशयति यत्पापं सा रौद्री संहिता द्विजाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 80,
+      "sanskrit": "तन्न पश्याम्यहं लोके मार्गमाणोऽपि सर्वदा 1.2.४०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 81,
+      "sanskrit": "शिवेनोपनिषत्सिंधुमन्थनोत्पादितां मुदा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 82,
+      "sanskrit": "कुमारायार्पितां तां वै सुधां पीत्वाऽमरो भवेत् ४१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 83,
+      "sanskrit": "ब्रह्महत्यादिपापानां निष्कृतिं कर्तुमुद्यतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 84,
+      "sanskrit": "मासमात्रं संहितां तां पठित्वा मुच्यते ततः ४२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 85,
+      "sanskrit": "दुष्प्रतिग्रहदुर्भोज्यदुरालापादिसंभवम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 86,
+      "sanskrit": "पापं सकृत्कीर्तनेन संहिता सा विनाशयेत् ४३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 87,
+      "sanskrit": "शिवालये बिल्ववने संहितां तां पठेत्तु यः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 88,
+      "sanskrit": "स तत्फलमवाप्नोति यद्वाचोऽपि न गोचरे ४४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 89,
+      "sanskrit": "संहितां तां पठन्भक्त्या यः श्राद्धे भोजयेद्द्विजान्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 90,
+      "sanskrit": "तस्य ये पितरः सर्वे यांति शंभोः परं पदम् ४५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 91,
+      "sanskrit": "चतुर्दश्यां निराहारो यः पठेत्संहितां च ताम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 92,
+      "sanskrit": "बिल्वमूले शिवः साक्षात्स देवैश्च प्रपूज्यते ४६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 93,
+      "sanskrit": "अन्यापि संहिता तत्र सर्वकामफलप्रदा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 94,
+      "sanskrit": "उभे विशिष्टे विज्ञेये लीलाविज्ञानपूरिते ४७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 95,
+      "sanskrit": "तदिदं शैवमाख्यातं पुराणं वेदसंमितम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 96,
+      "sanskrit": "निर्मितं तच्छिवेनैव प्रथमं ब्रह्मसंमितम् ४८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 97,
+      "sanskrit": "विद्येशंच तथारौद्रं वैनायकमथौमिकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 98,
+      "sanskrit": "मात्रं रुद्रै कादशकं कैलासं शतरुद्र कम् ४९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 99,
+      "sanskrit": "कोटिरुद्र सहस्राद्यं कोटिरुद्रं तथैव च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 100,
+      "sanskrit": "वायवीयं धर्मसंज्ञं पुराणमिति भेदतः 1.2.५०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 101,
+      "sanskrit": "संहिता द्वादशमिता महापुण्यतरा मता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 102,
+      "sanskrit": "तासां संख्यां ब्रुवे विप्राः शृणुतादरतोखिलम् ५१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 103,
+      "sanskrit": "विद्येशं दशसाहस्रं रुद्रं वैनायकं तथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 104,
+      "sanskrit": "औमं मातृपुराणाख्यं प्रत्येकाष्टसहस्रकम् ५२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 105,
+      "sanskrit": "त्रयोदशसहस्रं हि रुद्रै कादशकं द्विजाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 106,
+      "sanskrit": "षट्सहस्रं च कैलासं शतरुद्रं तदर्द्धकम् ५३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 107,
+      "sanskrit": "कोटिरुद्रं त्रिगुणितमेकादशसहस्रकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 108,
+      "sanskrit": "सहस्रकोटिरुद्रा ख्यमुदितं ग्रंथसंख्यया ५४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 109,
+      "sanskrit": "वायवीयं खाब्धिशतं घर्मं रविसहस्रकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 110,
+      "sanskrit": "तदेवं लक्षसंख्याकं शैवसंख्याविभेदतः ५५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 111,
+      "sanskrit": "व्यासेन तत्तु संक्षिप्तं चतुर्विंशत्सहस्रकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 112,
+      "sanskrit": "शैवं तत्र चतुर्थं वै पुराणं सप्तसंहितम् ५६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 113,
+      "sanskrit": "शिवे संकल्पितं पूर्वं पुराणं ग्रन्थसंख्यया॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 114,
+      "sanskrit": "शतकोटिप्रमाणं हि पुरा सृष्टौ सुविस्मृतम् ५७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 115,
+      "sanskrit": "व्यस्तेष्टादशधा चैव पुराणे द्वापरादिषु॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 116,
+      "sanskrit": "चतुर्लक्षेण संक्षिप्ते कृते द्वैपायनादिभिः ५८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 117,
+      "sanskrit": "प्रोक्तं शिवपुराणं हि चतुर्विंशत्सहस्रकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 118,
+      "sanskrit": "श्लोकानां संख्यया सप्तसंहितं ब्रह्मसंमितम् ५९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 119,
+      "sanskrit": "विद्येश्वराख्या तत्राद्या रौद्री ज्ञेया द्वितीयिका॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 120,
+      "sanskrit": "तृतीया शतरुद्रा ख्या कोटिरुद्रा चतुर्थिका 1.2.६०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 121,
+      "sanskrit": "पंचमी चैव मौमाख्या षष्ठी कैलाससंज्ञिका॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 122,
+      "sanskrit": "सप्तमी वायवीयाख्या सप्तैवं संहितामताः ६१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 123,
+      "sanskrit": "ससप्तसंहितं दिव्यं पुराणं शिवसंज्ञकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 124,
+      "sanskrit": "वरीवर्ति ब्रह्मतुल्यं सर्वोपरि गतिप्रदम् ६२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 125,
+      "sanskrit": "एतच्छिवपुराणं हि सप्तसंहितमादरात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 126,
+      "sanskrit": "परिपूर्णं पठेद्यस्तु स जीवन्मुक्त उच्यते ६३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 127,
+      "sanskrit": "श्रुतिस्मृतिपुराणेतिहासागमशतानि च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 128,
+      "sanskrit": "एतच्छिवपुराणस्य नार्हंत्यल्पां कलामपि ६४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 129,
+      "sanskrit": "शैवं पुराणममलं शिवकीर्तितं तद्व्यासेन शैवप्रवणेन न॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 130,
+      "sanskrit": "संक्षेपतः सकलजीवगुणोपकारे तापत्रयघ्नमतुलं शिवदं सतां॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 131,
+      "sanskrit": "विकैतवो धर्म इह प्रगीतो वेदांतविज्ञानमयः प्रधानः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 132,
+      "sanskrit": "अमत्सरांतर्बुधवेद्यवस्तु सत्कॢप्तमत्रैव त्रिवर्गयुक्तम् ६६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 133,
+      "sanskrit": "शैवं पुराणतिलकं खलु सत्पुराणं॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 134,
+      "sanskrit": "वेदांतवेदविलसत्परवस्तुगीतम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 135,
+      "sanskrit": "यो वै पठेच्च शृणुयात्परमादरेण शंभुप्रियः स हि लभेत्परमां॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 136,
+      "sanskrit": "इति श्रीशिवमहापुराणे विद्येश्वरसंहितायां द्वितीयोऽध्यायः २॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

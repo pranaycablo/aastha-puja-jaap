@@ -1,24 +1,441 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "वराह पुराण",
-  "chapterTitleEn": "Varaha Purana",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "varaha_purana",
+  "chapterNum": 1,
+  "titleHi": "वराह पुराण — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%A6%E0%A5%A7",
+  "sourceTitle": "वराहपुराणम्/अध्यायः ००१",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:44:29.665Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 61,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "खण्ड 1",
-      "sectionTitleHi": "वराह पुराण",
-      "sectionTitleEn": "Varaha Purana",
-      "tattvaBodhaHi": "वराह पुराण में भगवान विष्णु के वराह अवतार, पृथ्वी उद्धार, मथुरा महात्म्य और श्राद्ध-दान विधि का वर्णन है।",
-      "tattvaBodhaEn": "Varaha Purana recounts Lord Varaha rescuing the Earth, the glory of Mathura, and sacred charity.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "नमो वराहाय धराधराय विश्वम्भरायखिलकारणाय।",
-          "hindi": "पृथ्वी को धारण करने वाले, विश्व का भरण-पोषण करने वाले सर्वकारण भगवान वराह को नमस्कार है।",
-          "english": "Salutations to Lord Varaha, upholder of the Earth, sustainer of the universe, and cause of all."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "अथ श्रीवराहपुराणम् (नारायणं नमस्कृत्य नरं चैव नरोत्तमम्। देवीं सरस्वतीं चैव ततो जयमुदीरयेत् ।।) नमस्तस्मै वराहाय लीलयोद्धरते महीम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "खुरमध्यगतो यस्य मेरुः खणखणायते ।। १.१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "दंष्ट्राग्रेणोद्धृता गौरुदधिपरिवृता पर्वतैर्निम्नगाभिः साकं मृत्पिण्डवत् प्राग्बृहदुरुवपुषाऽनन्तरूपेण येन॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "सोऽयं कंसासुरारिर्मुरनरकदशास्यान्तकृत्सर्वसंस्थः कृष्णो विष्णुः सुरेशो नुदतु मम रिपूनादिदेवो वराहः।। १.२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "यः संसारार्णवे नौरिव मरणजराव्याधिनक्रोर्मिभीमे भक्तानां भीतिहर्ता मुरनरकदशास्यान्तकृत् कोलरूपी॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "विष्णुः सर्वेश्वरोऽयं यमिह कृतधियो लीलया प्राप्नुवन्ति मुक्तात्मानो नपापं भवत्तु नुदितारातिपक्षः क्षितीशः ।। १.३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "यस्मिन् काले क्षितिः पूर्वं वराहवपुषा तु सा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "उद्धृता विष्णुना भक्त्या पप्रच्छ परमेश्वरम् ।। १.४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "कल्पे कल्पे भवानेव मां समुद्धरते विभो॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "न चाहं वेद ते मूर्तिं नादिसर्गं च केशव।। १.५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "वेदेषु चैव नष्टेषु मत्स्यो भूत्वा रसातलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "प्रविश्य तानपाकृष्य ब्रह्मणे दत्तवानसि ।। १.६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "अन्यत् सुरासुरमयं त्वं समुद्रस्य मन्थने॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "धृतवानसि कौर्म्येण मन्दरं मधुसूदन ।। १.७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "पुनर्वाराहरूपेण मां गच्छन्तीं रसातलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "उज्जहारैकदंष्ट्रेण भगवान् वै महार्णवात्।। १.८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "अन्यद्धिरण्यकशिपुर्वरदानेन दर्पितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "आबाधमानः पृथिवीं स त्वया विनिपातितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "बलिस्तु बद्धो भगवंस्त्वया वामनरूपिणा ।। १.९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "पुनर्निःक्षत्रिया देव त्वया चापि पुरा कृता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "जामदग्न्येन रामेण त्वया भूत्वाऽसकृत्प्रभो ।। १.१० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "पुनश्च रावणो रक्षः क्षपितं क्षात्रतेजसा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "न च जानाम्यहं देव तव किञ्चिद्विचेष्टितम् ।। १.११ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "उद्धृत्य मां कथं सृष्टिं सृजसे किं च सा त्वया॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "सकृद् ध्रियेत कृत्वा च पाल्यते चापि केन च ।। १.१२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "केन वा सुलभो देव जायसे सततं विभो॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "कथं च सृष्टेरादिः स्यादवसानं कथं भवेत् ।। १.१३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "कथं युगस्य गणना संख्याऽस्यानुचतुर्युगम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "के वा विशेषास्तेष्वस्मिन् का वाऽवस्था महेश्वर ।। १.१४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "यज्वानः के च राजानः के च सिद्धिं परां गताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "एतत्सर्वं समासेन कथयस्व प्रसीद मे ।। १.१५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "इत्युक्तः क्रोडरूपेण जहास परमेश्वरः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "हसतस्तस्य कुक्षौ तु जगद्धात्री ददर्श ह ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "रुद्रान् देवान् सवसवः सिद्धसंघान् महर्षिभिः ।। १.१६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "सचन्द्रसूर्यग्रहसप्तलोका- नन्तः स्थितांस्तावदुपात्तधर्मान्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "इतीदृशं पश्यति सा समस्तं यावत्क्षितिर्वेपितसर्वगात्रा ।। १.१७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "उन्मीलितास्यस्तु यदा महात्मा दृष्टो धरण्याऽमलसर्वगात्र्या॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "तावत्स्वरूपेण चतुर्भुजेन महोदधौ सुप्तमथोऽन्वपश्यत् ।। १.१८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "शेषपर्यङ्कशयने सुप्तं देवं जनार्दनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "दृष्ट्वा तन्नाभिपङ्कस्थमन्तःस्थं च चतुर्मुखम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "कृताञ्जलिपुटा देवी स्तुतिं धात्री जगाद ह ।। १.१९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "नमः कमलपत्राक्ष नमस्ते पीतवाससे॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "नमः सुरारिविध्वंसकारिणे परमात्मने ।। १.२० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "शेषपर्यङ्कशपने धृतवक्षस्थलश्रिये॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "नमस्ते सर्वदेवेश नमस्ते मोक्षकारिणे ।। १.२१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "नमः शार्ङ्गासिचक्राय जन्ममृत्युविवर्जिते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "नमो नाभ्युत्थितमहत्कमलासनजन्मने ।। १.२२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "नमो विद्रुमरक्तास्यपाणिपल्लवशोभिने॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "शरणं त्वां प्रसन्नाऽस्मि त्राहि नारीमनागसम् ।। १.२३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "पूर्णनीलाञ्जनाकारं वाराहं ते जनार्दन॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "दृष्ट्वा भीताऽस्मि भूयोऽपि जगत् त्वद्देहगोचरम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "इदानीं कुरु मे नाथ दयां त्राहि महाभयात्।। १.२४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "केशवः पातु मे पादौ जङ्घे नारायणो मम॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "माधवो मे कटिं पातु गोविन्दो गुह्यमेव च ।। १.२५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "नाभिं विष्णुस्तु मे पातु उदरं मधुसूदनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "ऊरुं त्रिविक्रमः पातु हृदयं पातु वामनः ।। १.२६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "श्रीधरः पातु मे कण्ठं हृषीकेशो मुखं मम॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "पद्मनाभस्तु नयने शिरो दामोदरो मम ।। १.२७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "एवं न्यस्य हरेर्न्यासमामानि जगती तदा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "नमस्ते भगवन् विष्णो इत्युक्त्वा विरराम ह ।। १.२८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "इति श्रीवराहपुराणे भगवच्छास्त्रे प्रथमोऽध्यायः ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
