@@ -1,24 +1,644 @@
 {
-  "chapterIndex": 4,
-  "chapterTitleHi": "वराह पुराण — अध्याय ४: पावन तीर्थ, दान व सदाचार",
-  "chapterTitleEn": "Varaha Purana — Chapter 4: Sacred Pilgrimages, Charity & Righteous Conduct",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "varaha_purana",
+  "chapterNum": 4,
+  "titleHi": "वराह पुराण — अध्याय 4",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A6%E0%A5%A6%E0%A5%AA",
+  "sourceTitle": "वराहपुराणम्/अध्यायः ००४",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T11:44:31.817Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 90,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 4 • श्लोक 1",
-      "sectionTitleHi": "अध्याय ४: पावन तीर्थ, दान व सदाचार",
-      "sectionTitleEn": "Chapter 4: Sacred Pilgrimages, Charity & Righteous Conduct",
-      "tattvaBodhaHi": "वराह पुराण के अध्याय ४: पावन तीर्थ, दान व सदाचार का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Varaha Purana (Chapter 4: Sacred Pilgrimages, Charity & Righteous Conduct).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "तीर्थयात्रा तपः शौचं सत्यं दानं दया क्षमा। एते धर्मस्य पन्थानः सर्वपापप्रणाशनाः॥",
-          "hindi": "तीर्थ सेवन, तप, पवित्रता, सत्य, दान, दया और क्षमा — ये सभी सनातन धर्म के मार्ग हैं जो समस्त पापों का नाश कर देते हैं।",
-          "english": "Pilgrimage, austerity, purity, truthfulness, charity, compassion, and forgiveness are the sacred paths of Dharma that purify the soul."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "योऽसौ नारायणो देवः परमात्मा सनातनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "भगवन् सर्वभावेन उताहो नेति शंस मे ।। ४.१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "मत्स्यः कूर्मो वराहश्च नरसिंहोऽथ वामनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "रामो रामश्च कृष्णश्च बुद्धः कल्की च ते दश ।। ४.२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "इत्येताः कथितास्तस्य मूर्त्तयो भूतधारिणि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "दर्शनं प्राप्तुमिच्छूनां सोपानानीव शोभते ।। ४.३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "यत् तस्य परमं रूपं तन्न पश्यन्ति देवताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "अस्मदादिस्वरूपेण पूरयन्ति ततो धृतिम् ।। ४.४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "ब्रह्मा भगवतो मूर्त्या रजसस्तमसस्तथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "याभिः संस्थाप्यते विश्वं स्थितौ संचाल्यते च ह ।। ४.५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "त्वमेका तस्य देवस्य मूर्तिराद्या धराधरे॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "द्वितीया सलिलं मूर्तिस्तृतीया तैजसी स्मृता ।। ४.६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "चतुर्थी वायुमूर्तिः स्यादाकाशाख्या तु पञ्चमी॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "एतास्तु मूरत्यस्तस्य क्षेत्रज्ञत्वं हि मद्धियाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "मूर्त्तित्रयं तथा तस्य इत्येताश्चाष्टमूर्तयः ।। ४.७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "आभिव्यप्तिमिदं सर्वं जगन्नारायणेन ह॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "इत्येतत् कथितं देवि किमन्यच्छ्रोतुमिच्छसि ।। ४.८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "नारदेनैवमुक्तस्तु तदा राजा प्रियव्रतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "कृतवान् किं ममाचक्ष्व प्रसादात् परमेश्वर ।। ४.९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "भवतीं सप्तधा कृत्वा पुत्राणां च प्रदाय सः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "प्रियव्रतस्तपस्तेपे नारदाच्छ्रुतविस्मयः ।। ४.१० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "नारायणात्मकं ब्रह्म परं जप्त्वा स्वयंभुवः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "ततस्तुष्टमनाः पारं परं निर्वाणमाप्तवान् ।। ४.११ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "श्रृणु चान्यद् वरारोहे यद् वृत्तं परमेष्ठिनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "आराधनाय यततः पुराकाले नृपस्य ह ।। ४.१२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "आसीदश्वशिरा नाम राजा परमधार्मिकः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "सोऽश्वमेधेन यज्ञेन यष्ट्वा सुबहुदक्षिणः ।। ४.१३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "स्नातश्चावभृथे सोऽथ ब्राह्मणैः परिवारितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "यावदास्ते स राजर्षिस्तावद् योगिवरो मुनिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "आययौ कपिलः श्रीमान् जैगीषव्यश्च योगिराट् ।। ४.१४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "ततस्त्वरितमुत्थाय स राजा स्वागतक्रियाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "चकार परया युक्तः स मुदा राजसत्तमः ।। ४.१५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "तावर्च्चितावासनगौ दृष्ट्वा राजा महाबलः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "पप्रच्छ तौ तिग्मधियौ योगज्ञौ स्वेच्छयागतौ ।। ४.१६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "भवन्तौ संशयं विप्रौ पृच्छामि पुरुषोत्तमौ॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "कथमाराधयेद् देवं हरिं नारायणं परम् ।। ४.१७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "क एष प्रोच्यते राजंस्त्वया नारायणो गुरुः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "आवां नारायणौ द्वौ तु त्वत्प्रत्यक्षगतौ नृप ।। ४.१८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "भवन्तौ ब्राह्मणौ सिद्धौ तपसा दग्धकिल्बिषौ॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "कथं नारायणावावामिति वाक्यमथेरितम् ।। ४.१९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "शङ्खचक्रगदापाणिः पीतवासा जनार्दनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "गरुडस्थो महादेवः कस्तस्य सदृशो भुवि ।। ४.२० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "तस्य राज्ञो वचः श्रुत्वा तौ विप्रौ संशितव्रतौ॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "जहसतुः पश्य विष्णुं राजन्निति जजल्पतुः ।। ४.२१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "एवमुक्त्वा स कपिलः स्वयं विष्णुर्बभूव ह॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "जैगीषव्यश्च गरुडस्तत्क्षणात् समजायत ।। ४.२२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "ततो हाहाकृतं त्वासीत् तत्क्षणाद् राजमण्डलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "दृष्ट्वा नारायणं देवं गरुडस्थं सनातनम् ।। ४.२३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "कृताञ्जलिपुटो भूत्वा ततो राजा महायशाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "उवाच शाम्यतां विप्रौ नायं विष्णुरथेदृशः ।। ४.२४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "यस्य ब्रह्मा समुत्पन्नो नाभिपङ्कजमध्यतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "तस्माच्च ब्रह्मणो रुद्रः स विष्णुः परमेश्वरः ।। ४.२५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "इति राजवचः श्रुत्वा तदा तौ मुनिपुंगवौ॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "चक्रतुः परमां मायां योगमायां विशेषतः ।। ४.२६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "कपिलः पद्मनाभस्तु जैगीषव्यः प्रजापतिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "कमलस्थो बभौ ह्रस्वस्तस्य चाङ्के कुमारकः ।। ४.२७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "ददर्श राजा रक्ताक्षं कालानलसमद्युतिम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "नेत्थं भवति विश्वेशो मायैषा योगिनां सदा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "सर्वव्यापी हरिः श्रीमानिति राजा जगाद ह ।। ४.२८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "ततो वाक्यावसाने तु तस्य राज्ञो हि संसदि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "मशका मत्कुणा यूका भ्रमराः पक्षिणोरगाः ।। ४.२९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "अश्वा गावो द्विपाः सिंहा व्याघ्रा गोमायवो मृगाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "अन्येऽपि पशवः कीटा ग्राम्यारण्याश्च सर्वशः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "दृश्यन्ते राजभवने कोटिशो भूतधारिणि ।। ४.३० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "तं दृष्ट्वा भूतसंघातं राजा विस्मितमानसः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "यावच्चिन्तयते किं स्यादेतदित्यवगम्य च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "जैगीषव्यस्य माहात्म्यं कपिलस्य च धीमतः ।। ४.३१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "कृताञ्जलिपुटो भूत्वा स राजाऽश्वशिरास्तदा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "पप्रच्छ तावृषी भक्त्या किमिदं द्विजसत्तमौ ।। ४.३२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "आवां पृष्टौ त्वया राजन् कथं विष्णुरिहेज्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "प्राप्यते वा महाराज तेनेदं दर्शितं तव ।। ४.३३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 72,
+      "sanskrit": "सर्वज्ञस्य गुणा ह्येते ये राजंस्तव दर्शिताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 73,
+      "sanskrit": "स च नारायणो देवः सर्वज्ञः कामरूपवान् ।। ४.३४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 74,
+      "sanskrit": "सौम्यस्तु संस्थितः क्वापि प्राप्यते मनुजैः किल॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 75,
+      "sanskrit": "आराधनेन चैतस्य वाक्यमर्थवदिष्यते ।। ४.३५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 76,
+      "sanskrit": "किन्तु सर्वशरीरस्थः परमात्मा जगत्पतिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 77,
+      "sanskrit": "स्वदेहे दृश्यते भक्त्या नैकस्थानगतस्तु सः ।। ४.३६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 78,
+      "sanskrit": "अतोऽर्थं दर्शितं रूपं देवस्य परमात्मनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 79,
+      "sanskrit": "आवयोस्तव राजेन्द्र प्रतीतिः स्याद् यथा तव॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 80,
+      "sanskrit": "एवं सर्वगतो विष्णुस्तव देहे जनेश्वर ।। ४.३७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 81,
+      "sanskrit": "मन्त्रिणां भृत्यसङ्घस्य सुराद्या ये प्रदर्शिताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 82,
+      "sanskrit": "पशवः कीटसङ्घाश्च तेऽपि विष्णुमया नृप ।। ४.३८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 83,
+      "sanskrit": "भावनां तु दृढां कुर्याद् यथा सर्वगतो हरिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 84,
+      "sanskrit": "नान्यत् तत् सदृशं भूतमिति भावेन सेव्यते ।। ४.३९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 85,
+      "sanskrit": "एष ते ज्ञानसद्भावस्तव राजन् प्रकीर्तितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 86,
+      "sanskrit": "परिपूर्णेन भावेन स्मरन् नारायणं हरिम् ।। ४.४० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 87,
+      "sanskrit": "परिपूर्णेन बावेन स्मर नारायणं गुरुम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 88,
+      "sanskrit": "पुष्पोपहारैर्धूपैश्च ब्राह्मणानां च तर्पणैः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 89,
+      "sanskrit": "ध्यानेन सुस्थितेनाशु प्राप्यते परमेश्वरः ।। ४.४१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 90,
+      "sanskrit": "।। इति श्रीवराहपुराणे भगवच्छास्त्रे चतुर्थोऽध्यायः ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
