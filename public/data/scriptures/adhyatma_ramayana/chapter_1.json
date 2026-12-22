@@ -1,24 +1,105 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "अध्यात्म रामायण",
-  "chapterTitleEn": "Adhyatma Ramayana",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "adhyatma_ramayana",
+  "chapterNum": 1,
+  "titleHi": "अध्यात्म रामायण — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+  "sourceTitle": "अध्यात्मरामायणम्",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T12:14:03.319Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 13,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "खण्ड 1",
-      "sectionTitleHi": "अध्यात्म रामायण",
-      "sectionTitleEn": "Adhyatma Ramayana",
-      "tattvaBodhaHi": "अध्यात्म रामायण ब्रह्माण्ड पुराण का अंश है, जिसमें श्रीराम को साक्षात् परब्रह्म के रूप में दर्शाया गया है (राम गीता सहित)।",
-      "tattvaBodhaEn": "Part of Brahmanda Purana, Adhyatma Ramayana presents Shri Rama as Supreme Brahman, including Rama Gita.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "यः पृथ्वीभरवारणाय दिविजैः सम्प्रार्थितश्चिन्मयः। सञ्जातः पृथिवीतले रविकुले मायामनुष्योऽव्ययः॥",
-          "hindi": "देवताओं की प्रार्थना पर पृथ्वी का भार हरने के लिए जो चिन्मय परब्रह्म रघुकुल में प्रकट हुए, उन श्रीराम को प्रणाम है।",
-          "english": "Salutations to the Supreme Consciousness Shri Rama, who appeared in the solar dynasty to relieve the Earth’s burden."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "अध्यात्मरामयणे बाल काण्डम् .. ==प्रथमः सर्गः== ..राम हृदयम्.. यः पृथ्वीभरवारणाय दिविजैः संप्रार्थितश्चिन्मयः संजातः पृथिवीतले रविकुले मायामनुष्योऽव्ययः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "निश्चक्रं हतराक्षसः पुनरगाद् ब्रह्मत्वमाद्यं स्थिरां कीर्तिं पापहरां विधाय जगतां तं जानकीशं भजे ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "विश्वोद्भवस्थितिलयादिषु हेतुमेकं मायाश्रियं विगतमायमचिन्त्यमूर्तिम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "आनन्दसान्द्रममलं निजबोधरूपं सितापतिं विदिततत्त्वमहं नमामि ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "पठन्ति ये नित्यमनन्यचेतसः शृण्वन्ति चाध्यात्मिकसंज्ञितं शुभम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "रामायणं सर्वपुराणसंमतं निर्धूतपापा हरिमेव यान्ति ते ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "अध्यात्मरामायणमेव नित्यं पठेद्यदीच्छेद्भवबन्धमुक्तिम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "गवां सहस्रायुतकोटिदानात् फलं लभेद्यः शृणुयात्स नित्यम् ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "पुरारिगिरिसंभूता श्रीरामार्णवसङ्गता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "अध्यात्मरामगङ्गेयं पुनाति भुवनत्रयम् ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "कैलासाग्रे कदाचिद्रविशतविमले मन्दिरे रत्नपीठे संविष्टं ध्याननिष्ठं त्रिनयनमभयं सेवितं सिद्धसंघैः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "देवी वामाङ्कसंस्था गिरिवरतनया पार्वती भक्तिनम्रा प्राहेदं देवमीशं सकलमलहरं वाक्यमानन्दकन्दरम् ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "पार्वत्युवाच- नमोऽस्तु ते देव जगन्निवास सर्वात्मदृक् त्वं परमेश्वरोऽसि पृच्छामि तत्त्वं पुरोषोत्तमस्य सनातनं त्वं च सनातनोऽसि ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

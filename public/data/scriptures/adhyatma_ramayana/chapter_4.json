@@ -1,24 +1,105 @@
 {
-  "chapterIndex": 4,
-  "chapterTitleHi": "अध्यात्म रामायण — अध्याय ४: लोक-कल्याण व धर्म-आचरण",
-  "chapterTitleEn": "Adhyatma Ramayana — Chapter 4: Universal Welfare & Ethical Living",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "adhyatma_ramayana",
+  "chapterNum": 4,
+  "titleHi": "अध्यात्म रामायण — अध्याय 4",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+  "sourceTitle": "अध्यात्मरामायणम्",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-22T12:14:03.322Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 13,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 4 • श्लोक 1",
-      "sectionTitleHi": "अध्याय ४: लोक-कल्याण व धर्म-आचरण",
-      "sectionTitleEn": "Chapter 4: Universal Welfare & Ethical Living",
-      "tattvaBodhaHi": "अध्यात्म रामायण के अध्याय ४: लोक-कल्याण व धर्म-आचरण का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Adhyatma Ramayana (Chapter 4: Universal Welfare & Ethical Living).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः। सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत्॥",
-          "hindi": "सभी सुखी हों, सभी रोगमुक्त रहें, सभी मंगलमय घटनाओं के साक्षी बनें और कोई भी दुःख का भागी न बने।",
-          "english": "May all beings be happy, may all be free from illness, may all see auspiciousness, and may none suffer sorrow."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "आनन्दमूर्तिरचलः परिणामहीनो मायागुणाननुगतो हि तथा विभाति ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "ततो रामः स्वयं प्राह हनूमन्तमुपस्थितम् . शृणुतत्त्वम् प्रवक्ष्यामि ह्यात्मानात्मपरात्मनाम् .. ४४.. आकाशस्य यथा भेदस्त्रिविधो दृश्यते महान्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "जलाशये महाकाशस्तदवच्छिन्न एव हि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "प्रतिबिंबाख्यमपरं दृश्यते त्रिविधं नभः .. ४५.. बुद्ध्यवच्छिन्नचैतन्यमेकं पूर्णमथापरम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "आभासस्त्वपरं बिम्बभूतमेवं त्रिधा चितिः .. ४६.. साभासबुद्धेः कर्तृत्वमविच्छिन्नेऽविकारिणि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "साक्षिण्यारोप्यते भ्रान्त्या जीवत्वंच तथा बुधैः .. ४७.. आभासस्तु मृषा बुद्धिरविद्याकार्यमुच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "अविच्छिन्नं तु तद्ब्रह्म विच्छेदस्तु विकल्पतः .. ४८.. अविच्छिन्नस्य पूर्णेन एकत्वं प्रतिपाद्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "तत्त्वमस्यादिवाक्यैश्च साभासस्याहमस्तथा .. ४९.. ऐक्यज्ञानं यदोत्पन्नं महावाक्येन चात्मनोः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "तदाविद्या स्वकार्यैश्च नश्यत्येव न संशयः .. ५०.. एतद्विज्ञाय मद्भक्तो मद्भावायोपपद्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "मद्भक्तिविमुखानां हि शास्त्रगर्तेष्य् मुह्यताम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "न ज्ञानं न च मोक्षः स्यात्तेषां जन्मशतैरपि .. ५१.. इदं रहस्यं हृदयं ममात्मनो मयैव साक्षात्कथितं तवानघ . मद्भक्तिहीनाय शठाय न त्वया दातव्यमैन्द्रादपि राज्यतोऽधिकम् .. ५२.. श्रीमहादेव उवाच- एतत्तेऽभिहितं देवि श्रीरामहृदयं मया॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "अतिगुह्यतमं हृद्यं पवित्रं पापशोधनम् .. ५३.. साक्षाद्रामेण कथितं सर्ववेदान्तसंग्रहम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "यः पठेत्सततं भक्त्या स मुक्तो नात्र संशयः .. ५४.. ब्रह्महत्यादि पापानि बहुजन्मार्जितान्यपि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
