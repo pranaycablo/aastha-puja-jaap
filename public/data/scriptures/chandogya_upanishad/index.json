@@ -3,6 +3,16 @@
   "titleHi": "छान्दोग्य उपनिषद",
   "titleEn": "Chandogya Upanishad",
   "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "authenticChapters": [
     1
-  ]
+  ],
+  "totalAuthenticVerses": 104,
+  "status": "sanskrit_fetched_translation_pending",
+  "source": "sa.wikisource.org (CC-BY-SA-4.0 / Public Domain)"
 }

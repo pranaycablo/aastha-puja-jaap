@@ -3,6 +3,16 @@
   "titleHi": "अष्टावक्र गीता",
   "titleEn": "Ashtavakra Gita",
   "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "authenticChapters": [
     1
-  ]
+  ],
+  "totalAuthenticVerses": 299,
+  "status": "sanskrit_fetched_translation_pending",
+  "source": "sa.wikisource.org (CC-BY-SA-4.0 / Public Domain)"
 }

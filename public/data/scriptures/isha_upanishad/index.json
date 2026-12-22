@@ -1,5 +1,9 @@
 {
   "id": "isha_upanishad",
   "titleHi": "ईशावास्योपनिषद",
-  "totalChapters": 1
+  "totalChapters": 1,
+  "chapters": [1],
+  "authenticChapters": [1],
+  "stubChapters": [2, 3, 4, 5],
+  "status": "partial"
 }
