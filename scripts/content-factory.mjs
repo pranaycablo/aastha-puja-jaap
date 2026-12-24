@@ -101,13 +101,13 @@ const QUEUE = [
   {
     bookId: 'brahma_purana',
     titleHi: 'ब्रह्म पुराण',
-    chapters: [2, 3, 4, 5],
-    titlesFor: (n) => [`ब्रह्मपुराणम्/अध्यायः ${toDeva(n)}`]
+    chapters: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    titlesFor: (n) => [`ब्रह्मपुराणम्/अध्यायः ${toDeva(n)}`, `ब्रह्मपुराणम्/अध्यायः ${toDevaPad2(n)}`]
   },
   {
     bookId: 'narada_purana',
     titleHi: 'नारद पुराण',
-    chapters: [1, 2, 3, 4, 5],
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
     titlesFor: (n) => [`नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDeva(n)}`, `नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDevaPad2(n)}`]
   },
   {
