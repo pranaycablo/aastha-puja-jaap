@@ -7,736 +7,945 @@
   "sourceTitle": "छान्दोग्योपनिषत्",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:22:53.401Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 104,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "ओमित्येतदक्षरमुद्गीथमुपासीत । ओमिति ह्युद्गायति तस्योपव्याख्यानम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यक्ति को ॐ शब्द, उद्गीथ की पूजा करनी चाहिए। जो ओम का जाप करता है, उसके लिए यही व्याख्या है।",
+      "english": "One should worship the syllable Om, the Udgīthā. For he who chants Om is the explanation of that.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b98b5dcd5fcf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "एषां भूतानां पृथिवी रसः पृथिव्या अपो रसः । अपामोषधयो रस ओषधीनां पुरुषो रसः पुरुषस्य वाग्रसो वाच ऋग्रस ऋचः साम रसः साम्न उद्गीथो रसः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथ्वी इन प्राणियों का स्वाद है, और पानी पृथ्वी का स्वाद है। पानी और जड़ी-बूटियाँ जड़ी-बूटियों का स्वाद हैं; पुरुष ही पुरुष का स्वाद है; वाग्रसा वाणी है;",
+      "english": "The earth is the taste of these beings, and the water is the taste of the earth. Water and herbs are the taste of herbs; the Purusha is the taste of the Purusha; Vagrasa is the speech;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f7a4d9290ed7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "स एष रसानाꣳरसतमः परमः परार्ध्योऽष्टमो यदुद्गीथः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह रसों में परम रुचिकर, परम, सर्वोत्तम, आठवां यदुद्गीता है।",
+      "english": "That is the most delicious of the tastes, the supreme, the supreme, the eighth Yadudgitha.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b4d7b96ce2e7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "कतमा कतमर्क्कतमत्कतमत्साम कतमः कतम उद्गीथ इति विमृष्टं भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो यह है? मार्का कौन सा है? साम कौन सा है? उद्गीथ कौन सा है?",
+      "english": "Which is it? Which is the Markka? Which is the Sama? Which is the Udgitha?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "beafffc37e94",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "वागेवर्क्प्राणः सामोमित्येतदक्षरमुद्गीथः । तद्वा एतन्मिथुनं यद्वाक्च प्राणश्चर्क्च साम च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उद्गीथ शब्द को वागेवर्कप्राण और साम कहा जाता है। वह या यह युग्म जो वाणी, प्राण, चर्च और साम है।",
+      "english": "The syllable Udgītha is called Vāgevarkprāṇa and Sāma. That or this pair which is speech, life-force, church and Sama.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6dfcbec9d86d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "तदेतन्मिथुनमोमित्येतस्मिन्नक्षरे सꣳसृज्यते यदा वै मिथुनौ समागच्छत आपयतो वै तावन्योन्यस्य कामम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिसे \"जोड़े को प्रणाम\" कहा जाता है, वह इस शब्दांश में तब बनता है जब जोड़ा एक साथ आता है और एक-दूसरे की इच्छा को पूरा करता है।",
+      "english": "That which is called \"Obeisance to the pair\" is created in this syllable when the pair come together and fulfill the desire of each other.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6d8b277326a8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "आपयिता ह वै कामानां भवति य एतदेवं विद्वानक्षरमुद्गीथमुपास्ते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सचमुच, जो इस विद्वान अक्षर-उद्गीथ की पूजा करता है वह सभी इच्छाओं का स्रोत बन जाता है।",
+      "english": "Verily he who worships this learned Akshara-Udgitha becomes the source of all desires.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "979dd034f094",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "तद्वा एतदनुज्ञाक्षरं यद्धि किंचानुजानात्योमित्येव तदाहैषो एव समृद्धिर्यदनुज्ञा समर्धयिता ह वै कामानां भवति य एतदेवं विद्वानक्षरमुद्गीथमुपास्ते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अथवा यदि अनुमति का यह अक्षर किसी बात की अनुमति देता है, तो यही समृद्धि है; वह अनुमति वास्तव में सभी इच्छाओं को समृद्ध करती है; वह जो इस अत्यंत विद्वान शब्दांश, उद्गीथ की पूजा करता है।",
+      "english": "Or if this syllable of permission permits anything, then this is the very prosperity; that permission verily enriches all desires; he who worships this very learned syllable, the Udgitha.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "24d87f442f98",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "तेनेयं त्रयीविद्या वर्तते ओमित्याश्रावयत्योमिति शꣳसत्योमित्युद्गायत्येतस्यैवाक्षरस्यापचित्यै महिम्ना रसेन॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए त्रिमूर्ति का यह ज्ञान मौजूद है; यह 'ओम' का उच्चारण करता है, यह 'तयोमी' की स्तुति करता है, यह 'तयोमी' गाता है, अपने शानदार स्वाद से इसी शब्दांश की शुद्धि के लिए।",
+      "english": "Therefore this knowledge of the Trinity exists; it recites 'Om', it praises 'Tyomi', it sings 'Tyomi', for the purification of this very syllable by its glorious taste.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e9cc5728867a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "तेनोभौ कुरुतो यश्चैतदेवं वेद यश्च न वेद । नाना तु विद्या चाविद्या च यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवतीति खल्वेतस्यैवाक्षरस्योपव्याख्यानं भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए जो लोग इसे जानते हैं और जो नहीं जानते वे दोनों ही ऐसा कर रहे हैं। परन्तु नाना प्रकार के ज्ञान और अज्ञान; उपनिषद जो कुछ भी विश्वास के साथ ज्ञान के माध्यम से पूरा करते हैं वह अधिक शक्तिशाली हो जाता है; वस्तुतः यही अविनाशी की व्याख्या है।",
+      "english": "Therefore, both those who know this and those who do not know it are doing it. But various kinds of knowledge and ignorance; whatever the Upanishads, with faith, accomplish by means of knowledge becomes more powerful; verily this alone is the explanation of the imperishable.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "262c7c43cb8a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "देवासुरा ह वै यत्र संयेतिरे उभये प्राजापत्यास्तद्ध देवा उद्गीथमाजह्रुरनेनैनानभिभविष्याम इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जहां भी देवता और असुर, दो प्रजापति, मिलते थे, देवता उद्गीथ का जाप करते हुए कहते थे, \"इसके द्वारा हम उन पर विजय प्राप्त करेंगे।\"",
+      "english": "Wherever the devatas and asuras, the two Prajapatis, met, the devatas chanted Udgitha, saying, \"By this we shall overcome them.\"",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0b2f23dfd197",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "ते ह नासिक्यं प्राणमुद्गीथमुपासांचक्रिरे तꣳ हासुराः पाप्मना विविधुस्तस्मात्तेनोभयं जिघ्रति सुरभि च दुर्गन्धि च पाप्मना ह्येष विद्धः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राक्षसों ने नासिका, प्राण-श्वास, उद्गीथ की पूजा की; पाप के द्वारा उन्होंने उसे बेधा; इसलिये उसने सुगन्ध और दुर्गन्ध दोनों को सूँघा; वह पाप से घायल हो गया था.",
+      "english": "The demons worshiped the nostrils, the life-breath, the Udgitha; by sin they pierced him; therefore he smelled both fragrance and bad smell; he was wounded by sin.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "55e09d45c753",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "अथ ह वाचमुद्गीथमुपासांचक्रिरे ताꣳ हासुराः पाप्मना विविधुस्तस्मात्तयोभयं वदति सत्यं चानृतं च पाप्मना ह्येषा विद्धा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राक्षसों ने पाप से उद्गीथ के उस कथन की पूजा की; इसलिये वह सत्य और असत्य दोनों बोलती है; यह स्त्री पाप से जानी जाती है।",
+      "english": "Then the demons worshiped that utterance of Udgitha by sin; therefore she speaks both truth and falsehood; this woman is known by sin.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aa16a93a481c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "अथ ह चक्षुरुद्गीथमुपासांचक्रिरे तद्धासुराः पाप्मना विविधुस्तस्मात्तेनोभयं पश्यति दर्शनीयं चादर्शनीयं च पाप्मना ह्येतद्विद्धम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राक्षसों ने उद्गीथ नेत्र की पूजा की; पाप के द्वारा उन्होंने उसे छेदा; इसलिए वह दृश्य और अदृश्य दोनों को देखता है; सचमुच यह पाप से छेदा हुआ है।",
+      "english": "Then the demons worshiped the Udgītha eye; by sin they pierced it; therefore he sees both the visible and the invisible; verily this is pierced by sin.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9a6bead57b93",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "अथ ह श्रोत्रमुद्गीथमुपासांचक्रिरे तद्धासुराः पाप्मना विविधुस्तस्मात्तेनोभयꣳ शृणोति श्रवणीयं चाश्रवणीयं च पाप्मना ह्येतद्विद्धम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राक्षसों ने कान, उद्गीथ की पूजा की; यह पाप से छेदा गया था; इसलिए वह जो सुनना चाहिए और जो नहीं सुनना चाहिए, दोनों को सुनता है; सचमुच यह पाप से छेदा हुआ है।",
+      "english": "Then the demons worshiped the ear, the Udgitha; it was pierced by sin; therefore he hears both what is to be heard and what is not to be heard; verily this is pierced by sin.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "55170f644fbe",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "अथ ह मन उद्गीथमुपासांचक्रिरे तद्धासुराः पाप्मना विविधुस्तस्मात्तेनोभयꣳसंकल्पते संकल्पनीयंच चासंकल्पनीयं च पाप्मना ह्येतद्विद्धम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राक्षसों ने मन के उद्गीथ की पूजा की; इसलिए, पाप के द्वारा, जिस पर विचार किया जाना चाहिए और जिसकी कल्पना नहीं की जानी चाहिए, दोनों विभाजित हो जाते हैं; यह पाप से विभाजित है.",
+      "english": "Then the demons worshiped the Udgītha of the mind; therefore, by sin, both what is to be contemplated and what is not to be conceived are divided; this is divided by sin.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ecd5dce8680f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "अथ ह य एवायं मुख्यः प्राणस्तमुद्गीथमुपासांचक्रिरे तꣳहासुरा ऋत्वा विदध्वंसुर्यथाश्मानमाखणमृत्वा विध्वꣳसेतैवम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राक्षसों ने उसी मुख्य जीवन-शक्ति (उद्गीथ) की पूजा की और उसे उसी प्रकार नष्ट कर दिया, जैसे ओखली और मूसल से पत्थर नष्ट हो जाता है।",
+      "english": "Then the demons worshiped that same chief life-force (Udgitha) and destroyed it as a stone is destroyed by a mortar and pestle.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0a2f4736a36c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "यथाश्मानमाखणमृत्वा विध्वꣳसत एवꣳ हैव स विध्वꣳसते य एवंविदि पापं कामयते यश्चैनमभिदासति स एषोऽश्माखणः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसे ओखली से पत्थर नष्ट हो जाता है, वैसे ही जो यह जानकर पाप की इच्छा करता है और पाप करता है, वह निश्चय ही नष्ट हो जाता है; यह पत्थर खोदनेवाला है.",
+      "english": "As a stone is destroyed by a mortar, so also he who, knowing this, desires sin and who serves it, verily he is destroyed; this is the stone-miner.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f1403b80d6ae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "नैवैतेन सुरभि न दुर्गन्धि विजानात्यपहतपाप्मा ह्येष तेन यदश्नाति यत्पिबति तेनेतरान्प्राणानवति एतमु एवान्ततोऽवित्त्वोत्क्रमति व्याददात्येवान्तत इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस से वह न सुगन्ध जानता है, न दुर्गन्ध; उसके पाप नष्ट हो जाते हैं; वह जो खाता-पीता है उससे दूसरों का पोषण करता है;",
+      "english": "By this he knows neither fragrance nor bad smell; his sins are destroyed; by what he eats and drinks he nourishes others;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "034e66cb05ef",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "तꣳ हाङ्गिरा उद्गीथमुपासांचक्र एतमु एवाङ्गिरसं मन्यन्तेऽङ्गानां यद्रसः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अंगिरा उद्गीथ की पूजा करता था; यही अंगिरस अंगों का स्वाद माना जाता है।",
+      "english": "That Angira worshiped the Udgitha; this very same Angirasa is regarded as the taste of the limbs.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d33e814124fd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "तेन तꣳ ह बृहस्पतिरुद्गीथमुपासांचक्र एतमु एव बृहस्पतिं मन्यन्ते वाग्घि बृहती तस्या एष पतिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए बृहस्पति ने उद्गीथ में उनकी पूजा की; इन्हें ही बृहस्पति माना जाता है; हे महान् भाषण देनेवाले, यह उसका पति है।",
+      "english": "Therefore Brihaspati worshiped him in the Udgitha; this very one is considered to be Brihaspati; O great speech-giver this is her husband.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "57adc0f9bedc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "तेन तꣳ हायास्य उद्गीथमुपासांचक्र एतमु एवायास्यं मन्यन्त आस्याद्यदयते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अत: उन्होंने इसी घोड़े को ही घोड़े का स्रोत मानकर घोड़े के उस भजन की पूजा की।",
+      "english": "Therefore they worshiped that hymn of the horse, thinking this very horse to be the source of the horse.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "91e99db0bbce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "तेन तꣳह बको दाल्भ्यो विदांचकार । स ह नैमिशीयानामुद्गाता बभूव स ह स्मैभ्यः कामानागायति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तभी बत्तख ने उसके चेहरे पर तमाचा जड़ दिया। वह नैमिशियनों का प्रवर्तक बन गया; वह हमारे लिये हमारी इच्छाएँ गाता है।",
+      "english": "Then the duck gave him a slap in the face. He became the originator of the Naimishians; he sings to us our desires.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "55825981c666",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "आगाता ह वै कामानां भवति य एतदेवं विद्वानक्षरमुद्गीथमुपास्त इत्यध्यात्मम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह वास्तव में इच्छाओं की पूर्ति प्राप्त करता है जो इस, विद्वान, अविनाशी उद्गीथ, इस प्रकार आत्मा की पूजा करता है।",
+      "english": "He verily attains the fulfillment of desires who worships this, the learned, the imperishable Udgitha, thus the Self.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5b4dd266926d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "अथाधिदैवतं य एवासौ तपति तमुद्गीथमुपासीतोद्यन्वा एष प्रजाभ्य उद्गायति । उद्यꣳस्तमो भयमपहन्त्यपहन्ता ह वै भयस्य तमसो भवति य एवं वेद॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर, भगवान की पूजा करने के बाद, जो भगवान का सर्वोच्च व्यक्तित्व है, वह लोगों के लिए उद्गीथ गाते हैं। बढ़ता हुआ अंधकार भय को नष्ट कर देता है; सचमुच भय का नाश करने वाला अंधकार बन जाता है; वह जो इस प्रकार जानता है.",
+      "english": "Then, after worshiping the Supreme Personality of Godhead, who is the Supreme Personality of Godhead, he sings the Udgītha to the people. The rising darkness destroys fear; verily the destroyer of fear becomes darkness; he who thus knows.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8e1e3c9e176f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "समान उ एवायं चासौ चोष्णोऽयमुष्णोऽसौ स्वर इतीममाचक्षते स्वर इति प्रत्यास्वर इत्यमुं तस्माद्वा एतमिमममुं चोद्गीथमुपासीत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह वही है, और यह वही है, यह गर्म है, यह गर्म है; इसे स्वर कहते हैं; यह प्रतिस्वर है; इसलिए मनुष्य को इसकी और इस उद्गीथ की पूजा करनी चाहिए।",
+      "english": "This is the same, and this is the same, this is the hot, this is the hot; this is called the vowel; this is the counter-vowel; therefore one should worship this and this Udgitha.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "685e715891cb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "अथ खलु व्यानमेवोद्गीथमुपासीत यद्वै प्राणिति स प्राणो यदपानिति सोऽपानः । अथ यः प्राणापानयोः संधिः स व्यानो यो व्यानः सा वाक् । तस्मादप्राणन्ननपानन्वाचमभिव्याहरति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर, वास्तव में, किसी को साँस छोड़ने की ही पूजा करनी चाहिए, जो जीवन-शक्ति है, और जीवन-शक्ति, जो पानी है, साँस है। फिर श्वास और श्वास के बीच का जोड़ श्वास छोड़ना है और श्वास छोड़ना वाणी है। इसलिए वह बिना सांस लिए, बिना पिए शब्द बोलता है।",
+      "english": "Then, indeed, one should worship the exhalation itself, which is the life-force, and the life-force, which is the water, is the breath. Then the joint between the breathing and the inhaling is the exhalation, and the exhalation is the speech. Therefore, without breathing, without drinking, he utters words.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3b85e926d4e7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "या वाक्सर्क्तस्मादप्राणन्ननपानन्नृचमभिव्याहरति यर्क्तत्साम तस्मादप्राणन्ननपानन्साम गायति यत्साम स उद्गीथस्तस्मादप्राणन्ननपानन्नुद्गायति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जिसने वाणी के स्रोत से बिना सांस लिए और बिना पिए ऋग्वेद का उच्चारण किया; इसलिए उसने बिना सांस लिए और बिना पीए साम गाया।",
+      "english": "That which, from the source of speech, uttered the Ṛg Veda without breathing and without drinking; therefore she sang the Sama without breathing and without drinking.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2376be230727",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "अतो यान्यन्यानि वीर्यवन्ति कर्माणि यथाग्नेर्मन्थनमाजेः सरणं दृढस्य धनुष आयमनमप्राणन्ननपानꣳस्तानि करोत्येतस्य हेतोर्व्यानमेवोद्गीथमुपासीत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए वह अग्नि मंथन, यज्ञ अग्नि का आश्रय लेना, मजबूत धनुष का आश्रय लेना, बिना सांस लिए भोजन और पेय देना जैसे अन्य सभी शक्तिशाली कार्य करता है; इस कारण उसे केवल वेदों की ही पूजा करनी चाहिए।",
+      "english": "Therefore he performs all other powerful actions like churning of fire, taking refuge in the sacrificial fire, taking refuge in a strong bow, giving food and drink without breathing; for this reason he should worship the Vedas alone.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ce881f6b66ed",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "अथ खलूद्गीथाक्षराण्युपासीतोद्गीथ इति प्राण एवोत्प्राणेन ह्युत्तिष्ठति वाग्गीर्वाचो ह गिर इत्याचक्षतेऽन्नं थमन्ने हीदꣳसर्वꣳस्थितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब सचमुच, गीता के अक्षरों की पूजा करके, 'उद्गीथ' कहकर, प्राण-शक्ति ही प्राण-शक्ति से ऊपर उठती है;",
+      "english": "Then verily, having worshiped the syllables of the Gītā, saying, 'Udgīthā', the life-force itself rises up by the life-force;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a36642ce804f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "द्यौरेवोदन्तरिक्षं गीः पृथिवी थमादित्य एवोद्वायुर्गीरग्निस्थꣳ सामवेद एवोद्यजुर्वेदो गीरृग्वेदस्थं दुग्धेऽस्मै वाग्दोहं यो वाचो दोहोऽन्नवानन्नादो भवति य एतान्येवं विद्वानुद्गीथाक्षराण्युपास्त उद्गीथ इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "स्वर्ग तो आकाश है; गीत पृथ्वी है; सूर्य वायु है; गीत आग में है; सामवेद यजुर्वेद है; गीत ऋग्वेद में है; वाणी को दुहना वाणी को दुहना है; वाणी का दुहना भोजन और पोषण बन जाता है;",
+      "english": "The heaven is the sky; the song is the earth; the sun is the air; the song is in the fire; the Sama Veda is the Yajurveda; the song is in the rigveda; the milking of speech is the milking of speech; the milking of speech becomes food and nourishment;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d6953f1e3764",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "अथ खल्वाशीःसमृद्धिरुपसरणानीत्युपासीत येन साम्ना स्तोष्यन्स्यात्तत्सामोपधावेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर, वास्तव में, 'आशीर्वाद, समृद्धि और दृष्टिकोण' कहकर पूजा करनी चाहिए; जिससे वह सामा की प्रशंसा कर सके, उसे उस सामा की ओर दौड़ना चाहिए।",
+      "english": "Then, verily, one should worship, saying, 'Blessings, prosperity and approaches'; by which he may praise the Sama, he should run to that Sama.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0553e8b775b2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "यस्यामृचि तामृचं यदार्षेयं तमृषिं यां देवतामभिष्टोष्यन्स्यात्तां देवतामुपधावेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य को उस ऋग्वेद की पूजा करनी चाहिए जिसमें ऋग्वेद अर्पित किया जाता है, उस ऋषि की पूजा करनी चाहिए;",
+      "english": "One should worship that Ṛg Veda in which the Ṛg Veda is offered, that sage whom one should worship;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "791758e97cd4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "येन च्छन्दसा स्तोष्यन्स्यात्तच्छन्द उपधावेद्येन स्तोमेन स्तोष्यमाणः स्यात्तꣳस्तोममुपधावेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस मंत्र से उसकी स्तुति करनी हो, उसी मंत्र से उसकी स्तुति करनी चाहिए; जिस रंध्र से उसकी स्तुति करनी चाहिए उसे वही मंत्र अर्पित करना चाहिए।",
+      "english": "The chant by which he should be praised should be offered to that chant; by the stoma by which he should be praised he should offer that chant.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3fd3b20ea66b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "यां दिशमभिष्टोष्यन्स्यात्तां दिशमुपधावेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस दिशा में भी पूजा करनी हो, उसी दिशा में दौड़ना चाहिए",
+      "english": "One should run in whatever direction he wishes to worship",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7cb1b3f8142a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "आत्मानमन्तत उपसृत्य स्तुवीत कामं ध्यायन्नप्रमत्तोऽभ्याशो ह यदस्मै स कामः समृध्येत यत्कामः स्तुवीतेति यत्कामः स्तुवीतेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अंत में स्वयं के पास आये और इच्छा पर ध्यान करते हुए बिना किसी लापरवाही के उसकी स्तुति करे; उसके लिए इच्छा पनप सके; वह इच्छा उसकी स्तुति कर सके; वह इच्छा उसकी स्तुति कर सके।",
+      "english": "Let him approach the Self at the end and praise Him, meditating on desire, without heedlessness; that desire may flourish for him; that desire may praise him; that desire may praise him.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d8a8b36aa232",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "ओमित्येतदक्षरमुद्गीथमुपासीतोमिति ह्युद्गायति तस्योपव्याख्यानम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ओम, यह शब्दांश, उद्गीथ, की पूजा की जाती है, क्योंकि जो इसका जप करता है वह उसी की व्याख्या है।",
+      "english": "Om, this syllable, the Udgitha, is worshipped, for he who chants it is the explanation of that.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "216e7d04d823",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "देवा वै मृत्योर्बिभ्यतस्त्रयीं विद्यां प्राविशꣳस्ते छन्दोभिरच्छादयन्यदेभिरच्छादयꣳस्तच्छन्दसां छन्दस्त्वम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं ने मृत्यु के भय से त्रिगुणात्मक ज्ञान में प्रवेश किया; उन्होंने तुम्हें वेदों से आच्छादित कर दिया; उन्होंने तुम्हें अन्य वेदों से ढक दिया; आप वेदों के वेद हैं।",
+      "english": "The gods, fearing death, entered into the threefold knowledge; they covered Thee with the Vedas; they covered Thee with other Vedas; Thou art the Veda of the Vedas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9a658f08dd64",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "तानु तत्र मृत्युर्यथा मत्स्यमुदके परिपश्येदेवं पर्यपश्यदृचि साम्नि यजुषि । ते नु विदित्वोर्ध्वा ऋचः साम्नो यजुषः स्वरमेव प्राविशन्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस प्रकार मृत्यु जल में मछली को देखती है, उसी प्रकार ऋग्वेद उन्हें सामवेद और यजुर्वेद में देखता है। वे वास्तव में, ऊपर जानने के बाद, केवल ऋग्वेद, समना और यजुर्वेद में ही प्रवेश कर गये।",
+      "english": "Just as death sees a fish in the water, so the Ṛg Veda sees them in the Sāma Veda and in the Yajur Veda. They verily, having known above, entered into the Ṛg Veda, the Samna and the Yajur Veda alone.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0a7092f57625",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "यदा वा ऋचमाप्नोत्योमित्येवातिस्वरत्येवꣳसामैवं यजुरेष उ स्वरो यदेतदक्षरमेतदमृतमभयं तत्प्रविश्य देवा अमृता अभया अभवन्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "या जब वह ऋग्वेद को प्राप्त करता है, तो वह इस प्रकार, यजुर्वेद का उच्चारण करता है; यह अविनाशी है, यह अमृत है, अभय है; उसमें प्रवेश करके देवता अमर और निर्भय हो गये।",
+      "english": "Or when he attains to the Ṛg Veda, he utters thus, thus the Yajur Veda; this is the imperishable, this nectar, fearless; entering into it, the gods became immortal and fearless.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "336a7ef47bbd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "स य एतदेवं विद्वानक्षरं प्रणौत्येतदेवाक्षरꣳ स्वरममृतमभयं प्रविशति तत्प्रविश्य यदमृता देवास्तदमृतो भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो इस वैदिक अविनाशी, सर्वोच्च, अविनाशी, वाणी, अमर का जप करता है, वह निर्भयता में प्रवेश करता है; जो देवता अमर हैं, उसमें प्रवेश करके वह अमर हो जाता है।",
+      "english": "He who chants this Vedic imperishable, the Supreme, the imperishable, the voice, the immortal, enters into fearlessness; entering into that, that which the gods are immortal, he becomes immortal.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4b45f813e183",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "अथ खलु य उद्गीथः स प्रणवो यः प्रणवः स उद्गीथ इत्यसौ वा आदित्य उद्गीथ एष प्रणव ओमिति ह्येष स्वरन्नेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब सचमुच जो उद्गीथ है वही प्रणव है; जो प्रणव है वह उद्गीथ है;",
+      "english": "Then verily that which is Udgitha is the Pranava; that which is the Pranava is Udgitha;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "931fc9817a1c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "एतमु एवाहमभ्यगासिषं तस्मान्मम त्वमेकोऽसीति ह कौषीतकिः पुत्रमुवाच रश्मीꣳस्त्वं पर्यावर्तयाद्बहवो वै ते भविष्यन्तीत्यधिदैवतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "केवल इसी तक मैं पहुंचना चाहता हूं; इसलिए केवल तू ही मेरा है' कौशीतकी ने अपने पुत्र से कहा, \"तू किरणों की परिक्रमा करेगा; वास्तव में तेरी बहुत सारी किरणें होंगी\" (अधिदेवता)।",
+      "english": "This alone I wish to approach; therefore thou alone art mine' Kaushitaki said to his son, \"Thou shalt revolve the rays; verily there shall be many of thee\" (Adhidevata).",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cbcdb0d7d236",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "अथाध्यात्मं य एवायं मुख्यः प्राणस्तमुद्गीथमुपासीतोमिति ह्येष स्वरन्नेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब यही आत्मा, जो मुख्य जीवन-शक्ति है, उस उद्गीथ में यह कहते हुए पूजा की जाती है, 'यह आवाज है।",
+      "english": "Then this very Self, which is the chief life-force, is worshiped in that Udgitha, saying, 'This is the voice.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ec95180f1954",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "एतमु एवाहमभ्यगासिषं तस्मान्मम त्वमेकोऽसीति ह कौषीतकिः पुत्रमुवाच प्राणाꣳस्त्वं भूमानमभिगायताद्बहवो वै मे भविष्यन्तीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मैं केवल यही चाहता हूँ; इसलिये केवल तू ही मेरा है; कौशीतकी ने अपने पुत्र से कहा: तू ही जीवन-शक्ति है; भगवान के परम व्यक्तित्व को गाने से, बहुत से लोग मेरे हो जायेंगे।",
+      "english": "This alone I desire; therefore Thou alone art mine; said Kauṣitaki to his son: Thou art the life-force; by singing to the Supreme Personality of Godhead, many shall be mine.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ea4af7e71bc8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "अथ खलु य उद्गीथः स प्रणवो यः प्रणवः स उद्गीथ इति होतृषदनाद्धैवापि दुरुद्गीथमनुसमाहरतीत्यनुसमाहरतीति ॥। १.५.५॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए यह कहा जाता है कि उद्गीथ जो ओंकार है वह ओंकार है और ओंकार ही उद्गीथ है। 1.5.5.",
+      "english": "Therefore it is said that the udgītha which is the oṁkāra is the oṁkāra and the oṁkāra is the udgītha. 1.5.5.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7e88a749a211",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "इयमेवर्गग्निः साम तदेतदेतस्यामृच्यध्यूढ़ꣳ साम तस्मादृच्यध्यूढꣳसाम गीयत इयमेव साग्निरमस्तत्साम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह वर्गाग्नि है, साम है; इस स्याध्ययुद्ध में यही साम है; इसलिए श्च्यद्युध-साम गाया जाता है;",
+      "english": "This is the Vargagni, the Sama; this is the Sama in this Ṛcyadhyudha; therefore the Ṛcyadhyudha-Sāma is sung;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e2f0711da5b4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "अन्तरिक्षमेवर्ग्वायुः साम तदेतदेतस्यामृच्यध्यूढꣳ साम तस्मादृच्यध्यूढꣳ साम गीयतेऽन्तरिक्षमेव सा वायुरमस्तत्साम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अंतरिक्ष में ही सामवेद है; वह ऋग्वेद पर स्थापित सामवेद है; इसलिए ऋग्वेद पर आधारित सामवेद गाया जाता है; वह वायु ही सामवेद है;",
+      "english": "In space alone is the Sama Veda; that is the Sama Veda mounted on the Ṛg Veda; therefore the Sama Veda mounted on the Ṛg Veda is sung; that Vayu is the Sama Veda;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fb51caf16a40",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "द्यौरेवर्गादित्यः साम तदेतदेतस्यामृच्यध्यूढꣳ साम तस्मादृच्यध्यूढꣳ साम गीयते द्यौरेव सादित्योऽमस्तत्साम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "साम को स्वर्ग और सूर्य में गाया जाता है; इस संसार में वही साम है;",
+      "english": "The Sama is sung in the heavens and in the sun; that is the Sama in this world;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "081dc234a0db",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "नक्षत्रान्येवर्क्चन्द्रमाः साम तदेतदेतस्यामृच्यध्यूढꣳ साम तस्मादृच्यध्यूढꣳ साम गीयते नक्षत्राण्येव सा चन्द्रमा अमस्तत्साम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नक्षत्र सूर्य और चंद्रमा हैं; वह सामवेद है; यह ऋग्वेद में सामवेद है; इसलिए सामवेद को ऋग्वेद में गाया जाता है; तारे चंद्रमा हैं; वह सामवेद है.",
+      "english": "The constellations are the Sun and the Moon; that is the Sama Veda; this is the Sama Veda in the Ṛg Veda; therefore the Sama Veda is sung in the Ṛg Veda; the stars are the Moon; that is the Sama Veda.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "96214dc01df0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "अथ यदेतदादित्यस्य शुक्लं भाः सैवर्गथ यन्नीलं परः कृष्णं तत्साम तदेतदेतस्यामृच्यध्यूढꣳ साम तस्मादृच्यध्यूढꣳ साम गीयते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर वह जो सूर्य का श्वेत तेज है, वह जो नीला है, परम अंधकार है, वह साम है;",
+      "english": "Then that which is the white effulgence of the sun, that which is blue, the supreme darkness, that Sama;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8d58f98ae776",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "अथ यदेवैतदादित्यस्य शुक्लं भाः सैव साथ यन्नीलं परः कृष्णं तदमस्तत्सामाथ य एषोऽन्तरादित्ये हिरण्मयः पुरुषो दृश्यते हिरण्यश्मश्रुर्हिरण्यकेश आप्रणस्वात्सर्व एव सुवर्णः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर जो सूर्य का श्वेत तेज है, वही जो नीला है, वही परम अंधकार है, वही और जो सूर्य के बीच में दिखाई देता है, वह सुनहरी मूँछों और सुनहरे बालों वाला स्वर्ण पुरुष, वह सब स्वर्ण है।",
+      "english": "Then that which is the white effulgence of the Sun, that same with that which is blue, the supreme darkness, that same, and that which is seen in the midst of the sun, this golden Purusha, with golden mustache and golden hair, is all gold.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c84fcbfcd7a3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "तस्य यथा कप्यासं पुण्डरीकमेवमक्षिणी तस्योदिति नाम स एष सर्वेभ्यः पाप्मभ्य उदित उदेति ह वै सर्वेभ्यः पाप्मभ्यो य एवं वेद॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चूँकि उनकी आँखें बंदर की कमल जैसी आँखों के समान हैं, इसलिए उनका नाम राइजिंग है; जो इस प्रकार जानता है वह सभी पापों से उठ जाता है; सचमुच वह सभी पापों से ऊपर उठता है।",
+      "english": "As the eyes of Him are like the lotus-like eyes of a monkey, so His name is Rising; He who thus knows rises from all sins; verily He rises from all sins.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ca1305313596",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "तस्यर्क्च साम च गेष्णौ तस्मादुद्गीथस्तस्मात्त्वेवोद्गातैतस्य हि गाता स एष ये चामुष्मात्पराञ्चो लोकास्तेषां चेष्टे देवकामानां चेत्यधिदैवतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूर्य और सामवेद ये दो गेष्ण हैं; उसी से उद्गीथ उत्पन्न हुआ; उन्हीं से वैदिक ऋचा निकली; सचमुच यही गाता है; और उससे परे सभी संसार कार्य करते हैं; और जो लोग देवताओं की इच्छा रखते हैं, उनके लिए वह अधिदैवत के रूप में कार्य करते हैं।",
+      "english": "The sun and the Sama Veda are the two Geshnas; from Him came the Udgitha; from Him came the Vedic hymn; verily this is the Gata; and all the worlds beyond Him act; and for those who desire the gods, He acts as the Adhidaivata.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "78e023bf041b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "अथाध्यात्मं वागेवर्क्प्राणः साम तदेतदेतस्यामृच्यध्यूढꣳ साम तस्मादृच्यध्यूढꣳसाम गीयते। वागेव सा प्राणोऽमस्तत्साम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर अध्यात्म, वाणी, कर्म, प्राण-शक्ति, साम, वह इस स्याधियुध का साम है, इसलिए स्याधियुध साम गाया जाता है। वही वाणी रूपी प्राण है और वही साम है।",
+      "english": "Then the adhyatma, the speech, the work, the life-force, the Sama, that is the Sama of this Ṛcyadhyudha, therefore the Ṛcyadhyudha Sama is sung. That is the life-force like speech, and that is the Sama.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f8ad64253a57",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "चक्षुरेवर्गात्मा साम तदेतदेतस्यामृच्यध्यूढꣳसाम तस्मादृच्यध्यूढꣳसाम गीयते । चक्षुरेव सात्मामस्तत्साम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आँख ब्रह्मांड की आत्मा है, और सामवेद सभी ज्ञान का स्रोत है। आँख ही आत्मा है और वही सम है।",
+      "english": "The eye is the self of the universe, and the Sāma Veda is the source of all knowledge. The eye itself is the Self, and that is the Sama.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b3096c73918c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "श्रोत्रमेवर्ङ्मनः साम तदेतदेतस्यामृच्यध्यूढꣳसाम तस्मादृच्यध्यूढꣳसाम गीयते । श्रोत्रमेव सा मनोऽमस्तत्साम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कान मन का स्रोत है और सामवेद ऋग्वेद का स्रोत है। इसलिए वैदिक ऋचाएँ गाई जाती हैं। वह कान है, वह मन है, वह साम है।",
+      "english": "The ear is the source of the mind and the Sāma Veda is the source of the Ṛg Veda. Therefore the Vedic hymns are sung. That is the ear, that is the mind, that is the Sama.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b7f0cba7f4c4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "अथ यदेतदक्ष्णः शुक्लं भाः सैवर्गथ यन्नीलं परः कृष्णं तत्साम तदेतदेतस्यामृच्यध्यूढꣳसाम तस्मादृच्यध्यूढꣳसाम गीयते । अथ यदेवैतदक्ष्णः शुक्लं भाः सैव साथ यन्नीलं परः कृष्णं तदमस्तत्साम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर, ब्रह्माण्ड के दक्षिणी भाग में जो कुछ भी सफेद है उसे साईवर्गथा कहा जाता है, और जो कुछ भी नीला और दूसरे में काला है उसे साम कहा जाता है। इसलिए सामवेद गाया जाता है। फिर जो यह दाहिना है, वही श्वेत है, वही प्रकाश है, जिसके साथ जो नीला है, वही काला है, वही सम है।",
+      "english": "Then, whatever is white in the southern part of the universe is called Saivargatha, and whatever is blue and black in the other is called Sāma. Therefore the Sāma Veda is sung. Then that which is this right, the white, that same light, with that which is blue, the other black, that is that Sama.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ffaf929d8eaa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "अथ य एषोऽन्तरक्षिणि पुरुषो दृश्यते सैवर्क्तत्साम तदुक्थं तद्यजुस्तद्ब्रह्म तस्यैतस्य तदेव रूपं यदमुष्य रूपं यावमुष्य गेष्णौ तौ गेष्णौ यन्नाम तन्नाम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर जो पुरुष अन्तःचक्षु में दिखाई देता है वही सामवेद है; वह यजुर्वेद ब्रह्म है; यही इसका स्वरूप है;",
+      "english": "Then that Purusha who is seen in the inner eye is that Sama Veda; that Yajur Veda is the Brahman; that is the form of this;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "92a148826186",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "स एष ये चैतस्मादर्वाञ्चो लोकास्तेषां चेष्टे मनुष्यकामानां चेति तद्य इमे वीणायां गायन्त्येतं ते गायन्ति तस्मात्ते धनसनयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वही आत्मा, और इससे परे सभी संसार, उनके कार्यों और मनुष्यों की इच्छाओं में कार्य करते हैं; इसलिये ये वीणा पर गाते हैं; वे यह गाते हैं; इसलिए वे तुम्हारे लिए धन का स्रोत हैं।",
+      "english": "That same Self, and all the worlds beyond this, act in their actions and in the desires of men; therefore these sing on the harp; they sing this; therefore they are the source of wealth for thee.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1dd731b524f1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "अथ य एतदेवं विद्वान्साम गायत्युभौ स गायति सोऽमुनैव स एष चामुष्मात्पराञ्चो लोकास्ताꣳश्चाप्नोति देवकामाꣳश्च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर जो यह जानकर इन दोनों सामों को गाता है, वह इन्हें इसी द्वारा गाता है, और वह इससे परे लोकों को प्राप्त करता है, और वह उन्हें और देवताओं की इच्छाओं को प्राप्त करता है।",
+      "english": "Then he who, knowing this, sings both these Samas, he sings them by this very same, and he obtains the worlds beyond this, and he attains to them and to the desires of the gods.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9caed3f08603",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "अथानेनैव ये चैतस्मादर्वाञ्चो लोकास्ताꣳश्चाप्नोति मनुष्यकामाꣳश्च तस्मादु हैवंविदुद्गाता ब्रूयात्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर इसी साधन से वह इससे परे सभी लोकों को और मनुष्यों की इच्छाओं को भी प्राप्त कर लेता है; इसलिए जानने वाले को ऐसा बोलने दो।",
+      "english": "Then by this very means he attains to all the worlds beyond this and also to the desires of men; therefore let the knower thus speak.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8a2d30c1961f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "कं ते काममागायानीत्येष ह्येव कामागानस्येष्टे य एवं विद्वान्साम गायति साम गायति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो इस प्रकार सामवेद का गान करता है, वह विद्वान, इच्छा-साधक के इच्छित स्थान पर सामवेद का गान करता है।",
+      "english": "He who thus sings the Sāma Veda, the learned, chants the Sama Veda in the desired place of the desire-seeker.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b8a358f6d662",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "त्रयो होद्गीथे कुशला बभूवुः शिलकः शालावत्यश्चैकितायनो दाल्भ्यः प्रवाहणो जैवलिरिति ते होचुरुद्गीथे वै कुशलाः स्मो हन्तोद्गीथे कथां वदाम इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनमें से तीन शिलाका, शालवत्य, अकितायन, दल्भ्य, प्रवाहन और जैवलि स्तोत्र के जाप में कुशल थे।",
+      "english": "Three of them were skilled in the chanting of the hymn Shilaka, Shalavatya, Akitayana, Dalbhya, Pravahana and Jaivali.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5542902bbdc0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "तथेति ह समुपविविशुः स ह प्रावहणो जैवलिरुवाच भगवन्तावग्रे वदतां ब्राह्मणयोर्वदतोर्वाचꣳ श्रोष्यामीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसा कहा गया कि वे बैठ गए और जयवली ने, जो उन्हें ले गया था, कहा, 'मैं उन दोनों ब्राह्मणों के शब्दों को आदरणीय भगवान की उपस्थिति में सुनूंगा।'",
+      "english": "So be it said they sat down and Jaivali who carried them said 'I shall hear the words of the two brahmins speaking in the presence of the venerable Lord'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "824d9bc54134",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "स ह शिलकः शालावत्यश्चैकितायनं दाल्भ्यमुवाच हन्त त्वा पृच्छानीति पृच्छेति होवाच॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब शिलाका और शलावती ने अकितायन दल्भ्य से कहा: 'ओह, मैं तुमसे पूछूंगा,' उन्होंने कहा।",
+      "english": "Then Shilaka and Shalavati said to Akitayana Dalbhya: 'Oh, I shall ask you,' he said.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "854cde5cb51f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "का साम्नो गतिरिति स्वर इति होवाच स्वरस्य का गतिरिति प्राण इति होवाच प्राणस्य का गतिरित्यन्नमिति होवाचान्नस्य का गतिरित्याप इति होवाच॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "समता की गति क्या है? ​उन्होंने कहा, 'स्वर की गति क्या है?' उन्होंने कहा, 'जीवन-शक्ति की गति क्या है?' उन्होंने कहा, 'जीवन-शक्ति की गति क्या है?'",
+      "english": "What is the movement of the equal? ​​He said, 'What is the movement of the vowel?' He said, 'What is the movement of the life-force?' He said, 'What is the movement of the life-force?'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "def99e601cd3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "अपां का गतिरित्यसौ लोक इति होवाचामुष्य लोकस्य का गतिरिति न स्वर्गं लोकमिति नयेदिति होवाच स्वर्गं वयं लोकꣳ सामाभिसंस्थापयामः स्वर्गसꣳस्तावꣳहि सामेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जल का गंतव्य क्या है? उन्होंने कहा, 'इस दुनिया की मंजिल क्या है?'",
+      "english": "What is the destination of the waters? He said, 'What is the destination of this world?'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a86e5c45c922",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "तꣳ ह शिलकः शालावत्यश्चैकितायनं दाल्भ्यमुवाचाप्रतिष्ठितं वै किल ते दाल्भ्य साम यस्त्वेतर्हि ब्रूयान्मूर्धा ते विपतिष्यतीति मूर्धा ते विपतेदिति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब शिलाका और शालवती ने अकितायन से कहा, हे दल्भ्य, वास्तव में, हे दाल्भ्य, सामवेद स्थापित नहीं है; जो कोई यह कहेगा, 'तेरा सिर गिरेगा,' उसका सिर नीचे गिरेगा।",
+      "english": "Then Shilaka and Shalavati said to Akitayana, O Dalbhya, verily, O Dalbhya, the Sama Veda is not established; whoever says this, 'Your head will fall down,' your head will fall down.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ae2a5fcaa7b9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "हन्ताहमेतद्भगवतो वेदानीति विद्धीति होवाचामुष्य लोकस्य का गतिरित्ययं लोक इति होवाचास्य लोकस्य का गतिरिति न प्रतिष्ठां लोकमिति नयेदिति होवाच प्रतिष्ठां वयं लोकꣳ सामाभिसꣳस्थापयामः प्रतिष्ठासꣳस्तावꣳ हि सामेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह जान लो कि मैं भगवान के वेदों का हत्यारा हूं। उन्होंने कहा, 'इस दुनिया की मंजिल क्या है?' उन्होंने कहा, 'इस दुनिया की मंजिल क्या है?'",
+      "english": "Know that I am the killer of the Vedas of the Supreme Personality of Godhead. He said, 'What is the destination of this world?' He said, 'What is the destination of this world?'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e3fadacc7eab",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "तꣳ ह प्रवाहणो जैवलिरुवाचान्तवद्वै किल ते शालावत्य साम यस्त्वेतर्हि ब्रूयान्मूर्धा ते विपतिष्यतीति मूर्धा ते विपतेदिति हन्ताहमेतद्भगवतो वेदानीति विद्धीति होवाच॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब प्रवाहन जयवली ने उससे कहा, \"हे शालवत्य, सामवेद तुम्हारे जीवन के अंत के समान है। जो कोई यह कहता है, 'तुम्हारा सिर नीचे गिर जाएगा,' 'तुम्हारा सिर नीचे गिर जाएगा,' 'मैं हत्यारा हूं; जान लो कि यह भगवान के सर्वोच्च व्यक्तित्व का वेद है।",
+      "english": "Then Pravahana Jaivali said to him, \"O Śalavatya, the Sama Veda is like the end of your life. Whoever says this, 'Your head will fall down,' 'Your head will fall down,' 'I am the killer; know that this is the Vedas of the Supreme Personality of Godhead.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1fcc4afe862a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "अस्य लोकस्य का गतिरित्याकाश इति होवाच सर्वाणि ह वा इमानि भूतान्याकाशादेव समुत्पद्यन्त आकाशं प्रत्यस्तं यन्त्याकाशो ह्येवैभ्यो ज्यायानकाशः परायणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस दुनिया की मंजिल क्या है? उन्होंने कहा, 'आकाश;' या ये सभी प्राणी आकाश से उत्पन्न होते हैं।",
+      "english": "What is the destination of this world? He said, 'The sky;' or all these beings arise from the sky.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bf0eb99b3665",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "स एष परोवरीयानुद्गीथः स एषोऽनन्तः परोवरीयो हास्य भवति परोवरीयसो ह लोकाञ्जयति य एतदेवं विद्वान्परोवरीयाꣳसमुद्गीथमुपास्ते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह सर्वोच्च का उद्गीथ है; वह अनंत परमात्मा है; वह सर्वोच्च बन जाता है; वह जो सर्वोच्च है, संसार को जीत लेता है।",
+      "english": "That is the Udgītha of the Supreme; that is the infinite Supreme; he becomes the Supreme; he who is the Supreme conquers the worlds.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fc4fbf739d90",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "तꣳ हैतमतिधन्वा शौनक उदरशाण्डिल्यायोक्त्वोवाच यावत्त एनं प्रजायामुद्गीथं वेदिष्यन्ते परोवरीयो हैभ्यस्तावदस्मिꣳल्लोके जीवनं भविष्यति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शौनक ने उदार और शांडिल्य से बात करते हुए कहा: जब तक सर्वश्रेष्ठ लोग इस उद्गीथ को लोगों के बीच जानते हैं, तब तक इस दुनिया में जीवन रहेगा।",
+      "english": "That greatly bowed Saunaka, having spoken to Udara and Śaṇḍilya, said: As long as the best of men know this Udgītha among the people, there will be life in this world.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "18a1e544e281",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "तथामुष्मिꣳल्लोके लोक इति स य एतमेवं विद्वानुपास्ते परोवरीय एव हास्यास्मिꣳल्लोके जीवनं भवति तथामुष्मिꣳल्लोके लोक इति लोके लोक इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार, इस संसार में संसार है; जो यह जानकर इसकी पूजा करता है, वह सर्वोच्च है; इस संसार में उसका जीवन है; इस प्रकार इस संसार में संसार है, और इस संसार में संसार है।",
+      "english": "Thus, in this world is the world; he who thus worships this, knowing this, is the highest; he has life in this world; thus in this world is the world, and in this world is the world.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4aa8819fb2ca",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "मटचीहतेषु कुरुष्वाटिक्या सह जाययोषस्तिर्ह चाक्रायण इभ्यग्रामे प्रद्राणक उवास॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रद्रणक अपनी पत्नी कुरुषवाटिका के साथ चक्रायण गाँव के जंगल में रहता था",
+      "english": "Pradranaka lived in the village of Chakrayana along with his wife Kurushvatika in the forest",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b7101adc0c08",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "स हेभ्यं कुल्माषान्खादन्तं बिभिक्षे तꣳ होवाच । नेतोऽन्ये विद्यन्ते यच्च ये म इम उपनिहिता इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब वह गायों का मांस खा रहा था, तो उस ने उस से कहा, मैं भूखा हूं। इसके अलावा कोई अन्य नहीं है, और जो मुझमें निहित है।",
+      "english": "When he was eating the flesh of the cows, he said to him, “I am hungry.” There are no others besides this, and that which is enshrined in Me.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "55b3a18e4f1f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "एतेषां मे देहीति होवाच तानस्मै प्रददौ हन्तानुपानमित्युच्छिष्टं वै मे पीतꣳस्यादिति होवाच॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने कहा 'ये मुझे दे दो' और उसने उसे पीने के लिए दे दिया और कहा 'जो कुछ बचेगा मैं पी लूँगा'",
+      "english": "He said 'Give me these' and he gave them to him to drink and said 'I will drink whatever is left over'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3bc9eebf26af",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "न स्विदेतेऽप्युच्छिष्टा इति न वा अजीविष्यमिमानखादन्निति होवाच कामो म उदपानमिति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने कहा, ''बचे रहने पर भी उन्हें पसीना नहीं आएगा, मैं इसे खाऊंगा तो जीवित नहीं रहूंगा,'' उन्होंने कहा, ''मुझे पानी पीने की इच्छा है.''",
+      "english": "\"They will not sweat even if they are left over; I will not live if I eat this,\" he said, \"I desire to drink water.\"",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9fc011411ee6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "स ह खादित्वातिशेषाञ्जायाया आजहार साग्र एव सुभिक्षा बभूव तान्प्रतिगृह्य निदधौ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "खाने के बाद उसने बचा हुआ खाना अपनी पत्नी से इकट्ठा किया, वहां बहुत बड़ा अकाल पड़ा, उसने उसे प्राप्त किया और जमीन में गाड़ दिया।",
+      "english": "Having eaten the rest of the food he gathered it from his wife There was a great famine He received it and placed it in the ground",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "db1b929bb5e4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "स ह प्रातः संजिहान उवाच यद्बतान्नस्य लभेमहि लभेमहि धनमात्राꣳराजासौ यक्ष्यते स मा सर्वैरार्त्विज्यैर्वृणीतेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सुबह संजिहाना ने कहा, \"हम उससे क्या प्राप्त करेंगे? हमें केवल धन प्राप्त होगा। राजा एक बलिदान करने जा रहा है। सभी पुजारी मुझसे ऐसा करने के लिए कहें।\"",
+      "english": "In the morning Sanjihana said, \"What shall we obtain from him? We shall obtain only wealth. The king is going to perform a sacrifice. Let all the priests ask me to do so.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fdade8f52e26",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 82,
       "sanskrit": "तं जायोवाच हन्त पत इम एव कुल्माषा इति तान्खादित्वामुं यज्ञं विततमेयाय॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसकी पत्नी ने उससे कहा, 'ओह, नीचे गिरो, ये कल्टीवेटर का मांस है।",
+      "english": "His wife said to him, 'Oh, fall down, these are the meat of the cultivar.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "326e4d1ee740",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 83,
       "sanskrit": "तत्रोद्गातॄनास्तावे स्तोष्यमाणानुपोपविवेश स ह प्रस्तोतारमुवाच॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब जापकर्ता उसकी प्रशंसा कर रहे थे तो वह बैठ गया और जापकर्ता को संबोधित किया",
+      "english": "While the chanters were praising him he sat down and addressed the chanter",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2fa53ba2c36b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 84,
       "sanskrit": "प्रस्तोतर्या देवता प्रस्तावमन्वायत्ता तां चेदविद्वान्प्रस्तोष्यसि मूर्धा ते विपतिष्यतीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवी प्रस्तोतार्या ने भेंट के बाद कहा, \"यदि आप उसकी स्तुति करेंगे, हे विद्वान, आपका सिर नीचे गिर जाएगा।",
+      "english": "The goddess Prastotarya followed the offering, saying, \"If you praise her, O learned one, your head will fall down.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "995346f2277c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 85,
       "sanskrit": "एवमेवोद्गातारमुवाचोद्गातर्या देवतोद्गीथमन्वायत्ता तां चेदविद्वानुद्गास्यसि मूर्धा ते विपतिष्यतीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार भाग्य की देवी उद्गातारा ने कहा, जो देवताओं के उद्गीथ का जाप कर रही थीं, उन्होंने कहा, \"यदि आप उस वैदिक मंत्र का जाप नहीं करते हैं, तो आपका सिर नीचे गिर जाएगा।",
+      "english": "Thus said Udgatara, the goddess of fortune, who was chanting the Udgītha of the devatas, said, \"If you do not chant that Vedic mantra, your head will fall down.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "03af3c495453",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 86,
       "sanskrit": "एवमेव प्रतिहर्तारमुवाच प्रतिहर्तर्या देवता प्रतिहारमन्वायत्ता तां चेदविद्वान्प्रतिहरिष्यसि मूर्धा ते विपतिष्यतीति ते ह समारतास्तूष्णीमासांचक्रिरे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार भाग्य की देवी, जो शत्रु को खदेड़ने की कोशिश कर रही थी, ने कहा 'यदि तुम नहीं जानते कि उसे कैसे खदेड़ना है तो तुम्हारा सिर नीचे गिर जाएगा' परिचारक चुप रहे",
+      "english": "Thus the goddess of fortune who was trying to repulse the enemy said 'If you do not know how to repulse her your head will fall down' The attendants remained silent",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "25eeeee8cb04",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 87,
       "sanskrit": "अथ हैनं यजमान उवाच भगवन्तं वा अहं विविदिषाणीत्युषस्तिरस्मि चाक्रायण इति होवाच॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब यज्ञकर्ता ने उनसे कहा, \"हे भगवान, मैं वेदों का ज्ञाता हूं; मैं उषास्ति हूं; मैं अक्रायण हूं,\" यज्ञकर्ता ने कहा।",
+      "english": "Then the performer of the sacrifice said to him, \"O Lord, I am the knower of the Vedas; I am Ushasti; I am Akrayana,\" said the sacrificer.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a30ff504cf35",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 88,
       "sanskrit": "स होवाच भगवन्तं वा अहमेभिः सर्वैरार्त्विज्यैः पर्यैषिषं भगवतो वा अहमवित्त्यान्यानवृषि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने कहा: हे ऋषि, मैं इन सभी पुजारियों के साथ भगवान की तलाश करूंगा या मैं भगवान की संपत्ति की तलाश करूंगा",
+      "english": "He said: O sage I shall seek the Lord with all these priests or I shall seek the Lord's wealth",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "76da98a10445",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 89,
       "sanskrit": "भगवाꣳस्त्वेव मे सर्वैरार्त्विज्यैरिति तथेत्यथ तर्ह्येत एव समतिसृष्टाः स्तुवतां यावत्त्वेभ्यो धनं दद्यास्तावन्मम दद्या इति तथेति ह यजमान उवाच॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सभी पुजारियों ने कहा, \"ऐसा ही होगा।\" तब ये जो उस की स्तुति करने में लगे हुए थे, कहने लगे, जितना धन मैं तुम्हें दे सकूं उतना मुझे दे दो। ऐसा ही होगा,'यज्ञकर्ता ने कहा।",
+      "english": "All the priests said, \"So be it.\" Then these, who were engaged in praising him, said, \"Give me as much wealth as I can give to you.\" So be it,' said the performer of the sacrifice.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "abb77b1b6027",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 90,
       "sanskrit": "अथ हैनं प्रस्तोतोपससाद प्रस्तोतर्या देवता प्रस्तावमन्वायत्ता तां चेदविद्वान्प्रस्तोष्यसि मूर्धा ते विपतिष्यतीति मा भगवानवोचत्कतमा सा देवतेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब भाग्य की देवी उसके पास आई और बोली, \"यदि तुम विद्वान हो, उसकी स्तुति करो, तो तुम्हारा सिर नीचे गिर जाएगा।\" भगवान ने कहा, \"वह देवी कौन है?\"",
+      "english": "Then the goddess of fortune approached him and said, \"If you, learned, praise her, your head will fall down.\" The Supreme Personality of Godhead said, \"Who is that goddess?\"",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d98df092f4db",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 91,
       "sanskrit": "प्राण इति होवाच सर्वाणि ह वा इमानि भूतानि प्राणमेवाभिसंविशन्ति प्राणमभ्युज्जिहते सैषा देवता प्रस्तावमन्वायत्ता तां चेदविद्वान्प्रास्तोष्यो मूर्धा ते व्यपतिष्यत्तथोक्तस्य मयेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार जीवन-शक्ति ने कहा; ये सभी प्राणी अकेले ही जीवन-शक्ति में प्रवेश करते हैं; जीवन-शक्ति उससे हट जाती है; उस देवी ने प्रसाद चढ़ाया;",
+      "english": "Thus said the life-force; all these beings enter into the life-force alone; the life-force withdraws from it; that goddess offered the offering;",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "60a6f36f8e91",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 92,
       "sanskrit": "अथ हैनमुद्गातोपससादोद्गातर्या देवतोद्गीथमन्वायत्ता तां चेदविद्वानुद्गास्यसि मूर्धा ते विपतिष्यतीति मा भगवानवोचत्कतमा सा देवतेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब भगवान उठकर उनके पास आए और देवता का भजन गाते हुए बोले, 'यदि तुम उस भजन का जाप नहीं करोगे तो तुम्हारा सिर नीचे गिर जाएगा।' भगवान ने कहा, 'वह देवता कौन है?'",
+      "english": "Then the Supreme Personality of Godhead, having risen up, approached him and chanted the hymn of the deity, saying, 'If you do not chant that hymn, your head will fall down.' The Supreme Personality of Godhead said, 'Who is that deity?'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "db838a989fc5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 93,
       "sanskrit": "आदित्य इति होवाच सर्वाणि ह वा इमानि भूतान्यादित्यमुच्चैः सन्तं गायन्ति सैषा देवतोद्गीथमन्वायत्ता तां चेदविद्वानुदगास्यो मूर्धा ते व्यपतिष्यत्तथोक्तस्य मयेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूर्य ने इस प्रकार कहा: \"ये सभी प्राणी सर्वोच्च सूर्य के लिए ऊंचे स्वर से गाते हैं; उसने देवताओं के भजन का अनुसरण किया है।",
+      "english": "The sun said thus: \"All these beings sing loudly to the Supreme Sun; she has followed the hymn of the devatas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5f9733dc789d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 94,
       "sanskrit": "अथ हैनं प्रतिहर्तोपससाद प्रतिहर्तर्या देवता प्रतिहारमन्वायत्ता तां चेदविद्वान्प्रतिहरिष्यसि मूर्धा ते विपतिष्यतीति मा भगवानवोचत्कतमा सा देवतेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब भाग्य की देवी उसके पास आई और बोली, 'यदि तुम नहीं जानते कि उसे कैसे खदेड़ना है तो तुम्हारा सिर नीचे गिर जाएगा' भगवान के परम व्यक्तित्व ने कहा, 'वह देवी कौन है'?",
+      "english": "Then the goddess of fortune approached him and said 'If you do not know how to repulse her your head will fall down' The Supreme Personality of Godhead said 'Who is that goddess'?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ffc55c485147",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 95,
       "sanskrit": "अन्नमिति होवाच सर्वाणि ह वा इमानि भूतन्यन्नमेव प्रतिहरमाणानि जीवन्ति सैषा देवता प्रतिहारमन्वायत्ता तां चेदविद्वान्प्रत्यहरिष्यो मूर्धा ते व्यपतिष्यत्तथोक्तस्य मयेति तथोक्तस्य मयेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने कहा, \"अन्न; क्योंकि ये सभी प्राणी केवल भोजन को संयमित करके जीते हैं। जिस देवी ने संयम को नियंत्रित किया है वह भाग्य की देवी है।\"",
+      "english": "He said, \"Food; for all these beings live by restraining food alone. That goddess who has restrained the restraint is the goddess of fortune.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7c114b8d44a7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 96,
       "sanskrit": "अथातः शौव उद्गीथस्तद्ध बको दाल्भ्यो ग्लावो वा मैत्रेयः स्वाध्यायमुद्वव्राज॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसके बाद शौव, उद्गीथा, बाका, दल्भ्य या ग्लावा, मैत्रेय, अपने अध्ययन के लिए निकल पड़े।",
+      "english": "Then thereafter, Śauva, Udgitha, Baka, Dalbhya or Glava, Maitreya, set out for his study.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b33019099523",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 97,
       "sanskrit": "तस्मै श्वा श्वेतः प्रादुर्बभूव तमन्ये श्वान उपसमेत्योचुरन्नं नो भगवानागायत्वशनायामवा इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक सफेद कुत्ता उसके सामने आया, अन्य कुत्ते उसके पास आए और कहा, 'जब हम उपवास कर रहे हैं तो आदरणीय भगवान को हमें खिलाने दीजिए।'",
+      "english": "A white dog appeared before him Other dogs approached him and said 'Let the venerable Lord feed us while we are fasting'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "83dd4d811c6a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 98,
       "sanskrit": "तान्होवाचेहैव मा प्रातरुपसमीयातेति तद्ध बको दाल्भ्यो ग्लावो वा मैत्रेयः प्रतिपालयांचकार॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने उनसे कहा 'सुबह यहां मत आना' तब बाका दल्भ्य या ग्लावा मैत्रेय ने उनकी प्रतीक्षा की",
+      "english": "He said to them 'Do not come here in the morning' Then Baka Dalbhya or Glava Maitreya waited for them",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8541be5f4cb7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 99,
       "sanskrit": "ते ह यथैवेदं बहिष्पवमानेन स्तोष्यमाणाः सꣳरब्धाः सर्पन्तीत्येवमाससृपुस्ते ह समुपविश्य हिं चक्रुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बाहर की ओर बहने वाली हवा से प्रसन्न होकर वे क्रोध में रेंगकर बैठ गए और हिंसा करने लगे",
+      "english": "Praised by the wind blowing outwards they crawled in anger They sat down and committed violence",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c968035b3635",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 100,
       "sanskrit": "ओ३मदा३मों३पिबा३मों३ देवो वरुणः प्रजपतिः सविता२न्नमिहा२हरदन्नपते३ऽन्नमिहा २हरा२हरो३मिति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "O3mada3mon3piba3mon3 भगवान वरुण, निर्माता, सूर्य, यहां भोजन को नष्ट कर देते हैं, हे भोजन के स्वामी, वह यहां भोजन ले जाते हैं।",
+      "english": "O3mada3mon3piba3mon3 the god Varuna, the creator, the sun, destroys food here, O lord of food, he takes away food here.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1d39c6afcf28",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 101,
       "sanskrit": "अयं वाव लोको हाउकारः वायुर्हाइकारश्चन्द्रमा अथकारः । आत्मेहकारोऽग्निरीकारः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह वाव लोको, हावर, वायु, है और चंद्रमा, अथा है। आत्म-चेतना ही अग्नि-चेतना है।",
+      "english": "This is the Vav Loko, the Howar, the Air, the Hai, and the Moon, the Atha. The self-consciousness is the fire-consciousness.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fe18efb540fb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 102,
       "sanskrit": "आदित्य ऊकारो निहव एकारो विश्वे देवा औहोयिकारः प्रजपतिर्हिंकारः प्राणः स्वरोऽन्नं या वाग्विराट्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूर्य, उकार, निहव, एकरा, सभी देवता, औहोयिकार, प्रजापति, हिंकार, जीवन-शक्ति, स्वर, भोजन, वह जो महान वाणी है।",
+      "english": "The sun, the ukara, the nihava, the ekara, all the gods, the auhoyikara, the prajapati, the hinkara, the life-force, the vowel, the food, that which is the great speech.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ac1060986b8c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 103,
       "sanskrit": "अनिरुक्तस्त्रयोदशः स्तोभः संचरो हुंकारः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तेरहवां स्तोभ अनकहा है, घूमता हुंकार।",
+      "english": "The thirteenth stobha is unsaid, the circulating humkara.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "53d17fb0a8b4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 104,
       "sanskrit": "दुग्धेऽस्मै वाग्दोहं यो वाचो दोहोऽन्नवानन्नादो भवति य एतामेवꣳसाम्नामुपनिषदं वेदोपनिषदं वेदेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो वाणी को दूध में दुहता है, वह अन्न और अन्न को दुहने वाला बन जाता है; जो वेदों के इन उपनिषदों को, वेदों के उपनिषदों को जानता है।",
+      "english": "He who milks the speech in milk becomes the milking of food and food; he who knows these Upanishads of the Vedas, the Upanishads of the Vedas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "058f1e5e8c58",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T14:17:36.188Z"
 }

@@ -256,9 +256,11 @@
     {
       "shlokaNum": 28,
       "sanskrit": "कारणान्तरादपि तद्धर्मोपपत्तेरप्रतिषेधः २७॥",
-      "hindi": "",
+      "hindi": "दूसरे कारण से भी उस धर्म की प्राप्ति का निषेध |",
       "english": "The prohibition of attaining that Dharma even from another cause.",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1790e8e1ed83",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
@@ -630,5 +632,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T13:42:46.836Z"
+  "lastTranslatedAt": "2026-12-24T13:49:08.280Z"
 }

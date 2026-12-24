@@ -7,596 +7,765 @@
   "sourceTitle": "नारदपुराणम्- पूर्वार्धः/अध्यायः ३",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T09:48:38.427Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 84,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "नारदपुराणम् - पूर्वार्धः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नारद पुराण - प्रथम भाग।",
+      "english": "Narada Purana - First Half.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9fc2bb747768",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "नारद उवाच ।। कथं ससर्ज ब्रह्मादीनादिदेवः पुरा विभुः ।। तन्ममाख्याहि सनक सर्वज्ञोऽस्ति यतो भवान् ।। ३-१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नारद ने कहा: .. सर्वशक्तिमान भगवान ने अतीत में ब्रह्मा और अन्य लोगों की रचना कैसे की? मुझे यह बताओ, सनाका, क्योंकि तुम सर्वज्ञ हो। 3-1.",
+      "english": "Narada said: ।। How did the almighty Lord create Brahma and others in the past? Tell me that, Sanaka, for you are omniscient. 3-1.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d943256c5f38",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "श्रीसनक उवाचा ।। नारायणोऽक्षरोऽनन्तः सर्वव्यापी निरञ्जनः ।। तेनेदमखिलं व्याप्तं जगत्स्थावरजङ्गमम् ।। ३-२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "श्री सनक ने कहा: नारायण अविनाशी, अनंत, सर्वव्यापी और रंग से रहित हैं। उन्हीं से यह संपूर्ण जगत्, स्थावर और स्थावर, व्याप्त है। 3-2 ..",
+      "english": "Sri Sanaka said: Narayana is the imperishable, infinite, omnipresent and devoid of colour. By Him this entire universe, movable and immovable, is pervaded. 3-2 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "42c2aecbe9df",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "आदिसर्गे महाविष्णुः स्वप्रकाशो जगन्मयः ।। गुणभेदमधिष्ठाय मूर्त्तित्रिकमवासृजत् ।। ३-३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सृष्टि के आरंभ में भगवान विष्णु स्वयं अपनी ज्योति थे और उन्होंने ब्रह्मांड का निर्माण किया। उन्होंने प्रकृति के गुणों में अंतर के आधार पर तीन मूर्तियों की रचना की। 3-3 ..",
+      "english": "In the beginning of creation Lord Visnu was His own light and made up the universe. He created the three idols based on the differences in the modes of nature. 3-3 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "160fdf73f319",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "सृष्ट्यर्थं तु पुरा देवो दक्षिणाङ्गात्प्रजापतिम् ।। मध्येरुद्राख्यमीथानं जगदन्तकरं मुने ।। ३-४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ऋषि, पूर्वकाल में सृष्टि के उद्देश्य से भगवान प्रजापति को अपने दाहिने अंग से उत्पन्न किया गया था, रुद्र नामक मध्य स्थान ब्रह्मांड का विनाशक है 3-4।",
+      "english": "In the past the god Prajapati was created from his right limb for the purpose of creation O sage the middle place called Rudra is the destroyer of the universe 3-4 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fd084b1a1384",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "पालनायास्य जगतो वामाङ्गाद्विष्णुमव्ययम् ।। तमादिदेवमजरं केचिदाहुः शिवाभिधम् ।। केचिद्विष्णुं सदा सत्यं ब्रह्माणं केचिदूचिरे ।। ३-५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस संसार की सुरक्षा के लिए अक्षय भगवान विष्णु के बाएं अंग से कुछ लोग कहते हैं कि वह आदि और अमर देवता हैं और उन्हें शिव कहा जाता है। उनमें से कुछ सदैव विष्णु की पूजा करते थे और अन्य सच्चे ब्रह्म की पूजा करते थे। 3-5 ..",
+      "english": "From the left limb of the inexhaustible Lord Visnu for the protection of this world Some say that he is the original and immortal deity and is called Shiva. Some of them always worshiped Vishnu and others worshiped the true Brahman. 3-5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e548893f4792",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "तस्य शक्तिः परा विष्णोर्जगत्कार्यप्रवर्तिनी ।। भावाभावस्वरुपा सा विद्याविद्येति गीयते ।। ३-६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनकी सर्वोच्च शक्ति ब्रह्मांड में भगवान विष्णु के कार्य की आरंभकर्ता है। होने और न होने के उस स्वरूप को विद्या विद्या कहा जाता है। 3-6 ..",
+      "english": "His supreme power is the initiator of the work of Lord Visnu in the universe. That form of being and non-being is called Vidya Vidya. 3-6 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0e8462852c29",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "यदा विश्वं महाविष्णोर्भिन्नत्वेन प्रतीयते ।। तदा ह्यविद्या संसिद्धा भवेद्दुःखस्य साधनम् ।। ३-७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब ब्रह्मांड को महान विष्णु से अलग माना जाता है। तब अज्ञान दुःख का साधन बन जाता है 3-7॥",
+      "english": "When the universe is perceived as separate from the great Visnu. Then ignorance becomes the means of suffering 3-7 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e00ed91606d1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "ज्ञातृज्ञेयाद्युपाधिस्ते यदा नश्यति नारद ।। सर्वैकभावना बुद्धिः सा विद्येत्यभिधीयते ।। ३-८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे नारद, जब आपकी ज्ञाता और ज्ञेय की उपाधि नष्ट हो जाती है तो वह बुद्धि जो सबका एक भाव है, ज्ञान कहलाती है। 3-8 ..",
+      "english": "O Narada when your title of knower and knowable is destroyed That intelligence which is the one feeling of all is called knowledge. 3-8 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7f4cfcec9cfb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "एषं माया महाविष्णोर्भिन्ना संसारदायिनी ।। अभेदबुद्ध्या दृष्टा चेत्संसारक्षयकारिणी ।। ३-९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महान विष्णु की यह माया पृथक् है और जगत् प्रदान करती है। उदासीनता की बुद्धि से देखा जाए तो यह संसार के विनाश का कारण है। 3-9 ..",
+      "english": "This illusion of the great Visnu is separate and gives the world. If seen with the intellect of indifference it is the cause of the destruction of the world. 3-9 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "69f5ce11650a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "विष्णुशक्तिसमुद्भूतमेतत्सर्वं चराचरम्।। यस्माद्भिन्नमिदं सर्वं यच्चेङ्गेद्यच्चनेङ्गति ।। ३-१० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह सब चर और अचर विष्णु की शक्ति से निर्मित है। जिससे यह सब अलग है, जो भी चलता है और जो भी चलता है। 3-10 ..",
+      "english": "All this moving and nonmoving is created by the power of Vishnu. From whom all this is separate, whatever moves and whatever moves. 3-10 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "795f3a0c322c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "उपाधिभिर्यथाकाशो भिन्नत्वेन प्रतीयते ।। अविद्योपाधियोगेनतथेदमखिलं जगत् ।। ३-११ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उपाधियों से आकाश भिन्न-भिन्न प्रतीत होता है। अज्ञान की अवधारणा के संयोजन से यह संपूर्ण ब्रह्मांड है। 3-11 ..",
+      "english": "The sky is perceived as different by the titles. By the combination of the concept of ignorance so is this entire universe. 3-11 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ad8655ea2cea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "यथा हरिर्जगद्यापी तस्य शक्तिस्तथा मुने ।। दाहशक्तिर्यथांगारे स्वाश्रयं व्याप्य तिष्टति ।। ३-१२ ।। उमेति केचिदाहुस्तां शक्तिं लक्ष्मीं तथा परे ।। भारतीत्यपरे चैनां गिरिजेत्यम्बिकेति च ।। ३-१३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ऋषि, जैसे हरि ब्रह्मांड में व्याप्त है, वैसे ही उनकी शक्ति भी व्याप्त है, जैसे दहन की शक्ति कोयले में अपने आश्रय को व्याप्त करती है 3-12। कोई उन्हें उमा कहता है तो कोई लक्ष्मी। अन्य लोग उन्हें भारती, गिरिजा और अम्बिका कहते हैं। 3-13.",
+      "english": "O sage as Hari pervades the universe so does His power Just as the power of combustion pervades its own shelter in coal 3-12. Some call her Uma and others call her Lakshmi. Others call her Bharati and Girija and Ambika. 3-13.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0db3480658f4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "दुर्गेति भद्रकालीति चण्डी माहेश्वरीत्यपि ।। कौमारी वैष्णवी चेति वाराह्येन्द्री च शाम्भवी ।। ३-१४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें दुर्गा, भद्रकाली, चंडी और माहेश्वरी के नाम से भी जाना जाता है। कौमारी वैष्णवी हैं और वराह्य इंद्र शांभवी हैं। 3-14.",
+      "english": "She is also known as Durga, Bhadrakali, Chandi and Maheshwari. Kaumari is Vaishnavi and Varahya Indra is Shambhavi. 3-14.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "72f19c2fb4ac",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "ब्राह्मीति विद्याविद्येति मायेति च तथा परे ।। प्रकृतिश्च परा चेति वदन्ति परमर्षस्यः ।। ३-१५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्मा, विद्या, विद्या, माया और अन्य। वे कहते हैं कि प्रकृति सर्वोच्च और सर्वोच्च है। 3-15.",
+      "english": "Brahma, Vidya, Vidya, Maya and others. They say that nature is the supreme and the supreme. 3-15.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "57a18660849a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "शेषशक्तिः परा विष्णोर्जगत्सर्गादिकारिणी ।। व्यक्ताव्यक्तस्वरुपेण जगह्याप्य व्यवस्थिता ।। ३-१६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शेष ऊर्जा विष्णु की सर्वोच्च शक्ति है और ब्रह्मांड की रचना और शुरुआत का कारण है। वह स्थान पर भी अपने व्यक्त और अव्यक्त रूप में स्थित है। 3-16 ।।",
+      "english": "The remaining energy is the supreme power of Visnu and is the cause of the creation and beginning of the universe. She is situated in her manifest and unmanifest form even in place. 3-16 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "50af1953a9d2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "प्रकृतिश्चपुमांश्चैव कालश्चेति विधिस्थितिः ।। सृष्टिस्थितिविनाशानामेकः कारणतां गतः ।। ३-१७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रकृति, मनुष्य और समय कानून के पद हैं। वे ही सृष्टि, पालन और संहार का कारण बने। 3-17 ..",
+      "english": "Nature, man and time are the positions of law. He alone became the cause of creation, maintenance and destruction. 3-17 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "febf47b9bb22",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "येनेदमखिलं जातं ब्रह्मरुपधरेण वै ।। तस्मात्परतरो देवो नित्यइत्यभिधीयते ।। ३-१८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिसने ब्रह्मा का रूप धारण किया, उसने इस संपूर्ण ब्रह्मांड की रचना की, इसलिए सर्वोच्च ईश्वर को शाश्वत कहा जाता है। 3-18.",
+      "english": "He who assumed the form of Brahma created this entire universe Therefore the supreme God is called eternal. 3-18.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "880d619feb31",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "रक्षां करोति यो देवो नित्य इत्यभिधीयते ।। रक्षां करोति यो देवो जगतां परतः पुमान् ।। ३-१९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रक्षा करने वाले देवता को अनन्त कहा गया है। संसार की रक्षा करने वाला ईश्वर सर्वोच्च सत्ता है। 3-19.",
+      "english": "The god who protects is said to be eternal. The god who protects the worlds is the Supreme Being. 3-19.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d379de84c371",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "तस्मात्परतरं यत्तदव्ययं परमं पदम् ।। ३-२० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो उससे परे है वह अक्षय परमधाम है। 3-20.",
+      "english": "That which is beyond that is the inexhaustible supreme abode. 3-20.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c5d230414f78",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "अक्षरो निर्गुणः शुद्धः परिपूर्णः सनातनः ।। यः परः कालपुपाख्यो योगिध्येयः परात्परः ।। ३-२१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अविनाशी पारलौकिक, शुद्ध, परिपूर्ण और शाश्वत है। कालापुपा के नाम से जाना जाने वाला सर्वोच्च तत्व योगी का सर्वोच्च ध्यान है और पारलौकिक है। 3-21.",
+      "english": "The imperishable is transcendental, pure, perfect and eternal. The supreme being known as Kalapupa is the supreme meditation of the yogi and is transcendental. 3-21.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "438ac9e6e9da",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "परमात्मा परानन्दः सर्वोपाधिविवर्जितः । ज्ञानैकवेद्यः परमः सञ्चिदानन्दविग्रहः ।। ३-२२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "परमात्मा परमानन्द स्वरूप है और सभी उपाधियों से मुक्त है। वह एकमात्र जानने योग्य ज्ञान और संचय के आनंद का सर्वोच्च अवतार है। 3-22 ..",
+      "english": "The Supreme Soul is the bliss of the other and is free from all titles. He is the only knowable knowledge and the supreme embodiment of the bliss of accumulation. 3-22 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "109c2aa0e203",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "योऽसौ शुद्धोऽपि परमो ह्यहंकारेण संयुतः ।। देहीति प्रोच्यते मूढैरहोऽज्ञानविडम्बनम् ।। ३-२३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो शुद्ध होते हुए भी सर्वोच्च है, वह अहंकार से युक्त है। ओह, मूर्खों द्वारा यह कहा जाना अज्ञानता का ढोंग है कि इसे मुझे दे दो। 3-23.",
+      "english": "He who, though pure, is supreme is accompanied by egoism. Oh, it is a pretense of ignorance to be told by fools to give it to me. 3-23.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c79fd7c34daa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "स देवः परमः शुद्धः सत्त्वदिगुणभेदतः ।। मूर्तित्रयं समापन्नः सृष्टिस्थित्यन्तकारणम् ।। ३-२४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह भगवान सतोगुण और अन्य गुणों के भेद से परम शुद्ध है। उन्होंने तीन रूपों को प्राप्त किया और सृजन, अस्तित्व और विनाश का कारण हैं। 3-24 ..",
+      "english": "That God is supremely pure in the distinction of the modes of goodness and others. He attained the three forms and is the cause of creation, existence and destruction. 3-24 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d20c04fb45ce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "योऽसौ ब्रह्मा जगत्कर्ता यन्नाभिकमलोद्भवः ।। स एवानन्दरुपात्मा तस्मान्नास्त्यपरो मुने ।। ३-२५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वही ब्रह्मा, जो ब्रह्मांड का निर्माता है, उसकी नाभि के कमल से पैदा हुआ है, वही आत्मा आनंद का रूप है, इसलिए कोई दूसरा नहीं है, हे ऋषि। 3-25 ..",
+      "english": "That same Brahma who is the creator of the universe is born from the lotus of his navel That very Self is the form of bliss therefore there is no other, O sage. 3-25 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "81b8d8e13b84",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "अन्तर्यामी जगद्यापी सर्वसाक्षी निरञ्जनः ।। भिन्नाभिन्नस्वरुपेण स्थितो वै परमेश्वरः ।। ३-२६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अंतरतम है, ब्रह्मांड में व्याप्त है, सर्वज्ञ है, रंग से रहित है। परमेश्वर विभिन्न रूपों में विद्यमान हैं। 3-26.",
+      "english": "He is the innermost, the pervader of the universe, the omniscient, the devoid of colour. The Supreme Lord is present in different forms. 3-26.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2b4e3d2c6670",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "यस्य शक्तिर्महामाया जगद्विश्त्रम्भधारिणी ।। विश्वोत्पत्तेर्निदानत्वात्प्रकृतिः प्रोच्यते बुधैः ।। ३-२७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनकी शक्ति महान माया है जो ब्रह्मांड का विश्वास रखती है। ज्ञानीजन कहते हैं कि प्रकृति ही सृष्टि की उत्पत्ति का निदान है। 3-27.",
+      "english": "His power is the great illusory energy that holds the confidence of the universe. The wise say that nature is the diagnosis of the origin of the universe. 3-27.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d0d1581c7ab",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "आदिसर्गे महाविष्णोर्लोकान्कर्त्तुं समुद्यतः ।। प्रकृतिः पुरुषश्चेति कालश्चेति त्रिधा भवेत् ।। ३-२८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सृष्टि के आरंभ में भगवान विष्णु संसार की रचना करने वाले थे, प्रकृति, आत्मा और समय को तीन भागों में विभाजित किया गया है। 3-28 ।।",
+      "english": "In the beginning of creation Lord Visnu was about to create the worlds Nature, the soul and time are divided into three parts. 3-28 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1b992c28040e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "पश्यन्ति भावितात्मानो यं ब्रह्मत्यभिसंज्ञितम् ।। शुद्धं यत्परमं धाम तद्विष्णोः परमं पदम् ।। ३-२९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ध्यानस्थ आत्माएँ उसे देखती हैं जिसे ब्रह्म कहा जाता है। वह शुद्ध परमधाम विष्णु का परमधाम है। 3-29.",
+      "english": "The meditated souls see Him who is called Brahman. That pure supreme abode is the supreme abode of Visnu. 3-29.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "53150fa398a1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "एवं शुद्धोऽक्षरोऽनन्तः कालरुपी महेश्वरः ।। गुणरुपीगुणाधारोजगतामादिकृद्विभुः ।। ३-३० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार काल के रूप में शुद्ध अचूक और अनंत भगवान महास्वर ही प्रकृति के गुणों के प्रवर्तक और प्रकृति के गुणों के आधार हैं। 3-30 ..",
+      "english": "Thus the pure infallible and infinite Lord Mahasvara in the form of time He is the originator of the modes of nature and the basis of the modes of nature. 3-30 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "eff4b3aaf4ad",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "प्रकृतिः क्षोभमापन्ना पुरुषाख्ये जगद्गुरौ ।। महान्प्रादुरभूद्धुद्धिस्ततोऽहं समवर्त्तत ।। ३-३१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रकृति ब्रह्माण्ड के स्वामी, भगवान के परम व्यक्तित्व से उत्तेजित थी। एक महान बुद्धि प्रकट हुई और फिर मैं पलट गया। 3-31 ।।",
+      "english": "Nature was agitated by the Supreme Personality of Godhead, the master of the universe. A great intelligence appeared and then I turned around. 3-31 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2de7fc157575",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "अहंकाराश्च सूक्ष्माणि तन्मात्राणीन्द्रियाणि च ।। तन्मात्रेभ्यो हि जातानि भूतानि जगतः कृते ।। ३-३२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अहंकार और सूक्ष्म तत्व और इंद्रियां इन तत्वों से सभी प्राणियों का जन्म ब्रह्मांड के लिए होता है 3-32।",
+      "english": "The ego and the subtle elements and the senses From these elements all beings are born for the sake of the universe 3-32.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c9c3eb1be38a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "आकाशवाय्वग्रिजलभूमयोऽब्जभवात्मज ।। यथाक्रमं कारणतामेकैकस्योपयान्ति च ।। ३-३३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे कमल के पुत्र, तुम आकाश, वायु, पर्वत, जल और पृथ्वी बन गये। क्रम में वे प्रत्येक के कारण तक पहुँचते हैं 3-33।",
+      "english": "O son of the lotus you became the sky, air, mountains, water and earth. In order they attain to the cause of each one 3-33 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a0128a4f3af3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "ततो ब्रह्या जगद्धाता तामसानसृजत्प्रभुः ।। तिर्यग्योनिगताञ्जन्तून्पशुपक्षिमृगादिकान् ।। ३-३४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब सृष्टि के दाता भगवान ब्रह्मा ने अंधकार की रचना की। पशु, पक्षी, हिरण और पशु साम्राज्य के अन्य जीवित प्राणी। 3-34 ..",
+      "english": "Then the lord Brahma, the giver of the universe, created the darkness. animals, birds, deer and other living beings in the animal kingdom. 3-34 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0e3e2fdfc0e6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "तमप्यसाधकं मत्वा देवसर्गं सनातनात् ।। ततोवैमानुषं सर्गं कल्पयामास पव्मजः ।। ३-३५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह भी देवताओं की रचना को असंभव मानते हुए भी शाश्वत था। तब पवमजा ने मानव सृष्टि की कल्पना की 3-35।।",
+      "english": "Even that, considering the creation of the gods as impossible, was eternal. Then Pavmaja conceived the human creation 3-35 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4528d6fd91c7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "ततो दक्षादिकान्पुत्रान्सृष्टिसाधनतत्परान् ।। एभिः पुत्रैरिदं व्याप्तं सदेवासुरमानुषम् ।। ३-३६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर उनके दक्ष जैसे पुत्र हुए जो सृजन के साधनों के प्रति समर्पित थे। ये पुत्र इस ब्रह्मांड में इसके सभी देवताओं, असुरों और मनुष्यों सहित व्याप्त हैं। 3-36।",
+      "english": "Then he had sons like Daksha who were devoted to the means of creation These sons pervade this universe with all its devatas asuras and human beings 3-36 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "95038f82cef7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "भुर्भुवश्च तथा स्वश्च महश्वैव जनस्तथा ।। तपश्च सत्यमित्येवं लोकाः सत्योपरि स्थिताः ।। ३-३७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भूर्भुव और स्व और महस्व और जन इस प्रकार लोक सत्य के ऊपर स्थित हैं, ऐसा कहा गया है कि तपस्या ही सत्य है। 3-37 ।।",
+      "english": "Bhurbhuva and Sva and Mahasva and Jana Thus the worlds are situated above truth, saying that austerity is truth. 3-37 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4810648f94c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "अतलं वितलं चैव सुतलं च तलातलम् ।। महातलं च विप्रेन्द्र ततोऽधच्च रसातलम् ।। ३-३८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अटाला, विटाला, सुतला और तलातला। हे ब्राह्मणश्रेष्ठ, फिर उसने महतल और रसातल को कवर किया 3-38।",
+      "english": "Atala, Vitala, Sutala and Talatala. O best of brāhmaṇas he then covered the Mahatala and the Rasatala 3-38.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ed629934eeec",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "पातालं चेति सप्तैव पातालानि क्रमादधः ।। एष सर्वेषु लोकेषु लोकनाथांश्च सृष्टवान् ।। ३-३९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सातों पातालों को क्रम से नीचे पाताल और पाताल कहा जाता है। उसने समस्त लोकों में लोकों के अधिपतियों की रचना की 3-39।",
+      "english": "The seven underworlds are called Patala and Patala below in order. He created the lords of the worlds in all the worlds 3-39.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d188306d443c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "कुलाचलान्नदीश्चासौ तत्तल्लोकनिवासिनाम् ।। वर्त्तनादीनि सर्वाणि यथायोग्यंमकल्पयत् ।। ३-४० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कुलाचला और नदी उस लोक के निवासी हैं। उन्होंने सभी व्यवहार और अन्य चीजों की वैसी ही व्यवस्था की जैसी उन्हें होनी चाहिए थी। 3-40 ..",
+      "english": "Kulachala and the river are the inhabitants of that world. He arranged for all the behavior and other things as they were supposed to be. 3-40 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "757946cbff0d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "भूतले मध्यगो मेरुः सर्वदेवसमाश्रयः ।। लोकालोकश्च भूम्यन्ते तन्मध्ये सत्प सागराः ।। ३-४१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथ्वी के मध्य में स्थित पर्वत सभी देवताओं का निवास है, लोक-लोकान्तर पृथ्वी हैं और इसके मध्य में कल्याण के महासागर हैं। 3-41.",
+      "english": "The mountain in the middle of the earth is the abode of all the gods The worlds and the worlds are the earth and in the midst of it are the oceans of goodness. 3-41.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0c91c812c6d7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "द्वीपाश्च सप्त विप्रेन्द्र द्वीपे कुलाचलाः ।। बाह्या नद्यश्च विख्याता जनाश्चामरसन्निभाः ।। ३-४२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण श्रेष्ठ, कुलाचल नामक द्वीप पर सात द्वीप हैं, बाहरी नदियाँ प्रसिद्ध हैं और लोग चमरों के समान हैं। 3-42.",
+      "english": "O best of brāhmaṇas there are seven islands on the island called Kulachal The outer rivers are famous and the people are like chamaras. 3-42.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d104e5553e46",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "जम्बूप्लक्षाभिधानौ च शाल्मलश्च कुशस्तथा ।। क्रौञ्चशाकौ पुष्करश्च ते सर्वे देवभूमयः ।। ३-४३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन्हें जम्बू और प्लक्ष तथा सलमाला और कुशा के नाम से भी जाना जाता है, क्रौंचशाका और पुष्कर सभी देवताओं की भूमि हैं 3-43।",
+      "english": "They are also known as jambu and plaksha and salmala and kusha Kraunchashaka and Pushkara are all the lands of the gods 3-43.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6a69b8358899",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "एते द्वीपाः समुद्रैस्तु सत्पसत्पभिरावृताः ।। लवणेक्षुसुरासर्पिर्दधिक्षीरजलैः समम् ।। ३-४४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये द्वीप समुद्र से ढके हुए हैं, नमक, गन्ना, शराब, मसाले, दही, दूध और पानी एक साथ मिले हुए हैं। 3-44.",
+      "english": "These islands are covered with seas Salt, sugarcane, wine, spices, curd, milk and water are mixed together. 3-44.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5e94aab93c35",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "एते द्वीपाः समुद्राश्च पूर्वस्मादुत्तशेत्तराः ।। ज्ञेया द्विगुणविस्तरा लोकालोकाञ्च पर्वतात् ।। ३-४५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये द्वीप और समुद्र पूर्व के उत्तर में स्थित हैं और पर्वत से दोगुने 3-45 चौड़े माने जाते हैं।",
+      "english": "These islands and seas are north of the east It is known to be twice as wide as the mountain 3-45 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "59134c7c8f83",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "क्षारोदधेरुपत्तरं यद्धि माद्रेश्चैव दक्षिणाम् ।। ज्ञेयं तद्भारतं वर्षं सर्वकर्मफलप्रदम् ।। ३-४६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नमक सागर का उत्तरी भाग और मद्रास नदी का दक्षिणी भाग यह समझना चाहिए कि भारतवर्ष सभी कर्मों का फल प्रदान करने वाला वर्ष है। 3-46 ..",
+      "english": "The northern part of the Salt Sea and the southern part of the Madras River It is to be understood that India is the year that bestows the fruits of all actions. 3-46 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b1cd640322d4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "अत्र कर्माणि कुर्वन्ति त्रिविधानि तु नारद ।। तत्फलं भुज्यते चैव भोगभूमिष्वनुक्रमात् ।। ३-४७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे नारद, यहाँ तीन प्रकार के अनुष्ठान किये जाते हैं जिनका फल क्रम से भोगलोक में भोगा जाता है। 3-47.",
+      "english": "O Narada there are three kinds of rituals performed here The fruits of that are enjoyed in the lands of pleasure in order. 3-47.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3f164c2ddefb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "भारते तु कृतं कर्म शुभं वाशुभमेव च ।। तत्फलं क्षयि विप्रेन्द्र भुज्यतेऽन्यत्रजन्तुभिः ।। ३-४८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भारत में किये जाने वाले कर्म या तो अच्छे होते हैं या बुरे। हे ब्राह्मणश्रेष्ठ, जब वह फल नष्ट हो जाता है, तो अन्यत्र जीवित प्राणी उसका आनंद लेते हैं। 3-48.",
+      "english": "The actions performed in India are either good or bad. O best of brāhmaṇas, when that fruit is destroyed, it is enjoyed by living beings elsewhere. 3-48.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0820f21a8473",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "अद्यापि देवा इच्छन्ति जन्म भारतभूतले ।। संचितं सुमहत्पुण्यमक्षय्यममलं शुभम् ।। ३-४९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आज भी देवता भारत की भूमि पर जन्म लेने की इच्छा रखते हैं। यह महान पुण्य से संचित अक्षय निष्कलंक एवं शुभ 3-49 है।",
+      "english": "Even today the gods desire to be born on the land of India. It is accumulated with great merit inexhaustible immaculate and auspicious 3-49.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "216bb80b7547",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "कदा लभामहे जन्म वर्षभारतभूमिषु ।। कदा पुण्येन महता यास्याम परमं पदम् ।। ३-५० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हम भारत भूमि पर किस वर्ष जन्म लेते हैं? हमें महान पुण्य से परमधाम कब प्राप्त होगा 3-50.",
+      "english": "When do we get born in the land of India in the year? When shall we attain the supreme abode by great merit 3-50.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "565c70137ffa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "दानैर्वाविविधैर्यज्ञैस्तपोभिर्वाथवा हरिम् ।। जगदीशंसमेष्यामो नित्यानन्दमनामयम् ।। ३-५१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "या उपहारों से या विभिन्न बलिदानों से या तपस्या से या हरि की पूजा करके हम ब्रह्मांड की इच्छा, शाश्वत आनंद और स्वास्थ्यहीनता को प्राप्त करेंगे। 3-51.",
+      "english": "Or by gifts or by various sacrifices or by austerities or by worshiping Hari We shall attain the will of the universe, eternal bliss and healthlessness. 3-51.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3d768def9b64",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "यो भारतभुवं प्राप्य विष्णुपूजापरो भवेत् ।। न तस्य सदृशोऽन्योऽस्ति त्रिषु लोकेषु नारद ।। ३-५२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो भारत भूमि को प्राप्त कर लेता है वह भगवान विष्णु की पूजा में समर्पित हो जाता है। हे नारद तीनों लोकों में उनके समान कोई दूसरा नहीं है 3-52.",
+      "english": "He who attains the land of India becomes devoted to the worship of Lord Vishnu. O Narada there is no one else in the three worlds like him 3-52.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "22da33693a5a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "हरिकीर्तनशीलो वा तद्भक्तानां प्रियोऽपि वा ।। शुक्षषुर्वापि महतः सवेद्यो दिविजैरपि ।। ३-५३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह हरि के नाम का जप करने का शौकीन हो सकता है या अपने भक्तों का प्रिय हो सकता है, भले ही वे सूखे हों, वे स्वर्गीय प्राणियों के लिए भी बहुत बलिदान करने वाले होते हैं 3-53.",
+      "english": "He may be fond of chanting the name of Hari or may be dear to His devotees Even if they are dry they are greatly sacrificial even to the heavenly beings 3-53.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9346350de32f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "हरिपूजारतो नित्यं भक्तः पूजास्तोऽषि वा ।। भक्तोच्छिष्टान्नसेवी च याति विष्णोः परं पदम् ।। ३-५४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्या आप हमेशा हरि के भक्त या उपासक हैं जो भक्त द्वारा छोड़ा गया भोजन परोसता है वह भगवान विष्णु के परम धाम को प्राप्त करता है। 3-54 ..",
+      "english": "Are you always a devotee or a worshiper of Hari He who serves the food left by the devotee attains the supreme abode of Lord Visnu. 3-54 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4c3f5633c352",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "नारायणेति कृष्णेति वासुदेवेति यो वदेत् ।। अहिंसादिपरः शन्तः सोऽपि वन्द्यः सुरोत्तमैः ।। ३-५५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जो 'नारायण', 'कृष्ण', 'वासुदेव' का जप करता है वह शांतिपूर्ण है और अहिंसा और दूसरों के प्रति समर्पित है और सर्वश्रेष्ठ देवताओं द्वारा भी उसकी पूजा की जाती है। 3-55.",
+      "english": "He who chants 'Nārāyaṇa', 'Kṛṣṇa', 'Vāsudeva' He is peaceful and devoted to non-violence and others and is also worshiped by the best of the gods. 3-55.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b789861db287",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "शिवेति नीलकण्ठेति शङ्करेतिच यः स्मरेत् ।। सर्वभूतहितो नित्यं सोऽभ्यर्च्यो दिविजैः स्मृतः ।। ३-५६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जो शिव, नीलकंठ और शंकर का स्मरण करता है। सभी प्राणियों के कल्याण के लिए देवताओं द्वारा सदैव उनकी पूजा की जाती है 3-56।",
+      "english": "He who remembers Shiva, Neelakantha and Shankara. He is always worshiped by the demigods for the welfare of all beings 3-56.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fa9d3c6e7fe6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "गुरुभक्तः शिवध्यानी स्वाश्रमाचारतत्परः ।। अनसूयुःशुचिर्दक्षो यः सोऽप्यर्च्यःसुरेश्वरैः ।। ३-५७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अपने गुरु के प्रति समर्पित थे और भगवान शिव का ध्यान करते थे और अपने आश्रम के रीति-रिवाजों के प्रति समर्पित थे। जो ईर्ष्या से रहित तथा शुद्ध एवं कुशल है, उसकी देवताओं द्वारा भी पूजा की जाती है 3-57।",
+      "english": "He was devoted to his guru and meditated on Lord Shiva and was devoted to the customs of his hermitage. He who is free from envy and pure and skilled is also worshiped by the gods 3-57 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e0df2cbd1dad",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "ब्राह्यणानां हितकरः श्रध्दावान्वर्णधर्मयोः ।। वेदवादरतो नित्यं स ज्ञेयः पङ्किपावनः ।। ३-५८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह ब्राह्मणों का हितैषी था और जाति तथा धर्म में विश्वास रखता था, ऐसा समझना चाहिए कि वह सदैव वेदों के शास्त्रार्थ में लगा रहता था और कीचड़ को पवित्र कर देता था। 3-58.",
+      "english": "He was benevolent to the brahmins and had faith in caste and religion He is to be understood as always engaged in the debate of the Vedas and purifies the mud. 3-58.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1c2d50033cab",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "अभेददर्शी देवेशे नारायणशिवात्मके ।। सर्वं यो ब्रह्मण नित्यमस्मदादिषु का कथा ।। ३-५९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह देवताओं के भगवान, जो नारायण और शिव हैं, में कोई अंतर नहीं देखता है। हमारे और दूसरों के साथ क्या मामला है जो शाश्वत रूप से सर्वव्यापी हैं? 3-59 ।।",
+      "english": "He sees no difference in the Lord of the gods, who is Narayana and Shiva. What is the matter with us and others who are eternally all-pervading to the Brahman? 3-59 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "38ec1eab4f1c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "गोषु क्षान्तो ब्रह्मचारी परनिंदाविवर्जितः ।। अपरिग्रहशी लश्च देवपूज्यः स नारद ।। ३-६० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह गायों के प्रति शांतिपूर्ण था और ब्रह्मचर्य का पालन करता था और दूसरों को दोष देने से बचता था, हे नारद, वह विवाह से मुक्त था और देवताओं द्वारा पूजा जाता था 3-60।",
+      "english": "He was peaceful with the cows and observed celibacy and avoided blaming others O Narada he was free from marriage and worshiped by the gods 3-60 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fd90cbf8d015",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "स्तेयादिदोषविमुखः कृतज्ञः सत्यवाक् शुचिः ।। परोपकारनिरतः पूजनीयः सुरासुरैः ।। ३-६१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह चोरी और अन्य बुराइयों से मुक्त है, आभारी सच्चा और शुद्ध है, वह दूसरों के कल्याण के लिए समर्पित है और देवों और असुरों दोनों द्वारा उसकी पूजा की जाती है 3-61।",
+      "english": "He is free from theft and other evils grateful truthful and pure He is devoted to the welfare of others and is worshiped by both devas and asuras 3-61.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "41f2f1c6bc5b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "वेदार्थश्रवणे बुद्धिः पुराणश्रवणे तथा ।। सत्संगेऽपि च यस्यास्ति सोऽपि वन्द्यः सुरोत्तमैः ।। ३-६२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेदों का अर्थ सुनने और पुराणों को सुनने में बुद्धि, यहाँ तक कि जो सज्जनों की संगति में रहता है, उसकी देवताओं में भी श्रेष्ठ पूजा की जाती है। 3-62।",
+      "english": "Intelligence in hearing the meaning of the Vedas and in hearing the Puranas Even he who is in the company of the virtuous is worshiped by the best of the devatas 3-62 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3ec2b0f94062",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "एवमादीन्यनेकानि कर्माणि श्रद्धयान्वितः ।। करोति भारते वर्षे संबन्धोऽस्माभिरेव च ।। ३-६३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार उन्होंने अन्य कई अनुष्ठान भी श्रद्धापूर्वक किये। यह साल में भारत के साथ और हमारे साथ एक रिश्ता बनाता है। 3-63 ।।",
+      "english": "Thus he performed many other rituals with faith. It makes a relationship with India in the year and with us. 3-63 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ded32fe9971d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "एतेष्वन्यतमो विप्रमात्मानं नारभेत्तु यः ।। स एव दुष्कृतिर्मूढो नास्त्यन्योऽस्मादचेतनः ।। ३-६४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो कोई इनसे भिन्न अपने को ब्राह्मण नहीं मानता वही दुष्ट मूर्ख है और उससे बढ़कर दूसरा कोई अचेतन नहीं है।।3-64।।",
+      "english": "Anyone who does not consider himself a brāhmaṇa other than these That very same evildoer is foolish and there is no other unconscious than him 3-64 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9e577bd1909c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "संप्राप्य भारते जन्म सत्कर्म सुपराङ्मुखः ।। पीयूषकलशं सुक्त्वा विषभाण्डमुपाश्रितः ।। ३-६५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भारत में जन्म लेने के बाद उन्हें अच्छे कर्मों से बहुत लगाव हो गया, उन्होंने अमृत का घड़ा सुखा दिया और विष के घड़े में शरण ले ली। 3-65 ..",
+      "english": "Having attained birth in India he was very much attached to good deeds He dried the pitcher of nectar and took refuge in the pot of poison. 3-65 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f02cfecb981b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "श्रुतिस्मृत्युदितैर्द्धर्मैर्नात्मानं पावयेत्तु यः ।। स एवात्मविधाती स्यात्पापिनामग्रणीर्मुने ।। ३-६६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "परंतु हे ऋषि, जो वेदों और स्मृतियों द्वारा बताए गए धार्मिक कर्तव्यों से खुद को शुद्ध नहीं करता है, वह अकेले ही पापियों में सबसे आगे होगा 3-66।",
+      "english": "But he who does not purify himself by the religious duties enjoined by the Vedas and Smritis O sage he alone will be the foremost among the sinners 3-66.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "05489e9a435e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "कर्मभूमिं समासाद्य यो न धर्मं समाचरेत् ।। स च सर्वाधमः प्रोक्तो वेदविद्भिर्मुनीश्वर ।। ३-६७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ऋषियों के देव, जो कर्मभूमि में पहुंचकर भी धर्म का आचरण नहीं करता, उसे वेदों के विद्वानों ने सभी में सबसे नीच बताया है।3-67।",
+      "english": "He who does not practice righteousness after reaching the land of action O lord of sages he is declared by the learned in the Vedas to be the lowest of all 3-67.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "783a5785db77",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "शुभं कर्म समुत्सृज्य दुष्कर्माणि करोति यः ।। कामधेनुं परित्यज्य अर्कक्षीरं सं मार्गति ।। ३-६८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो अच्छे कर्मों को त्याग देता है और बुरे कर्म करता है वह इच्छा की गाय को छोड़ देता है और सूर्य के दूध की तलाश करता है 3-68।",
+      "english": "He who abandons good deeds and commits evil deeds He leaves the cow of desire and seeks the milk of the sun 3-68.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7674e5c18bb1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "एवं भारतभूभागं प्रशंसन्ति दिवौकसः ।। ब्रह्माद्या अपि विप्रेन्द्र स्वभोगक्षयभीरवः ।। ३-६९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार देवता भारत भूमि की प्रशंसा करते हैं, हे ब्राह्मण श्रेष्ठ, यहां तक ​​कि ब्रह्मा और अन्य लोग भी अपना आनंद खोने से डरते हैं 3-69।",
+      "english": "Thus the devatas praise the land of India O best of brāhmaṇas even Brahma and others are afraid of losing their enjoyment 3-69.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "15ee15a7b7cf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "तस्मात्पुण्यतमं ज्ञेयं भारतं वर्षमुत्तमम् ।। देवानां दुर्लभं वापि सर्वकर्मफलप्रदम् ।। ३-७० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अत: भरत को सबसे पवित्र और सर्वोत्तम वर्ष समझना चाहिए, यह देवताओं को दुर्लभ रूप से प्राप्त होता है अथवा सभी कर्मों का फल प्रदान करता है 3-70।",
+      "english": "Therefore Bharata should be understood as the most sacred and the best year It is rarely obtained by the gods or it bestows the fruits of all actions 3-70.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "157a9d543cee",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "अस्मिन्पुण्ये च भूभागे यस्तु सत्कर्मसूद्यतः ।। न तस्य सदृशं कश्चित्रिषु लोकेषु विद्यते ।। ३-७१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और जो कोई इस पवित्र भूमि में अच्छे कर्मों से मारा जाता है, उसके समान तीनों लोकों में कोई नहीं है। 3-71।",
+      "english": "And whoever is killed by good deeds in this holy land There is none like him in the three worlds 3-71 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ee1a1e99864d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "अस्मिञ्जातो नरो यस्तु स्वंकर्मक्षपणोद्यतः ।। नररुपपरिच्छन्नः स हरिर्नात्र संशयः ।। ३-७२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस संसार में जन्म लेने वाला मनुष्य अपने कर्मों को त्यागने के लिए तैयार रहता है इसमें कोई संदेह नहीं है कि हरि मनुष्य के भेष में छिपे हुए हैं 3-72।",
+      "english": "A man born in this world is ready to throw away his own actions There is no doubt that Hari is disguised as a human being 3-72 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0be985051812",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "परं लोकफलं प्रेप्सुः किर्यात्कर्माण्यतन्द्रितः ।। निवेद्य हरये भक्त्या तत्फलं ह्यक्षयं स्मृतम् ।। ३-७३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो मनुष्य परलोक का फल चाहता है, उसे आलस्य रहित होकर अपने कर्तव्य का पालन करना चाहिए। कहा जाता है कि इन प्रसादों को भक्तिपूर्वक भगवान श्रीहरि को अर्पित करने का फल अक्षय होता है 3-73।",
+      "english": "One who desires the fruits of the next world should perform his duties without laziness. It is said that the fruits of offering these offerings to Lord Hari with devotion are inexhaustible 3-73.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e7fde42c25d7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "विरागी चेत्कर्मफलेष्वपि किंचित्र कारयेत् ।। अर्पयेत्सुकृतं कर्म प्रीयतामितिं मे हरिः ।। ३-७४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यदि वह अनासक्त है तो उसे अपने कर्मों के फल में भी कुछ करना चाहिए। भगवान मुझे अच्छे कर्म प्रदान करके मुझ पर प्रसन्न हों। 3-74।।",
+      "english": "If he is detached he should do something even in the fruits of his actions. May the Supreme Personality of Godhead be pleased with me by offering me good deeds 3-74 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b5a919001181",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "आब्रह्यभुवनाल्लोकाः पुनरुत्पत्तिदायकाः ।। फलागृध्नुः कर्मणां तत्प्रात्प्रोति परमं पदम् ।। ३-७५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब्राहम्य जगत के लोक पुनर्जन्म के स्रोत हैं। अपने कर्मों का फल खोजते हुए वह परमधाम को प्राप्त होता है 3-75।।",
+      "english": "The worlds of the Abrahya world are the sources of rebirth. Seeking the fruits of his actions he attains the supreme abode 3-75 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "014ab7312d45",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "वेदोदितानि कर्माणि कुर्यादीश्वरतुष्टये ।। यथाश्रमं त्यक्तुकामः प्रान्पोति पदमव्ययम् ।। ३-७६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य को भगवान को प्रसन्न करने के लिए वेदों में बताए गए अनुष्ठानों का पालन करना चाहिए। जिस प्रकार आश्रम छोड़ने की इच्छा रखने वाले को शाश्वत निवास की प्राप्ति होती है 3-76.",
+      "english": "One should perform the rituals enjoined in the Vedas to please the Lord. Just as one who desires to leave the hermitage attains the eternal abode 3-76.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b16abd4e4674",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "निष्कामो वा सकामो वा कुर्यात्कर्म यथाविधि ।। स्वाश्रमाचारशून्यश्च पतितः प्रोच्यते बुधैः ।। ३-७७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चाहे बिना इच्छा के अथवा कामना से भी मनुष्य को विधिपूर्वक अनुष्ठान करना चाहिए, वह अपने ही आश्रम की रीतियों से रहित है और बुद्धिमान लोग उसे पतित कहते हैं। 3-77 ..",
+      "english": "Whether without desire or with desire one should perform the ritual according to the prescribed rituals He is devoid of the customs of his own hermitage and is said by the wise to have fallen. 3-77 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4fb5d5ae74ae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "सदाचारपरो विप्रो वर्द्धते ब्रह्मतेजसा ।। तस्य विष्णुश्च तुष्टः स्याद्भक्तियुक्तस्य नारद ।। ३-७८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक ब्राह्मण जो सदाचार के प्रति समर्पित है, वह ब्राह्मण के तेज से बढ़ता है। हे नारद विष्णु उस पर प्रसन्न होंगे जो भक्ति से संपन्न है 3-78.",
+      "english": "A brāhmaṇa who is devoted to virtuous conduct grows by the effulgence of the Brahman. O Narada Vishnu will be pleased with him who is endowed with devotion 3-78.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2e9b901d4daf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "भारते जन्म संप्राप्य नात्मानं तारयेतु यः ।। पच्यते निरये धोरे स त्वाचन्द्रार्कतारकम् ।। ३-७९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो भारत में जन्म लेकर अपने को नहीं बचाता वह नरक में पकाया जाता है धोरा वह चाँद सूरज तारे 3-79 है।",
+      "english": "He who does not save himself by being born in India He is cooked in hell Dhora he is the moon sun and stars 3-79.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "486e8ecc80f0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "वासदेवपरो धर्मो वासुदेवपरं तपः ।। वासुदेवपरं ज्ञानं वासुदेवपरा गतिः ।। ३-८० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वासुदेव के लिए धर्म सर्वोच्च है और वासुदेव के लिए तपस्या सर्वोच्च है। वासुदेव के लिए ज्ञान सर्वोच्च है और वासुदेव के लिए लक्ष्य सर्वोच्च है। 3-80.",
+      "english": "Religion is supreme to Vāsudeva and austerity is supreme to Vāsudeva. Knowledge is supreme to Vāsudeva and the goal is supreme to Vāsudeva. 3-80.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9a3dede9552a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "वासुदेवात्मकं सर्वं जगत्स्थावरजङ्गमम् ।। आब्रह्मस्तम्बपर्यन्तं तस्मादन्यन्न विद्यते ।। ३-८१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संपूर्ण ब्रह्माण्ड, चल और अचल, वासुदेव से बना है। इससे आगे अब्रह्म स्तंभ तक कुछ भी नहीं है। 3-81 ।।",
+      "english": "The entire universe, movable and immovable, is composed of Vāsudeva. There is nothing else beyond that up to the Abrahma pillar. 3-81 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e9b29592b716",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 82,
       "sanskrit": "स एव धाता त्रिपुरान्तकश्च स एव देवासुरयज्ञरुपः ।। स एवब्रह्माण्डमिदं ततोऽन्यन्न किंचिदस्ति व्यतिरिक्तरुपम् ।। ३-८२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे तीनों लोकों के रचयिता और संहारक हैं तथा वे ही देवों तथा असुरों के लिए यज्ञ रूप हैं। वे ही इस ब्रह्माण्ड के स्वामी हैं तथा उनके अतिरिक्त उनके स्वरूप में अन्य कुछ भी नहीं है। 3-82 ।।",
+      "english": "He is the creator and destroyer of the three worlds and he is the form of sacrifices for the devas and asuras He alone is this universe and there is nothing else in His form except Him. 3-82 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a64c209934a1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 83,
       "sanskrit": "यस्मात्परं नापरमस्ति किंचिद्यस्मादणीयान्नतथा महीयान् ।। व्यात्पं हि तेनेदमिदं विचित्रं तं देवदेवं प्रणमेत्समीङ्यम् ।। ३-८३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उससे परे कोई भी नहीं है जो उससे हीन हो और उससे बड़ा कोई भी नहीं है। जिसने इस अद्भुत ब्रह्माण्ड को व्याप्त कर रखा है, उसे देवताओं के भी देव को नमस्कार करना चाहिए। 3-83।।",
+      "english": "There is nothing beyond Him who is inferior to Him and nothing greater than Him. He who has pervaded this wonderful universe should bow down to him who is the God of the gods 3-83 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "baa500201aee",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 84,
       "sanskrit": "इति श्रीबृहन्नारदीयपुराणे पूर्वभागे प्रथमपादे सृष्टिभरतखण्डप्राशस्त्यभूगोलानां वर्णनं नाम तृतीयोऽध्यायः ।। ३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीबृहन्नारद्यपुराण का तीसरा अध्याय, पूर्वी भाग, पहला पादटिप्पणी है, जिसमें सृष्टि के क्षेत्रों, भारत, भारत और प्रशस्त्य का वर्णन है। 3..",
+      "english": "This is the third chapter of the Śrībṛhanārdyapurāṇa, the eastern part, the first footnote, entitled the description of the spheres of creation, Bharata, Bhārata and Praśastya. 3 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8f8fe2603adb",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:57:27.833Z"
 }

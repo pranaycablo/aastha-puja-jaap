@@ -7,799 +7,1024 @@
   "sourceTitle": "देवीभागवतपुराणम्/स्कन्धः ०१/अध्यायः ०५",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T12:14:14.215Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 113,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "हयग्रीवावतारकथनम् ऋषय ऊचुः सूतास्माकं मनः कामं मग्नं संशयसागरे । यथोक्तं महदाश्चर्यं जगद्विस्मयकारकम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों ने कहा: हे सारथी, हमारे मन और इच्छाएँ संदेह के सागर में डूबी हुई हैं। जैसा कि वर्णन किया गया है यह एक महान आश्चर्य है जो दुनिया को आश्चर्यचकित करता है",
+      "english": "The sages said: O charioteer, our minds and desires are drowned in an ocean of doubt. As described it is a great wonder that astonishes the world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a7688ce7801e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "यन्मूर्धा माधवस्यापि गतो देहात्पुनः परम् । हयग्रीवस्ततो जातः सर्वकर्ता जनार्दनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "माधव का सिर वापस उसके शरीर में चला गया था। उनसे हयग्रीव अर्थात सर्वव्यापी जनार्दन का जन्म हुआ।",
+      "english": "The head of Mādhava had gone back to his body. From him was born Hayagriwa, the all-pervading Janardana.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "55e5934a141d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "वेदोऽपि स्तौति यं देवं देवाः सर्वे यदाश्रयाः । आदिदेवो जगन्नाथः सर्वकारणकारणः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यहां तक ​​कि वेद भी भगवान की स्तुति करते हैं, जिन पर सभी देवता निर्भर हैं। मूल ईश्वर, ब्रह्मांड का स्वामी, सभी कारणों का कारण है।",
+      "english": "Even the Vedas praise the Supreme Personality of Godhead, whom all the demigods depend on. The original God, Lord of the universe, is the cause of all causes.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5aae54923836",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "तस्यापि वदनं छिन्नं दैवयोगात्कथं तदा । तत्सर्वं कथयाशु त्वं विस्तरेण महामते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसा कैसे हो सकता है कि भाग्य से उसका मुख भी कट गया हो? हे महानुभाव, मुझे वह सब विस्तार से बताओ",
+      "english": "How could it be that by fate his face was also cut off? O highminded one tell me all that in detail",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "13eb7fc4bbc5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "सूत उवाच शृण्वन्तु मुनयः सर्वे सावधानाः समन्ततः । चरितं देवदेवस्य विष्णोः परमतेजसः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत गोस्वामी ने कहा: सभी ऋषियों को सभी पक्षों से ध्यानपूर्वक सुनना चाहिए। देवों के देव परम तेजस्वी विष्णु की कथा",
+      "english": "Sūta Gosvāmī said: Let all the sages listen carefully from all sides. The story of the supremely effulgent Visnu the god of gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6056dc2b6fcf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "कदाचिद्दारुणं युद्धं कृत्वा देवः सनातनः । दशवर्षसहस्राणि परिश्रान्तो जनार्दनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक बार सनातन देवता ने भयंकर युद्ध किया। दस हजार वर्ष तक जनार्दन थक गये।",
+      "english": "Once the eternal god fought a terrible battle. Janardana was exhausted for ten thousand years.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1a5bc5a20fd5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "समे देशे शुभे स्थाने कृत्वा पद्मासनं विभुः । अवलम्ब्य धनुः सज्यं कण्ठदेशे धरास्थितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वशक्तिमान भगवान ने कमल के आसन को समतल और शुभ स्थान पर रखा। वह अपनी गर्दन में बँधे धनुष का सहारा लेकर भूमि पर टिक गया",
+      "english": "The almighty Lord placed the lotus seat in a level and auspicious place. Leaning on the bow strung around his neck he rested on the ground",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "460b188cce7f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "दत्त्वा भारं धनुष्कोट्यां निद्रामाप रमापतिः । श्रान्तत्वाद्दैवयोगाच्च जातस्तत्रातिनिद्रितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धनुष पर भार देने के बाद भाग्य की देवी के पति सो गए। नियति की कृपा से थककर वह वहीं सो गया",
+      "english": "After giving the weight to the bow, the husband of the goddess of fortune fell asleep. Exhausted by the grace of destiny he fell asleep there",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cd9309de5447",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "तदा कालेन कियता देवाः सर्वे सवासवाः । ब्रह्मेशसहिताः सर्वे यज्ञं कर्तुं समुद्यताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस समय, कितने देवता और स्वर्गीय ग्रहों के निवासी नष्ट हो गए थे? वे सभी भगवान ब्रह्मा के साथ यज्ञ करने के लिए तैयार हुए",
+      "english": "At that time, how many demigods and inhabitants of the heavenly planets were destroyed? All of them accompanied by Lord Brahma prepared to perform the sacrifice",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5afcf64841aa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "गताः सर्वेऽथ वैकुण्ठं द्रष्टुं देवं जनार्दनम् । देवकार्यार्थसिद्ध्यर्थं मखानामधिपं प्रभुम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब सभी देवता भगवान जनार्दन के दर्शन हेतु वैकुण्ठ गये। वह देवताओं के उद्देश्यों की सिद्धि के लिए यज्ञों का स्वामी और स्वामी है",
+      "english": "Then all the demigods went to Vaikuṇṭha to see Lord Janārdana. He is the lord and lord of sacrifices for the accomplishment of the objectives of the gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "67c4ceb8f6d8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "अदृष्ट्वा तं तदा तत्र ज्ञानदृष्ट्या विलोक्य ते । यत्रास्ते भगवान् विष्णुर्जग्मुस्तत्र तदा सुराः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वहाँ उसे न देखकर उन्होंने उसे ज्ञान की दृष्टि से देखा। तब देवता उस स्थान पर गये जहाँ भगवान विष्णु निवास करते थे",
+      "english": "Not seeing him there, they looked at him with the eyes of knowledge. Then the gods went to the place where Lord Visnu resided",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d1a342ff8648",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "ददृशुस्ते तदेशानं योगनिद्रावशं गतम् । विचेतनं विभुं विष्णुं तत्रासांचक्रिरे सुराः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने देखा कि देश योग निद्रा में सो गया है। वहाँ देवताओं ने भगवान विष्णु को मूर्छित कर दिया",
+      "english": "They saw that the country had fallen into a yogic sleep. There the gods rendered lord Visnu unconscious",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "666229abe7db",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "स्थितेषु सर्वदेवेषु निद्रासुप्ते जगत्पतौ । चिन्तामापुः सुराः सर्वे ब्रह्मरुद्रपुरोगमाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब सभी देवता सो रहे थे, ब्रह्मांड के भगवान सो रहे थे। ब्रह्मा और रुद्र सहित सभी देवता चिंतित थे",
+      "english": "When all the demigods were asleep, the Lord of the universe was asleep. All the gods led by Brahma and Rudra were worried",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "264b98baefe0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "तानुवाच ततः शक्रः किं कर्तव्यं सुरोत्तमाः । निद्राभङ्गः कथं कार्यश्चिन्तयन्तु सुरोत्तमाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब इंद्र ने उनसे पूछा कि हे देवताश्रेष्ठ, उन्हें क्या करना चाहिए। हे देवश्रेष्ठ, सोचो कि तुम्हारी नींद में किस प्रकार विघ्न डाला जाए",
+      "english": "Then Indra asked them what they should do, O best of the devatas. O best of the gods think about how to disturb your sleep",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bb66f8fced13",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "तमुवाच तदा शम्भुर्निद्राभङ्गेऽस्ति दूषणम् । कार्यं चैव प्रकर्तव्यं यज्ञस्य सुरसत्तमाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब भगवान शंभू ने उनसे कहा, \"मेरी नींद तोड़ने में कुछ गड़बड़ है।\" हे देवश्रेष्ठ, यज्ञ का कार्य भी अवश्य करना चाहिए",
+      "english": "Then Lord Śambhu said to him, “There is something wrong with breaking my sleep.” O best of the gods the work of the sacrifice should also be performed",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "160706d3595c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "उत्पादिता तदा वम्री ब्रह्मणा परमेष्ठिना । तया भक्षयितुं तत्र धनुषोऽग्रं धरास्थितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस समय परम भगवान ब्रह्मा द्वारा वाम्री का निर्माण किया गया था। वहां उसने धनुष को निगलने के लिए धनुष की नोक को जमीन पर रख दिया",
+      "english": "At that time Vamrī was produced by the Supreme Lord Brahmā. There she rested the tip of the bow on the ground to devour it",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f2586a0398a4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "भक्षितेऽग्रे तदा निम्नं गमिष्यति शरासनम् । तदा निद्राविमुक्तोऽसौ देवदेवो भविष्यति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यदि इसे पहले खाया जाए तो तीर का सिरा नीचे चला जाएगा। तब वह निद्रा से मुक्त हो जायेगा और देवों का देव बन जायेगा",
+      "english": "If it is eaten first, the arrowhead will go down. Then he will be released from sleep and will become the god of gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8d022cebb9a3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "देवकार्यं तदा सर्वं भविष्यति न संशयः । स वम्रीं संदिदेशाथ देवदेवः सनातनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसमें कोई संदेह नहीं है कि तब देवताओं का सारा काम पूरा हो जायेगा। तब सनातन देव ने वाम्री को आज्ञा दी",
+      "english": "There is no doubt that all the work of the gods will then be done Then the eternal god of gods commanded Vamri",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4033895c8919",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "तमुवाच तदा वम्री देवदेवस्य मापतेः । निद्राभङ्गः कथं कार्यो देवस्य जगतां गुरोः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब देवताओं के गुरु वाम्री ने उनसे बात की। संसार के ईश्वर गुरु की नींद कैसे टूट सकती है?",
+      "english": "Then Vamri, the master of the gods, spoke to him. How can a god preceptor of the worlds be disturbed from sleep",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dc43d2875aae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "निद्राभङ्गः कथाच्छेदो दम्पत्योः प्रीतिभेदनम् । शिशुमातृविभेदश्च ब्रह्महत्यासमं स्मृतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नींद तोड़ना, कहानी में खलल डालना, जोड़े का प्यार तोड़ना। शिशु की माँ के साथ भेदभाव करना ब्राह्मण की हत्या के बराबर माना जाता है",
+      "english": "Breaking sleep, interrupting a story, breaking a couple’s love. Discrimination against the mother of an infant is considered equal to the killing of a brahmin",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a048bd9f3398",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "तत्कथं देवदेवस्य करोमि सुखनाशनम् । किं फलं भक्षणाद्देव येन पापं करोम्यहम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तो मैं देवी-देवताओं की ख़ुशी कैसे नष्ट कर सकता हूँ? हे प्रभु ऐसा कौन सा फल है जिसे खाकर मैं यह पाप करता हूँ",
+      "english": "So how can I destroy the happiness of the gods and goddesses? O Lord what is the fruit of eating by which I commit this sin",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "abbc5830c0d3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "सर्वः स्वार्थवशो लोकः कुरुते पातकं किल । तस्मादहं करिष्यामि स्वार्थमेव प्रभक्षणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस संसार में हर कोई अपने स्वार्थ के कारण पाप करता है। इसलिये मैं केवल अपने लिये ही खाऊंगा",
+      "english": "Everyone in this world commits sin because of their own selfishness. Therefore I shall eat only for my own sake",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c9f04628d605",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "ब्रह्मोवाच तव भागं करिष्यामो मखमध्ये यथा शृणु । तेन त्वं कुरु कार्यं नो विष्णुं बोधय माचिरम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान ब्रह्मा ने कहा: कृपया सुनें कि हम आपके हिस्से का यज्ञ कैसे करेंगे। इसलिए अपना कर्तव्य निभाएं और बिना देर किए विष्णु को जगाएं",
+      "english": "Lord Brahmā said: Please hear how we shall perform your share of the sacrifice. Therefore do our duty and awaken Visnu without delay",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0629c2c62c27",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "होमकर्मणि पार्श्वे च हविर्दानात्पतिष्यति । तत्ते भागं विजानीहि कुरु कार्यं त्वरान्विता॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यज्ञ अग्नि के किनारे आहुति देने से वह नीचे गिर जायेगी। अपना हिस्सा जानें और शीघ्रता से कार्य करें",
+      "english": "When offering oblations on the side of the sacrificial fire, it will fall down. Know your share and act quickly",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1e83444ab0ab",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "सूत उवाच इत्युक्ता ब्रह्मणा वम्री धनुषोऽग्रं त्वरान्विता । चखाद संस्थितं भूमौ विमुक्ता ज्या तदाभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत गोस्वामी ने कहा: भगवान ब्रह्मा द्वारा इस प्रकार संबोधित किए जाने पर वाम्री ने तुरंत अपने धनुष की नोक उठा ली। धनुष की प्रत्यंचा छूट गई और धनुष भूमि पर गिर गया",
+      "english": "Sūta Gosvāmī said: Having thus been addressed by Lord Brahmā, Vamrī quickly took the tip of her bow. The bowstring was released and the bow fell on the ground",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a41c711d8f63",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "प्रत्यञ्जायां विमुक्तायां मुक्ता कोटिस्तथोत्तरा । शब्दः समभवद्‌घोरस्तेन त्रस्ताः सुरास्तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रत्यंज, विमुक्त, मुक्त कोटि और उत्तर कोटि में। वहाँ एक भयानक ध्वनि उत्पन्न हुई और देवता भयभीत हो गये",
+      "english": "In the Pratyanja, Vimukta, Mukta Koti, and in the Uttara Koti. There arose a dreadful sound and the gods were frightened",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d88e1e388bc4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "ब्रह्माण्डं क्षुभितं सर्वं वसुधा कम्पिता तदा । समुद्राश्च समुद्विग्नास्त्रेसुश्च जलजन्तवः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सारा ब्रह्माण्ड हिल गया और पृथ्वी हिल गई। समुद्र उत्तेजित हो गये और जलीय जीव भयभीत हो गये",
+      "english": "The whole universe was shaken and the earth shook. The seas were agitated and the aquatic animals were frightened",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "64e8b457cd84",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "ववुर्वातास्तथा चोग्राः पर्वताश्च चकम्पिरे । उल्कापाता महोत्पाता बभूवुर्दुःखशंसिनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तेज़ हवाएँ चलीं और पहाड़ हिल गए, बड़े पैमाने पर उल्कापात हुआ जो संकट का संकेत दे रहा था",
+      "english": "Strong winds blew and the mountains shook There were huge meteor showers heralding distress",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a31c2887be29",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "दिशो घोरतराश्चासन्सूर्योऽप्यस्तंगतोऽभवत् । चिन्तामापुः सुराः सर्वे किं भविष्यति दुर्दिने॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दिशाएँ और अधिक भयानक हो गईं और सूर्य अस्त होने लगा। सभी देवता चिंतित थे कि इस भयानक दिन पर क्या होगा",
+      "english": "The directions became more terrible, and the sun began to set. All the gods were worried about what would happen on this terrible day",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3609bf140db6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "एवं चिन्तयतां तेषां मूर्धा विष्णोः सकुण्डलः । गतः समुकुटः क्वापि देवदेवस्य तापसाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब वे इस बारे में सोच रहे थे, भगवान विष्णु का सिर बालियों से सुशोभित था। देवों के तपस्वी देव का मुकुट कहीं चला गया",
+      "english": "While they were thinking about this, Lord Viṣṇu’s head was adorned with earrings. The crown of the ascetic god of gods has gone somewhere",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "de876e71d57e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "अन्धकारे तदा घोरे शान्ते ब्रह्महरौ तदा । शिरोहीनं शरीरं तु ददृशाते विलक्षणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर अँधेरे में, भयानक शांति में, दोनों ब्रह्महारों की हत्या कर दी गयी। उन्होंने बिना सिर का एक अजीब शरीर देखा",
+      "english": "Then in the darkness, in the terrible peace, the two brahmaharas were killed. They saw a strange body without a head",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "676320cd4a17",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "दृष्ट्वा कबन्धं विष्णोस्ते विस्मिताः सुरसत्तमाः । चिन्तासागरमग्नाश्च रुरुदुः शोककर्शिताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रमुख देवता भगवान विष्णु के धड़ को देखकर आश्चर्यचकित रह गये। चिंता के सागर में डूबकर वे फूट-फूटकर रोने लगे",
+      "english": "The foremost of the demigods were astonished to see the trunk of Lord Viṣṇu. Drowned in an ocean of anxiety they wept bitterly",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5b1b6696b513",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "हा नाथ किं प्रभो जातमत्यद्‌भुतममानुषम् । वैशसं सर्वदेवानां देवदेव सनातन॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हाय, हे प्रभु, स्वामी, यह सबसे अद्भुत इंसान कैसे पैदा हुआ है? हे समस्त देवताओं के वैश्य, हे देवों के देव, हे सनातन!",
+      "english": "Alas, my lord, master, what is this most wonderful human being born? Vaishasa of all the gods, O God of the gods, O eternal one.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0f77ebee9769",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "मायेयं कस्य देवस्य यया तेऽद्य शिरो हृतम् । अच्छेद्यस्त्वमभेद्योऽसि अप्रदाह्योऽसि सर्वदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह किसकी मायावी शक्ति है जिसने आज तुम्हारा मस्तक छीन लिया है? आप हर समय अविनाशी, अविभाज्य और अजेय हैं।",
+      "english": "Whose illusory power is this that has taken away your head today? Thou art indestructible, indistinguishable, and incombustible at all times.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "26a2481451bb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "एवं गते त्वयि विभो मरिष्यन्ति च देवताः । कीदृशस्त्वयि नः स्नेहः स्वार्थेनैव रुदामहे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे सर्वशक्तिमान, जब आप इस प्रकार चले जायेंगे तो देवता मर जायेंगे। हमारे मन में आपके लिए किस तरह का प्यार है? हम अपने लिए रो रहे हैं",
+      "english": "O almighty one, when you leave in this way, the demigods will die. What kind of love do we have for you? We are crying for our own sake",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "45ecccd10ca7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "नायं विघ्नः कृतो दैत्यैर्न यक्षैर्न च राक्षसैः । देवैरेव कृतः कस्य दूषणं च रमापते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "न तो राक्षसों, न यक्षों और न ही राक्षसों ने कोई बाधा उत्पन्न की, हे भगवान राम, जिनका प्रदूषण देवताओं द्वारा किया गया है",
+      "english": "Neither the demons nor the yakshas nor the rakshasas created any obstacle O lord of Rama whose pollution has been committed by the gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "80b7437f2878",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "पराधीनाः सुराः सर्वे किं कुर्मः क्व व्रजाम च । शरणं नैव देवेश सुराणां मूढचेतसाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सभी देवता दूसरों के नियंत्रण में हैं। हम क्या करें और कहां जाएं? हे देवताओं के भगवान, मूर्ख देवताओं के लिए कोई शरण नहीं है",
+      "english": "All the demigods are under the control of others. What shall we do and where shall we go? O Lord of the gods there is no refuge for the foolish gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b4130251eaaf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "न चैषा सात्त्विकी माया राजसी न च तामसी । यया छिन्नं शिरस्तेऽद्य मायेशस्य जगद्‌गुरोः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह भ्रम न तो सतोगुण में है और न ही रजोगुण में है। आज उसने ब्रह्माण्ड के आध्यात्मिक स्वामी माया के स्वामी का सिर काट दिया",
+      "english": "This illusion is neither in the mode of goodness nor in the mode of passion. Today she cut off the head of the lord of illusion the spiritual master of the universe",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1b97b21bf746",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "क्रन्दमानांस्तदा दृष्ट्वा देवाञ्छिवपुरोगमान् । बृहस्पतिस्तदोवाच शमयन्वेदवित्तमः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तभी उन्होंने भगवान शिव के नेतृत्व में देवताओं को चिल्लाते हुए देखा। तब वेदों में पारंगत बृहस्पति ने उसे शान्त करते हुए कहा",
+      "english": "Then he saw the demigods, led by Lord Śiva, screaming. Then Brihaspati wellversed in the Vedas pacifying him said",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b275d84198cc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "रुदितेन महाभागाः क्रन्दितेन तथापि किम् । उपायश्चात्र कर्तव्यः सर्वथा बुद्धिगोचरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे महान भाग्यशाली लोगों, रोने और चिल्लाने के बारे में क्या? हर प्रकार से बुद्धिमतापूर्ण उपाय करना चाहिए",
+      "english": "O greatly fortunate ones, what about crying and screaming? An intelligent remedy should be taken in all respects",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4d17ccfe7ca1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "दैवं पुरुषकारश्च देवेश सदृशावुभौ । उपायश्च विधातव्यो दैवात्फलति सर्वथा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे देवों के देव, भाग्य और मनुष्य-निर्माता दोनों समान हैं। उपाय करना चाहिए, भाग्य से वह हर प्रकार से फलदायी होगा",
+      "english": "O Lord of the gods, fate and the man-maker are both similar. A remedy should be devised By destiny it will be fruitful in every way",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e4f25e6e7ee4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "इन्द्र उवाच दैवमेव परं मन्ये धिक्पौरुषमनर्थकम् । विष्णोरपि शिरश्छिन्नं सुराणां चैव पश्यताम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इंद्र ने कहा: मेरा मानना ​​है कि भाग्य ही अंतिम लक्ष्य है. अफसोस, मर्दानगी बेकार है. यहाँ तक कि देवताओं की उपस्थिति में विष्णु का सिर भी काट दिया गया",
+      "english": "Indra said: I think that fate is the ultimate goal. Alas, manhood is useless. Even Visnu's head was cut off in the presence of the gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c34a0ad51ad7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "ब्रह्मोवाच अवश्यमेव भोक्तव्यं कालेनापादितं च यत् । शुभं वाप्यशुभं वापि दैवं कोऽतिक्रमेत्पुनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान ब्रह्मा ने कहा: समय द्वारा जो कुछ भी उत्पन्न होता है उसका आनंद अवश्य लेना चाहिए। चाहे अच्छा हो या बुरा, नियति का उल्लंघन कौन कर सकता है",
+      "english": "Lord Brahmā said: Whatever is produced by time must be enjoyed. Whether good or bad who can transgress destiny",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "379dd438414f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "देहवान्सुखदुःखानां भोक्ता नैवात्र संशयः । यथा कालवशात्कृत्तं शिरो मे शम्भुना पुरा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसमें कोई संदेह नहीं कि देहधारी सुख और दुःख का भोक्ता है। पूर्वकाल में भगवान संभु ने काल के वेग से मेरा मस्तक काट डाला था",
+      "english": "There is no doubt that the embodied is the enjoyer of pleasures and pains. In the past Lord Sambhu cut off my head by the force of time",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cbc17c4b1d05",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "तथैव लिङ्गपातश्च महादेवस्य शापतः । तथैवाद्य हरेर्मूर्धा पतितो लवणाम्भसि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसी प्रकार भगवान महादेव के श्राप के कारण लिंग गिर गया। उसी प्रकार आज हरि का सिर खारे जल में गिर गया है",
+      "english": "Similarly, Linga fell because of the curse of Lord Mahadeva. Similarly today the head of Hari has fallen into salt water",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "799e35bbf128",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "सहस्रभगसंप्राप्तिर्दुःखं चैव शचीपतेः । स्वर्गाद्‌भ्रंशस्तथा वासः कमले मानसे सरे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सहस्र सौभाग्य की प्राप्ति तथा शची के पति को दुःख | मैं स्वर्ग से गिर गया और मनसा की कमल झील में रहने लगा",
+      "english": "The attainment of a thousand fortunes and the misery of the husband of Sachi. I fell from heaven and lived in the lotus lake of Manasa",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6a969840775d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "एते दुःखस्य भोक्तारः केन दुःखं न भुज्यते । संसारेऽस्मिन्महाभागास्तस्माच्छोकं त्यजन्तु वै॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये दुःख के भोक्ता हैं, और दुःख का आनन्द कौन नहीं लेता? इस संसार में जो लोग सबसे अधिक भाग्यशाली हैं, वे दुःख छोड़ देते हैं",
+      "english": "These are the enjoyers of suffering, and who does not enjoy suffering? Those who are most fortunate in this world therefore give up grief",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2a52c30e7a3e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "चिन्तयन्तु महामायां विद्यादेवीं सनातनीम् । सा विधास्यति नः कार्यं निर्गुणा प्रकृतिः परा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ज्ञान की शाश्वत देवी, महान मायावी ऊर्जा के बारे में सोचें। वह गुणरहित परम प्रकृति हमारा कार्य सिद्ध करेगी",
+      "english": "Think of the eternal goddess of knowledge, the great illusory energy. That supreme nature devoid of virtues will accomplish our task",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a8568a286963",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "ब्रह्मविद्यां जगद्धात्रीं सर्वेषां जननीं तथा । यया सर्वमिदं व्याप्तं त्रैलोक्यं सचराचरम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह ब्रह्मांड की माता और सबकी माता है। जिनसे यह सब चर-अचर तीनों लोक व्याप्त हैं।",
+      "english": "She is the mother of the universe and the mother of all. By whom all this, the three worlds, moving and unmoving, is pervaded.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e01aacc66002",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "सूत उवाच इत्युक्त्वा वै सुरान्वेधा निगमानादिदेश ह । देहयुक्तान्स्थितानग्रे सुरकार्यार्थसिद्धये॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत गोस्वामी ने कहा: देवताओं से इस प्रकार बात करने के बाद, वेद ने वैदिक निषेधाज्ञा का आदेश दिया। वे देवताओं के उद्देश्यों की सिद्धि के लिए अपने शरीर के साथ देवताओं के सामने खड़े हो गये",
+      "english": "Sūta Gosvāmī said: Having thus spoken to the demigods, Vedha ordered the Vedic injunctions. They stood before the gods with their bodies for the accomplishment of the objectives of the gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "11737927c7ca",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "ब्रह्मोवाच स्तुवन्तु परमां देवीं ब्रह्मविद्यां सनातनीम् । गूढाङ्गीं च महामायां सर्वकार्यार्थसाधनीम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान ब्रह्मा ने कहा: उन्हें सर्वोच्च देवी की प्रार्थना करनी चाहिए, जो पूर्ण सत्य के ज्ञान में शाश्वत है। गुप्त अंगों वाली महान मायामय शक्ति सभी कार्यों और उद्देश्यों को पूरा करती है",
+      "english": "Lord Brahmā said: Let them offer their prayers to the supreme goddess, who is eternal in the knowledge of the Absolute Truth. The great illusory energy with hidden limbs accomplishes all tasks and objectives",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d69d019108f4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "तच्छ्रुत्वा वचनं तस्य वेदाः सर्वाङ्गसुन्दराः । तुष्टुवुर्ज्ञानगम्यां तां महामायां जगत्स्थिताम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान के वचन सुनकर वेद अपने सभी अंगों में सुंदर हो गए, उन्होंने ज्ञान के लिए सुलभ ब्रह्मांड में व्याप्त उस महान मायावी ऊर्जा की स्तुति की।",
+      "english": "Hearing the words of the Lord the Vedas became beautiful in all their limbs They praised that great illusory energy pervading the universe accessible to knowledge",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "667dd99380fc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "वेदा ऊचुः नमो देवि महामाये विश्वोत्पत्तिकरे शिवे । निर्गुणे सर्वभूतेशि मातः शङ्करकामदे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेदों ने कहा: हे देवी, महान माया, आप ब्रह्मांड के निर्माता हैं। हे सभी प्राणियों के दिव्य भगवान, हे माँ, भगवान शिव की इच्छाओं को पूरा करने वाली।",
+      "english": "The Vedas said: O goddess, greatly illusory, you are the creator of the universe. O transcendental Lord of all beings, O mother, fulfilling the desires of Lord Siva.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c594ffdce59b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "त्वं भूमिः सर्वभूतानां प्राणाः प्राणवतां तथा । धीः श्रीः कान्तिः क्षमा शान्तिः श्रद्धा मेधा धृतिः स्मृतिः॥",
       "hindi": "",
-      "english": "",
+      "english": "You are the earth, the life force of all living beings, and the life force of all living beings. Intelligence, prosperity, radiance, forgiveness, peace, faith, intelligence, patience, memory.",
       "translationStatus": "sanskrit_only_pending_authentic_translation"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "त्वमुद्‌गीथेऽर्धमात्रासि गायत्री व्याहृतिस्तथा । जया च विजया धात्री लज्जा कीर्तिः स्पृहा दया॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आप गीता, गायत्री और व्याहृति में आधे स्वर वाले हैं। जया, विजया, माता, लज्जा, यश, कामना और करुणा।",
+      "english": "You are half-voiced in the Gītā, the Gāyatrī and Vyāhṛti. Jaya, Vijaya, the mother, shame, fame, desire and compassion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "904ec0842a81",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "त्वां संस्तुमोऽम्ब भुवनत्रयसंविधान- दक्षां दयारसयुतां जननीं जनानाम् । विद्यां शिवां सकललोकहितां वरेण्यां वाग्बीजवासनिपुणां भवनाशकर्त्रीम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे माँ, हम आपकी स्तुति करते हैं, आप सभी जीवों की माँ हैं, जो तीनों लोकों की रचना में कुशल हैं और जो करुणा और स्वाद से भरी हैं। वह समस्त लोकों के कल्याण हेतु शुभ एवं उत्कृष्ट विद्या, वाणी के बीज में निपुण, भवनों का नाश करने वाली है।",
+      "english": "O mother, we praise You, the mother of all living entities, who are skilled in the creation of the three worlds and who are full of compassion and taste. That auspicious and excellent knowledge for the welfare of all the worlds, expert in the seed of speech, destroyer of mansions.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "477b90e93722",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "ब्रह्मा हरः शौरिसहस्रनेत्र- वाग्वह्निसूर्या भुवनाधिनाथाः । ते त्वत्कृताः सन्ति ततो न मुख्या माता यतस्त्वं स्थिरजङ्गमानाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्मा, हरि, शौरी, सहस्र-नेत्र, वाग्, वाहनी और सूर्य ब्रह्मांड के स्वामी हैं। वे आपके द्वारा बनाये गये हैं; इसलिए आप सभी जंगम और अचल वस्तुओं की मुख्य माता नहीं हैं।",
+      "english": "Brahmā, Hari, Śauri, Sahasra-netra, Vāg, Vāhni and Surya are the masters of the universe. They are created by Thee; therefore Thou art not the chief mother of all things movable and immovable.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "436eaa270a35",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "सकलभुवनमेतत्कर्तुकामा यदा त्वं सृजसि जननि देवान्विष्णुरुद्राजमुख्यान् । स्थितिलयजननं तैः कारयस्येकरूपा न खलु तव कथंचिद्देवि संसारलेशः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे माँ, जब आपने भगवान विष्णु और भगवान शिव सहित देवताओं की रचना की, तो आप इस संपूर्ण ब्रह्मांड की रचना करना चाहती थीं। उन्हीं के द्वारा तू अस्तित्व की उत्पत्ति और विनाश का कारण बनता है, क्योंकि तू एक ही रूप में है; सचमुच, हे देवी, इस संसार में तुम्हारे लिए कोई निशान नहीं है।",
+      "english": "O mother, when You created the demigods, headed by Lord Viṣṇu and Lord Śiva, You desired to create this entire universe. By them Thou causest the birth of existence and annihilation, for Thou art in one form; verily, O Devi, by no means is there a trace of this world for Thee.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b4876db66e50",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "न ते रूपं वेत्तुं सकलभुवने कोऽपि निपुणो न नाम्नां संख्यां ते कथितुमिह योग्योऽस्ति पुरुषः । यदल्पं कीलालं कलयितुमशक्तः स तु नरः कथं पारावाराकलनचतुरः स्यादृतमतिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संपूर्ण संसार में न तो कोई आपके स्वरूप को जानने में निपुण है और न ही इस संसार में कोई ऐसा योग्य है जो आपके नामों की संख्या बता सके",
+      "english": "No one in the entire world is expert in knowing Your form nor is there anyone in this world worthy of telling You the number of Your names How can a man of true intellect who is unable to calculate a small key be capable of calculating the ocean",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1a22daab8f64",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "न देवानां मध्ये भगवति तवानन्तविभवं विजानात्येकोऽपि त्वमिह भुवनैकासि जननी । कथं मिथ्या विश्वं सकलमपि चैका रचयसि प्रमाणं त्वेतस्मिन्निगमवचनं देवि विहितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे भगवान, देवताओं में से कोई भी आपके अनंत ऐश्वर्य को नहीं जानता। आप इस ब्रह्मांड में एकमात्र माँ हैं। हे देवी, आप अकेले ही इस संपूर्ण ब्रह्माण्ड को मिथ्या रूप से कैसे रचती हैं?",
+      "english": "O Lord, among the demigods, no one knows Your infinite opulence. You are the only mother in this universe. How, O Devi, dost thou alone create this entire universe in falsehood?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f8d927aa5b61",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "निरीहैवासि त्वं निखिलजगतां कारणमहो चरित्रं ते चित्रं भगवति मनो नो व्यथयति । कथंकारं वाच्यः सकलनिगमागोचरगुण- प्रभावः स्वं यस्मात्स्वयमपि न जानासि परमम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे भगवान, आप संपूर्ण ब्रह्मांड के कारण हैं, और आपका अद्भुत चरित्र, हे परम व्यक्तित्व, इतना अद्भुत है कि यह हमारे मन को परेशान कर देता है। सभी वेदों में दिखाई देने वाले गुणों की शक्ति आपमें कैसे व्यक्त की जा सकती है, क्योंकि आप स्वयं ही सर्वोच्च को नहीं जानते हैं?",
+      "english": "O Lord, You are the cause of the entire universe, and Your wonderful character, O Supreme Personality of Godhead, is so wonderful that it disturbs our minds. How can the power of the attributes visible in all the Vedas be expressed in Thyself, since Thou Thyself knowest not the Supreme?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "700c0bb30c70",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "न किं जानासि त्वं जननि मधुजिन्मौलिपतनं ॥ शिवे किं वा ज्ञात्वा विविदिषसि शक्तिं मधुजितः । हरेः किं वा मातर्दुरितततिरेषा बलवती ॥ भवत्याः पादाब्जे भजननिपुणे क्वास्ति दुरितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्या तुम नहीं जानती माँ, कि मधुजिन का मुकुट गिर गया है? हे मधुजीत, तुम्हें पता चल जाएगा कि भगवान शिव में कितनी शक्ति है। यह क्या है माँ, जो इतना शक्तिशाली है कि इतना दुष्ट है? हे आपके चरण कमलों के कुशल उपासक, इसमें कौन सी बुराई है?",
+      "english": "Don’t you know, mother, that the crown of Madhujin has fallen? O Madhujit, you will know what power you have in Lord Śiva. What is this, mother, that is so strong that it is so evil? O skilled worshiper of Thy lotus feet what evil is there?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ef8c23e69306",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "उपेक्षा किं चेयं तव सुरसमूहेऽतिविषमा ॥ हरेर्मूर्ध्नो नाशो मतमिह महाश्चर्यजनकम् । महद्दुःखं मातस्त्वमसि जननच्छेदकुशला ॥ न जानीमो मौलेर्विघटनविलम्बः कथमभूत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं के बीच आपकी यह उपेक्षा इतनी असमान क्यों है? भगवान के सिर का नष्ट होना इस संसार में एक महान आश्चर्य माना जाता है। बड़ा दुःख है माँ, जन्म काटने में तू कुशल नहीं। हम नहीं जानते कि ताज टूटने में इतनी देरी क्यों हुई",
+      "english": "Why is this neglect of yours so uneven among the demigods? The destruction of the head of the Lord is considered to be a great surprise in this world. It is a great pain, mother, for you are not skilled in cutting off birth. We do not know why there was such a delay in the breaking of the crown",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "23d44499306f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "ज्ञात्वा दोषं सकलसुरतापादितं देवि चित्ते किं वा विष्णावमरजनितं दुष्कृतं पातितं ते । विष्णोर्वा किं समरजनितः कोऽपि गर्वोऽतिवेगा- च्छेत्तुं मातस्तव विलसितं नैव विद्मोऽत्र भावम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे देवी, आपने सभी देवताओं का दोष समझ लिया है और आपको क्या हुआ है? अथवा युद्ध से उत्पन्न विष्णु के अभिमान को तीव्र गति से नष्ट किया जा सकता है? हे माँ, हम आपकी प्रसन्नता का स्वरूप नहीं जानते",
+      "english": "O goddess, you have understood the fault of all the demigods, and what has happened to you? Or is it that Visnu's pride born of battle can be cut off with great speed? O mother we do not know the nature of your delight",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3f360d66f85c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "किं वा दैत्यैः समरविजितैस्तीर्थदेशे सुरम्ये घोरं तप्त्वा भगवति वरं लब्धवद्‌भिर्भवत्याः । अन्तर्धानं गमितमधुना विष्णुशीर्षं भवानि द्रष्टुं किं वा विगतशिरसं वासुदेवं विनोदः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन राक्षसों का क्या उपयोग है जिन्होंने युद्ध में तुम्हें जीत लिया है और जिन्होंने इस सुंदर पवित्र स्थान पर कठोर तपस्या करके भगवान का वरदान प्राप्त किया है? अब आप विष्णु के सिर को देखने के लिए गायब हो गए हैं या वासुदेव को उनके सिर के साथ देखने का आनंद क्या है?",
+      "english": "What is the use of the demons who have conquered you in battle and who have obtained the boon of the Supreme Personality of Godhead by performing severe austerities in this beautiful holy place? Now you have disappeared to see the head of Visnu or what is the joy of seeing Vasudeva with his head gone",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "eb0e38349f59",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "सिन्धोः पुत्र्यां रोषिता किं त्वमाद्ये कस्मादेनां प्रेक्षसे नाथहीनाम् । क्षन्तव्यस्ते स्वांशजातापराधो व्युत्थाप्यैनं मोदिता मां कुरुष्व॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सिन्धु की कन्या पर तुम आरम्भ में क्यों क्रोधित हो? बिना गुरु के तुम उसे क्यों देखते हो? मैं तुम्हारे प्रति किये गये अपराध को क्षमा कर दूँ, उसे उठाओ और मेरे साथ आनन्दपूर्वक व्यवहार करो",
+      "english": "Why are you angry with the daughter of the Sindhu in the beginning? Why do you look at her without a master? I should forgive you for the offense committed against you Lift him up and treat me with joy",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "21be2a21fc17",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "एते सुरास्त्वां सततं नमन्ति कार्येषु मुख्याः प्रथितप्रभावाः । शोकार्णवात्तारय देवि देवा- नुत्थाप्य देवं सकलाधिनाथम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये देवता निरंतर आपको प्रणाम करते रहते हैं और अपने कार्यों में प्रधान हैं तथा अपने प्रभाव के लिए प्रसिद्ध हैं हे देवी, सर्वदेवों के स्वामी को ऊपर उठाकर देवताओं को दुःख के सागर से बचाएं।",
+      "english": "These demigods are constantly bowing down to you and are chief in their works and are well-known for their influence O Devi save the gods from the ocean of sorrow by raising up the god lord of all",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "73e10d4af2d1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "मूर्धा गतः क्वाम्ब हरेर्न विद्मो नान्योऽस्त्युपायः खलु जीवनेऽद्य । यथा सुधा जीवनकर्मदक्षा तथा जगज्जीवितदासि देवि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हमें नहीं पता कि सिर चला गया या नहीं, लेकिन आज जीने का कोई दूसरा रास्ता नहीं है।' जैसे अमृत जीवन और कर्म में कुशल है, उसी प्रकार हे देवी, आप संसार को जीवन प्रदान करती हैं।",
+      "english": "We don’t know if the head is gone, but there is no other way to live today. Just as nectar is skilled in life and action, so, O Devi, do you give life to the world.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e46217308778",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "सूत उवाच एवं स्तुता तदा देवी गुणातीता महेश्वरी । प्रसन्ना परमा माया वेदैः साङ्गैश्च सामगैः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत गोस्वामी ने कहा: जब प्रकृति के सभी गुणों से परे, देवी महेश्वरी की इस प्रकार स्तुति की जाती है, तो सर्वोच्च माया वेदों और संबंधित समास से प्रसन्न होती है।",
+      "english": "Sūta Gosvāmī said: When the goddess Maheśvarī, transcendental to all modes of nature, was thus praised, Supreme Maya is pleased with the Vedas and the associated Samas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e8bad3eb50b6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "तानुवाच तदा वाणी चाकाशस्थाशरीरिणी । देवान्प्रति सुखैः शब्दैर्जनानन्दकरी शुभा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तभी स्वर्ग से अवतरित एक आवाज ने उनसे बात की। वह शुभ है और देवताओं के प्रति अपनी सुखद ध्वनि से लोगों को आनंदित करती है।",
+      "english": "Then a voice incarnate from the sky spoke to them. She is auspicious and brings joy to the people with her pleasant sounds towards the gods.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1a8481ac7b87",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "मा कुरुध्वं सुराश्चिन्तां स्वस्थास्तिष्ठन्तु चामराः । स्तुताहं निगमैः कामं सन्तुष्टास्मि न संशयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे देवताओं, चिंता मत करो। चमारों को अपने में ही रहने दो। वेदों ने इच्छानुसार मेरी जो स्तुति की है, उससे मैं निःसन्देह संतुष्ट हूँ",
+      "english": "O demigods, do not worry. Let the chamaras remain in their own right. I have been praised by the Vedas at will I am undoubtedly satisfied",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f6720190a79b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "यः पुमान्मानुषे लोके स्तौत्येतां मामकीं स्तुतिम् । पतिष्यति सदा भक्त्या सर्वान्कामानवाप्नुयात्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस संसार में जो कोई मेरी स्तुति करता है, उसे यह स्तुति मुझे ही करनी चाहिए। वह सदैव भक्ति से युक्त होकर अपनी सभी इच्छाएँ प्राप्त कर लेगा।",
+      "english": "Anyone in this world who praises Me should offer this praise to Me. He will always fall down with devotion and attain all his desires.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9c06b930c867",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "शृणोति वा स्तोत्रमिदं मदीयं भक्त्या त्रिकालं सततं नरो यः । विमुक्तदुःखः स भवेत्सुखी च वेदोक्तमेतन्ननु वेदतुल्यम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो कोई प्रतिदिन तीन बार मेरे इस स्तोत्र को भक्तिपूर्वक सुनता है, वह दुःख से मुक्त होकर सुखी हो जाता है; यह वास्तव में वेदों के समान है जैसा कि वेदों में कहा गया है।",
+      "english": "Anyone who constantly hears this stotra of Mine with devotion three times a day He shall be freed from pain and happy; this is indeed equal to the Vedas as stated in the Vedas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ab3a0aa3aa10",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "शृण्वन्तु कारणं चाद्य यद्‌गतं वदनं हरेः । अकारणं कथं कार्यं संसारेऽत्र भविष्यति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब कृपया इसका कारण सुनें कि भगवान का चेहरा क्यों गायब हो गया है। हम इस संसार में बिना कारण के कैसे कार्य कर सकते हैं",
+      "english": "Now please hear the reason why the face of the Supreme Personality of Godhead has disappeared. How can we act without cause in this world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8470282732f9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "उदधेस्तनयां विष्णुः संस्थितामन्तिके प्रियाम् । जहास वदनं वीक्ष्य तस्यास्तत्र मनोरमम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान विष्णु ने पास ही खड़ी अपनी प्रिय पुत्री को देखा। वह उसके मनमोहक चेहरे पर हँसा",
+      "english": "Lord Viṣṇu saw His beloved daughter standing nearby. He laughed at her delightful face",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "950195dea592",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "तया ज्ञातं हरिर्नूनं कथं मां हसति प्रभुः । विरूपं हरिणा दृष्टं मुखं मे केन हेतुना॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जानती थी कि श्रीहरि मुझ पर कैसे हँस रहे होंगे। बंदर को मेरा चेहरा विकृत क्यों दिखाई दिया?",
+      "english": "She knew how the Lord Hari must be laughing at me. Why did the monkey see my face disfigured",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "17fbf5f68648",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "विनापि कारणेनाद्य कथं हास्यस्य सम्भवः । सपत्‍नीव कृता तेन मन्येऽन्या वरवर्णिनी॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आज बिना वजह हंसना कैसे संभव है? मुझे लगता है कि उसने एक और खूबसूरत रंग वाली महिला को अपनी सहपत्नी बना लिया है",
+      "english": "How is it possible to laugh today without a reason? I think he has made another lady of beautiful complexion his cowife",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "348d7abef3d6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "ततः कोपयुता जाता महालक्ष्मी तमोगुणा । तामसी तु तदा शक्तिस्तस्या देहे समाविशत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब भाग्य की महान देवी, जिनका अंधकारमय स्वरूप प्रकट हुआ, क्रोधित हो गईं। तब तामसी शक्ति उसके शरीर में प्रवेश कर गई",
+      "english": "Then the great goddess of fortune, whose mode of darkness appeared, became angry. Then Tamasic energy entered her body",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "591473c096c8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "केनचित्कालयोगेन देवकार्यार्थसिद्धये । प्रविष्टा तामसी शक्तिस्तस्या देहेऽतिदारुणा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "समय के कुछ संयोजन से, देवताओं का कार्य और उद्देश्य पूरा हो गया। अत्यंत भयानक तामसिक शक्ति उसके शरीर में प्रवेश कर गयी",
+      "english": "By some combination of time, the demigods’ work and purpose were accomplished. The most dreadful Tamasic energy entered her body",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "53bfb3e2569e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "तामस्याविष्टदेहा सा चुकोपातिशयं तदा । शनकैः समुवाचेदमिदं पततु ते शिरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब वह अत्यधिक क्रोधित हो गई क्योंकि उसका शरीर अंधकार से ढका हुआ था \"तुम्हारे सिर को नीचे गिरने दो\" उसने धीरे से कहा",
+      "english": "Then she became extremely angry because her body was covered with darkness \"Let your head fall down\" he said slowly",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "78b35812d196",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "स्त्रीस्वभावाच्च भावित्वात्कालयोगाद्विनिर्गतः । अविचार्य तदा दत्तः शापः स्वसुखनाशनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अपने स्त्री स्वभाव और भावी स्वभाव के कारण वह काल के संयोग से उत्पन्न हुआ है। उसने बिना सोचे-समझे ऐसा श्राप दे दिया जिससे उसकी ही खुशियां नष्ट हो गईं",
+      "english": "Because of his feminine nature and his future nature, he has emerged from the combination of time. Without thinking about it he gave a curse that destroyed his own happiness",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fb16b0de9b14",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 82,
       "sanskrit": "सपत्‍नीसम्भवं दुःखं वैधव्यादधिकं त्विति । विचिन्त्य मनसेत्युक्तं तामसीशक्तियोगतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सहपत्नी के कारण होने वाला कष्ट वैधव्य से भी बड़ा होता है। इस पर मन से विचार करने पर इसे तामस शक्ति का योग कहा जाता है।",
+      "english": "The suffering caused by a co-wife is greater than that of widowhood. Thinking over it with the mind, it is said by the Yoga of Tamasic power.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4ad24d413e95",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 83,
       "sanskrit": "अनृतं साहसं माया मूर्खत्वमतिलोभता । अशौचं निर्दयत्वं च स्त्रीणां दोषाः स्वभावजाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "झूठ, दुस्साहस, भ्रम, मूर्खता और अत्यधिक लालच। अस्वच्छता और निर्दयता स्त्रियों में निहित बुराइयाँ हैं।",
+      "english": "Lies, daring, illusion, stupidity, and excessive greed. Uncleanness and ruthlessness are the evils inherent in women.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6d1c26651b63",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 84,
       "sanskrit": "सशीर्षं वासुदेवं तं करोम्यद्य यथा पुरा । शिरोऽस्य शापयोगेन निमग्नं लवणाम्बुधौ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आज मैं पहले की भाँति वासुदेव को उसके सिर सहित बना दूँगा। श्राप के संयोग से उनका सिर खारे पानी में डूब गया",
+      "english": "Today I shall make Vāsudeva with his head as I did in the past. His head was submerged in salt water by the combination of the curse",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "36fd183dec12",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 85,
       "sanskrit": "अन्यच्च कारणं किञ्चिद्वर्तते सुरसत्तमाः । भवतां च महत्कार्यं भविष्यति न संशयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे देवताओं में श्रेष्ठ, इसका एक और कारण है। निःसंदेह आप कोई बड़ा कार्य संपन्न करेंगे",
+      "english": "O best of the demigods, there is another reason for this. You will undoubtedly accomplish a great task",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2a39f65d48d3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 86,
       "sanskrit": "पुरा दैत्यो महाबाहुर्हयग्रीवोऽतिविश्रुतः । तपश्चक्रे सरस्वत्यास्तीरे परमदारुणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पूर्वकाल में हयग्रीव नाम का एक महाबाहु दैत्य था, जो बहुत प्रसिद्ध था। उन्होंने सरस्वती नदी के तट पर कठोर तपस्या की",
+      "english": "In the past there was a mighty-armed demon named Hayagrīva, who was very famous. He performed rigorous austerities on the bank of the river Saraswati",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ac1ea414a9d5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 87,
       "sanskrit": "जपन्नेकाक्षरं मन्त्रं मायाबीजात्मकं मम । निराहारो जितात्मा च सर्वभोगविवर्जितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस एक अक्षर वाले मन्त्र का, जो मेरी माया का बीज है, जप करके वह निराहार, संयमी तथा समस्त सुखों से रहित हो गया।",
+      "english": "By chanting this one-syllable mantra, which is the seed of My illusory energy, He remained fasting and self-controlled and devoid of all pleasures.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9a35f265fac9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 88,
       "sanskrit": "ध्यायन्मां तामसीं शक्तिं सर्वभूषणभूषिताम् । एवं वर्षसहस्रं च तपश्चक्रेऽतिदारुणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सभी प्रकार के आभूषणों से सुशोभित मुझ काली शक्ति का ध्यान करो। इस प्रकार उन्होंने एक हजार वर्ष तक कठोर तपस्या की",
+      "english": "Meditate on Me, the dark energy, adorned with all kinds of ornaments. Thus he performed rigorous austerities for a thousand years",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dc317561800e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 89,
       "sanskrit": "तदाहं तामसं रूपं कृत्वा तत्र समागता । दर्शने पुरतस्तस्य ध्यातं तत्तेन यादृशम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब मैं काला रूप धारण करके वहां आ गया. उसे अपने सामने देखकर उसने अपने किये पर ध्यान किया",
+      "english": "Then I assumed a dark form and came there. On seeing him in front of him he meditated on what he had done",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "26fd2ac02993",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 90,
       "sanskrit": "सिंहोपरि स्थिता तत्र तमवोचं दयान्विता । वरं ब्रूहि महाभाग ददामि तव सुव्रत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह वहीं शेर के ऊपर खड़ी हो गई और उससे करुणा भरी बातें करने लगी। हे परम भाग्यशाली व्रतधारी, बताओ मैं तुम्हें क्या वरदान दूँ?",
+      "english": "She stood there on top of the lion and spoke to him with compassion. O highly fortunate one of vows tell me what boon I shall give you",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "47cda1af2c79",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 91,
       "sanskrit": "इति श्रुत्वा वचो देव्या दानवः प्रेमपूरितः । प्रदक्षिणां प्रणामं च चकार त्वरितस्तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवी के ये वचन सुनकर राक्षस प्रेम से भर गया। फिर उसने परिक्रमा करने और प्रणाम करने की जल्दी की",
+      "english": "Hearing these words of the goddess, the demon was filled with love. Then he hastened to circumambulate and offer obeisances",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b838801314e7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 92,
       "sanskrit": "दृष्ट्वा रूपं मदीयं स प्रेमोस्फुल्लविलोचनः । हर्षाश्रुपूर्णनयनस्तुष्टाव स च मां तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मेरा रूप देखकर उसकी आंखें प्रेम से फैल गईं, फिर उसने आनंद के आंसू भरी आंखों से मेरी स्तुति की",
+      "english": "Seeing my form his eyes widened with love Then he praised me with his eyes filled with tears of joy",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "30ad382d2e7d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 93,
       "sanskrit": "हयग्रीव उवाच नमो देव्यै महामाये सृष्टिस्थित्यन्तकारिणि । भक्तानुग्रहचतुरे कामदे मोक्षदे शिवे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हयग्रीव ने कहा: मैं उस देवी को सादर प्रणाम करता हूं, जो समस्त सृजन, पालन और विनाश का स्रोत है। हे शुभ, भक्तों की कृपा में चतुर, मनोकामनाओं के दाता और मुक्तिदाता।",
+      "english": "Hayagrīva said: I offer my respectful obeisances unto the goddess, who is the source of all creation, maintenance and destruction. O auspicious one, clever in the grace of devotees, bestower of desires and liberator.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "32e6ebf9fc61",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 94,
       "sanskrit": "धराम्बुतेजःपवनखपञ्चानां च कारणम् । त्वं गन्धरसरूपाणां कारणं स्पर्शशब्दयोः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह पृथ्वी, जल, अग्नि, वायु और नख इन पांच तत्वों का कारण है। आप गंध और स्वाद, स्पर्श और ध्वनि के रूपों का कारण हैं।",
+      "english": "He is the cause of the five elements of earth, water, fire, wind and nails. Thou art the cause of the forms of smell and taste, of touch and sound.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ccb29c4ed1e5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 95,
       "sanskrit": "घ्राणं च रसना चक्षुस्त्वक्श्रोत्रमिन्द्रियाणि च । कर्मेन्द्रियाणि चान्यानि त्वत्तः सर्वं महेश्वरि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गंध, स्वाद, आंखें, त्वचा, कान और अन्य अंग भी इसमें शामिल होते हैं। और अन्य सभी कर्मेन्द्रियाँ आपसे ही हैं, हे महादेवी।",
+      "english": "The senses of smell, taste, eyes, skin, ears and other organs are also involved. And all other senses of action are from Thee, O Mahadevi.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d37c6b5da87c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 96,
       "sanskrit": "देव्युवाच किं तेऽभीष्टं वरं ब्रूहि वाञ्छितं यद्ददामि तत् । परितुष्टास्मि भक्त्या ते तपसा चाद्‌भुतेन च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवी ने कहा: तुम्हें क्या वरदान चाहिए? कृपया मुझे बताएं कि आप क्या चाहते हैं, और मैं वह आपको दे दूंगा। मैं तुम्हारी भक्ति और अद्भुत तपस्या से बहुत संतुष्ट हूँ",
+      "english": "The goddess said: What is the boon you desire? Please tell me what you want, and I will give it to you. I am very much satisfied with your devotion and wonderful austerities",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "90871bd5760b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 97,
       "sanskrit": "हयग्रीव उवाच यथा मे मरणं मातर्न भवेत्तत्तथा कुरु । भवेयममरो योगी तथाजेयः सुरासुरैः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हयग्रीव ने कहा: मेरी माँ, कृपया जो कुछ भी आप कर सकें वह करें ताकि मैं मर न जाऊं। मैं एक अमर योगी बन जाऊंगा और इस तरह देवताओं और राक्षसों के लिए अजेय हो जाऊंगा।",
+      "english": "Hayagrīva said: My mother, please do whatever you can so that I will not die. I shall become an immortal Yogi and thus invincible to gods and demons.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bfd2f7047c71",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 98,
       "sanskrit": "देव्युवाच जातस्य हि ध्रुवं मृत्युर्ध्रुवं जन्म मृतस्य च । मर्यादा चेदृशी लोके भवेच्च कथमन्यथा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवी ने कहा: जो जन्मा है उसकी मृत्यु निश्चित है, और जो मर गया है उसका जन्म निश्चित है। इस दुनिया में ऐसी सीमाएं और कैसे हो सकती हैं",
+      "english": "The goddess said: Death is certain for one who is born, and birth is certain for one who is dead. How else can there be such boundaries in this world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "02cf605ac49d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 99,
       "sanskrit": "एवं त्वं निश्चयं कृत्वा मरणे राक्षसोत्तम । वरं वरय चेष्टं ते विचार्य मनसा किल॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे राक्षसश्रेष्ठ, तुमने इस प्रकार मरने का निश्चय कर लिया है, अपनी इच्छाओं पर मन से विचार करके एक वरदान चुनो",
+      "english": "O best of the rakshasas you have thus resolved to die Choose a boon after considering your desires with your mind",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f8e77287969c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 100,
       "sanskrit": "हयग्रीव उवाच हयग्रीवाच्च मे मृत्युर्नान्यस्माज्जगदम्बिके । इति मे वाञ्छितं कामं पूरयस्व मनोगतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हयग्रीव ने कहा: हे जगत जननी, मैं हयग्रीव से ही मरूंगा और किसी से नहीं। इस प्रकार मेरे मन में जो इच्छा है उसे पूर्ण करो",
+      "english": "Hayagrīva said: O mother of the universe, I shall die from Hayagrīva and nothing else. Thus fulfill my desire which is in my mind",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f99e2bc6e4c1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 101,
       "sanskrit": "देव्युवाच गृहं गच्छ महाभाग कुरु राज्यं यथासुखम् । हयग्रीवादृते मृत्युर्न ते नूनं भविष्यति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवी ने कहा: हे परम भाग्यशाली, घर जाओ और अपनी इच्छानुसार राज्य पर शासन करो। घोड़े की गर्दन के अलावा तुम निश्चय ही नहीं मरोगे",
+      "english": "The goddess said: Go home, O most fortunate one, and rule the kingdom as you please. Except for the neck of the horse you will surely not die",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "56dee976740a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 102,
       "sanskrit": "इति दत्त्वा वरं तस्मा अन्तर्धानं गता तथा । मुदं परमिकां प्राप्य सोऽपि स्वभवनं गतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे वरदान देने के बाद वह गायब हो गई और परम आनंद का अनुभव करके वह भी अपने निवास पर लौट आया",
+      "english": "After giving him the boon she disappeared Having experienced supreme delight he too returned to his abode",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1439bd43fda5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 103,
       "sanskrit": "स पीडयति दुष्टात्मा मुनीन् वेदांश्च सर्वशः । न कोऽपि विद्यते तस्य हन्ताद्य भुवनत्रये॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह दुष्टात्मा ऋषियों और वेदों को हर प्रकार से कष्ट देता है आज तीनों लोकों में उसे कोई नहीं मार सकता",
+      "english": "That evil spirit torments the sages and the Vedas in every way Today there is no one in the three worlds who can kill him",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4b66e2bbcf8f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 104,
       "sanskrit": "तस्माच्छीर्षं हयस्यास्य समुद्धृत्य मनोहरम् । देहेऽत्र विशिरोविष्णोस्त्वष्टा संयोजयिष्यति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर उसने घोड़े का सिर ऊपर उठाया, जो सुंदर था। त्वष्टा विष्णु के सिर को इस शरीर से जोड़ देगा।",
+      "english": "Then he lifted up the horse’s head, which was beautiful. Tvashta will attach the head of Visnu to this body.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a56dbc445bba",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 105,
       "sanskrit": "हयग्रीवोऽथ भगवान्हनिष्यति तमासुरम् । पापिष्ठं दानवं क्रूरं देवानां हितकाम्यया॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब भगवान हयग्रीव उस राक्षस का वध करेंगे। वह देवताओं के हित के लिए एक पापी और क्रूर राक्षस था",
+      "english": "Then Lord Hayagrīva will kill that demon. He was a sinful and cruel demon for the welfare of the gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "46bfff6f529f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 106,
       "sanskrit": "सूत उवाच एवं सुरांस्तदाभाष्य शर्वाणी विरराम ह । देवास्तदातिसन्तुष्टास्तमूचुर्देवशिल्पिनम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत गोस्वामी ने कहा: देवताओं को इस प्रकार संबोधित करने के बाद, श्रवणी चुप हो गईं। तब देवताओं ने अत्यंत प्रसन्न होकर देवताओं के मूर्तिकार से कहा",
+      "english": "Sūta Gosvāmī said: After thus addressing the demigods, Śarvāṇī became silent. Then very pleased the gods said to the sculptor of gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "87643252dad2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 107,
       "sanskrit": "देवा ऊचुः कुरु कार्यं सुराणां वै विष्णोः शीर्षाभियोजनम् । दानवप्रवरं दैत्यं हयग्रीवो हनिष्यति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं ने उनसे कहा, \"कृपया अपना कर्तव्य निभाएं, क्योंकि देवताओं को भगवान विष्णु के सिर पर हमला करना है। हयग्रीव राक्षसों में सबसे प्रमुख राक्षस को मार डालेगा।\"",
+      "english": "The demigods said to him, “Please do your duty, for the demigods are to attack Lord Viṣṇu’s head. Hayagriva will kill that demon the foremost among demons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "be396a0bacaa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 108,
       "sanskrit": "सूत उवाच इति श्रुत्वा वचस्तेषां त्वष्टा चातित्वरान्वितः । वाजिशीर्षं चकर्ताशु खड्गेन सुरसन्निधौ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत गोस्वामी ने कहा: ऋषियों के इन शब्दों को सुनकर त्वष्टा ऋषि आगे बढ़े। उसने देवताओं की उपस्थिति में तुरंत अपनी तलवार से घोड़े का सिर काट दिया",
+      "english": "Sūta Gosvāmī said: On hearing these words of the sages, Tvaṣṭā, the sage, rushed forward. In the presence of the gods he quickly cut off the head of the horse with his sword",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6e668a0cd5db",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 109,
       "sanskrit": "विष्णोः शरीरे तेनाशु योजितं वाजिमस्तकम् । हयग्रीवो हरिर्जातो महामायाप्रसादतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने तुरंत घोड़े का सिर भगवान विष्णु के शरीर से जोड़ दिया। महामाया की कृपा से वानर का जन्म घोड़े की गर्दन के साथ हुआ",
+      "english": "He quickly attached the horse’s head to the body of Lord Viṣṇu. By the grace of Mahamaya the monkey was born with the neck of a horse",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2b9ccfca30f3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 110,
       "sanskrit": "कियता तेन कालेन दानवो मददर्पितः । निहतस्तरसा संख्ये देवानां रिपुरोजसा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस समय में राक्षस मुझ पर कब तक समर्पित रहा है? वह देवताओं के शक्तिशाली शत्रु द्वारा युद्ध में शीघ्र ही मारा गया",
+      "english": "How long has the demon been devoted to me in that time? He was quickly killed in battle by the mighty enemy of the gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d5b302b37026",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 111,
       "sanskrit": "य इदं शुभमाख्यानं शृण्वन्ति भुवि मानवाः । सर्वदुःखविनिर्मुक्तास्ते भवन्ति न संशयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथ्वी पर जो मनुष्य इस मंगलमयी कथा को सुनते हैं, वे निस्संदेह सभी दुःखों से मुक्त हो जाते हैं।",
+      "english": "People on earth who hear this auspicious story They are undoubtedly freed from all sorrows.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a9aacc004649",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 112,
       "sanskrit": "महामायाचरित्रञ्च पवित्रं पापनाशनम् । पठतां शृण्वतां चैव सर्वसम्पत्तिकारकम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महान माया का चरित्र पवित्र और पापों का नाश करने वाला है। जो लोग इसे पढ़ते और सुनते हैं उनके लिए यह समस्त धन की प्राप्ति कराता है।",
+      "english": "The character of the great illusion is holy and destroys sins. It brings all wealth to those who read and hear it.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cdeed0f4fccb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 113,
       "sanskrit": "इति श्रीमद्देवीभागवते महापुराणेऽष्टादशसाहस्र्यां संहितायां प्रथमस्कन्धे हयग्रीवावतारकथनं नाम पञ्चमोऽध्यायः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीमद-भागवतम, महान पुराण, पहली शाखा, में अठारह हजारवीं संहिता का पांचवां अध्याय है, जिसका शीर्षक हयग्रीव के अवतार का वर्णन है।",
+      "english": "This is the fifth chapter of the eighteen thousandth Saṁhitā in the Śrīmad-Bhāgavatam, the great Purāṇa, the first branch, entitled the narration of the incarnation of Hayagrīva.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a0250b466aeb",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T14:24:43.447Z"
 }

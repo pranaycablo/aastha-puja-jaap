@@ -7,575 +7,738 @@
   "sourceTitle": "नारदपुराणम्- पूर्वार्धः/अध्यायः १",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T09:48:37.056Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 81,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "ॐ श्रीगुरुभ्यो नमः ।। ॐ श्रीगणेशाय नमः ।। ॐ नमो भगवते वासुदेवाय ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ॐ श्री गुरुभ्यो नमः।। ॐ श्री गणेशाय नमः।। ओम नमः श्री वासुदेवाय।",
+      "english": "Om Sri Gurubhyos Namah ।। OM SHRI GANESHAYA NAMAH ।। OM NAMAH SRI VASUDEVAYA.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bbb3f70831ce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "ॐ नारायाणं नमस्कृत्य नरं चैव नरोत्तमम् ।। देवीं सरस्वतीं चैवततो जयमुदीरयेत् ।। १ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ॐ नरश्रेष्ठ नारायण और नारा, नमस्कार करते हैं। फिर देवी सरस्वती की जय 1ॐ का जाप करना चाहिए।",
+      "english": "ॐ Narayana and Nara, the best of men, offer their obeisances. Then one should chant Jaya to goddess Saraswati 1 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b5e75d7ec61f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "ॐ वेदव्यासाय नमः ।। वृन्दे वृन्दावनासीनमिन्दिरानन्दन्दमन्दिरम् ।। उपेन्द्रं सांद्रकारुण्यं परानन्दं परात्परम् ।। १-१ ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ॐ वेदव्यासय नमः।। वृन्दावन का मंदिर आनंद उपेन्द्र, केंद्रित करुणा, सर्वोच्च आनंद, सर्वोच्च और पारलौकिक का मंदिर है। 1-1",
+      "english": "ॐ Vedavyasaaya Namah ।। The temple of Vrindavan is the temple of bliss Upendra, the concentrated compassion, the supreme bliss, the supreme and transcendental. 1-1",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "75ecc0a5f4e6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "ब्रह्मविष्णुमहेशाख्यां यस्यांशा लोकसाधकाः ।। तमादिदेवं चिद्रूपं विशुद्ध परमं भजे ।। १-२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्मा, विष्णु और महेश जिनके अंश हैं वे लोकों को प्राप्त करने वाले हैं। मैं उस मूल ईश्वर, चेतना के शुद्ध और सर्वोच्च रूप की पूजा करता हूं। 1-2 ..",
+      "english": "Brahma, Vishnu and Mahesha are the parts of which are the achievers of the worlds. I worship that original God, the pure and supreme form of consciousness. 1-2 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "09bc984c9bde",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "शौनकाद्या महात्मान ऋषयो ब्रह्मवादिनः ।। नैमिषाख्ये महारण्ये तपस्तेपुर्मुमुक्षवः ।। १-३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शौनक और वेद बोलने वाले अन्य महान ऋषियों ने मुक्ति की तलाश में नैमिषा नामक महान वन में तपस्या की।",
+      "english": "Śaunaka and other great sages who spoke the Vedas Seeking liberation they performed austerities in the great forest known as Naimisha 1-3 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b07260ba4683",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "जितेन्द्रिया जिताहाराः सन्तः सत्यपराक्रमाः ।। यजन्तः परया भक्त्या विष्णुमाद्यं सनातनम् ।। १-४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने इंद्रियों पर विजय प्राप्त कर ली है और अपने आहार पर विजय प्राप्त कर ली है और वे वास्तव में बहादुर हैं, उन्होंने सर्वोच्च भक्ति के साथ मूल और शाश्वत भगवान विष्णु की पूजा की। 1-4.",
+      "english": "They have conquered the senses and have conquered their diets and are truly valiant They worshiped the original and eternal Lord Visnu with supreme devotion. 1-4.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "96d87c824e9c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "अनीर्ष्याः सर्वधर्म्मज्ञा लोकानुग्रहतत्पराः ।। निर्म्ममा निरहंकाराः परस्मिन्नतमानसाः ।। १-५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे ईर्ष्या से मुक्त थे और सभी धार्मिक सिद्धांतों को जानते थे और दुनिया के कल्याण के लिए समर्पित थे। वे स्वार्थ और अहंकार से मुक्त थे और उनका मन दूसरे के प्रति झुका हुआ था। 1-5 ..",
+      "english": "They were free from envy and knew all religious principles and were devoted to the welfare of the world They are free from selfishness and egoism and their minds are bowed to the other. 1-5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "da7446bcf7e8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "न्यस्तकामा विवृजिनाः शमादिगुणसंयुताः ।। कृष्णाजिनोत्तरीयास्ते जटिला ब्रह्मचारिणः ।। १-६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे इच्छाओं से रहित हैं और शांति आदि गुणों से संपन्न हैं। वे काले मृगचर्म के ऊपरी वस्त्र और उलझे हुए बाल पहनते थे और 1-6 तक ब्रह्मचर्य का पालन करते थे।",
+      "english": "They are devoid of desires and are endowed with the qualities of peace and others. They wore black deerskin upper garments and matted hair and observed celibacy 1-6.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d17bf38d9908",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "गृणन्तः परमं ब्रह्म जगच्चक्षुः समौजसः ।। धर्म्मशास्त्रार्थतत्त्वज्ञास्तेपुर्नैमिषकानने ।। १-७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे परम ब्रह्म का जप करते थे और ब्रह्मांड की आंखें भी उतनी ही शक्तिशाली थीं। वे धर्मग्रन्थों का सत्य और अर्थ 1-7 जानकर नैमिषा के वन में रहते थे।",
+      "english": "They chanted the Supreme Brahman and the eyes of the universe were equally powerful. They lived in the forest of Naimisha knowing the truth of religious scriptures and meaning 1-7 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5dee79d36380",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "यज्ञैर्यज्ञपतिं केचिज्ज्ञानैर्ज्ञानात्मकं परे ।। केचिच्च परया भक्त्या नारायणमपूजयन् ।। १-८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कुछ लोग बलिदानों के द्वारा भगवान की पूजा करते हैं जबकि अन्य लोग उन्हें ज्ञान के अवतार के रूप में पूजते हैं। उनमें से कुछ ने परम भक्ति से भगवान नारायण की पूजा की। 1-8।",
+      "english": "Some worship the Lord of sacrifices by sacrifices while others worship Him as the embodiment of knowledge. Some of them worshiped Lord Nārāyaṇa with supreme devotion 1-8 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c078c50de39a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "एकदा ते महात्मानः समाजं चक्रुरुतमाः ।। धर्मार्थकाममोक्षाणामुपायाञ्ज्ञातुमिच्छवः ।। १-९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक बार उन महात्माओं ने एक समाज बनाकर धर्म, धन, काम और मोक्ष की प्राप्ति के साधन जानने की इच्छा की। 1-9 ..",
+      "english": "Once those great souls formed a society They wish to know the means of attaining religion, wealth, desire and liberation. 1-9 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1ab08200a673",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "षङ्विंशतिसहस्त्राणि मुनीनामूर्द्ध्वरेतसाम् ।। तेषां शिष्यप्रशिष्याणां संख्या वक्तुं न शक्यते ।। १-१० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उच्चतम श्रेणी के छब्बीस हजार ऋषियों के शिष्यों और प्रशिक्षुओं की संख्या 1-10 नहीं कही जा सकती।",
+      "english": "Twenty-six thousand sages of the highest orders The number of their disciples and apprentices cannot be said 1-10.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3b8bfbd37e09",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "मुनयो भावितात्मानो मिलितास्ते महौजसः ।। लोकानुग्रहकर्तारो वीतरागा विमत्सराः ।। १-११ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो महाबली ऋषि एकत्रित होकर ध्यान कर रहे थे, वे संसार का कल्याण करते हैं तथा राग और द्वेष से मुक्त हैं।।1-11।।",
+      "english": "The mighty sages who were meditating on themselves assembled They do good to the world and are free from attachment and envy 1-11 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "091e4ca97b78",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "कानि क्षेत्राणि पुण्यानि कानि तीर्थानि भूतले ।। कथं वा प्राप्यते मुक्तिर्नृणां तापार्तचेतसाम् ।। १-१२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथ्वी पर कौन-कौन से पवित्र स्थान हैं और कौन-कौन से पवित्र स्थान हैं, उन लोगों को मुक्ति कैसे प्राप्त हो सकती है जिनका मन दुखों से ग्रस्त है 1-12।",
+      "english": "What are the holy places and what are the holy places on earth How can liberation be attained for those whose minds are afflicted with suffering 1-12 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d6d6c0db6648",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "कथं हरौ मनुष्याणां भक्तिरव्यभिचारिणी ।। केन सिध्येत च फलं कर्मणस्त्रिविधात्मनः ।। १-१३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य की भगवान श्रीहरि में अटूट भक्ति कैसे हो सकती है? और त्रिगुणात्मक आत्मा को कर्म का फल किस माध्यम से प्राप्त हो सकता है? 1-13.",
+      "english": "How can human beings have unwavering devotion to Lord Hari? And by what means can the fruits of action be attained by the threefold Self? 1-13.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b725b7b0f384",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "इत्येवं प्रष्टुमात्मानमुद्यतान्प्रेक्ष्य शौनकः ।। प्राञ्जलिर्वाक्यमाहेदं विनयावनतः सुधीः ।। १-१४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें अपने आप से यह पूछने के लिए तैयार देखकर शौनक बुद्धिमान व्यक्ति ने नम्रतापूर्वक सिर झुकाया और हाथ जोड़कर ये शब्द बोले 1-14।",
+      "english": "Seeing them ready to ask themselves this Śaunaka The intelligent man humbly bowed down and spoke these words with folded hands 1-14 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0e2b773b9461",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "शौनक उवाच ।। आस्ते सिद्धाश्रमे पुण्ये सूतः पौराणिकोत्तमः ।। यजन्मखैर्बहुविधैर्विश्वरुपं जनार्दनम् ।। १-१५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शौनक ने कहा. पौराणिक सारथियों में सर्वश्रेष्ठ जनार्दन विभिन्न यज्ञों 1-15 द्वारा ब्रह्मांड के रूप में पवित्र सिद्धाश्रम में निवास करते हैं।",
+      "english": "Shaunaka said. The best of mythological charioteers resides in the holy Siddhashrama Janardana in the form of the universe by various sacrifices 1-15.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "db632c630f81",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "स एतदखिलं वेत्ति व्यासशिष्यो महामुनिः ।। पुराणसंहितावक्ता शान्तो वै रोमहर्षणिः ।। १-१६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यास के उस महान ऋषि शिष्य को यह सब पता है, वह पुराणों और संहिताओं के शांतिपूर्ण वक्ता थे और रोंगटे खड़े कर देने वाले थे।",
+      "english": "That great sage disciple of Vyasa knows all this He was a peaceful speaker of the Puranas and saṁhitā and made the hair stand on end 1-16.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "34ff9c21d589",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "युगे युगेऽल्पकान्धर्मान्निरीक्ष्य मधुसूदनः ।। वेदव्यास स्वरूपेण वेदभागं करोति वै ।। १-१७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रत्येक युग में भगवान मधुसुदा ने वेदव्यास के रूप में कम धार्मिक प्रथाओं का पालन किया और वेदों को साझा किया। 1-17 ।।",
+      "english": "In every age Lord Madhusuda observed the lesser religious practices In the form of Vedavyasa he shares the Vedas. 1-17 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "21ce204618ef",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "वेदव्यासमुनिः साक्षान्नारायण इति द्विजाः ।। शुश्रुमः सर्वशास्त्रेषु सूतस्तु व्यासशासितः ।। १-१८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मणों ने कहा कि ऋषि वेदव्यास सीधे नारायण थे। हमने सभी धर्मग्रंथों में सुना है कि सारथी को व्यास 1-18 ने आज्ञा दी थी।",
+      "english": "The brāhmaṇas said that the sage Vedavyāsa was directly Nārāyaṇa. We have heard in all the scriptures that the charioteer was commanded by Vyasa 1-18.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "975f07c8f8a5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "तेन संशासितः सूतो वेदव्यासेन धीमता ।। पुराणानि स वेत्त्येव नान्यो लोके ततः परः ।। १-१९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सारथी को बुद्धिमान वेदव्यास ने निर्देश दिया था कि वह पुराणों को जानता है और उसके अलावा इस दुनिया में कोई भी नहीं है। 1-19.",
+      "english": "The charioteer was instructed by the wise Vedavyasa He knows the Puranas and there is no one else in this world beyond him. 1-19.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bdadb0c12ae7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "स पुराणार्थविल्लोके स सर्वज्ञः स बुद्धिमान् ।। स शान्तो मोक्षधर्मज्ञः कर्मभक्तिकलापवित् ।। १-२० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह पुराण और अर्थ की दुनिया में सर्वज्ञ और बुद्धिमान है। वह शांतिपूर्ण थे और मुक्ति के धर्म को जानते थे और कर्म और भक्ति की कला से परिचित थे। 1-20.",
+      "english": "He is omniscient and wise in the world of Puranas and Artha. He was peaceful and knew the dharma of liberation and was conversant with the arts of karma and devotion. 1-20.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1b1293679823",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "वेदवेदाङ्गशास्त्राणां सारभूतं मुनीश्वराः ।। जगद्धितार्थं तत्सर्वं पुराणेषूक्तवान्मुनिः ।। १-२१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे महान ऋषियों, यह वेदों और वैदिक ग्रंथों का सार है, ऋषि ने दुनिया के कल्याण के लिए पुराणों 1-21 में इन सबका वर्णन किया है।",
+      "english": "O great sages it is the essence of the Vedas and the Vedic scriptures The sage described all this in the Puranas for the welfare of the world 1-21.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "32b81cbc1a02",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "ज्ञानार्णवो वै सूतस्तत्सर्वतत्त्वार्थकोविदः ।। तस्मात्तमेव पृच्छाम इत्यूचे शौनको मुनीन् ।। १-२२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सारथी ज्ञान का सागर है और इन सबके सही अर्थों से भलीभांति परिचित है। इसलिए आइए हम उनसे पूछें, शौनक ने ऋषियों से कहा। 1-22.",
+      "english": "The charioteer is the ocean of knowledge and is well versed in the true meaning of all that. Therefore let us ask him, said Śaunaka to the sages. 1-22.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "02dba70032e2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "ततस्ते मुनयः सर्वे शौनकं वाग्विदां वरम् ।। समाश्लिष्य सुसंप्रीताः साधु साध्विति चाब्रुवन् ।। १-२३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब सभी ऋषि मुनि श्रेष्ठ वाक्पटु शौनक के पास पहुंचे। उन्होंने एक-दूसरे को गले लगाया और बहुत प्रसन्न हुए और कहा, \"शाबाश, शाबाश। 1-23।।",
+      "english": "Then all the sages approached Śaunaka the best of eloquent men They hugged each other and were very pleased and said, \"Well done, well done. 1-23 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "785e3a0f35be",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "अथ ते मुनयो जग्मुः पुण्यं सिद्धाश्रमं वने ।। मृगव्रजसमाकीर्णं मुनिभिः परिशोभितम् ।। १-२४ ।। मनोज्ञभूरुहलताफलपुष्पविभूषितम् ।। युक्तं सरोभिरच्छोदैरतिथ्यातिथ्यसंकुलम् ।। १-२५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब ऋषि जंगल में पवित्र सिद्धाश्रम में गए, यह हिरणों के झुंडों से भरा हुआ था और ऋषियों द्वारा सुशोभित था 1-24। यह मनभावन वृक्षों, लताओं, फलों और फूलों से सजाया गया है। यह झीलों और तालाबों से घिरा हुआ है और 1-25 मेहमानों से भरा रहता है।",
+      "english": "Then the sages went to the holy Siddhashrama in the forest It was crowded with herds of deer and adorned by sages 1-24. It is decorated with pleasant trees, creepers, fruits and flowers. It is surrounded by lakes and ponds and is crowded with guests 1-25.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cec9d90c6348",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "ते तु नारायणं देवमनन्तमपराजितम् ।। यजन्तमग्निष्टोमेन ददृशू रोमहर्षणिम् ।। १-२६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे अनंत और अजेय भगवान नारायण की पूजा करते थे, उन्होंने उन्हें यज्ञ की अग्नि से यज्ञ करते हुए देखा, जिसने बालों को चौंका दिया 1-26।",
+      "english": "They worshiped the infinite and invincible Lord Narayana They saw him performing a sacrifice with the sacrificial fire which shocked the hair 1-26.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fcd49aa6ab6c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "यथार्हमर्चितास्तेन सूतेन प्रथितौजसः ।। तस्यावभृथमीक्षन्तस्तत्र तस्थुर्मखालये ।। १-२७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रसिद्ध पराक्रमी सारथी द्वारा उनकी यथायोग्य पूजा की गई, वे यज्ञ-मंडप में खड़े होकर उनके अवभृथ 1-27 को देखते रहे।",
+      "english": "They were worshiped by the charioteer of renowned prowess as they deserved They stood there in the sacrificial hall looking at her avabhritha 1-27.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fbbeab5d6fdd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "अधरावभृथस्नातं सूतं पौराणिकोत्तमम् ।। पप्रच्छुस्ते सुखासीनां नैमिषारण्यवासिनः ।। १-२८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पौराणिक सारथियों में सर्वश्रेष्ठ ने होठों में स्नान किया, नैमिषा के जंगल के निवासियों ने आराम से बैठे हुए लोगों से पूछताछ की 1-28।",
+      "english": "The best of mythological charioteers bathed in the lips The inhabitants of the forest of Naimisha inquired of the comfortably seated 1-28.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "480b2a901329",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "ऋषय ऊचुः वयं त्वतिथयः प्राप्ता आतिथेयास्तु सुव्रत ।। ज्ञानदानोपचारेण पूजयास्मान्यथाविधिः ।। १-२९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों ने कहा हम आपके अतिथि बनकर आये हैं, हम अच्छे व्रतों के अतिथि बनें, ज्ञान देने की विधि 1-29 के अनुसार हमारी पूजा करें।",
+      "english": "The sages said We have come as your guests Let us be guests of good vows Worship us according to the prescribed rituals of giving knowledge 1-29.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "74c78babb392",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "दिवौकसो हि जीवन्ति पीत्वा चन्द्रकलामृतम् ।। ज्ञानामृतं भूसुरास्तु मुने त्वन्मुखनिःसृतम् ।। १-३० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवता चंद्रमा की कला का अमृत पीकर जीवित रहते हैं, हे ऋषि, सांसारिक देवता आपके मुख से निकलने वाले ज्ञान का अमृत बनें 1-30।",
+      "english": "The devatas live by drinking the nectar of the moon's art O sage may the earthly demigods be the nectar of knowledge emanating from your mouth 1-30.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d0cfef07700b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "येनेदमखिलं जातं यदाधारं यदात्मकम् ।। यस्मिन्प्रतिष्ठितं तात यस्मिन्वा लयमेष्यति ।। १-३१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस सम्पूर्ण ब्रह्माण्ड की रचना किससे हुई, यह किसका आधार और किसका सार है। जहां स्थापित होगी प्रिये, या जहां विलीन होगी। 1-31.",
+      "english": "By whom this entire universe was created, whose basis and whose essence it is. Wherever it is established, my dear, or wherever it will merge. 1-31.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bad91a590aee",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "केन विष्णुः प्रसन्नः स्यात्स कथं पूज्यते नरैः ।। कथं वर्णाश्रमाचारश्चातिथेः पूजनं कथम् ।। १-३२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विष्णु किससे प्रसन्न हो सकते हैं और मनुष्य उनकी पूजा कैसे करते हैं? वर्ण और आश्रम के अनुष्ठानों का पालन कैसे करें और अतिथि की पूजा कैसे करें 1-32।",
+      "english": "By what can Vishnu be pleased and how is he worshiped by men? How to follow the varna and ashrama rituals and how to worship a guest 1-32.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5ca0d219b19c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "सफलं स्याद्यथा कर्म मोक्षोपायः कथं नृणाम् ।। भक्त्या किं प्राप्यते पुंभिस्तथा भक्तिश्च कीदृशी ।। १-३३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कर्म मनुष्य की मुक्ति का साधन कैसे सफल हो सकता है? भक्ति से मनुष्यों को क्या प्राप्त होता है तथा भक्ति का स्वरूप क्या है 1-33.",
+      "english": "How can action be successful as the means of liberation for men? What do men attain by devotion and what is the nature of devotion 1-33.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d683e49b10e2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "वद सूत मुनिश्रेष्ट सर्वमेतदसंशयम् ।। कस्य नो जायते श्रद्धा श्रोतुं त्वद्वचनामृतम् ।। १-३४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे तपस्वियों में श्रेष्ठ सारथी, मुझे यह सब निःसंदेह बताइये। हममें से किसको आपके अमृतमय वचनों को सुनने का विश्वास है। 1-34।",
+      "english": "O charioteer best of ascetics tell me all this without doubt Who among us has faith to hear your nectarean words 1-34.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c0f5e093a230",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "सूत उवाच।। ।। श्रृणुध्वमृषयः सर्वे यदिष्टं वो वदामि तत् ।। गीतं सनकमुख्यैस्तु नारदाय महात्मने ।। १-३५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सुता ने कहा. .. सभी ऋषि-मुनि सुनें कि मैं तुम्हें क्या बताऊंगा जो तुम चाहते हो यह सनक और अन्य लोगों द्वारा महान ऋषि नारद 1-35 द्वारा गाया गया था।",
+      "english": "Suta said. ।। All sages listen to what I shall tell you what you desire It was sung by Sanaka and others to the great sage Narada 1-35.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7697829a6fce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "पुराणं नारदोपाख्यमेतद्वेदार्थसंमितम् ।। सर्वपापप्रशमनं दुष्टग्रहनिवारणम् ।। १-३६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस पुराण को नारद कहा जाता है और इसमें वेदों के अर्थ समाहित हैं। यह सभी पापों से छुटकारा दिलाता है और बुरे ग्रहों से बचाता है। 1-36.",
+      "english": "This Purana is called Narada and contains the meaning of the Vedas. It relieves all sins and prevents evil planets. 1-36.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0b4552051d8c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "दुःस्वप्ननाशनं धर्म्यं भुक्तिमुक्तिफलप्रदम् ।। नारायणकथोपेतं सर्वकल्याणकारणम् ।। १-३७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह बुरे स्वप्नों का नाश करने वाला तथा धर्मदायक है तथा भोग और मुक्ति का फल प्रदान करने वाला है। यह नारायण की कहानी से परिपूर्ण है और सभी कल्याण का कारण है। 1-37.",
+      "english": "It destroys bad dreams and is righteous and bestows the fruits of enjoyment and liberation. It is full of the story of Narayana and is the cause of all welfare. 1-37.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f1969bab51a9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "धर्मार्थकाममोक्षाणां हेतुभूतं महाफलम् ।। अपूर्वपुण्यफलदं श्रृणुध्वं सुसमाहिताः ।। १-३८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह धर्म, धन, कामना और मुक्ति का कारण तथा महान फल है। 1-38 इस अभूतपूर्व पुण्य फल को ध्यानपूर्वक सुनो।",
+      "english": "It is the cause of religion, wealth, desire and liberation and is the great fruit. Listen with careful attention to this unprecedented meritorious fruit 1-38.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "56c218717db1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "महापातकयुक्तो वा युक्तो वाप्युपपातकैः ।। श्रृत्वैतदार्षं दिव्यं च पुराणं शुद्धिमाप्नुयात् ।। १-३९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह बड़े पापों में शामिल हो सकता है या छोटे पापों में शामिल हो सकता है। इस ऋषिमय एवं दिव्य पुराण को सुनने से पवित्रता प्राप्त होती है। 1-39.",
+      "english": "He may be involved in great sins or he may be involved in minor sins. Hearing this sage and divine Purana one attains purity. 1-39.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fccf70b82b90",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "यस्यैकाध्यायपठनाद्वाजिमेधफलं लभेत् ।। अध्यायद्वयपाठेन राजसूयफलं तथा ।। १-४० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस एक अध्याय का पाठ करने से अश्व यज्ञ का फल प्राप्त होता है। दो अध्याय के पाठ से भी राजसूय का फल प्राप्त होता है। 1-40.",
+      "english": "By reciting this one chapter one obtains the fruits of a horse sacrifice. By reading two chapters the fruits of Rajasuya are also obtained. 1-40.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c2c2438d273f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "ज्येष्ठमासे पूर्णिमायां मूलक्षें प्रयतो नरः ।। स्नात्वा च यमुना तोये मथुरायामुपोषितः ।। १-४१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ज्येष्ठ मास की पूर्णिमा के दिन चंद्रमा की जड़ का ध्यान करने वाला एक व्यक्ति यमुना के पानी में स्नान करने के बाद मथुरा में 1-41 व्रत करता है।",
+      "english": "A man who is attentive to the root of the moon on the full moon day of the month of Jyeshta After bathing in the waters of the Yamuna he fasted in Mathura 1-41.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6bf23851b11f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "अभ्यर्च्य विधितवत्कृष्णं यत्फलं लभते द्विजाः ।। तत्फलं समवाप्रोति अध्यायत्रयपाठतः ।। १-४२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मणों को निर्धारित अनुष्ठानों के अनुसार भगवान कृष्ण की पूजा करने का फल मिलता है। वह फल तीन अध्यायों के पाठ से प्राप्त होता है। 1-42.",
+      "english": "The brāhmaṇas obtain the fruits of worshiping Lord Kṛṣṇa according to the prescribed rituals. That fruit is obtained by reading the three chapters. 1-42.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "959f3327385a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "तत्प्रवक्ष्यामि वः सम्यक् शृणुध्वं गदतो मम ।। जन्मायुतार्जितैः पापैर्मुक्तः कोटिकुलान्वितः ।। १-४३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मैं तुम्हें वह बताऊंगा और जैसा मैं तुमसे कहता हूं, मेरी बात ध्यान से सुनो। वह हजारों जन्मों के पापों से मुक्त हो जाता है और करोड़ों कुलों से युक्त हो जाता है। 1-43.",
+      "english": "I will tell you that and listen to me carefully as I tell you. He is freed from the sins earned in a thousand births and is endowed with millions of families. 1-43.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "524bbc309f5b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "ब्रह्मणः पदमासाद्य तत्रैव प्रतितिष्ठति ।। श्रुत्वास्य तु दशाध्यायान्भक्तिभावेन मानवः ।। १-४४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह ब्रह्म के धाम को प्राप्त करता है और वहीं रहता है। इस मन्त्र के दस अध्याय 1-44 तक भक्तिपूर्वक श्रवण करें।",
+      "english": "He attains the abode of Brahman and remains there. After hearing the ten chapters of this mantra with devotion 1-44.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8b30ae0bcc91",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "निर्वाणमूक्तिं लभते नात्र कार्या विचारणा ।। श्रेयसां परमं श्रेयः पवित्राणामनुत्तमम् ।। १-४५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे निर्वाण और मुक्ति की प्राप्ति होती है और इसके बारे में सोचने की कोई आवश्यकता नहीं है। सर्वोत्तम में से उच्चतम, पवित्र में भी सर्वोत्तम और पवित्र में भी सर्वोत्तम है। 1-45.",
+      "english": "He attains Nirvana and liberation and there is no need to think about it. The highest of the best is the best of the holy and the best of the holy. 1-45.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0b804f5cc594",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "दुःखप्रनाशनं पुण्यं श्रोतव्यं यत्नतो द्विजाः ।। श्रद्धया सहितो मर्त्यः श्लोकं श्लोकार्द्धमेव वा ।। १-४६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों, दुखों का नाश करने वाले इस पवित्र मंत्र को ध्यानपूर्वक सुनना चाहिए। एक मनुष्य श्रद्धापूर्वक एक श्लोक या आधा श्लोक 1-46 का पाठ करता है।",
+      "english": "O brāhmaṇas this holy mantra which destroys suffering should be heard with care A mortal with faith recites a verse or half a verse 1-46.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7d1ff05982be",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "पठित्वा मुच्यते सद्यो महापातकराशिभिः ।। सतामेव प्रवक्तव्यं गुह्याद्गुह्यतरं यतः ।। १-४७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो इस मन्त्र का पाठ करता है वह महापापों के ढेर से तुरंत मुक्त हो जाता है। इसे केवल पुण्यात्माओं को ही बताना चाहिए क्योंकि यह रहस्य से भी अधिक गुप्त है। 1-47।।",
+      "english": "One who recites this mantra is immediately freed from the heaps of great sins It should be told only to the virtuous because it is more secret than the secret 1-47 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4e06b623593c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "वावयेत्पुरतो विष्णोः पुण्यक्षेत्रे द्विजान्तिके ।। ब्रह्यद्रोहपराणां च दंभाचारयुतात्मनाम् ।। १-४८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "किसी ब्राह्मण के निकट पवित्र स्थान पर भगवान विष्णु के सामने फूंक मारनी चाहिए। वे ब्राह्मणों के साथ विश्वासघात करने के प्रति समर्पित थे और उनमें पाखंड की विशेषता थी 1-48।",
+      "english": "One should blow in front of Lord Visnu in a holy place near a brāhmaṇa. They were devoted to betrayal of the brahmins and were characterized by hypocrisy 1-48.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f5bc5df4a86f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "जनानां बकवृतीनां न ब्रूयादिदमुत्तमम् ।। त्यक्तकामादिदोषाणां विष्णुभक्तिरतात्मनाम् ।। १-४९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह उन लोगों से कहने के लिए सबसे अच्छी बात नहीं है जो बत्तखों की तरह हैं। उन्होंने वासना और अन्य बुराइयों को त्याग दिया है और भगवान विष्णु की भक्ति में समर्पित हो गए हैं। 1-49.",
+      "english": "This is not the best thing to say to people who are like ducks. They have given up lust and other evils and are devoted to devotion to Lord Visnu. 1-49.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "13d00526f832",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "सदाचारपराणां च वक्तव्यं मोक्षयसाधनम् ।। सर्वदेवमयो विष्णुः स्मरतामार्तिनाशनः ।। १-५० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और जो लोग सदाचार के प्रति समर्पित हैं उनके लिए यह कहना चाहिए कि यह मुक्ति का साधन है। विष्णु सभी देवताओं का अवतार हैं और उन्हें याद करने वालों के कष्टों को नष्ट कर देते हैं। 1-50 ..",
+      "english": "And for those who are devoted to virtuous conduct it should be said that it is the means of liberation. Vishnu embodies all the gods and destroys the sufferings of those who remember him. 1-50 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "51e30a33493d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "सद्भक्तिवत्सलो विप्रा भक्त्या तुष्यति नान्यथा ।। अश्रद्धयापि यांन्नाच्चि कीर्तितेऽथ स्मूतेऽपि वा ।। १-५१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण, जो सच्चे भक्तों पर स्नेह करता है, वह भक्ति से ही संतुष्ट होता है और किसी अन्य चीज़ से संतुष्ट नहीं होता, चाहे इसका उल्लेख किया गया हो या अविश्वास का लेप किया गया हो 1-51।",
+      "english": "O brāhmaṇa he who is affectionate to the devotees of the true is satisfied with devotion and nothing else Whether it is mentioned or smeared with disbelief 1-51.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9e4b9fd1a886",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "विमुक्तः पातकैर्मर्त्यो लभते पदमव्ययम् ।। संसारधोरकान्ताग्दावाग्रिर्मधुसुदनः ।। १-५२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पापों से मुक्त होकर मनुष्य शाश्वत निवास प्राप्त करता है। संसार का नाश करने वाली जंगल की अग्नि और मधु का नाश करने वाली है। 1-52.",
+      "english": "Freed from sins a mortal attains the eternal abode. The destroyer of the world is the fire of the forest and the destroyer of honey. 1-52.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "384a80128a82",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "स्मरतां सर्वपापानि नाशयत्याशु सत्तमाः ।। तदर्थद्योतकमिदं पुराणं श्राव्यमुत्तमम् ।। १-५३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे महानुभावों, यह स्मरण करने वालों के सभी पापों को शीघ्र ही नष्ट कर देता है। यह पुराण 1-53 अर्थ को स्पष्ट करते हुए सुनने योग्य उत्तम है।",
+      "english": "O noble ones it quickly destroys all sins of those who remember it This Purana is an excellent one to hear illustrating that meaning 1-53.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "329b7ce19d30",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "श्रवणात्पठनाद्वापि सर्वपापविनाशकृत् ।। यस्यास्य श्रवणे बुद्धिर्जायते भक्तिसंयुता ।। १-५४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसके सुनने या पढ़ने से सभी पाप नष्ट हो जाते हैं। जो कोई भी इस मंत्र को सुनता है उसे भक्ति सहित बुद्धि प्राप्त होती है 1-54।",
+      "english": "It destroys all sins by hearing or reading it. Whoever hears this mantra attains intelligence accompanied by devotion 1-54.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d4c54eff2e81",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "स एव कृतकृत्यस्तु सर्वशास्त्रार्थकोविदः ।। यदर्जितं तपः पुण्यं तन्मन्ये सफलं द्विजाः ।। १-५५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अपना कार्य सिद्ध करने वाला और सभी शास्त्रों के अर्थों में पारंगत है। हे ब्राह्मणों, मैं अपने द्वारा अर्जित की गई पवित्र तपस्या को सफल मानता हूं 1-55।",
+      "english": "He is the one who has accomplished his task and is well versed in the meaning of all scriptures. O brāhmaṇas I consider the pious austerities I have earned to be successful 1-55.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2a8e761a777d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "यदस्य श्रवणे भाक्तिरन्यथा नहि जायते ।। सत्कथासु प्रर्वतन्ते सज्जना ये जगाद्धिताः ।। १-५६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसे सुनने की वह भक्ति अन्यथा पैदा नहीं होती। जो पुण्यात्मा जगत् के हितकारी हैं, वे उत्तम कथाओं में लगे हुए हैं 1-56।",
+      "english": "That devotion to hearing this is not born otherwise. The virtuous who are the benefactors of the world are engaged in good stories 1-56.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dca3a6186dcb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "निन्दायां कलहे वापि ह्यसन्तः पाप्तात्पराः ।। पुराणेष्वर्थवादत्वं ये वदन्ति नराधमाः ।। १-५७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "निंदा या झगड़े में वे पाप से रहित हो जाते हैं। जो लोग पुराणों को सार्थक कहते हैं, वे सबसे नीच मनुष्य हैं। 1-57।",
+      "english": "In condemnation or quarrel they are devoid of sin Those who say that the Puranas are meaningful are the lowest of men 1-57 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "693f23cf4056",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "तैरर्जितानि पुण्यानि क्षयं यान्ति द्विजोत्तमाः ।। समस्तकर्मनिर्मूलसाधनानि नराधमः ।। १-५८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण श्रेष्ठ, उनके द्वारा अर्जित पुण्य नष्ट हो जाते हैं, सबसे निम्न मनुष्य सभी कर्मों को नष्ट करने का साधन हैं। 1-58.",
+      "english": "O best of the brāhmaṇas the merits earned by them perish The lowest of men is the means of eradicating all actions. 1-58.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8cb45e170cb1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "पुराणान्यर्थवादेन ब्रुवन्नरकमश्नुते ।। अन्यानि साधयन्त्येव कार्याणि विधिना नराः ।। १-५९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो पुराणों को सार्थक तर्कों के साथ बोलता है, वह नरक में पड़ता है। पुरुष अन्य कार्य कानून 1-59 के अनुसार पूरा करते हैं।",
+      "english": "He who speaks the Puranas with meaningful arguments will enter hell. Men accomplish other things according to the law 1-59.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c3442f091999",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "पुराणानि द्विजश्रेष्टाः साधयन्ति न मोहिताः ।। अनायासेन यः पुण्यानीच्छतीह द्विजोत्तमाः ।। १-६० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "श्रेष्ठ ब्राह्मण पुराणों को पूरा करते हैं और मोहित नहीं होते। हे ब्राह्मणश्रेष्ठ, जो इस संसार में बिना प्रयास के पवित्र कर्मों की इच्छा रखता है 1-60।",
+      "english": "The best of the brahmins fulfill the Puranas and are not deluded. O best of the brāhmaṇas he who desires pious deeds in this world without effort 1-60.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "934574de8cae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "श्रोतव्यानि पुराणानि तेन वै भक्तिभावतः ।। पुराणश्रवणे बुद्धिर्यस्य पुंसः प्रवर्तते।। १-६१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे भक्तिपूर्वक पुराण सुनना चाहिए। जिस मनुष्य की बुद्धि पुराण सुनने में लगी रहती है। 1-61.",
+      "english": "The Puranas should be heard by him with devotion. A man whose intellect is engaged in hearing the Puranas. 1-61.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9fc80047e849",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "पुरार्जितानि पापानि तस्य नश्यन्त्यसंशयम् ।। पुराणे वर्तमानेऽपि पापपाशेन यन्त्रितः ।। आदरेणान्यगाथासु सक्तबुद्धिः पतत्यधः ।। १-६२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अतीत में उसने जो पाप अर्जित किये थे वे निःसंदेह नष्ट हो जाते हैं। वर्तमान में भी पुराणों में वह पाप के पाश से बंधा हुआ है। अन्य कथाओं में आदरपूर्वक आसक्त होने वाली बुद्धि गिर जाती है। 1-62.",
+      "english": "The sins he has earned in the past are undoubtedly destroyed Even in the present in the Puranas he is bound by the noose of sin The intellect attached to other stories with respect falls down. 1-62.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "906036b87996",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "सत्सङ्गदेवार्चनसत्कथासु हितोपदेशे निरतो मनुष्यः ।। प्रयाति विष्णोः परमं पदं यद्देहावसानेऽच्युततुल्यतेजाः ।। १-६३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो मनुष्य सच्चे देवताओं की संगति में लगा रहता है, सच्ची कहानियों की पूजा करता है और अच्छा उपदेश देता है, वह अपने शरीर के अंत में भगवान विष्णु के परम धाम को प्राप्त करता है, जिसकी चमक अच्युता 1-63 के बराबर होती है।",
+      "english": "A man who is engaged in associating with the true gods and worshiping the true stories and preaching the good At the end of his body he attains the supreme abode of Lord Viṣṇu whose effulgence is equal to that of Acyuta 1-63.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8bd504651e28",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "तस्मादिदं नारदनामधेयं पुण्यं पुराणं श्रुणुत द्विजेन्द्राः ।। यस्मिञ्छ्रुते जन्मजरादिहीनो नरो भवेदच्युतनिष्टचेताः ।। १-६४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अत: हे ब्राह्मणश्रेष्ठ, नारद नामक इस पवित्र पुराण को सुनो। जो मनुष्य इस मंत्र को सुनता है वह जन्म, बुढ़ापा और अन्य कामनाओं से रहित होकर अमोघ हो जाता है। 1-64.",
+      "english": "Therefore, O best of the brāhmaṇas, hear this sacred Purāṇa named Nārada. A man who hears this mantra devoid of birth, old age and other desires becomes devoid of the infallible. 1-64.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dd996846337d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "वरं वरेण्यं वरदं पुराणं निजप्रभाभावितसर्वलोकम् ।। संकल्पितार्थप्रदमादिदेवं स्मृत्वाव्रजेन्मुक्तिपदं मनुष्यः ।। १-६५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वोत्तम में भी सर्वोत्तम, वरदाता, पुरातन, अपने ही तेज से सारा जगत् भासता है। अपने संकल्प की वस्तुएँ प्रदान करने वाले मूल ईश्वर का स्मरण करते हुए मोक्ष पद को प्राप्त करना चाहिए। 1-65.",
+      "english": "The best of the best, the bestower of boons, the ancient, the whole world perceived by His own effulgence. Remembering the original God who bestows the objects of his resolve one should attain the stage of liberation. 1-65.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f4e90d9314bf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "ब्रह्मेशविष्ण्वादिशरीरभेदैर्विश्वं सृजत्यत्ति च पाति विप्राः ।। तमादिदेवं परमं परेशमाधाय चेतस्युपयाति मुक्तिम् ।। १-६६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मण कहते हैं कि वह ब्रह्मा, भगवान विष्णु और अन्य जैसे शरीरों के अंतर से ब्रह्मांड की रचना, पालन और रक्षा करता है। जो व्यक्ति अपना मन उस मूल देवता, परमपिता परमेश्वर में लगाता है, उसे मुक्ति मिल जाती है। 1-66.",
+      "english": "The brāhmaṇas say that He creates, maintains and protects the universe by the differences of bodies like Brahma, Lord Vishnu and others. One who places his mind in that original deity, the Supreme Lord of the Supreme, attains liberation. 1-66.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2948dc5c65ca",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "यो नाम जात्यादिविकल्पहीनः परः पराणां परमः परस्मात् ।। वेदान्तवेद्यः स्वजनप्रकाशः समीड्यते सर्वपुराणवेदैः ।। १-६७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जाति और अन्य भेदभावों से रहित, सर्वोच्च प्राणी, सर्वोच्च प्राणी, सर्वोच्च प्राणी है। जो वेदांत को जानता है और अपने लोगों का प्रकाश है, वह सभी पुराणों और वेदों द्वारा पूजा जाता है। 1-67.",
+      "english": "He is the Supreme Being, the Supreme Being, the Supreme Being, devoid of caste and other differences. He who knows Vedanta and is the light of his own people is worshiped by all the Puranas and Vedas. 1-67.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fd1e29e4286e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "तस्मात्तिमीशं जगतां विमुक्तिमुपासनायालमजं मुरारिम् ।। परं रहस्यं पुरुषार्थहेतुं स्मृत्वा नरो याति भवाब्धिपारम् ।। १-६८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए उस अजन्मे भगवान मुरारी की पूजा करो जो ब्रह्मांड के लिए मुक्ति का स्रोत है। मनुष्य अपने प्रयोजन के कारण के रूप में परम रहस्य को स्मरण करके भवसागर से पार हो जाता है 1-68।",
+      "english": "Therefore worship that unborn Lord Murari who is the source of liberation for the universe. Remembering the supreme mystery as the cause of the purpose of man a man crosses the ocean of material existence 1-68.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8b8919663f4d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "वक्तव्यं धार्मिकेभ्यस्तु श्रद्दधानेभ्य एव च ।। मुमुक्षुभ्यो यतिभ्यश्च वीतरागेभ्य एव च ।। १-६९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसे धर्मात्माओं और आस्थावान लोगों को, मुक्ति चाहने वाले तपस्वियों को और आसक्ति से रहित लोगों को बोलना चाहिए। 1-69।",
+      "english": "It should be spoken to the righteous and to those who have faith To the ascetics seeking liberation and to those devoid of attachment 1-69.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "142cfeb9d053",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "वक्तव्यं पुण्यदेशे च सभायां देवतागृहे ।। पुण्यक्षेत्रे पुण्यतीर्थे देव ब्राह्मणसन्निधौ ।। १-७० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसे किसी पवित्र स्थान में, किसी मंदिर में, किसी सभा में, किसी ब्राह्मण की उपस्थिति में, हे प्रभु, किसी पवित्र स्थान में बोलना चाहिए 1-70।",
+      "english": "It should be spoken in a holy place in an assembly in a temple O lord in a holy place in a holy place in the presence of a brahmin 1-70.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d2b6bca08fea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "उच्छिष्टदेशे वक्तार आख्यानमिदमुत्तमम् ।। पच्यन्ते नरके घोरे यावदाभूतसंप्लवम् ।। १-७१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह वक्ता द्वारा पीछे छोड़ी गई जगह पर एक उत्कृष्ट कथा है, उन्हें भूतों की बाढ़ आने तक भयानक नरक में पकाया जाता है। 1-71.",
+      "english": "This is an excellent narrative by the speaker in a place left behind They are cooked in a terrible hell until the flood of ghosts. 1-71.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "09b8f196936e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "मृषा श्रृणोति यो मूढो दम्भी भक्तिविवर्जितः ।। सोऽपि तद्वन्महाघोरे नरके पच्यतेऽक्षये ।। १-७२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो झूठ सुनता है वह मूर्ख, अभिमानी और भक्तिहीन है। वह भी इसी प्रकार अत्यंत भयानक और अक्षय नरक में पकाया जाता है। 1-72.",
+      "english": "He who hears lies is foolish and arrogant and devoid of devotion. He too is likewise cooked in the most dreadful and inexhaustible hell. 1-72.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "85feddec7bcb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "नरो यः सत्कथामध्ये संभाषां कुरुतेऽन्यतः ।। स याति नरकं घोरं तदेकाग्रमना भवेत् ।। १-७३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो मनुष्य सच्ची कथा के बीच में दूसरे से वार्तालाप करता है, वह भयंकर नरक में जाता है, उसी पर ध्यान केन्द्रित करना चाहिए। 1-73.",
+      "english": "A man who converses with another in the midst of a true story He goes to a terrible hell and he should be concentrated on that. 1-73.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "28a13339bb28",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "श्रोता वक्ता चविप्रेन्द्रा एष धर्मः सनातनः ।। असमाहितचित्तस्तु न जानाति हि किंचना ।। १-७४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों के स्वामी, यह श्रोता और वक्ता का शाश्वत धर्म है, लेकिन असंकेंद्रित मन कुछ नहीं जानता। 1-74.",
+      "english": "O lord of the brāhmaṇas this is the eternal religion of the listener and the speaker But the unconcentrated mind knows nothing. 1-74.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5889f7b4ee3e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "तत एकमना भूत्वा पिबेद्धरिकथामृतम् ।। कथं संभ्रान्तचित्तस्य कथास्वादः प्रजायते ।। १-७५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर एक मन होकर भगवान की कथा का अमृत पीना चाहिए। एक भ्रमित मन 1-75 कहानियों के प्रति रुचि कैसे विकसित कर सकता है।",
+      "english": "Then with one mind one should drink the nectar of the story of the Lord. How can a confused mind develop a taste for stories 1-75.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e91215e67565",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "किं सुखं प्राप्यते लोके पुंसा संभ्रान्तचेतसा ।। तस्मात्सर्वं परित्यज्य कामं दुःखस्य साधनम् ।। १-७६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भ्रमित मन वाला मनुष्य इस संसार में क्या सुख प्राप्त कर सकता है इसलिए सब कुछ त्याग दो और इच्छा ही दुख का साधन है। 1-76.",
+      "english": "What happiness can a man attain in this world with a confused mind Therefore, abandon everything and desire is the means of suffering. 1-76.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c9f1ac33b8a3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "समाहितमना भूत्वाकुर्यादच्युतचिन्तनम् ।। येन केनाप्युपायेन स्मृतो नारायणोऽव्ययः ।। १-७७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एकाग्र मन से अच्युत भगवान का ध्यान करना चाहिए। उन्होंने किसी भी उपाय से अक्षय भगवान नारायण का स्मरण किया। 1-77 ।।",
+      "english": "With a concentrated mind one should meditate on the infallible Lord. By whatever means he remembered the inexhaustible Lord Narayana. 1-77 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f49516eff75a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "अपि पातकयुक्तस्य प्रसन्नः स्यान्नसंशयः ।। यस्य नारायणे भक्तिर्विभौ विश्वेश्वरेऽव्यये ।। तस्य स्यात्सफलं जन्म मुक्तिश्चैव करे स्थिता ।। १-७८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भले ही वह पापी हो, वह निस्संदेह उस व्यक्ति को प्रसन्न करेगा जो ब्रह्मांड के सर्वशक्तिमान और अटूट भगवान, नारायण के प्रति भक्ति रखता है। उसका सफल जन्म होगा और मुक्ति उसके हाथ होगी। 1-78.",
+      "english": "Even if he is sinful he will undoubtedly be pleased He who has devotion to the almighty and inexhaustible Lord of the universe, Nārāyaṇa. He will have a successful birth and liberation will be in his hands. 1-78.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "62ef08971125",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "धर्मार्थकाममोक्षाख्यपुरुषार्था द्विजोत्तमाः ।। हरिभक्तिपराणां वै संपद्यन्ते न संशयः ।। १-७९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणश्रेष्ठ ये धर्म, धन, इच्छा और मुक्ति के लक्ष्य हैं। वे निस्संदेह उन लोगों को प्राप्त होते हैं जो हरि की भक्ति में समर्पित हैं। 1-79.",
+      "english": "O best of the brāhmaṇas these are the pursuits of religion, wealth, desire and liberation. They are undoubtedly attained by those who are devoted to the devotion of Hari. 1-79.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3606cdbe2a7e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "इति श्रीबृहन्नारदीयपुराणे पूर्वभागे प्रथमपादे सूतर्षिसंवादो नाम प्रथमोऽध्यायाः ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीबृहन्नारद्यपुराण का प्रथम अध्याय, पूर्वी भाग, प्रथम पादटिप्पणी है, जिसका शीर्षक सुतर्षियों के बीच वार्तालाप है।",
+      "english": "This is the first chapter of the Śrībṛhanārdyapurāṇa, the eastern part, the first footnote, entitled the conversation between the Sutarṣis.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "641a9af1c93f",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:54:27.700Z"
 }

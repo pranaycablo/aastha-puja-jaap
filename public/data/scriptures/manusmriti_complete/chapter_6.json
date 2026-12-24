@@ -7,687 +7,882 @@
   "sourceTitle": "मनुस्मृतिः/षष्ठोध्यायः",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T10:58:09.133Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "एवं गृहाश्रमे स्थित्वा विधिवत्स्नातको द्विजः ।वने वसेत्तु नियतो यथावद्विजितेन्द्रियः । । ६.१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो ब्राह्मण इस प्रकार घर और आश्रम में निर्धारित अनुष्ठानों के अनुसार रहता है, उसे उचित अनुशासन और आत्म-संयम के साथ जंगल में रहना चाहिए। 6.1. .",
+      "english": "A brāhmaṇa who has thus remained in the household and hermitage according to the prescribed rituals should live in the forest with due discipline and self-control . 6.1. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "62d555875742",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "गृहस्थस्तु यथा पश्येद्वलीपलितं आत्मनः ।अपत्यस्यैव चापत्यं तदारण्यं समाश्रयेत् । । ६.२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गृहस्थ को अपनी घास उगाने के लिए जंगल में शरण लेनी चाहिए। 6.2. .",
+      "english": "A householder should take refuge in the forest in order to see his own grass grown . 6.2. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c3cd8e9d93ea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "संत्यज्य ग्राम्यं आहारं सर्वं चैव परिच्छदम् ।पुत्रेषु भार्यां निक्षिप्य वनं गच्छेत्सहैव वा । । ६.३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य को अपने गाँव का भोजन और अपने सभी बर्तन त्याग देना चाहिए और अपनी पत्नी को अपने बेटों के बीच छोड़कर जंगल में चले जाना चाहिए या उनके साथ जाना चाहिए। 6.3. .",
+      "english": "One should give up his village food and all his utensils and leave his wife among his sons and go to the forest or accompany them . 6.3. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3f4246819b22",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "अग्निहोत्रं समादाय गृह्यं चाग्निपरिच्छदम् ।ग्रामादरण्यं निःसृत्य निवसेन्नियतेन्द्रियः । । ६.४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे अपनी इन्द्रियों को वश में करके अग्नि-यज्ञ तथा गृह-अग्नि के बर्तनों को अपने हाथ में ले लेना चाहिए और गाँव छोड़कर जंगल में रहना चाहिए। 6.4. .",
+      "english": "With his senses under control he should take up the fire sacrifice and the utensils of the household fire and leave the village and live in the forest . 6.4. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1207e0b52660",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "मुन्यन्नैर्विविधैर्मेध्यैः शाकमूलफलेन वा ।एतानेव महायज्ञान्निर्वपेद्विधिपूर्वकम् । । ६.५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन्हीं महायज्ञों को ऋषियों द्वारा निर्धारित अनुष्ठानों के अनुसार विभिन्न प्रकार के यज्ञीय भोजन सब्जियों, जड़ों और फलों के साथ अर्पित किया जाना चाहिए। 6.5. .",
+      "english": "These same great sacrifices should be offered in accordance with the prescribed rituals by the sages with various kinds of sacrificial food vegetables roots and fruits . 6.5. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3cfeb7b57164",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "वसीत चर्म चीरं वा सायं स्नायात्प्रगे तथा ।जटाश्च बिभृयान्नित्यं श्मश्रुलोमनखानि च । । ६.६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे चमड़े या छाल के वस्त्र पहनने चाहिए और शाम को स्नान करना चाहिए और सुबह उसे हमेशा उलझे हुए बाल और मूंछ के बाल और नाखून पहनने चाहिए। 6.6. .",
+      "english": "He should wear leather or bark garments and take a bath in the evening and in the morning He should always wear matted hair and mustache hair and nails . 6.6. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "70a2d8a2892d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "यद्भक्ष्यं स्याद्ततो दद्याद्बलिं भिक्षां च शक्तितः ।अम्मूलफलभिक्षाभिरर्चयेदाश्रमागतान् । । ६.७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो भी भोजन उपलब्ध हो, उसमें अपनी क्षमता के अनुसार तर्पण और दान देना चाहिए। . 6.7. .",
+      "english": "Whatever food is available, one should offer oblations and alms according to one’s ability. . 6.7. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8ae22df393a4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "स्वाध्याये नित्ययुक्तः स्याद्दान्तो मैत्रः समाहितः ।दाता नित्यं अनादाता सर्वभूतानुकम्पकः । । ६.८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे सदैव संयमी, मैत्रीपूर्ण तथा एकाग्रचित्त होकर अपने अध्ययन में लगे रहना चाहिए। . 6.8. .",
+      "english": "He should be constantly engaged in his study, self-controlled, friendly and concentrated. . 6.8. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a6a68284dadb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "वैतानिकं च जुहुयादग्निहोत्रं यथाविधि ।दर्शं अस्कन्दयन्पर्व पौर्णमासं च योगतः । । ६.९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यज्ञ अग्नि में विधि-विधान से आहुति भी देनी चाहिए। . 6.9. .",
+      "english": "One should also offer oblations in the fire sacrificial fire in accordance with the prescribed rituals. . 6.9. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "66ec8fd34585",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "ऋक्षेष्ट्याग्रयणं चैव चातुर्मास्यानि चाहरेत् ।तुरायणं च क्रमशो दक्षस्यायनं एव च । । ६.१० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यक्ति को क्रमशः ऋक्षेष्ठ्य, अग्रायण, तूरायण और दक्ष के अयन के चार महीनों का पालन करना चाहिए। . 6.10. .",
+      "english": "One should observe the four months of the Ṛkṣeṣṭya, Agrayāna, Turāyaṇa and Dakṣa’s ayana, respectively. . 6.10. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "efbb77aeeb35",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "वासन्तशारदैर्मेध्यैर्मुन्यन्नैः स्वयं आहृतैः ।पुरोडाशांश्चरूंश्चैव विधिवन्निर्वपेत्पृथक् । । ६.११ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वसंत और शरद ऋतु में ऋषियों द्वारा तैयार किए गए यज्ञीय भोजन के साथ पुरोडाश और चरु को निर्धारित अनुष्ठान के अनुसार अलग से जलाना चाहिए। 6.11. .",
+      "english": "One should separately burn the purodashas and charus in accordance with the prescribed rituals with the sacrificial food prepared by the sages in the spring and autumn seasons . 6.11. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "45f54e597cee",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "देवताभ्यस्तु तद्धुत्वा वन्यं मेध्यतरं हविः ।शेषं आत्मनि युञ्जीत लवणं च स्वयं कृतम् । । ६.१२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं को यज्ञ की आहुतियाँ अर्पित करने के बाद, व्यक्ति को शेष आहुतियाँ देवताओं को अर्पित करनी चाहिए और नमक स्वयं तैयार करना चाहिए। . 6.12. .",
+      "english": "After offering the sacrificial oblations to the demigods, one should offer the remaining oblations to the demigods, and the salt should be prepared by oneself. . 6.12. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7418ad44a245",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "स्थलजाउदकशाकानि पुष्पमूलफलानि च ।मेध्यवृक्षोद्भवान्यद्यात्स्नेहांश्च फलसंभवान् । । ६.१३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भूमि पर उगने वाली सब्जियाँ, पानी, फूल, जड़ और यज्ञीय वृक्षों में उगे फल तथा फलों से उत्पन्न तेल का सेवन करना चाहिए। . 6.13. .",
+      "english": "One should eat vegetables grown on land, water, flowers, roots and fruits grown in sacrificial trees and oils produced from fruits. . 6.13. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2c70a4a8d320",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "वर्जयेन्मधु मांसं च भौमानि कवकानि च ।भूस्तृणं शिग्रुकं चैव श्लेश्मातकफलानि च । । ६.१४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शहद, मांस, केंचुए, कवक, मिट्टी, घास, मशरूम और फल खाने से बचना चाहिए। . 6.14. .",
+      "english": "One should avoid eating honey, meat, earthworms, fungi, earth, grass, mushrooms and fruits. . 6.14. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "236b3dcfd22c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "त्यजेदाश्वयुजे मासि मुन्यन्नं पूर्वसंचितम् ।जीर्णानि चैव वासांसि शाकमूलफलानि च । । ६.१५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अश्वयुग के महीने में ऋषियों द्वारा पहले से तैयार भोजन, पुराने कपड़े, सब्जियां, मूल और फल का त्याग करना चाहिए। . 6.15. .",
+      "english": "During the month of Aśvayuga one should give up the food prepared by the sages in advance, old clothes, vegetables, roots and fruits. . 6.15. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d14320088da",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "न फालकृष्टं अश्नीयादुत्सृष्टं अपि केन चित् ।न ग्रामजातान्यार्तोऽपि मूलाणि च फलानि च । । ६.१६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे फावड़े से जुती हुई या किसी के द्वारा फेंकी हुई कोई भी चीज नहीं खानी चाहिए। उसे गांव में उगाई गई जड़ें या फल नहीं खाने चाहिए, भले ही वह संकट में हो। 6.16. .",
+      "english": "He should not eat anything plowed with a spade or thrown away by anyone He should not eat roots or fruits grown in the village even if he is in distress . 6.16. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "27bf7ae4a898",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "अग्निपक्वाशनो वा स्यात्कालपक्वभुगेव वा ।अश्मकुट्टो भवेद्वापि दन्तोलूखलिकोऽपि वा । । ६.१७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह आग से पका हुआ भोजन खा सकता है या समय पर पकाया हुआ भोजन खा सकता है, वह पत्थर काटने वाला या दन्तचुननी करने वाला हो सकता है। 6.17. .",
+      "english": "He may eat food cooked by fire or eat food cooked in time He may be a stonecutter or a toothpick . 6.17. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "62ca1e5794ee",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "सद्यः प्रक्षालको वा स्यान्माससंचयिकोऽपि वा ।षण्मासनिचयो वा स्यात्समानिचय एव वा । । ६.१८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसे तुरंत धोया जा सकता है या एक महीने के लिए जमा किया जा सकता है। इसे छह महीने के लिए जमा किया जा सकता है या समान रूप से जमा किया जा सकता है। . 6.18. .",
+      "english": "It may be immediately washed or accumulated for a month. It may be accumulated for six months or accumulated equally. . 6.18. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "758cafedc055",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "नक्तं चान्नं समश्नीयाद्दिवा वाहृत्य शक्तितः ।चतुर्थकालिको वा स्यात्स्याद्वाप्यष्टमकालिकः । । ६.१९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रात को वही खाना खाना चाहिए और दिन में जितना हो सके उतना खाना अपने साथ रखना चाहिए। . 6.19. .",
+      "english": "One should eat the same food at night and carry it during the day as much as one can. . 6.19. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c46e9fbc1ce9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "चान्द्रायणविधानैर्वा शुक्लकृष्णे च वर्तयेत् ।पक्षान्तयोर्वाप्यश्नीयाद्यवागूं क्वथितां सकृत् । । ६.२० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महीने के उज्ज्वल और अंधेरे दिनों के दौरान चंद्र कैलेंडर का पालन करना चाहिए। . 6.20. .",
+      "english": "One should observe the lunar calendar during the bright and dark days of the month. . 6.20. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6df535eca7a5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "पुष्पमूलफलैर्वापि केवलैर्वर्तयेत्सदा ।कालपक्वैः स्वयं शीर्णैर्वैखानसमते स्थितः । । ६.२१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य को हमेशा समय पर पके फूल, जड़ें और फल ही खाने चाहिए। 6.21. .",
+      "english": "One should always feed himself with flowers roots and fruits ripe in due course of time . 6.21. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a8e67da909f7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "भूमौ विपरिवर्तेत तिष्ठेद्वा प्रपदैर्दिनम् ।स्थानासनाभ्यां विहरेत्सवनेषूपयन्नपः । । ६.२२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दिन के समय जमीन पर करवट लेना चाहिए या अपने पैरों पर खड़ा होना चाहिए। . 6.22. .",
+      "english": "One should turn around on the ground or stand on one’s feet during the day. . 6.22. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "010c22968542",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "ग्रीष्मे पञ्चतपास्तु स्याद्वर्षास्वभ्रावकाशिकः ।आर्द्रवासास्तु हेमन्ते क्रमशो वर्धयंस्तपः । । ६.२३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गर्मियों में उसे पांच तपस्याएं करनी चाहिए और सर्दियों में उसे गीले कपड़े पहनकर धीरे-धीरे अपनी तपस्या बढ़ानी चाहिए। . 6.23. .",
+      "english": "In summer he should perform five austerities, and in the winter he should gradually increase his austerities by wearing wet clothes. . 6.23. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "204ef9466651",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "उपस्पृशंस्त्रिषवणं पितॄन्देवांश्च तर्पयेत् ।तपश्चरंश्चोग्रतरं शोषयेद्देहं आत्मनः । । ६.२४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं के शरीर को स्पर्श करने के बाद कठिन तपस्या करके पितरों और देवताओं को संतुष्ट करना चाहिए। . 6.24. .",
+      "english": "After touching the body of the demigods one should satisfy the forefathers and the demigods by performing severe austerities. . 6.24. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "06ddccf2b5d7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "अग्नीनात्मनि वैतानान्समारोप्य यथाविधि ।अनग्निरनिकेतः स्यान्मुनिर्मूलफलाशनः । । ६.२५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस ऋषि ने विधिपूर्वक अपने शरीर में अग्नि के छत्र स्थापित कर रखे हैं, उसे बिना अग्नि के रहना चाहिए और कंदमूल तथा फलों का सेवन करना चाहिए। 6.25. .",
+      "english": "A sage who has placed the canopies of the fire in his body in accordance with the prescribed rituals should live without fire and eat roots and fruits . 6.25. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "840db5642691",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "अप्रयत्नः सुखार्थेषु ब्रह्मचारी धराशयः ।शरणेष्वममश्चैव वृक्षमूलनिकेतनः । । ६.२६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह सुख की खोज में सहज था और ब्रह्मचर्य का पालन करता था, वह पृथ्वी का आश्रय था, उसने पेड़ों की जड़ों में शरण ली थी। 6.26. .",
+      "english": "He was effortless in his pursuit of happiness and observed celibacy He was the refuge of the earth He took refuge in the roots of trees . 6.26. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "96f3d38ffe16",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "तापसेष्वेव विप्रेषु यात्रिकं भैक्षं आहरेत् ।गृहमेधिषु चान्येषु द्विजेषु वनवासिषु । । ६.२७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य को तपस्वियों, ब्राह्मणों, तीर्थयात्रियों, गृहस्थों और जंगलों में रहने वाले अन्य ब्राह्मणों से भिक्षा एकत्र करनी चाहिए। . 6.27. .",
+      "english": "One should collect alms from ascetics, brāhmaṇas, pilgrims, householders and other brāhmaṇas living in the forests. . 6.27. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "14d83f725787",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "ग्रामादाहृत्य वाश्नीयादष्टौ ग्रासान्वने वसन् ।प्रतिगृह्य पुटेनैव पाणिना शकलेन वा । । ६.२८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जंगल में रहते समय गांव से आठ प्रकार के खाद्य पदार्थ ले जाना चाहिए और उन्हें थैले में या रूमाल में रखकर खाना चाहिए। 6.28. .",
+      "english": "While living in the forest one should take eight kinds of foodstuffs from the village and eat them in a bag or in a handkerchief . 6.28. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d22f2789eeff",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "एताश्चान्याश्च सेवेत दीक्षा विप्रो वने वसन् ।विविधाश्चाउपनिषदीरात्मसंसिद्धये श्रुतीः । । ६.२९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जंगल में रहने वाले एक ब्राह्मण को उपनिषदों में आत्म-साक्षात्कार के लिए ये और अन्य दीक्षाएँ और विभिन्न ग्रंथ लेने चाहिए। 6.29. .",
+      "english": "A brāhmaṇa living in the forest should take these and other initiations and various scriptures for self-realization in the Upanishads . 6.29. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2eba26c2a113",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "ऋषिभिर्ब्राह्मणैश्चैव गृहस्थैरेव सेविताः ।विद्यातपोविवृद्ध्यर्थं शरीरस्य च शुद्धये । । ६.३० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ज्ञान और तपस्या की वृद्धि और शरीर की शुद्धि के लिए ऋषियों, ब्राह्मणों और गृहस्थों द्वारा उनकी पूजा की जाती थी। . 6.30. .",
+      "english": "They were worshiped by sages and brahmins and householders for the enhancement of knowledge and austerities and for the purification of the body. . 6.30. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fa93442e4f56",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "अपराजितां वास्थाय व्रजेद्दिशं अजिह्मगः ।आ निपाताच्छरीरस्य युक्तो वार्यनिलाशनः । । ६.३१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अजेय रहने के बाद अजिहमागा की दिशा में आगे बढ़ना चाहिए। 6.31. .",
+      "english": "After remaining invincible one should move in the direction of Ajihmaga . 6.31. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c1c0ebf76646",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "आसां महर्षिचर्याणां त्यक्त्वान्यतमया तनुम् ।वीतशोकभयो विप्रो ब्रह्मलोके महीयते । । ६.३२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो ब्राह्मण शोक और भय से मुक्त है, वह इन महान ऋषियों के शरीर को त्यागकर ब्रह्मा के लोक को प्राप्त करता है। . 6.32. .",
+      "english": "A brāhmaṇa who is free from grief and fear, having abandoned the body of these great sages, attains the planet of Brahmā. . 6.32. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f5be552a1a75",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "वनेषु च विहृत्यैवं तृतीयं भागं आयुषः ।चतुर्थं आयुषो भागं त्यक्वा सङ्गान्परिव्रजेत् । । ६.३३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अपने जीवन का एक तिहाई हिस्सा जंगलों में और एक चौथाई जीवन जंगलों में बिताना चाहिए। . 6.33. .",
+      "english": "One third of one’s life should be spent in the forests, and one fourth of one’s life should be spent in the forests. . 6.33. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2c4a597b3851",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "आश्रमादाश्रमं गत्वा हुतहोमो जितेन्द्रियः ।भिक्षाबलिपरिश्रान्तः प्रव्रजन्प्रेत्य वर्धते । । ६.३४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह एक आश्रम से दूसरे आश्रम में जाता है और यज्ञ में आहुति देता है और उसने अपनी इंद्रियों पर विजय प्राप्त कर ली है। वह भीख मांगते और बलि चढ़ाते-मांगते थक गया है। 6.34. .",
+      "english": "He goes from one āśrama to another and offers sacrifices in sacrifice and has conquered his senses He is tired of begging and offering sacrifices . 6.34. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "358b3b33b67b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "ऋणानि त्रीण्यपाकृत्य मनो मोक्षे निवेशयेत् ।अनपाकृत्य मोक्षं तु सेवमानो व्रजत्यधः । । ६.३५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य को तीन ऋण चुकाकर अपना मन मुक्ति में लगाना चाहिए। . 6.35. .",
+      "english": "One should pay off the three debts and concentrate his mind on liberation. . 6.35. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "437cf838eaba",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "अधीत्य विधिवद्वेदान्पुत्रांश्चोत्पाद्य धर्मतः ।इष्ट्वा च शक्तितो यज्ञैर्मनो मोक्षे निवेशयेत् । । ६.३६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यक्ति को निर्धारित अनुष्ठानों के अनुसार वेदों का अध्ययन करना चाहिए और धार्मिक सिद्धांतों के अनुसार पुत्र उत्पन्न करना चाहिए और अपने मन को मुक्ति पर केंद्रित करने के लिए अपनी क्षमता के अनुसार यज्ञ करना चाहिए। . 6.36. .",
+      "english": "One should study the Vedas according to prescribed rituals and beget sons according to religious principles and perform sacrifices according to one’s ability to fix one’s mind on liberation. . 6.36. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5cb833dbdb48",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "अनधीत्य द्विजो वेदाननुत्पाद्य तथा सुतान् ।अनिष्ट्वा चैव यज्ञैश्च मोक्षं इच्छन्व्रजत्यधः । । ६.३७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो ब्राह्मण वेदों का अध्ययन नहीं करता, जो पुत्र उत्पन्न नहीं करता, जो यज्ञ नहीं करता और जो मुक्ति की इच्छा रखता है, वह निम्न लोक में जाता है। 6.37. .",
+      "english": "A brāhmaṇa who does not study the Vedas and who does not produce sons and who does not perform sacrifices and who desires liberation descends to the lower realms . 6.37. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "33410bf0164f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "प्राजापत्यं निरुप्येष्टिं सर्ववेदसदक्षिणाम् ।आत्मन्यग्नीन्समारोप्य ब्राह्मणः प्रव्रजेद्गृहात् । । ६.३८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक ब्राह्मण को प्रजापति अनुष्ठान करना चाहिए, सभी वेदों का आहुति देना चाहिए और अपने शरीर की अग्नि में आहुति देनी चाहिए और फिर अपना घर छोड़ देना चाहिए। . 6.38. .",
+      "english": "A brāhmaṇa should perform Prājāpati rituals, offer sacrifices to all the Vedas and offer oblations to the fires in his body and then leave his home. . 6.38. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "27bec5a97c57",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "यो दत्त्वा सर्वभूतेभ्यः प्रव्रजत्यभयं गृहात् ।तस्य तेजोमया लोका भवन्ति ब्रह्मवादिनः । । ६.३९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो सभी प्राणियों को दान देता है और घर से सुरक्षित निकल जाता है, वह वेदों के तेज से संपन्न होता है। 6.39. .",
+      "english": "He who gives charity to all living beings and leaves home safely is endowed with the effulgence of the Vedas . 6.39. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "04a299e980c4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "यस्मादण्वपि भूतानां द्विजान्नोत्पद्यते भयम् ।तस्य देहाद्विमुक्तस्य भयं नास्ति कुतश्चन । । ६.४० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चूँकि जीवित प्राणियों का एक कण भी ब्राह्मणों से नहीं डरता, जो शरीर से मुक्त हो गया है उसे डरने की कोई बात नहीं है। . 6.40. .",
+      "english": "Because even an atom of living beings does not fear the brāhmaṇas, one who is freed from the body has nothing to fear. . 6.40. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fac23b8a91c4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "अगारादभिनिष्क्रान्तः पवित्रोपचितो मुनिः ।समुपोढेषु कामेषु निरपेक्षः परिव्रजेत् । । ६.४१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो साधु आश्रम छोड़ कर शुद्ध हो चुका है और जो अपनी इच्छाओं की पूर्ति से संतुष्ट है, उसे ग्रामीण इलाकों में घूमना चाहिए। . 6.41. .",
+      "english": "A sage who has left the chamber and has been purified and who has been satisfied with the fulfillment of his desires should go about in the countryside. . 6.41. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "040981d076e0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "एक एव चरेन्नित्यं सिद्ध्यर्थं असहायवान् ।सिद्धिं एकस्य संपश्यन्न जहाति न हीयते । । ६.४२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पूर्णता के लिए सदैव बिना सहायता के अकेले चलना चाहिए। . 6.42. .",
+      "english": "One should always walk alone without help for the sake of perfection. . 6.42. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a21505f1d39d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "अनग्निरनिकेतः स्याद्ग्रामं अन्नार्थं आश्रयेत् ।उपेक्षकोऽसंकुसुको मुनिर्भावसमाहितः । । ६.४३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस ऋषि के पास अग्नि नहीं है और जिसके पास कोई घर नहीं है, उसे भोजन के लिए गांव में शरण लेनी चाहिए। 6.43. .",
+      "english": "A sage who is without fire and who has no home should take refuge in a village for food . 6.43. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "58edd0b30c4a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "कपालं वृक्षमूलानि कुचेलं असहायता ।समता चैव सर्वस्मिन्नेतन्मुक्तस्य लक्षणम् । । ६.४४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "खोपड़ी वृक्ष की जड़ है, कुटिलता असहायता है, और सभी चीजों में समानता एक मुक्त व्यक्ति का लक्षण है। . 6.44. .",
+      "english": "The skull is the roots of a tree, the crookedness is the helplessness, and equality in all things is the sign of a liberated person. . 6.44. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e89a383c468a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "नाभिनन्देत मरणं नाभिनन्देत जीवितम् ।कालं एव प्रतीक्षेत निर्वेशं भृतको यथा । । ६.४५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "किसी को न तो मृत्यु में आनन्दित होना चाहिए और न ही जीवन में आनन्दित होना चाहिए। जिस प्रकार एक सेवक स्वतंत्र होने के लिए समय की प्रतीक्षा करता है। 6.45. .",
+      "english": "One should not rejoice in death, nor should one rejoice in life. Just as a servant waits for time to become free, . 6.45. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fb21c14102b5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "दृष्टिपूतं न्यसेत्पादं वस्त्रपूतं जलं पिबेत् ।सत्यपूतां वदेद्वाचं मनःपूतं समाचरेत् । । ६.४६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दृष्टि से पवित्र होकर पैर रखना चाहिए, वस्त्र से शुद्ध होकर पानी पीना चाहिए, शुद्ध शब्द बोलना चाहिए और मन से शुद्ध होकर कार्य करना चाहिए। . 6.46. .",
+      "english": "One should place one’s feet purified by sight, drink water purified by clothing, speak purified words and act purified by mind. . 6.46. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1072c276f2a5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "अतिवादांस्तितिक्षेत नावमन्येत कं चन ।न चेमं देहं आश्रित्य वैरं कुर्वीत केन चित् । । ६.४७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अत्यधिक वाद-विवाद सहन करना चाहिए तथा किसी का अपमान नहीं करना चाहिए। . 6.47. .",
+      "english": "One should tolerate excessive arguments and should not insult anyone. . 6.47. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "256db7ad4f0d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "क्रुद्ध्यन्तं न प्रतिक्रुध्येदाक्रुष्टः कुशलं वदेत् ।सप्तद्वारावकीर्णां च न वाचं अनृतां वदेत् । । ६.४८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्रोध करने वाले से प्रतिशोध नहीं लेना चाहिए और क्रोध आने पर क्रोध करने वाले से मधुरता से बात करनी चाहिए, जो सात द्वारों से तितर-बितर हो जाए उससे झूठ नहीं बोलना चाहिए। 6.48. .",
+      "english": "One should not retaliate against one who is angry and when angry one should speak kindly to one who is angry One should not speak falsely to one who is scattered through the seven gates . 6.48. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "eebabf8a9ecd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "अध्यात्मरतिरासीनो निरपेक्षो निरामिषः ।आत्मनैव सहायेन सुखार्थी विचरेदिह । । ६.४९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो व्यक्ति आध्यात्मिक विषयों में लीन है और जो भोजन से विरक्त है, उसे इस संसार में स्वयं की सहायता से सुख की तलाश में विचरण करना चाहिए। 6.49. .",
+      "english": "One who is absorbed in spiritual matters and who is detached from food should move about in this world seeking happiness with the help of the self . 6.49. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4847076196ae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "न चोत्पातनिमित्ताभ्यां न नक्षत्राङ्गविद्यया ।नानुशासनवादाभ्यां भिक्षां लिप्सेत कर्हि चित् । । ६.५० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य को कभी भी विपत्ति के लिए, नक्षत्रों के अंगों के ज्ञान के लिए या अनुशासन के लिए भिक्षा नहीं मांगनी चाहिए। 6.50. .",
+      "english": "One should never seek alms for the sake of calamity or for the sake of knowledge of the limbs of the constellations or for the sake of discipline . 6.50. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5b01dfd72128",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "न तापसैर्ब्राह्मणैर्वा वयोभिरपि वा श्वभिः ।आकीर्णं भिक्षुकैर्वान्यैरगारं उपसंव्रजेत् । । ६.५१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "किसी को साधुओं, ब्राह्मणों, बूढ़ों, कुत्तों या अन्य भिक्षुकों से भरे कक्ष में प्रवेश नहीं करना चाहिए। 6.51. .",
+      "english": "One should not enter a chamber crowded with ascetics or brāhmaṇas or old men or dogs or other mendicants . 6.51. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3f51c7acd443",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "क्ल्प्तकेशनखश्मश्रुः पात्री दण्डी कुसुम्भवान् ।विचरेन्नियतो नित्यं सर्वभूतान्यपीडयन् । । ६.५२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे अपने बाल, नाखून और मूंछें काट कर एक छड़ी और फूलों के साथ एक बर्तन ले जाना चाहिए। 6.52. .",
+      "english": "With his hair cut off his nails and mustache he should carry a vessel with a rod and flowers . 6.52. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4e63694bbef7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "अतैजसानि पात्राणि तस्य स्युर्निर्व्रणानि च ।तेषां अद्भिः स्मृतं शौचं चमसानां इवाध्वरे । । ६.५३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यज्ञ के पात्र अग्नि से रहित और घावों से मुक्त होने चाहिए। . 6.53. .",
+      "english": "The vessels for the sacrifice should be free from all fire and should be free from wounds. . 6.53. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "76f4872937c1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "अलाबुं दारुपात्रं च मृण्मयं वैदलं तथा ।एताणि यतिपात्राणि मनुः स्वायंभुवोऽब्रवीत् । । ६.५४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनु स्वायंभुव मनु ने यतियों द्वारा उपयोग किए जाने वाले बर्तनों को अलबास्टर और मिट्टी से बने लकड़ी के बर्तन के रूप में वर्णित किया है। 6.54. .",
+      "english": "Manu Svayambhuva Manu described the vessels used by the yatis as a wooden vessel made of alabaster and clay . 6.54. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3095d967b005",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "एककालं चरेद्भैक्षं न प्रसज्जेत विस्तरे ।भैक्षे प्रसक्तो हि यतिर्विषयेष्वपि सज्जति । । ६.५५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक यति जो भिक्षावृत्ति से जुड़ा हुआ है, उसे एक अवधि के लिए भिक्षावृत्ति में संलग्न रहना चाहिए और विवरणों से आसक्त नहीं होना चाहिए। . 6.55. .",
+      "english": "A yati who is attached to almsgiving should engage in almsgiving for one period of time and should not become attached to details. . 6.55. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7cf9dc9ba2b6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "विधूमे सन्नमुसले व्यङ्गारे भुक्तवज्जने ।वृत्ते शरावसंपाते भिक्षां नित्यं यतिश्चरेत् । । ६.५६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब नगर धुआं रहित हो, जब भाला हवा में हो, जब लोग भोजन कर रहे हों, जब तीर गिर रहे हों, तब मनुष्य को सदैव भिक्षा मांगते रहना चाहिए। . 6.56. .",
+      "english": "When the city is free of smoke, when the spear is in the air, when the people are eating, when the arrows are falling, one should always go about begging alms. . 6.56. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "753b157b27a7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "अलाभे न विषदी स्याल्लाभे चैव न हर्षयेत् ।प्राणयात्रिकमात्रः स्यान्मात्रासङ्गाद्विनिर्गतः । । ६.५७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब वह न मिले तो उदास नहीं होना चाहिए और न ही जब मिल जाए तो खुश होना चाहिए। 6.57. .",
+      "english": "When he does not get it he should not be depressed nor should he be happy when he gets it . 6.57. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aaa4d00f188b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "अभिपूजितलाभांस्तु जुगुप्सेतैव सर्वशः ।अभिपूजितलाभैश्च यतिर्मुक्तोऽपि बध्यते । । ६.५८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक यति जो मुक्त हो गया है वह सभी प्रकार से पूजे गए लाभों से बंधा हुआ है। 6.58. .",
+      "english": "A yati who is liberated is bound by the gains he has worshiped in all respects . 6.58. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f5e37af1b0d7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "अल्पान्नाभ्यवहारेण रहःस्थानासनेन च ।ह्रियमाणानि विषयैरिन्द्रियाणि निवर्तयेत् । । ६.५९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यक्ति को थोड़ा-थोड़ा खाकर और एकांत स्थान पर बैठकर इंद्रियों को इंद्रिय संतुष्टि द्वारा दूर ले जाने से रोकना चाहिए। 6.59. .",
+      "english": "By eating little and sitting in a secluded place one should restrain the senses from being taken away by sense gratification . 6.59. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "62865c8bbe65",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "इन्द्रियाणां निरोधेन रागद्वेशक्षयेण च ।अहिंसया च भूतानां अमृतत्वाय कल्पते । । ६.६० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन्द्रियों को वश में करके, राग-द्वेष को नष्ट करके तथा अहिंसा का पालन करके मनुष्य सभी प्राणियों के लिए अमरत्व प्राप्त कर लेता है। . 6.60. .",
+      "english": "By restraining the senses, by destroying attachment and hatred, and by practicing nonviolence, one attains immortality for all living beings. . 6.60. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "946fbbf21b2b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "अवेक्षेत गतीर्नॄणां कर्मदोषसमुद्भवाः ।निरये चैव पतनं यातनाश्च यमक्षये । । ६.६१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्यों को उनके कर्मों के दोषों से उत्पन्न होने वाली गति, उनके नरक में गिरने और यमराज के अंत में उनकी पीड़ा का निरीक्षण करना चाहिए। . 6.61. .",
+      "english": "One should observe the movements of men arising from the faults of their actions, their fall into hell and their torments at the end of Yamarāja. . 6.61. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "90e970ab4251",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "विप्रयोगं प्रियैश्चैव संयोगं च तथाप्रियैः ।जरया चाभिभवनं व्याधिभिश्चोपपीडनम् । । ६.६२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रियजनों से वियोग, अप्रिय लोगों से पुनर्मिलन, बुढ़ापा और रोग की पीड़ा। 6.62. .",
+      "english": "Separation from dear ones reunion with unpleasant ones old age and torment by disease . 6.62. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0ffe1c68b48e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "देहादुत्क्रमणं चाष्मात्पुनर्गर्भे च संभवम् ।योनिकोटिसहस्रेषु सृतीश्चास्यान्तरात्मनः । । ६.६३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शरीर को छोड़ना और गर्भ में पुनर्जन्म होना संभव है, अंतर्मन की रचनाएं हजारों-लाखों गर्भों में होती हैं। 6.63. .",
+      "english": "It is possible to leave the body and to be reborn in the womb The creations of the inner self are in thousands of millions of wombs . 6.63. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c1774735d8a0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "अधर्मप्रभवं चैव दुःखयोगं शरीरिणाम् ।धर्मार्थप्रभवं चैव सुखसंयोगं अक्षयम् । । ६.६४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देहधारी प्राणियों के लिए पीड़ा और पीड़ा का संयोजन अधर्म का स्रोत और सुख और संपत्ति का अक्षय संयोजन है। . 6.64. .",
+      "english": "The combination of pain and suffering for embodied beings is the source of iniquity and the inexhaustible combination of happiness and wealth. . 6.64. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a67eb8ae5fbd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "सूक्ष्मतां चान्ववेक्षेत योगेन परमात्मनः ।देहेषु च समुत्पत्तिं उत्तमेष्वधमेषु च । । ६.६५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "योग के माध्यम से मनुष्य को परमात्मा की सूक्ष्मताओं तथा उच्च तथा निम्न शरीरों में उनकी उत्पत्ति का परीक्षण करना चाहिए। . 6.65. .",
+      "english": "By means of yoga one should examine the subtleties of the Supreme Soul and their origin in the higher and lower bodies. . 6.65. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b576abda1322",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "दूषितोऽपि चरेद्धर्मं यत्र तत्राश्रमे रतः ।समः सर्वेषु भूतेषु न लिङ्गं धर्मकारणम् । । ६.६६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भले ही वह प्रदूषित हो, उसे आश्रम में जहां भी हो, धार्मिक सिद्धांतों का पालन करना चाहिए, उसे सभी प्राणियों के लिए समान होना चाहिए, कोई भी लिंग धार्मिक सिद्धांतों का कारण नहीं है। 6.66. .",
+      "english": "Even if he is polluted he should practice religious principles wherever he is engaged in the hermitage He should be equal to all beings No gender is the cause of religious principles . 6.66. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f78f4819497a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "फलं कतकवृक्षस्य यद्यप्यम्बुप्रसादकम् ।न नामग्रहणादेव तस्य वारि प्रसीदति । । ६.६७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यद्यपि कटक वृक्ष का फल पानी को प्रसन्न करता है, परंतु इसका नाम लेने मात्र से यह पानी को प्रसन्न नहीं करता है। . 6.67. .",
+      "english": "Although the fruit of the kataka tree is pleasing to the water, it does not please the water just by taking its name. . 6.67. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a8486cb36d2c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "संरक्षणार्थं जन्तूनां रात्रावहनि वा सदा ।शरीरस्यात्यये चैव समीक्ष्य वसुधां चरेत् । । ६.६८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पशुओं की रक्षा के लिए शरीर की गिरावट को ध्यान में रखते हुए दिन-रात पृथ्वी पर विचरण करना चाहिए। . 6.68. .",
+      "english": "To protect the animals, one should always move about the earth day and night, considering the decline of the body. . 6.68. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b3e28dcd963f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "अह्ना रात्र्या च याञ् जन्तून्हिनस्त्यज्ञानतो यतिः ।तेषां स्नात्वा विशुद्ध्यर्थं प्राणायामान्षडाचरेत् । । ६.६९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यति को दिन और रात में उन जानवरों से स्नान करना चाहिए जिन्हें वह अज्ञानता से मारता है और खुद को शुद्ध करने के लिए छह प्राणायाम करना चाहिए। . 6.69. .",
+      "english": "A yati should bathe in the animals which he kills out of ignorance during the day and night and to purify himself he should perform the six pranayama. . 6.69. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4b5ba1ece683",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "प्राणायामा ब्राह्मणस्य त्रयोऽपि विधिवत्कृताः ।व्याहृतिप्रणवैर्युक्ता विज्ञेयं परमं तपः । । ६.७० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक ब्राह्मण द्वारा निर्धारित अनुष्ठानों के अनुसार किए गए तीन प्राणायाम अभ्यासों को सर्वोच्च तपस्या माना जाता है। 6.70. .",
+      "english": "The three pranayama exercises performed by a brāhmaṇa in accordance with the prescribed rituals are understood to be the supreme austerities . 6.70. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4b9326d996bb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "दह्यन्ते ध्मायमानानां धातूनां हि यथा मलाः ।तथेन्द्रियाणां दह्यन्ते दोषाः प्राणस्य निग्रहात् । । ६.७१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस प्रकार धूम्रपान करने पर धातुओं की अशुद्धियाँ जल जाती हैं, उसी प्रकार प्राणवायु के संयम से इन्द्रियों की अशुद्धियाँ जल जाती हैं। . 6.71. .",
+      "english": "Just as the impurities of metals are burned when they are smoked, so the impurities of the senses are burned by the restraint of the vital air. . 6.71. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b15730f6f474",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "प्राणायमैर्दहेद्दोषान्धारणाभिश्च किल्बिषम् ।प्रत्याहारेण संसर्गान्ध्यानेनानीश्वरान्गुणान् । । ६.७२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्राणायाम का अभ्यास करके भगवान का ध्यान करके बुराइयों और पापों को जला देना चाहिए। . 6.72. .",
+      "english": "By practicing pranayama one should burn away evils and sins by meditating on the Supreme Personality of Godhead. . 6.72. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d28484f9cefc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "उच्चावचेषु भूतेषु दुर्ज्ञेयां अकृतात्मभिः ।ध्यानयोगेन संपश्येद्गतिं अस्यान्तरात्मनः । । ६.७३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ध्यान के अभ्यास से व्यक्ति इस आंतरिक आत्मा की गति को देख सकता है, जिसे उच्च और निम्न प्राणियों में समझना मुश्किल है। . 6.73. .",
+      "english": "By the practice of meditation one can see the movement of this inner self, which is difficult to understand in the higher and lower beings. . 6.73. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e6a0903dbf2c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "सम्यग्दर्शनसंपन्नः कर्मभिर्न निबध्यते ।दर्शनेन विहीनस्तु संसारं प्रतिपद्यते । । ६.७४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिसके पास पूर्ण दृष्टि है वह कर्मों से बंधा नहीं है, बल्कि दृष्टि से रहित होकर संसार में प्रवेश करता है। . 6.74. .",
+      "english": "He who possesses perfect vision is not bound by actions but devoid of vision he enters the world. . 6.74. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2f4ea20e625e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "अहिंसयेन्द्रियासङ्गैर्वैदिकैश्चैव कर्मभिः ।तपसश्चरणैश्चोग्रैः साधयन्तीह तत्पदम् । । ६.७५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे अहिंसा, इंद्रियों के प्रति आसक्ति, वैदिक अनुष्ठानों और गंभीर तपस्या द्वारा इस दुनिया में भगवान के परम व्यक्तित्व का निवास प्राप्त करते हैं। . 6.75. .",
+      "english": "They attain the abode of the Supreme Personality of Godhead in this world by nonviolence, attachment to the senses, Vedic rituals and severe austerities. . 6.75. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1cae7da6f94c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "अस्थिस्थूणं स्नायुयुतं मांसशोणितलेपनम् ।चर्मावनद्धं दुर्गन्धि पूर्णं मूत्रपुरीषयोः । । ६.७६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह मांस और रक्त से सनी हुई हड्डियों और मांसपेशियों से भरा हुआ था, यह त्वचा से ढका हुआ था, इसमें बुरी गंध थी और यह मूत्र और मवाद से भरा हुआ था। 6.76. .",
+      "english": "It was thick with bones and muscles smeared with flesh and blood It was covered with skin It had a bad odor and was full of urine and pus . 6.76. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f8230dacf5a0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "जराशोकसमाविष्टं रोगायतनं आतुरम् ।रजस्वलं अनित्यं च भूतावासं इमं त्यजेत् । । ६.७७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बुढ़ापे और दुःख से युक्त, रोग से ग्रस्त, धूलयुक्त और अनित्य रहने वाले भूतों के इस निवास को त्याग देना चाहिए। . 6.77. .",
+      "english": "One should abandon this abode of ghosts, which is full of old age and sorrow, which is afflicted with disease, which is dusty and impermanent. . 6.77. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "070595747e99",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "नदीकूलं यथा वृक्षो वृक्षं वा शकुनिर्यथा ।तथा त्यजन्निमं देहं कृच्छ्राद्ग्राहाद्विमुच्यते । । ६.७८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस प्रकार नदी के किनारे का पेड़ या पक्षी मगरमच्छ की पकड़ से मुक्त हो जाता है, उसी प्रकार जो इस शरीर को त्याग देता है वह सभी कठिनाइयों से मुक्त हो जाता है। . 6.78. .",
+      "english": "Just as a tree or a bird on the bank of a river is freed from the grip of a crocodile, so one who gives up this body is freed from all difficulties. . 6.78. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cf802fff72cb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "प्रियेषु स्वेषु सुकृतं अप्रियेषु च दुष्कृतम् ।विसृज्य ध्यानयोगेन ब्रह्माभ्येति सनातनम् । । ६.७९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ध्यान के अभ्यास से व्यक्ति अपने प्रियजनों के प्रति किये गये अच्छे कर्मों और अपने अप्रिय लोगों के प्रति किये गये बुरे कर्मों का त्याग कर देता है और शाश्वत परम सत्य को प्राप्त कर लेता है। . 6.79. .",
+      "english": "By the practice of meditation one renounces the good deeds done to one’s dear ones and the evil deeds done to one’s unpleasant ones and attains the eternal Absolute Truth. . 6.79. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6f47617cd58f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "यदा भावेन भवति सर्वभावेषु निःस्पृहः ।तदा सुखं अवाप्नोति प्रेत्य चेह च शाश्वतम् । । ६.८० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब कोई व्यक्ति ध्यान द्वारा सभी प्राणियों की इच्छा से रहित हो जाता है तो उसे यहां और मृत्यु के बाद भी शाश्वत सुख प्राप्त होता है। 6.80. .",
+      "english": "When one becomes devoid of desire for all beings by meditation he attains eternal happiness both here and after death . 6.80. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "038a37a6d9aa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "अनेन विधिना सर्वांस्त्यक्त्वा सङ्गाञ् शनैः शनैः ।सर्वद्वन्द्वविनिर्मुक्तो ब्रह्मण्येवावतिष्ठते । । ६.८१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस विधि से व्यक्ति धीरे-धीरे सभी आसक्तियों को त्याग देता है और सभी द्वंद्वों से मुक्त हो जाता है और परम सत्य को प्राप्त कर लेता है। 6.81. .",
+      "english": "By this method one gradually gives up all attachments and is freed from all dualities and attains to the Absolute Truth . 6.81. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cceefe832c43",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 82,
       "sanskrit": "ध्यानिकं सर्वं एवैतद्यदेतदभिशब्दितम् ।न ह्यनध्यात्मवित्कश्चित्क्रियाफलं उपाश्नुते । । ६.८२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो कुछ भी ध्यानमय बताया गया है वह ध्यानात्मक है। कोई भी व्यक्ति जो आंतरिक आत्मा को नहीं जानता वह अपने कर्मों का फल नहीं भोगता। . 6.82. .",
+      "english": "Everything that is described as meditative is meditative. No one who does not know the inner self enjoys the fruits of his actions. . 6.82. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b295a47fd82e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 83,
       "sanskrit": "अधियज्ञं ब्रह्म जपेदाधिदैविकं एव च ।आध्यात्मिकं च सततं वेदान्ताभिहितं च यत् । । ६.८३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यक्ति को वेदांत में वर्णित आदि-यज्ञ, आदि-दिव्य और आदि-दिव्य वेदों का निरंतर जप करना चाहिए। . 6.83. .",
+      "english": "One should constantly chant the Adhi-yajña, the Adhi-divine and the Adhi-divine Vedas, as described in the Vedānta. . 6.83. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d3c15d3c05ce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 84,
       "sanskrit": "इदं शरणं अज्ञानां इदं एव विजानताम् ।इदं अन्विच्छतां स्वर्गं इदं आनन्त्यं इच्छताम् । । ६.८४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह अज्ञानियों का आश्रय है, और यह उन लोगों के लिए एकमात्र आश्रय है जो इसे खोजते हैं, और यह उन लोगों के लिए स्वर्ग है जो अनंत काल की इच्छा रखते हैं। . 6.84. .",
+      "english": "This is the refuge of the ignorant, and this is the only refuge for those who seek it, and this is the heaven for those who desire eternity. . 6.84. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6df9ad498937",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 85,
       "sanskrit": "अनेन क्रमयोगेन परिव्रजति यो द्विजः ।स विधूयेह पाप्मानं परं ब्रह्माधिगच्छति । । ६.८५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक ब्राह्मण जो अनुक्रमिक योग के इस मार्ग का अनुसरण करता है वह इस दुनिया में सभी पापों से मुक्त हो जाता है और सर्वोच्च सत्य को प्राप्त कर लेता है। 6.85. .",
+      "english": "A brāhmaṇa who follows this path of sequential yoga is freed from all sinful reactions in this world and attains the Supreme Absolute Truth . 6.85. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "75edd6775620",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 86,
       "sanskrit": "एष धर्मोऽनुशिष्टो वो यतीनां नियतात्मनाम् ।वेदसंन्यासिकानां तु कर्मयोगं निबोधत । । ६.८६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिन तपस्वियों ने अपनी इंद्रियों को वश में कर लिया है और जिन्होंने वेदों का त्याग कर दिया है, कृपया मुझसे कर्म के धार्मिक सिद्धांतों को सुनें। . 6.86. .",
+      "english": "For those ascetics who have controlled their senses and who have renounced the Vedas, please hear from me the religious principles of karma. . 6.86. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "65e6e919f170",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 87,
       "sanskrit": "ब्रह्मचारी गृहस्थश्च वानप्रस्थो यतिस्तथा ।एते गृहस्थप्रभवाश्चत्वारः पृथगाश्रमाः । । ६.८७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्मचारी, गृहस्थ, वनवासी और संन्यासी, गृहस्थ से उत्पन्न होने वाले चार अलग-अलग आश्रम हैं। 6.87. .",
+      "english": "The brahmachari the householder the forest dweller and the ascetic are the four distinct āśramas originating from the householder . 6.87. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "34ce48964d6f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 88,
       "sanskrit": "सर्वेऽपि क्रमशस्त्वेते यथाशास्त्रं निषेविताः ।यथोक्तकारिणं विप्रं नयन्ति परमां गतिम् । । ६.८८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये सभी शास्त्रों के अनुसार क्रम से परोसे जाते हैं और ब्राह्मण को सर्वोच्च गंतव्य तक ले जाते हैं जो उसके लिए निर्धारित अनुष्ठान करता है। 6.88. .",
+      "english": "All these are served in order according to the scriptures and lead the brāhmaṇa who performs the rituals as prescribed to him to the supreme destination . 6.88. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2a4b13947ff7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 89,
       "sanskrit": "सर्वेषां अपि चैतेषां वेदस्मृतिविधानतः ।गृहस्थ उच्यते श्रेष्ठः स त्रीनेतान्बिभर्ति हि । । ६.८९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन सबके बीच वेदों और स्मृतियों के अनुसार गृहस्थ को सर्वश्रेष्ठ कहा गया है क्योंकि वह इन तीनों का पालन करता है। . 6.89. .",
+      "english": "Among all these, according to the Vedas and Smritis, the householder is said to be the best because he maintains these three. . 6.89. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fa2f54d9bfcc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 90,
       "sanskrit": "यथा नदीनदाः सर्वे सागरे यान्ति संस्थितिम् ।तथैवाश्रमिणः सर्वे गृहस्थे यान्ति संस्थितिम् । । ६.९० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस प्रकार सभी नदियाँ और झरने समुद्र में अपने स्थान पर चले जाते हैं, उसी प्रकार सभी तपस्वी अपने घर में अपने स्थान पर चले जाते हैं। 6.90. .",
+      "english": "Just as all rivers and streams go to their place in the ocean so all the ascetics go to their place in the household . 6.90. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "97a452f76d00",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 91,
       "sanskrit": "चतुर्भिरपि चैवैतैर्नित्यं आश्रमिभिर्द्विजैः ।दशलक्षणको धर्मः सेवितव्यः प्रयत्नतः । । ६.९१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन चारों आश्रमों और ब्राह्मणों को प्रतिदिन परिश्रमपूर्वक दस प्रकार के धार्मिक सिद्धांतों का अभ्यास करना चाहिए। 6.91. .",
+      "english": "These four āśramas and the brāhmaṇas should daily practice the tenfold religious principles with diligence . 6.91. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ea9f67ac0c68",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 92,
       "sanskrit": "धृतिः क्षमा दमोऽस्तेयं शौचं इन्द्रियनिग्रहः ।धीर्विद्या सत्यं अक्रोधो दशकं धर्मलक्षणम् । । ६.९२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धैर्य क्षमा संयम चोरी पवित्रता इंद्रियों का संयम बुद्धि ज्ञान सत्यता क्रोध से मुक्ति ये धर्म के दस लक्षण हैं। 6.92. .",
+      "english": "patience forgiveness restraint stealing purity restraint of the senses intelligence knowledge truthfulness freedom from anger are the ten characteristics of religion . 6.92. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6e3d28f5db29",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 93,
       "sanskrit": "दश लक्षणानि धर्मस्य ये विप्राः समधीयते ।अधीत्य चानुवर्तन्ते ते यान्ति परमां गतिम् । । ६.९३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो ब्राह्मण धर्म के दस लक्षणों का अध्ययन करते हैं और उनका पालन करते हैं, वे सर्वोच्च गति को प्राप्त करते हैं। 6.93. .",
+      "english": "The brāhmaṇas who study the ten characteristics of religion and follow them attain the supreme destination . 6.93. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "958473d3410b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 94,
       "sanskrit": "दशलक्षणकं धर्मं अनुतिष्ठन्समाहितः ।वेदान्तं विधिवच्छ्रुत्वा संन्यसेदनृणो द्विजः । । ६.९४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो ब्राह्मण दस गुना धार्मिक सिद्धांतों का एकाग्रता के साथ पालन करता है, उसे निर्धारित अनुष्ठानों के अनुसार वेदांत सुनना चाहिए और ऋण का त्याग करना चाहिए। 6.94. .",
+      "english": "A brāhmaṇa who observes the tenfold religious principles with concentration should hear the Vedanta in accordance with the prescribed rituals and renounce debt . 6.94. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "805ddfbe7b97",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 95,
       "sanskrit": "संन्यस्य सर्वकर्माणि कर्मदोषानपानुदन् ।नियतो वेदं अभ्यस्य पुत्रैश्वर्ये सुखं वसेत् । । ६.९५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनुष्य को सभी भौतिक गतिविधियों का त्याग कर देना चाहिए और अपने कर्मों की बुराइयों को दूर कर देना चाहिए। मनुष्य को नियमित रूप से वेदों का अध्ययन करना चाहिए और अपने पुत्रों के ऐश्वर्य में सुखपूर्वक रहना चाहिए। . 6.95. .",
+      "english": "One should renounce all material activities and remove the evils of his actions. One should study the Vedas regularly and live happily in the opulence of his sons. . 6.95. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "76bae5785f3b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 96,
       "sanskrit": "एवं संन्यस्य कर्माणि स्वकार्यपरमोऽस्पृहः ।संन्यासेनापहत्यैनः प्राप्नोति परमं गतिम् । । ६.९६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार अपने कर्मों का त्याग करने के बाद वह अपने कर्मों की इच्छा से पूरी तरह मुक्त हो जाता है और त्याग के द्वारा वह सर्वोच्च गंतव्य को प्राप्त कर लेता है। 6.96. .",
+      "english": "Having thus renounced his actions he is completely free from desire for his own work and by renunciation he attains the supreme destination . 6.96. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a28cd32d0523",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 97,
       "sanskrit": "एष वोऽभिहितो धर्मो ब्राह्मणस्य चतुर्विधः ।पुण्योऽक्षयफलः प्रेत्य राज्ञां धर्मं निबोधत । । ६.९७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मैंने आपको ब्राह्मण के चार प्रकार के धार्मिक कर्तव्यों का वर्णन किया है जो पवित्र और अक्षय हैं, कृपया मुझसे मृत्यु के बाद राजाओं के धार्मिक कर्तव्यों को सुनें। 6.97. .",
+      "english": "I have described to you the four kinds of religious duties of a brāhmaṇa which are pious and inexhaustible Please hear from me the religious duties of kings after death . 6.97. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "89df77a63cf6",
+      "translationVersion": "mt-gtx-v1"
     }
   ],
-  "totalVerses": 97
+  "totalVerses": 97,
+  "lastTranslatedAt": "2026-12-24T14:10:13.910Z"
 }
