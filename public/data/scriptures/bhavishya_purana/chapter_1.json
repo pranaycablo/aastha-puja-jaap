@@ -7,99 +7,126 @@
   "sourceTitle": "भविष्यपुराणम्",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T09:13:18.731Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 13,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "{{header | title = | author = वेदव्यासः | translator = | section = | previous = | next = | year = | notes = }}॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "{{हेडर | शीर्षक = | लेखक = वेदव्यास | अनुवादक = | अनुभाग = | पिछला = | अगला = | वर्ष = | नोट्स = }}.",
+      "english": "{{header | title = | author = Vedavyasa | translator = | section = | previous = | next = | year = | notes = }}.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c94c1629912d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "type=fulltext prefix=भविष्यपुराणम् break=no width=10 searchbuttonlabel=भविष्यपुराणम् शोधः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रकार=पूर्णपाठ उपसर्ग=भविष्य का विराम=कोई चौड़ाई नहीं=10 सर्चबटनलेबल=भविष्य की खोज।",
+      "english": "type=fulltext prefix=future break=no width=10 searchbuttonlabel=future search.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b70aa1353e88",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "१. पर्व १ (ब्राह्मपर्व)॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "1.पर्व 1 (ब्राह्मपर्व)।",
+      "english": "1. Parva 1 (Brahmaparva).",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a26070338b0a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "२.१. पर्व २ (मध्यमपर्व)/भागः १॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "2.1. भाग 2 (मध्य भाग)/भाग",
+      "english": "2.1. Part 2 (Middle Part)/Part",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "789eff8e784f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "२.२. पर्व २ (मध्यमपर्व)/भागः २॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "2.2. भाग 2 (मध्य भाग)/भाग",
+      "english": "2.2. Part 2 (Middle Part)/Part",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d06f06ad7628",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "२.३. पर्व २ (मध्यमपर्व)/भागः ३॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "2.3. भाग 2 (मध्य भाग)/भाग",
+      "english": "2.3. Part 2 (Middle Part)/Part",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "662256821352",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "३.१. पर्व ३ (प्रतिसर्गपर्व)/खण्डः १॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "3.1. भाग 3 (पूर्वव्यापी भाग)/खंड।",
+      "english": "3.1. Part 3 (Retrospective Part)/Vol.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "01743bd27f7c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "३.२. पर्व ३ (प्रतिसर्गपर्व)/खण्डः २॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "3.2. भाग 3 (पूर्वव्यापी भाग)/खंड।",
+      "english": "3.2. Part 3 (Retrospective Part)/Vol.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "852a2b81afce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "३.३. पर्व ३ (प्रतिसर्गपर्व)/खण्डः ३॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "3.3. भाग 3 (पूर्वव्यापी भाग)/खंड।",
+      "english": "3.3. Part 3 (Retrospective Part)/Vol.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c0226564014d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "३.४. पर्व ३ (प्रतिसर्गपर्व)/खण्डः ४॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "3.4. भाग 3 (पूर्वव्यापी भाग)/खंड।",
+      "english": "3.4. Part 3 (Retrospective Part)/Vol.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d3a5ee008f3d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "४. पर्व ४ (उत्तरपर्व)॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "4. पर्व 4 (उत्तरपर्व)।",
+      "english": "4. Parva 4 (Uttarparva).",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1b5163553bc7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "श्री भविष्यमहापुराणस्य एकल फाईल स्रोतः-॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "श्री भविष्य महापुराण का एकल फ़ाइल स्रोत-॥",
+      "english": "Single file source of Sri Bhavishya Mahapurana-॥",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c7eb0ca5589c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "[https://drive.google.com/drive/folders/0BxohHGWivCd7ZG1KNkZNSmNhREk?usp=sharing भविष्य पुराणम्]॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "[https://drive.google.com/drive/folders/0BxohHGWivCd7ZG1KNkZNSmNhREk?usp=sharing भविष्य पुराण]",
+      "english": "[https://drive.google.com/drive/folders/0BxohHGWivCd7ZG1KNkZNSmNhREk?usp=sharing Future Purana]",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c1dca9a9bc88",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:09:52.606Z"
 }

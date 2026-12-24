@@ -7,99 +7,126 @@
   "sourceTitle": "अध्यात्मरामायणम्",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T12:14:03.322Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 13,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "आनन्दमूर्तिरचलः परिणामहीनो मायागुणाननुगतो हि तथा विभाति ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आनंद की मूर्ति अचल है, परिणामों से रहित है और भ्रम के गुणों का पालन करती है।",
+      "english": "The idol of bliss is unmoving, devoid of consequences, and follows the modes of illusion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e1c408509c51",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "ततो रामः स्वयं प्राह हनूमन्तमुपस्थितम् . शृणुतत्त्वम् प्रवक्ष्यामि ह्यात्मानात्मपरात्मनाम् .. ४४.. आकाशस्य यथा भेदस्त्रिविधो दृश्यते महान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राम ने स्वयं हनुमान से कहा, सुनो, अब मैं स्वयं के और दूसरे स्वयं के सत्य की घोषणा करूंगा।",
+      "english": "Then Rama himself spoke to Hanuman Hear now I shall declare the truth of the Self of the Self and of the other Self.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "658f8d3ade0d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "जलाशये महाकाशस्तदवच्छिन्न एव हि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जलाशय का विशाल स्थान इससे अलग हो गया है",
+      "english": "The vast space in the reservoir is separated from it",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "08e780ea5fdc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "प्रतिबिंबाख्यमपरं दृश्यते त्रिविधं नभः .. ४५.. बुद्ध्यवच्छिन्नचैतन्यमेकं पूर्णमथापरम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रतिबिम्ब नामक दूसरा आकाश तीन प्रकार से देखा जाता है।।45।।एक चेतना बुद्धि से अलग और दूसरी पूर्ण।",
+      "english": "Another sky called the reflection is seen in three kinds .. 45.. One consciousness separated from the intellect and another full.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8a9cb1f322b8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "आभासस्त्वपरं बिम्बभूतमेवं त्रिधा चितिः .. ४६.. साभासबुद्धेः कर्तृत्वमविच्छिन्नेऽविकारिणि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन भ्रम दूसरा है, जो छवि है, और इस प्रकार चेतना तीन भागों में विभाजित है।",
+      "english": "But the illusion is the other, which is the image, and thus the consciousness is divided into three parts.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5e272173758e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "साक्षिण्यारोप्यते भ्रान्त्या जीवत्वंच तथा बुधैः .. ४७.. आभासस्तु मृषा बुद्धिरविद्याकार्यमुच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसे भ्रम द्वारा साक्षी के लिए और जीवन के लिए जिम्मेदार ठहराया जाता है, और इसलिए बुद्धिमानों द्वारा .. 47.. लेकिन भ्रम झूठा है; बुद्धि को अज्ञान का कार्य कहा गया है।",
+      "english": "It is attributed to the witness by delusion and to life, and so by the wise .. 47.. But illusion is false; intellect is said to be the work of ignorance.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "91b600c8acd2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "अविच्छिन्नं तु तद्ब्रह्म विच्छेदस्तु विकल्पतः .. ४८.. अविच्छिन्नस्य पूर्णेन एकत्वं प्रतिपाद्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "परन्तु वह ब्रह्म पृथक् नहीं है; लेकिन विकल्प से अलगाव.",
+      "english": "But that Brahman is unseparated; but separation from the alternative.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "362c90d22f9f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "तत्त्वमस्यादिवाक्यैश्च साभासस्याहमस्तथा .. ४९.. ऐक्यज्ञानं यदोत्पन्नं महावाक्येन चात्मनोः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसका और मूल कथन का तथा भ्रम का भी सत्य है और मैं भी हूं।।49।।एकत्व का ज्ञान जो आत्मा के महान कथन से उत्पन्न होता है।",
+      "english": "The truth of this and of the original statements and of the illusion and also I am .. 49.. The knowledge of unity which arises from the great statement of the Self.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1acbb1deceee",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "तदाविद्या स्वकार्यैश्च नश्यत्येव न संशयः .. ५०.. एतद्विज्ञाय मद्भक्तो मद्भावायोपपद्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब अज्ञान निःसंदेह अपने ही कर्मों से नष्ट हो जाता है। 50.. यह जानकर मेरा भक्त मेरे स्वरूप को प्राप्त हो जाता है।",
+      "english": "Then ignorance is undoubtedly destroyed by its own actions. 50.. Knowing this, My devotee attains to My Being.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "085593fffd0c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "मद्भक्तिविमुखानां हि शास्त्रगर्तेष्य् मुह्यताम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो लोग मेरी भक्ति से विमुख हैं, उन्हें धर्मग्रंथों के गड्ढ़ों में फँसने दो।",
+      "english": "For those who are averse to My devotion, let them be deluded in the pits of the scriptures.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "12d775309101",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "न ज्ञानं न च मोक्षः स्यात्तेषां जन्मशतैरपि .. ५१.. इदं रहस्यं हृदयं ममात्मनो मयैव साक्षात्कथितं तवानघ . मद्भक्तिहीनाय शठाय न त्वया दातव्यमैन्द्रादपि राज्यतोऽधिकम् .. ५२.. श्रीमहादेव उवाच- एतत्तेऽभिहितं देवि श्रीरामहृदयं मया॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सैकड़ों जन्मों तक भी उन्हें न तो ज्ञान होगा और न ही मोक्ष।।51।।मैंने अपनी आत्मा के इस गुप्त हृदय से सीधे कहा है कि मेरी भक्ति से रहित धोखेबाज मनुष्य को तुम्हें राज्य से अधिक, यहां तक ​​कि इंद्र को भी, राज्य से अधिक नहीं देना चाहिए।",
+      "english": "They will have neither knowledge nor salvation even in hundreds of births .. 51.. This secret heart of my soul I have told you directly To a deceitful man devoid of devotion to Me you should not give more than the kingdom even to Indra.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "51b7ba0f0965",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "अतिगुह्यतमं हृद्यं पवित्रं पापशोधनम् .. ५३.. साक्षाद्रामेण कथितं सर्ववेदान्तसंग्रहम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अत्यंत गुप्त, परम हृदयमय, पवित्र, पापों को शुद्ध करने वाला, 53.. स्वयं राम द्वारा वर्णित, सभी वेदान्तों का संग्रह।",
+      "english": "Very secret, most heartfelt, pure, purifier of sins, 53.. narrated by Rama himself, the collection of all Vedantas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9abe90bc445c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "यः पठेत्सततं भक्त्या स मुक्तो नात्र संशयः .. ५४.. ब्रह्महत्यादि पापानि बहुजन्मार्जितान्यपि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो कोई भी इसे भक्तिपूर्वक पढ़ता है वह निस्संदेह ब्रह्म-हत्या जैसे पापों से मुक्त हो जाता है, यहाँ तक कि कई जन्मों में अर्जित पापों से भी।",
+      "english": "He who ever recites it with devotion is undoubtedly liberated from sins like brahma-hatya, even those earned in many births.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f0287041a7d8",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:09:31.654Z"
 }

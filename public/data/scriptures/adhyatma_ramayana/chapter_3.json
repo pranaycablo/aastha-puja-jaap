@@ -7,99 +7,126 @@
   "sourceTitle": "अध्यात्मरामायणम्",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T12:14:03.321Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 13,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "अत्रोत्तरं किं विदितं भवद्भिस्तद् ब्रूत मे संशयभेदि वाक्यम् ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आप इस प्रश्न का उत्तर क्या जानते हैं? कृपया मुझे वे वचन बताइये जिससे मेरा संदेह दूर हो जाए।",
+      "english": "What do you know of the answer to this question? Please tell me the words that dispel my doubts.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c1414a8aabf0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "श्रीमहादेव उवाच- धन्यासि भक्तासि परात्मनस्त्वं यज्ज्ञातुमिच्छा तव रामतत्त्वम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान महादेव ने कहा: तुम धन्य हो, परमात्मा के भक्त; क्योंकि आप राम के परम सत्य को जानना चाहते हैं।",
+      "english": "Lord Mahadeva said: Blessed art thou, devotee of the Supreme Soul; for thou desirest to know the Absolute Truth of Rama.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "137f77aecd7d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "पुरा न केनाप्यभिचोदितोऽहं वक्तुं रहस्यं परमं निगूढम् ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अतीत में, किसी ने भी मुझसे आपको कोई ऐसा रहस्य बताने का आग्रह नहीं किया था जो बेहद छिपा हुआ था।",
+      "english": "In the past, no one had ever urged me to tell you a secret that was supremely hidden.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5d4939fc6816",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "त्वयाद्य भक्त्या परिनोदितोऽहं वक्ष्ये नमस्कॄत्य रघूत्तमं ते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तुम्हारी भक्ति से उत्साहित होकर मैं अब रघुवंश के श्रेष्ठ लोगों को प्रणाम करके तुम्हें यह बात बताऊंगा",
+      "english": "Encouraged by your devotion I shall now offer obeisances to you best of the Raghu dynasty and tell you this",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "27e55d284b2d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "रामः परात्मा प्रकृतेरनादिरानन्द एकः पुरुषोत्तमो हि ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राम परमात्मा हैं, प्रकृति का अनादि आनंद हैं, और एकमात्र सर्वोच्च व्यक्तित्व हैं।",
+      "english": "Rama is the Supreme Soul, the beginningless bliss of nature, and the one Supreme Personality of Godhead.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cd20fc5ff541",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "स्वमायया कृत्स्नमिदं हि सृष्ट्वा नभोवदन्तर्बहिरास्थितो यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जिसने अपनी माया से इस संपूर्ण जगत की रचना की है, वह आकाश की तरह भीतर और बाहर निवास करता है।",
+      "english": "He who, having created this whole by His own illusory energy, dwells within and without, like the sky.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "77f4acb64332",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "सर्वान्तरस्थोऽपि निगूढ आत्मा स्वमायया सृष्टमिदं विचष्टे ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "छिपा हुआ आत्मा, जो हर चीज़ के भीतर स्थित है, अपनी ही मायावी ऊर्जा द्वारा निर्मित इस ब्रह्मांड को देखता है।",
+      "english": "The hidden Self, who is situated within everything, sees this universe created by His own illusory energy.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5dc076fda271",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "जगन्ति नित्यं परितो भ्रमन्ति यत्सन्निधौ चुम्बकलोहवद्धि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसकी उपस्थिति में सभी संसार चुम्बक और लोहे की तरह उसके चारों ओर घूमते रहते हैं।",
+      "english": "The worlds ever revolve around Him in His presence like magnets and iron.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fe5534812d4d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "एतन्न जानन्ति विमूढचित्ताः स्वाविद्यया संवृतमानसा ये ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिनके मन अपने ही अज्ञान से ढके हुए हैं, वे यह नहीं जानते।",
+      "english": "Those whose minds are covered by their own ignorance do not know this.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "19f2394cf62e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "स्वाज्ञानमप्यात्मनि शुद्धबु स्वारोपयन्तीह निरस्तमाये॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब भ्रम को अस्वीकार कर दिया जाता है, तो वे इस संसार में अपनी अज्ञानता का श्रेय भी स्वयं को, शुद्ध बुद्धि को देते हैं।",
+      "english": "They attribute even their own ignorance to the Self, pure intelligence, in this world, when the illusion is rejected.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6cef44bb09fa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "संसारमेवानुसरन्ति ते वै पुत्रादिसक्ताः पुरुकर्मयुक्ताः ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो लोग भौतिक संसार का पालन करते हैं वे अपने पुत्रों और अन्य कर्मों से जुड़े रहते हैं और कई गतिविधियों में लगे रहते हैं।",
+      "english": "Those who follow the material world are attached to their sons and other deeds and are engaged in many activities.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "37759a0a610a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "यथाऽप्रकाशो न तु विद्यते रवौ ज्योतिःस्वभावे परमेश्वरे तथा . विशुद्धविज्ञानघने रघूत्तमेऽविद्या कथं स्यात्परतः परात्मनि .. २१.. यथा हि चाक्ष्णा भ्रमता गृहादिकं विनष्टदृष्टेर्भ्रमतीव दृश्यते . तथैव देहेन्द्रियकर्तुरात्मनः कृते परेऽध्यस्य जनो विमुह्यति .. २२.. नाहो न रात्रिः सवितुर्यथा भवेत् प्राकाशरूपाव्यभिचारतः क्वचित् . ज्ञानं तथाज्ञनमिदं द्वयं हरौ रामे कथं स्थास्यति शुद्धचिद्घने .. २३.. तस्मात्परानन्दमये रघूत्तमे विज्ञानरूपे हि न विद्यते तमः . अज्ञानसाक्षिण्यरविन्दलोचने मायाश्रयत्वान्न हि मोहकारणम् .. २४.. अत्र ते कथयिष्यामि रहस्यमपि दुर्लभम् . सीताराममरुत्सूनुसंवादं मोक्षसाधनम् .. २५.. पुरा रामायणे रामे रावणं देवकण्टकम् . हत्वा रणे रणश्लाघी सपुत्रबलवाहनम् .. २६.. सीतया सह सुग्रीवलक्ष्मणाभ्यां समन्वितः . अयोध्यामगमद्रामो हनूमत्प्रमुखैर्वृतः .. २७.. अभिषिक्तः परिवृतो वसिष्ठाद्यैर्महात्मभिः . सिंहासने समासीनः कोटिसूर्यसमप्रभः .. २८.. दृष्ट्वा तदा हनूमन्तं प्राञ्जलिं पुरतः स्थितम् . कृतकार्यं निराकाङ्क्षं ज्ञानापेक्षं महामतिम् .. २९.. रामः सीतामुवाचेदं ब्रूहि तत्त्वं हनूमते . निष्कल्मषोऽयं ज्ञानस्यपात्रंनो नित्यभक्तिमान् .. ३०.. तथेति जानकी प्राह तत्त्वं रामस्य निश्चितम् . हनूमते प्रपन्नाय सीता लोकविमोहिनी .. ३१.. सीतोवाच- रामं विद्धि परं ब्रह्म सच्चिदानन्दमद्वयम् . सर्वोपाधिविनिर्मुक्तं सत्तामात्रमगोचरम् .. ३२.. आनन्दं निर्मलं शान्तं निर्विकारं निरञ्जनम् . सर्वव्यापिनमात्मानं स्वप्रकाशमकल्मषम् .. ३३.. मां विद्धि मूलप्रकृतिं सर्गस्थित्यन्तकारिणीम् . तस्य सन्निधिमात्रेण सृजामीदमतन्द्रिता .. ३४.. तत्सान्निध्यान्मया सृष्टं तस्मिन्नारोप्यतेऽबुधैः . अयोध्यानगरे जन्म रघुवंशेऽतिनिर्मले .. ३५.. विश्वामित्रसहायत्वं मखसंरक्षणं ततः . अहल्याशापशमनं चापभङ्गो महेशितुः .. ३६.. मत्पाणिग्रहणं पश्चाभार्गवस्य मदक्षयः . अयोध्यानगरे वासो मया द्वादशवार्षिकः .. ३७.. दण्डकारण्यगमनं विराधवध एव च . मायामारीचमरणं मायासीताहृतिस्तथा .. ३८.. जटायुषो मोक्षलाभः कबन्धस्य तथैव च . शबर्याः पूजनं पश्चात्सुग्रीवेण समागमः .. ३९.. वालिनश्च वधः पश्चात्सीतान्वेषणमेव च . सेतुबन्धश्च जलधौ लङ्कायाश्च निरोधनम् .. ४०.. रावणस्य वधो युद्धे सुपुत्रस्य दुरात्मनः . विभीषणे राज्यदानं पुष्पकेण मया सह .. ४१.. अयोध्यागमनं पश्चाद्राज्ये रामाभिषेचनम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसे सूर्य में कोई प्रकाश नहीं है, वैसे ही भगवान की प्रकृति में कोई प्रकाश नहीं है, रघुत्तम में अज्ञान कैसे हो सकता है, जो शुद्ध ज्ञान में सघन है, और फिर सर्वोच्च आत्मा में, उसी प्रकार, जो व्यक्ति शरीर और इंद्रियों के कर्ता के लिए दूसरे का अध्ययन करता है, वह भ्रमित है। शुद्ध चेतना के बादल में हरि और राम में यह दोहरा ज्ञान और अज्ञान कैसे रह सकता है। अज्ञान का साक्षी भ्रम का कारण नहीं है क्योंकि यह कमल-नेत्र में भ्रम पर निर्भर करता है। 24.. यहां मैं तुम्हें एक रहस्य बताऊंगा जो दुर्लभ है सीतारामामृतसुनसंवादं मोक्षसाधनम्.. 25.. पुरानी रामायण में, राम देवताओं के कांटे हैं। युद्ध में अपने बेटे और सेना के साथ योद्धा को मारना .. 26.. सीता और सुग्रीव और लक्ष्मण के साथ राम हनुमान और अन्य नेताओं से घिरे हुए अयोध्या गए .. 27.. अभिषेक और वशिष्ठ और अन्य महान पुरुषों से घिरे हुए सिंहासन पर बैठे, लाखों सूर्य की तरह उज्ज्वल .. 28.. तब हनुमान को अपने सामने हाथ जोड़कर खड़े देखा 29.. राम ने सीता से कहा, मुझे सच बताओ, हनुमान। ज्ञान का यह निष्कलंक पात्र हमारा सदैव समर्पित है .. 30.. तो जानकी ने कहा, राम का सत्य निश्चित है सीता, जिन्होंने हनुमान को आत्मसमर्पण किया, दुनिया को मोहित किया .. 31.. सीता ने कहा: राम को सर्वोच्च ब्रह्म, सच्चा आनंद, द्वैत के रूप में जानो। सर्वोपाधिविनिर्मुक्त सत्तमात्रमगोचरम् ।।32।।आनंदम निर्मलम् शांतम् निर्विकारम् निरंजनम् सर्वव्यापक आत्मा, स्वयं प्रकाशमान, निष्कलंक।।33।।मुझे मूल प्रकृति, सृजन, अस्तित्व और विनाश का कारण जानो। मैं बिना आलस्य के उनकी उपस्थिति में ही इसकी रचना करता हूं.. 34.. मैंने उनकी उपस्थिति में जो कुछ बनाया है, उसका श्रेय उन मूर्खों को नहीं दिया जाता है, जिनका जन्म अयोध्या में रघु के परम पवित्र वंश में हुआ था.. 35.. विश्वामित्र की सहायता करना और यज्ञ की रक्षा करना, अहल्या के श्राप का निवारण, महान स्वामी के धनुष का टूटना, मैं बारह वर्षों तक अयोध्या में रहा हूं.. 37.. मैंने दंडक वन में जाकर विराध माया का वध किया है. मारीच की मृत्यु और माया द्वारा सीता का हरण.. 38.. जटायु की मोक्ष प्राप्ति और कबंध की सबरी की पूजा के बाद सुग्रीव से मिलन.. 39.. और बाली का वध और उसके बाद सीता की खोज पुल का निर्माण और लंका की सीलिंग.. 40.. दुष्टात्मा के अच्छे पुत्र द्वारा युद्ध में रावण का वध पुष्पक और मेरे साथ विभीषण को राज्य देना ।।41।।अयोध्या आगमन और राम का राज्याभिषेक",
+      "english": "Just as there is no light in the sun , there is no light in the nature of God How can there be ignorance in the Raghuttama, who is dense in pure knowledge, and then in the Supreme Self Similarly, the person who studies the other for the sake of the doer of the body and senses is deluded How can this twofold knowledge and ignorance remain in Hari and Rama in the cloud of pure consciousness The witness of ignorance is not the cause of delusion because it relies on illusion in the lotus-eyed .. 24.. Here I will tell you a secret that is rare Sitaramamarutsunusamvadam mokshasadhanam .. 25.. In the old Ramayana, Rama is the thorn of the gods. killing in battle the warrior with his son and army .. 26.. accompanied by Sita and Sugriva and Lakshmana Rama went to Ayodhya surrounded by Hanuman and other leaders .. 27.. anointed and surrounded by Vasishta and other great men Seated on the throne, radiant like a million suns .. 28.. Seeing then Hanuman standing before him with folded hands 29.. Rama said to Sita, Tell me the truth, Hanuman. This immaculate vessel of knowledge is our ever-devoted .. 30.. So said Janaki, the truth of Rama is certain Sita, who surrendered to Hanuman, bewitched the world .. 31.. Sita said: Know Rama as the Supreme Brahman, the True Bliss, the Dual. Sarvopadhivinirmukta sattamatramagocharam .. 32.. Anandam nirmalam shaantam nirvikaram nirajanam All-pervading Self, self-illuminating, immaculate .. 33.. Know Me as the root nature, the cause of creation, existence and destruction. I create this without laziness in His presence alone .. 34.. What I have created in His presence is not attributed to Him by the foolish Born in Ayodhya in the most pure dynasty of Raghu .. 35.. Assisting Vishvamitra and protecting the sacrifice then The relief of the curse of Ahalya, the breaking of the bow of the great lord I have lived in Ayodhya for twelve years .. 37.. I have gone to the Dandaka forest and killed Viradha Maya Maricha's death and Maya's abduction of Sita .. 38.. Jatayu's attainment of salvation and Kabandha's After the worship of Sabari, the meeting with Sugriva .. 39.. and the killing of Vali and the search for Sita afterwards The construction of the bridge and the sealing of Lanka .. 40.. The killing of Ravana in battle by the good son of the evil spirit Giving the kingdom to Vibhishana with Pushpaka and me .. 41.. Arrival in Ayodhya and coronation of Rama in the kingdom",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4925d5acbb7d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "एवमादीनि कर्माणि मयैवाचरितान्यपि आरोपयन्ति रामेऽस्मिन्निर्विकारेऽखिलात्मनि .. ४२.. रामो न गच्छति न तिष्ठति नानुशोचत्याकाङ्क्षते त्यजति नो न करोति किञ्चित्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यहां तक ​​कि मेरे द्वारा किए गए ये और अन्य कार्य भी संपूर्ण ब्रह्मांड की परिवर्तनहीन आत्मा में राम के लिए जिम्मेदार हैं",
+      "english": "Even these and other actions performed by me are attributed to Rama in the transformationless Self of the entire universe",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c1643fec7dc0",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:09:03.810Z"
 }
