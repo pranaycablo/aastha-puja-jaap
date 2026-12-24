@@ -7,162 +7,207 @@
   "sourceTitle": "श्वेताश्वतरोपनिषत्/चतुर्थः अध्यायः",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:21:59.941Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 22,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "य एकोऽवर्णो बहुधा शक्तियोगाद्वर्णाननेकान्निहितार्थो दधाति । विचैति चान्ते विश्वमादौ च देवः स नो बुद्ध्या शुभया संयुनक्तु॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अनेक प्रकार से शक्तियों के संयोजन से एक अवर्ण में अनेक वर्णों का अन्तर्निहित अर्थ होता है। वह ईश्वर जो अंत में और आरंभ में ब्रह्मांड की खोज करता है, हमें अपनी शुभ बुद्धि से एकजुट करे।",
+      "english": "By the combination of powers in many ways, the one non-varṇa has the inherent meaning of many characters. May that God who searches the universe at the end and at the beginning unite us with His auspicious intellect.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f58b2c9019ff",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "तदेवाग्निस्तदादित्यस्तद्वायुस्तदु चन्द्रमाः । तदेव शुक्रं तद्ब्रह्म तदापस्तत्प्रजापतिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वही अग्नि है, वही सूर्य है, वही वायु है, वही चंद्रमा है। वह शुक्र है; वह ब्रह्म है; वह जल है; वह है प्रजापति.",
+      "english": "That is the fire, that is the sun, that is the air, that is the moon. That is Venus; that is Brahman; that is water; that is Prajapati.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "59262078299f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "त्वं स्त्री पुमानसि त्वं कुमार उत वा कुमारी । त्वं जीर्णो दण्डेन वञ्चसि त्वं जातो भवसि विश्वतोमुखः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आप एक महिला, एक पुरुष, एक युवा पुरुष या एक युवा महिला हैं। तू थका हुआ है, तू छड़ी से धोखा देता है, तू जन्मजात है, तू सर्वमुखी है।",
+      "english": "You are a woman, a man, a young man or a young woman. Thou art worn out, Thou cheatest with a rod, Thou art born, Thou art all-faced.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b30ed41a5877",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "नीलः पतङ्गो हरितो लोहिताक्षस्तडिद्गर्भ ऋतवः समुद्राः । अनादिमत्त्वं विभुत्वेन वर्तसे यतो जातानि भुवनानि विश्वा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नीला कीट हरा है, लाल आँखें बिजली की चमक हैं, ऋतुएँ समुद्र हैं। अनादि होने के कारण, आप सर्वशक्तिमान के रूप में अस्तित्व में हैं, जिनसे संसार और ब्रह्माण्डों का जन्म हुआ है।",
+      "english": "The blue moth is green, the red eyes are lightning bolts, the seasons are the seas. Being without beginning, Thou existest as the Almighty, from Whom the worlds and the universes are born.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "99a5d1a1fa32",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "अजामेकां लोहितशुक्लकृष्णां बह्वीः प्रजाः सृजमानां सरूपाः । अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक बकरी, लाल, सफ़ेद और काली, ने एक ही रूप की कई प्रजातियाँ बनाईं। अजन्मा अकेला, बलिदान का आनंद लेते हुए, लेटा रहता है; दूसरा अजन्मा अपने द्वारा प्राप्त आनंद को त्याग देता है।",
+      "english": "One goat, red, white and black, created many species of the same form. The unborn alone, enjoying the sacrifice, lies down; another unborn gives up the enjoyment enjoyed by her.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2fe502bb1a07",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्योऽभिचाकशीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दो गरुड़ अपने मित्र के साथ मिलकर उसी वृक्ष से लिपट गये। उनमें से एक अंजीर के पेड़ का स्वाद चखता है जबकि दूसरा उसे खाता है",
+      "english": "Two Garudas, together with their friend, embraced the same tree. One of them tastes the fig tree while the other eats it",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6e2a9f3078d4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः । जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसी वृक्ष में डूबा हुआ मनुष्य हतप्रभ होता है और अनियंत्रित रूप से विलाप करता है। जब वह किसी अन्य को, इस भगवान की महिमा से जुड़ा हुआ देखता है, तो वह दुःख से मुक्त हो जाता है।",
+      "english": "A man who is immersed in the same tree is bewildered and laments uncontrollably. When he sees another, the glory of this Lord, engaged, he is free from grief.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "15c56e6122b1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "ऋचो अक्षरे परमे व्योमन्यस्मिन्देवा अधि विश्वे निषेदुः । यस्तं न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समासते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋग्वेद सर्वोच्च आकाश में है, और देवता उसके ऊपर ब्रह्मांड में निवास करते हैं। जो उसे नहीं जानता, वह क्या करेगा? जो उसे जानता है, वह संक्षेप में बताता है।",
+      "english": "The Ṛg Veda is in the supreme sky, and the demigods dwell in the universe above it. He who does not know Him, what will he do? He who knows Him, these summarize.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "088470b7ebc1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "छन्दांसि यज्ञाः क्रतवो व्रतानि भूतं भव्यं यच्च वेदा वदन्ति । अस्मान्मायी सृजते विश्वमेतत्तस्मिंश्चान्यो मायया सन्निरुद्धः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेदों में वेद, वेद, यज्ञ, यज्ञ, व्रत, भूत और भविष्य का वर्णन है। हमसे माया इस ब्रह्माण्ड की रचना करती है, और उसमें दूसरा माया द्वारा नियंत्रित होता है।",
+      "english": "The Vedas describe the Vedas, the Vedas, the sacrifices, the sacrifices, the vows, the past and the future. From us the illusory creates this universe, and in that another is restrained by the illusory.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bda2590f224c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "मायां तु प्रकृतिं विद्यान्मायिनं च महेश्वरम् । तस्यवयवभूतैस्तु व्याप्तं सर्वमिदं जगत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यक्ति को यह समझना चाहिए कि प्रकृति मायावी ऊर्जा है, और मायावी शक्ति ही भगवान है। परंतु यह संपूर्ण जगत उन प्राणियों से व्याप्त है जो इसके घटक हैं।",
+      "english": "One should understand that nature is the illusory energy, and that the illusory energy is the Supreme Lord. But this whole world is pervaded by the beings who are its components.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "68aadcad6983",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "यो योनिं योनिमधितिष्ठत्येको यस्मिन्निदं सं च विचैति सर्वम् । तमीशानं वरदं देवमीड्यं निचाय्येमां शान्तिमत्यन्तमेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वही जो गर्भ में रहता है, जिसमें यह संसार है और जो इसमें है, वही सब कुछ खोजता है। वह भगवान, वरदाता, देवताओं द्वारा पूजनीय, जिनकी मैं पूजा करता हूं, मैं इस परम शांति को प्राप्त करता हूं।",
+      "english": "He alone who dwells in the womb of the womb, in whom this world is and who is in it, searches for everything. That Lord, bestower of boons, worshipable by the gods, whom I worship, I attain to this supreme peace.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "02e931203cd5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "यो देवानां प्रभवश्चोद्भवश्च विश्वाधिपो रुद्रो महर्षिः । हिरण्यगर्भं पश्यत जायमानं स नो बुद्ध्या शुभया संयुनक्तु॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह देवताओं के मूल और उत्पत्तिकर्ता तथा ब्रह्मांड के स्वामी महान ऋषि रुद्र हैं। सुनहरे भ्रूण को जन्म लेते हुए देखो। वह हमें अपनी शुभ बुद्धि से एकजुट करें।",
+      "english": "He is the origin and origin of the demigods and the great sage Rudra, the lord of the universe. Behold the golden embryo being born. May He unite us with His auspicious intellect.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f2b49e11d64d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "यो देवानामधिपो यस्मिन्ल्लोका अधिश्रिताः । य ईशेऽस्य द्विपदश्चतुष्पदः कस्मै देवाय हविषा विधेम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह देवताओं के भगवान हैं और उन पर सभी संसार स्थित हैं। दो पैरों और चार पैरों वाला इस ब्रह्मांड का स्वामी कौन है? हम घी की आहुति किसे देंगे?",
+      "english": "He is the Lord of the demigods, and on Him all the worlds are situated. Who is the lord of this universe with two legs and four feet? To whom shall we offer oblations of ghee?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7fb99929a514",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "सूक्ष्मातिसूक्ष्मं कलिलस्य मध्ये विश्वस्य स्रष्टारमनेकरूपम् । विश्वस्यैकं परिवेष्टितारं ज्ञात्वा शिवं शान्तिमत्यन्तमेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कलियुग के मध्य में सूक्ष्म और अति सूक्ष्म अनेक रूपों में ब्रह्माण्ड का रचयिता है। उसे ब्रह्माण्ड को व्याप्त करने वाला जानकर, मनुष्य शुभता और परम शांति को प्राप्त करता है।",
+      "english": "The subtle and very subtle is the creator of the universe in many forms in the midst of the Kali-yuga. Knowing Him as the One encompassing the universe, one attains to auspiciousness and supreme peace.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3e093d1b17ab",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "स एव काले भुवनस्य गोप्ता विश्वाधिपः सर्वभूतेषु गूढः । यस्मिन्युक्ता ब्रह्मर्षयो देवताश्च तमेवं ज्ञात्वा मृत्युपाशांश्छिनत्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह समय में ब्रह्मांड का रक्षक है, ब्रह्मांड का स्वामी है और सभी प्राणियों में छिपा हुआ है। जिसमें ब्रह्मर्षि और देवता लगे हुए हैं, उसे जानकर वह मृत्यु के पाश को तोड़ देता है।",
+      "english": "He is the protector of the universe in time, the master of the universe, and is hidden in all beings. Knowing Him in Whom the Brahmarshis and the gods are engaged, he breaks the noose of death.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0d1c5b03dffe",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "घृतात्परं मण्डमिवातिसूक्ष्मं ज्ञात्वा शिवं सर्वभूतेषु गूढम् । विश्वस्यैकं परिवेष्टितारं ज्ञात्वा देवं मुच्यते सर्वपाशैः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह जानकर कि भगवान शिव सभी जीवित प्राणियों में छिपे हुए हैं, वे घी से परे घड़े के समान सूक्ष्म हैं। उस एक को ब्रह्माण्ड को आच्छादित करने वाला जानकर, वह भगवान के सभी पाशों से मुक्त हो जाता है।",
+      "english": "Knowing that Lord Śiva is hidden in all living beings, he is as subtle as a pot beyond ghee. Knowing the One as the enveloper of the universe, one is freed from all the noose of the Lord.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "84c9bd86deec",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "एष देवो विश्वकर्मा महात्मा सदा जनानां हृदये सन्निविष्टः । हृदा मनीषा मनसाभिक्लृप्तो य एतद् विदुरमृतास्ते भवन्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह परम भगवान, विश्वकर्मा, सभी मनुष्यों के हृदय में सदैव विद्यमान रहते हैं। मन ही हृदय है, मन ही मन है; जो लोग इसे जानते हैं वे अमर हो जाते हैं।",
+      "english": "This Supreme Personality of Godhead, Viśvakarmā, is always present in the hearts of all human beings. The mind is the heart, the mind is the mind; those who know this become immortal.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "774b17634cef",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "यदाऽतमस्तन्न दिवा न रात्रिर्न सन्नचासच्छिव एव केवलः । तदक्षरं तत्सवितुर्वरेण्यं प्रज्ञा च तस्मात्प्रसृता पुराणी॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब कोई अंधकार नहीं है, कोई दिन नहीं है, कोई रात नहीं है, कोई प्रकाश नहीं है, भगवान शिव ही एकमात्र हैं। वह अविनाशी है, वह सूर्यों में सर्वश्रेष्ठ है और उसी से प्राचीन ज्ञान उत्पन्न होता है।",
+      "english": "When there is no darkness, no day, no night, no light, Lord Śiva is the only one. That is the imperishable, that is the best of the suns, and from Him proceeds the ancient wisdom.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "adbd3c2cda0f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "नैनमूर्ध्वं न तिर्यञ्चं न मध्ये न परिजग्रभत् । न तस्य प्रतिमा अस्ति यस्य नाम महद्यशः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "न तो उस ने उसे ऊपर रखा, न उस के पार रखा, न उस ने उसे बीच में पकड़ा। जिसका नाम बहुत प्रसिद्ध है, उसके बराबर कोई नहीं है",
+      "english": "He did not hold it up, nor did he hold it across, nor did he hold it in the middle. There is no equal to him whose name is of great fame",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "caaffe55e3a9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "न संदृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनम् । हृदा हृदिस्थं मनसा य एनमेवं विदुरमृतास्ते भवन्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "न तो उसका स्वरूप दृष्टि में रहता है और न ही कोई उसे आंखों से देखता है। जो लोग उसे हृदय के भीतर, मन से जानते हैं, वे अमर हो जाते हैं।",
+      "english": "His form does not remain in sight nor does anyone see Him with the eyes Those who thus know Him with the heart within the heart, with the mind, become immortal.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a54785eb6a27",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "अजात इत्येवं कश्चिद्भीरुः प्रपद्यते । रुद्र यत्ते दक्षिणं मुखं तेन मां पाहि नित्यम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कोई इतना डरपोक होता है कि खुद को अजन्मा समझता है. हे रूद्र, अपने दाहिने मुख से सदैव मेरी रक्षा करो।",
+      "english": "Someone is so timid that he thinks he is unborn. O Rudra, by that which is Thy right mouth, ever protect me.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "be05e29dfe15",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "मा नस्तोके तनये मा न आयुषि मा नो गोषु मा न अश्वेषु रीरिषः । वीरान् मा नो रुद्र भामितोऽवधीर्हविष्मन्तः सदामित्त्वा हवामहे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे पुत्र, हम पर, हमारे बेटे पर, हमारे जीवन पर, हमारी गायों पर, या हमारे घोड़ों पर क्रोध मत करो। हे रूद्र, हे सुन्दरी, हम वीरों को मत मारो।",
+      "english": "Do not be angry with us, O son, in our son, in our life, in our cows, or in our horses. O Rudra, O beautiful one, do not kill us heroes.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f734be0e961f",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:28:49.293Z"
 }
