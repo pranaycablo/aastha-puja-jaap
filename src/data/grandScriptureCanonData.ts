@@ -251,6 +251,100 @@ export const CHANAKYA_NITI_BOOK: ScriptureBook = {
   ]
 };
 
+// Cloud-loaded Vedic Expansion Books (Brahmana, Aranyaka & Muktika Upanishads)
+const makeCloudVedicBook = (
+  id: string,
+  titleHi: string,
+  titleEn: string,
+  categoryKey: string,
+  categoryNameHi: string,
+  categoryNameEn: string,
+  icon: string,
+  badge: string,
+  verseText: string,
+  descriptionHi: string,
+  descriptionEn: string
+): ScriptureBook => ({
+  id,
+  titleHi,
+  titleEn,
+  categoryKey,
+  categoryNameHi,
+  categoryNameEn,
+  icon,
+  badge,
+  totalChaptersCount: 1,
+  totalVersesEstimate: verseText,
+  descriptionHi,
+  descriptionEn,
+  accentGradient: 'from-amber-700 via-orange-700 to-amber-600',
+  chapters: [
+    {
+      chapterIndex: 1,
+      chapterTitleHi: `${titleHi} — अध्याय 1`,
+      chapterTitleEn: `${titleEn} — Chapter 1`,
+      totalVersesText: verseText,
+      sections: []
+    }
+  ]
+});
+
+export const SHATAPATHA_BRAHMANA_BOOK = makeCloudVedicBook(
+  'shatapatha_brahmana',
+  'शतपथ ब्राह्मण',
+  'Shatapatha Brahmana',
+  'vedas',
+  'वेद व ब्राह्मण ग्रंथ',
+  'Vedas & Brahmanas',
+  '🔥',
+  'शुक्ल यजुर्वेद ब्राह्मण (संस्कृत)',
+  '५ अंश (काण्ड १०, अ. १, ब्रा. ५)',
+  'शुक्ल यजुर्वेद का प्रमुख ब्राह्मण ग्रंथ (संस्कृत विकिस्रोत CC-BY-SA से)।',
+  'Principal Brahmana text of the Shukla Yajurveda (Sanskrit Wikisource CC-BY-SA).'
+);
+
+export const TAITTIRIYA_ARANYAKA_BOOK = makeCloudVedicBook(
+  'taittiriya_aranyaka',
+  'तैत्तिरीय आरण्यक',
+  'Taittiriya Aranyaka',
+  'vedas',
+  'वेद व आरण्यक ग्रंथ',
+  'Vedas & Aranyakas',
+  '📜',
+  'कृष्ण यजुर्वेद आरण्यक (संस्कृत)',
+  '३५ अंश (प्रपाठक १)',
+  'कृष्ण यजुर्वेद की तैत्तिरीय शाखा का प्रामाणिक आरण्यक पाठ (संस्कृत विकिस्रोत CC-BY-SA)।',
+  'Authentic Aranyaka text of the Krishna Yajurveda Taittiriya tradition (Sanskrit Wikisource).'
+);
+
+export const KAIVALYA_UPANISHAD_BOOK = makeCloudVedicBook(
+  'kaivalya_upanishad',
+  'कैवल्य उपनिषद',
+  'Kaivalya Upanishad',
+  'upanishads',
+  'प्रमुख व मुक्तिक उपनिषद',
+  'Principal & Muktika Upanishads',
+  '🕉️',
+  'मुक्तिक १०८ उपनिषद (संस्कृत)',
+  '२७ श्लोक / मंत्र',
+  'अथर्ववेद से संबद्ध पावन शैव-वेदान्त उपनिषद (संस्कृत विकिस्रोत CC-BY-SA)।',
+  'Revered Shaiva-Vedanta Upanishad from the Muktika 108 canon (Sanskrit Wikisource).'
+);
+
+export const GANAPATI_ATHARVASHIRSHA_BOOK = makeCloudVedicBook(
+  'ganapati_atharvashirsha',
+  'श्री गणपत्यथर्वशीर्ष उपनिषद',
+  'Ganapati Atharvashirsha',
+  'upanishads',
+  'प्रमुख व मुक्तिक उपनिषद',
+  'Principal & Muktika Upanishads',
+  '🐘',
+  'अथर्ववेद उपनिषद (संस्कृत)',
+  '१६ मंत्र',
+  'प्रथम पूज्य श्री गणेश जी को समर्पित प्रामाणिक अथर्ववेदीय उपनिषद (संस्कृत विकिस्रोत CC-BY-SA)।',
+  'Authentic Atharvavedic Upanishad dedicated to Lord Ganesha (Sanskrit Wikisource).'
+);
+
 // MASTER CATALOG OF ALL 11 CANONICAL CATEGORIES
 // =========================================================================
 export const SCRIPTURE_CANON_CATEGORIES: ScriptureCategoryDef[] = [
@@ -269,7 +363,9 @@ export const SCRIPTURE_CANON_CATEGORIES: ScriptureCategoryDef[] = [
       RIGVEDA_BOOK,
       YAJURVEDA_BOOK,
       SAMAVEDA_BOOK,
-      ATHARVAVEDA_BOOK
+      ATHARVAVEDA_BOOK,
+      SHATAPATHA_BRAHMANA_BOOK,
+      TAITTIRIYA_ARANYAKA_BOOK
     ]
   },
 
@@ -335,7 +431,9 @@ export const SCRIPTURE_CANON_CATEGORIES: ScriptureCategoryDef[] = [
       TAITTIRIYA_UPANISHAD_BOOK,
       CHANDOGYA_UPANISHAD_BOOK,
       BRIHADARANYAKA_UPANISHAD_BOOK,
-      SHVETASHVATARA_UPANISHAD_BOOK
+      SHVETASHVATARA_UPANISHAD_BOOK,
+      KAIVALYA_UPANISHAD_BOOK,
+      GANAPATI_ATHARVASHIRSHA_BOOK
     ]
   },
 
@@ -400,8 +498,8 @@ export const SCRIPTURE_CANON_CATEGORIES: ScriptureCategoryDef[] = [
   // =========================================================================
   {
     key: 'upapuranas',
-    nameHi: '७. अठारह उपपुराण',
-    nameEn: '7. The 18 Upapuranas',
+    nameHi: '७. प्रमुख उपपुराण (२ ग्रंथ)',
+    nameEn: '7. Major Upapuranas (2 Texts)',
     icon: '🌸',
     countBadge: 'श्रीमद्देवीभागवत • श्री गणेश पुराण आदि',
     descriptionHi: 'आदिशक्ति भगवती दुर्गा का सर्वोच्च श्रीमद्देवीभागवत पुराण एवं विघ्नहर्ता गजानन का पावन श्री गणेश पुराण।',
