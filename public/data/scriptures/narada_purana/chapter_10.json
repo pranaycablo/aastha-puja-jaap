@@ -7,379 +7,486 @@
   "sourceTitle": "नारदपुराणम्- पूर्वार्धः/अध्यायः १०",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T11:53:45.526Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 53,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "नारद उवाच ।। विष्णुपादाग्रसंभूता या गङ्गेत्यभिधीयते ।। तदुत्पत्तिं वद भ्रातरनुग्राह्योऽस्मि ते यदि ।। १०-१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नारद ने कहा: .. उन्हें गंगा कहा जाता है और भगवान विष्णु के चरणों की नोक से बहती है। हे मेरे भाई, यदि मैं तुम पर अनुग्रह करूँ, तो मुझे उसका मूल बताओ। 10-1 ..",
+      "english": "Narada said: ।। She is called Ganga and flows from the tip of the feet of Lord Visnu. Tell me the origin of that, my brother, if I am gracious to you. 10-1 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8a24eaaee573",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "सनक उवाच ।। श्रृणु नारद वक्ष्यामि गङ्गोत्पत्तिं तवानघ ।। वदतां श्रृण्वतां चैंव पुण्यदां पापनाशिनीम् ।। १०-२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सनाका ने कहा. हे निष्पाप नारद, सुनो, अब मैं तुम्हें गंगा की उत्पत्ति का वर्णन करूंगा। यह पुण्य प्रदान करती है और इसे बोलने और सुनने वालों के पापों का नाश करती है। 10-2।।",
+      "english": "Sanaka said. O sinless Narada listen I shall now describe to you the origin of the Ganges It bestows merit and destroys sins of those who speak and hear it 10-2 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a139632a8924",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "आसीदिंद्रादिदेवानां जनकः कश्यपो मुनिः ।। दक्षात्मजे तस्य भार्ये दितिश्चादितिरेव च ।। १०-३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कश्यप नाम के एक ऋषि थे जो इंद्र जैसे देवताओं के पिता थे, दक्ष के पुत्र और उनकी पत्नी दिति और अदिति 10-3 थे।",
+      "english": "There was a sage named Kasyapa who was the father of the gods like Indra Daksha's son and his wife Diti and Aditi 10-3 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c1bbe4240074",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "अदितिर्देवमातास्ति दैत्यानां जननी दितिः ।। ते तयोरात्मजा विप्र परस्परजयैषिणः ।। १० -४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अदिति देवताओं की माता है और दिति राक्षसों की माता है। हे ब्राह्मण ये दोनों पुत्र एक दूसरे पर विजय पाने के लिए उत्सुक थे।",
+      "english": "Aditi is the mother of the gods and Diti is the mother of the demons. O brāhmaṇa these two sons were eager to conquer each other 10 -4 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "57d8d3c238ea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "सदा सपूर्वदेवास्तु यतो दैत्याः प्रकीर्तिताः ।। आदिदैंत्यो दितेः पुत्रो हिरण्यकशिपुर्बली ।। १०-५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवता सदैव पूर्व के साथ रहें क्योंकि राक्षसों का वर्णन किया गया है। शक्तिशाली हिरण्यकशिपु दिति मूल राक्षस 10-5 का पुत्र था।",
+      "english": "May the gods always be with the former because the demons are described. The mighty Hiranyakasipu was the son of Diti the original demon 10-5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ca9713583c60",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "प्रह्लादस्तस्य पुत्रो।़भूत्सुमहान्दैत्यसत्तमः ।। विरोचन स्तस्य सुतो बभूव द्विजभक्तिमान् ।। १०-६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसका पुत्र प्रह्लाद बहुत महान राक्षस हुआ। उनका पुत्र विरोचन 10-6 ब्राह्मणों का भक्त था।",
+      "english": "Prahlada was his son.़became a very great demon. His son Virocana was a devotee of the brāhmaṇas 10-6 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "72e147cf5393",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "तस्य पुत्रोऽतितेजस्वी बलिरासीत्प्रतापवान् ।। स एव वाहिनीपालो दैत्यानामभवन्मुनेः ।। १०-७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनका पुत्र परम तेजस्वी और शक्तिशाली बाली था। वही ऋषि राक्षसों की सेना के सेनापति बने।",
+      "english": "His son was the most brilliant and powerful Bali That very same sage became the commander of the army of the demons 10-7 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0ab66604e661",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "बलेन महता युक्तो बुभुजे मेदिनीमिमाम् ।। विजित्य वसुधां सर्वां स्वर्गं जेतुं मनो दधे ।। १०-८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महान शक्ति से संपन्न होकर उसने इस पृथ्वी पर शासन किया। संपूर्ण पृथ्वी पर विजय प्राप्त करने के बाद उसने स्वर्ग को जीतने का मन बनाया। 10-8।",
+      "english": "Endowed with great strength he ruled this earth Having conquered the whole earth he set his mind to conquer heaven 10-8 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5a97eaee3617",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "गजाश्च यस्यायुतकोटिलक्षास्तावन्त एवाश्वरथा मुनींद्र ।। गजेगजे पंचशती पदातेः किं वर्ण्यते तस्य चमूर्वरिष्टा ।। १०-९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे मुनिश्रेष्ठ, उसके पास करोड़ों हाथी, इतने ही घोड़े और रथ हैं, हाथी पर सवार पांच सौ पैदल सैनिकों और उसकी सेना की श्रेष्ठता का क्या वर्णन किया जा सकता है। 10-9।",
+      "english": "O best of sages he has tens of millions of elephants and as many horses and chariots What can be described about the five hundred infantrymen on the elephant elephant and the superiority of his army 10-9 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "688659e5b4bb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "अमात्यकोट्यग्रसरावमात्यौ कुम्भाण्डनामाप्यथ कूपकर्णः ।। पित्रा समं शौर्यपराक्रमाभ्यां बाणो बलेः पुत्रशतग्रजोऽभूत् ।। १०-१० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कुंभंदा और कूपकर्ण नाम के दो मंत्री थे, बाण बाली के एक सौ पुत्रों में से बड़े भाई थे, जिन्होंने अपने पिता की शक्ति और वीरता को 10-10 साझा किया था।",
+      "english": "There were two ministers named Kumbhanda and Kupakarna Bāṇa became the elder brother of one hundred sons of Bali who shared his father's prowess and valor 10-10.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f5bd43ad3d40",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "बलिः सुराञ्जेतुमनाः प्रवृत्तः सैन्येन युक्तो महता प्रतस्थे ।। ध्वजातपर्त्रैर्गगनाबुराशेस्तरङ्गविद्युत्स्मरणं प्रकुर्वन् ।। १०-११ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं को जीतने के लिए दृढ़ संकल्पित बाली एक बड़ी सेना के साथ निकल पड़ा। उन्होंने मुझे अपने झंडों और पत्तों 10-11 से आकाश में लहरों और बिजली की याद दिला दी।",
+      "english": "Bali, determined to conquer the gods, set out with a large army. They reminded me of the waves and lightning in the sky with their flags and leaves 10-11.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3bea67df036c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "अवाप्य वृत्रारिपुरं सुरारी रुरोघ दैत्यैर्मृगराजगाढैः ।। सुरश्च युद्धाय पुरात्तथैव विनिर्ययुर्वज्रकरादयश्च ।। १०-१२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वृत्र नगर में पहुँचकर भाग्य की देवी ने राक्षसों को ललकारा और मृग राजा शूर, वज्रकार तथा अन्य राजा भी लड़ने के लिए नगर से बाहर आ गये। 10-12.",
+      "english": "Having reached the city of Vritra the goddess of fortune cried out with the demons and the kings of deer Sura and Vajrakara and others also came out of the city to fight. 10-12.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e8257b1df74a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "ततः प्रववृते युद्धं घोरं गीर्वाणदैत्ययो ।। कल्पांतमेघानिर्धोषं डिंडिंमध्वनिसंभ्रमम्।। १०-१३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गिरवाना के राक्षसों के बीच भयंकर युद्ध हुआ, युग के अंत के बादल शांत हो गए और ढोल की आवाज भ्रमित हो गई। 10-13.",
+      "english": "A fierce battle ensued between the demons of Girvana The clouds of the end of the age were silent and the sound of the drums was confused. 10-13.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7fcfb8f08de1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "मुमुचुः शरजालानि दैंत्याः सुमनसां बले ।। देवाश्च दैत्यसेनासु संग्रामेऽत्यन्तदारुणे ।। १०-१४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राक्षसों ने फूलों के बल पर बाणों के जाल छोड़े, देवताओं ने भी राक्षसों की सेनाओं के साथ 10-14 अत्यंत भयंकर युद्ध लड़ा।",
+      "english": "The demons released networks of arrows at the force of the flowers The gods also fought in a most fierce battle with the armies of the demons 10-14.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "09d59790a79c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "जहि दारय भिंधीते छिंधि मारय ताडय ।। इत्येवं सुमहान्घोषो वदतां सेनयोरभूत् ।। १०-१५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मारो, फाड़ो, तोड़ो, काटो, मारो, मारो। उनके ऐसा बोलते ही दोनों सेनाओं के बीच 10-15 का बड़ा शोर मच गया।",
+      "english": "Kill, tear, break, cut, kill, beat. As they spoke thus a loud noise arose between the two armies 10-15.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "302660cbf589",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "शरदुन्दुभिनिध्वानैः सिंहनादैः सिंहनादैः सुरद्विषाम् ।। भाङ्कारैः स्यन्दनानां च बाणक्रेङ्गारनिःस्वनैः ।। १०-१६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शरद ऋतु के ढोलों की ध्वनि और सिंहों की दहाड़ें देवताओं के शत्रुओं ने सुनीं, रथों की ध्वनि और बाणों की टंकार 10-16 सुनीं।",
+      "english": "The sounds of autumn drums and the roars of lions were heard by the enemies of the gods The sound of the chariots and the crackling of arrows 10-16.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e0eb30ab29a5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "अश्वानां हेषितैश्चैव गजानां बृंहितैस्तथा ।। टङ्गारैर्धनुषां चैव लोकः शब्दत्मयोऽभवत् ।। १०-१७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने घोड़ों और हाथियों को खदेड़ते हुए भी देखा, धनुष और बाणों की ध्वनि से संसार भर गया।10-17।",
+      "english": "They also saw the horses and elephants being driven away The world became filled with sound from the bows and arrows 10-17.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5ecb4e27aca0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "सुरासुरविनिर्मुक्तबाणनिष्पेषजानले ।। अकालप्रलयं मेने निरीक्ष्य सकलं जगत् ।। १०-१८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं और दानवों द्वारा छोड़े गए बाणों से वे वन में धराशायी हो गए। समस्त संसार को देखकर उसने सोचा कि यह समय से पहले ही नष्ट हो जाएगा। 10-18।",
+      "english": "The arrows released by the gods and demons were crushed in the forest Looking at the whole world he thought it was going to be destroyed prematurely 10-18 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dd9997c7c23c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "बभौ देवद्विषां सेना स्फुरच्छस्त्रौघधारिणी ।। चलद्विद्युन्निभा रात्रिश्छादिता जलदैरिव ।। १०-१९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं के शत्रुओं की सेना चमचमाते अस्त्र-शस्त्रों की बाढ़ से जगमगा उठी, रात चलती हुई बिजली के समान थी और बादलों से ढकी हुई थी। 10-19।।",
+      "english": "The army of the enemies of the gods shone with a flood of glittering weapons The night was like moving lightning and covered with clouds 10-19 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "76a414e52014",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "तस्मिन्युद्धे महाधोरैर्गिरीन् क्षित्पान् सुरारिभिः ।। नाराचैश्चूर्णयामासुर्देवास्ते लघुविक्रमाः ।। १०-२० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस युद्ध में देवताओं के शक्तिशाली शत्रुओं ने पर्वतों को गिरा दिया, प्रकाश पराक्रमी देवताओं ने उन्हें अपने बाणों से 10-20 कुचल डाला।",
+      "english": "In that battle the mountains were thrown down by the mighty enemies of the gods The gods of light prowess crushed them with their arrows 10-20.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "78f2748cd963",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "केचित्सताडयामासुर्नागैर्नागान्रथान्रथैः ।। अश्वैरश्वांश्च केचित्तु गदादण्डैरथार्द्दयन् ।। १०-२१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनमें से कुछ ने अपने रथों से हाथियों के रथों को पीटा, कुछ ने घोड़ों को गदाओं से और कुछ ने दस-21 गदाओं से पीटा।",
+      "english": "Some of them beat the chariots of the elephants with their chariots Some of them beat the horses with clubs and others with clubs 10-21.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "275824c6258c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "परिधैस्ताडिताः केचित्पेतुः शोणितकर्द्दमे ।। समुक्त्रांतासवः केचिद्विमानानि समाश्रिताः ।। १०-२२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनमें से कुछ को उनके हथियारों से पीटा गया और खून की कीचड़ में गिरा दिया गया, उनमें से कुछ की सांसें थम गईं और उन्होंने विमानों में शरण ली। 10-22.",
+      "english": "Some of them were beaten with their weapons and fell into a mud of blood Some of them were freed from their breath and took refuge in the planes. 10-22.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "906432283035",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "ये दैत्या निहता देवैः प्रसह्य सङ्गरे तदा ।। ते देवभावमापन्ना दैतेयान्समुपाद्रवन् ।। १०-२३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "युद्ध में देवताओं ने जिन राक्षसों को बलपूर्वक मार डाला, तब उन्होंने देवताओं का रूप धारण करके राक्षसों पर आक्रमण किया।",
+      "english": "The demons who were forcibly killed by the gods in battle then They assumed the form of gods and attacked the demons 10-23.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "012b01033d43",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "अथ दैत्यगणाः क्रुद्वास्तड्यमानाः सुर्वैर्भृशम् ।। शस्त्रैर्बहुविधैर्द्देवान्निजध्नुरतिदारुणाः ।। १०-२४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राक्षसों की सेना क्रोधित हो गई और देवताओं द्वारा उन्हें बुरी तरह पीटा गया, उन्होंने देवताओं पर विभिन्न प्रकार के हथियारों से हमला किया और वे बहुत भयंकर थे। 10-24 ..",
+      "english": "Then the hosts of the demons became furious and were severely beaten by the gods They shot the gods with various kinds of weapons and were very fierce. 10-24 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "70d8769790bc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "दृषद्भिर्भिदिपालैश्च खङ्गैः परशुतोमरैः ।। परिधैश्छुरिकाभिश्च कुन्तैश्चक्रैश्च शङ्कुभिः ।। १०-२५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे तलवारों, कुल्हाड़ियों और भालों से लैस थे। वे कमरबंद, चाकू, हंसिया, पहियों और शंकुओं से लैस थे। 10-25 ..",
+      "english": "They were armed with swords axes and spears They were armed with girdles, knives, scythes, wheels and cones. 10-25 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bec576a85267",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "मुसलैरङ्कुशेश्वैव लाङ्गलैः पट्टिशैस्तथा ।। शक्त्योपलैः शतघ्रीभिः पाशैश्च तलमुष्टिभिः ।। १०-२६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मसल्स, गोड्स, क्लब और क्लबों का भी उपयोग किया जाता था। वे शक्ति और उपलों तथा शटघ्रियों तथा रस्सियों तथा नीचे की मुट्ठियों से बंधे हुए थे। 10-26 ।।",
+      "english": "Musals, goads, clubs and clubs were also used. They were bound with shakti and upalas and shataghris and ropes and fists of the bottom. 10-26 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f3c509dd0fd3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "शूलैर्नालीकनाराचैः क्षेपणीयैस्समुद्ररैः ।। रथाश्वनागपदगैः सङ्कुलो ववृधे रणः ।। १०-२७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भाले और तीर समुद्र में फेंके जाने लगे, युद्ध में रथ, घोड़े, हाथी और पैदल सेना 10-27 से खचाखच भर गई।",
+      "english": "spears barrels and arrows to be thrown into the sea The battle grew crowded with chariots horses elephants and infantry 10-27.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dda6c0c8f8d9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "देवाश्च विविधास्त्राणि दैतेयेभ्यः समाक्षिपन् ।। एवमष्टसहस्त्राणि युद्धमासीत्सुदारुणम् ।। १०-२८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं ने भी राक्षसों पर विभिन्न हथियार छोड़े। इस प्रकार आठ हजार वर्षों तक भयंकर युद्ध हुआ। 10-28।।",
+      "english": "The gods also hurled various weapons at the demons. Thus the battle was fierce for eight thousand years 10-28 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7357584fc892",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "अथ दैत्यबले वृद्धे पराभूता दिवौकसः ।। सुरलोकं परित्यतज्य सर्वे भीताः प्रदुद्रुवुः ।। १०-२९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब देवता पुरानी राक्षसी शक्ति से पराजित हो गए, वे सभी भयभीत होकर देवताओं का लोक छोड़कर भाग गए। 10-29।",
+      "english": "Then the devatas were defeated by the old demon force They all fled in terror leaving the world of the gods 10-29 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f86ab3c5f749",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "नररुपपरिच्छन्ना विचेरुरवनीतले ।। वैरोचनिस्त्रिभुवनं नारायणपरायणः ।। १०-३० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे मनुष्य का भेष बनाकर पृथ्वी पर घूमते थे, वैरोचनि 10-30 तीनों लोकों में भगवान नारायण को समर्पित थे।",
+      "english": "Disguised as men they wandered about on the ground Vairocani was devoted to Lord Nārāyaṇa in the three worlds 10-30.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "94a2ed8fa99a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "बुभुजेऽव्याहतैश्चर्यप्रवृद्धश्रीर्महाबलः ।। इत्याज चाश्वमेघैः स विष्णुप्रीणनतत्परः ।। १०-३१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शक्तिशाली राम ने बिना किसी रुकावट के अपने अद्भुत रूप से बढ़े हुए वैभव का आनंद लिया। भगवान विष्णु को प्रसन्न करने के लिए समर्पित होकर उन्होंने घोड़े के बादलों के साथ इस प्रकार बात की। 10-31।",
+      "english": "The mighty Rama enjoyed his wonderfully enhanced splendor without interruption Devoted to pleasing Lord Visnu he spoke thus with horse clouds 10-31 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "10555de75272",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "इन्द्रत्वं चाकरोत्स्वर्गे दिक्पालत्वं तथैव च ।। देवानां प्रीणनार्थाय यैः क्रियन्ते द्विजैर्मखाः ।। १०-३२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह स्वर्ग में इंद्र बने और दिशाओं के संरक्षक भी बने। वे देवताओं को प्रसन्न करने के लिए ब्राह्मणों द्वारा किए जाने वाले यज्ञ हैं। 10-32 ।।",
+      "english": "He became Indra in heaven and also the guardian of the directions They are the sacrifices performed by the brahmins to please the gods. 10-32 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2dd787cceab4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "तेषु यज्ञेषु सर्वेषु हविर्भुङ्क्ते स दैत्यराट् ।। अदितिः स्वात्मजान्वीक्ष्य देवमातातिदुःखिता ।। १०-३३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन सभी यज्ञों में राक्षसों के राजा ने आहुतियों का आनंद लिया। देवताओं की माता अदिति अपने पुत्रों को देखकर बहुत दुखी हुईं। 10-33.",
+      "english": "In all those sacrifices the king of the demons enjoyed the oblations. Aditi, the mother of the gods, was very sad to see her sons. 10-33.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ea7c1aefa621",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "वृथात्र निवसामीति मत्वागाद्धिमवद्गिरम् ।। शक्रस्यैश्वर्यमिच्छंती दैत्यानां च पराजयम् ।। १०-२४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह सोचकर कि उसका यहाँ रहना व्यर्थ है, वह इन्द्र की सम्पत्ति और राक्षसों की पराजय की इच्छा करता हुआ हिमालय जैसे पर्वत पर पहुँच गया।।10-24।।",
+      "english": "Thinking that he was living here in vain he reached the mountain like the Himalayas Desiring the wealth of Indra and the defeat of the demons 10-24 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e8113706ee0f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "हरिध्यानपरा भूत्वा तपस्तेपेऽतिदुष्करम् ।। किंचित्कालं समासीना तिष्टंती च ततः परम् ।। १०-३५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हरि के ध्यान में समर्पित होकर उन्होंने बहुत कठिन तपस्या की, वह कुछ देर तक वहीं बैठी रहीं और फिर वहीं रुक गईं। 10-35.",
+      "english": "Devoted to the meditation of Hari he performed very difficult austerities She sat there for a while and then stayed there. 10-35.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "80c3bedf7cc7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "पादेनैकेन सुचिरं ततः पादाग्रमात्रतः ।। कंचित्कालं फलाहारा ततः शीर्णदलाशना ।। १०-३६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर एक पैर से बहुत देर तक केवल पैर के सिरे पर कुछ देर तक उसने फल खाए और फिर सड़े हुए पत्ते 10-36।।",
+      "english": "Then with one foot for a long time only on the tip of the foot For a while she ate fruit and then rotten leaves 10-36 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "550b8efe5e05",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "ततो जलाशमा वायुभोजनाहारवर्जिता ।। सच्चिदानन्दसन्दोहं ध्यायत्यात्मानमात्मना ।। १०-३७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब वह जल, वायु, अन्न और अन्न से रहित हो गयी। वह सत्य और आनंद के संदेह में स्वयं का ध्यान करता है। 10-37 ।।",
+      "english": "Then she became waterless and devoid of air, food and food. He meditates on himself in the doubt of truth and bliss. 10-37 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c04eecdd5bc2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "दिव्याब्दानां सहस्त्रं सा तपोऽतप्यत नारद ।। दुरन्तं तत्तपः श्रुत्वा दैतेया मायिनोऽदितिम् ।। १०-३८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे नारद, उसने एक हजार दिव्य वर्षों तक तपस्या की, दानव जादूगर अदिति की अनंत तपस्या के बारे में सुना 10-38।",
+      "english": "O Narada she underwent austerities for a thousand divine years Hearing of the infinite austerities of the demon the magician Aditi 10-38 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "41a2037204db",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "देवतारुपमास्थाय संप्रोचुर्बलिनोदिताः ।। किमर्थं तप्यते मातः शरीरपरिशोषणम् ।। १०-३९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बाली के आदेश पर उन्होंने देवताओं का रूप धारण किया और उनसे बात की। मेरी माँ को शरीर की खुश्की की तकलीफ क्यों होती है 10-39॥",
+      "english": "They assumed the form of gods and spoke to them at the behest of Bali. Why does my mother suffer from the dryness of her body 10-39 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "502ae82aa1b9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "यदि जानन्ति दैतेया महदुखं ततो भवेत् ।। त्यजेदं दुःखबहुलं कायशोषणकारणम् ।। १०-४० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यदि राक्षसों को पता चल गया तो बड़ा दुःख होगा। शरीर की शुष्कता के इस कष्टदायक कारण को त्यागें। 10-40.",
+      "english": "If the demons knew it would be a great pain. Give up this painful cause of body dryness. 10-40.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8410de0d1e4b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "प्रयाससाध्यं सुकृतं न प्रशँसन्ति पण्डिताः ।। शरीरं यन्ततो रक्ष्यं धर्मसाधनतत्परैः ।। १०-४१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बुद्धिमान लोग प्रयास से किये जा सकने वाले अच्छे कर्मों की प्रशंसा नहीं करते। शरीर की रक्षा उन लोगों को करनी चाहिए जो धर्म के साधनों में समर्पित हैं। 10-41.",
+      "english": "The wise do not praise good deeds that can be accomplished with effort The body should be protected by those who are devoted to the means of righteousness. 10-41.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "11e8063a535f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "ये शरीरमुपेक्षन्ते ते स्युरात्मविघातिनः ।। सुखं त्वं तिष्ट सुभगे पुत्रानस्मान्न खेदय ।। १०-४२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो लोग शरीर की उपेक्षा करते हैं वे आत्म-विनाशकारी होंगे। हे भाग्यवान, सुख से रहो और हमारे पुत्रों के लिए शोक मत करो। 10-42 ..",
+      "english": "Those who neglect the body will be self-destructive. Stay happily, O fortunate one, and do not grieve for our sons. 10-42 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7e121bf071be",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "मात्रा हीना जना मातर्मृतप्राया न संशयः ।। गावो वा पशवो वापि यत्र गावो महीरुहाः ।। १०-४३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बिना माँ के लोग निस्संदेह मृतप्राय हैं चाहे वहाँ गायें हों या मवेशी जहाँ गायें हों या पेड़ 10-43॥",
+      "english": "People without mothers are undoubtedly almost dead Whether there are cows or cattle where there are cows or trees 10-43 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "72602b0d6585",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "न लभन्ते सुखं किंचिन्मात्रा हीना मृतोपमाः ।। दरिद्रो वापि रोगी वा देशान्तरगतोऽपि वा ।। १०-४४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें कोई सुख नहीं मिलता, वे जड़-हीन और मृत मनुष्य के समान हैं। चाहे वह गरीब हो या बीमार हो या किसी दूसरे देश में चला गया हो 10-44.",
+      "english": "They find no happiness at all and are devoid of matter and are like dead men. Whether he is poor or sick or has moved to another country 10-44.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "10fe6f61d90d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "मातुर्दर्शनमात्रेण लभते परमां मुदम् ।। अन्ने वा सलिले वापि धनादौ वा प्रियासु च ।। १०-४५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अपनी माता के दर्शन मात्र से ही परम सुख प्राप्त कर लेता है चाहे वह भोजन में हो या जल में या धन में या प्रियजनों में 10-45।",
+      "english": "He attains supreme happiness merely by seeing his mother Whether it is in food or water or in wealth or in loved ones 10-45.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6baa998f9481",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "कदाचिद्विमुखो याति जनो मातरि कोऽपि न ।। यस्य माता गृहे नास्ति यत्र धर्मपरायणा ।। साध्वी च स्त्री पतिप्राणा गन्तव्यं तेन वै वनम् ।। १०-४६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कभी-कभी लोग अपनी मां से ही मुंह मोड़ लेते हैं, किसी और से नहीं। जिसकी माता घर पर न हो, वह धर्म परायण हो, जो पतिव्रता स्त्री अपने पति का प्राण हो, उसे वन में जाना चाहिए।।10-46।।",
+      "english": "Sometimes people turn away from their mothers and no one else. Whose mother is not at home where she is devoted to righteousness A chaste woman who is the life of her husband should go to the forest 10-46 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f1e8d15bf0f2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "धर्मश्च नारायणभक्तिहीनां धनं च सद्भोगविवर्जितं हि ।। गृहं च मार्यातनयेर्विहीनं यथा तथा मातृविहीनमर्त्यः ।। १०-४७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान नारायण के प्रति भक्ति से रहित व्यक्ति धर्म और धन से रहित होते हैं, जिस प्रकार कुलीन पुत्री के बिना घर अधूरा होता है, उसी प्रकार माता के बिना मनुष्य भी सुख से रहित होता है। 10-47।",
+      "english": "For those devoid of devotion to Lord Nārāyaṇa religion and wealth are devoid of good enjoyment Just as a house is without a noble daughter so is a mortal without his mother 10-47 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "714cebbb75d3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "तस्माद्देवि परित्राहि दुःखार्तानात्मजांस्तव ।। इत्युक्ताप्यदितिर्दैप्यैर्न चचाल समाधितः ।। १०-४८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अत: हे देवी, संकट में पड़े अपने पुत्रों की रक्षा करो। दैत्यों द्वारा इस प्रकार संबोधित किये जाने पर भी अदिति अपनी समाधि 10-48 में नहीं हिली।",
+      "english": "Therefore, O goddess, save your sons who are in distress. Even when addressed thus by the daipyas Aditi did not move in her trance 10-48.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a243421e2b65",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "एवमुक्त्वासुराः सर्वे हरिध्यानपरायणाम् ।। निरीक्ष्य क्रोधसंयुक्ता हन्तुं चक्रुर्मनोरथम् ।। १०-४९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसा कहकर सभी असुर हरि के ध्यान में समर्पित हो गए, उन्होंने उनकी ओर देखा और क्रोध से भर गए और उन्हें मारना चाहा। 10-49.",
+      "english": "Having spoken thus all the asuras devoted themselves to the meditation of Hari They looked at him and were filled with anger and wished to kill him. 10-49.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "30104f28f6ad",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "कल्पान्तमेघनिर्घोषाः क्रोधसंरक्तलोचनाः ।। दंष्ट्रग्रैरसृजन्वह्निंम् सोऽदहत्काननं क्षणात् ।। १०-५० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे युग के अंत में बादलों की तरह गरजने लगे और उनकी आंखें क्रोध से लाल हो गईं। उन्होंने अपने दांतों की नोक से आग पैदा की और तुरंत जंगल को जला दिया। 10-50.",
+      "english": "They roared like clouds at the end of the age and their eyes turned red with anger He created fire with the tips of his fangs and instantly burned the forest. 10-50.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f50892461c13",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "शतयोजनविस्तीर्णं नानाजीवसमाकुलम् ।। तेनैव दग्धा दैतेया ये प्रधर्षयितुं गताः ।। १०-५१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह सौ योजन चौड़ा है और विभिन्न जीवित चीजों से भरा हुआ है। जो राक्षस उस पर हमला करने आए थे, वे उसके द्वारा जला दिए गए थे। 10-51।।",
+      "english": "It is a hundred yojanas wide and crowded with various living things The demons who had come to attack him were burnt by him 10-51 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f1353ecfdd71",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "सैवावशिष्टा जननी सुराणामब्दाच्छतादच्युतसक्तचिता ।। संरक्षिता विष्णुसुदर्शनेन दैत्यान्तकेन स्वजनानुकम्पिना ।। १०-५२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं की वह बची हुई माता सौ वर्षों तक अचूक भगवान से जुड़ी रही, उसकी रक्षा विष्णु सुदर्शन ने की थी, जिन्होंने राक्षसों का नाश किया था और वह अपने लोगों के प्रति दयालु थी 10-52।",
+      "english": "That remaining mother of the demigods has been attached to the infallible Lord for a hundred years She was protected by Vishnu Sudarsana who destroyed the demons and was compassionate to his people 10-52.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "38898e47c835",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "इति श्रीबृहन्नारदीयपुराणे पूर्वभागे प्रथमपादे गङ्गोत्पत्तौ बलिकृतदेवपराजयवर्णनन्नाम दशमोऽध्यायः ।। १० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीबृहन्नारद्यपुराण का दसवां अध्याय है, जो पिछले भाग का पहला भाग है, जिसमें गंगा की उत्पत्ति में बाली द्वारा देवताओं की पराजय का वर्णन है। 10..",
+      "english": "This is the tenth chapter of the Śrībṛhanārdyapurāṇa, the first part of the previous section, entitled the description of the defeat of the demigods by Bali in the origin of the Ganges. 10 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a6185d58c26e",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:06:19.093Z"
 }

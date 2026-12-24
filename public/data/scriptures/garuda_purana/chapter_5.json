@@ -7,288 +7,369 @@
   "sourceTitle": "गरुडपुराणम्/आचारकाण्डः/अध्यायः ५",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:41:37.496Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 40,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "।। हरिरुवाच ।। कृत्वेहामुत्रसंस्थानं प्रजासर्गं तु मानसम् ।। अथासृजत्प्रजाकर्तॄन्भानसांस्तनयान्प्रभुः ।। 5.1 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": ".. हरि ने कहा. परलोक की स्थापना करने के बाद संतान की रचना मानसिक है। तब भगवान ने भाणस के पुत्रों की रचना की जो संसार के रचयिता थे। 5.1।।",
+      "english": "।। Hari said. Having made the establishment of the hereafter the creation of the progeny is mental Then the lord created the sons of Bhanasa who were the creators of the world 5.1 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6815d0b5038d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "धर्मं रुद्रं मनुं चैव सनकं च सनातनम् ।। भृगुं सनत्कुमारं च रुचिं श्रद्धां तथैव च ।। 5.2 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धर्म रुद्र मनु और सनक सनातन भृगु सनत्कुमार रुचि और श्रद्धा 5.2 हैं।",
+      "english": "Dharma Rudra Manu and Sanaka are eternal Bhrigu Sanatkumara Ruchi and Shraddha 5.2 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "514b8d69a33b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "मरीचिमत्र्यङ्गिरसौ पुलस्त्यं पुलहं क्रतुम् ।। वसिष्ठं नारदं चैव पितॄन्बर्हिषदस्तथा ।। 5.3 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मरीचि, अत्रि, अंगिरस, पुलस्त्य, पुलह और क्रतु। वसिष्ठ नारद और पितर बर्हिषद 5.3।।",
+      "english": "Marichi, Atri, Angirasa, Pulastya, Pulaha and Kratu. Vasishta Narada and the forefathers Barhishada 5.3 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e3e3cda23246",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "अग्निष्वात्तांश्च कव्यादानाज्यपांश्च सुकालिनः ।। उपहूतांस्तथा दीप्यां (प्रा) स्त्रींश्च मूर्तिविवर्ज्जितान् ।। 5.4 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने आग में कविताएँ भी दीं और बलिदान चढ़ाए और समय पर पूजा की। उन्होंने महिलाओं को दीपक (प्रा) और मूर्तियों से रहित महिलाओं को भी आमंत्रित किया। 5.4 ..",
+      "english": "They also gave poems to the fires and offered sacrificial offerings and were well-timed They also invited women to the lamp (pra) and devoid of idols. 5.4 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "129dd8d3e24e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "चतुरो मूर्त्तियुक्तांश्च अंगुष्ठाद्दक्षमीश्वरम् ।। वामां गुष्ठात्तस्य भार्य्यामसृजत्पद्मसम्भवः ।। 5.5 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चार मूर्तियाँ अंगूठे के दाहिनी ओर स्थित थीं, अपने बाएं कूल्हे से कमल से जन्मे भगवान ने अपनी पत्नी की रचना की। 5.5 ..",
+      "english": "The four idols were placed on the right side of the thumb From his left hip the lotus-born Lord created his wife. 5.5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a3a31a95c58d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "तस्यां तु जनयामास दक्षो दुहितरः शुभाः ।। ददौ ता ब्रह्मपुत्रेभ्यः सतीं रुद्राय दत्तवान् ।। 5.6 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दक्ष ने उससे सुंदर पुत्रियों को जन्म दिया और उन्हें ब्रह्मा के पुत्रों को दे दिया और सती को रुद्र को दे दिया। 5.6 ..",
+      "english": "Daksha gave birth to beautiful daughters by her He gave them to the sons of Brahma and gave Sati to Rudra. 5.6 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6b69b2fae9c2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "रुद्र पुत्रा बभूवुर्हि असंख्याता महाबलाः ।। भृगवे च ददौ ख्यातिं रूपेणाप्रतिमां शुभाम् ।। 5.7 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रुद्र के असंख्य पराक्रमी पुत्र थे, उन्होंने भृगु को अद्वितीय प्रसिद्धि और सुंदरता भी प्रदान की।",
+      "english": "There were innumerable mighty sons of Rudra He also gave Bhrigu fame and beauty unparalleled in auspiciousness 5.7 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a96595cc5a0f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "भृगोर्धाताविधातारौ जनयामास सा शुभा ।। श्रियं च जनयामास पत्नी नारायणस्य या ।। 5.8 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस शुभ महिला ने भृगु और धाता और विधाता को जन्म दिया, भगवान नारायण की पत्नी ने श्री को जन्म दिया। 5.8 ।।",
+      "english": "That auspicious lady gave birth to Bhrigu and Dhāta and Vidhatara The wife of Lord Nārāyaṇa gave birth to Śrī. 5.8 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7cbf7c9ea527",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "तस्यां वै जनयामास बलोन्मादौ हरिः स्वयम् ।। आयतिर्नियतिश्चैव मनोः कन्ये महात्मनः ।। 5.9 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान के परम व्यक्तित्व ने स्वयं उनके गर्भ में बालनमदा को जन्म दिया। अयाति और नियति महान मनु 5.9 की पुत्रियाँ थीं।",
+      "english": "The Supreme Personality of Godhead Himself gave birth to Balanmada in her womb. Ayati and Niyati were the daughters of the great Manu 5.9 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d17a21dceffb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "धाताविधात्रोस्ते भार्य्ये तयोर्जातौ सुतावुभौ ।। प्राणश्चैव मृकण्डुश्च मार्कण्डेयो मृकण्डुतः ।। 5.10 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धाता और विधात्र के उनकी पत्नी प्राण और मृकण्डु और मार्कण्डेय और मृकण्डु से दो पुत्र थे 5.10।",
+      "english": "Dhāta and Vidhatra had two sons by their wife Prana and Mrikandu and Markandeya and Mrikandu 5.10.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "94d53c1ed3ac",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "पत्नी मरीचेः सम्भूतिः पौर्णमासमसूयत ।। विरजः सर्वगश्चैव तस्य पुत्रौ महात्मनः ।। 5.11 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मारीच की पत्नी संभूति ने पूरे एक माह के पुत्र को जन्म दिया। उस महान आत्मा के विरज और सर्वग दो पुत्र थे 5.11।।",
+      "english": "Sambhuti, the wife of Maricha, gave birth to a son for a full month. Viraja and Sarvaga were the two sons of that great soul 5.11 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e37cc340b175",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "स्मृतेश्चांङ्गिरसः पुत्राः प्रसूताः कन्यकास्तथा ।। सिनीबाली कुहूश्चैव राका चानुमतिस्तथा ।। 5.12 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "स्मृति ने अंगिरसा सिनीबाली कुहू राका और अनुमती को पुत्र और पुत्रियों को जन्म दिया 5.12।",
+      "english": "Smriti gave birth to sons and daughters to Angirasa Sinibali Kuhu Raka and Anumati 5.12 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "47f8dfb48338",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "अनसूया तथैवात्रेर्जज्ञे पुत्रानकल्मषान् ।। सोमं दुर्वाससं चैव दत्तात्रेयं च योगिनम् ।। 5.13 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसी प्रकार अनसूया ने अत्रि के लिये सोम दुर्वासा और योगी दत्तात्रेय के लिये निष्कलंक पुत्रों को जन्म दिया।",
+      "english": "In the same way Anasuya gave birth to spotless sons for Atri Soma Durvasa and Dattatreya the yogi 5.13 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e1d3fb3ad8ae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "प्रीत्यां पुलस्त्यभार्य्यायां दत्तोलिस्तत्सुतोऽभवत् ।। कर्म्मशश्चार्थवीरश्च सहिष्णुश्च सुतत्रयम् ।। 5.14 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पुलस्त्य की पत्नी प्रीति को दत्तोली नामक पुत्र हुआ। कर्ममाशा अर्थवीरा और सहिष्णु के तीन पुत्र थे 5.14.",
+      "english": "Pulastya’s wife Priti had a son named Dattoli. Karmmasha Arthaveera and Sahiṣṇu had three sons 5.14.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "895235ab6b45",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "क्षमा तु सुषुवे भार्य्या पुलहस्य प्रजापतेः ।। क्रतोश्च सुमतिर्भार्य्या बालखिल्यानसूयत ।। 5.15 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सृष्टिकर्ता पुलहा की पत्नी क्षमा ने एक पुत्र को जन्म दिया। क्रतु की पत्नी सुमति ने 5.15 को खिल्य नामक बालक को जन्म दिया।",
+      "english": "Kshama, the wife of Pulaha, the creator, gave birth to a son. Kratu's wife Sumati gave birth to a child named Khilya 5.15.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ddc36a7b85ef",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "षष्टिर्यानि सहस्त्राणि ऋषीणामूर्द्धरेतसाम् ।। अंगुष्ठपर्वमात्राणां ज्वलद्भास्करवर्चसाम् ।। 5.16 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों में से साठ हजार उच्च रक्त वाले थे, वे अंगूठे के आकार के थे और चमकते सूरज की तरह चमकते थे। 5.16।।",
+      "english": "Sixty thousand of the sages were of high blood They were about the size of a thumb and shone like the blazing sun 5.16 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d601582e6adb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "ऊर्ज्जायां तु वसिष्टस्य सप्ताजायन्त वै सुताः ।। रजोगात्रोर्द्धबाहुश्च शरणश्चानघस्तथा ।। 5.17 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वसिष्ठ को उनकी पत्नी उर्जा से सात पुत्र थे, राजस का शरीर और भुजाएँ उठी हुई थीं और आश्रय और पापरहित थे 5.17.",
+      "english": "Vasishta had seven sons by his wife Urjja The body of Rajas and the arms raised and the refuge and the sinless 5.17.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1020b0892a90",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "सुतपाः शुक्र इत्येते सर्वे सप्तर्षयोऽमताः ।। स्वाहां प्रादात्स दक्षोऽपि स शरीराय वह्नये ।। 5.18 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सुतपा और शुक्र सभी सात ऋषि माने जाते हैं, दक्ष ने भी अग्नि पिंड में स्वाहा अर्पित किया 5.18.",
+      "english": "Sutapa and Shukra are all considered to be the seven sages Daksha also offered Svaha to the body of the fire 5.18.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7f0413880c7b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "तस्मात्स्वाहा सुताँल्लेभे त्रीनुदारौजसो हर ! ।। पावकं पवमानं च शुचिं चापि जलाशिनः ।। 5.19 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए स्वाहा ने पुत्रों को जन्म दिया, हे तीन उदार शक्तियों के भगवान! .. वे अग्नि, वायु और शुद्ध जल खाते हैं। 5.19.",
+      "english": "Therefore Svaha gave birth to sons, O Lord of the three generous powers! ।। They eat fire, wind and pure water. 5.19.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6b0370f3e4b2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "पितृभ्यश्च स्वधा जज्ञे मेनां वैतरणीं तथा ।। ते उभे ब्रह्मवादिन्यौ मेनायां तु हिमाचलः ।। 5.20 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पितरों से स्वधा और मैना और वैतरणी का जन्म हुआ वे दोनों वेद बोलते थे और हिमाचल का जन्म मैना में 5.20 बजे हुआ।",
+      "english": "From the forefathers Svadhā and Mena and Vaitaraṇī were born They both spoke the Vedas and Himachal was born in Mena 5.20 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "819bb0590938",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "मैनाकं जनयामास गौरीं पूर्वं तु या सती ।। ततो ब्रह्मात्मसम्भूतं पूर्वं स्वायंभुवं प्रभुः ।। 5.21 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस पवित्र स्त्री ने पहले मैनाक को जन्म दिया था, उसने गौरी को जन्म दिया, तब भगवान ब्रह्मा ने सबसे पहले स्वायंभुव की रचना की। 5.21.",
+      "english": "The chaste woman who had previously given birth to Mainaka gave birth to Gauri Then Lord Brahma first created Svayambhuva. 5.21.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fd4a8a96623b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "आत्मानमेव कृतवान्प्रजापाल्यं मनुं हर ! ।। शतरूपां च तां नारीं तपोनिहतकल्मषाम् ।। 5.22 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने स्वयं को मनु की प्रजा बना लिया, हे भगवन्! .. सौ रूपों वाली वह स्त्री जिसके पाप तपस्या से नष्ट हो गए थे 5.22।।",
+      "english": "He made himself the subject of the Manu, O Lord! ।। That woman of hundred forms whose sins had been destroyed by austerities 5.22 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c8b8036f6f0b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "स्वायम्भुवो मनुर्देवः पत्नीत्वे जगृहे विभुः ।। तस्माच्च पुरुषाद्देवी शतरूपा व्यजायत ।। 5.23 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वशक्तिमान मनु ने स्वायंभुव को अपनी पत्नी के रूप में लिया, जिससे देवी सतरूपा का जन्म हुआ। 5.23.",
+      "english": "The almighty Manu took Svayambhuva as his wife From that man was born the goddess Satarupa. 5.23.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7050272eef52",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "प्रियव्रतोत्तानपादौ प्रसूत्याकूतिसंज्ञिते ।। देवहूतिं मनुस्तासु आकूतिं रुचये ददौ ।। 5.24 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रियव्रत ने उत्तानपाद को जन्म दिया और उनका नाम आकुति रखा गया। मनु ने रुचि को देवहुति और रुचि को आकूति दी। 5.24 ।।",
+      "english": "Priyavrata gave birth to Uttanapada and was named Akuti. Manu gave Devahūti to Ruci and Ākūti to Ruci. 5.24 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "11191759765e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "प्रसूतिं चैव दक्षाय दवहूतिं च कर्दमे ।। रुचेर्यज्ञो दक्षिणाभूद्दक्षिणायां च यज्ञतः ।। 5.25 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दक्ष को प्रसूति और कर्दम को दवाहुति, दक्षिणा में रुचि का यज्ञ और दक्षिणा में यज्ञ का अनुष्ठान 5.25।",
+      "english": "Prasuti to Daksha and Davahuti to Kardama The sacrifice of Ruchi was performed by Dakshina and by Yajna in Dakshina 5.25 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3fc82f316336",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "अभवन्द्वादश सुता यामो नाम महाबलाः ।। चतुर्विंशतिकन्याश्च सृष्टवान्दक्ष उत्तमाः ।। 5.26 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनके यम दक्ष नाम के बारह शक्तिशाली पुत्र थे और चौबीस उत्कृष्ट पुत्रियाँ भी उत्पन्न हुईं। 5.26।।",
+      "english": "They had twelve mighty sons named Yama Daksha also begot twenty-four excellent daughters 5.26 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "004ef8cc82f1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "श्रद्धा चला धृतिस्तुष्टिः पुष्टिर्मेधा क्रिया तथा ।। बुद्धिर्लज्जा वपुः शान्तिर्ऋद्धिः कीर्त्तिस्त्रयोदशी ।। 5.27 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आस्था है गतिशील धैर्य संतुष्टि पोषण बुद्धि और कर्म तेरहवीं है बुद्धि, लज्जा, शरीर, शांति, धन और प्रसिद्धि। 5.27.",
+      "english": "Faith is moving patience satisfaction nourishment intelligence and action The thirteenth is intelligence, shame, body, peace, wealth and fame. 5.27.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "34ebace5d4b8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "पत्न्यर्थं प्रतिजग्राह धर्मो दाक्षायणीप्रभुः ।। ख्यतिः सत्यथ सम्भूतिः स्मृतिः प्रीतिः क्षमा तथा ।। 5.28 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दाक्षायनी के धर्म स्वामी ने उन्हें प्रसिद्धि, सत्य, समृद्धि, स्मृति, प्रेम और क्षमा के रूप में अपनी पत्नी के रूप में स्वीकार किया। 5.28.",
+      "english": "Dharma lord of Dakshayani accepted her as his wife Fame, truth, prosperity, memory, love and forgiveness. 5.28.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5e229be832f4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "सन्नतिश्चानसूया च ऊर्ज्जा स्वाहा स्वधा तथा ।। भृगुर्भवो मरीचिश्च तथा चैवांगिरा मुनिः ।। 5.29 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सन्नति, चनासूय, ऊर्जा, स्वाहा और स्वधा। भृगु भव मरीचि और ऋषि अंगिरा भी 5.29।।",
+      "english": "Sannati, Chanasuya, Urjja, Svaha and Svadha. Bhrigu Bhava Marichi and also the sage Angira 5.29 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9911acd1f326",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "पुलस्त्यः पुलहश्चैव क्रतुश्चर्षिवरस्तथा ।। आत्रिर्वसिष्ठो वह्निश्च पितरश्च यथाक्रमम् ।। 5.30 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पुलस्त्य और पुलह तथा क्रतु महर्षि अत्रि वसिष्ठ वह्नि तथा पितृ इस क्रम से 5.30 बजे।",
+      "english": "Pulastya and Pulaha and Kratu the great sage Atri Vasishta Vahni and Pitra in this order 5.30 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "44176eb88c5c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "ख्यात्याद्या जगृहुः कन्या मुनयो मुनिसत्तमाः ।। श्रद्धा कामं चला दर्पं नियमं धृतिरात्मजम् ।। 5.31 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ख्याति तथा अन्य महान ऋषियों ने अपनी पुत्रियों का विवाह किया, विश्वास वासना गतिमान अभिमान नियमन धैर्य पुत्र है 5.31.",
+      "english": "Khyati and other great sages married their daughters Faith lust moving pride regulation patience is the son 5.31.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0e159ed7c58d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "सन्तोषं च तथा तुष्टिर्लोभं पुष्टिरसूयत ।। मेधा श्रुतं क्रिया दण्डं लयं विनयमेव च ।। 5.32 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संतुष्टि और संतुष्टि ने लालच और पोषण से ईर्ष्या की। बुद्धि, श्रवण, क्रिया, दण्ड, लय और नम्रता। 5.32 ।।",
+      "english": "Satisfaction and satisfaction envied greed and nourishment. Intelligence, hearing, action, punishment, rhythm and humility. 5.32 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a1e53ee22d36",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "बोधं बुद्धिस्तथा लज्जा विनयं वपुरात्मजम् ।। व्यवसायं प्रजज्ञे वै क्षेमं शान्तिरसूयत ।। 5.33 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धारणा, बुद्धि, लज्जा और नम्रता शरीर के पुत्र हैं। वह उसके दृढ़ संकल्प को समझ गया और उसके कल्याण और शांति से ईर्ष्या करने लगा 5.33।",
+      "english": "Perception, intelligence, shame and humility are the sons of the body. He understood his determination and became jealous of his welfare and peace 5.33 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "520fe972ad28",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "सुखमृद्धिर्यशः कीर्त्तिरित्येते धर्मसूनवः ।। कामस्य च रतिर्भार्य्या तत्पुत्रो हर्ष उच्यते ।। 5.34 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सुख, समृद्धि, यश और कीर्ति धर्म के पुत्र हैं। रति इच्छा की पत्नी है और उसके पुत्र का नाम हर्ष है। 5.34।।",
+      "english": "Happiness, prosperity, fame and glory are the sons of righteousness. Rati is the wife of desire and her son is called Harsha 5.34 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "39c82725489e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "ईजे कदाचिद्यज्ञेन हयमेधेन दक्षकः ।। तस्य जामातरः सर्वे यज्ञं जग्मुर्निमन्त्रिताः ।। 5.35 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक बार दक्ष ने अश्व यज्ञ किया, यज्ञ में उनके सभी दामादों को आमंत्रित किया गया 5.35।",
+      "english": "Once Daksha performed a horse sacrifice All his sons-in-law were invited to the sacrifice 5.35.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f01987954aac",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "भार्य्यभिः सहिताः सर्वे रुद्रं देवीं सतीं विना ।। अनाहूता सती प्राप्ता दक्षेणैवावमानिता ।। 5.36 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रुद्र और देवी सती को छोड़कर वे सभी अपनी पत्नियों के साथ बिन बुलाए पतिव्रता स्त्री पहुंचे और दक्ष द्वारा अपमानित किया गया 5.36।",
+      "english": "All of them with their wives except Rudra and goddess Sati Uninvited the chaste woman arrived and was humiliated by Daksha 5.36 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2ddc32c4e0b6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "त्यक्ता देहं पुनर्जाता मेनायां तु हिमालयात् ।। शम्भोर्भार्य्याभवद्गौरी तस्यां जज्ञे विनायकः ।। 5.37 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने अपना शरीर त्याग दिया और हिमालय की मेना में पुनर्जन्म लिया, गौरी भगवान शम्भू की पत्नी बनीं और उनसे विनायक का जन्म हुआ। 5.37.",
+      "english": "She abandoned her body and was reborn in Mena from the Himalayas Gauri became the wife of Lord Śambhu and from her Vinayaka was born. 5.37.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f13b4276887b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "कुमारश्चैव भृंगीशः क्रुद्धो रुद्रः प्रतापवान् ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नवयुवक और मधुमक्खियों के स्वामी क्रोधित और शक्तिशाली रुद्र थे।",
+      "english": "The young man and the lord of the bees were angry and the mighty Rudra.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b2da1675e682",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "विध्वंस्य यज्ञं दक्षं तु तं शशाप पिनाकधृक् ।। ध्रुवस्यान्वयसम्भूतो मनुष्यस्त्वं भविष्यसि ।। 5.38 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यज्ञ को नष्ट करने के बाद दक्ष को पिनाक के वाहक ने शाप दिया था कि तुम ध्रुव के वंशजों में से एक मनुष्य बनोगे 5.38।",
+      "english": "Having destroyed the sacrifice Daksha was cursed by the bearer of Pinaka You will become a human being born of the descendants of Dhruva 5.38.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6623334e5dc2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "।।इति श्रीगारुडे महापुराणे पूर्वखण्डे प्रथमांशाख्ये आचारकाण्डे प्रजाकर्त्रादिसृष्टिर्नाम पञ्चमोऽध्यायः ।। 5 ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह पूर्व-खंड में आचार-कांड का पांचवां अध्याय है, जो श्री गरुड़ द्वारा संकलित महा-पुराण का पहला भाग है। 5..",
+      "english": "This is the fifth chapter of the Ācāra-kanda in the Purva-khaṇḍa, the first part of the Maha-purāṇa, compiled by Śrī Garuda. 5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e0c23655a50a",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:49:56.675Z"
 }

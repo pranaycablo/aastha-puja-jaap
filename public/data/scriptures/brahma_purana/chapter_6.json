@@ -7,379 +7,484 @@
   "sourceTitle": "ब्रह्मपुराणम्/अध्यायः ६",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T11:53:36.117Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 53,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "आदित्योत्पत्ति-कथनम् लोमहर्षण उवाच विवस्वान् कश्यपाज्जज्ञे दाक्षायण्यां द्विजोत्तमाः। तस्य भार्य्याभवत्संज्ञा त्वाष्ट्री देवी विवस्वतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "Narrative of the Origin of the Sun Lomaharsana said: O best of the brāhmaṇas, Vivasvan was born to Kasyapa in the womb of Dakṣa. विवस्वान् की त्वष्ट्री नाम की पत्नी थी",
+      "english": "Narrative of the Origin of the Sun Lomaharsana said: O best of the brāhmaṇas, Vivasvan was born to Kasyapa in the womb of Dakṣa. Vivasvan had a wife named Tvashtri",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "da56e100d792",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "सुरेश्वरीति विख्याता त्रिपु लोकेषु भाविनी। सा वै भार्य्या भगवतो मार्त्तण्डस्य महात्मनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह देवताओं की देवी के रूप में जानी जाती है और तीनों लोकों का भविष्य है। वह महान स्वामी मार्तंड की पत्नी थीं",
+      "english": "She is known as the goddess of the gods and is the future of the three worlds. She was the wife of the great lord Martanda",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e34c16c71cfe",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "भर्त्तृरूपेण नातुष्यद्रूपयोवनशालिनी। संज्ञा नाम सुतपसा सुदीप्तेन समन्विता॥",
       "hindi": "",
-      "english": "",
+      "english": "She was young and handsome and not satisfied with her husband's appearance Sanjna was endowed with great austerities and burning brightness",
       "translationStatus": "sanskrit_only_pending_authentic_translation"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "आदित्यस्य हि तद्रूपं मण्डलस्य सुतेजसा। गात्रेषु परिदग्धं वै नातिकान्तमिवाभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्योंकि वह मण्डल की कांति से युक्त सूर्य का स्वरूप है। ऐसा लग रहा था कि उसके अंगों पर जलन ज्यादा लंबी नहीं है",
+      "english": "For that is the form of the Sun with the brightness of the orb. The burns on his limbs seemed to be not too long",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fc070f5fc927",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "न खल्वयं मृतोऽण्डस्थ इति स्नेहादभाषत। अजानन् काश्यपस्तस्मान्मार्त्तण्ड इति चोच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "\"वह अंडे में मरा नहीं है,\" उसने प्यार से कहा। कश्यप न जानने के कारण मार्तण्ड कहलाते हैं।",
+      "english": "\"He is not dead in the egg,\" he said affectionately. Kasyapa, not knowing, is therefore called Martanda.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "90a6fef330e8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "तेजस्त्वभ्यधिकं तस्य नित्यमेव विवस्वतः। येनातितापयामास त्रींल्लोकान् कश्यपात्मजः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनका तेज सदैव विवस्वान से भी अधिक है जिसके द्वारा कश्यप के पुत्र ने तीनों लोकों को पीड़ित किया था",
+      "english": "His effulgence is always greater than that of Vivasvan By which the son of Kasyapa tormented the three worlds",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "952a6b07b440",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "त्रीण्यपत्यानि भो विप्रा संज्ञायां तपतां वरः। आदित्यो जनयामास कन्यां द्वौ च प्रजापती॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों, आप तपस्वियों में सर्वश्रेष्ठ हैं, तीन पुत्रों की प्राप्ति के अर्थ में प्रजापति आदित्य ने दो पुत्रियों को जन्म दिया",
+      "english": "O brahmins you are the best of ascetics in the sense of having three sons Prajapati Aditya gave birth to two daughters",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "023f4052e737",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "मनुर्वैवस्वतः पूर्व्वं श्राद्धदेवः प्रजापतिः। यमश्च यमुना चैव यमजौ सम्बभूवतुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनु, वैवस्वत, प्रसाद के देवता, निर्माता, पहले निर्माता थे। यम के पुत्रों से यम और यमुना का जन्म हुआ",
+      "english": "Manu, Vaivasvata, the god of offerings, the creator, was formerly the creator. Yama and Yamuna were born to the sons of Yama",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ba14b45f3a50",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "श्यामवर्णन्तु तद्रूपं संज्ञा दृष्ट्वा विवस्वतः। असहन्ती तु स्वां छायां सवर्णां निर्म्ममे ततः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन विवस्वान का रूप देखने पर पता चला कि उसका रंग काला है। अपनी छाया को सहन करने में असमर्थ होकर उसने एक रंगीन छाया बनाई",
+      "english": "But Vivasvan, seeing his form, was black in colour. Unable to bear her own shadow she created a colored shadow",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "210a3b254181",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "मायामयी तु सा संज्ञा तस्यां छायासमुत्थिताम्। प्राञ्जलिः प्रणता भूत्वा छाया संज्ञां द्विजोत्तमाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन वह भ्रम का भाव उसकी छाया में उत्पन्न हुआ। हे ब्राह्मणश्रेष्ठ, हाथ जोड़कर प्रणाम करने पर छाया को होश आ गया।",
+      "english": "But that sense of illusion arose in her shadow. O best of the brahmins, having bowed down with folded palms, Shadow regained consciousness.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "74b0a5e1c0a0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "उवाच किं मया कार्य्यं कथयस्व शुचिस्मिते। स्थितास्मि तव निर्देशे शाधि मां वरवर्णिनि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने कहा, हे पवित्र मुस्कान वाली, मुझे बताओ कि मुझे क्या करना चाहिए, हे गोरे रंग की महिला, मैं आपके निर्देशों का पालन करता हूं, मुझे आज्ञा दीजिए",
+      "english": "He said O pure smiling one tell me what I should do O lady of fair complexion I abide by your instructions Command me",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c11ce0bd88c4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "संज्ञोवाच अहं यास्यामि भद्रं ते स्वमेव भवनं पितुः। त्वयैव भवने मह्यं वस्तव्यं निर्विशङ्कया॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संजना ने कहा मैं अपने पिता के घर जाऊंगी, तुम्हें शुभकामनाएँ। आप ही मुझे निःसंकोच इस हवेली में रहने दें",
+      "english": "Sanjna said I shall go to my father's own house, good luck to you. You alone should let me stay in this mansion without any hesitation",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "05c379414d4c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "इमौ च बालकौ मह्यं कन्या चेयं सुमध्यमा। सम्भाव्यास्ते न चाख्येयमिदं भगवते क्वचित्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मेरे ये दो लड़के हैं और ये पतली कमर वाली बेटी है ये संभव है और ये बात भगवान को कहीं नहीं बतानी चाहिए.",
+      "english": "I have these two boys and this daughter of slender waist They are possible and this should not be told to the Lord anywhere.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9446baaa0ad8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "सवर्णोवाच आ कचग्रहणाद्देवि आ शापान्नैव कर्हिचित्। आख्यास्यामि नमस्तुभ्यं गच्छ देवि यथासुखम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सवर्णा ने कहा, \"हे देवी, गिलास लेकर, बिना किसी श्राप के। \"हे देवी, मैं तुम्हें बताऊंगी, मेरा नमस्कार खुशी से हो रहा है।\"",
+      "english": "Savarna said, \"O goddess, by taking the glass, and by no curse at all. \"O goddess I shall tell you my salutations go happily\"",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c16d0d1588e8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "लोमहर्षण उवाच समादिश्य सवर्णान्तु तथेत्युक्ता तया च सा। त्वष्टुः समीपमगमद्व्रीडितेव तपस्विनी॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोमहर्षण ने कहा कि जाति का निर्देश देने के बाद उसने उत्तर दिया 'ऐसा ही होगा' तपस्वी त्वष्टा के पास ऐसे पहुंची जैसे कि वह लज्जित हो",
+      "english": "Lomaharsana said Having instructed the caste she replied 'So be it' The ascetic approached Tvashta as if bashful",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "955ddd3134d6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "पितुः समीपगा सा तु पित्रा निर्भर्त्सिता शुभा। भर्त्तुः समीपं गच्छेति नियुक्ता च पुनः पुनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शुभ स्त्री अपने पिता के पास गई लेकिन पिता ने उसे बार-बार डांटा और उसे अपने पति के पास जाने की हिदायत दी",
+      "english": "The auspicious lady went to her father but was rebuked by him Again and again she was instructed to go to her husband",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "08fdf99f7fee",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "आगच्छद्वडवा भूत्वाच्छाद्य रूपमनिन्दिता। कुरूनथोत्तरान् गत्वा तृणान्यथ चचार ह॥ ६.१७ द्वितीयायान्तु संज्ञायां संज्ञेयमिति चिन्तयन्। आदित्यो जनयामास पुत्रमात्मसमं तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह आकर बौनी बन गई और बिना किसी दोष के अपना रूप छिपा लिया। फिर वह कौरवों के उत्तरी भागों में पहुँच गया और घास के मैदानों में इधर-उधर घूमने लगा 6.17 लेकिन दूसरे संज्ञा में, यह सोचकर कि इसे नामांकित किया जाना चाहिए। तब आदित्य ने अपने ही बराबर के एक पुत्र को जन्म दिया",
+      "english": "She came and became a dwarf and covered her form without blame. Then he reached the northern parts of the Kurus and wandered about in the grasslands 6.17 But in the second noun, thinking that it is to be nominated. Then Aditya gave birth to a son equal to himself",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6f8ae4feaaed",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "पूर्व्वजस्य मनोर्विप्राः सदृशोऽयमिति प्रभुः। मनुरेवाभवन्नाम्ना सावर्ण इति चोच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों, भगवान ने कहा कि वह अपने पूर्वज मनु के समान हैं, मनु स्वयं सवर्ण नाम से पैदा हुए थे",
+      "english": "O brahmins the lord said that he was like his ancestor Manu Manu himself was born by the name of Savarna",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bdab4f9eca6a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "द्वितीयो यः सुतस्तस्याः स विज्ञेय शनैश्चरः। संज्ञा तु पार्थिवी विप्राः स्वस्य पुत्रस्य वै तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनके द्वारा उत्पन्न दूसरा पुत्र शनि के नाम से जाना गया। तब ब्राह्मणों ने अपने पुत्र का नाम पृथ्वी रखा",
+      "english": "The second son she bore was known as Saturn. The brahmins then gave their son the name of the earth",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7b028f7a1044",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "चकाराभ्यधिकं स्नेहं न तथा पूर्व्वजेषु वै। मनुस्तस्याः क्षमत्तत्तु यमस्तस्या न चक्षमे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मुझे अपने पूर्वजों के प्रति उतना स्नेह नहीं था जितना चकरा के प्रति था। मनु ने उसे माफ कर दिया लेकिन यम ने उसे माफ नहीं किया",
+      "english": "I didn't have the same affection for my ancestors as I did for Chakara. Manu forgave her but Yama did not forgive her",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ce83da5449c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "स वै रोषाच्च बाल्याच्च भाविनोऽर्थस्य वानघ। पदा सन्तर्ज्जयामास संज्ञां वैवस्वतो यमः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे पापी, वह क्रोध और बचकानेपन और भविष्य के धन से बाहर था, सूर्य के स्वामी यम ने अपने कदमों से उसकी चेतना को धमकी दी।",
+      "english": "O sinless one he was out of anger and childishness and of future wealth Yama, the lord of the sun, threatened his consciousness with his footsteps.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ddc13b5d17be",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "तं शशाप ततः क्रोधात् सावर्णजननी तदा। चरणः पततामेष तवेति भृशदुःखिता॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब संवर्णा की माता ने क्रोध में आकर उसे शाप दे दिया, ''तुम्हारे पैर नीचे गिर जाओ'', उसने बड़े दु:ख से कहा",
+      "english": "Then the mother of Savarna cursed him in anger \"Let your feet fall down\" she said in great grief",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c6587df777d2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "यमस्तु तत्पितुः सर्व्वं प्राञ्जलिः प्रत्यवेदयत्। भृशं शापभयोद्विग्नः संज्ञावाक्यैर्विशङ्कितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यम ने हाथ जोड़कर अपने पिता को सारी बात बताई। वे शाप से बहुत भयभीत थे और अपनी इंद्रियों की बातों से भयभीत थे",
+      "english": "Yama told his father everything with folded hands He was greatly afraid of the curse and apprehensive of the words of his senses",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1893b51f782c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "शापोऽयं विनिवर्त्तव प्रोवाच पितरं द्विजाः। मात्रा स्नेहेन सर्व्वेषु वर्त्तितव्यं सुतेषु वै॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों का श्राप पलट गया और उसने अपने पिता से कहा, एक माँ को अपने सभी पुत्रों के साथ स्नेहपूर्ण व्यवहार करना चाहिए",
+      "english": "O brahmins the curse was reversed and he spoke to his father A mother should treat all her sons with affection",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0ded3733e576",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "सेयमास्मानपास्येह विवस्वन् सम्बुभूषति। तस्यां मयोद्यतः पादो न तु देहे निपातितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विवस्वान् यही तो हमारी यहाँ से रक्षा करना चाहता है। मैंने अपना पैर उसके ऊपर उठाया लेकिन उसके शरीर पर नहीं गिराया",
+      "english": "This is what Vivasvan wants to protect us from here. I raised my foot on her but did not drop it on her body",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5f3f7389c35c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "बाल्याद्वा यदि वा लौल्यान्मोहात्तत्क्षन्तुमर्हसि। शप्तोऽहमस्मि लोकेश जनन्या तपतां वर॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चाहे यह बचपन से हो या वासना या भ्रम से, हे तपस्वियों में सर्वश्रेष्ठ, आपको मुझे क्षमा करना चाहिए, मुझे अपनी माँ द्वारा श्राप दिया गया है।",
+      "english": "Whether it was from childhood or from lust or delusion you should forgive me O lord of the worlds best among ascetics I am cursed by my mother",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "265c04ce6fa1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "तव प्रसादाच्चरणो न पतेन्मम गोपते विवस्वानुवाच असंशयं पुत्र महृद्भविष्यत्यत्र कारणम्। येन त्वामाविशत् क्रोधो धर्म्मज्ञं सत्यवादिनम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आपकी कृपा से मेरे पैर नहीं गिरेंगे, हे ग्वालों के स्वामी, विवस्वान ने कहा, निःसंदेह हे पुत्र, इसका कोई बड़ा कारण होगा, धर्म को जानने वाले और सत्यवादी, आपके अंदर क्रोध क्यों आया?",
+      "english": "By your grace my feet will not fall O lord of the cowherds Vivasvan said No doubt my son there will be a great cause for this Why did anger enter you knower of dharma and truthful",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b39281e46897",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "न शक्यमेतन्मिथ्या तु कर्त्त मातृवचस्तव। कृमयो मांसमादाय यास्यन्त्यवनिमेव च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह तो संभव नहीं है लेकिन तुम्हारी माँ की बातें झूठी हैं। कीड़े मांस लेकर धरती पर चले जायेंगे",
+      "english": "This is not possible but your mother's words are false. The worms will carry the flesh and go down to the earth",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "656bfdeaaa08",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "कृतमेवं वचस्तथ्यं मातुस्तव भविष्यति। शापस्य परिहारेण त्वं च त्रातो भविष्यसि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यदि तुम ऐसा करोगे तो तुम्हारी माता के वचन सत्य हो जायेंगे और श्राप दूर होकर तुम्हारा भी उद्धार हो जायेगा",
+      "english": "Your mother's words will come true if you do so By removing the curse you too will be saved",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1c53bfabdef9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "आदित्यश्चाब्रवीत् संज्ञां किमर्थं तनयेषु वै॥ तुल्येष्वभ्यधिकः स्नेह एकस्मिन् क्रियते त्वया॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आदित्य ने कहा कि आपको अपने बेटों के प्रति कोई समझ क्यों नहीं है, आप अपने बराबर वालों में से किसी के प्रति अधिक स्नेह दिखाते हैं",
+      "english": "Aditya said Why do you have no sense in your sons You show greater affection for one of your equals",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "81fdf0df21a8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "सा तत् परिहरन्ती तु नाचचक्षे विवस्वते। स चात्मानं समाधाय योगात्तथ्यमपश्यत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने इसे टाल दिया लेकिन विवस्वान् को नहीं देखा। और उन्होंने स्वयं को योग में स्थिर करते हुए सत्य को देखा।",
+      "english": "She avoided it but did not see Vivasvan. And he, fixing himself in Yoga, beheld the truth.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bfea03102e36",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "तां शप्तुकामो भगवान्नाशपन्मुनिसत्तमाः। मूर्द्धजेषु निजग्राह स तु तां मुनिसत्त्माः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पूज्य ऋषियों ने उन्हें श्राप देना चाहा लेकिन उन्होंने श्राप नहीं दिया। तपस्वियों में अग्रणी ने उनके बाल पकड़ लिए",
+      "english": "The venerable sages desired to curse her but did not curse her The foremost of ascetics seized her by the hair",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "366d3cbf10a1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "ततः सर्व्वं यथावृत्तमाचचक्षे विवस्वते। विवस्वानथ तच्छ्रुत्वा क्रुद्धस्त्वष्टारमभ्यगात्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब उसने विवस्वान् को सब कुछ बताया जो घटित हुआ था। यह सुनकर विवस्वान क्रोधित हो गया और त्वष्टा के पास गया",
+      "english": "Then he told Vivasvan everything that had happened Having heard this Vivasvan became furious and approached Tvashta",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c337156c9094",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "दृष्ट्वा तु तं यथान्यायमर्च्चयित्वा विभावसुम्। निर्दग्धुकामं रोषेण सान्त्वयामास वै तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें देखकर मैंने परंपरा के अनुसार विभावसु को प्रणाम किया, तब राम ने क्रोध में आकर उसे सांत्वना दी, जो उसे जलाकर मार डालना चाहता था।",
+      "english": "Having seen him I paid homage to Vibhavasu in accordance with tradition Then Rama in anger consoled him who wished to burn him to death",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fb1d0a0825e4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "त्वष्टोवाच तवातितेजसाविष्टमिदं रूपं न शोभते। असहन्ती च संज्ञा सा वने चरति शाद्वले॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "त्वष्टा ने कहा-तेज से परिपूर्ण आपका यह रूप सुन्दर नहीं है। वह अपनी इंद्रियों को सहन करने में असमर्थ होकर घास वाले जंगल में भटकती रही",
+      "english": "Tvashta said: This form of yours, full of effulgence, is not beautiful. Unable to bear her senses she wandered in the grassy forest",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8f53ed29a1e4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "द्रष्टा हि तां भवानद्य स्वां भार्य्यां शुभचारिणीम्। श्लाघ्यां योगबलोपेतां योगमास्थाय गोपते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ग्वालों के स्वामी, आज आप अपनी धर्मपत्नी को योगशक्ति से सम्पन्न होकर योगाभ्यास करते हुए देखेंगे",
+      "english": "Today you will see your auspicious wife O Lord of the cowherd men practicing Yoga endowed with the power of Yoga",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a73490ec0d70",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "अनुकूलं तु ते देव यदि स्यान्मम सम्मतम्। रूपं निर्वर्त्तयाम्यद्य तव कान्तमरिन्दम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे प्रभु, यदि यह आपके अनुकूल है तो यह मेरी सहमति है, हे शत्रुओं के वश में करने वाले, मैं अब आपके प्रिय का रूप धारण करूंगा",
+      "english": "O lord if it is favorable to you it is my consent O subduer of enemies I shall now assume the form of your beloved",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3e8be8493f2c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "ततोऽभ्युपागमत्त्वष्टा मार्त्तण्डस्य विवस्वतः। भ्रमिमारोप्य तत्तेजः शातयामास भो द्विजाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब त्वष्टा मार्तण्ड के पुत्र विवस्वान के पास पहुंचे। हे ब्राह्मणों, उनके तेज ने उन्हें भ्रमित कर दिया और उन्हें वश में कर लिया",
+      "english": "Then Tvashta approached Vivasvan, the son of Martanda. O brahmins his effulgence caused him to become confused and subdued him",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d810b6d85301",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "ततो निर्भासितं रूपं तेजसा संहतेन वै। कान्तात् कान्ततरं द्रष्टुमधिकं शुसुभ तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब तेज से रूप प्रकाशित हो उठा। उसे अपने प्रियतम की अपेक्षा उसे देखना अधिक सुखद लगा",
+      "english": "Then the form was illuminated by the effulgence It was more pleasant to see him than his beloved",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dc53a0e4a686",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "ददर्श योगमास्थाय स्वां भार्य्यां वडवां ततः। अधृष्यां सर्व्वभूतानां तेजसा नियमेन च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब उन्होंने अपनी पत्नी वडवा को योग का अभ्यास करते हुए देखा, जो उनके तेज और नियमन से सभी प्राणियों के लिए असहनीय था",
+      "english": "Then he saw his wife Vadava practicing yoga Unbearable to all beings by their effulgence and regulation",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fc2ce94b3dd1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "वडवावपुषा विप्राश्चरन्तीमकुतोभयाम्। सोऽश्वरूपेण भगवांस्तां मुखे समभावयत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मण वडव के रूप में निर्भय होकर चले, घोड़े के रूप में पूजनीय भगवान ने अपने मुख में उनका ध्यान किया।",
+      "english": "The brahmins walked about fearlessly in the form of a vadava The venerable Lord in the form of a horse meditated upon her in his mouth",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f1f2536f08b9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "मैथुनाय विचेष्टन्तीं परपुंसोऽवशङ्कया। सा तन्निरवमच्छुक्रं नासिकाभ्यां विवस्वतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह दूसरे पुरुष से बिना डरे संभोग करने की कोशिश कर रही थी कि इंद्र ने उसकी नासिका से इंद्र को बाहर निकाल दिया",
+      "english": "She was trying to have sex without fear of another man That Indra expelled Indra from her nostrils",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "214855cc7e2b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "देवौ तस्यामजायेतामश्विनौ भिषजां वरौ। नासत्यश्चैव दस्रश्च स्मृतौ द्वावश्विनाविति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनसे सर्वश्रेष्ठ चिकित्सकों, दो अश्विनी-कुमारों का जन्म हुआ। नासत्य और दशहरा का उल्लेख दो अश्विनी-कुमारों के रूप में किया गया है।",
+      "english": "The two Aśvinī-kumāras, the best of physicians, were born to her. Nasatya and Dasara are mentioned as the two Aśvinī-kumāras.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5b2d80086443",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "मार्त्तण्डस्यात्मजावेतावष्टमस्य प्रजापतेः। तां तु रूपेण कान्तेन दर्शयामास भास्करः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये आठवें रचनाकार मार्तण्ड के पुत्र थे। सूर्य ने उसे अपना प्रिय रूप दिखाया",
+      "english": "These were the sons of Martanda, the eighth creator. The Sun showed her his beloved form",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7df1bc613fe5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "सा तु दृष्ट्वैव भर्त्तारं तुतोष मुनिसत्तमाः। यमस्तु कर्म्मणा तेन भृशं पीडितमानसः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे तपस्वियों में अग्रणी, वह यह देखकर प्रसन्न हुई कि उसके पति यम को इस कृत्य से बहुत दुःख हुआ था",
+      "english": "O foremost of ascetics she was pleased to see her husband Yama was deeply distressed by the action",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dd30278b5d37",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "धर्मेण रञ्जयामास धर्म्मराज इमाः प्रजाः। स लेभे कर्म्मणा तेन शुभेन परमद्युतिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धर्मात्मा राजा ने इन लोगों को धर्म से प्रसन्न किया और उस शुभ कर्म से परम तेजस्वी राम ने उसे प्राप्त किया",
+      "english": "The king of righteousness pleased these people with righteousness By that auspicious act Rama of supreme effulgence obtained it",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e7b489a6f3b7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "पितणामाधिपत्यं च लोकपालत्वमेव च। मनुः प्रजापतिस्त्वासीत्सावर्णिः स तपोधनाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और पितरों का प्रभुत्व और संसार की संरक्षकता। मनु प्रजापति थे और सावर्णि तपस्वी में सबसे धनी थे।",
+      "english": "and the dominion of the fathers and the guardianship of the world. Manu was the Prajapati and Savarni was the richest in asceticism.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ecc968cfb5dd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "भाव्यः समागते तस्मिन्मनुः सावर्णिकेऽनतरे। मेरुपृष्ठे तपो नित्यमद्यापि स चरत्युत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस सावर्णिक सभा में भावी मनु. आज भी वे मेरु पर्वत के शिखर पर नित्य तपस्या कर रहे हैं",
+      "english": "The future Manu in that Savarnika assembly. Even today he is performing daily austerities on the summit of mount Meru",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1c4b2366542c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "भ्राता शनैस्चरस्तस्य ग्रहत्वं स तु लब्धवान्। त्वष्टा तु तेजसा तेन विष्णोश्चक्रमकल्पयत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हालाँकि, उसका भाई शनि उसका ग्रह बन गया। उस तेज से त्वष्टा ने विष्णु के चक्र का निर्माण किया",
+      "english": "His brother Saturn, however, got to be his planet. By that effulgence Tvashta constructed the wheel of Visnu",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4baf29c46dd3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "तदप्रतिहतं युद्धे दानवान्तचिकीर्षया। यवीयसी तु साप्यासीद्यामी कन्या यशस्विनी॥ ६.५१ । अभवच्च सरिच्छ्रेष्ठा यमुना लोकपावनी मनुरित्युच्यते लोके सावर्ण इति चोच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह युद्ध में राक्षसों को नष्ट करने की इच्छा से निर्विघ्न था। यह यशस्वी कन्या 6.51 छोटी भी थी। संसार को पवित्र करने वाली नदियों में सर्वश्रेष्ठ यमुना संसार में मनु और सवर्णा नाम से विख्यात हुई",
+      "english": "That was unhindered in the battle with the intention of destroying the demons. This illustrious daughter was also the younger one 6.51. Yamuna the best of rivers purifying the worlds became known as Manu and also as Savarna in the world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1c5ab2dd755e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "द्वितीयो यः सुतस्तस्य मनोर्भ्राता शनैश्चरः। ग्रहत्वं स च लेभे वै सर्व्वलोकाभिपूजितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनु के दूसरे पुत्र उनके भाई शनि थे जिनकी सभी लोकों द्वारा पूजा की गई और उन्हें ग्रह का दर्जा प्राप्त हुआ",
+      "english": "The second son of Manu was his brother Saturn Worshiped by all the worlds he attained the status of a planet",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d4504558723e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "य इदं जन्म देवानां श्रुणुयान्नारसत्तमः। आपदं प्राप्य मुच्येत प्राप्नुयाच्च महद्यशः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो देवताओं के इस जन्म को सुनता है, वह श्रेष्ठ मनुष्य है। उसे विपत्ति से मुक्ति मिलेगी और बहुत प्रसिद्धि मिलेगी",
+      "english": "He who hears this birth of the gods is the best of men. He will be delivered from calamity and attain great fame",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6387f693cb84",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "इति श्रीब्रह्मे महापुराणे आदित्योत्पत्तिकथनं नाम षष्ठोऽध्यायः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीब्रह्म पुराण का छठा अध्याय है, जिसका शीर्षक सूर्य की उत्पत्ति की कहानी है।",
+      "english": "This is the sixth chapter of the Śrībrahma, the great Purāṇa, entitled the story of the origin of the sun.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "07e4b551c5e4",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:04:25.397Z"
 }

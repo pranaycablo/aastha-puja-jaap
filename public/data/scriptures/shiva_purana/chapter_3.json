@@ -7,393 +7,504 @@
   "sourceTitle": "शिवपुराणम्/संहिता १ (विश्वेश्वरसंहिता)/अध्यायः ०३",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:44:15.304Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 55,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "इत्याकर्ण्य वचः सौतं प्रोचुस्ते परमर्षयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सौत के वचन सुनकर महर्षियों ने उत्तर दिया",
+      "english": "Having heard Sauta's words the great sages replied",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "321677b5d495",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "वेदांतसारसर्वस्वं पुराणं श्रावयाद्भुतम् १॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें वेदान्त के सम्पूर्ण सार से युक्त अद्भुत पुराण का पाठ करना चाहिये।",
+      "english": "He should recite the wonderful Purana containing all the essence of Vedanta.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "be8dc7a8acb2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "इति श्रुत्वा मुनीनां स वचनं सुप्रहर्षितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तपस्वियों के वचन सुनकर राम प्रसन्न हुए",
+      "english": "Having heard the words of the ascetics Rama was delighted",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3f9fca23127d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "संस्मरञ्छंकरं सूतः प्रोवाच मुनिसत्तमान् २॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शंकर को स्मरण करते हुए सारथी ने तपस्वियों में अग्रणी को संबोधित किया",
+      "english": "Remembering Shankara the charioteer addressed the foremost of the ascetics",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "279a852f39a7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "शृण्वंतु ऋषयः सर्वे स्मृत्वा शिवमनामयम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सभी मुनिजन इस शुभ और स्वास्थ्यवर्धक का स्मरण करते हुए इसे सुनें।",
+      "english": "Let all the sages hear this, remembering this auspicious and healthy one.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d2ba43639145",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "पुराणप्रवणं शैवं पुराणं वेदसारजम् ३॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पुराण शिव पुराण और वेदों के सार से प्रवृत्त हैं।",
+      "english": "The Puranas are prone to the Shiva Puranas and the essence of the Vedas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4a2034dbdf92",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "यत्र गीतं त्रिकं प्रीत्या भक्तिज्ञानविरागकम् ४॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जहां प्रेम, भक्ति, ज्ञान और वैराग्य के साथ त्रिगुण गीत गाया जाता है।",
+      "english": "where the triple song is sung with love, devotion, knowledge and detachment.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5babc1eb0a1b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "वेदांतवेद्यं सद्वस्तु विशेषेण प्रवर्णितम् ५॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेदान्त में ज्ञात अच्छी वस्तु का विशेष वर्णन किया गया है।",
+      "english": "The good object known to Vedanta has been described in particular.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "825b4cf415a2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "शृण्वंतु ऋषयः सर्वे पुराणं वेदसारजम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेदों का सारस्वरूप इस पुराण को सभी ऋषिगण सुनें।",
+      "english": "Let all the sages hear this Purana which is the essence of the Vedas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ef98b67d6889",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "पुरा कालेन महता कल्पेऽतीते पुनःपुनः ६॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अतीत में, अतीत में, महान कल्प में, बार-बार।",
+      "english": "In the past, in the past, in a great Kalpa, again and again.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "54f4d7dae756",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "अस्मिन्नुपस्थिते कल्पे प्रवृत्ते सृष्टिकर्मणि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह जो कल्प आया है, इसमें सृष्टि का कार्य प्रारंभ हो चुका है।",
+      "english": "In this Kalpa which has come, the work of creation has commenced.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0593edf05342",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "मुनीनां षट्कुलीनानां ब्रुवतामितरेतरम् ७॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "छह कुलों के ऋषियों ने एक दूसरे से बात की।",
+      "english": "The sages of the six clans spoke to one another.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ec453480dce1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "इदं परमिदं नेति विवादः सुमहानभूत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस बात पर बड़ी बहस छिड़ गई कि यह सर्वोच्च है या नहीं",
+      "english": "There arose a great debate as to whether this was the highest or not",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "de7700e88fcd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "तेऽभिजग्मुर्विधातारं ब्रह्माणं प्रष्टुमव्ययम् ८॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे सृजनकर्ता, अक्षय ब्रह्म के पास पहुंचे।",
+      "english": "They approached the inexhaustible Brahman, the creator.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7685f8f02d20",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "वाग्भिर्विनयगर्भाभिः सर्वे प्रांजलयोऽब्रुवन्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन सभी ने हाथ जोड़कर नम्र शब्दों से उन्हें सम्बोधित किया",
+      "english": "All of them with folded palms addressed him with humble words",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "94dba5f823ad",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "त्वं हि सर्वजगद्धाता सर्वकारणकारणम् ९॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्योंकि आप समस्त ब्रह्माण्ड के दाता और सभी कारणों के कारण हैं।",
+      "english": "For Thou art the giver of all the universe and the cause of all causes.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4ed7dc034c98",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "कः पुमान्सर्वतत्त्वेभ्यः पुराणः परतः परः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कौन सा मनुष्य प्राचीन और सभी प्राणियों से परे है?",
+      "english": "Which man is ancient and transcendental to all beings?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "18fa46ee1b03",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "यतो वाचो निवर्तंते अप्राप्य मनसा सह 1.3.१०॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिससे शब्द मन तक पहुंचे बिना ही हट जाते हैं",
+      "english": "From which words withdraw without attaining the mind",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6be6d1f78f60",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "यस्मात्सर्वमिदं ब्रह्मविष्णुरुद्रे द्रं! पूर्वकम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्योंकि ये सभी ब्रह्मा, विष्णु और रुद्र हैं! पूर्व.",
+      "english": "Because all this is Brahma, Vishnu and Rudra! The former.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ba81a9983819",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "सहभूतेंद्रि यैः सर्वैः प्रथमं संप्रसूयते ११॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह सभी सह-अस्तित्व वाली इंद्रियों से सबसे पहले पैदा हुआ है।",
+      "english": "He is first born of all the co-existing senses.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "49c7569e7c6a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "एष देवो महादेवः सर्वज्ञो जगदीश्वरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये ब्रह्माण्ड के सर्वज्ञ स्वामी देव महादेव हैं",
+      "english": "This is the god Mahadeva omniscient lord of the universe",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d1657c513513",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "अयं तु परया भक्त्या दृश्यते नाऽन्यथा क्वचित् १२॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हालाँकि, यह सर्वोच्च भक्ति के साथ देखा जाता है और कहीं नहीं।",
+      "english": "This, however, is seen with supreme devotion and nowhere else.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6889197b37d1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "रुद्रो हरिर्हरश्चैव तथान्ये च सुरेश्वराः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रुद्र हरि हर और अन्य देवों के स्वामी",
+      "english": "Rudra Hari Har and other lords of the gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4d247171c66c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "भक्त्या परमया तस्य नित्यं दर्शनकांक्षिणः १३॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "परम भक्ति के साथ वे सदैव उनके दर्शन की लालसा रखते थे।",
+      "english": "With supreme devotion they always longed to see Him.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "40b2fdee4ff7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "बहुनात्र किमुक्तेन शिवे भक्त्या विमुच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इससे भी अधिक, ऐसा कहने से मनुष्य शिव की भक्ति से मुक्त हो जाता है।",
+      "english": "What is more, by saying this, one is liberated by devotion to Siva.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ba6a8a2b172e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "प्रसादाद्देवताभक्तिः प्रसादो भक्तिसंभवः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कृपा से देवताओं की भक्ति आती है; कृपा भक्ति से पैदा होती है.",
+      "english": "By grace comes devotion to the gods; grace is born of devotion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "90982f63b91d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "यथेहांकुरतो बीजं बीजतो वा यथांकुरः १४॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसे यहां बीज से बीज फूटता है या बीज से अंकुर निकलता है।",
+      "english": "As here a seed sprouts from a seed or as a sprout from a seed.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "35dcc59b4f44",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "तस्मादीशप्रसादार्थं यूयं गत्वा भुवं द्विजाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए हे ब्राह्मणों, भगवान की कृपा के लिए इस पृथ्वी पर जाओ",
+      "english": "Therefore O brahmins go to this earth for the grace of the lord",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0f592c0d3b33",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "दीर्घसत्रं समाकृध्वं यूयं वर्षसहस्रकम् १५॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तुम्हें एक हजार वर्ष तक लम्बा यज्ञ करना होगा",
+      "english": "You shall perform a long sacrifice for a thousand years",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "82221a59d6e5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "अमुष्यैवाध्वरेशस्य शिवस्यैव प्रसादतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यज्ञ अग्नि के स्वामी भगवान शिव की कृपा से",
+      "english": "By the grace of Lord Siva lord of the sacrificial fires",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1778035fa0e1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "वेदोक्तविद्यासारं तु ज्ञायते साध्यसाधनं १६॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन वेदों में बताए गए ज्ञान के सार को प्राप्ति का साधन कहा जाता है।",
+      "english": "But the essence of knowledge stated in the Vedas is known as the means of attainment.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bf9cd46c46f4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "अथ किं परमं साध्यं किंवा तत्साधनं परम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तो फिर उसका सर्वोच्च साध्य या सर्वोच्च साधन क्या है?",
+      "english": "Then what is the supreme achievable or the supreme means of that?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7bcc53c56af1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "साधकः कीदृशस्तत्र तदिदं ब्रूहि तत्त्वतः १७॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कैसा साधक है? यह बात मुझे सच-सच बताओ.",
+      "english": "What kind of seeker is there? Tell me this in truth.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "46b295ecbcd5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "साध्यं शिवपदप्राप्तिः साधनं तस्य सेवनम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शिव के निवास की प्राप्ति साध्य है, और इसका साधन उनकी सेवा करना है।",
+      "english": "Attainment of the abode of Siva is achievable, and the means is to serve Him.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9e8aad3df7a2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "साधकस्तत्प्रसादाद्योऽनित्यादिफलनिःस्पृहः १८॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनकी कृपा से साधक अनंत काल तथा अन्य फलों की इच्छा से मुक्त हो जाता है।",
+      "english": "The seeker, by His grace, is free from desire for the fruits of eternity and others.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0d8d05bc12c8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "कर्म कृत्वा तु वेदोक्तं तदर्पितमहाफलम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेदविहित कर्म करने से महान् फल प्राप्त होता है",
+      "english": "Having performed the action enjoined in the Vedas it is offered with great fruits",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b403b4785813",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "परमेशपदप्राप्तः सालोक्यादिक्रमात्ततः १९॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने सालोक्य आदि के क्रम में परम भगवान का निवास प्राप्त किया।",
+      "english": "He attained the abode of the Supreme Lord in the order of Salokya and others.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cbe4f857fabc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "तत्तद्भक्त्यनुसारेण सर्वेषां परमं फलम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस भक्ति के अनुसार वह सभी का सर्वोच्च पुरस्कार है।",
+      "english": "That is the supreme reward of all according to that devotion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d80f949112b7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "तत्साधनं बहुविधं साक्षादीशेन बोधितम् 1.3.२०॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसके साधन विविध हैं, जैसा कि स्वयं भगवान ने प्रबुद्ध किया है।",
+      "english": "The means of that are manifold, as enlightened by the Lord Himself.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6c683c81100f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "संक्षिप्य तत्र वः सारं साधनं प्रब्रवीम्यहम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मैं तुम्हें इस लक्ष्य की प्राप्ति के साधनों का सार संक्षेप में बताऊंगा",
+      "english": "I shall briefly tell you the essence of the means of achieving this goal",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "869bd2d7d613",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "श्रोत्रेण श्रवणं तस्य वचसा कीर्तनं तथा २१॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कानों से सुनना और शब्दों से उसका कीर्तन करना।",
+      "english": "Hearing with the ears and chanting of Him with the words.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "82d41eb3a760",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "मनसा मननं तस्य महासाधनमुच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मन से ध्यान करना इसका सबसे बड़ा साधन बताया गया है।",
+      "english": "Meditation with the mind is said to be the great means of that.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3a17c8cf8243",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "श्रोतव्यः कीर्तितव्यश्च मन्तव्यश्च महेश्वरः २२॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे महान भगवान के रूप में सुना, सराहा और सोचा जाना चाहिए।",
+      "english": "He is to be heard, praised and thought of as the great Lord.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aeb54eb6908f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "इति श्रुतिप्रमाणं नः साधनेनाऽमुना परम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह हमारे इस सर्वोच्च साधन द्वारा शास्त्र प्रमाण है।",
+      "english": "This is the proof of the Scriptures by this supreme means of ours.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4478f04f756d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "साध्यं व्रजत सर्वार्थसाधनैकपरायणाः २३॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "केवल सभी प्रयोजनों के साधनों के प्रति समर्पित होकर लक्ष्य की ओर बढ़ें।",
+      "english": "Go to the objective, devoted to the means of all purposes alone.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8e7578cb7aa9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "प्रत्यक्षं चक्षुषा दृष्ट्वा तत्र लोकः प्रवर्तते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आँखों से प्रत्यक्ष देखने पर संसार वहीं घूमता है",
+      "english": "Seeing directly with the eyes the world moves about there",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "915224fc1f09",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "अप्रत्यक्षं हि सर्वत्र ज्ञात्वा श्रोत्रेण चेष्टते २४॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वत्र अदृश्य को जानने के लिये वह कान के द्वारा कार्य करता है।",
+      "english": "For knowing everywhere the invisible, he acts by the ear.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b77dea9c1787",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "तस्माच्छ्रवणमेवादौ श्रुत्वा गुरुमुखाद्बुधः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए बुद्धिमान व्यक्ति को अपने आध्यात्मिक गुरु के मुख से सुनना चाहिए",
+      "english": "Therefore a wise man should hear from the mouth of his spiritual master",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3c79cbcf9874",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "ततः संसाधयेदन्यत्कीर्तनं मननं सुधीः २५॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर विवेकी को दूसरा जप और ध्यान करना चाहिए।",
+      "english": "Then the prudent should accomplish another chanting and meditation.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "16999b745735",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "क्रमान्मननपर्यंते साधनेऽस्मिन्सुसाधिते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह भली-भांति सिद्ध की गई साधना धीरे-धीरे ध्यान तक पूर्ण होती है।",
+      "english": "This well-accomplished meditation is gradually completed up to meditation.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c9fd5082689c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "शिवयोगो भवेत्तेन सालोक्यादिक्रमाच्छनैः २६॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसके द्वारा व्यक्ति धीरे-धीरे सालोक्य आदि क्रम से शिव का योग प्राप्त कर लेता है।",
+      "english": "By this one gradually attains the Yoga of Siva in the order of Salokya and others.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "27bad4009167",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "सर्वांगव्याधयः पश्चात्सर्वानंदश्च लीयते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "समस्त अंगों के रोग और समस्त सुख नष्ट हो जाते हैं।",
+      "english": "Diseases of all limbs and all joy are subsequently dissolved.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "41b675d91a73",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "अभ्यासात्क्लेशमेतद्वै पश्चादाद्यंतमंगलम् २७॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अभ्यास से यह दोहरी परेशानी शुभ का उत्तरार्द्ध, आरंभ और अंत है।",
+      "english": "By practice this twofold trouble is the latter, the beginning and the end of auspiciousness.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e2e04544db39",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "इति श्रीशिवमहापुराणे विद्येश्वरसंहितायां साध्यसाधनखण्डे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीशिव-महा-पुराण, विद्येश्वर की संहिता, प्राप्ति के साधनों पर अनुभाग में है।",
+      "english": "This is the Śrīśiva-maha-purāṇa, the saṁhitā of Vidyesvara, in the section on the means of attainment.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "63c9ca2c73fd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "तृतीयोऽध्यायः ३॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अध्याय तीन",
+      "english": "CHAPTER THREE",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "242341ee3c64",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:08:00.705Z"
 }

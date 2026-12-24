@@ -7,302 +7,387 @@
   "sourceTitle": "श्रीमद्भागवतपुराणम्/स्कन्धः १/अध्यायः ५",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:41:40.163Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 42,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "सूत उवाच । (अनुष्टुप्) अथ तं सुखमासीन उपासीनं बृहच्छ्रवाः । देवर्षिः प्राह विप्रर्षिं वीणापाणिः स्मयन्निव॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत्र ने कहा. (अनुष्टुप) तब बड़े कानों ने उसे आराम से बैठे हुए और उसकी पूजा करते हुए देखा। हाथ में वीणा थामे हुए दिव्य ऋषि मानो मुस्कुराते हुए ब्राह्मणों के बीच ऋषि को संबोधित कर रहे थे",
+      "english": "The source said. (Anuṣṭup) Then the great ears saw him sitting comfortably and worshiping him. The divine sage holding a veena in his hand as if smiling addressed the sage among brahmins",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8d390cf50788",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "नारद उवाच । पाराशर्य महाभाग भवतः कच्चिदात्मना । परितुष्यति शारीर आत्मा मानस एव वा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नारद ने कहा. हे परम भाग्यशाली पराशर, मुझे विश्वास है कि आप अपने आप में हैं। शरीर, आत्मा या मन तृप्त हो जायेगा।",
+      "english": "Narada said. O most fortunate Pārāśara, I trust that you are by your own self. The body, the soul or the mind will be satisfied.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6da834ed5dbd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "जिज्ञासितं सुसंपन्नं अपि ते महदद्‍भुतम् । कृतवान् भारतं यस्त्वं सर्वार्थपरिबृंहितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आपने जिसके बारे में पूछताछ की है वह बहुत अद्भुत है, हालाँकि यह अच्छी तरह से पूरा किया गया है। आपने भारत को समस्त धन-संपदा से समृद्ध बना दिया है",
+      "english": "What you have inquired about is very wonderful, even though it has been well accomplished. You have made India enriched with all wealth",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5eb8ae737f20",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "जिज्ञासितमधीतं च यत्तद् ब्रह्म सनातनम् । तथापि शोचस्यात्मानं अकृतार्थ इव प्रभो॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आपने जो कुछ भी खोजा और अध्ययन किया है वह शाश्वत परम सत्य है। तौभी हे प्रभु, तू अपने लिये इस प्रकार शोक कर रहा है मानो तू ने कुछ भी पूरा नहीं किया",
+      "english": "Whatever you have inquired about and studied is the eternal Absolute Truth. Yet O lord you are grieving for yourself as if you have not accomplished anything",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "05eb91c279ea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "व्यास उवाच । (उपेंद्रवज्रा) अस्त्येव मे सर्वमिदं त्वयोक्तं तथापि नात्मा परितुष्यते मे । तन्मूलमव्यक्तमगाधबोधं पृच्छामहे त्वात्मभवात्मभूतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यास ने कहा. (उपेन्द्रवज्र) आपने जो कुछ कहा है, वह सब मुझे प्राप्त है, फिर भी मेरी आत्मा तृप्त नहीं हुई है। वह जड़, अव्यक्त, गहन समझ, हम आपसे, आत्म-सत्ता, आत्म-सत्ता के बारे में पूछते हैं।",
+      "english": "Vyasa said. (Upendravajra) I have all this you have said, yet my soul is not satisfied. That root, unmanifest, profoundly understanding, we ask of Thee, the Self-being, the Self-being.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d3ac7db10fa2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "स वै भवान् वेद समस्तगुह्यं उपासितो यत्पुरुषः पुराणः । परावरेशो मनसैव विश्वं सृजत्यवत्यत्ति गुणैरसङ्गः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आप भगवान के सभी रहस्यों को जानते हैं, जिनकी आपने अतीत में पूजा की है। उच्चतर और निम्न का स्वामी, तत्वों से अनासक्त होकर, अकेले अपने मन से ब्रह्मांड का निर्माण और विनाश करता है।",
+      "english": "You know all the mysteries of the Supreme Personality of Godhead, whom you have worshiped in the past. The Lord of the higher and the lower creates and destroys the universe by His mind alone, unattached to the alities.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ce3b13af7220",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "त्वं पर्यटन्नर्क इव त्रिलोकीं अन्तश्चरो वायुरिवात्मसाक्षी । परावरे ब्रह्मणि धर्मतो व्रतैः स्नातस्य मे न्यूनमलं विचक्ष्व॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आप नरक की तरह तीनों लोकों के भीतर यात्रा करते हैं, और हवा की तरह, आप स्वयं के साक्षी होते हैं। उच्च और निम्न ब्रह्म में धार्मिक व्रतों से स्नान करने के बाद मुझे कम अशुद्ध समझो",
+      "english": "You travel within the three worlds like hell, and like the wind, you witness yourself. Having bathed in righteous vows in the higher and lower Brahman consider me to be less impure",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bb38e2d27eb7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "श्रीनारद उवाच । (अनुष्टुप्) भवतानुदितप्रायं यशो भगवतोऽमलम् । येनैवासौ न तुष्येत मन्ये तद्दर्शनं खिलम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "श्री नारद ने कहा. (अनुष्टुप) आपने भगवान की बेदाग महिमाओं का लगभग उच्चारण कर लिया है। मुझे लगता है कि उसे ऐसी किसी भी चीज़ से देखना काफी है जिससे वह संतुष्ट नहीं होगा",
+      "english": "Sri Narada said. (Anuṣṭup) You have almost uttered the immaculate glories of the Supreme Personality of Godhead. I think it is enough to see him by whatever he will not be satisfied with",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8262bb52afa7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "यथा धर्मादयश्चार्था मुनिवर्यानुकीर्तिताः । न तथा वासुदेवस्य महिमा ह्यनुवर्णितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महर्षियों ने धर्म आदि के अर्थों का वर्णन किया है। वासुदेव की महिमा का वर्णन उस प्रकार नहीं किया गया है",
+      "english": "The great sages have described the meanings of religion and other things. The glories of Vasudeva have not been described in that way",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bc7ce6bf3a0e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "(वंशस्थ) न यद् वचश्चित्रपदं हरेर्यशो जगत्पवित्रं प्रगृणीत कर्हिचित् । तद्वायसं तीर्थमुशन्ति मानसा न यत्र हंसा निरमन्त्युशिक्क्षयाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(वंश में) संपूर्ण ब्रह्माण्ड को पवित्र करने वाले भगवान के परम व्यक्तित्व की महिमा, उनके अद्भुत शब्दों का उच्चारण कभी भी शब्दों में नहीं किया जा सकता। वह पवित्र स्थान है जहाँ कौवों का मन पहुँच जाता है, जहाँ विद्या प्राप्त करने वाले हंस प्रसन्न नहीं होते।",
+      "english": "(In the dynasty) No words can ever utter the wonderful words of the Supreme Personality of Godhead, the glories of the Supreme Personality of Godhead, who purify the entire universe. That is the holy place where the minds of the crows reach where the swans who have learned do not rejoice.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2255cd9b6e26",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "तद्वाग्विसर्गो जनताघविप्लवो यस्मिन् प्रतिश्लोकमबद्धवत्यपि । नामान्यनन्तस्य यशोऽङ्‌कितानि यत् श्रृण्वन्ति गायन्ति गृणन्ति साधवः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह कथन लोगों के पापों के विरुद्ध विद्रोह है, भले ही वह प्रति-श्लोक से बंधा न हो। संतजन उस अनंत की प्रसिद्धि वाले नाम को सुनते, गाते और जपते हैं।",
+      "english": "That utterance is a revolt against the sins of the people, even though it is not bound by the counter-verse. The saintly persons hear, sing and chant the names of the Infinite bearing His fame.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "59921d18e22f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "नैष्कर्म्यमप्यच्युतभाववर्जितं न शोभते ज्ञानमलं निरञ्जनम् । कुतः पुनः शश्वदभद्रमीश्वरे न चार्पितं कर्म यदप्यकारणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यहां तक ​​कि अचूक स्वभाव से रहित निष्क्रियता भी सुंदर नहीं है, और ज्ञान का दाग रंग से रहित है। तो फिर, जो कार्य भगवान को अर्पण नहीं किया गया वह अकारण होने पर भी सदैव अशुभ क्यों होना चाहिए?",
+      "english": "Even inaction, devoid of the infallible nature, is not beautiful, and the stain of knowledge is devoid of colour. Why, then, should action which is not offered to the Lord be eternally inauspicious even if it is without cause?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a039433db8bd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "अथो महाभाग भवानमोघदृक् शुचिश्रवाः सत्यरतो धृतव्रतः । उरुक्रमस्याखिलबंधमुक्तये समाधिनानुस्मर तद्‌विचेष्टितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब, हे सबसे भाग्यशाली, आपके पास एक अचूक आंख, एक शुद्ध श्रवण, एक सच्चाई और एक दृढ़ प्रतिज्ञा है। ध्यान द्वारा सभी बंधनों से मुक्ति के लिए उरुक्रम का स्मरण करें",
+      "english": "Now, O most fortunate one, you have an infallible eye, a pure hearing, a truthfulness and a firm vow. Remember by meditation the act of Urukrama for liberation from all bondage",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c39573b93680",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "ततोऽन्यथा किञ्चन यद्‌विवक्षतः पृथग् दृशस्तत् कृतरूपनामभिः । न कर्हिचित् क्वापि च दुःस्थिता मतिः लभेत वाताहतनौरिवास्पदम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसके अलावा जो कुछ भी वर्णित से अलग प्रतीत होता है उसे कृतरूपा कहा जाता है। हवा से टकराई हुई नाव की तरह एक बुरी स्थिति वाला मन कभी भी कहीं वापस जाने का रास्ता नहीं खोज पाएगा",
+      "english": "Anything other than that which appears to be separate from the described is called Kṛtarupa. Like a boat hit by the wind a mind that is in a bad state will never find its way back anywhere",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "23396a379de8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "जुगुप्सितं धर्मकृतेऽनुशासतः स्वभावरक्तस्य महान् व्यतिक्रमः । यद्‌वाक्यतो धर्म इतीतरः स्थितो न मन्यते तस्य निवारणं जनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो व्यक्ति अपने स्वभाव के प्रति समर्पित है, उसके लिए धर्म के लिए किसी घृणित व्यक्ति को दंडित करना बहुत बड़ा अपराध है। लोग यह नहीं मानते हैं कि धार्मिकता के अलावा अन्य शब्दों द्वारा जो कुछ भी स्थापित किया गया है उसे रोका जा सकता है।",
+      "english": "It is a great transgression for one who is devoted to his own nature to discipline a despicable person for the sake of religion People do not believe that whatever is established by words other than righteousness can be prevented",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "963e1f1f52e9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "विचक्षणोऽस्यार्हति वेदितुं विभोः अनन्तपारस्य निवृत्तितः सुखम् । प्रवर्तमानस्य गुणैरनात्मनः ततो भवान् दर्शय चेष्टितं विभोः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक बुद्धिमान व्यक्ति अनंत पारलौकिक भगवान की खुशी को समझने का हकदार है, जो उनसे दूर हो गया है। तो फिर मुझे उस सर्वशक्तिमान भगवान के कार्य दिखाओ जो अपने गुणों को छोड़कर अन्य गुणों में लगे हुए हैं",
+      "english": "A wise person deserves to understand the happiness of the infinitely transcendental Lord, who has withdrawn from Him. Then show me the actions of the almighty lord who is engaged in virtues other than his own",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "eca1209cd09a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "त्यक्त्वा स्वधर्मं चरणाम्बुजं हरेः भजन् अपक्वोऽथ पतेत् ततो यदि । यत्र क्व वाभद्रमभूदमुष्य किं को वार्थ आप्तोऽभजतां स्वधर्मतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यदि कोई अपने धार्मिक कर्तव्यों को त्याग देता है और भगवान के चरण कमलों की पूजा करता है, तो वह अपरिपक्व हो जाता है और फिर नीचे गिर जाता है। उन पर यह विपत्ति कहाँ आ पड़ी और अपने कर्तव्य का पालन करके उन्हें क्या प्रयोजन प्राप्त हुआ",
+      "english": "If one gives up his own religious duties and worships the lotus feet of the Supreme Personality of Godhead, he becomes immature and then falls down. Where did this misfortune befall him and what purpose did he obtain by following his own duty",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a1ac3ece72cb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "(इंद्रवंशा) तस्यैव हेतोः प्रयतेत कोविदो न लभ्यते यद्‍भ्रमतामुपर्यधः । तल्लभ्यते दुःखवदन्यतः सुखं कालेन सर्वत्र गभीररंहसा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(इंद्रवंश) एक विशेषज्ञ को उसी उद्देश्य के लिए प्रयास करना चाहिए, क्योंकि यह उन लोगों के लिए उपलब्ध नहीं है जो ऊपर-नीचे भटकते हैं। वह सुख, दर्द की तरह, समय में हर जगह गहरी जल्दबाजी के साथ प्राप्त होता है।",
+      "english": "(Indravansha) An expert should strive for that very cause, for it is not available to those who wander up and down. That happiness, like pain, is obtained everywhere in time with deep haste.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e2c53b4fff70",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "(वंशस्थ) न वै जनो जातु कथञ्चनाव्रजेत् मुकुंदसेव्यन्यवदङ्ग संसृतिम् । स्मरन् मुकुंदाङ्घ्र्युपगूहनं पुनः विहातुमिच्छेन्न रसग्रहो जनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(वंश में) हे प्रिय, भगवान मुकुंद के किसी भी अन्य सेवक की तरह किसी को भी भौतिक दुनिया में प्रवेश नहीं करना चाहिए। मुकुंद के चरणों के आलिंगन को याद करके स्वाद से आसक्त व्यक्ति उन्हें फिर से छोड़ना नहीं चाहता",
+      "english": "(In the lineage) O dear one, no one should ever enter the material world like any other servant of Lord Mukunda. Remembering the embrace of the feet of Mukunda one who is attached to taste does not wish to give them up again",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "170ba39ce919",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "इदं हि विश्वं भगवानिवेतरो यतो जगत्स्थाननिरोधसंभवाः । तद्धि स्वयं वेद भवांस्तथापि वै प्रादेशमात्रं भवतः प्रदर्शितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस ब्रह्मांड में भगवान का सर्वोच्च व्यक्तित्व भगवान का सर्वोच्च व्यक्तित्व है। आप स्वयं जानते हैं कि अभी तक मैंने आपको केवल एक क्षेत्र ही दिखाया है",
+      "english": "The Supreme Personality of Godhead is the Supreme Personality of Godhead in this universe. You yourself know that yet I have shown you only a region",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "275b50925498",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "त्वमात्मनात्मानमवेह्यमोघदृक् परस्य पुंसः परमात्मनः कलाम् । अजं प्रजातं जगतः शिवाय तन् महानुभावाभ्युदयोऽधिगण्यताम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आप परमात्मा के अचूक दृष्टा, परमात्मा के परम पुरुष हैं। अजन्मा, जगत् के कल्याण के लिए जगत् में जन्मा, उस महान आत्मा का कल्याण गिनाया जाए।",
+      "english": "You are the infallible seer of the Supreme Soul, the Supreme Soul of the Supreme Soul. Unborn, born of the world for the welfare of the world, may that prosperity of the great soul be reckoned.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3ac424178d03",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "इदं हि पुंसस्तपसः श्रुतस्य वा स्विष्टस्य सूक्तस्य च बुद्धिदत्तयोः । अविच्युतोऽर्थः कविभिर्निरूपितो यदुत्तमश्लोक गुणानुवर्णनम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह मनुष्य की तपस्या, उसके श्रवण, उसके त्याग और उसकी बुद्धि का परिणाम है। अचूक अर्थ को विद्वानों ने गुणों का वर्णन करने वाले सर्वोत्तम श्लोक के रूप में परिभाषित किया है।",
+      "english": "This is the result of a man’s austerities, his hearing, his sacrifice and his intelligence. The infallible meaning has been defined by the learned as the best of verses describing the virtues.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "17bde36bac6c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "(इंद्रवंशा) अहं पुरातीतभवेऽभवं मुने दास्यास्तु कस्याश्चन वेदवादिनाम् । निरूपितो बालक एव योगिनां शुश्रूषणे प्रावृषि निर्विविक्षताम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(इंद्रवंश) हे ऋषि, मैं अतीत में एक निश्चित वैदिक विद्वान की दासी के रूप में पैदा हुई थी। बालक को योगियों की सेवा में सौंप दिया गया जो वर्षा ऋतु में उसकी तलाश कर रहे थे",
+      "english": "(Indravansha) O sage, I was born in the past as a maidservant of a certain Vedic scholar. The child was assigned to the service of the yogis who were looking for him in the rainy season",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "20ee1ec0a68e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "ते मय्यपेताखिलचापलेऽर्भके दान्तेऽधृतक्रीडनकेऽनुवर्तिनि । चक्रुः कृपां यद्यपि तुल्यदर्शनाः शुश्रूषमाणे मुनयोऽल्पभाषिणि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें मुझसे प्यार हो गया, एक ऐसा बच्चा जो बेचैन, आत्म-नियंत्रित और अपने खिलौने पकड़ने में असमर्थ था। यद्यपि समरूप तपस्वियों ने अल्पभाषी उस पर दया की",
+      "english": "They fell in love with me, a child who was all restless, self-controlled, and unable to hold his toys. Though the ascetics of equal appearance showed mercy to him who was of little speech",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "48e251c4337e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "उच्छिष्टलेपाननुमोदितो द्विजैः सकृत्स्म भुञ्जे तदपास्तकिल्बिषः । एवं प्रवृत्तस्य विशुद्धचेतसः तद्धर्म एवात्मरुचिः प्रजायते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब ब्राह्मणों ने बचे हुए मलहम को स्वीकार कर लिया, तो मैंने उसे एक बार खा लिया, और मेरे पापों से छुटकारा मिल गया। इस प्रकार संलग्न, शुद्ध मन से, वही धर्म, स्वार्थ उत्पन्न होता है।",
+      "english": "When the brāhmaṇas approved of the leftover ointment, I ate it once, and my sins were relieved. Thus engaged, of a pure mind, that very Dharma, self-interest, arises.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d13365b28b19",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "(वंशस्थ) तत्रान्वहं कृष्णकथाः प्रगायतां अनुग्रहेणाश्रृणवं मनोहराः । ताः श्रद्धया मेऽनुपदं विश्रृण्वतः प्रियश्रवस्यङ्ग ममाभवद् रुचिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(वंश में) वहाँ मैंने भगवान कृष्ण की मनोहर कहानियाँ गाई हुई सुनीं। जब मैंने उन कहानियों को विश्वास के साथ सुना तो मैं उनकी ओर आकर्षित हो गया",
+      "english": "(In the lineage) There I graciously heard the delightful stories of Lord Kṛṣṇa being sung. As I listened to those stories with faith I was attracted to them",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "64732f3a8554",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "(इंद्रवंशा) तस्मिंस्तदा लब्धरुचेर्महामते प्रियश्रवस्यस्खलिता मतिर्मम । ययाहमेतत् सदसत्स्वमायया पश्ये मयि ब्रह्मणि कल्पितं परे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(इंद्रवंश) मेरा मन उस स्वाद से फिसल गया जो मैंने फिर उसमें पाया, हे महान आत्मा, प्रियश्रवा। मैं अपनी ही मायावी शक्ति से मुझ परम ब्रह्म में उत्पन्न इस कारण और प्रभाव को देखता हूँ।",
+      "english": "(Indravansha) My mind slipped from the taste I then found in him, O great soul, Priyashrava. By My own illusory energy I see this cause and effect created in Me, the Supreme Brahman.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b9dfd7de68c0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "इत्थं शरत् प्रावृषिकावृतू हरेः विश्रृण्वतो मेऽनुसवं यशोऽमलम् । सङ्कीर्त्यमानं मुनिभिर्महात्मभिः भक्तिः प्रवृत्ताऽऽत्मरजस्तमोपहा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार, शरद ऋतु और वसंत ऋतु के दौरान, मैंने भगवान की शुद्ध महिमा के बारे में सुना। जैसे ही महान ऋषियों ने इसका उच्चारण किया, आत्मा की धूल और अंधेरे को नष्ट करने वाली भक्ति उत्पन्न हुई।",
+      "english": "Thus, during the autumn and spring seasons, I heard about the pure glories of the Supreme Personality of Godhead. As the great sages chanted it, devotion destroying the dust and darkness of the Self arose.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "28b009043e8f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "(अनुष्टुप्) तस्यैवं मेऽनुरक्तस्य प्रश्रितस्य हतैनसः । श्रद्दधानस्य बालस्य दान्तस्यानुचरस्य च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(अनुष्टुप) वह जो इस प्रकार मुझसे जुड़ा हुआ है, जो विनम्र है, और जिसके पाप नष्ट हो गए हैं। वह एक निष्ठावान संयमी एवं अनुयायी बालक था",
+      "english": "(Anuṣṭup) He who is thus attached to me, who is humbled, and whose sins are destroyed. He was a faithful child selfcontrolled and a follower",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a2e7fcd42181",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "ज्ञानं गुह्यतमं यत्तत् साक्षाद्‍भगवतोदितम् । अन्ववोचन् गमिष्यन्तः कृपया दीनवत्सलाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अत्यंत गोपनीय ज्ञान सीधे भगवान द्वारा प्रकट किया गया है। जब वे जा रहे थे तो गरीबों के प्रति दयालु होकर उन्होंने उसे संबोधित किया",
+      "english": "That most confidential knowledge is directly revealed by the Supreme Personality of Godhead. Compassionate to the poor they addressed him as they were leaving",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "77854a0d6c5e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "येनैवाहं भगवतो वासुदेवस्य वेधसः । मायानुभावमविदं येन गच्छन्ति तत्पदम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस माध्यम से मैं भगवान वासुदेव का निर्माता हूं। वे उस स्थिति को प्राप्त कर लेते हैं जिससे उन्हें माया की शक्ति का पता नहीं चलता।",
+      "english": "By this means I am the creator of the Supreme Personality of Godhead, Vāsudeva. They attain to that state by which they know not the power of illusion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5d0ea29210dd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "एतत् संसूचितं ब्रह्मन् तापत्रयचिकित्सितम् । यदीश्वरे भगवति कर्म ब्रह्मणि भावितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण, मैंने तुम्हें यह बता दिया है और यही तुम्हारे कष्टों का निवारण है। यदि कर्म का ध्यान भगवान में, परम भगवान में, ब्रह्म में किया जाता है।",
+      "english": "O brāhmaṇa, I have informed you of this, and it is the cure for your suffering. If action is meditated upon in the Lord, the Supreme Lord, in Brahman.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "87aca3f2bbfd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "आमयो यश्च भूतानां जायते येन सुव्रत । तदेव ह्यामयं द्रव्यं न पुनाति चिकित्सितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे व्रतश्रेष्ठ, जिस वस्तु से प्राणियों में रोग उत्पन्न होता है वह रोगयुक्त पदार्थ उपचार करने पर भी शुद्ध नहीं होता",
+      "english": "O best of vows, whatever causes diseases in living beings That very diseased substance does not purify when treated",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "999d812a8182",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "एवं नृणां क्रियायोगाः सर्वे संसृतिहेतवः । त एवात्मविनाशाय कल्पन्ते कल्पिताः परे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार मनुष्य की सभी गतिविधियाँ भौतिक अस्तित्व का कारण हैं। वे ही आत्म-विनाश के योग्य हैं, और दूसरे भी इसके योग्य हैं।",
+      "english": "Thus all the activities of human beings are the causes of material existence. Those very ones are fit for self-destruction, and others are fit for it.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "978dec39e8cf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "यदत्र क्रियते कर्म भगवत् परितोषणम् । ज्ञानं यत् तद् अधीनं हि भक्तियोगसमन्वितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यहां जो भी कार्य किया जाता है वह भगवान को संतुष्ट करने के लिए होता है। उसके अंतर्गत जो ज्ञान है, वह वस्तुतः भक्तियोग से युक्त है।",
+      "english": "Whatever action is performed here is to satisfy the Supreme Personality of Godhead. Knowledge which is under that, verily, is accompanied by the Yoga of devotion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2915fe5da53a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "कुर्वाणा यत्र कर्माणि भगवच्छिक्षयासकृत् । गृणन्ति गुणनामानि कृष्णस्यानुस्मरन्ति च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जहां भी अपने कर्तव्य निभाती है, वह निरंतर भगवान से सीखती रहती है। वे कृष्ण के गुणों का जप करते हैं और उन्हें याद करते हैं।",
+      "english": "Wherever she performs her duties, she constantly learns from the Supreme Personality of Godhead. They chant the names of Krishna's virtues and remember Him.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "189a862b3dc5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "नमो भगवते तुभ्यं वासुदेवाय धीमहि । प्रद्युम्नायानिरुद्धाय नमः सङ्कर्षणाय च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "परम पुरूषोत्तम वासुदेव, आपको नमस्कार है। प्रद्युम्न, अनिरुद्ध और संकर्षण को ॐ।",
+      "english": "Obeisances to You, the Supreme Personality of Godhead, Vāsudeva. Ome to Pradyumna, Aniruddha and Sankarshana.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9c12fb443bc2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "इति मूर्त्यभिधानेन मंत्रमूर्तिममूर्तिकम् । यजते यज्ञपुरुषं स सम्यग् दर्शनः पुमान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार मूर्ति के नाम से मंत्र ही मूर्ति की मूर्ति है। वह उत्तम दृष्टि वाला पुरुष यज्ञ पुरुष की पूजा करता है।",
+      "english": "Thus, by the name of the idol, the mantra is the idol of the idol. That man of perfect vision worships the Person of sacrifice.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "334911c26255",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "इमं स्वनिगमं ब्रह्मन् अवेत्य मदनुष्ठितम् । अदान्मे ज्ञानमैश्वर्यं स्वस्मिन् भावं च केशवः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण, आपने इस स्व-आज्ञा को खोज लिया है और इसका पालन किया है। भगवान केशव ने मुझे ज्ञान, ऐश्वर्य और स्वयं में भावना प्रदान की।",
+      "english": "O brāhmaṇa, you have discovered this self-commandment and have followed it. Lord Kesava bestowed upon me knowledge, opulence and feeling in Himself.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a62ccb087f06",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "(इंद्रवंशा) त्वमप्यदभ्रश्रुत विश्रुतं विभोः समाप्यते येन विदां बुभुत्सितम् । प्राख्याहि दुःखैर्मुहुरर्दितात्मनां संक्लेशनिर्वाणमुशन्ति नान्यथा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(इंद्रवंश) आप भी, जिन्होंने बादलों को सुना है, अपने ज्ञान के लिए प्रसिद्ध हैं, और वे भगवान के ज्ञान को समझने में सक्षम हैं। मुझे बताएं कि जिनकी आत्माएं बार-बार दुखों से पीड़ित होती हैं, उन्हें पीड़ा से ही निर्वाण प्राप्त होता है और किसी अन्य चीज से नहीं।",
+      "english": "(Indravanśa) You too, who have heard the clouds, are famous for their knowledge, and they are able to understand the knowledge of the Supreme Personality of Godhead. Tell me that those whose souls are repeatedly tormented by sorrows attain nirvana from torment and nothing else.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fab007b61440",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "इति श्रीमद्‌भागवते महापुराणे पारमहंस्यां संहितायां प्रथमस्कन्धे व्यासनारदसंवादे पञ्चमोऽध्यायः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह महान पुराण, परमहंस-संहिता की पहली शाखा, धन्य भागवत में व्यास और नारद के बीच बातचीत का पांचवां अध्याय है।",
+      "english": "This is the fifth chapter of the conversation between Vyasa and Narada in the blessed Bhagavata, the great Purana, the first branch of the Paramahaṁsa-saṁhitā.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "17abb451ebfb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "हरिः ॐ तत्सत् श्रीकृष्णार्पणमस्तु ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हरिः ॐ तत्सत् श्रीकृष्ण अर्पणमस्तु।",
+      "english": "Hari: ॐ Tatsat Sri Krishna Arpanamastu.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b1659fc2252e",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:55:42.769Z"
 }

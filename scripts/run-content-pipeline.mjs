@@ -58,7 +58,9 @@ function discoverTranslationQueue() {
         if (!v.english || !v.english.trim()) missingEn++;
       }
 
+      // Skip already-attempted stub chapters marked by translation factory with 0 eligible changes
       if (missingHi > 0 || missingEn > 0) {
+        if (list.length <= 10 && j.translationStatus === 'machine_translated_unverified_partial_or_full') continue;
         candidates.push({
           relPath: rel,
           bookId,
