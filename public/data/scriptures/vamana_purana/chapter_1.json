@@ -1,24 +1,1239 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "वामन पुराण",
-  "chapterTitleEn": "Vamana Purana",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "vamana_purana",
+  "chapterNum": 1,
+  "titleHi": "वामन पुराण — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BE%E0%A4%AE%E0%A4%A8%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%AA%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%B7%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8B%E0%A4%BD%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83",
+  "sourceTitle": "वामनपुराणम्/पञ्चषष्टितमोऽध्यायः",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-24T09:17:14.762Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 175,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "खण्ड 1",
-      "sectionTitleHi": "वामन पुराण",
-      "sectionTitleEn": "Vamana Purana",
-      "tattvaBodhaHi": "वामन पुराण में भगवान विष्णु के वामन अवतार, राजा बलि की दानवीरता, कुरुक्षेत्र तीर्थ और शिव-पार्वती विवाह का वर्णन है।",
-      "tattvaBodhaEn": "Vamana Purana narrates Lord Vamana’s three steps, King Bali’s charity, and the glory of Kurukshetra.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "इदं विष्णुर्विचक्रमे त्रेधा निदधे पदम्। समूढमस्य पांसुरे॥",
-          "hindi": "भगवान विष्णु ने तीन पगों में समस्त ब्रह्माण्ड को नाप लिया और धरा-आकाश को अपने चरणों में समाहित कर लिया।",
-          "english": "Lord Vishnu strode across the entire universe in three cosmic steps."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "दण्डक उवाच।। एतस्मिन्नन्तरे बाले यक्षासुरसुते शुभे। समागते हरं द्रष्टुं श्रीकण्ठं योगिनां वरम्।। ६५.१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "ददृशाते परिम्लानसंशुष्ककुसुमं विभुम्। बहुनिर्माल्यसंयुक्तं गते तस्मिन् ऋतध्वजे।। ६५.२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "ततस्तं वीक्ष्य देवेशं ते उभे अपि कन्यके। स्नापयेतां विधानेन पूजयेतामहर्निशम्।। ६५.३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "ताभ्यां स्थिताभ्यां तत्रैव ऋषिरभ्यागमद् वनम्। द्रष्टुं श्रिकण्ठमव्यक्तं गालवो नाम नामतः।। ६५.४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "स दृष्ट्वा कन्यकायुग्मं कस्येदमिति चिन्तयन्। प्रविवेश शुचिः स्नात्वा कालिन्द्या विमले जले।। ६५.५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "ततोऽनुपूजयामास श्रीकण्ठं गालवो मुनिः। गायेते सुस्वरं गीतं यक्षासुरसुते ततः।। ६५.६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "ततः स्वरं समाकर्ण्य गालवस्ते अजानत। गन्धर्वकन्यके चैते संदेहो नात्र विद्यते।। ६५.७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "संपूज्य देवमीशानं गालवस्तु विधानतः। कृतजप्यः समध्यास्ते कन्याभ्यामभिवादितः।। ६५.८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "ततः पप्रच्छ स मुनिः कन्यके कस्य कथ्यताम्। कुलालङ्कारणे भक्तियुक्ते भवस्य हि।। ६५.९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "तमूचतुर्मुनिश्रेष्ठं याथातथ्यं शुभानने। जातो विदितवृत्तान्तो गालवस्तपतां वरः।। ६५.१०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "समुष्य तत्र रजनीं ताभ्यां संपूजितो मुनिः। प्रातरुत्थाय गौरीशं संपूज्य च विधानतः।। ६५.११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "ते उपेत्याब्रवीद्यास्ये पुष्करारण्यमुत्तमम्। आमन्त्रयामि वां कन्ये समनुज्ञातुमर्हथः।। ६५.१२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "ततस्ते ऊचतुर्ब्रह्मन् दुर्लभं दर्शनं तव। किमर्थं पुष्करारण्यं भवान् यास्यत्यथादरात्।। ६५.१३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "ते उवाच महातेजा महत्कार्यसमन्वितः। कार्तिकी पुण्यदा भाविमासान्ते पुष्करेषु हि।। ६५.१४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "ते ऊचतुर्वयं यामो भवान् यत्र गमिष्यति। न त्वया स्म विना ब्रह्मन्निह स्थातुं हि शक्नुवः।। ६५.१५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "बाढमाह ऋषिश्रेष्ठस्ततो नत्वा महेश्वरम्। गते ते ऋषिणा सार्द्धं पुष्करारण्यमादरात्।। ६५.१६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "तथाऽन्ये ऋषयस्तत्र समायाताः सहस्रशः। पार्थिवा जानपद्याश्च मुक्त्वैकं तमृतध्वजम्।। ६५.१७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "ततः स्नाताश्च कार्तिक्यामृषयः पुष्करेष्वथ। राजानश्च महाभागा नाभागेक्ष्वाकुसंयुताः।। ६५.१८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "गालवोऽपि समं ताभ्यां कन्यकाभ्यामवातरत्। स्नातुं स पुष्करे तीर्थे मध्यमे धनुषाकृतौ।। ६५.१९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "निमग्नश्चापि ददृशे महामत्स्यं जलेशयम्। बह्वीभिर्मत्स्यकन्याभिः प्रीयमाणं पुनः पुनः।। ६५.२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "स ताश्चाह तिमिर्मुग्धाः यूयं धर्मं न जानथ। जनापवादं घोरं हि न शक्तः सोढुमुल्बणम्।। ६५.२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "तास्तमूचुर्महामत्स्यं किं न पश्यसि गालवम्। तापसं कन्यकाभ्यां वै विचरन्तं यथेच्छया।। ६५.२२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "यद्यसावपि धर्मात्मा न बिभेति तपोधनः। जनापवादात् तत्किं त्वं बिभेषु जलमध्यगः।। ६५.२३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "ततस्ताश्चाह स तिमिर्नैष वेत्ति तपोधनः। रागान्धो नापि च भयं विजानाति सुबालिशः।। ६५.२४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "तच्छ्रुत्वा मत्स्यवचनं गालवो व्रीडया युतः। नोत्तत्तार निमग्नोऽपि तस्थौ स विजितेन्द्रियः।। ६५.२५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "स्नात्वा ते अपि रम्भोरु समुत्तीर्य तटे स्थिते। प्रतीक्षन्त्यौ मुनिवरं तद्दर्शनसमुत्सुके ।। ६५.२६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "वृत्ता च पुष्करे यात्रा गता लोका यथागतम्। ऋषयः पार्थिवाश्चान्ये नाना जानपदस्तदा।। ६५.२७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "तत्र स्थितैका सुदती विश्वकर्मतनूरुहा। चित्राङ्गदा सुचार्वङ्गी वीक्षन्ती तनुमध्यमे।। ६५.२८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "ते स्थिते चापि वीक्षन्त्यौ प्रतीक्षन्त्यौ च गालवम्। संस्थिते निर्जने तीर्थे गालवोऽन्तर्जले तथा।। ६५.२९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "ततोऽभ्यागाद् वेदवती नाम्ना गन्धर्वकन्यका। पर्जन्यतनया साध्वी घृताचीर्गर्भसंभवा।। ६५.३०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "सा चाभ्येत्य जले पुण्ये स्नात्वा मध्यमपुष्करे। ददर्श कन्यात्रितयमुभयोस्तटयोः स्थितम्।। ६५.३१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "चित्राङ्गदामथाभ्येत्य पर्यपृच्छदनिष्ठुरम्। कासि केन च कार्येण निर्जने स्थितवत्यसि।। ६५.३२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "सा तामुवाच पुत्रीं मां विन्दस्व सुरवर्धकेः। चित्राङ्गदेति सुश्रोणि विख्यातां विश्वकर्मणः।। ६५.३३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "साहमभ्यागता भद्रे स्नातुं पुण्यां सरस्वतीम्। नैमिषे काञ्चनाक्षीं तु विख्यातां धर्ममातरम्।। ६५.३४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "तत्रागताथ राज्ञाऽहं दृष्टा वैदर्भकेण हि। सुरथेन स कामार्तो मामेव शरणं गतः।। ६५.३५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "मयात्मा तस्य दत्तश्च सखीभिवार्यमाणया। ततः शप्ताऽस्मि तातेन वियुक्तास्मि च भूभुजा।। ६५.३६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "मर्तुं कृतमतिर्भद्रे वारिता गुह्यकेन च। श्रीकण्ठमगमं द्रष्टुं ततो गोदावरं जलम्।। ६५.३७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "तस्मादिमं समायाता तीर्थप्रवरमुत्तम्। न चापि दृष्टः सुरथः स मनोह्लादनः पतिः।। ६५.३८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "भवती चात्र का बाले वृत्ते यात्राफलेऽधुना। समागता हि तच्छंस मम सत्येन भामिनि।। ६५.६५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "साब्रवीच्छ्रूयतां याऽस्मि मन्दभाग्या कृशोदरी। यता यात्राफले वृत्ते समायाताऽस्मि पुष्करम्।। ६५.४०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "पर्जन्यस्य घृताच्यां तु जाता वेदवतीति हि। रममाणा वनोद्देशे दृष्टाऽस्मि कपिना सखि।। ६५.४१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "स चाभ्येत्याब्रवीत् का त्वं यासि देववतीति हि। आनीतास्याश्रमात् केन भूपृष्ठान्मेरुपर्वतम्।। ६५.४२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "ततो मयोक्तो नैवास्मि कपे देववतीत्यहम्। नाम्ना वेदवतीत्येवं मेरोरपि कृताश्रया।। ६५.४३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "ततस्तेनातिदुष्टेन वानरेण ह्यभिद्रुता। समारूढास्मि सहसा बन्दुजीवं नगोत्तमम्।। ६५.४४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "तेनापि वृक्षस्तरसा पादाक्रान्तस्त्वभज्यत। ततोस्य विपुलां वृक्षं प्राक्षिपत् सागराम्भसि। सह तेनैव वृक्षेण पतितास्म्यहमाकुला।। ६५.४५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "ततः प्लवङ्गमो वक्षं प्राक्षिपत् सागराम्भसि। सह तेनैव वृक्षेण पतितास्म्यहमाकुला।। ६५.४६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "ततोम्बरतलाद् वृक्षं निपतन्तं यदृच्छया। ददृशुः सर्वभूतानि स्तावराणि चराणि च।। ६५.४७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "ततो हाहाकृतं लोकैर्मा पतन्तीं निरीक्ष्य हि। ऊचुश्च सिद्धगन्धर्वाः कष्टं सेयं महात्मनः।। ६५.४८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "इन्द्रद्युम्नस्य महिषी गदिता ब्रह्मणा स्वयम्। मनोः पुत्रस्य वीरस्य सहस्रक्रतुयाजिनः।। ६५.४९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "तां वाणीं मधुरां श्रुत्वा मोहमस्म्यागता ततः। न च जाने स केनापि वृक्षश्छिन्नः सहस्रधा।। ६५.५०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "ततोऽस्मि वेगाद् बलिना हृतानलसखेन हि। समानीतास्म्यहमिमं त्वं दृष्टा चाद्य सुन्दरि।। ६५.५१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "तदुत्तिष्ठस्व गच्छावः पुच्छावः क इमे स्थिते। कन्यके अनुपश्ये हि पुष्करस्योत्तरे तटे।। ६५.५२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "एवमुक्त्वा वराङ्गी सा तया सुतनुकन्यया। जगाम कन्यके द्रष्टुं प्रष्टुं कार्यसमुत्सुका।। ६५.५३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "ततो गत्वा पर्यपृच्छत् ते ऊचतुरुभे अपि। याथातथ्यं तयोस्ताभ्यां स्वमात्मानं निवेदितम्।। ६५.५४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "ततस्ताश्चतुरोपीह सप्तगोदावरं जलम्। संप्राप्य तीर्थे तिष्ठन्ति अर्चन्त्यो हाटकेश्वरम्।। ६५.५५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "ततो बहून् वर्षगणान् बभ्रमुस्ते जनास्त्रयः। तासामर्थाय शकुनिर्जाबालिः सऋतध्वजः।। ६५.५६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "भारवाही ततः खिन्नो दशाब्दशतिके गते। काले जगाम निर्वेदात् समं पित्रा तु शाकलम्।। ६५.५७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "तस्मिन्नरपतिः श्रीमानिन्द्रद्युम्नो मनोः सुतः। समध्यास्ते स विज्ञाय सार्घपात्रो विनिर्ययौ।। ६५.५८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "सम्यक् संपूजितस्तेन सजाबालिर्ऋतध्वजः। स चेक्ष्वाकुसुतो धीमान् शकुनिर्भ्रातृजोर्चितः।। ६५.५९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "ततो वाक्यं मुनिः प्राह इन्द्रद्युम्नं ऋतध्वजः। राजन् नष्टऽबलास्माकं नन्दयन्तीति विश्रुता।। ६५.६०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "तस्यार्थे चैव वसुधा अस्माभिरटिता नृप। तस्मादुत्तिष्ठ मार्गस्व साहाय्यं कर्तुमर्हसि।। ६५.६१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "अथोवाच नृपो ब्रह्मन् ममापि ललनोत्तमा। नष्टा कृतश्रमस्यापि कस्याहं कथयामि ताम्।। ६५.६२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "आकाशात् पर्पताकारः पतमानो नगोत्तमः। सिद्धानां वाक्यमाकर्ण्य बाणैश्छिन्नः सहस्रधा।। ६५.६३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "न चैव सा वरारोहा विभिन्ना लाघवान्मया। न च जानामि सा कुत्र तस्माद् गच्छामि मार्गितुम्।। ६५.६४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "इत्येमुक्त्वा स नृपः समुत्थाय त्वरान्वितः। स्यन्दनानि द्विजाभ्यां स भ्रातृपुत्राय चार्पयत्।। ६५.६५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "तेऽधिरुह्य रथांस्तूर्णं मार्गन्ते वसुधां क्रमात्। बदर्याश्रममासाद्य ददृशुस्तपसां निधिम्।। ६५.६६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "तपसा कर्शितं दीनं मलपङ्कजटाधरम्। निःश्वासायासपरमं प्रथमे वयसि स्थितम्।। ६५.६७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "तमुपेत्याब्रवीद् राजा इन्द्रद्युम्नो महाभुजः। तपस्विन् यौवने घोरमास्थितोऽसि सुदुश्चरम्।। ६५.६८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "तपः किमर्थं तच्छंस किमभिप्रेतमुच्यताम्। सोऽब्रवीत् को भवान् ब्रूहि ममात्मानं सुहृत्तया।। ६५.६९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "परिपृच्छसि शोकार्तं परिखिन्नं तपोन्वितम्। स प्राह राजाऽस्मि विभो तपस्विन् शाकले पुरे।। ६५.७०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "मनोः पुत्रः प्रियो भ्राता इक्ष्वाकोः कथितं तव। स चास्मै पूर्वचरितं सर्वं कथितवान् नृपः।। ६५.७१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 72,
+      "sanskrit": "श्रुत्वा प्रोवाच राजर्षिर्मा मुञ्चस्व कलेवरम्। आगच्छ यामि तन्वङ्गीं विचेतुं भ्रातृजोऽसि मे।। ६५.७२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 73,
+      "sanskrit": "इत्युक्त्वा संपरिष्वज्य नृपं धमनिसंततम्। समारोप्य रथं तूर्णं तापसाभ्यां न्यवेदयत्।। ६५.७३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 74,
+      "sanskrit": "ऋतध्वजः सपुत्रस्तु तं दृष्ट्वा पृथिवीपतिम्। प्रोवाच राजन्नेह्येहि करिष्यामि तव प्रियम्।। ६५.७४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 75,
+      "sanskrit": "यासौ चित्राङ्गदा नाम त्वया दृष्टा हि नैमिषे। सप्तगोदावरं तीर्थं सा मयैव विसर्जिता।। ६५.७५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 76,
+      "sanskrit": "तदागच्छथ गच्छामः सौदेवस्यैव कारणात्। तत्रास्माकं समेष्यन्ति कन्यास्तिस्रस्तथापराः।। ६५.७६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 77,
+      "sanskrit": "इत्येवमुक्त्वा स ऋषिः समाश्वास्य सुदेवजम्। शकुनिं पुरतः कृत्वा सेन्द्रद्युम्नः सपुत्रकः।। ६५.७७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 78,
+      "sanskrit": "स्यन्दनेनाश्वयुक्तेन गन्तुं समुपचक्रमे। सप्तगोदावरं तीर्थं यत्र ताः कन्यका गताः।।। ६५.७८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 79,
+      "sanskrit": "एतस्मिन्नन्तरे तन्वी घृताची शोकसंयुता। विचचारोदयगिरिं विचिन्वन्ती सुतां निजाम्।। ६५.७९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 80,
+      "sanskrit": "तमाससाद च कपिं पर्यपृच्छत् तथाप्सराः। किं बाला न त्वया दृष्टा कपे सत्यं वदस्व मां।। ६५.८०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 81,
+      "sanskrit": "तस्यास्तद् वचनं श्रुत्वा स कपिः प्राह बालिकाम्। दृष्टा देववती नाम्ना मया न्यस्ता महाश्रमे।। ६५.८१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 82,
+      "sanskrit": "कालिन्द्या विमले तीर्थे मृगपक्षिसमन्विते। श्रीकण्ठायतनस्याग्रे मया सत्यं तवोदितम्।। ६५.८२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 83,
+      "sanskrit": "सा प्राह वानरपते नाम्ना वेदवतीति सा। न हि देववती ख्याता तदागच्छ व्रजावहे।। ६५.८३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 84,
+      "sanskrit": "घृताच्यास्तद्वचः श्रुत्वा वानरस्त्वरितक्रमः। पृष्ठतोऽस्याः समागच्छन्नदीमन्वेव कौशिकीम्।। ६५.८४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 85,
+      "sanskrit": "ते चापि कौशिकीं प्राप्ता राजर्षिप्रवरास्त्रयः। द्वितये तापसाभ्यां च रथैः परमवेगिभिः।। ६५.८५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 86,
+      "sanskrit": "अवतीर्य रथेभ्यस्ते स्नातुमभ्यागमन् नदीम्। घृताच्यपि नदीं स्नातुं सुपण्यमाजगाम ह।। ६५.८६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 87,
+      "sanskrit": "तामन्वेव कपिः प्रायाद् दृष्टो जाबालिना तथा। दृष्ट्वैव पितरं प्राह पार्थिवं च महाबलम्।। ६५.८७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 88,
+      "sanskrit": "स एव पुनरायाति वानरस्तात वेगवान्। पूर्वं जटास्वेव बलाद्येन बद्धोऽस्मि पादपे।। ६५.८८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 89,
+      "sanskrit": "तज्जाबालिवचः श्रुत्वा शकुनिः क्रोधसंयुतः। सशरं धनुरादाय इदं वचनमब्रवीत्।। ६५.८९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 90,
+      "sanskrit": "ब्रह्मन् प्रदीयतां मह्यमाज्ञा तात वदस्व माम्। यावदेनं निहन्म्यद्य शरेणैकेन वानरम्।। ६५.९०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 91,
+      "sanskrit": "इत्येवमुक्ते वचने सर्वभूतहिते रतः। महर्षिः शकुनिं प्राह हेतुयुक्तं वचो महत्।। ६५.९१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 92,
+      "sanskrit": "न कश्चित्तात केनापि बध्यते हन्यतेऽपि वा। वधबन्धौ पूर्वकर्मवश्यौ नृपतिनन्दन।। ६५.९२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 93,
+      "sanskrit": "इत्येवमुक्त्वा शकुनिमृषिर्वानरमब्रवीत्। एह्येहि वानरास्माकं साहाय्यं कर्तुमर्हसि।। ६५.९३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 94,
+      "sanskrit": "इत्येवमुक्तो मुनिना बाले स कपिकुञ्जरः। कृताञ्जलिपुटो भूत्वा प्रणिपत्येदमब्रवीत्।। ममाज्ञा दीयतां ब्रह्मन् शाधि किं करवाण्यहम्।। ६५.९४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 95,
+      "sanskrit": "इत्यक्ते प्राह स मुनिस्तं वानरपतिं वचः। मम पुत्रस्त्वयोद्बद्धो जटासु वटपादपे।। ६५.९५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 96,
+      "sanskrit": "न चोन्मोचयितुं वृक्षाच्छक्नुयामोऽपि यत्नतः। तदनेन नरेन्द्रेण त्रिधा कृत्वा तु शाखिनः।। ६५.९६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 97,
+      "sanskrit": "शाखां वहति मत्सूनुः शिरसा तां विमोचय। दशवर्षशतान्यस्य शाखां वै वहतोऽगमन्।। ६५.९७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 98,
+      "sanskrit": "न च सोऽस्ति पुमान् कश्चिद् यो ह्युन्मोचयितुं क्षमः। स ऋषेर्वाक्यमाकर्ण्य कपिर्जाबालिनो जटाः।। ६५.९८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 99,
+      "sanskrit": "शनैरुन्मोचयामास क्षणादुन्मोचिताश्च ताः। ततः प्रीतो मुनिश्रेष्ठो वरदोभूदृतध्वजः।। ६५.९९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 100,
+      "sanskrit": "कपिं प्राह वृणीष्व त्वं वरं यन्मनसेप्सितम्। ऋतध्वजवचः श्रुत्वा इमं वरमयाचत।। ६५.१००॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 101,
+      "sanskrit": "विश्वकर्मा महातेजाः कपित्वे प्रतिसंस्थितः। ब्रह्मन् भवान्वरं मह्यं यदि दातुमिहेच्छसि।। ६५.१०१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 102,
+      "sanskrit": "तत्स्वदत्तो महाघोरो मम शापो निवर्त्यताम्। चित्राङ्गदायाः पितरं मां त्वष्टारं तपोधन।। ६५.१०२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 103,
+      "sanskrit": "अभिजानीहि भवतः शापाद्वानरतां गतम्। सुबहूनि च पापानि मया यानि कृतानि हि।। ३०.१०३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 104,
+      "sanskrit": "कपिचापल्यदोषेण तानि मे यान्तु संक्षयम्। ततो ऋतध्वजः प्राह शापस्यान्तो भविष्यति।। ६५.१०४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 105,
+      "sanskrit": "यदा घृताच्यां तनयं जनिष्यसि महाबलम्। इत्येवमुक्तः संहृष्टः स तदा कपिकुञ्जरः।। ६५.१०५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 106,
+      "sanskrit": "स्नातुं तूर्णं महानद्यामवतीर्णः कृशोदरि। ततस्तु सर्वे क्रमशः स्नात्वाऽर्च्य पितृदेवताः।। ६५.१०६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 107,
+      "sanskrit": "जग्मुर्हृष्टा रथेभ्यस्ते घृताची दिवमुत्पतत्। तामन्वेव महावेगः स कपिः प्लवतां वरः।। ६५.१०७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 108,
+      "sanskrit": "ददृशे रूपसंपन्नां घृताचीं स प्लवंगमः। सापि तं बलिनां श्रेष्ठं दृष्ट्वैव कपिकुञ्जरम्।। ३०.१०८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 109,
+      "sanskrit": "ज्ञात्वाऽथ विश्वकर्माणं कामयामास कामिनी। ततोऽनु पर्वतश्रेष्ठे ख्याते कोलाहले कपिः।। ६५.१०९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 110,
+      "sanskrit": "रमयामास तां तन्वीं सा च तं वानरोत्तमम्। एवं रमन्तौ सुचिरं संप्राप्तौ विन्ध्यपर्वतम्।। ६५.११०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 111,
+      "sanskrit": "रथैः पञ्चापि तत्तीर्थं संप्राप्तास्ते नरोत्तमाः। मघ्याह्नसमये प्रीताः सप्तगोदावरं जलम्।। ६५.१११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 112,
+      "sanskrit": "प्राप्य विश्रामहेत्वर्थमवतेरुस्त्वरान्विताः। तेषां सारथयश्चाश्वान् स्नात्वा पीतोदकाप्लुतान्।। ६५.११२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 113,
+      "sanskrit": "रमणीये वनोद्देशे प्रचारार्थे समुत्सृजन्। शाड्वलाढ्येषु देशेषु मुहुर्त्तादेव वाजिनः।। ६५.११३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 114,
+      "sanskrit": "तृप्ताः समाद्रवन् सर्वे देवायतनमुत्तमम्। तुरङ्गखुरनिर्घोषं श्रुत्वा ता योषितां वराः।। ६५.११४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 115,
+      "sanskrit": "किमेतदिति चोक्त्वैव प्रजग्मुर्हाटकेश्वरम्। आरुह्य वलभीं तास्तु समुदैक्षन्त सर्वशः।। ६५.११५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 116,
+      "sanskrit": "अपश्यंस्तीर्थसलिले स्नायमानान् नरोत्तमान्। ततश्चित्राङ्गदा दृष्ट्वा जटामण्डलधारिणम्।। सुरथं हसती प्राह संरोहत्पुलका सखीम्।। ६५.११६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 117,
+      "sanskrit": "योऽसौ युवा नीलघनप्रकाशः संदृश्यते दीर्घभुजः सुरूपः। स एव नूनं नरदेवसूनुर्वृतो मया पूर्वतरं पतिर्यः।। ६५.११७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 118,
+      "sanskrit": "यश्चैष जाम्बूनदतुल्यवर्णः श्वेतं जटाभारमधारयिष्यत्। स एष नूनं तपतां वरिष्ठो ऋतध्वजो नात्र विचारमस्ति।। ६५.११८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 119,
+      "sanskrit": "ततोऽब्रवीदथो हृष्टा नन्दयन्ती सखीजनम्। एषोऽपरोऽस्यैव सुतो जाबालिर्नात्र संशयः।। ६५.११९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 120,
+      "sanskrit": "इत्येवमुक्त्वा वचनं वलभ्या अवतीर्य च। समासताग्रतः शंभोर्गायन्त्यो गीतिकां शुभाम्।। ६५.१२०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 121,
+      "sanskrit": "नमोऽस्तु शर्व शंभो त्रिनेत्र चारुगात्र त्रैलोक्यनाथ उमापते दक्षयज्ञविध्वंसकर कामाङ्गनासन घोर पापप्रणाशन महापुरुष महोग्रमूर्ते सर्वसत्त्वक्षयंकर शुभंकर महेश्वर त्रिशूलधारिन् स्मरारे गुहावासिन् दिग्वासः महाशङ्कशेखर (५)॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 122,
+      "sanskrit": "जटाधर कपालमालाविभूषितशरीर वामचक्षुः वामदेव प्रजाध्यक्ष भगाक्ष्णोः क्षयंकर भीमसेन महासेननाथ पशुपते कामाङ्गदहन चत्वरवासिन् शिव महादेव ईशान शंकर भीम भव वृषभध्वज जटिल प्रौढ महानाट्येश्वर भूरिरत्न (१०)॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 123,
+      "sanskrit": "अविमुक्तक रुद्रेश्वर स्थाणो एकलिङ्ग कालिन्दीप्रिय श्रीकण्ठ नीलकण्ठ अपराजित रिपुभयंकर संतोषपते वामदेव अघोर तत्पुरुष महाघोर अघोरमूर्त्त शान्त सरस्वतीकान्त कीनाट सहस्रमूर्त्ते महोद्भव (१५)॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 124,
+      "sanskrit": "विभो कालाग्निरुद्र हर महीधरप्रिय सर्वतीर्थाधिवास हंस कामेश्वर केदाराधिपते परिपूर्ण मुचुकुन्द मधुनिवासिन् कृपाणपाणे भयंकर विद्याराज सोमराज कामराज रञ्जक अञ्जनराजकन्याहृदचलवसते समुद्रशायिन् (२०)॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 125,
+      "sanskrit": "गजमुख घण्टेश्वर गोकर्ण ब्रह्मयोने सहस्रवक्त्राक्षिचरण हाटकेश्वर नमोऽस्तु ते।। एतस्मिन्नन्तरे प्राप्ताः सर्व एवर्षिपार्थिवाः। द्रष्टुं त्रैलोक्यकर्तारं त्र्यम्बकं हाटकेश्वरम्।। ६५.१२१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 126,
+      "sanskrit": "समारूढाश्च सुस्नाता ददृशुर्योषितश्च ताः। स्थितास्तु पुरतस्तस्य गायन्त्यो गेयमुत्तमम्।। ६५.१२२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 127,
+      "sanskrit": "ततः सुदेवतनयो विश्वकर्मसुतां प्रियाम्। दृष्‌ट्वा हृषितचित्तस्तु संरोहत्पुलको बभौ।। ६५.१२३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 128,
+      "sanskrit": "ऋतध्वजोऽपि तन्वङ्गीं दृष्ट्वा चित्राङ्गदां स्थिताम्। प्रत्यभिज्ञाय योगात्मा बभौ मुदितमानसः।। ६५.१२४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 129,
+      "sanskrit": "ततस्तु सहसाऽभ्येत्य देवेशं हाटकेश्वरम्। संपूजयन्तस्त्र्यक्षं ते स्तुवन्तः संस्थिताः क्रमात्।। ६५.१२५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 130,
+      "sanskrit": "चित्राङ्गदापि तान् दृष्ट्वा ऋतध्वजपुरोगमान्। समं ताभिः कृशाङ्गीभिरभ्युत्थायाभ्यवादयत्।। ६५.१२६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 131,
+      "sanskrit": "स च ताः प्रतिनन्द्यैव समं पुत्रेण तापसः। समं नृपतिभिर्हृष्टः संविवेश यथासुखम्।। ६५.१२७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 132,
+      "sanskrit": "ततः कपिवरः प्राप्तो घृताच्या सह सुन्दरि। स्नात्वा गोदावरीतीर्थे दिदृक्षुर्हाटकेश्वरम्।। ६५.१२८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 133,
+      "sanskrit": "ततोऽपश्यत् सुतां तन्वीं घृताची शुभदर्शनाम्। साऽपि तां मातरं दृष्ट्वा हृष्टाऽभूद्वरवर्णिनी।। ६५.१२९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 134,
+      "sanskrit": "ततो घृताची स्वां पुत्रीं परिष्वज्य न्यपीडयत्। स्नेहात् सबाष्पनयनां मुहुस्तां परिजिघ्रती।। ६५.१३०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 135,
+      "sanskrit": "ततो ऋतध्वजः श्रीमान् कपिं वचनमब्रवीत्। गच्छानेतुं गुह्यकं त्वमञ्जनाद्रौ महाञ्जनम्।। ६५.१३१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 136,
+      "sanskrit": "पातालादपि दैत्येशं वीरं कन्दरमालिनम्। स्वर्गाद् गन्धर्वराजानं पर्जन्यं शीघ्रमानय।। ६५.१३२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 137,
+      "sanskrit": "इत्येवमुक्ते मुनिना प्राह देववती कपिम्। गालवं वानरश्रेष्ठ इहानेतुं त्वमर्हसि।। ६५.१३३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 138,
+      "sanskrit": "इत्येवमुक्ते वचने कपिर्मरुतविक्रमः। गत्वाऽञ्जनं समामन्त्र्य जगामामरपर्वतम्।। ६५.१३४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 139,
+      "sanskrit": "पर्जन्यं तत्र चामन्त्र्य प्रेषयित्वा महाश्रमे। सप्तगोदावरे तीर्थे पातालमगमत् कपिः।। ६५.१३५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 140,
+      "sanskrit": "तत्रामन्त्र्य महावीर्यं कपिः कन्दरमालिनम्। पातालादभिनिष्क्रम्य महीं पर्यचरज्जवी।। ६५.१३६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 141,
+      "sanskrit": "गालं तपसो योनिं दृष्ट्वा माहिष्मतीमनु। समुत्पत्यानयच्छीघ्रं सप्तगोदावरं जलम्।। ६५.१३७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 142,
+      "sanskrit": "तत्र स्नात्वा विधानेन संप्राप्तो हाटकेश्वरम्। ददृशे नन्दयन्ती च स्थितां देववतीमपि।। ६५.१३८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 143,
+      "sanskrit": "तं दृष्ट्वा गालवं चैव समुत्थायाभ्यवादयत्। स चार्चिष्यन्महादेवं महर्षीनभ्यवादयत्। ते चापि नृपतिश्रेष्ठस्तं संपूज्य तपोधनम्।। ६५.१६५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 144,
+      "sanskrit": "प्रहर्षमतुलं गत्वा उपविष्टा यथासुखम्। तेषूपविष्टेषु तदा वानरोपनिमन्त्रिताः।। ६५.१४०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 145,
+      "sanskrit": "समायाता महात्मानो यक्षगन्धर्वदानवाः। तानागतान् समीक्ष्यैव पुत्र्यस्ताः पृथुलोचनाः।। ६५.१४१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 146,
+      "sanskrit": "स्नेहार्द्रनयनाः सर्वास्तदा सस्वजिरे पितॄन्। नन्दयन्त्यादिका दृष्ट्वा सपितृका वरानना।। ६५.१४२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 147,
+      "sanskrit": "सबाष्पनयना जाता विश्वकर्मसुता तदा। अथ तामाह स मुनिः सत्यं सत्यध्वजो वचः।। ६५.१४३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 148,
+      "sanskrit": "मा विषादं कृताः पुत्रि पिताऽयं तव वानरः। सा तद्वचनमाकर्ण्य व्रीडोपहतचेतना।। ६५.१४४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 149,
+      "sanskrit": "कथं तु विश्वकर्माऽसौ वानरत्वं गतोऽधुना। दुष्पुत्र्यां मयिजातायं तस्मात् त्यक्षे कलेवरम्।। ६५.१४५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 150,
+      "sanskrit": "इति संचिन्त्य मनसा ऋतध्वजमुवाच ह। परित्रायस्व मां ब्रह्मन् पापोपहतचेतनाम्।। ६५.१४६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 151,
+      "sanskrit": "पितृघ्नी मर्तुमिच्छामि तदनुज्ञातुमर्हसि। अथोवाच मुनिस्तन्वीं मा विषादं कृथाधुना । ६५.१४७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 152,
+      "sanskrit": "भाव्यस्य नैव नाशोऽस्ति तन्मा त्याक्षीः कलेवरम्। भविष्यति पिता तुभ्यं भूयोऽप्यमरवर्द्धकिः।। ६५.१४८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 153,
+      "sanskrit": "जातेऽपत्ये घृताच्यां तु नात्र कार्या विचारणा। इत्येवमुक्ते वचने मुनिना भावितात्मना।। ६५.१४९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 154,
+      "sanskrit": "घृताची तां समभ्येत्य प्राह चित्राङ्गदां वचः। पुत्रि त्यजस्व शोकं त्वं मासैर्दशभिरात्मजः।। ६५.१५०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 155,
+      "sanskrit": "भविष्यति पितुस्तुभ्यं मत्सकाशान्न संशयः। इत्येवमुक्ता संहृष्टा बभौ चित्राङ्गदा तदा।। ६५.१५१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 156,
+      "sanskrit": "प्रतीक्षन्ती सुचार्वङ्गी विवाहे पितृदर्शनम्. सर्वास्ता अपि तावन्तं कालं सुतनुकन्यकाः।। ६५.१५२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 157,
+      "sanskrit": "प्रत्यैक्षन्त विवाहं हि तस्या एव प्रियेप्सया। ततो दशसु मासेषु समतीतेष्वथाप्सराः।। ६५.१५३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 158,
+      "sanskrit": "तस्मिन् गोदावरीतीर्थे प्रसूता तनयं नलम्। जातेऽपत्ये कपित्वाच्च विश्वकर्माप्यमुच्यत।। ६५.१५४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 159,
+      "sanskrit": "समभ्येत्य प्रियां पुत्रीं पर्यष्वजत चादरात्। ततः प्रीतेन मनसा सस्मार सुरवर्द्धकिः।। ६५.१५५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 160,
+      "sanskrit": "सुराणामधिपं शक्रं सहैव सुरकिन्नरैः। त्वष्ट्राऽथ संस्मृतः शक्रो मरुद्गणवृतस्तदा।। ६५.१५६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 161,
+      "sanskrit": "सुरैः सरुद्रैः संप्राप्तस्तत्तीर्थ हाटकाह्वयम्। समायातेषु देवेषु गन्धर्वेष्वप्सरस्सु च।। ६५.१५७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 162,
+      "sanskrit": "इन्द्रद्युम्नो मुनिश्रेष्ठमृतध्वजमुवाच ह। जाबालेर्दीयतां ब्रह्मन् सुताकन्दरमालिनः।। ६५.१५८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 163,
+      "sanskrit": "गृह्णातु विधिवत् पाणिं दैतेय्यास्तनयस्तव। नन्दयन्तीं च शकुनिः परिणेतुं स्वरूपवान्।। ६५.१५९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 164,
+      "sanskrit": "ममेयं वेदवत्यस्तु त्वाष्ट्रेयी सुरथस्य च। बाढमित्यब्रवीद्धृष्टो मुनिर्मनुसुतं नृपम्।। ६५.१६०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 165,
+      "sanskrit": "ततोऽनुचक्रुः संहृष्टा विवाहविधिमुत्तमम्। ऋत्विजोऽभूद् गालवस्तु हुत्वा हव्यं विधनतः।। ६५.१६१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 166,
+      "sanskrit": "गायन्ते तत्र गन्धर्वा नृत्यन्तेऽप्सरसस्तथा। आदौ जाबालिनः पाणिर्गृहीतो दैत्यकन्यया।। ६५.१६२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 167,
+      "sanskrit": "इन्द्रद्युम्नेन तदनु वेदवत्या विधानतः। ततः शकुनिना पाणिर्गृहीतो यक्षकन्यया।। ६५.१६३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 168,
+      "sanskrit": "चित्राङ्गदायाः कल्याणि सुरथः पाणिमग्रहीत्। एवं क्रमाद् विवाहस्तु निर्वृत्तस्तनुमध्यमे।। ६५.१६४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 169,
+      "sanskrit": "वृत्ते मुनिर्विवाहे तु शक्रादीन् प्राह दैवतान्। अस्मिंस्तीर्थे भवद्भिस्तु सप्तगोदावरे सदा।। ६५.१६५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 170,
+      "sanskrit": "स्थेयं विशेषतो मासमिमं माधवमुत्तमम्। बाढमुक्त्वा सुराः सर्वे जग्मुर्हृष्टा दिवं क्रमात्।। ६५.१६६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 171,
+      "sanskrit": "मुनयो मुनिमादाय सपुत्रं जग्मुरादरात्। भार्याश्चादाय राजानः स्वं स्वं नगरमागताः।। ६५.१६७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 172,
+      "sanskrit": "प्रहृष्टाः सुखिनस्तस्थुः भुञ्जते विषयान् प्रियान्। चित्राङ्गदायाः कल्याणि एवं वृत्तं पुरा किल।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 173,
+      "sanskrit": "तन्मां कमलपत्राक्षि भजस्व ललनोत्तमे।। ६५.१६८ इत्येवमुक्त्वा नरदेवसूनुस्तां भूमिदेवस्य सुतां वरोरुम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 174,
+      "sanskrit": "स्तुवन्मृगाक्षीं मृदुना क्रमेण सा चापि वाक्यं नृपतिं बभाषे।। ६५.१६९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 175,
+      "sanskrit": "इति श्रीवामनपुराणे एकोनचत्वारिंशोऽध्यायः ।। ६५ ।।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

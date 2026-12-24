@@ -1,78 +1,3521 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "समाधिपाद: चित्तवृत्ति निरोध व अभ्यास-वैराग्य",
-  "chapterTitleEn": "Samadhi Pada: Mental Stillness & Absorption",
-  "totalVersesText": "१० सूत्र",
-  "sections": [
+  "bookId": "patanjali_yoga_sutras",
+  "chapterNum": 1,
+  "titleHi": "पतंजलि योग सूत्र — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%95-%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2-%E0%A4%AF%E0%A5%8B%E0%A4%97-%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D",
+  "sourceTitle": "चतुरध्यायात्मक-पातञ्जल-योग-सूत्रम्",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-24T09:17:25.638Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 501,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "श्लोक 1 - 10",
-      "sectionTitleHi": "अथ योगानुशासनम् — योग का स्वरूप व चित्तवृत्तियां",
-      "sectionTitleEn": "Section 1: Definition of Yoga & Control of Mind",
-      "tattvaBodhaHi": "अथ योगानुशासनम्। योगश्चित्तवृत्तिनिरोधः। तदा द्रष्टुः स्वरूपेऽवस्थानम्। अभ्यासवैराग्याभ्यां तन्निरोधः॥",
-      "tattvaBodhaEn": "Now begins the instruction of Yoga. Yoga is the cessation of the fluctuations of the mind. Then the Seer abides in its own true nature. Their restraint is achieved through practice and non-attachment.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "ॐ अथ योगानुशासनम् ॥ १ ॥",
-          "hindi": "अब, (समस्त सांसारिक विक्षेपों के पश्चात) योग के प्रामाणिक और अनुशासनबद्ध अभ्यास का शुभारंभ होता है।",
-          "english": "Now, therefore, begins the authoritative instruction on the discipline of Yoga."
-        },
-        {
-          "shlokaNum": 2,
-          "sanskrit": "योगश्चित्तवृत्तिनिरोधः ॥ २ ॥",
-          "hindi": "चित्त (मन, बुद्धि, अहंकार) की समस्त चंचल वृत्तियों का पूर्ण निरोध (शांत व स्थिर होना) ही योग है।",
-          "english": "Yoga is the intentional restraint and stilling of the fluctuations and modifications of the mind-stuff."
-        },
-        {
-          "shlokaNum": 3,
-          "sanskrit": "तदा द्रष्टुः स्वरूपेऽवस्थानम् ॥ ३ ॥",
-          "hindi": "उस समय (चित्तवृत्तियों के शांत हो जाने पर) द्रष्टा (आत्मा / साक्षी चेतन) अपने वास्तविक शुद्ध स्वरूप में प्रतिष्ठित हो जाता है।",
-          "english": "Then the Seer (pure consciousness) abides securely established in its own true essential nature."
-        },
-        {
-          "shlokaNum": 4,
-          "sanskrit": "वृत्तिसारूप्यमितरत्र ॥ ४ ॥",
-          "hindi": "अन्य अवस्थाओं में (जब चित्त शांत नहीं होता) जीवात्मा चित्त की वृत्तियों के साथ तद्रूप (पहचान) स्थापित कर लेता है और सुखी-दुखी होता है।",
-          "english": "At other times, the conscious self erroneously identifies with the fluctuating thoughts and impressions of the mind."
-        },
-        {
-          "shlokaNum": 5,
-          "sanskrit": "अभ्यासवैराग्याभ्यां तन्निरोधः ॥ १२ ॥",
-          "hindi": "उन चंचल चित्त-वृत्तियों का निरोध निरंतर आध्यात्मिक अभ्यास और अनासक्ति (वैराग्य) द्वारा ही संभव होता है।",
-          "english": "The restraint and mastery of those mental modifications is accomplished through steadfast practice (Abhyasa) and non-attachment (Vairagya)."
-        },
-        {
-          "shlokaNum": 6,
-          "sanskrit": "तत्र स्थितौ यत्नोऽभ्यासः ॥ १३ ॥",
-          "hindi": "चित्त को प्रशांत और स्थिर स्थिति में बनाए रखने के लिए किए जाने वाले अनवरत यत्न को \"अभ्यास\" कहते हैं।",
-          "english": "Practice (Abhyasa) is the persistent, earnest effort to secure and maintain uninterrupted mental stillness."
-        },
-        {
-          "shlokaNum": 7,
-          "sanskrit": "ईश्वरप्रणिधानाद्वा ॥ २३ ॥",
-          "hindi": "अथवा परमेश्वर के प्रति अनन्य प्रेम, पूर्ण समर्पण और भक्ति से भी समाधि की अत्यंत शीघ्र सिद्धि हो जाती है।",
-          "english": "Or spiritual liberation and mental stillness is directly attained through total self-surrender to the Supreme Lord (Ishvara-pranidhana)."
-        },
-        {
-          "shlokaNum": 8,
-          "sanskrit": "तस्य वाचकः प्रणवः ॥ २७ ॥",
-          "hindi": "उस सर्वज्ञ, काल से परे परमात्मा का बोधक और वाचक पवित्र नाम \"प्रणव\" (ॐकार) है।",
-          "english": "The sacred designating vibration and sound symbol of that Supreme Divinity is the sacred syllable OM (Pranava)."
-        },
-        {
-          "shlokaNum": 9,
-          "sanskrit": "तज्जपस्तदर्थभावनम् ॥ २८ ॥",
-          "hindi": "उस ॐकार का निरंतर एकाग्र भाव से जप करना चाहिए और उसके अर्थ (परब्रह्म) का अंतःकरण में सतत ध्यान करना चाहिए।",
-          "english": "Let that sacred OM be continually chanted with deep meditative absorption upon its divine meaning and consciousness."
-        },
-        {
-          "shlokaNum": 10,
-          "sanskrit": "ततः प्रत्यक्चेतनाधिगमोऽप्यन्तरायाभावश्च ॥ २९ ॥",
-          "hindi": "उस ॐकार के जप और ईश्वर समर्पण से अंतरात्मा का साक्षात ज्ञान प्राप्त होता है और साधना के समस्त विघ्न-बाधाएं नष्ट हो जाती हैं।",
-          "english": "From that meditative chanting arises direct realization of inner consciousness, and all inner and outer obstacles vanish."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "; पातञ्जल योगसूत्राणि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "1.1 अथातो युज्यते क्रियाम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "1.2 तदनुशासनम् सर्वस्मिन्नपि।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "1.3 आत्मनः प्रत्यवायेषु व्यवसायेषु च योगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "1.4 योगश्चित्तवृत्तिनिरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "1.5 वृत्तयोऽक्रियाविपरिणामात् अर्थविपरिणामः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "1.6 तच्च गुणवत्त्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "1.7 पदार्थानुदेशे मनोविभ्रान्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "1.8 तन्निरोधोभिविषयात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "1.9 अर्थक्रियायाम् सिद्ध्यादिविरोधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "1.10 सर्वत्र विपरिणामे मिथ्यात्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "1.11 कालदेशाभ्याम् तद्विपर्ययम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "1.12 सङ्ख्यापूर्वकस्तद्व्यवहारभेदः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "1.13 तत्त्वानाम् क्रियानिर्वचनेऽनवकाशात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "1.14 निरोधस्यापि प्रयत्नपरत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "1.15 युज्यते समाधिना समधिकरणमात्मनि संयोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "1.16 मनश्चित्ताभ्याम् बुद्ध्या च निग्रहणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "1.17 इन्द्रियादेर्वृत्तेर्निवर्त्तनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "1.18 सत्त्वेऽज्ञानविपर्ययात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "1.19 तन्मन्त्राधाराभ्यासात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "1.20 लभते तदुपासनात् क्रियानिवृत्तेश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "1.21 तत्त्वानामात्मनः संस्करणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "1.22 निदिध्यासनमर्थेऽसंपर्कात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "1.23 संयुक्ते वृत्तेरनवरोधाद्विरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "1.24 प्रतिभासमाने निरस्ते त्वात्मकल्पनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "1.25 तदध्यासेन शक्तेर्वृद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "1.26 कालादिनिरोधेन तत्संस्करणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "1.27 कालादेशयोर्वृत्त्यवयवनिरोधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "1.28 कर्मणामिन्द्रियाणां च प्रत्यवायात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "1.29 सर्वत्राधारे तदात्मने वृत्तिरनवस्थनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "1.30 अन्यस्मादपि कालदेशाभ्याम् सम्यग्विसर्गः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "1.31 सर्वस्य तत्त्वपरिहारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "1.32 परिज्ञानाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "1.33 बुद्धिवृत्त्या सर्वस्यावरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "1.34 अहंकृतो भावपरिहारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "1.35 शारीरकक्रियया सर्वावरोधस्य संस्कारेण तदधिकरणे शमनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "1.36 आत्मनि सिद्धरभियोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "1.37 समाधौ नाभिव्याप्तेः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "1.38 तस्मिन्नवरोधे कालदेशाभ्यामविपर्ययः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "1.39 त्यागस्य मुख्यत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "1.40 सर्वं क्रियायोगे तदात्मयोगे च तदर्थेनानुसन्धानात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "1.41 निवृत्तिमूलको विहिताविहितः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "1.42 प्रवृत्तेश्च सामान्येनावरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "1.43 युज्यमानधर्मेणैव पदार्थाश्रयणवृत्तिनिवृत्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "1.44 स्थैर्ये समधिकरणे समाधिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "1.45 समाधौ द्वयोरप्यवरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "1.46 बहिरन्तरयोः क्रियाकालयोश्चैकप्रदेशात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "1.47 शक्तेः क्रियायामभियोगे कलेवरोदयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "1.48 सर्वत्र प्रवृत्तिनिवृत्त्योरेकमात्रत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "1.49 अधिकारे त्वात्मनः समभियोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "1.50 आत्मोदयः सार्वकालिकत्वे संवित्प्रम।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "1.51 शक्तेश्च प्रमयाभियोगेन च सिद्ध्यधिकरणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "1.52 अन्तराधिकरणेन बाह्याधिकरणदर्शनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "1.53 व्यवहिताव्यहिताभ्याम् कालदेशाभिव्याप्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "1.54 व्यवहितत्वावरोधो निवृत्तेर्बीजम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "1.55 अव्यवहितशासनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "1.56 आत्मन्यवयवेत्वव्यवहितत्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "1.57 पञ्चभूतानाम् क्रियाभेदस्यानवगम्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "1.58 ज्ञानावकाशेन सर्वप्रकाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "1.59 तस्य श्लिष्टावरोधाभावात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "1.61 इत्थं करणे नित्ये सर्वनिमित्तम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "1.62 अविभेदस्य प्रवृत्तिमूलकत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "1.63 चेष्टाधिकारे तदभ्यासे च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "1.64 क्रियावृत्तौ समधिकरणमपवर्गः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "1.65 सिद्धेश्च सर्वत्रावधाने सन्तन्त्रम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "1.66 समधिकरण श्वाससंस्कारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "1.67 यमनियमाभ्यां तत्साधनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "1.68 आसनादेव दैर्ध्यात् शरीरप्रत्यवायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "1,69 इन्द्रियार्थ सन्निकर्षनिग्रहहेतुः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "1.70 प्राणायामस्य चात्मनि संस्कारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "1.71 निवृत्तिरूपस्य समाधावभिधानात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 72,
+      "sanskrit": "1.72 अनवधाने सर्वस्य च हेयात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 73,
+      "sanskrit": "1.73 श्वासप्रश्वासयोरान्तर्येण क्रियायाः सन्निकर्षात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 74,
+      "sanskrit": "1.74 धारणा समाभ्यन्तरेषु बाह्यवृत्तेस्तिरस्काराः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 75,
+      "sanskrit": "1.75 तच्च विरागात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 76,
+      "sanskrit": "1.76 तयोरपि चित्तप्रतिरोधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 77,
+      "sanskrit": "1.77 समुत्पद्यते च कालव्यायामात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 78,
+      "sanskrit": "1.78 देशाद्यनवच्छिन्ने सिद्धेस्तिरस्करणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 79,
+      "sanskrit": "1.79 मनोऽवग्रहात् चित्तावग्रहेण कालसमवायादात्मनि स्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 80,
+      "sanskrit": "1.80 आत्मसमवाये तदभावे चापवर्गो हेयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 81,
+      "sanskrit": "1.81 वृत्तिनाम् व्यायामाधिकारेत्वनवस्थानात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 82,
+      "sanskrit": "1.82 कालदेशाधिकारे क्रियाधिकारे च प्रत्यन्तरदर्शनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 83,
+      "sanskrit": "1.83 संख्यादेरभावादव्यवहिताच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 84,
+      "sanskrit": "1.84 कालक्रिययात्वनवधानशक्तेर्बलवत्त्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 85,
+      "sanskrit": "1.85 गतेः सङ्ख्यानवच्छिन्ने भेदत्रयाधिकारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 86,
+      "sanskrit": "1.86 कालव्यायामेन क्रियाव्यायामस्य सर्वत्र विरामः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 87,
+      "sanskrit": "1.87 आत्मनोभियोगात् कालाभियोगाच्च देशक्रियाभ्याम् दीर्घत्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 88,
+      "sanskrit": "1.88 अप्रसङ्गोपसङ्गयोः श्वासेनाभिलक्षणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 89,
+      "sanskrit": "1.89 श्वासस्तम्भनात्प्रकृतेः स्तम्भनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 90,
+      "sanskrit": "1.90 संसरणस्तम्भनविरेचनविभावनसम्भावनादेस्तिरस्कारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 91,
+      "sanskrit": "1.91 परिस्फुटवृत्तौ चित्तविश्लेषः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 92,
+      "sanskrit": "1.92 तमःप्रकाशयोरपि तेनान्तर्यम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 93,
+      "sanskrit": "1.93 तच्च स्थानकृतम् कालकृतं च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 94,
+      "sanskrit": "1.94 अनवस्थादेः संप्रकाशत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 95,
+      "sanskrit": "1.95 अव्यवहितक्रियया निर्योगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 96,
+      "sanskrit": "1.96 इन्द्रियावरोधान्मनोऽवरोधाच्च संस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 97,
+      "sanskrit": "1.97 क्रियाप्रतिरोधे समाधेश्चञ्चलत्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 98,
+      "sanskrit": "1.98 तद्धारणायाम् अभिव्यक्तेः प्रस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 99,
+      "sanskrit": "1.99 कालाधिकरणे क्रियाधिकरणे च तत्संश्लेषः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 100,
+      "sanskrit": "1.100 आत्मकृतेकालसंस्करणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 101,
+      "sanskrit": "1.101 श्वासावरोधव्यायामेन चित्तावग्रहः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 102,
+      "sanskrit": "1.102 अनिश्चितकालदेशाभ्यां तत्संक्षतेरधिकारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 103,
+      "sanskrit": "1.103 असंशयितकालेन मनोवृत्तेर्निरोधावभासात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 104,
+      "sanskrit": "1.104 सम्यक्काले तं धत्तेश्चानकाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 105,
+      "sanskrit": "1.105 कालधर्मेण क्रियाधर्मण च प्रत्यबाधितः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 106,
+      "sanskrit": "1.106 आत्मनोऽभियोगः कालसङ्ग्रहात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 107,
+      "sanskrit": "1.107 प्राणायामस्य तन्निदिध्यासनस्य च संपर्के सूक्ष्मत्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 108,
+      "sanskrit": "1.108 कालदेशयोः प्राणादिवृत्तेश्च समाधौ सन्नियोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 109,
+      "sanskrit": "1.109 वृत्त्युदयेऽनवकाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 110,
+      "sanskrit": "1.110 क्रियाकालोदये च सर्वावकाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 111,
+      "sanskrit": "1.111 समभियोगे न वृत्त्यादेरध्यासः ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 112,
+      "sanskrit": "1.112 अनवधानिके देशे श्वासादेरवकाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 113,
+      "sanskrit": "1.113 अन्तराक्षिप्त बाह्याक्षिप्तस्य च तद्देशेन संवणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 114,
+      "sanskrit": "1.114 अनवस्थानादधिकारात् वृत्त्युपलक्षणाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 115,
+      "sanskrit": "1.115 आश्रुतेरभ्यासः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 116,
+      "sanskrit": "1.116 प्रत्यह्ना स्वकृताभ्यासस्मरणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 117,
+      "sanskrit": "1.117 सङ्कल्पावगम्ये विकल्पानिर्बाधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 118,
+      "sanskrit": "1.118 आधिभौतिकानां क्रियायां त्वविपरिणामात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 119,
+      "sanskrit": "1.119 आत्मन्यवकाशे न विपर्ययाभिव्याप्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 120,
+      "sanskrit": "1.120 शेषेण संस्कारस्य कालेनाभिदर्शनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 121,
+      "sanskrit": "1.121 देशप्रसङ्गे संख्याकालयोरभेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 122,
+      "sanskrit": "1.122 वृत्त्यनवच्छिन्ने कालाद्यनवच्छिन्नत्वं धारणाभ्युपहितं श्वासप्रश्लेषः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 123,
+      "sanskrit": "1.123 अनेकेन वृत्त्या चात्मनो व्यवच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 124,
+      "sanskrit": "1.124 कृतेर्व्यवच्छेदेन शक्तिमूलकत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 125,
+      "sanskrit": "1.125 क्रियाभ्यासे संसिद्धेः कालविमर्षणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 126,
+      "sanskrit": "इति पातञ्चलीये योगसूत्रे योगसूत्रे प्रथमोऽध्यायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 127,
+      "sanskrit": "2.1 प्रकृत्यनवस्था विनष्टे क्लेशनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 128,
+      "sanskrit": "2.2. तत्संस्करणं विभूतिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 129,
+      "sanskrit": "2.3 शक्तिव्यवच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 130,
+      "sanskrit": "2.4 तच्च प्रमाणपरम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 131,
+      "sanskrit": "2.5 प्रत्यक्षानुमानागम सन्निहितानि प्रमाणानि।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 132,
+      "sanskrit": "2.6 प्रमेये तत्त्व सन्निकर्षस्तदवरोधश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 133,
+      "sanskrit": "2.7 विभूत्यधिकारे सर्वक्रियासिद्धः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 134,
+      "sanskrit": "2.8 शक्तिसिद्ध्या मनःसाध्यम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 135,
+      "sanskrit": "2.9 प्रकृत्यवग्रहेण सर्ववृत्तीनाम् निरोधसिद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 136,
+      "sanskrit": "2.10 आत्मनोऽभ्युपगमत् ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 137,
+      "sanskrit": "2.11 शक्तिव्यवच्छेदे प्रकृतिव्यवच्छेदः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 138,
+      "sanskrit": "2.12 प्रमाणाभ्युपगमसिद्धेः कारणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 139,
+      "sanskrit": "2.13 प्रकृत्यनवस्थानमं क्रियासिद्धानां तद्धर्मेणाविष्कारः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 140,
+      "sanskrit": "2.14 अर्थोदये लब्धसिद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 141,
+      "sanskrit": "2.15 तत्तिरस्कृतम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 142,
+      "sanskrit": "2.16 प्रकृतिसाम्ये वृद्ध्युपहाराद् विभूतिसिद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 143,
+      "sanskrit": "2.17 तत्त्वसंस्कारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 144,
+      "sanskrit": "2.18 शक्त्यासने क्रियासमन्वयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 145,
+      "sanskrit": "2.19 आत्मसमन्वये वृत्तिसमन्वयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 146,
+      "sanskrit": "2.20 श्वाससमासेन क्रियाभियोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 147,
+      "sanskrit": "2.21 प्रकृत्यनवस्थाने मनोऽनवस्थानत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 148,
+      "sanskrit": "2.22 आत्मसंस्कारे कृयासंस्कारस्य व्यवच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 149,
+      "sanskrit": "2.23 प्रवृत्तिसत्त्वे प्रकृत्या निबन्धनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 150,
+      "sanskrit": "2.24 निवृत्तिसत्त्वे सर्वप्रतिरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 151,
+      "sanskrit": "2.25 निरुद्धे सत्त्वे सर्वसत्त्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 152,
+      "sanskrit": "2.26 अन्तर्वृत्त्या श्वासप्रश्वासयोर्निर्धारणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 153,
+      "sanskrit": "2.27 तस्मिन्सति श्वासप्रश्वासयोर्गतिविच्छेदः प्राणायामः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 154,
+      "sanskrit": "2.28 प्रकृतिवृत्त्यां श्वासप्रश्वासयोरवस्थानः प्रथमः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 155,
+      "sanskrit": "2.29 तच्च मनोऽविग्रहात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 156,
+      "sanskrit": "2.30 अनभिस्नेहे सर्वप्रतिषेधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 157,
+      "sanskrit": "2.31 क्रियासत्त्वे लोकस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 158,
+      "sanskrit": "2.32 सिद्धेस्तिरस्कारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 159,
+      "sanskrit": "2.33 समवाये सत्यात्मनः श्वासप्रश्वासयोरभिनवात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 160,
+      "sanskrit": "2.34 तत्त्वानां विवेचनात्सर्वार्थसिद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 161,
+      "sanskrit": "2.35 तद्गुणेनेन्द्रियाद्यवरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 162,
+      "sanskrit": "2.36 मनोव्यवच्छेदेन तद्भावाधिकरात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 163,
+      "sanskrit": "2.37 आत्मसमवाये क्रियाऽव्यवहितत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 164,
+      "sanskrit": "2.38 इन्द्रियार्थानां त्वात्मनि संश्लेषात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 165,
+      "sanskrit": "2.39 प्रकृत्यान्तर्यभावात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 166,
+      "sanskrit": "2.40 आत्मनो व्यायामाधिकरणं श्वासप्रश्वासधारणहेतुः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 167,
+      "sanskrit": "2.41 समभ्युपगमे श्वासप्रश्वासयोर्निरिक्षणं कालेन।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 168,
+      "sanskrit": "2.42 बाह्याभ्यन्तरयोः श्वासविषयारोधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 169,
+      "sanskrit": "2.43 आभ्यान्तरश्वासो निर्धारणं सम्पत्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 170,
+      "sanskrit": "2.44 बाह्यश्वासप्रक्षेपः क्रियाभिपत्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 171,
+      "sanskrit": "2.45 तयोः स्तम्भनम् कालविपरिणामात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 172,
+      "sanskrit": "2.46 बाह्याभ्यन्तर श्वासव्यवच्छेदो द्वितीयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 173,
+      "sanskrit": "2.47 सङ्ख्या समवायात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 174,
+      "sanskrit": "2.48 द्रव्यादेर्निवत्तनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 175,
+      "sanskrit": "2.49 तद्गुणानाम् प्रतिषेधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 176,
+      "sanskrit": "2.50 बाह्याभ्यन्तरस्तम्भवृत्तिर्देशकालसङ्ख्याभिः परिदृष्टो दीर्घसूक्ष्मः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 177,
+      "sanskrit": "2.51 आत्मसंस्कारागमप्रत्याहारैः च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 178,
+      "sanskrit": "2.52 अनालोचने श्वासप्रश्वासयोरान्तर्ये तृतीयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 179,
+      "sanskrit": "2.53 लोकानागतातीत विच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 180,
+      "sanskrit": "2.54 अनागतातीतयोश्चात्मनि निदिध्यासनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 181,
+      "sanskrit": "2.55 संस्कारवृत्तौ फलहेतुरनिच्छितस्य विच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 182,
+      "sanskrit": "2.56 क्षीयते प्रकाशावरणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 183,
+      "sanskrit": "2.57 कालदेशसङ्ख्याभिः समन्वये सर्वत्राधिकारः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 184,
+      "sanskrit": "2.58 कालान्निरुध्यते क्रिया।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 185,
+      "sanskrit": "2.59 देशात्सम्बध्यते संस्कारः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 186,
+      "sanskrit": "2.60 सङ्ख्यायाश्च समभिवरणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 187,
+      "sanskrit": "2.61 अन्तर्धौ सञ्जनित प्रकृत्यापूरात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 188,
+      "sanskrit": "2.62 तत्त्वानां विप्रतिषेधस्य साम्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 189,
+      "sanskrit": "2.63 अन्तर्गतवृत्तीनाम् श्वासेनावधारणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 190,
+      "sanskrit": "2.64 बाह्यवृत्तिविपरिणामः साध्योऽर्थः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 191,
+      "sanskrit": "2.65 पञ्चक्लेशनिवर्त्तनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 192,
+      "sanskrit": "2.66 रागद्वेषयत्नसुखदुःखानि सन्निहितक्लेशानि।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 193,
+      "sanskrit": "2.67 प्रकृत्यवस्थानेरमृतवस्थानम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 194,
+      "sanskrit": "2.68 स्मृत्याम् बुद्धिपरिणयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 195,
+      "sanskrit": "2.69 तत्र विषयाक्षेपः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 196,
+      "sanskrit": "2.70 समाक्षिप्ते क्लेशकारणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 197,
+      "sanskrit": "2.71 तदनवस्थानादात्मयुक्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 198,
+      "sanskrit": "2.72 बाह्याभ्यान्तरविषयाक्षेपी चतुर्थः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 199,
+      "sanskrit": "2.73 तत्त्वात्मसन्निधाने तयोः सन्निधानम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 200,
+      "sanskrit": "2.74 अनवक्षिप्तकालसङ्ख्याभ्याम् तिरस्कारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 201,
+      "sanskrit": "2.75 तत्त्वार्थादर्शनपर्याप्ति फलाश्रयात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 202,
+      "sanskrit": "2.76 युक्तेत्वत्मन्यमृतम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 203,
+      "sanskrit": "2.77 सर्वतत्त्वेषु तद्गतिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 204,
+      "sanskrit": "2.78 शब्दयोगादाकाशस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 205,
+      "sanskrit": "2.79 सर्वत्र श्वासेन सञ्चरण समधिकरणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 206,
+      "sanskrit": "2.80 तत्तद्गुणेन द्रव्य विच्छेदः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 207,
+      "sanskrit": "2.81 सत्त्वात्मवृत्तौ रजस्तमोनिवर्त्तनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 208,
+      "sanskrit": "2.82 सर्वनिष्ठातत्त्वेन श्वासप्रश्वासयोर्निर्धारणं पञ्चमः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 209,
+      "sanskrit": "2.83 प्राणादेस्तिरस्कारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 210,
+      "sanskrit": "2.84 वाय्वाकाशान्तरस्थितिस्समधिकरण संसकारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 211,
+      "sanskrit": "2.85 निरोधप्रतिरोधादेः स्वगानात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 212,
+      "sanskrit": "2.86 दुःखजन्मप्रवृत्तीनामपायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 213,
+      "sanskrit": "2.87 आत्मना न तप्यते सर्वतिरस्कारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 214,
+      "sanskrit": "2.88 श्वासप्रश्वासयोः स्वतन्त्रात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 215,
+      "sanskrit": "2.89 देशकालसङ्ख्याभिः वृत्तिविच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 216,
+      "sanskrit": "2.90 निग्रहणं कालसम्बन्धेन श्वासाभियोगे।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 217,
+      "sanskrit": "2.91 द्रव्यगुणभूतानाम् अनवस्थभिरामात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 218,
+      "sanskrit": "2.92 स्वेच्छया तन्त्रेणाभिधारणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 219,
+      "sanskrit": "2.93 निवृत्तिपूर्वक संस्कारप्रस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 220,
+      "sanskrit": "2.94 अवस्थासंसर्गेण फलाप्तेः संस्कारः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 221,
+      "sanskrit": "2.95 तत्क्रियानन्ताश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 222,
+      "sanskrit": "2.96 श्वासप्रश्वासनिश्वासधर्मेण प्राणायामेषु परिणयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 223,
+      "sanskrit": "2.97 प्राणायामस्थितस्य तत्त्वाधिकारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 224,
+      "sanskrit": "2.98 प्रकृताधिकारे तद्विभेदे च तन्त्र वैलक्षण्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 225,
+      "sanskrit": "2.99 अन्तर्लक्षणेत्वात्मसिद्धिविस्तारः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 226,
+      "sanskrit": "2.100 सर्वप्रसारणगमनादेः स्वतन्त्रात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 227,
+      "sanskrit": "2.101 श्वासेन सर्वाप्तिः समवायात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 228,
+      "sanskrit": "2.102 आकालिक सङ्ख्यादेशानाम् तत्त्वविमर्शः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 229,
+      "sanskrit": "2.103 क्रियासिद्धोपसिद्धानाम् श्वासे स्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 230,
+      "sanskrit": "2.104 प्रश्वासात् सर्वनिष्कर्षः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 231,
+      "sanskrit": "2.105 प्राणायामे ब्रह्मोदयनिर्देशात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 232,
+      "sanskrit": "2.106 पृथिव्यप्तेजोवाय्वा काशेषु निरस्तम्भनः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 233,
+      "sanskrit": "2.107 आत्माधिकरणे श्वासप्रश्वासाभ्यां सर्वनियन्त्रणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 234,
+      "sanskrit": "इति पातञ्चलीये योगसूत्रे योगसूत्रे द्वितीयोऽध्यायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 235,
+      "sanskrit": "3.1 श्वासप्रश्वासयोर्विसर्गेण कैवल्यस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 236,
+      "sanskrit": "3.2 प्रत्यगात्मनि प्रकृत्यानियोगः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 237,
+      "sanskrit": "3.3 मनोऽवस्थाने संसर्गव्यायामे च श्वासप्रक्षेपः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 238,
+      "sanskrit": "3.4 अर्थकारणत्वे कैवल्याभ्यासः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 239,
+      "sanskrit": "3.5 मनोऽव्यवच्छेदे वाय्वन्तरात्मकत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 240,
+      "sanskrit": "3.6 श्वासानवस्थाने प्रश्वासनियोजनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 241,
+      "sanskrit": "3.7 बाह्याभ्यन्तरयोः संप्रयोज्यमानत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 242,
+      "sanskrit": "3.8 पञ्चक्लेशानाम् चाभिगतवारणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 243,
+      "sanskrit": "3.9 द्वेषप्रयत्नरागत्रितय संस्कारनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 244,
+      "sanskrit": "3.10 अभिलक्षणे प्रश्वासान्तरे निवासः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 245,
+      "sanskrit": "3.11 तत्तवानुभूतेऽवगम्ये च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 246,
+      "sanskrit": "3.12 कालक्रियासिद्धौ वृत्त्यन्तरापायात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 247,
+      "sanskrit": "3.13 सिद्धे विमोक्षे सत्त्वमात्मनि योगः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 248,
+      "sanskrit": "3.14 श्वासावधारणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 249,
+      "sanskrit": "3.15 प्राणायामे व्यायामतत्त्वं मनोऽवगृह्यते।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 250,
+      "sanskrit": "3.16 नित्याधिकारे सम्भावनत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 251,
+      "sanskrit": "3.17 आभ्यन्तरश्वासे विषयाक्षेपः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 252,
+      "sanskrit": "3.18 प्रश्वासे प्रवृत्त्याक्षेपः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 253,
+      "sanskrit": "3.19 आसत्त्वे जगतोत्त्वेन्ऽन्तवृत्तेः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 254,
+      "sanskrit": "3.20 निष्क्लेशे सर्वाप्तिप्रयोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 255,
+      "sanskrit": "3.21 कर्मकालाभ्यां वृत्तेर्निग्रहणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 256,
+      "sanskrit": "3.22 इन्द्रियानुगमनं तदर्थेभ्यश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 257,
+      "sanskrit": "3.23 सौम्यवृत्तौ निकर्षक्षयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 258,
+      "sanskrit": "3.24 सन्निकृष्टे दोषापायात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 259,
+      "sanskrit": "3.25 दुःखजन्मप्रवृत्तीनाम् संशयानाम् च निबर्हणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 260,
+      "sanskrit": "3.26 आकालदेशाभ्याम् जन्मतो निष्कर्षणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 261,
+      "sanskrit": "3.27 दृष्टेरूपलब्धेश्च श्वासप्रश्वासाभ्याम् शेषः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 262,
+      "sanskrit": "3.28 कृत्रिमे शक्तिप्रधानः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 263,
+      "sanskrit": "3.29 मनोऽ भिव्याप्तौ कार्यस्मरणाभिव्यक्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 264,
+      "sanskrit": "3.30 अनैरन्तर्यात् बहुजन्यज्ञानम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 265,
+      "sanskrit": "3.31 तत्र जन्मकल्पनञ्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 266,
+      "sanskrit": "3.32 तत्रावस्था व्यवच्छेदात् संरणपरिग्रहः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 267,
+      "sanskrit": "3.33 श्वासप्रश्वासाभ्याम् च्मि औमित्यवधारणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 268,
+      "sanskrit": "3.34 तत्रोपन्यासश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 269,
+      "sanskrit": "3.35 स्वाभ्युपगमस्थितित्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 270,
+      "sanskrit": "3.36 प्रश्वासव्यवहारेण नियन्त्रितात्मानम् प्रदृश्यः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 271,
+      "sanskrit": "3.37 जगतो वैषम्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 272,
+      "sanskrit": "3.38 अन्तर्धौ कालशक्तेश्च क्रियाशक्तेश्च निग्रहणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 273,
+      "sanskrit": "3.39 अवरोधप्रतिरोधाभ्याम् तस्मिन्नवस्तम्भनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 274,
+      "sanskrit": "3.40 सन्निकर्षे क्रियाभिव्याप्तौ दृष्ट्यर्थः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 275,
+      "sanskrit": "3.41 भ्रूमध्ये चात्मनो लिङ्गप्रदर्शनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 276,
+      "sanskrit": "3.42 रूपान्तरे क्रियापायात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 277,
+      "sanskrit": "3.43 गुणगुणिनो निर्द्रव्यावगम्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 278,
+      "sanskrit": "3.44 आत्मनस्स्वरूपे त्ववैषम्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 279,
+      "sanskrit": "3.45 निर्दृष्टे तत्त्वे सर्वापाये निवृत्त्यात्मकः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 280,
+      "sanskrit": "3.46 कालाभिलक्षणे क्रिया वैलक्षण्यम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 281,
+      "sanskrit": "3.47 श्वासानुकर्षणात् प्रश्वासस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 282,
+      "sanskrit": "3.48 अन्तर्बाह्ययोः सङ्ख्यायाम् संयोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 283,
+      "sanskrit": "3.49 आलक्षणे कालदेशक्षेपः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 284,
+      "sanskrit": "3.50 ततस्तद्विषयाक्षेपः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 285,
+      "sanskrit": "3.51 निकृष्टे शब्दे सर्वादेरभावः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 286,
+      "sanskrit": "3.52 सिद्धेऽपवर्गे शब्दत्यागः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 287,
+      "sanskrit": "3.53 इच्छाप्रकृतिपरा तत्साधर्म्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 288,
+      "sanskrit": "3.54 साध्याभिलक्ष्ये तेजो वरेण्यः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 289,
+      "sanskrit": "3.55 तत्त्वानामपाये चापवर्गापायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 290,
+      "sanskrit": "3.56 संस्थैर्यं तदान्तर्य वृत्त्या निष्कर्ष योगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 291,
+      "sanskrit": "3.57 कृत्रिमाकृत्रिमयोः सांसर्गिके स्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 292,
+      "sanskrit": "3.59 प्रश्वासे कालादेर्निगमनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 293,
+      "sanskrit": "3.60 गन्धादेः पञ्चगुणाः परिणये सम्क्षीयन्ते।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 294,
+      "sanskrit": "3.61 आत्मक्लेशप्रकृत्यपायभेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 295,
+      "sanskrit": "3.62 प्रतिलक्षणे विकृतेरवारकत्वात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 296,
+      "sanskrit": "3.63 विक्रियादौ कैवल्यवारणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 297,
+      "sanskrit": "3.64 कालदेशाभ्यां निष्क्लेशाभ्युदये त्वसर्गः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 298,
+      "sanskrit": "3.65 श्वासप्रश्वासयोस्सर्वहेतौ निबध्नम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 299,
+      "sanskrit": "3.66 श्वासानुबन्धने सर्वत्र प्रबन्धः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 300,
+      "sanskrit": "3.67 सर्वानुबन्धने मनोऽवग्रहात्म निबन्धनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 301,
+      "sanskrit": "3.68 कालकृतेः विसर्गारंभात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 302,
+      "sanskrit": "3.69 आक्षिप्ते परावरे तत्त्रयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 303,
+      "sanskrit": "3.70 कृत्रिमे समाधौ चात्मतन्त्रत्वात् स्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 304,
+      "sanskrit": "3.71 अन्तर्व्यायामे क्लेशादेः समक्षेपात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 305,
+      "sanskrit": "3.72 प्रक्षिप्तवृत्तौ श्वासान्तराकर्षण क्रियाहेतुः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 306,
+      "sanskrit": "3.73 प्राणापानाभ्याम् निर्धारणम् शक्तिलयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 307,
+      "sanskrit": "3.74 व्यानोदानाभ्याम् चान्तर्निवेशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 308,
+      "sanskrit": "3,75 समानोदादानाभ्याम् प्रश्वासनिवृत्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 309,
+      "sanskrit": "3.76 व्यानापानाभ्याम् विषयाक्षेपः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 310,
+      "sanskrit": "3.77 पञ्चभिः प्राणैः क्रियाव्यपदेशात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 311,
+      "sanskrit": "3.78 व्यवसायात्मकानां तत्त्वपरिणयाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 312,
+      "sanskrit": "3.79 रूपरसाभ्यां श्वासप्रश्वासप्रवृत्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 313,
+      "sanskrit": "3.80 उत्क्षेपणप्रक्षेपणाभ्यां निरोधनस्तम्भः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 314,
+      "sanskrit": "3.81 संवृत्तौ प्राणायामे कालसङ्ख्याभ्यां निष्कृष्टः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 315,
+      "sanskrit": "3.82 प्रारब्धसञ्चितानाम् प्रतिषेधात् क्लेशच्छेदः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 316,
+      "sanskrit": "3.83 प्रकृत्यामभिरामे तत्संक्षिप्तहेतुः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 317,
+      "sanskrit": "3.84 कालसङ्ख्याभिरामपि व्यवहार सङ्क्षिप्तहेतुः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 318,
+      "sanskrit": "3.85 संसृतिनाशश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 319,
+      "sanskrit": "3.86 नित्यानित्ययोर्व्यभिचारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 320,
+      "sanskrit": "3.87 शक्तिपरिग्रहे परिमित तत्त्वप्रतिषेधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 321,
+      "sanskrit": "3.88 आवर्णिते तमसि सङ्काशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 322,
+      "sanskrit": "3.89 कालावकाशे क्रियावकाशे च आत्मप्रकाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 323,
+      "sanskrit": "3.90 निरोधवृत्तावपि दोषसङ्काशात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 324,
+      "sanskrit": "3.91 कालेनार्थ व्यवच्छेदेन श्वासप्रश्वास संशयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 325,
+      "sanskrit": "3.92 इत्थं कैवल्यमावात्मतत्त्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 326,
+      "sanskrit": "3.93 सङ्ख्योदये सर्वविच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 327,
+      "sanskrit": "3.94 आगमोदये प्रारब्धोदयात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 328,
+      "sanskrit": "3.95 युक्ते प्रारब्धनाश संस्कारः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 329,
+      "sanskrit": "3.96 अर्थे सञ्चिताभावस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 330,
+      "sanskrit": "3.97 लये ब्रह्मणि विपर्ययः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 331,
+      "sanskrit": "3.98 नैरन्तर्ये श्वासमार्गः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 332,
+      "sanskrit": "3.99 स्थैर्ये प्रश्वासगमः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 333,
+      "sanskrit": "3.100 बुद्धिव्यवच्छेदे रजस्तमोभिनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 334,
+      "sanskrit": "3.101 एवं श्वासे संसृतिनिवर्हणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 335,
+      "sanskrit": "3.102 प्रकृतिसंसृतिमूले चाहमितत्त्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 336,
+      "sanskrit": "3.103 संसृतिनष्टे द्वेषादिविनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 337,
+      "sanskrit": "3.104 स्फुटितेऽहमि निषेधनिग्रहः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 338,
+      "sanskrit": "3.105 प्राणापानयोः श्वासनिक्षेपात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 339,
+      "sanskrit": "3.106 इन्द्रियानां तदर्थानां च प्रश्वासनिक्षेपात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 340,
+      "sanskrit": "3.107 कण्ठकूपे पर्याप्त्यमृतम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 341,
+      "sanskrit": "3.108 तच्च श्वासपरानवगम्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 342,
+      "sanskrit": "3.109 आत्मप्रदानप्रदेशात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 343,
+      "sanskrit": "3.110 नमितोऽर्थसमाधिकरणसङ्क्षेपात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 344,
+      "sanskrit": "3.111 संस्कस्कारजनितानां स्मृतीनां विनष्टे सर्वप्रत्यक्षम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 345,
+      "sanskrit": "3.112 करिष्यमाण कार्ये सङ्कल्पाभिरोधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 346,
+      "sanskrit": "3.113 तदन्तरेणप्रति स्मृत्युदयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 347,
+      "sanskrit": "3.114 तन्निरोधे चानुस्मृतिसम्भवः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 348,
+      "sanskrit": "3.115 त्रितयविच्छेदे प्रश्वासावरणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 349,
+      "sanskrit": "3.116 आवृत्तौ निर्देकालसङ्ख्याक्रमात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 350,
+      "sanskrit": "3.117 युक्तेत्वभिन्नत्वं तद्भवति।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 351,
+      "sanskrit": "3.118 संवृत्ते कालसर्गात्तद्विसर्गाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 352,
+      "sanskrit": "3.119 नियमिते संस्कारे पर्जन्यामृतम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 353,
+      "sanskrit": "3.120 आत्मनिदिध्यासे निर्बन्धः प्रकृतीनाम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 354,
+      "sanskrit": "3.121 क्रियमाणायां क्रियायां मनोऽनवकाशात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 355,
+      "sanskrit": "3.122 तदनुपूर्व्याफलारोधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 356,
+      "sanskrit": "3.123 कर्तृकत्वे शक्त्यन्तरामासविरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 357,
+      "sanskrit": "3.124 तन्निक्षेपे प्रत्यन्तराबाधितापायप्रयोगः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 358,
+      "sanskrit": "3.125 असिद्धवादे वाय्वाकाश नैरन्तर्यम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 359,
+      "sanskrit": "3.126 आत्मनः प्रस्फुरणात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 360,
+      "sanskrit": "3.127 स्पन्दस्फुरणाभ्यां श्वासप्रश्वासयोः पुनरुत्पत्तिहेतुः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 361,
+      "sanskrit": "3.128 तन्निरोधे स्वशक्तितन्त्रेणावगतिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 362,
+      "sanskrit": "इति पातञ्चलीये योगसूत्रे योगसूत्रे तृतियोऽध्यायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 363,
+      "sanskrit": "4.1 यमनियमाभ्यामिन्द्रियार्थपरिग्रहः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 364,
+      "sanskrit": "4.2 इन्द्रियाणन्तदर्थेभ्यः सांम्यमोपायात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 365,
+      "sanskrit": "4.3 श्वासप्रश्वासाभ्यामात्मनः स्थैर्यं विकल्पोपवादः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 366,
+      "sanskrit": "4.4 तच्च संयमासनाभ्यां निष्कर्षः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 367,
+      "sanskrit": "4.5 व्यपदेशप्रतिरोधाभ्यां समासः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 368,
+      "sanskrit": "4.6 निरोधप्रश्वासयोरिन्द्रियार्थाधिकारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 369,
+      "sanskrit": "4.7 श्वासप्रतिरोधाभ्याम् दृष्टः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 370,
+      "sanskrit": "4.8 कालेनेन्द्रियार्थ निग्रह संयमात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 371,
+      "sanskrit": "4.9 सिद्ध्याद्यवरोधे प्रश्वास नियोजनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 372,
+      "sanskrit": "4.11 कर्मणां व्यायाम श्वासप्रश्वासाभ्यां प्रस्फुरणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 373,
+      "sanskrit": "4.12 स्पन्दस्फुरणाभ्यां दृद्ध्याप्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 374,
+      "sanskrit": "4.13 स्फूर्त्या सिद्धयः समस्ता इमे।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 375,
+      "sanskrit": "4.14 सत्यात्प्रियात् प्रहृष्टाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 376,
+      "sanskrit": "4.15 यमनियमाभ्यां प्राणायामे न क्रिया संश्लेषः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 377,
+      "sanskrit": "4.16 श्लिष्टप्रत्याहारेण क्लेशविच्छेदः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 378,
+      "sanskrit": "4.17 प्रवर्त्तितचित्तवृत्तीनाम् संयमनियमाश्रितः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 379,
+      "sanskrit": "4.18 कर्त्तर्यवरोधे संहृष्टः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 380,
+      "sanskrit": "4.19 ईर्षणादिविकाराः प्रस्फुटिताः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 381,
+      "sanskrit": "4.20 अवग्रहोपपन्नानां प्रतिषेध क्लेशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 382,
+      "sanskrit": "4.21 बाह्याभ्यन्तरयो श्वासप्रश्वासाभ्यां संशयितविषयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 383,
+      "sanskrit": "4.22 अनभिस्नेहाद्विषयानां तद्व्याप्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 384,
+      "sanskrit": "4.23 प्रकृतेरवसायिनां पृथगुपस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 385,
+      "sanskrit": "4.24 व्यपेक्षाविरहादवग्रहसिद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 386,
+      "sanskrit": "4.25 कालपरिचयेन स्तम्भपूरकरेचकाः प्रकृतिविश्लिष्टः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 387,
+      "sanskrit": "4.26 रेचकपूरकाभ्यां क्रियानिर्दिश्यमानः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 388,
+      "sanskrit": "4.27 पूरकस्तम्भाभ्यां सिद्धेर्व्यवच्छेदः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 389,
+      "sanskrit": "4.28 रेचकस्तम्भाभ्यां प्रारब्धविनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 390,
+      "sanskrit": "4.29 स्तम्भवृत्तीनां प्रकृतिव्यायामे संश्लेषः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 391,
+      "sanskrit": "4.30 निरोधप्रतिरोधाभ्यां स्तम्भवृद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 392,
+      "sanskrit": "4.31 रेचकपूरकाभ्यां चाभ्यासनिष्कर्षः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 393,
+      "sanskrit": "4.32 क्रियोदये चाहम्कृतो नाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 394,
+      "sanskrit": "4.33 श्लिष्टे कर्मणि व्यभिचारनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 395,
+      "sanskrit": "4.34 अवरुद्धे नियमे त्वात्मविन्यासः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 396,
+      "sanskrit": "4.35 निरुद्धे वृत्तौ धृतेर्वृद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 397,
+      "sanskrit": "4.36 कालसङ्ख्याभ्यां श्वासस्तम्भनात् सर्वोपस्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 398,
+      "sanskrit": "4.37 रागद्वेषाभ्यां प्रवृत्तिवृद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 399,
+      "sanskrit": "4.38 ताभ्यामेव संस्करणनियुक्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 400,
+      "sanskrit": "4.39 सङ्कल्पविकल्पाभ्यां प्रतिलक्षणावरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 401,
+      "sanskrit": "4.40 पूरकस्तम्भाभ्यां सङ्कल्पक्षयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 402,
+      "sanskrit": "4.41 रागविकल्पात् क्रियावैकल्प्यम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 403,
+      "sanskrit": "4.42 अर्थविकल्पात्प्रकृतिविपर्यासः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 404,
+      "sanskrit": "4.43 स्थितिकैवल्याभ्यां संसर्गनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 405,
+      "sanskrit": "4.44 विविक्ते श्वासप्रश्वासयोः संयमसिद्धिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 406,
+      "sanskrit": "4.45 प्राणायामो यथेच्छः क्रियाव्यवहृतः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 407,
+      "sanskrit": "4.46 निरिच्छया त्वसंस्करणयुक्तः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 408,
+      "sanskrit": "4.47 तत्त्वानामपि तदिच्छयाऽभियोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 409,
+      "sanskrit": "4.48 बाह्यविषयानां प्रश्वासस्पन्देन प्रतिषेधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 410,
+      "sanskrit": "4.49 आभ्यन्तरानां श्वासस्पन्दात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 411,
+      "sanskrit": "4.50 मनःस्पन्दस्फुरणावरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 412,
+      "sanskrit": "4.51 बुद्धेः स्पन्दस्फुरणं श्वासभ्युदितम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 413,
+      "sanskrit": "4.52 स्पन्दस्फुरणावरोधः सर्वेषाम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 414,
+      "sanskrit": "4.53 स्पन्दस्फुरणेन क्रियादेः स्थितिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 415,
+      "sanskrit": "4.54 श्वासस्तम्भात्कर्मस्पन्दस्फुरणावरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 416,
+      "sanskrit": "4.55 आत्मस्पन्दस्फुरणाभ्यां कामोदयः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 417,
+      "sanskrit": "4.56 तयोर्विश्रान्ते विश्लिष्टशान्तिः समाधिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 418,
+      "sanskrit": "4.57 ताभ्यामेवार्थविपर्यासः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 419,
+      "sanskrit": "4.58 प्रकृतिनिष्ठे विकृतिसंबाधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 420,
+      "sanskrit": "4.59 तयोः क्रियाकालसङ्ख्याभिः प्रकारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 421,
+      "sanskrit": "4.60 स्तम्भने स्पन्दस्फुरणव्याप्तेश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 422,
+      "sanskrit": "4.61 संस्कृते संयमप्रत्यवायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 423,
+      "sanskrit": "4.62 एकान्ते तयोर्विवादः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 424,
+      "sanskrit": "4.63 निष्ठे कर्मणि कालप्रकृतिभ्यां व्यायामात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 425,
+      "sanskrit": "4.64 देशकालप्रकृत्या च संश्लेष संबाधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 426,
+      "sanskrit": "4.65 स्तम्भे विरोधसंबाधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 427,
+      "sanskrit": "4.66 विशिष्टप्राणायामेन शब्दादेर्बाधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 428,
+      "sanskrit": "4.67 विकल्पादेरसंबाधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 429,
+      "sanskrit": "4.68 अविद्याजनित क्लेशबाधाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 430,
+      "sanskrit": "4.69 तत्प्रयुक्ते चासंस्करणव्याप्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 431,
+      "sanskrit": "4.70 अविद्याक्लेशप्रतिषेधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 432,
+      "sanskrit": "4.71 स्पन्दस्फुरणाभ्यां विद्योत्पादनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 433,
+      "sanskrit": "4.72 सर्वसत्त्वज्ञानं सच्चिदानन्दरूपम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 434,
+      "sanskrit": "4.73 मिथ्याज्ञानापाये संसारापायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 435,
+      "sanskrit": "4.74 भ्रान्तिविनाशश्चात्मव्यवच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 436,
+      "sanskrit": "4.75 नित्यवैभिन्नादविद्याविश्रुतः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 437,
+      "sanskrit": "4.76 मिथ्यात्वं प्रकल्पनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 438,
+      "sanskrit": "4.77 अनवस्थादोषात्प्रतिबाधितः सङ्क्लिष्टधर्मः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 439,
+      "sanskrit": "4.78 प्रतिस्मृतेः कारणसंसर्गात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 440,
+      "sanskrit": "4.79 श्वासप्रश्वासाभ्यां तन्निरवधारणे शक्तिव्याप्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 441,
+      "sanskrit": "4.80 कालसङ्ख्यासमानत्वे संसृतिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 442,
+      "sanskrit": "4.81 ताभ्यामेव भयादि क्लेशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 443,
+      "sanskrit": "4.82 तन्निःसर्गात् संश्रयाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 444,
+      "sanskrit": "4.83 प्राणायामात्प्रायश्चित्तविनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 445,
+      "sanskrit": "4.84 अव्यहितत्वादपराधनाशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 446,
+      "sanskrit": "4.85 प्रतिकूलत्वाभावादपापम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 447,
+      "sanskrit": "4.86 स्पन्दस्फुरणाधिकारादपुण्यम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 448,
+      "sanskrit": "4.87 तयोर्विनष्टे सर्वस्मात्परमानन्दम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 449,
+      "sanskrit": "4.88 श्वासप्रश्वासयोरभ्यासाधिकारात् सङ्कुलितप्रस्तम्भनात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 450,
+      "sanskrit": "4.89 स्पन्दस्फुरणविच्छेदे शान्तिर्यज्वनः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 451,
+      "sanskrit": "4.90 अफलेप्सया संसृतेर्व्यवच्छेदे प्लुतम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 452,
+      "sanskrit": "4.91 स्पुरणाभियोगे त्वात्मैक्यम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 453,
+      "sanskrit": "4.92 स्पन्दाश्रये चाकर्षणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 454,
+      "sanskrit": "4.93 तयोर्विरहिते शाश्वतम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 455,
+      "sanskrit": "4.94 अर्थकाम्यानाम् प्रतिबन्धारोधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 456,
+      "sanskrit": "4.95 जगतोऽनुशासनाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 457,
+      "sanskrit": "4.96 प्राणायामे सत्यपि लयानुभवः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 458,
+      "sanskrit": "4.97 यथार्थोपलक्ष्यं च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 459,
+      "sanskrit": "4.98 स्वभावादनुग्रहात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 460,
+      "sanskrit": "4.99 सत्त्वे स्पन्दस्फुरण प्राधान्यः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 461,
+      "sanskrit": "4.100 कालसङ्ख्यादेशानामव्यवहृतिधर्म्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 462,
+      "sanskrit": "4.101 असंसृते प्रश्वासक्षेमात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 463,
+      "sanskrit": "4.102 श्वासक्षेमं परावरम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 464,
+      "sanskrit": "4.103 निष्क्लिष्टं मनोऽसंसर्गव्यवच्छेदात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 465,
+      "sanskrit": "4.104 कर्तृकानां त्वभ्यासेन बलवत्वमुख्यात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 466,
+      "sanskrit": "4.105 गुणानाम् कीर्तेश्च प्रतिषेधात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 467,
+      "sanskrit": "4.106 सामर्थ्यम् नावगम्यं क्लिष्टपरम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 468,
+      "sanskrit": "4.107 दृष्टोर्थः समधिकरणगतस्तम्भनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 469,
+      "sanskrit": "4.108 क्रियमाणस्य प्रवाहरूपाच्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 470,
+      "sanskrit": "4.109 नियमयमयोः प्रत्यापारेण संसृतिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 471,
+      "sanskrit": "4.110 स्पदस्फुरणाभ्यां क्रियाशश्वत्स्वनुवृत्तेः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 472,
+      "sanskrit": "4.111 रेचकपूरकस्तम्भकानां प्रत्यवयेऽभ्यासः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 473,
+      "sanskrit": "4.112 सङ्कलित नाड्यां श्वासनिरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 474,
+      "sanskrit": "4.113 नाभिदेशात्प्रजनितो वायुसंयमादभिवेशः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 475,
+      "sanskrit": "4.114 नाड्यां प्रस्फुलनाधिकारात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 476,
+      "sanskrit": "4.115 स्पन्दितस्फुरितानां प्रत्यवये विक्षेपात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 477,
+      "sanskrit": "4.116 मध्यमास्पन्देन सुषुम्नां निर्वृत्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 478,
+      "sanskrit": "4.117 पिङ्गलेडाभ्यां निरुध्य कौण्डलिन्याम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 479,
+      "sanskrit": "4.118 संयम्य स्थानान्तरात् प्रत्यवायेऽनादः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 480,
+      "sanskrit": "4.119 नादगोषाभ्यां विरहिते चक्रिण्यामवरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 481,
+      "sanskrit": "4.120 पश्यन्तिमध्यमाभ्यां बालिकायामवरोधः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 482,
+      "sanskrit": "4.121 परामध्यमायां श्वासनियोक्षणम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 483,
+      "sanskrit": "4.122 कण्ठकूपाद्दक्षिणवृत्त्या च स्फुल्यम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 484,
+      "sanskrit": "4.123 आरुद्धे प्रस्फुरणं वामदेशात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 485,
+      "sanskrit": "4.124 दक्षिणेनाकृष्य स्तम्भ्यं समस्तेषु।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 486,
+      "sanskrit": "4.125 बहिर्निरोधनं रेचकात्परिवृतो कुम्भकः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 487,
+      "sanskrit": "4.126 एतच्छरीरहेयशक्तिः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 488,
+      "sanskrit": "4.127 विवर्त्तना मनोदेषात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 489,
+      "sanskrit": "4.128 सूक्ष्मकारणाभ्यां च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 490,
+      "sanskrit": "4.129 मानसशरीरागमात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 491,
+      "sanskrit": "4.130 बुद्ध्यात्मदेहे निवेशनम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 492,
+      "sanskrit": "4.131 अन्नादिकोशविश्लेषात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 493,
+      "sanskrit": "4.132 ज्ञानकोशैः स्थानम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 494,
+      "sanskrit": "4.133 लिङ्गस्थूलेत्वधिकारवृत्तेः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 495,
+      "sanskrit": "4.134 अन्योऽन्याश्रितम् श्वासप्रश्वासं सर्वाभिर्व्यवसायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 496,
+      "sanskrit": "4.135 कालप्रदेशाभ्यां प्रति नाड्याम् अन्तर्धियोयोगात्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 497,
+      "sanskrit": "4.136 प्रत्यात्मिके शक्त्यनन्तर्देशात् विवृद्धेश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 498,
+      "sanskrit": "4.137 लिङ्गसुक्ष्माभ्याम् सर्वज्ञत्वम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 499,
+      "sanskrit": "4.138 कारणसुक्ष्माभ्याम् सङ्कुलवृत्तिश्च।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 500,
+      "sanskrit": "4.139 आतिदेशिकेत्वात्मन्यव तृप्तात्मा।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 501,
+      "sanskrit": "(इति पातञ्जलीये योगसूत्रे योगसूत्रे चतुर्थोऽध्यायः।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
