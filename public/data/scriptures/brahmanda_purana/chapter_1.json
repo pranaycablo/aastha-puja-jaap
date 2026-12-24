@@ -7,890 +7,1143 @@
   "sourceTitle": "ब्रह्माण्डपुराणम्/मध्यभागः/अध्यायः १",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T09:13:25.486Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 126,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "श्रीगणेशाय नमः अथ ब्रह्माण्डमहापुराणमध्यभागप्रारम्भः । शांशपायन उवाच पादः शेक्तो द्वितीयस्तु अनुषङ्गेन नस्त्वया । तृतीयं विस्तरात्पादं सोपोद्धातं प्रवर्त्तय॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ॐ श्रीगणेशाय नमः यह ब्रह्माण्ड महापुराण के मध्य भाग का आरंभ है। संशपायन ने कहा: आपने एक पैर उठाया है, और आपने दूसरा भी उठाया है। उठे हुए पैर के साथ तीसरे पैर को विस्तार से फैलाएं।",
+      "english": "ॐ श्रीगणेशाय नमः This is the beginning of the middle part of the Brahmanda Maha Purana. Śānśapāyana said: You have lifted one leg, and you have lifted the second one. Extend the third leg in detail with the raised leg.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4b5586ae6028",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "सूत उवाच कीर्त्तयिष्ये तृतीयं वः सोपोद्धातं सविस्तरम् । पादं समुच्चयाद्विप्रा गदतो मे निबोधत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत गोस्वामी ने कहा: अब मैं तुम्हें वेदों का तीसरा अध्याय विस्तार से बताऊंगा। हे ब्राह्मणों मेरी बात सुनो क्योंकि मैं कुल मिलाकर पदचिन्हों का वर्णन कर रहा हूँ",
+      "english": "Sūta Gosvāmī said: I shall now relate to you in detail the third chapter of the Vedas. O brahmins listen to me as I relate the footsteps in aggregate",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "30246b1f9577",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "मनोर्वैवस्वतस्येमं सांप्रतं तु महात्मनः । विस्तरेणानुपूर्व्या च निसर्गं शृणुत द्विजाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह महान ऋषि मनु और वैवस्वत मनु की कहानी है। हे ब्राह्मणों, इस रचना को क्रम से विस्तारपूर्वक सुनो",
+      "english": "This is the story of the great sage Manu and Vaivasvata Manu. O brahmins listen to the creation in detail in order",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3058966899ed",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "चतुर्युगैकसप्तत्या संख्यातं पूर्वमेव तु । मह देवगणैश्चैव ऋषिभिर्दानवैस्सह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चारों युगों की गिनती पहले ही इकहत्तर युगों में की जा चुकी है। देवताओं, ऋषियों और राक्षसों की महान सेना",
+      "english": "The four yugas have already been counted as seventy-one. Great hosts of gods sages and demons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ff83b71c3364",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "पितृगन्धर्वयक्षैश्च रक्षोभूतमहोरगैः । मानुषैः पशुभिश्चैव पक्षिभिः स्थावरैः सह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पितर, गंधर्व, यक्ष, राक्षस और महान नाग भी उपस्थित थे। मनुष्य पशु पक्षी और अचल वस्तुएँ",
+      "english": "The Pitṛs, Gandharvas, Yakṣas, Rākṣasas and great serpents were also present. Humans animals birds and immovable things",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "03cc131c65b9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "मन्वादिकं भविष्यान्तमाख्यानैर्बहुभिर्युतम् । वक्ष्ये वैवस्वतं सर्गं नमस्कृत्य विवस्वते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसमें मनु से शुरू होकर भविष्य के बारे में कई आख्यान शामिल हैं। मैं इन्द्र को नमस्कार करके वैवस्वत की सृष्टि का वर्णन करूँगा",
+      "english": "It is accompanied by many narrations about the future, beginning with Manu. Offering obeisances to Indra I shall describe the creation of Vaivasvata",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6cad3e4cc1f8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "आद्ये मन्वन्तरेऽतीताः सर्गप्रावर्त्तकास्तु ये । स्वायंभुवेंऽतरे पूर्वं सप्तासन्ये महर्षयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये सृष्टि के प्रवर्तक हैं जिनका निधन मनु के आरंभ में हुआ था। अतीत में स्वायंभुव के दूसरी ओर सात महान ऋषि थे",
+      "english": "These are the initiators of creation who passed away in the beginning of the Manu. In the past there were seven great sages on the other side of Svayambhuva",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cff1af70e229",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "चाक्षुषस्यान्तरेऽतीते प्राप्ते वैवस्वते पुनः । दक्षस्य च ऋषीणां च भृग्वादीनां महौजसाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चाक्षुष काल के अंतराल के बाद वैवस्वत मनु वापस आये। दक्ष और भृगु आदि शक्तिशाली ऋषि",
+      "english": "After the interval of the Cākṣuṣa period, Vaivasvata Manu returned. Daksha and the mighty sages like Bhrigu",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b36b13d13206",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "शापान्महेश्वरस्यासीत्प्रादुर्भावो महात्मनाम् । भूयः सप्तर्षयस्त्वेवमुत्पन्नाः सप्त मानसाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान महेश्वर के शाप से महान आत्माएँ प्रकट हुईं। इस प्रकार पुनः सात मन वाले सात ऋषियों का जन्म हुआ।",
+      "english": "By the curse of Lord Maheśvara, great souls appeared. Thus again the seven sages of the seven minds were born.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "14c08d0b9599",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "पुत्रत्वे कल्पिताश्चैव स्वयमेव स्वयंभुवा । प्रजासंतानकृद्भिस्तैरुत्पदद्भिर्महात्मभिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "स्वयंभू भगवान ने उनकी कल्पना पुत्र के रूप में की थी। उन महान आत्माओं द्वारा जिन्होंने इस जाति को जन्म दिया",
+      "english": "They were conceived as sons by the self-born Lord Himself. By those great souls who procreated the race",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "053b50669447",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "पुनः प्रवर्त्तितः सर्गो यथापूर्वं यथाक्रमम् । तेषां प्रसूतिं वक्ष्यामि विशुद्धज्ञानकर्मणाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पहले की तरह ही सृष्टि का पुनः प्रारम्भ किया गया। मैं उन लोगों के जन्म की घोषणा करूंगा जो शुद्ध ज्ञान और कर्म से संपन्न हैं।",
+      "english": "The creation was resumed in the same order as before. I shall declare the birth of those who are endowed with pure knowledge and action.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8e81f3570492",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "समासव्यासयोगाभ्यां यथावदनुपूर्वशः । येषामन्वयसंभूतैर्लोकोऽयं सचराचरः । पुनरापूरितः सर्वो ग्रहनक्षत्रमण्डितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यौगिक एवं व्यास का संयोजन इसी क्रम में किया जाता है। यह संसार, चर और अचर, इन जीवों के सहयोग से निर्मित होता है। वह फिर भर गया और ग्रहों तथा तारों से सुशोभित हो गया",
+      "english": "The combination of compound and diameter is done in the same order. This world, moving and nonmoving, is created by the association of these living entities. It was filled again and adorned with planets and stars",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "44ebca3e5514",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "ऋषय ऊचुः कथं सप्तर्षयः पूर्वमुत्पन्नाः सप्त मनसाः । पुत्रत्वे कल्पिताश्चैव तन्नो निगद सत्तम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों ने पूछा: अतीत में सात ऋषि, सात मन कैसे उत्पन्न हुए? हे नरश्रेष्ठ हमें अपने पुत्र के रूप में गोद लेने के विषय में बताइये",
+      "english": "The sages asked: How did the seven sages, the seven minds, arise in the past? O best of men tell us about your adoption as a son",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6b30c59cbc7a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "सूत उवाच पूर्वं सप्तर्षयः प्रोक्ता ये वै स्वायंभुवेंऽतरे । मनोरन्तरमासाद्य पुनर्वैवस्वतं किल॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत गोस्वामी ने कहा: पूर्व में मैंने स्वायंभुव मनु के राज्य में रहने वाले सात ऋषियों का वर्णन किया है। मनु के काल तक पहुँचकर वे वैवस्वत के पास लौट आये",
+      "english": "Sūta Gosvāmī said: In the past I have described the seven sages who lived in the kingdom of Svāyambhuva Manu. Having reached the interval of Manu he returned to Vaivasvata",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d6eefdb3c4d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "भवाभिशाप संविद्धा अप्राप्तास्ते तदा तपः । उपपन्ना जने लोके सकृदागमनास्तु ते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें भव का श्राप मिला और उन्हें तपस्या की प्राप्ति नहीं हुई। जब आये हो इस दुनिया में एक बार तुम भी आओ",
+      "english": "They were cursed by Bhava and did not attain the austerities. May you come once when you have come to this world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a4c29935b7d3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "ऊचुः सर्वे सदान्योन्यं जनलोके महार्षयः । एत एव महाभागा वरुणे विततेऽध्वरे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मानव जगत के सभी महान संत हमेशा एक दूसरे से बात करते थे। ये बड़े भाग्यशाली लोग वरुण द्वारा यज्ञाग्नि में फैलाये जाते हैं",
+      "english": "All the great sages in the world of men always spoke to one another. These very fortunate ones are spread in the sacrificial fire by Varuna",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ee199de1c1b3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "सर्वे वयं प्रसूयामश्चाक्षुषस्यान्तरे मनोः । पितामहात्मजाः सर्वे तन्नः श्रेयो भविष्यति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हम सभी मनु के अदृश्य मन में जन्म लेते हैं। हम सब अपने दादा के पुत्र हैं इसी में हमारा कल्याण होगा",
+      "english": "We all take birth within the invisible mind of Manu. We are all sons of our grandfather That will be our welfare",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "37a68e843878",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "एवमुक्त्वा तु ते सर्वे चाक्षुषस्यान्तरे मनोः । स्वायंभुवेन्तरे प्राप्ताः सृष्ट्यर्थं ते भवेन तु॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार कहने के बाद वे सभी चक्षुश की उपस्थिति में मनु के सामने उपस्थित हुए, स्वायंभुव के अंतराल में वे सृष्टि के प्रयोजन के लिए भव को प्राप्त हुए।",
+      "english": "Having spoken thus they all appeared before Manu in the presence of Cākṣuṣa At the interval of Svayambhuva they were attained by Bhava for the purpose of creation",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8789fff37de5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "जज्ञिरे ह पुनस्ते वै जनलोकादिहागताः । देवस्य महतो यज्ञे वारुणीं बिभ्रतस्तनुम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे फिर से जन्मे और मनुष्यों की दुनिया से यहाँ आये। उन्होंने महान देवता के यज्ञ में वारुणी का रूप धारण किया",
+      "english": "They were born again and came here from the world of men. He assumed the form of Varuni in the sacrifice of the great god",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "05d66ba6e9ff",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "ब्रह्मणो जुह्वतः शुक्रमग्नौ पूर्वं प्रजेप्सया । ऋषयो जज्ञिरे दीर्घे द्वितीयमिति नः श्रुतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब ब्राह्मण ने पहली बार वीर्य को अग्नि में अर्पित किया, तो उसे संतान उत्पन्न करने की इच्छा हुई। हमने सुना है कि ऋषि-मुनि दूसरी दुनिया में पैदा होते थे",
+      "english": "When the brāhmaṇa first offered the sperm in the fire, he desired to procreate. We have heard that the sages were born in the second world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6a489e4a1dab",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "भृग्वङ्गिरा मरीचिश्च पुलस्त्यः पुलहः क्रतुः । अत्रिश्चैव वसिष्ठश्च ह्यष्टौ ते ब्रह्मणः सुताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भृगु, अंगिरा, मरीचि, पुलस्त्य, पुलह और क्रतु। अत्रि और वशिष्ठ ब्रह्मा के आठ पुत्र थे",
+      "english": "Bhṛgu, Aṅgirā, Marīci, Pulastya, Pulaha and Kratu. Atri and Vasishta were the eight sons of Brahma",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "802c14f0ce6d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "तथास्य वितते यज्ञे देवाः सर्वे समागताः । यज्ञाङ्गानि च सर्वाणि वषट्कारश्च मूर्त्तिमान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसे-जैसे यज्ञ जारी रहा, सभी देवता एकत्रित हो गये। और यज्ञ के सभी अंग, और रूप में वषट्कर।",
+      "english": "As the sacrifice continued, all the demigods assembled. And all the limbs of the sacrifice, and Vashatkara in the form.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "42be2d5a6a9e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "मूर्त्तिमन्ति च सामानि यजूंषि च सहस्रशः । ऋग्वेदश्चाभवत्तत्र यश्च क्रमविभूषितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सामवेद और यजुर्वेद में हजारों मूर्तियाँ हैं। वहाँ ऋग्वेद भी प्रकट हुआ जो क्रम से अलंकृत है",
+      "english": "There are thousands of idols in the Sāma Veda and in the Yajur Veda. There also appeared the Rigveda which is adorned with order",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "969b6f404d62",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "यजुर्वेदश्च वृत्ताढ्य ओङ्कारवदनोज्ज्वलः । स्थितो यज्ञार्थसंपृक्तः सूक्तब्राह्मणमन्त्रवान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यजुर्वेद मंडलों से समृद्ध है और इसमें ओंकार के साथ एक उज्ज्वल चेहरा है। यज्ञ की वस्तुओं में संलग्न रहकर सूक्त और ब्राह्मणों का पाठ करना।",
+      "english": "The Yajurveda is rich in circles and has a bright face with the omkara. Standing engaged in the objects of sacrifice, chanting Suktas and Brahmanas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b5f5b56b0aad",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "सामवेदश्च वृत्ताढ्यः सर्वगेयपुरः सरः । विश्वावस्वादिभिः सार्द्धं गन्धर्वैः संभृतोऽभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सामवेद मंडलियों में समृद्ध है और सभी गीतों का शहर है, उनके साथ विश्ववस्व और अन्य गंधर्व भी थे।",
+      "english": "The Sāma Veda is rich in circles and is the city of all songs He was accompanied by Visvavasva and other gandharvas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "37feaa2e9f20",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "ब्रह्मवेदस्तथा घोरैः कृत्वा विधिभिरन्वितः । प्रत्यङ्गिरसयोगैश्च द्विशरीरशिरोऽभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्म वेद का भी भयानक अनुष्ठानों द्वारा पालन किया जाता था। प्रत्यंगिरस के संयोग से दो शरीरों का मस्तक बना",
+      "english": "The Brahma Veda was also followed by the terrible rituals. By the combination of Pratyangirasa the head of two bodies was formed",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "50e8fea8e6ae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "लक्षणा विस्तराः स्तोभा निरुक्तस्वर भक्तयः । आश्रयस्तु वषट्कारो निग्रहप्रग्रहावपि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विशेषताएँ विस्तृत हैं, भजन भक्तिपूर्ण हैं, और ध्वनियाँ परिभाषित हैं। संयम और पकड़ में भी वसत्कार ही आश्रय है",
+      "english": "The characteristics are detailed, the hymns are devotional, and the sounds are defined. Vasatkara is the refuge even in restraint and grasp",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "68527be9a311",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "दीप्तिमूर्त्तिरिलादेवी दिशश्चसदिगीश्वराः । देवकन्याश्च पत्न्यश्च तथा मातर एव च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह प्रकाश की देवी और भाग्य की देवी हैं। देवताओं की पुत्रियाँ, पत्नियाँ और माताएँ भी",
+      "english": "She is the goddess of light and the goddess of fortune. The daughters of gods wives and also mothers",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d17543a60d32",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "आययुः सर्व एवैते देवस्य यजतो मखे । मूर्तिमन्तः सुरूपाख्या वरुणस्य वपुर्भृतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये सभी मनुष्य यहोवा के बलिदान के लिये आये। उन्हें सुरूप के नाम से जाना जाता था और उन्होंने वरुण का रूप धारण किया था",
+      "english": "All these men came to the sacrifice of the Lord. He was known as Surupa and assumed the form of Varuna",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "949bb98c6103",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "स्वयंभुवस्तु ता दृष्ट्वा रेतः समपतद्भुवि । ब्रह्मर्षिभाविनोऽर्थस्य विधानाच्च न संशयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब स्वायंभुव मनु ने उन्हें देखा तो उनका वीर्य भूमि पर गिर पड़ा। इसमें कोई संदेह नहीं कि वे ब्रह्मर्षि थे",
+      "english": "When Svayambhuva Manu saw them, his semen fell to the ground. There is no doubt that he was a brahmarshi",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "88d3d20e46b4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "धृत्वा जुहाव हस्ताभ्यां स्रुवेण परिगृह्य च । आस्रवज्जुहुयां चक्रे मन्त्रवच्च पितामहः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने उसे अपने हाथों में पकड़ लिया और अपनी करछुल में रख लिया। पोते (ब्रह्मा) ने आंसुओं के रूप में आहुतियाँ दीं और मंत्रों का जाप किया",
+      "english": "He held it in his hands and held it in his ladle. The grandsire (Brahma) offered oblations in the form of tears and chanted mantras",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "169dccac4e6d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "ततः स जनयामास भूतग्रामं प्रजापतिः । तस्यार्वाक्तेजसश्चैव जज्ञे लोकेषु तैजसम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर विधाता ने भूतों के समूह को जन्म दिया। उस अरवक्त तेज से लोकों में तैजस उत्पन्न हुआ",
+      "english": "Then the creator gave birth to the group of ghosts. From that Arvakta effulgence was born Taijasa in the worlds",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1ca946126b3f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "तमसा भावि याप्यत्वं यथा सत्त्वं तथा रजः । आज्यस्थाल्यामुपादाय स्वशुक्रं हुतवांश्च ह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस प्रकार सत्त्व को भविष्य में अंधकार द्वारा भस्म कर दिया जाना है, उसी प्रकार राजस को भी। उसने घी का एक बर्तन लिया और इंद्र को आहुतियाँ दीं",
+      "english": "Just as Sattva is to be consumed by darkness in the future, so is Rajas. He took a pot of ghee and offered oblations to Indra",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "242a7273d209",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "शुक्रे हु तेऽथ तस्मिंस्तु प्रादुर्भूता महर्षयः । ज्वलन्तो वपुषा युक्ताः सप्रभावैः स्वकैर्गुणैः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब शुक्र ग्रह पर महान ऋषि प्रकट हुए। वे अपने-अपने गुणों और शक्तियों से सम्पन्न शरीर से दीप्तिमान थे।",
+      "english": "Then the great sages appeared on Venus. They were glowing with bodies endowed with their own virtues and powers.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ddcf836539c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "हुते चाग्नौ सकृच्छुक्रे ज्वालाया निसृतः कविः । हिरण्यगर्भस्तं दृष्ट्वा ज्वालां भित्त्वा विनिर्गतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब आग जला दी गई तो एक बार विद्वान व्यक्ति आग की लपटों से बाहर निकले हिरण्यगर्भ ने उन्हें आग की लपटों को तोड़ते हुए और बाहर आते हुए देखा।",
+      "english": "When the fire was burnt once the learned man emerged from the flames Hiranyagarbha saw him breaking through the flames and coming out",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9ed513c40fd6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "भृगुस्त्वमिति चोवाच यस्मात्तस्मात्स वै भृगुः । महादेवस्तथोद्भूतो दृष्ट्वा ब्रह्माणमब्रवीत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने कहा, \"आप भृगु हैं।\" उसी स्थान से वे भृगु बन गये। यह देखकर महादेव ने ब्रह्मा से कहा",
+      "english": "He said, “You are Bhṛgu.” From that place he became Bhṛgu. Seeing this Mahadeva said to Brahma",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e18cb26885ed",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "ममैष पुत्रकामस्य दीक्षितस्य त्वया प्रभो । विजज्ञे प्रथमं देव मम पुत्रो भवत्वयम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह मेरा पुत्र है, जिसे आपने दीक्षा दी है महाराज। हे प्रभु पहले मेरे यहां यह पुत्र उत्पन्न हो",
+      "english": "This is my son, whom you have initiated, my lord. O Lord let this son be born to me first",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7718ca2ef2c3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "तथेति समनुज्ञातो महादेवः स्वयंभुवा । पुत्रत्वे कल्पयामास महादेव स्तदा भृगुम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान महादेव, स्वयंभू भगवान, ऐसा करने के लिए सहमत हुए। तब महादेव ने भृगु को अपने पुत्र के रूप में गोद लिया",
+      "english": "Lord Mahadeva, the self-born Lord, agreed to do so. Then Mahadeva adopted Bhrigu as his son",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fa73252f3123",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "वारुणा भृगवस्तस्मात्तदपत्यं च स प्रभुः । द्वितीयं च ततः शुक्रमङ्गारेष्वजुहोत्प्रभुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वरुण से भृगु उत्पन्न हुए और वरुण से भृगु के पुत्र उत्पन्न हुए। तब भगवान ने कोयले में शुक्र को दूसरा बलिदान दिया।",
+      "english": "From Varuṇa came Bhṛgu, and from Varuṇa came the son of Bhṛgu. Then the lord offered the second sacrifice to Venus in charcoal.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "99fb99a29813",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "अङ्गारेष्वङ्गिरोऽङ्गानि संहतानि ततोङ्गिराः । संभूतिं तस्य तां दृष्ट्वा वह्निर्ब्रह्माणमब्रवीत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब अंगिराओं ने अपने अंगों को अंगारों में एकत्र किया। उस अग्नि की उत्पत्ति देखकर ब्रह्मा से कहा",
+      "english": "Then the Aṅgirās gathered their limbs together in the coals. Seeing the origin of that fire said to Brahma",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "069fbbe9786b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "रेतोधास्तुभ्यमेवाहं द्वितीयोऽयं ममास्त्विति । एवमस्त्विति सोऽप्युक्तो ब्रह्मणा सदसस्पतिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मैं वही हूं जिसने तुम्हें वीर्य दिया था, और यह दूसरा वीर्य मेरा हो जाए। सभा के स्वामी ब्रह्मा ने कहा 'ऐसा ही हो'",
+      "english": "I’m the one who gave you the semen, and let this second one be mine. Brahma the lord of the assembly said 'Let it be so'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "abc7f9eb6e76",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "जग्रा हाग्निस्त्वङ्गिरस आग्नेया इति नः श्रुतम् । षट्कृत्वा तु पुनः शुक्रे ब्रह्मणा लोककारिणा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हमने सुना है कि अग्नि-देवता जाग्र, जो अंगिरा के पुत्र थे, अग्नि-देवता थे। लोकों के रचयिता ब्रह्मा ने शुक्र पर फिर से छह अनुष्ठान किए",
+      "english": "We have heard that the fire-god Jagra, who was the son of Aṅgirā, was the fire-god. Brahma the creator of the worlds performed six rituals again on Venus",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "43ff6b50bf80",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "हुते समभवंस्तस्मिन्यद्ब्रह्माण इति श्रुतिः । मरीचिः प्रथमं तत्र मरीचिभ्यः समुत्थितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसा कहा जाता है कि यज्ञ में ब्राह्मण एकजुट थे। मारीचि, मारीचिस से उठने वाले पहले व्यक्ति थे।",
+      "english": "It is said that the Brahmans were united in the sacrifice. Marichi was the first to rise from the Marichis.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2990b0e9cdfc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "क्रतौ तस्मिन्क्रतुर्जज्ञे यतस्तस्मात्स वै क्रतुः । अहं तृतीय इत्यत्रिस्तस्मादत्रिः स कीर्त्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस त्याग से बलिदान का जन्म हुआ, और उस बलिदान से बलिदान का जन्म हुआ। मैं तीसरा हूं, इसलिए उन्हें अत्रि कहा जाता है।",
+      "english": "From that sacrifice, the sacrifice was born, and from that sacrifice, the sacrifice was born. I am the third, and therefore he is called Atri.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1f963cb99229",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "केशैस्तु निचितैर्भूतः पुलस्त्यस्तेन स स्मृतः । केशैर्लंबैः समुद्भूतस्तस्मात्स पुलहः स्मृतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें पुलस्त्य का स्मरण हो आया, जिनके बाल ढेर थे। इसलिए वह लंबे बालों के साथ बड़ा हुआ और इसलिए उसे पुलाहा के नाम से जाना जाता है",
+      "english": "Pulastya, whose hair was piled up, was remembered by him. Hence he grew up with long hair and is therefore known as Pulaha",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "afcab2e06cd2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "वसुमध्यात्समुत्पन्नो वशी च वसुमान् स्वयम् । वसिष्ठ इति तत्त्वज्ञैः प्रोच्यते ब्रह्मवादिभिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथ्वी स्वयं पृथ्वी के मध्य से उत्पन्न हुई और पृथ्वी के ही अधीन थी। उन्हें सत्य के ज्ञाता और ब्रह्मवादी वसिष्ठ कहते हैं।",
+      "english": "The earth itself was born from the midst of the earth and was under the control of the earth itself. He is called Vasishta by the knowers of the truth and by the Brahma-vadis.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1f60ca520029",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "इत्येते ब्रह्मणः पुत्रा मानसाः षण्महर्षयः । लोकस्य सन्तानकरा यैरिमा वर्द्धिताः प्रजाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये छह महान ऋषि हैं जिन्हें ब्रह्मा के मानस पुत्र कहा जाता है। इन प्राणियों ने संसार की वंश वृद्धि की है",
+      "english": "These are the six great sages known as Manasa, the sons of Brahmā. These creatures have increased the progeny of the world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f246145aafa9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "प्रजापतय इत्येवं पठ्यन्ते ब्रह्मणःसुताः । अपरे पितरो नाम एतैरेव महर्षिभिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्मा के पुत्रों को इस प्रकार प्रजापति के रूप में पढ़ा जाता है। दूसरों को इन्हीं महान ऋषियों द्वारा पितर नाम दिया गया।",
+      "english": "The sons of Brahmā are thus read as Prajāpatis. Others were named Pitras by these same great sages.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e9cc216f957e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "उत्पादिता देवगणाः सप्त लोकेषु विश्रुताः । अजेयाश्च गणाः सप्त सप्तलोकेषु विश्रुताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने देवताओं के समूह उत्पन्न किये जो सातों लोकों में प्रसिद्ध थे। सातों लोकों में सात अजेय यजमान प्रसिद्ध हैं",
+      "english": "They produced hosts of gods who were famous in the seven worlds. There are seven invincible hosts renowned in the seven worlds",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e042c6e2c1ef",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "मारीया भार्गवाश्चैव तथैवाङ्गिरसोऽपरे । पौलस्त्याः पौलहाश्चैव वासिष्ठाश्चैव विश्रुताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मरिया के पुत्र, भार्गव और अंगिरा भी उपस्थित थे। पौलस्त्य, पौलहा तथा वसिष्ठ के पुत्र भी प्रसिद्ध थे",
+      "english": "The sons of Mārīya, Bhārgava and Aṅgirā were also present. The sons of Paulastya and Paulaha and also Vasishta were wellknown",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f592c746ba8a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "आत्रेयाश्च गणाः प्रोक्ता पितॄणां लोकवर्द्धनाः । एते समासतः ख्याताः पुनरन्ये गणास्त्रयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आत्रेय का उल्लेख विश्व को बढ़ाने वाले पूर्वजों के यजमान के रूप में भी किया गया है। ये तीन अन्य समूह पूरी तरह से प्रसिद्ध हैं",
+      "english": "The Atreyas are also mentioned as the hosts of the ancestors who enhance the world. These three other groups are wellknown in their entirety",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5f4cdd3ef633",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "अमर्त्ताश्चाप्रकाशाश्च ज्योतिष्मन्तश्च विश्रुताः । तेषां राजायमो देवो यमैर्विहतकल्मषः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे अमर और प्रकाशमान हैं और अपनी चमक के लिए प्रसिद्ध हैं। उनके राजा यम द्वारा पापों से शुद्ध किये गये देवता हैं",
+      "english": "They are immortal and illuminating and are renowned for their brightness Their king is this god purified of sins by the Yamas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7cfcf91c3df6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "अपरं प्रजानां यतयस्ताञ्छृमुध्वमतन्द्रिताः । कश्यपः कर्दमः शेषो विक्रान्तः सुश्रवास्तथा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दूसरी ओर तपस्वियों को आलस्य रहित होकर उनकी बात सुननी चाहिए। कश्यप, कर्दम, शेष, विक्रांत और सुश्रवा।",
+      "english": "On the other hand, the ascetics of the people should listen to them without laziness. Kasyapa, Kardama, Shesha, Vikranta and Sushrava.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fd2cf03ba8c9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "बहुपुत्रः कुमारश्च विवस्वान्स शुचिव्रतः । प्रचेतसोरिष्टनेमिर्बहुलश्च प्रजापतिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसके कई बेटे थे और वह जवान था, और विवस्वान शुद्ध व्रत का व्यक्ति था। प्रचेता के पुत्र अरिष्टनेमि और बहुला रचयिता थे।",
+      "english": "He had many sons and was a young man, and Vivasvan was a man of pure vows. The sons of Pracheta, Arishtanemi and Bahula were the creators.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c6f8cc5f7dda",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "इत्येवमादयोऽन्येऽपि बहवो वै प्रजेश्वराः । कुशोच्चया वालखिल्याः सभूताः परमर्षयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इनके जैसे और भी कई राजा थे। कुश के शीर्ष पर महान ऋषि वालखिल्य और अन्य लोग निवास करते थे",
+      "english": "There were many other kings of the people, such as these. The great sages Valakhilyas and others resided on the top of Kusha",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9cf8fc86c073",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "मनोजवाः सर्वगताः सर्वभोगाश्च तेऽभवन् । जाताश्च भस्मनो ह्यन्ये ब्रह्मर्षिगणसंमताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे सर्वव्यापक और सर्व-भोगी थे। ब्रह्मर्षियों के समूह द्वारा स्वीकार किए गए अन्य लोग भस्म हो गए",
+      "english": "They were all-pervasive and all-enjoying. Others accepted by hosts of brahmarshis were reduced to ashes",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "76325b47f5f0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "वैखानसा मुनिगणास्तपः श्रुतपरायणाः । नस्तो द्वावस्य चोत्पन्नावश्विनौ रूपसंमतौ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वैखानस ऋषि तपस्या और वेदों के प्रति समर्पित थे। हमारे यहां दो अश्विनी कुमार पैदा हुए हैं जो सुंदरता से संपन्न हैं",
+      "english": "The Vaikhanasa sages were devoted to austerities and the Vedas. We have two Aśvinī-kumāras born of us who are endowed with beauty",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5f1dcc5b1d80",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "विदुर्जन्मर्क्षरजसो तथा तन्नेत्रसंचरात् । अन्ये प्रजानां पतयः श्रोतोभ्यस्तस्य जज्ञिरे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे जानते हैं कि चंद्रमा का जन्म चंद्रमा की धूल से होता है और यह आंखों की गति से होता है। उसके कानों से प्रजा के अन्य स्वामी उत्पन्न हुए",
+      "english": "They know that the birth of the moon is the dust of the moon, and that it is the movement of the eyes. Other lords of the subjects were born from his ears",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "36bdcb5fae53",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "ऋषयो रोमकूपेभ्यस्तथा स्वेदमलोद्भवाः । अयने ऋतवो मासर्द्धमासाः पक्षसंधयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों ने बालों के रोमों से पसीना और गंदगी भी उत्पन्न की। अयन में ऋतुएँ मास-अर्धमास तथा स्कन्धों के संयोग हैं",
+      "english": "The sages also produced sweat and dirt from the hair follicles. The seasons in the Ayana are months and half months and the conjunctions of the wings",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fa65e1c0d0af",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "वत्सरा ये त्वहोरात्राः पित्तं ज्योतिश्च दारुणम् । रौद्रं लोहितमित्याहुर्लोहितं कनकं स्मृतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वर्ष में जो दिन और रातें होती हैं वे भयानक हैं, पित्त और प्रकाश भी भयानक हैं। ऐसा कहा जाता है कि रौद्र लाल है और लाल रंग सुनहरा कहा गया है।",
+      "english": "The days and nights that are in the year are terrible, and the bile and light are terrible. It is said that Raudra is red and red is said to be golden.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d3e171c0692",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "तत्तैजसमिति प्रोक्तं धूमाश्च पशवः स्मृताः । येऽर्चिषस्तस्य ते रुद्रास्तथादित्याः समृद्गताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे तैजस कहते हैं और धुंए को पशु माना जाता है। जो रुद्र और अदिति उनकी ज्वालाएँ हैं, वे समृद्ध हैं।",
+      "english": "That is called Taijasa, and smoke is considered to be the animals. Those Rudras and Aditi who are his flames are prosperous.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0ceab3e7b784",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "अङ्गारेभ्यः समुत्पन्ना अर्चिषो दिव्यमानुषाः । आदिभूतोऽस्य लोकस्य ब्रह्मा त्वं ब्रह्मसंभवः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अंगारों से दिव्य एवं मानवीय ज्वालाएँ निकलीं। आप ब्रह्मा हैं, इस संसार के रचयिता, ब्रह्मा से जन्मे हैं।",
+      "english": "From the coals emerged the divine and human flames. Thou art Brahma, the originator of this world, born of Brahma.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4c67ac2c652b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "सर्वकामदमित्याहुस्तथा वाक्यमुदाहरन् । ब्रह्मा सुरगुरुस्तत्र त्रिदशैः संप्रसादितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे कहते हैं कि यह सभी इच्छाओं का स्रोत है, और वे इसी तरह के कथनों का हवाला देते हैं। वहाँ देवताओं के गुरु ब्रह्मा को देवताओं ने शांत किया",
+      "english": "They say that it is the source of all desires, and they cite similar statements. There Brahma the preceptor of the gods was pacified by the gods",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "198f5e745b6a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "इमेवै जनयिष्यन्ति प्रजाः सर्वाः प्रचेश्वराः । सर्वे प्रजानां पतयः सर्वे चापि तपस्विनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रचास के सभी लोग इसे जन्म देंगे। वे सभी प्रजा के स्वामी थे और सभी तपस्वी थे",
+      "english": "All the people of the Prachas will beget this one. All of them were lords of the people and all of them were ascetics",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7b5abcf00b6d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "त्वत्प्रसादादिमांल्लोकान्धारयेयुरिमाः क्रियाः । त्वद्वंशवर्द्धनाः शश्वत्तव तेजोविवर्द्धनाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आपकी कृपा से ये कर्म इन लोकों को कायम रखेंगे। वे तुम्हारे वंश की वृद्धि करेंगे और तुम्हारे वैभव को सदैव बढ़ाते रहेंगे।",
+      "english": "By Your grace these actions will sustain these worlds. They will enhance your progeny and enhance your splendor forever.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5513eed8aeef",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "भवेयुर्वेदविद्वांसः सर्वे वाक्पतयस्तथा । वेदमन्त्रधराः सर्वे प्रजापतिसमुद्भवाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे सभी वेदों के ज्ञाता और वाणी में निपुण थे। वे सभी प्रजापतियों से उत्पन्न हुए थे और वेदों के मंत्रों को धारण करते थे।",
+      "english": "All of them should be learned in the Vedas and masters of speech All of them were born of Prajapati and held the mantras of the Vedas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f23a4de440f5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "श्रयन्तु ब्रह्मसत्यं तु तपश्च परमं भुवि । सर्वे हि वयमेते च तवैव प्रसवः प्रभो॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे परम सत्य और पृथ्वी पर सर्वोच्च तपस्या की शरण लें। हे प्रभु हम सब आपकी संतान हैं",
+      "english": "May they take refuge in the Absolute Truth and the supreme austerities on earth. O lord we are all your offspring",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "43a42092fd4f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "ब्रह्म च ब्रह्माणाश्चैव लोकश्चैव चराचराः । मरीचिमादितः कृत्वा देवाश्च ऋषिभिः सह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्म, ब्राह्मण, संसार और सभी चर और अचर प्राणी। मरीचि को आदिकाल से ऋषियों सहित देवता बनाया",
+      "english": "The Brahman, the Brahmans, the world and all moving and nonmoving beings. Having made Marichi from the beginning the gods along with the sages",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d38c1ee755e5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "अपत्यानीति संचिन्त्य तेऽपत्ये कामयामहे । तस्मिन् यज्ञे महाभागा देवाश्च ऋषयश्च ये॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हम अपने बच्चे समझकर आपके लिये पति की कामना करते हैं। बड़े-बड़े भाग्यशाली देवता और ऋषि-मुनि उस यज्ञ में उपस्थित हुए",
+      "english": "Thinking that we are our children, we wish you a husband. The most fortunate gods and sages attended that sacrifice",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0273d7a62329",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "एते त्वद्वंशसंभूताः स्थानकालाभिमानिनः । तव तेनैव रूपेण स्थापयेयुरिमाः प्रजाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये आपके वंशज हैं, और उन्हें अपने स्थान और समय पर गर्व है। ये जीव तुम्हें उसी रूप में स्थापित करें",
+      "english": "These are your descendants, and they are proud of their place and time. Let these creatures establish you in that very form",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c0466d7a2efc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "युगादिनिधनाश्चापि स्थापयन्तु इति द्विजाः । ततोऽब्रवील्लोकगुरुः परमित्यभिधार यन्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मणों ने कहा कि युगों की मृत्यु को भी स्थापित किया जाना चाहिए। तब लोकों के गुरु ने उन्हें सर्वोच्च कहकर संबोधित करते हुए कहा",
+      "english": "The Brāhmaṇas said that the deaths of the ages should also be established. Then the preceptor of the worlds addressing him as supreme said",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "356fdaeee850",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "एतदेव विनिश्चित्य मया सृष्टा न संशयः । भवतां वंशसंभूताः पुनरेते महर्षयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यही बात मैंने निश्चय कर ली है और बना भी ली है, इसमें कोई संदेह नहीं। ये महान ऋषि पुनः आपके ही वंश में उत्पन्न हुए हैं",
+      "english": "I have decided this very thing and have created it, no doubt. These great sages are again born of your lineage",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7f92208c531a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "तेषां भृगोः कीर्त्तयिष्ये वंशं पूर्वं महात्मनः । विस्तरेणानुपूर्व्या च प्रथमस्य प्रजापतेः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब मैं आपको महर्षि भृगु की वंशावली बताऊंगा। प्रथम प्रजापति का विस्तारपूर्वक एवं क्रमानुसार।",
+      "english": "I shall now relate to you the genealogy of the great sage Bhṛgu. In detail and in order of the first Prajapati.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fb9fc2ef73d2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "भार्ये भृगोरप्रतिमे उत्तमाभिजने शुभे । हिरण्यकशिपो कन्या दिव्या नाम परिश्रुता॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनकी पत्नी भृगु के समान और उत्तम कुल की थीं। हिरण्यकशिपु की दिव्या नाम की एक प्रसिद्ध पुत्री थी",
+      "english": "His wife was like Bhṛgu and of excellent descent. There was a wellknown daughter of Hiranyakasipu named Divya",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "43d2d2520aa9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "पुलोम्नश्चव पौलोमी दुहिता वरवर्णिनी । भृगोस्त्वजनयद्दिव्या पुत्रं ब्रह्मविदां वरम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पुलोम्ना और पॉलोमी की पुत्री सुन्दर वर्ण की थी। भृगु ने एक दिव्य पुत्र को जन्म दिया जो वेदों के ज्ञाताओं में सर्वश्रेष्ठ था",
+      "english": "The daughter of Pulomna and Paulomī was of beautiful complexion. Bhrigu gave birth to a divine son who was the best among the knowers of the Vedas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7c894581b838",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "देवासुराणामाचार्यं शुक्रं कविवरं ग्रहम् । शुक्र एवोशना नित्यमतः काव्योऽपि नामतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शुक्र देवताओं और राक्षसों का गुरु है और यह ग्रह कवियों में सर्वश्रेष्ठ है। शुक्र सर्वदा उशना माना जाता है, और काव्या नाम से।",
+      "english": "Venus is the teacher of the demigods and demons and the planet is the best of poets. Venus is the ever-considered Usana, and Kavya by name.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c446e05961f9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "पितॄणां मानसी कन्या सोमपानां यशस्विनी । शुक्रस्य भार्या गौर्नाम विजज्ञे चतुरः सुतान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अपने पूर्वजों की मानसिक पुत्री थी और चंद्रमा का पान करने के लिए प्रसिद्ध थी। शुक्र की गौरा नामक पत्नी ने चार पुत्रों को जन्म दिया",
+      "english": "She was the mental daughter of her ancestors and was famous for drinking the moon. The wife of Venus named Gaura gave birth to four sons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "193b6f3b1e67",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "त्वष्टा चैव वरत्री च शण्डामर्कौ च तावुभौ । तेजसादित्यसंकाशा ब्रह्मकल्पाः प्रभावतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "त्वष्टा, वररात्रि, शंद और मर्क ये दो देवियाँ थीं। वे तेज में सूर्य के समान और तेज में ब्रह्मा के समान थे",
+      "english": "Tvaṣṭā, Varatrī, Śāṇḍa and Marka were the two goddesses. They resembled the Sun in effulgence and resembled Brahma in their effulgence",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ecdd77ef1262",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "रजतः पृथुरश्मिश्च विद्वान्यश्च बृहङ्गिराः । वरत्रिणः सुता ह्येते ब्रह्मिष्ठा दैत्ययाजकाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राजता, पृथुरस्मि और अन्य विद्वान बृहंगिरस का भी उल्लेख किया गया था। वरात्रि के ये पुत्र ब्राह्मणों में श्रेष्ठ हैं और राक्षसों के पुरोहित हैं",
+      "english": "Rajata, Pṛthuraśmi and other learned Bṛhaṅgiras were also mentioned. These sons of Varatri are best among the brahmins and are priests of the demons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "91cfc791131f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "इज्याधर्मविनाशार्थं मनुमेत्याभ्ययाजयन् । निरस्यमानं वै धर्मं दृष्ट्वेन्द्रो मनुमाब्रवीत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने यज्ञ के अधर्म को नष्ट करने के लिए मनु का आह्वान किया। धर्म का त्याग होता देख इन्द्र ने मनु से कहा",
+      "english": "They invoked Manu to destroy the irreligion of sacrifice. Seeing Dharma being abandoned Indra said to Manu",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b8dc5b273e05",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "एतैरेव तु कामं त्वां प्रापयिष्यामि याजनम् । श्रुत्वेन्द्रस्य तु तद्वाक्यं तस्माद्देशादपाक्रमन्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन्हीं वस्तुओं से मैं तुम्हारा इच्छित यज्ञ प्राप्त करूँगा। इन्द्र की बात सुनकर वे वहाँ से चले गये",
+      "english": "With these very things I shall obtain the sacrifice you desire On hearing the words of Indra they departed from that place",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2ccfa3a6e31a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 82,
       "sanskrit": "तिरोभूतेषु तेष्विन्द्रो मनुपत्नीमचेतनाम् । ग्रहेण मोचयित्वा च ततश्चानुससार ताम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब राक्षस गायब हो गए, तो इंद्र ने मनु की पत्नी को बेहोश पाया। फिर उसने उसे ग्रह से मुक्त कर दिया और उसका पीछा किया",
+      "english": "When the demons disappeared, Indra found Manu’s wife unconscious. Then he released her from the planet and followed her",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "64d63e1ba7de",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 83,
       "sanskrit": "तत इन्द्रविनाशाय यतमानान्मुनींस्तु तान् । तानागतान्पुनर्दृष्ट्वा दुष्टानिन्द्रो विहस्य तु॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब इंद्र को नष्ट करने का प्रयास कर रहे ऋषियों को मार डाला गया। दुष्ट वानरों को पुनः आते देख इन्द्र हँसे",
+      "english": "Then the sages who were trying to destroy Indra were killed. Seeing the wicked monkeys arriving again Indra laughed",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2fca1764ab21",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 84,
       "sanskrit": "ततस्ता नदहत्क्रुद्धो वेद्यर्द्धे दक्षिणे ततः । तेषां तु धृष्यमाणानां तत्र शालावृकैः सह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर क्रोध में आकर उसने उसे वेदी के दाहिने आधे हिस्से में जला दिया। शेड के भेड़िये उन्हें बर्दाश्त कर रहे थे",
+      "english": "Then, in a rage, he burned her in the right half of the altar. They were being tolerated by the shed wolves",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fcb0775ab9e4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 85,
       "sanskrit": "शीर्षाणि न्यपतंस्तानि खर्जूरा ह्यभवंस्ततः । एवं वरत्रिणः पुत्रा इन्द्रेण निहताः पुरा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पेड़ों के सिर टूट कर गिर गये और खजूर बन गये। इस प्रकार पूर्वकाल में इन्द्र ने वरात्रि के पुत्रों का वध कर दिया",
+      "english": "The heads of the trees fell off and became date palms. In this way Indra killed the sons of Varatri in the past",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bb6199a0813c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 86,
       "sanskrit": "जयन्त्यां देवयानी तु शुक्रस्य दुहिताभवत् । त्रिशिरा विश्वरूपस्तु त्वष्टुः पुत्रोऽभवन्महान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जयन्ती में देवयानी शुक्र की पुत्री बनी। त्रिशिरा का विश्वरूप नाम का एक महान पुत्र था जो त्वष्टा का महान पुत्र था",
+      "english": "In Jayanti, Devayānī became the daughter of Venus. Trisira had a great son named Visvaroopa who was the great son of Tvashta",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e6d67dbcdb76",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 87,
       "sanskrit": "यशोधरायामुत्पन्नो वैरोचन्यां महायशाः । विश्वरूपानुजश्चैव विश्वकर्मा च यः स्मृतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनका जन्म यशोधरा और वैरोचनी के गर्भ से हुआ था। उन्हें विश्वरूप के छोटे भाई और विश्वकर्मा के नाम से भी जाना जाता है",
+      "english": "He was born in the womb of Yaśodhara and Vairocani. He is also known as Visvaroopa's younger brother and Visvakarma",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d670e09cc08",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 88,
       "sanskrit": "भृगोस्तु भृगवो देवा जज्ञिरे द्वादशात्मजाः । दिव्यानुसुषुवे कन्या काव्यस्यैवानुजा प्रभोः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भृगु से, भृगु वंश में, बारह पुत्र पैदा हुए। भगवान की छोटी बहन काव्या ने एक दिव्य पुत्री को जन्म दिया",
+      "english": "From Bhṛgu, the Bhṛgu dynasty, were born twelve sons. The younger sister of the lord Kavya gave birth to a divine daughter",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b0071182e600",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 89,
       "sanskrit": "भुवनोभावनश्चैव अन्त्यश्चान्त्यायनस्तथा । क्रतुः शुचिः स्वमूर्द्धा च व्याजश्च वसुदश्च यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भुवनोभावना, अन्त्य और अन्त्ययान। यज्ञ, शुद्ध, स्वप्रमुख, हित और वासुदेव।",
+      "english": "Bhuvanobhavana, Antya and Antyayana. The sacrifice, the pure, the self-headed, the interest, and the Vasudeva.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "239bc907b496",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 90,
       "sanskrit": "प्रभवश्चाव्ययश्चैव द्वादशोऽधिपतिः स्मृतः । इत्येते भृगवो देवाः स्मृता द्वादश यज्ञियाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बारहवें स्वामी को प्रभाव और अव्यय कहा जाता है। इस प्रकार भृगु के बारह यज्ञ देवताओं का उल्लेख किया गया है।",
+      "english": "The twelfth lord is called Prabhava and Avyaya Thus are mentioned the twelve sacrificial gods of Bhrigu.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2f63f730020d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 91,
       "sanskrit": "पौलोम्यजनयत्पुत्रं ब्रह्मिष्ठं वशिनं द्विजम् । व्यादितः सोऽष्टमे मासिगर्भः क्रूरेण रक्षसा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पौलोम्या ने एक पुत्र को जन्म दिया जो एक ब्राह्मण और विनम्र ब्राह्मण था। आठवें महीने में उसके गर्भ को एक क्रूर राक्षस ने चीर डाला",
+      "english": "Paulomya gave birth to a son who was a brāhmaṇa and a submissive brāhmaṇa. In the eighth month his pregnancy was torn open by a cruel demon",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6dfd8d9bf5e9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 92,
       "sanskrit": "च्यवनाच्च्यवनः सोऽथ चेतनात्तु प्रचेतनः । प्रचेताः श्च्यवनः क्रोधाद्दग्धवान्पुरुषादकान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "च्यवन से च्यवन और चेतना से प्रचेतन उत्पन्न हुआ। प्रचेता और च्यवन ने क्रोध में आकर नरभक्षियों को जला डाला।",
+      "english": "From Cyavana came Cyavana, and from Chetana came Prachetana. Pracheta and Cyavana in anger burnt the men-eaters.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4584c5450efe",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 93,
       "sanskrit": "जनयामास पुत्रौ द्वौ सुकन्यायां स भार्गवः । आप्रवानं दधीचं च तावुभौ साधुसंमतौ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भार्गव के पुत्र की पुत्री सुकन्या से दो पुत्र उत्पन्न हुए। अप्रवण और दधिक दोनों ही सत्पुरुषों में बहुत आदरणीय थे",
+      "english": "The son of Bhārgava begot two sons by his daughter Sukanya. Apravana and Dadhīca both of them were highly regarded by the virtuous",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ed3c25d03b8f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 94,
       "sanskrit": "सारस्वतः सरस्वत्यां दधीचस्योदपद्यत । ऋची पत्नी महाभागा अप्रवानस्य नाहुषी॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दधीच के गर्भ से सरस्वती के पुत्र का जन्म हुआ। अप्रवान की सौभाग्यशाली पत्नी ऋचि नहुषी थी",
+      "english": "The son of Sarasvatī was born to Dadhīca in the womb of Sarasvatī. Richi the fortunate wife of Apravana was Nahushi",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e55bc6ba8672",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 95,
       "sanskrit": "तस्यामौर्व ऋषिर्जज्ञे ऊरुं भित्तवा महायशाः । और्वस्यासीदृचीकस्तु दीप्तोऽग्निसमतेजसा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उससे महान ऋषि और्व का जन्म हुआ, जिन्होंने उसकी जांघ को छेद दिया था। और्व का दृचिका नामक पुत्र था जिसका तेज अग्नि के समान था",
+      "english": "From her was born the great sage Aurva, who pierced her thigh. Aurva had a son named Drichika whose effulgence resembled that of fire",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "27c2a777f33b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 96,
       "sanskrit": "जमदग्निरृचीकस्य सत्यवत्यामजायत । भृगोश्चरुविपर्यासे रौद्रवैष्णवयौः पुरा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जमदग्नि का जन्म ऋषिका और सत्यवती से हुआ था। पहले भृगु और वैष्णव यज्ञ अग्नि की विपरीत दिशा में रहते थे",
+      "english": "Jamadagni was born to Ṛcīka and Satyavatī. In the past Bhrigu and Vaishnava lived in the opposite direction of the sacrificial fire",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "67d8f3ac548f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 97,
       "sanskrit": "जमनाद्वैष्णवस्याग्नेर्जमदग्निरजायत । रेणुकाजमदग्नेश्च शक्रतुल्यपराक्रमम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जामा से, वैष्णवों की अग्नि, जमदग्नि का जन्म हुआ। रेनुकाजमा और अग्नि इंद्र के समान ही वीर थे",
+      "english": "From Jama, the fire of the Vaiṣṇavas, was born Jamadagni. Renukajama and Agni were as valiant as Indra",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "255ff61b937e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 98,
       "sanskrit": "ब्रह्मक्षत्रमयं रामं सुषुवेऽमिततेजसम् । ओर्वस्यासीत्पुत्रशतं जमदग्निपुरोगमम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने ब्राह्मणों और क्षत्रियों से मिलकर बने अथाह वैभव वाले राम को जन्म दिया। जमदग्नि के नेतृत्व में ओर्वा के एक सौ पुत्र थे",
+      "english": "She gave birth to Rama of immeasurable splendour, made up of brāhmaṇas and kṣatriyas. Orva had one hundred sons led by Jamadagni",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c0bc2ea577eb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 99,
       "sanskrit": "तेषां पुत्र सहस्राणि भार्गवाणां परस्परात् । ऋष्यतरेषु वै बाह्या बहवो भार्गवाः स्मृताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मेरे प्रिय पुत्र, एक के बाद एक हजारों भार्गव पुत्र थे। अन्य ऋषियों में भृगु के अनेक बाह्य वंशज हैं",
+      "english": "My dear son, there were thousands of sons of the Bhārgavas, one after the other. Among the other sages there are many external descendants of Bhrigu",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f5035d2fcb9b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 100,
       "sanskrit": "वत्सा विदा आर्ष्टिषेणा यस्का वैन्याश्च शौनकाः । मित्रेयुः सप्तमा ह्येते पक्षा ज्ञेयास्तु भार्गवाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विदा के बछड़े आर्ष्टिषेण, यास्क, वैन्य और शौनक थे। इन सातवें स्कंधों को मित्र और भृगु के नाम से जाना जाना चाहिए।",
+      "english": "The calves of Vida were Ārṣṭiṣeṇa, Yaska, Vainya and Śaunaka. These seventh wings should be known as Mitra and the Bhrigus.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a10fa0d1d7ef",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 101,
       "sanskrit": "शृणुताङ्गिरसो वंशमग्नेः पुत्रस्य धीमतः । यस्यान्ववाये संभूता भारद्वाजाः सगौतमाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब कृपया मुझसे अग्नि के बुद्धिमान पुत्र अंगिरस की वंशावली सुनें। उनके वंश में भारद्वाज और गौतम का जन्म हुआ",
+      "english": "Now please hear from me the genealogy of Aṅgirāsa, the wise son of Agni. In his lineage Bharadwaja and Gautama were born",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8dd016f4e8d9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 102,
       "sanskrit": "देवाश्चाङ्गिरसो मुख्यास्त्त्विषिमन्तो महौजसः । सुरूपा चैव मारीची कार्दमी च तथा स्वराट्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं के प्रमुख अंगिरस थे, जो बहुत शक्तिशाली थे। सुरूपा भी और मरीचि और करदामी भी और स्वराट भी।",
+      "english": "The chief of the demigods were Aṅgirāsa, who was very powerful. Surupa and also Marichi and Kardami and also Svarat.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6ab52be3e8ce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 103,
       "sanskrit": "पथ्या च मानवी कन्या तिस्रो भार्या ह्यथर्वणः । अथर्वणस्तु दायादास्तासु जाताः कुलोद्वहाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मानवी की पुत्री पथ्या, अथर्व की पत्नी थी। इनसे अथर्व के पौत्र उत्पन्न हुए और वे वंश के वाहक बने",
+      "english": "Pathya, the daughter of Manavī, was the wife of Atharva. Atharva's grandsons were born to them and carriers of the dynasty",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6792106955ed",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 104,
       "sanskrit": "उत्पन्ना महता चैव तपसा भावितात्मनः । बृहस्पतिं सुरूपायां गौतमं सुषुवे स्वराट्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह साधक की महान तपस्या से उत्पन्न हुआ था। स्वारथ ने एक सुन्दर स्त्री के रूप में बृहस्पति और गौतम को जन्म दिया",
+      "english": "It was produced by the great austerities of the meditator. Svaratha gave birth to Brihaspati in a beautiful woman and Gautama",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7148b1d43ad4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 105,
       "sanskrit": "अयास्यं वामदेवं च उतथ्यमुशितिं तथा । धृष्णिः पुत्रस्तु पथ्यायाः संवर्त्तश्चैव मानसः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे अयस्या, वामदेव, उतथ्य और मुशीति की भी पूजा करते थे। धृष्णि पथ्य के पुत्र थे और संवर्त्त मनसा के पुत्र थे।",
+      "english": "They also worshiped Ayāsya, Vāmadeva, Utathya and Muśīti. Dhrishni was the son of Pathya and Samvartta was the son of Manasa.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "32d9012a74df",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 106,
       "sanskrit": "कितवश्चाप्ययास्यस्य शरद्वांश्चप्युतथ्यजः । अथोशिजो दीर्घतमा बृहदुक्थो वामदेवजः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कितव और शरद्वान भी यस्य से उत्पन्न हुए हैं। उसके बाद सबसे लंबा महान और वामदेव का पुत्र शिजा आया",
+      "english": "The Kitavas and the Sharadvans are also born of the Yasya. Then came Shija the longest of the great and the son of Vamadeva",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a704c298d375",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 107,
       "sanskrit": "धृष्णेः पुत्रः सुधन्वा तु ऋषभश्च सुधन्वनः । रथकाराः स्मृता देवा ऋभवो ये परिश्रुताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धृष्णि का पुत्र सुधन्वा था और ऋषभ का पुत्र सुधन्वा था। प्रसिद्ध देवता रिभावों को सारथी कहा जाता है",
+      "english": "The son of Dhṛṣṇi was Sudhanvā, and the son of Ṛṣabha was Sudhanvāna. The renowned gods Ribhavas are said to be charioteers",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7a02139d2d71",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 108,
       "sanskrit": "बृहस्पतेर्भरद्वाजो विश्रुतः सुमहायशाः । बृहस्पतिं सुरूपायां गौतमं सुषुवे स्वराट्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बृहस्पति के पुत्र भारद्वाज बहुत प्रसिद्ध थे। स्वारथ ने एक सुन्दर स्त्री के रूप में बृहस्पति और गौतम को जन्म दिया",
+      "english": "Bharadwaja, the son of Bṛhaspati, was very famous. Svaratha gave birth to Brihaspati in a beautiful woman and Gautama",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8c2ef4201e9a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 109,
       "sanskrit": "औरसांगिरसः पुत्राः सुरूपायां विजज्ञिरे । आधार्यायुर्द्दनुर्दक्षो दमः प्राणस्त थैव च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "औरसांगिरस के पुत्र सुरूपा से पैदा हुए। जीवन का आधार धनुष है, कौशल है, संयम है और जीवन शक्ति भी है।",
+      "english": "The sons of Aurāsāṅgirasa were born to Surupā. The basis of life is the bow, the skilful, the restraint, and also the life-force.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "54b0a88c09bf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 110,
       "sanskrit": "हविष्यांश्च हविष्णुश्च ऋतः सत्यश्च ते दश । अयास्याश्चप्युतथ्याश्च वामदेवास्तथौशिजाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दस हविष्य, हविष्णु, ऋत और सत्य हविष्य के दस पुत्र हैं। अयस्य और उतथ्य के पुत्र वामदेव और उशिज भी थे",
+      "english": "The ten Haviṣyas, Haviṣṇu, Ṛta and Satya are the ten sons of Haviṣya. The sons of Ayasya and Uthathya were Vamadevas and also Ushijas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "30d9b36b776b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 111,
       "sanskrit": "भारद्वाजाः सांकृतयो गर्गाः कण्वरथीतराः । मुद्गला विष्णुवृद्धाश्च हरिताः कपयस्तथा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भारद्वाज, सांकृती, गर्ग और कंवरथी के अन्य। मुद्गलस विष्णुवृद्ध और हरे वानर",
+      "english": "The Bhāradvājas, the Sankṛtis, the Gargas and the others of Kanvarathī. Mudgalas Visnuvrddha and green monkeys",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "47a06c8a96c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 112,
       "sanskrit": "तथा रूक्षभरद्वाजा आर्षभाः कितवस्तथा । एते चाङ्गिरसां पक्षा विज्ञेया दश पञ्च च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसी प्रकार रुक्ष, भारद्वाज, ऋषभ और कितव भी मारे गये। अंगिरस के इन पंद्रह स्कंधों को समझना होगा",
+      "english": "Similarly, the Rukṣa, Bharadvāja, Ārṣabha and Kitava were also killed. These fifteen wings of Angirasa are to be understood",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7b4025e3fafb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 113,
       "sanskrit": "ऋष्यन्तरेषु वै बाह्या बहवोङ्गिरसः स्मृताः । मरीचेरपि वक्ष्यामि भेद मुत्तमपूरुषम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अन्य ऋषियों में अनेक बाह्य अंगिराओं का उल्लेख मिलता है। मैं मारीच और भगवान के बीच अंतर का भी वर्णन करूंगा",
+      "english": "Among the other sages, many external Aṅgirās are mentioned. I shall also describe the distinction between Maricha and the Supreme Personality of Godhead",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "74003d90b66f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 114,
       "sanskrit": "यस्यान्ववाये संभूतं जगत्स्थावरजङ्गमम् । मरीचिरापश्चकमे नाभिध्यायन्प्रजेप्सया॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्माण्ड, चल और अचल, भगवान के सर्वोच्च व्यक्तित्व के प्रभाव में बनाया गया था। मरीचि ने पुत्र प्राप्ति की इच्छा से जल का ध्यान नहीं किया",
+      "english": "The universe, movable and immovable, was created under the influence of the Supreme Personality of Godhead. Marichi did not meditate on the waters desiring to have a son",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e52630aa10a4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 115,
       "sanskrit": "पुत्रः सर्वगुणोपेतः प्रजावान्प्रभवेदिति । संयुज्यात्मानमेवन्तु तपसा भावितः प्रभुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वगुणसंपन्न पुत्र ही वंशधर बनेगा। लेकिन इस प्रकार स्वयं को स्वयं से एकजुट करके, तपस्या द्वारा भगवान का ध्यान किया जाता है।",
+      "english": "A son endowed with all virtues will become a progenitor. But thus uniting himself to himself, the Lord is meditated upon by austerities.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "97a7af98635e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 116,
       "sanskrit": "आहताश्च ततः सर्वा आपः समभवंस्तदा । तासु प्रणिहितात्मानमेकं सोऽजनयत्प्रभुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब सभी जल प्रभावित होकर एक हो गए, उनसे जुड़कर भगवान (ब्रह्मा) ने उनमें से एक को जन्म दिया",
+      "english": "Then all the waters were struck and became one Attached to them the lord (Brahma) gave birth to one of them",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b63145be55fa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 117,
       "sanskrit": "पुत्रमप्रतिमं नाम्नारिष्टनेमिं प्रजापतिम् । पुत्रं मरीचिस्तपसि निरतः सोऽप्स्वतीतपत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनका ब्रह्माण्ड का रचयिता अरिष्टनेमि नामक एक अतुलनीय पुत्र था। मरीचि ने एक पुत्र को जन्म दिया जो तपस्या में लीन था और जल में तपस्या कर रहा था",
+      "english": "He had an incomparable son named Arishtanemi, the creator of the universe. Marichi gave birth to a son who was engaged in austerities and performed austerities in the waters",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0f387fc1a77c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 118,
       "sanskrit": "प्रध्याय हि सतीं वाचं पुत्रार्थी सरिरे स्थितः । सप्तवर्षसहस्राणि ततः सोऽप्रतिमोऽभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान के सत्य वचनों पर ध्यान करने के बाद वह पुत्र की तलाश में नदी में खड़ा हो गया। फिर वह सात हजार वर्ष तक अतुलनीय हो गया",
+      "english": "After meditating on the true words of the Lord, he stood in the river seeking a son. Then he became incomparable for seven thousand years",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c91247f3b6a9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 119,
       "sanskrit": "कश्यपः सवितुर्विद्वांस्तेजसा ब्रह्मणा समः । मन्वन्तरेषु सर्वेषु ब्रह्मणोंऽशेन जायते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कश्यप सूर्य के विद्वान थे और तेज में ब्रह्मा के समान थे, सभी मन्वंतरों में वे ब्राह्मण के अंश से पैदा हुए थे।",
+      "english": "Kaśyapa was a learned man of the sun and equal to Brahmā in effulgence In all the Manvantaras he is born by a part of Brahman.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7e9a4bf7e4c5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 120,
       "sanskrit": "कन्यानिमित्तमत्युक्तो दक्षेण कुपितः प्रभुः । अपिबत्स तदा कश्यं कश्यं मद्यमिहोच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब दक्ष ने अपनी पुत्री के लिए यह बात उनसे कही तो भगवान क्रोधित हो गए, फिर किसने कौन सी मदिरा पी, इसका वर्णन यहां किया गया है।",
+      "english": "When Dakṣa told him this for the sake of his daughter the lord became angry Who then drank what liquor is said here",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5a49d8a46455",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 121,
       "sanskrit": "हास्ये कशिर्हि विज्ञेयो वाङ्मनः कश्यमुच्यते । कश्यं मद्यं स्मृतं विप्रैः कश्यपानां तु कश्यपः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हँसी में काशी, वाणी और मन में काशी ही समझना है। ब्राह्मणों में कश्यमा को मदिरा कहा गया है और कश्यपों में कश्यप को।",
+      "english": "In laughter, Kashi is to be understood as Kashi in speech and mind. Kasyama is said by the brahmins to be the liquor, and Kasyapa among the Kasyapas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4535d4f4aa2b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 122,
       "sanskrit": "कशेति नाम यद्वाचो वाचा क्रूरमुदात्दृतम् । दक्षाभिशप्तः कुपितः कश्यपस्तेन सोऽभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "\"काशे\" और \"काशे\" शब्द क्रूर तरीके से बोले गए थे। दक्ष के शाप से कश्यप क्रोधित हो गये",
+      "english": "The words “Kaśe” and “Kaśe” were uttered in a cruel manner. Cursed by Daksha Kasyapa became enraged",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "81b4b639e8d4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 123,
       "sanskrit": "तस्माच्च कश्यपायोक्तो ब्रह्मणा परमेष्ठिना । तस्मै प्राचेतसो दक्षः कन्यास्ताः प्रत्यपादयत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए परमपिता परमेश्वर ब्रह्मा ने कश्यप मुनि को निर्देश दिया। प्रचेता को दक्ष ने अपनी पुत्रियाँ प्रदान कीं",
+      "english": "Therefore Lord Brahmā, the Supreme Personality of Godhead, instructed Kaśyapa Muni. Daksha of Pracheta bestowed his daughters on him",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b16de5c9c484",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 124,
       "sanskrit": "सर्वाश्च ब्रह्मवादिन्यः सर्वा वै लोकमातरः । इत्येतमृषिसर्गं तु पुण्यं यो वेद वारुणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये सभी ब्रह्म-वादिनियाँ हैं और ये सभी जगत् की माताएँ हैं। वह जो ऋषि वरुण की इस पवित्र रचना को जानता है",
+      "english": "All of them are Brahma-vadinis and all of them are mothers of the world. He who knows this sacred creation of the sage Varuna",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a30feaaa33bf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 125,
       "sanskrit": "आयुष्मान्पुण्यवाञ्छुद्धः सुखमाप्नोति शाश्वतम् । धारणाच्छ्रवणाद्वापि सर्वपापैः प्रमुच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह दीर्घायु होता है, पवित्र होता है, शुद्ध होता है और शाश्वत सुख प्राप्त करता है। इसके ध्यान या श्रवण से वह सभी पापों से मुक्त हो जाता है।",
+      "english": "He lives a long life, is pious and is purified and attains eternal happiness. By meditation or by hearing it he is freed from all sins.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1d11a4049a18",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 126,
       "sanskrit": "इति श्रीब्रह्माण्डे महापुराणे वायुप्रोक्ते मध्यभागे तृतीय उपोद्धातपादे ऋषिसर्गवर्णनं नाम प्रथमोऽध्यायः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार वायु द्वारा उच्चारित श्रीब्रह्माण्ड पुराण के मध्य भाग में, तीसरे उपोद्धपाद में ऋषियों की सृष्टि के वर्णन का प्रथम अध्याय है।",
+      "english": "Thus in the Śrībrahmaṇḍa, the great Purāṇa, spoken by the wind, in the middle part, in the third Upoddhatapada, there is the first chapter entitled the description of the creation of the sages.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "379444362f04",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T14:46:05.423Z"
 }
