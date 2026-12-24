@@ -490,9 +490,11 @@
     {
       "shlokaNum": 54,
       "sanskrit": "त्वं भूमिः सर्वभूतानां प्राणाः प्राणवतां तथा । धीः श्रीः कान्तिः क्षमा शान्तिः श्रद्धा मेधा धृतिः स्मृतिः॥",
-      "hindi": "",
+      "hindi": "आप पृथ्वी हैं, सभी जीवित प्राणियों की जीवन शक्ति हैं, और सभी जीवित प्राणियों की जीवन शक्ति हैं। बुद्धि, समृद्धि, तेज, क्षमा, शांति, विश्वास, बुद्धि, धैर्य, स्मृति।",
       "english": "You are the earth, the life force of all living beings, and the life force of all living beings. Intelligence, prosperity, radiance, forgiveness, peace, faith, intelligence, patience, memory.",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "323d4539355b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
@@ -1026,5 +1028,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T14:24:43.447Z"
+  "lastTranslatedAt": "2026-12-24T14:29:45.114Z"
 }

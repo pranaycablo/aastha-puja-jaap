@@ -7,869 +7,1116 @@
   "sourceTitle": "ब्रह्मपुराणम्/अध्यायः ४",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T09:48:35.756Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 123,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "पृथुमारभ्य सर्व्वदेवदानवादीनां राज्याभिषेक-वर्णनम् लोमहर्षण उवाच अभिषिच्याधिराजेन्द्रं पुथुं वैन्यं पितामहः। ततः क्रमेण राज्यानि व्यादेष्टुमुपचक्रमे।। ४.१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथु से लेकर सभी देवताओं और राक्षसों के राज्याभिषेक का वर्णन, पितामह लोमहर्षण ने, राजाओं के राजा वैन्य, पुथु का राज्याभिषेक करने के बाद कहा। फिर उसने धीरे-धीरे राज्यों का विस्तार करना शुरू किया। 4.1 ..",
+      "english": "Description of the coronation of all the gods and demons, beginning with Prithu, Lomaharshana, the grandfather, said after coronating Puthu, the king of kings, Vainya. Then he gradually began to expand the kingdoms. 4.1 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ffbc206e8a07",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "द्विजानां वीरुधां चैव नक्षत्रग्रहयोस्तथा। यज्ञानां तपसां चैव सोमं राज्येऽभ्यषेचयत्।। ४.२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मणों के वृक्ष और तारे तथा ग्रह उन्होंने यज्ञ और तपस्या करके सोम को राज्य में स्थापित किया 4.2॥",
+      "english": "The trees of the brahmins and the stars and planets He installed Soma in the kingdom after performing sacrifices and austerities 4.2 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e2ee5afbec47",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "अपां तु वरुणं राज्ये राज्ञां वैश्रवणं पतिम्। आदित्यानां तथा विष्णुं वसूनामथ पावकम्।। ४.३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जल के साम्राज्य में वरुण और राजाओं के स्वामी वैश्रवण, सूर्यों में विष्णु और वसुओं में अग्नि हैं। 4.3 ..",
+      "english": "Varuna in the kingdom of the waters and Vaishravana the lord of kings and Vishnu among the suns and fire among the Vasus. 4.3 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "07b21053c76c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "प्रजापतीनां दक्षं तु मरुतामथ वासवम्। दैत्यानां दानवानां वै प्रह्लादमितौजसम्।। ४.४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रजापतियों में दक्ष और मरुतों में वसाव थे। दैत्यों और राक्षसों में अतुलनीय पराक्रम वाले प्रह्लाद 4.4।।",
+      "english": "Daksha among the Prajapatis and Vasava among the Maruts. Prahlada of immeasurable prowess among the giants and demons 4.4 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0230ab1ab9b3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "वैवस्वतं पितॄणाञ्च यमं राज्येऽभ्यषेचयत्। यक्षाणां राक्षसानाञ्च पार्थिवानां तथैव च ।। ४.५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने यक्षों और राक्षसों के बीच और पृथ्वीवासियों के बीच भी अपने पूर्वजों के वैवस्वत और यम को राज्य में स्थापित किया।",
+      "english": "He installed Vaivasvata and Yama of the ancestors in the kingdom among the yakshas and rakshasas and also among the earthlings 4.5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "deee2a44529d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "सर्व्वभूतपिशाचानां गिरीशं शूलपाणिनम्। शैलानां हिमवन्तञ्च नदीनामथ सागरम्।। ४.६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सभी प्राणियों और राक्षसों के स्वामी, पर्वत स्वामी, भाला धारण किए हुए। पर्वतों में हिमालय और नदियों में सागर 4.6।।",
+      "english": "Lord of all beings and demons, the mountain lord, holding a spear. The Himalayas among the mountains and the ocean among the rivers 4.6 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "05a129cabed4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "गंधर्व्वभूतपिधिपतिं चक्रे चित्ररथं प्रभुम्। नागानां वासुकिं चक्रे सर्पाणामथ तक्षकम्।। ४.७ ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने चित्ररथ को गंधर्वों और भूतों का स्वामी बनाया, उन्होंने नागों में वासुकि को और नागों में तक्षक को बनाया 4.7।",
+      "english": "He made Chitraratha the lord of the gandharvas and ghosts He made Vasuki among the serpents and Takshaka among the serpents 4.7.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "acba7274ac42",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "वारणानां तु राजानमैरावतमथादिशत्। उच्चैः श्रवसमश्वानां गरुडञ्चैव पक्षिणाम्।। ४.८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब उसने हाथियों के राजा मैरावत को घोड़ों की तीव्र ध्वनि और पक्षियों की गरुड़ ध्वनि 4.8 का आदेश दिया।",
+      "english": "Then he ordered Mairavata the king of the elephants The loud sounds of the horses and the eagles of the birds 4.8 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "103ba65fa95e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "मृगाणामथ शाद्र्दूलं गोवृषन्तु गवां पतिम्। वनस्पतीनां राजानं प्लक्षमेवाभ्यषेचयत्।। ४.९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और हिरनों में टिड्डा, और गायों में बैल, गायों का स्वामी। उन्होंने प्लक्ष को वृक्षों के राजा के रूप में स्थापित किया। 4.9।।",
+      "english": "And among the deer, the grasshopper, and among the cows, the bull, the lord of the cows. He installed Plaksha as king of the trees 4.9 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dfb20a78d95a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "एवं विभज्य राज्यानि क्रमेणैव पितामहः। दिशां पालानथ ततः स्थापयामास स प्रभुः।। ४.१० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार दादाजी ने राज्यों का क्रमानुसार विभाजन कर दिया। तब भगवान ने दिशाओं के संरक्षक नियुक्त किये। 4.10।।",
+      "english": "Thus the grandfather divided the kingdoms in order. Then the lord appointed the guardians of the directions 4.10 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "00e2ee958856",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "पूर्व्वस्यां दिशि पुत्रं तु वैराजस्य प्रजापतेः। दिशः पालं सुधन्वानं राजानं सोऽभ्यषेचयत्।। ४.११ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पूर्व दिशा में, वैराजा के पुत्र, निर्माता। उन्होंने सुधन्वा को राजा नियुक्त किया जो दिशाओं पर शासन करेगा। 4.11 ..",
+      "english": "In the eastern direction, the son of Vairaja, the creator. He installed Sudhanva as king who would rule the directions. 4.11 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7bb927582154",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "दक्षिणस्यां दिशि तथा कद्र्दमस्य प्रजापतेः। पुत्रं शङ्खपदं नाम राजानं सोऽभ्यषेचयत् ।। ४.१२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और दक्षिणी दिशा में, कद्रदामा, निर्माता की। उन्होंने अपने पुत्र शंखपाद को राजा बनाया।4.12।",
+      "english": "and in the southern direction, of Kadrdama, the creator. He installed his son Śaṅkhapada as king 4.12 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ceef1ae17cd7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "पश्चिमस्यां दिशि तथा रजसः पुत्रच्युतम्। केतुमन्तं महात्मानं राजानं सोऽभ्यषेचयत्।। ४.१३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और पश्चिम दिशा में राजस का पुत्र, जो गिर गया। उन्होंने महान केतुमंत को राजा के रूप में स्थापित किया। 4.13।।",
+      "english": "and in the western direction, the son of Rajas, who fell. He installed the great Ketumanta as king 4.13 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0e77631b7afb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "तथा हिरण्यरोमाणं पर्ज्जन्यस्य प्रजापतेः। उदीच्यां दिशि दुर्द्धर्षराजानं सोऽभ्यषेचयत्।। ४.१४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और निर्माता पार्जन्य के सुनहरे बाल। उन्होंने दुर्धर्ष को उत्तरी राज्य में राजा के रूप में स्थापित किया। 4.14।।",
+      "english": "and the golden hair of Parjanya, the creator. He installed Durdharsha as king in the northern kingdom 4.14 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e3891328ed7b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "तैरियं पृथिवी सर्व्वा सप्तद्वीपा सपत्तना। यथाप्रदेशमद्यापि धर्म्मेण प्रतिपाल्यते ।। ४.१५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संपूर्ण पृथ्वी अपने सात द्वीपों और नगरों सहित तैर रही है, यह अभी भी इस क्षेत्र में धार्मिकता द्वारा कायम है। 4.15.",
+      "english": "The whole earth is floated with its seven islands and cities It is still maintained by righteousness as it is in the region. 4.15.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b7a3d1be61b4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "राजसूयाभिषिक्तस्तु पृथुरेतैर्नराधिपैः। वैददृष्टेन विधिना राजा राज्ये नराधिपः।। ४.१६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन राजाओं द्वारा पृथु को राजसूय यज्ञ के लिए पवित्र किया गया था। चिकित्सकों द्वारा बताई गई विधि के अनुसार राजा ही राज्य में मनुष्यों का स्वामी होता है। 4.16।।",
+      "english": "Prithu was consecrated by these kings for the Rajasuya sacrifice The king is the lord of men in the kingdom according to the method prescribed by the physicians 4.16 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2be7f8fbcc7f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "ततो मन्वन्तरेऽतीते चाक्षुषेऽमिततेजसि। वैवस्वताय मनवे पृथिव्यां राज्यमादिशत्।। ४.१७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर, मनु के निधन के बाद, अदृश्य में, अथाह दीप्तिमान। उन्होंने मनु वैवस्वत को पृथ्वी का राज्य दिया 4.17।",
+      "english": "Then, after the passing of the Manus, in the invisible, immeasurably effulgent. He gave the kingdom of the earth to Manu Vaivasvata 4.17 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "df56bb064aad",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "तस्य विस्तरमाख्यास्ते मनोर्वैवस्वतस्य ह। भवतां चातुकूल्याय यदि श्रोतुमिहेच्छथ।। ४.१८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसका विवरण मनु और वैवस्वत ने वर्णित किया है। यदि आप इसे अपने आकर्षण के लिए यहां सुनना चाहते हैं 4.18।।",
+      "english": "The details of that are described by Manu and Vaivasvata. If you wish to hear it here for your charm 4.18 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2041e42e0c7f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "महदेतदधिष्ठानं पुराणे तदधिष्ठितम्। मुनय ऊचुः विस्तरेण पृथोर्जन्म लोमहर्षण कीर्त्तय। यथा महात्मना तेन दुग्धा वेयं वसुन्धरा।। ४.१९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस महान धाम का वर्णन पुराणों में मिलता है। ऋषियों ने कहा: हे रोंगटे खड़े करने वाले, हमें पृथा के जन्म के बारे में विस्तार से बताओ। जिस प्रकार उस महान आत्मा द्वारा इस पृथ्वी को दुह लिया गया।।4.19।।",
+      "english": "This great abode is situated in the Puranas. The sages said: Tell us in detail the birth of Pritha, O hair-raising one. Just as this earth was milked by that great soul 4.19 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4ef9e728a004",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "यथा वापि नृभिर्दुग्धा यथा देवैर्महर्षिभिः। यथा दैत्यैश्च नागैश्च यथा यक्षैर्यथा द्रुमैः।। ४.२० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "या जैसे इसे मनुष्यों द्वारा, देवताओं और महान ऋषियों द्वारा दुहा गया था। जैसे राक्षस और नाग, यक्ष और वृक्ष। 4.20 ..",
+      "english": "Or as it was milked by men as by gods and great sages. Just as the demons and serpents, the yakshas and the trees. 4.20 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aae86d19ab2e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "यथा शैलैः पिशाचैश्च वक्तुमर्हसि सुब्रत। वत्सक्षीरविशेषांश्च दोग्धारं चानुपूर्व्वशः।। ४.२१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे सुब्रत तुम्हें पहाड़ों और शैतानों से बात करनी चाहिए उन्होंने बछड़ों को भी विशेष दूध दिया और उन्हें क्रम से दूध पिलाया 4.21।",
+      "english": "O Subrata you should speak to mountains and devils They also gave special milk to the calves and milked them in order 4.21 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e23bf27e394e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "तेषां पात्रविशेषांश्च वक्तुमर्हसि सुब्रत। वत्सक्षीरविशेषांश्च दोग्धारं चानुपूर्व्वशः।। ४.२२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे सुब्रत आप मुझे उनके पात्रों का विवरण भी बतायें। उन्होंने बछड़ों को विशेष दूध भी दिया और उन्हें 4.22 के क्रम में दूध पिलाया।",
+      "english": "O Subrata you should also tell me the particulars of their characters. They also gave special milk to the calves and milked them in order 4.22 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9b9f8066460f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "यस्माच्च कारणात् पाणिर्व्वेणस्य मथितः पुरा। क्रुर्द्धर्महर्षिभिस्तात कारणं तच्च कीर्त्तय।। ४.२३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और पूर्व में किस कारण से वीणा का हाथ कुचला गया था। हे प्रिय पुत्र मुझे धर्मात्मा मुनियों के क्रोध का कारण बताओ 4.23।",
+      "english": "And for what reason the hand of the veena was crushed in the past. O dear son tell me the reason for the anger of the sages of righteousness 4.23 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6794cb6041de",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "लोमहर्षण उवाच श्रृणुध्वं कीर्त्तयिष्यामि पृथोर्वैण्यस्य विस्तरम्। एकाग्राः प्रयताश्चैवपुण्यार्थ वै द्विजर्षभाः।। ४.२४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोमहर्षण ने कहा: सुनो, मैं पृथु के वैन्य का विवरण सुनाता हूँ। श्रेष्ठ ब्राह्मण योग्यता के लिए एकाग्र और परिश्रमी थे। 4.24 ..",
+      "english": "Lomaharshana said: Listen, I shall relate the details of Prithu's Vainya. The best of the brahmins were concentrated and diligent for the sake of merit. 4.24 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4f46a2162a94",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "नाशुचेः क्षुद्रमानसो नाशिष्यस्याव्रतस्य च। कीर्त्तयेयमिदं विप्राः कृतघ्नायाहिताय च।। ४.२५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह न अपवित्र है, न क्षुद्र बुद्धि का है, न शिष्य है, न व्रतधारी है। हे ब्राह्मणों, मैं कृतघ्नों के हित के लिए इसका पाठ करूंगा। 4.25।।",
+      "english": "He is not impure, of a petty mind, nor of a disciple, nor of a vow. O brahmins I shall recite this for the benefit of the ungrateful 4.25 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3d38f8e33d5e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "स्वर्ग्य यशस्यमायुष्यं धन्यं वेदैश्च सम्मितम्। रहस्यमृषिभिः प्रोक्तं श्रृणुध्वं वै यथातथम्।। ४.२६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "स्वर्ग, प्रसिद्धि, दीर्घायु, सौभाग्य और वेदों के साथ समानता। 4.26 ऋषियों द्वारा बताये गये रहस्यों को विस्तारपूर्वक सुनो।",
+      "english": "Heaven, fame, longevity, blessedness and equality with the Vedas. Listen to the secrets told by the sages in detail 4.26.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c367c2dcffae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "यश्चेमं कीर्त्तयेन्नित्यं पृथोर्वैण्यस्य विस्तरम्। ब्राह्मणेभ्यो नमस्कृत्य न स शोचेत्कृताकृतम्।। ४.२७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और जो पृथु के वैन्य के इस विवरण का प्रतिदिन पाठ करता है। उसे ब्राह्मणों को प्रणाम करना चाहिए तथा अपने किये पर पछतावा नहीं करना चाहिए। 4.27।।",
+      "english": "And he who daily recites this detail of the Vainya of Prithu. He should offer obeisances to the brahmins and not regret what he has done 4.27 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c00cecda24bf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "आसीद्धर्म्मस्य संगोप्ता पूर्व्वमत्रिसमः प्रभुः। अत्रिवंशे समुत्पन्नस्त्वङ्गो नाम प्रजापतिः।। ४.२८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अतीत में अत्रि के समान एक भगवान थे जो धर्म के रक्षक थे अत्रि के वंश में श्वांग नामक एक प्रजापति पैदा हुए थे। 4.28 ।।",
+      "english": "There was a lord equal to Atri in the past who was the protector of righteousness In the dynasty of Atri was born a Prajapati named Svanga. 4.28 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1261db3d2ade",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "तस्य पुत्रोऽभवद्वेणो नात्यर्थं धर्म्मकोविदः। जातो मृत्युसुतायां वै सुनीथायां प्रजापतिः।। ४.२९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनका वेन नामक एक पुत्र था जो धार्मिक मामलों में बहुत अच्छा पारंगत नहीं था, प्रजापति का जन्म मृत्यु 4.29 की पुत्री सुनीथा से हुआ था।",
+      "english": "He had a son named Vena who was not very well versed in religious matters Prajapati was born to Sunitha the daughter of Death 4.29 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d4e22615f817",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "स मातामहदोषेण तेन कालात्मजात्मजः। स्वधर्म्मं पृष्ठतः कृत्वा कामलोभेष्ववर्त्तत।। ४.३० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अपने दादा की गलती से वह कला के पुत्र के रूप में पैदा हुआ। उसने अपने कर्तव्य से मुंह मोड़ लिया और वासना और लालच में लिप्त हो गया। 4.30 ..",
+      "english": "By the fault of his grandfather he was born the son of Kala He turned his back on his own duty and indulged in lust and greed. 4.30 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "db806d00d4d1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "मर्य्यादां भेदयामास धर्म्मोपेतां स पार्थिवः। वेदधर्म्मानतिक्रम्य सोऽधर्म्मनिरतोऽभवत्।। ४.३१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राजा ने धर्म की सीमाओं को तोड़ दिया, उसने वेदों के धार्मिक कर्तव्यों का उल्लंघन किया और अधर्म में शामिल हो गया। 4.31 ।।",
+      "english": "The king broke the boundaries of righteousness He transgressed the religious duties of the Vedas and became involved in irreligion. 4.31 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6b810166b760",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "निःस्वाध्यायवषट्काराः प्रजास्तस्मिन् प्रजापतौ। प्रवृत्तं न पपुः सोमं हुतं यज्ञेषु देवताः।। ४.३२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस प्रजापति में प्रजा विद्या और वषट्कर से रहित थी। यज्ञ में चढ़ाए गए चंद्रमा की सगाई होने पर देवताओं ने उसका पान नहीं किया। 4.32.",
+      "english": "The people were without study and Vashatkara in that Prajapati. The gods did not drink the moon offered in the sacrifices when it was engaged. 4.32.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ccff461f1c79",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "न यष्टव्यं न होतव्यमिति तस्य प्रजापतेः। आसीत् प्रतिज्ञा क्रूरेयं विनाशं प्रत्युपस्थिते।। ४.३३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कि सृष्टिकर्ता को बलिदान या बलिदान नहीं देना चाहिए। यह क्रूर प्रतिज्ञा तब की गई थी जब विनाश आसन्न था। 4.33।।",
+      "english": "That the Creator should not sacrifice or offer sacrifices. This cruel promise was made when destruction was imminent 4.33 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e0d79716f87e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "अहमिज्यश्च यष्टा च यज्ञश्चेति भृगूद्वह। मयि यज्ञो विधातव्यो मयि होतव्यमित्यपि।। ४.३४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे भृगुश्रेष्ठ, मैं यज्ञकर्ता, यज्ञकर्ता और बलिदानी हूँ। मुझमें ही यज्ञ किया जाना चाहिए और मुझमें ही अर्पण किया जाना चाहिए। 4.34.",
+      "english": "I am the sacrifice, the sacrificer, and the sacrifice, O best of the Bhrigus. A sacrifice should be performed in Me and an offering should be made in Me. 4.34.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "49eea437b974",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "तमतिक्रान्तमर्य्यादमाददानमसाम्प्रतम्। ऊचुर्महर्षयः सर्व्वे मरीचिप्रमुखास्तदा ।। ४.३५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने वर्तमान की सीमाएं लांघ दी हैं. तब मरीचि आदि सभी महर्षियों ने उन्हें इस प्रकार संबोधित किया 4.35।",
+      "english": "He has exceeded the limits of the present. Then all the great sages headed by Marichi addressed them as follows 4.35 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c558e80e5e17",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "वयं दीक्षां प्रवेक्ष्यामः संवत्सरगणान् बहून्। अधर्म्मं कुरु मा वेण एष धर्म्मः सनातनः।। ४.३६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हम कई वर्षों तक दीक्षा में प्रवेश करेंगे। अधर्म मत करो, वेना मत करो, यही शाश्वत धर्म है। 4.36.",
+      "english": "We will enter into initiation for many hosts of years. Do not do unrighteousness, do not Vena, this is the eternal righteousness. 4.36.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b0ea76e0197c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "निधनेऽत्रेः प्रसूतस्त्वं प्रजापतिरसंशयम्। प्रजाश्च पालयिष्येऽहमितीह समयः कृतः।। ४.३७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आप निस्संदेह अत्रि की मृत्यु के समय उत्पन्न हुए विधाता थे। मैंने यहां वादा किया है कि मैं लोगों का ख्याल रखूंगा 4.37.",
+      "english": "You were undoubtedly the creator born at the death of Atri. I have made a promise here that I will take care of the people 4.37.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "92eab3a9e2dc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "तांस्तथा ब्रुवतः सर्वामहर्षिनब्रवीत्तदा। वेणः प्रहस्य दुर्ब्बुद्धिरिममर्थमनर्थवित्।। ४.३८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब वे इस प्रकार बोल रहे थे तो उन्होंने सभी महान ऋषियों को संबोधित किया। वेना इस मूर्ख व्यक्ति पर हँसी, जो इस अर्थ के बारे में कुछ भी नहीं जानता था। 4.38।।",
+      "english": "While they were thus speaking he addressed all the great sages Vena laughed at this foolish man who knew nothing about this meaning 4.38 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "54222d39052a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "वेण उवाच स्रष्टा धर्म्मस्य कश्चान्यः श्रोतव्यं कस्य वा मया। श्रुतवीर्य्यतपः सत्यैर्मया वा कः समो भुवि।। ४.३९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेन ने कहा कि धर्म का रचयिता और कौन है और मुझे किसकी बात सुननी चाहिए जो पृथ्वी पर तप और सत्य सुनने में मेरे समान है 4.39।",
+      "english": "Vena said Who else is the creator of righteousness and whom should I listen to Who on earth is equal to me in hearing prowess austerities and truths 4.39.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "154faa4da0bd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "प्रभवं सर्व्वभूतानां धर्म्माणां च विशेषतः। सम्मूढा न विदुर्नूनं भवन्तो मां विचेतसः।। ४.४० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "समस्त प्राणियों की और विशेषकर धर्म की उत्पत्ति | निश्चय ही तुम भ्रमित और बेहोश हो और मुझे नहीं जानते। 4.40 .",
+      "english": "The origin of all beings and especially of Dharma. Surely you are deluded and unconscious and do not know Me. 4.40 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cfa84da21ac7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "इच्छन् दहेयं पृथिवीं प्लावयेयं जलैस्तथा। द्यां वै भुवं च रुन्धेयं नात्र कार्य्या विचारणाः।। ४.४१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "काश मैं पृथ्वी को जलाकर उसमें पानी भर देता। मैं आकाश और पृथ्वी को बन्द कर दूँगा, इसके बारे में सोचने की कोई आवश्यकता नहीं है। 4.41।।",
+      "english": "I wish I could burn the earth and flood it with water. I shall close the heavens and the earth There is no need to think about it 4.41 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e61acd7ca452",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "यदा न शक्यते मोहादवलेपाच्च पार्थिवः। अपनेतुं तदा वेणस्ततः क्रुद्धा महर्षयः।। ४.४२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब पृथ्वी का भ्रमर और मलहम बनना संभव नहीं है। तब महर्षियों ने क्रोधित होकर वेन को हटा दिया 4.42।।",
+      "english": "When it is not possible for the earth to become deluded and ointment. Then the great sages were enraged to remove Vena 4.42 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "34cf41d3b038",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "तं निगृह्य महात्मानो विस्फुरन्तं महाबलम्। ततोऽस्य सव्यमूरुं ते ममन्थुर्जातमन्यवः।। ४.४३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महात्माओं ने काँपते हुए पराक्रमी योद्धा को रोका, फिर क्रोध में आकर उसकी बायीं जाँघ को रगड़ा 4.43॥",
+      "english": "The great souls restrained the trembling mighty warrior Then in anger they rubbed his left thigh 4.43 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "718b0e104bea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "तस्मिन्निर्मथ्यमाने वै राज्ञ ऊरौ तु जज्ञिवान्। ह्रस्वोऽतिमात्रः पुरुषः कृष्णश्चेति बभूव ह।। ४.४४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब उसे कुचला जा रहा था तो राजा की जांघें पैदा हो गईं, वह आदमी छोटा हो गया और बहुत छोटा और काला हो गया। 4.44 ..",
+      "english": "While he was being crushed the king's thighs were born The man became short and very small and dark. 4.44 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6ca8700b9516",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "स भीतः प्राञ्जलिर्भूत्वा तस्थिवान् द्विजसत्तमाः। तमत्रिर्विह्वलं दृष्ट्वा निषीदेत्यब्रवीत्तदा।। ४.४५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणश्रेष्ठ वह वहां हाथ जोड़कर भयभीत खड़ा था, उसे उत्तेजित देखकर अत्रि ने उससे कहा कि बैठ जाओ 4.45।",
+      "english": "O best of brahmins he stood there frightened with folded hands Seeing him agitated Atri said to him to sit down 4.45 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "eda211b66508",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "निषादवंशकर्त्ताऽसौ बभूव वदतां वराः। धीवरानसृजच्चापि वेणकल्मषसम्भवान्।। ४.४६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह निषाद वंश के संस्थापक बने और सर्वश्रेष्ठ वक्ता थे। उन्होंने मछुआरे भी बनाए जो बांस के दाग से पैदा हुए थे। 4.46.",
+      "english": "He became the founder of the Nishada dynasty and was the best of speakers. He also created fishermen who were born of the stain of the bamboo. 4.46.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cf26e1793624",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "ये चान्ये विन्ध्यनिलयास्तथा पर्व्वतसंश्रयाः। अधर्म्मरुचयो विप्रास्ते तु वेणकल्मषाः।। ४.४७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और वे अन्य जो विंध्य में रहते हैं और जो पहाड़ों में शरण लेते हैं। ये ब्राह्मण अधर्म के शौकीन हैं और वीणा के दाग से रंगे हुए हैं 4.47.",
+      "english": "and those others who dwell in the Vindhyas and who take refuge in the mountains. These brahmins are fond of irreligion and are stained with the stains of the veena 4.47.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1076c414b159",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "ततः पुनर्महात्मानः पाणिं वेणस्य दक्षिणम्। अरणीमिव संरब्धा ममन्थुर्जातमन्यवः।। ४.४८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर महापुरुषों ने बाँसुरी का दाहिना हाथ थाम लिया। वे क्रोधित थे और जंगल की तरह भड़क उठे। 4.48 ।।",
+      "english": "Then again the great men held the right hand of the flute. They were furious and stirred up like a forest. 4.48 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9675b54572d6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "पृथुस्तस्मात् समुत्पन्नः कराज्ज्वलनसन्निभः। दीप्यमानः स्ववपुषा साक्षादग्निरिव ज्वलम्।। ४.४९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथु, जिसके हाथ आग की लपटों के समान थे, उसके पास से उठा। उनका शरीर स्वयं प्रज्वलित अग्नि के समान चमक रहा था 4.49।",
+      "english": "Pruthu, whose hands were like flames, rose from him. He was glowing with his body like a blazing fire itself 4.49.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9fd9be100bb3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "अथ सोऽजगवं नाम धनुर्गृह्य महारवम्। शरांश्च दिव्यान् रक्षार्थं कवचं च महाप्रभम्।। ४.५० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब उसने अजगव नाम का धनुष उठाया और बड़े जोर से आवाज करने वाला धनुष, सुरक्षा के लिए दिव्य बाण और अत्यंत वैभवशाली ढाल बनाई। 4.50 ..",
+      "english": "Then he took up a bow named Ajagava and made a loud noise and divine arrows for protection and a shield of great splendour. 4.50 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bf2938f9befb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "तस्मिन् जातेऽथ भूतानि सम्प्रहृष्टानि सर्व्वशः। समापेतुर्महाभागा वेणस्तु त्रिदिवं ययौ।। ४.५१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब उनका जन्म हुआ तो सभी प्राणी प्रसन्न हुए, सबसे भाग्यशाली लोग आये और वेना 4.51 स्वर्ग चली गयी।",
+      "english": "When he was born all beings were delighted The most fortunate ones arrived and Vena went to heaven 4.51.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6c77910bfed9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "समुत्पन्नेन भो विप्राः सत्पुत्रेण महात्मना। त्रातः स पुरुषव्याघ्रः पुन्नाम्नो नरकात्तदा।। ४.५२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों, एक महान आत्मा से उत्पन्न महान पुत्र द्वारा तब पुन्ना नामक नर बाघ को नरक से बचाया गया। 4.52।।",
+      "english": "O brahmins by a noble son born of a great soul Then that tiger among men named Punna was saved from hell 4.52 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "598ad24f26da",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "तं समुद्राश्च नद्यश्च रत्नान्यादाय सर्व्वशः। तोयानि चाभिषेकार्थं सर्व्व एवोपतस्थिरे।। ४.५३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "समुद्र और नदियाँ उसे सभी दिशाओं से रत्नों के साथ ले गईं। सारा जल अभिषेक के उद्देश्य से डाला गया था। 4.53 ..",
+      "english": "The seas and rivers carried him with gems from all directions. All the waters were poured for the purpose of consecration. 4.53 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f42ba8e58b3a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "पितामहश्च भगवान् देवैराङ्गिरसैः सह। स्थावराणि च भूतानि जङ्गमानि च सर्व्वशः।। ४.५४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और देवताओं के साथ आदरणीय दादाजी अंगिरस। प्राणी सभी प्रकार से स्थावर और जंगम हैं। 4.54.",
+      "english": "And the venerable grandfather with the gods Angirasa. Beings immovable and movable in all respects. 4.54.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0dae4734c1ae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "समागम्य तदा वैण्यमभ्यषिञ्चन्नराधिपम्। महता राजराजेन प्रजास्तनानुरञ्चिताः।। ४.५५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे इकट्ठे हुए और फिर वेन्या को राजा नियुक्त किया। राजाओं के महान राजा से प्रजा प्रसन्न हुई। 4.55।।",
+      "english": "They assembled and then installed Vainya as king. The people were delighted by the great king of kings 4.55 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1f6d4b11bf5f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "सोऽभिषिक्तो महातेजा विधिवद्धर्म्मकोविदैः। आधिराज्ये तदा राज्ञां पृथुर्वैण्यः प्रतापवान्।। ४.५६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तेजस्वी राजा का अभिषेक धार्मिकता में पारंगत पुरुषों द्वारा अनुष्ठानों के अनुसार किया गया था। तब पृथु वैन्य नाम का एक शक्तिशाली राजा था जिसने राज्य पर शासन किया था। 4.56।",
+      "english": "The effulgent king was consecrated in accordance with rituals by men wellversed in righteousness Then there was a mighty king named Pruthu Vainya who ruled the kingdom 4.56 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7920e57eb89e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "पित्रापरञ्जितास्तस्य प्रजास्तनानुरञ्जिताः। अनुरागात्ततस्तस्य नाम राजाभ्यजायत्।। ४.५७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनकी प्रजा उनके पिता के स्तनों से प्रसन्न थी, उनके प्रति स्नेह के कारण राजा नामक एक पुत्र का जन्म हुआ 4.57।",
+      "english": "His subjects were delighted by his father's breasts Out of affection for him a son named Raja was born 4.57.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c3069c4b9cc3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "आपस्तस्तम्भिरे तस्य समुद्रमभियास्यतः। पर्व्वताश्च ददुर्म्मार्गं ध्वभङ्गश्च नाभवत्।। ४.५८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसे ही वह समुद्र के पास पहुंचा, पानी रुक गया, पहाड़ों ने रास्ता दे दिया और ध्वज का कोई खंडन नहीं हुआ। 4.58।।",
+      "english": "The waters stagnated as he approached the sea The mountains gave way and there was no breaking of the flag 4.58 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "201d8aa395c9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "अकृष्टपच्या पृथिवी सिध्यन्त्यन्नानि चिन्तनात्। सर्व्वकामदुधा गावः पुटके पुटके मधु।। ४.५९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथ्वी की खेती और पाचन नहीं किया जाता है, और भोजन विचार से पूरा किया जाता है। समस्त कामनाओं के लिए दूध देने वाली और थैलियों में शहद देने वाली गायें। 4.59.",
+      "english": "The earth is not cultivated and digested, and foods are accomplished by thought. Cows with milk for all desires and honey in bags. 4.59.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3281e1563af0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "एतस्मिन्नेव काले तु यज्ञे पैतामहे शुभे। सूतः सूत्यां समुत्पन्नः सौत्येऽहनि महामतिः।। ४.६० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हालाँकि, इसी समय, शुभ दादा यज्ञ कर रहे थे। महान बौद्धिक सारथी का जन्म दाई के दिन 4.60 पर हुआ था।",
+      "english": "At this very time, however, the auspicious grandfather was performing a sacrifice. The great intellectual charioteer was born on the day of the midwife 4.60.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4657e7378aec",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "तस्मिन्नेव महायज्ञे यज्ञे प्राज्ञोऽथ मागधः। पृथोः स्तवार्थं तौ तत्र समाहूतौ महर्षिभिः।। ४.६१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब बुद्धिमान मगध उस महान् यज्ञ में उपस्थित हुए। महान ऋषियों ने उन्हें पृथा की स्तुति करने के लिए वहां आमंत्रित किया 4.61।",
+      "english": "Then the wise Magadha attended that very great sacrifice. The great sages invited them there to praise Pritha 4.61 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8c5a30d31924",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "तावूचुर्ऋषयः सर्व्वे स्तूयतामेष पार्थिवः। कर्म्मैतदनुरूपं वां पात्रं चायं नराधिपः।। ४.६२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सभी ऋषियों ने उनसे कहा कि इस राजा की प्रशंसा की जाए, यह कार्य आपके योग्य है और यह नर राजा आपके योग्य है। 4.62.",
+      "english": "All the sages said to them Let this king be praised This action is worthy of you and this king of men is worthy of you. 4.62 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "656945e999c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "तावूचतुस्तदा सर्वास्तानृषीन् सूतमाघधौ। आवां देवानृषींश्चैव प्रीणयावः स्वकर्म्मभिः।। ४.६३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब सभी रथियों ने ऋषियों को संबोधित किया, आइए हम अपने कार्यों से देवताओं और ऋषियों को प्रसन्न करें। 4.63.",
+      "english": "Then all the charioteers addressed the sages Let us please the gods and sages by our actions. 4.63.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6ce35bcbba5e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "न चास्य विद्मोवै कर्म्म नाम वा लक्षणं यशः। स्तोत्रं ये नास्य कुर्य्यावराज्ञस्तजस्विनो द्विजाः।। ४.६४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "न ही हम उसके कार्य, नाम, लक्षण या प्रसिद्धि को जानते हैं। वे तेजस्वी ब्राह्मण जो निम्न राजा की पूजा नहीं करते 4.64.",
+      "english": "Nor do we know his action or name or characteristics or fame. Those effulgent brahmins who do not offer prayers to the lower king 4.64.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a2082280cc0e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "ऋषिभिस्तौ नियुक्तौ तु भविष्यैः स्तूयतामिति। यानि कर्म्माणि कृतवान् पृथुः पश्चान्महाबलः।। ४.६५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों ने उन्हें भविष्य में उन कार्यों की प्रशंसा करने के लिए नियुक्त किया जो शक्तिशाली पृथु ने बाद में किये थे। 4.65.",
+      "english": "The sages appointed them to be praised by the future The deeds which the mighty Pruthu later performed. 4.65.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5adf0619b0bf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "ततः प्रभृति वै लोके स्तवेषु मुनिसत्तमाः। आशीर्वादाः प्रयुज्यन्ते सूतमागधवन्दिभिः।। ४.६६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसी समय से विश्व के महान ऋषि-मुनि भजन में लगे हुए हैं। आशीर्वाद का उपयोग रथियों और मगध पुजारियों द्वारा किया जाता है 4.66।।",
+      "english": "From that time onwards the great sages in the world have been in hymns. Blessings are used by the charioteers and the Magadha priests 4.66 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9fd243c3399e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "तयोः स्तवान्ते सुप्रीतः पुथुः प्रादात्प्रजेश्वरः। अनूपदेशं सूताय मगधं मागाधाय च।। ४.६७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनकी स्तुति के अंत में लोगों के स्वामी ने बहुत प्रसन्न होकर पुथु को दिया। सारथी को अनुपदेश और मगध को मगध। 4.67.",
+      "english": "At the end of their praises the lord of the people gave Puthu very pleased. Anupadesha to the charioteer and Magadha to the Magadha. 4.67.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6e297e50013c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "तं दृष्टावा परमप्रीताः प्रजाः प्रोचुर्मनीषिणः। वृत्तीनामेष वो दाता भविष्यति नराधिपः।। ४.६८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे देखकर बुद्धिमान लोग बहुत प्रसन्न हुए और बोले यह राजा तुम्हारा जीविकोपार्जन करने वाला होगा। 4.68।।",
+      "english": "The wise people were very pleased to see him and said This king will be your giver of livelihoods 4.68 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "07f209fa1383",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "ततो वैण्यं महात्मानं प्रजाः समभिदुद्रुवुः। त्वं नो वृत्तिं विधत्स्वेति महर्षिमाद्रवद्बली।। ४.६९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब लोग महान वैन्य की ओर दौड़ पड़े। वह पराक्रमी मनुष्य दौड़कर महर्षि के पास गया और बोला, ''आप हमारी जीविका चलाइये।।4.69।।",
+      "english": "Then the people rushed towards the great Vainya. The mighty man ran to the great sage saying, \"You make our livelihood. 4.69 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2c4d06b27418",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "सोऽभिद्रुतः प्रजाभिस्तु प्रजाहितचिकीर्षया। धनुर्गृह्य पृषत्कांश्च पृथिवीमाद्रवद्बली।। ४.७० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोगों की खातिर उन्हें लोगों ने खदेड़ दिया. पराक्रमी राम अपना धनुष लेकर पृथ्वी की ओर 4.70 बजे दौड़े।",
+      "english": "He was chased by the people for the sake of the people. The mighty Rama took his bow and ran towards the earth 4.70 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "af2ee147c775",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "ततो वैण्यभयत्रस्ता गौर्भूत्वा प्राद्रवन्मही। तां पृथुर्धनुरादाय द्रवन्तीमन्वधावत।। ४.७१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब पृथ्वी वैन्य के भय से भयभीत होकर गाय के रूप में भागने लगी और उसके भागते समय पृथु ने अपना धनुष लेकर उसका पीछा किया। 4.71.",
+      "english": "Then the earth fled in the form of a cow frightened by the fear of the Vainya Prithu took his bow and chased her as she fled. 4.71.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a19bf2261b60",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "सा लोकान् ब्रह्मलोकादीन् गत्वा वैण्यभयात्तदा। प्रददर्शाग्रतो वैण्यं प्रगुहीतशरासनम्।। ४.७२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर वह वैन्या के डर से ब्रह्मलोक आदि लोकों में चली गई, उसने अपने सामने छिपे हुए धनुष और बाण के साथ एक चोटी देखी। 4.72 ..",
+      "english": "Then she went to the worlds like Brahmaloka for fear of Vainya He saw in front of him a braid with a hidden bow and arrow. 4.72 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "296cd57246b1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "ज्वलद्भिर्निशितैर्बाणैर्दीप्ततेजसमन्ततः। महायोगं महात्मानं दुर्द्धर्षममरैरपि।। ४.७३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चारों ओर चमकती चमक के साथ जलते हुए तीखे बाण। महान योग, महान आत्मा, अमरों के लिए भी अजेय है। 4.73 ..",
+      "english": "Flaming sharp arrows with glowing brightness all around. The great Yoga, the great soul, is invincible even to the immortals. 4.73 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cd1ca30f8129",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "अलभन्ती तु सा त्राणं वैण्यमेवान्वपद्यत। कृताञ्जलिपुटा भूत्वा पूज्या लोकैस्त्रिभिस्तदा।। ४.७४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भागने में असमर्थ होकर वह वैन्या की ओर मुड़ी तब तीनों लोकों ने हाथ जोड़कर उसकी पूजा की। 4.74।।",
+      "english": "Unable to escape she turned to Vainya Then she was worshiped by the three worlds with folded hands 4.74 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "31f7f164fcc4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "उवाच वैण्यं नाधर्म्मं स्त्रीवधे परिपश्यसि। कथं धारयिता चासि प्रजा राजन् विना मया।। ४.७५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वैन्य ने उससे कहा, 'तुम्हें स्त्री की हत्या में कोई अधर्म नजर नहीं आता, हे राजन, तुम मेरे बिना प्रजा का पालन-पोषण कैसे कर सकते हो? 4.75 ..",
+      "english": "Vainya said to him 'You do not see any unrighteousness in killing a woman How can you sustain the people without me, O king? 4.75 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "41c8c947619b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "मयि लोकाः स्थिताः राजनमयेदं धार्य्यते जगत्। मद्विनाशे विनश्येयुः प्रजाः पार्थिव विद्धि तत्।। ४.७६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे राजा, संसार मुझमें ही विश्राम करता है और मेरे द्वारा ही यह संसार कायम है। हे राजन, यह जान लो कि मेरे विनाश से प्रजा का नाश हो जायेगा।।4.76।।",
+      "english": "In Me the worlds rest, O king, and by Me this world is sustained. O king know that at my destruction the people will perish 4.76 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "def8fc6e1c5d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "न मामर्हसि हन्तुं वै श्रेयश्चेत्त्वे चिकीर्षसि। प्रजानां पृथिवीपाल श्रुणु चेदं वचो मम।। ४.७७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यदि आप वह करना चाहते हैं जो आपके लिए सबसे अच्छा है तो आपको मुझे नहीं मारना चाहिए, हे पृथ्वी के स्वामी, लोगों के बीच मेरे शब्द सुनें 4.77।",
+      "english": "You should not kill me if you wish to do what is best for you O lord of the earth among the people hear my words 4.77 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3abf3aa7bd63",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "उपायतः समारब्धाः सर्व्वे सिध्यन्त्युपक्रमाः। उवायं पश्य येन त्वं धारयेथाः प्रजामिमाम्।। ४.७८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "साधनों द्वारा किए गए सभी उपक्रम पूरे होते हैं। उस उवे को देखो जिसके द्वारा तुम इस सन्तान का पालन-पोषण कर सकते हो। 4.78 ।।",
+      "english": "All undertakings undertaken by the means are accomplished. Look at the Uway by which you can sustain this progeny. 4.78 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ac02502e9cb8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "हत्वापि मां न शक्तस्त्वं प्रजानां पोषणं नृप। अनुकूला भविष्यामि यच्छ कोपं महामते।। ४.७९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मुझे मारकर भी तुम अपनी प्रजा का भरण-पोषण नहीं कर पा रहे हो, हे राजन, मैं अनुकूल हो जाऊंगा, हे महान आत्मा, अपना क्रोध त्याग दो। 4.79।",
+      "english": "Even after killing me you are not able to feed your subjects O king I shall be favorable Give up your anger O great soul 4.79.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3e364e7a4300",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "अवध्यां च स्त्रियं प्राहुस्तिर्य्यग्योनिगतेष्वपि। यद्येवं पृथिवीपाल न धर्म्मं त्यक्तुमर्हसि।। ४.८० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और कहते हैं औरत जानवरों की कोख में भी अमर होती है. यदि ऐसी बात है तो हे पृथ्वी के स्वामी, तुम्हें धर्म का परित्याग नहीं करना चाहिए। 4.80।।",
+      "english": "And they say that a woman is immortal even in the womb of animals. If this is the case O lord of the earth you should not abandon righteousness 4.80 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "067a14d54561",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "एवं बहुविधं वाक्यं श्रुत्वा राजा महमनाः। कोपं निगृह्य धर्म्मात्मा वसुधामिदमब्रवीत्।। ४.८१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार महाबुद्धि राजा ने विविध वचन सुने, अपने क्रोध को रोककर धर्मात्मा राम ने पृथ्वी को संबोधित किया 4.81।",
+      "english": "Thus the king of great mind heard various words Restraining his anger the righteous Rama addressed the earth 4.81 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8a803ae4026b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 82,
       "sanskrit": "पृथुरुवाच एकस्यार्थे तु यो हन्यादात्मनो वा परस्य वा। बहून् वा प्राणिनोऽनन्तं भवेत्तस्येह पातकम्।। ४.८२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथु ने कहा: परन्तु जो किसी एक के लिये हत्या करता है, चाहे अपने लिये या दूसरे के लिये। अथवा इस संसार में अनेक प्राणियों के अनन्त पाप होंगे। 4.82.",
+      "english": "Prithu said: But he who kills for the sake of one, either for himself or for another. Or many living beings will have infinite sins in this world. 4.82.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d1b86a8d8190",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 83,
       "sanskrit": "सुखमेधन्ति बहवो यस्मिंस्तु निहतेऽशुभे। तस्मिन् हते नास्ति भद्रे पातकं चोपपातकम्।। ४.८३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब दुष्ट मारा जाता है तो बहुत से लोग खुशी से समृद्ध होते हैं हे सज्जन महिला, जब वह मारा जाता है तो कोई पाप या अपराध नहीं होता है 4.83।",
+      "english": "Many prosper happily when evil is killed O gentle lady there is no sin or offense committed when he is killed 4.83.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "48ffbca55800",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 84,
       "sanskrit": "सोऽहं प्रजानिमित्तं त्वां हनिष्यामि वसुन्धरे। यदि मे वचनान्नाद्य करिष्यसि जगद्धितम्।। ४.८४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिये मैं प्रजा के लिये तुझे पृय्वी पर मार डालूँगा। यदि आज तुम मेरी बात नहीं मानोगे तो जगत का कल्याण करोगे 4.84.",
+      "english": "So I will kill you on earth for the sake of the people. If you do not obey my words today you will do good to the world 4.84.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c703568930e1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 85,
       "sanskrit": "त्वां निहत्याद्य बाणेन मच्छासनपराङ्मुखीम्। आत्मानं प्रथयित्वाहं प्रजा धारयिता स्वयम्।। ४.८५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आज मैं तुमको बाण से मार डालूँगा जो मेरी आज्ञा के विरुद्ध हो गये हैं, स्वयं को उद्घोषित करके मैं स्वयं ही प्रजा का पालन करूँगा 4.85.",
+      "english": "Today I shall kill you with an arrow who have turned against my command Having proclaimed myself I shall sustain the people by myself 4.85.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "89d25fc1813d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 86,
       "sanskrit": "सा त्वं शासनमास्थाय मम धर्म्मभृतां वरे। सञ्जीवय प्रजाः सर्व्वाः समर्था ह्यसिधारणे।। ४.८६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे धर्म के रक्षकों में श्रेष्ठ, तुमने मेरी आज्ञा का पालन किया है, उन सभी लोगों को पुनर्जीवित करो जो तलवार चलाने में सक्षम हैं। 4.86।।",
+      "english": "O best of upholders of righteousness you have obeyed my command Revive all the people who are capable of wielding the sword 4.86 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1d68c275233d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 87,
       "sanskrit": "दुहितृत्वं च मे गच्छ तत एनमहं शरम्। नियच्छेयं त्वद्वधार्थमद्यन्तं घोरदर्शनम्।। ४.८७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और जाकर मेरी पुत्री बनो और तब मैं यह बाण चलाऊँगा। मैं तुम्हें मारने के लिए इस भयानक दिखने वाले आदमी को नियंत्रित करूंगा 4.87.",
+      "english": "And go to be my daughter and then I will shoot this arrow. I shall control this terrible-looking man to kill you 4.87.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e7db71c8a042",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 88,
       "sanskrit": "वसुधोवाच सर्व्वमेतदहं वीर विधास्यामि न संशयः। वत्सं तु मम सम्पश्य क्षरेयं येन वत्सला।। ४.८८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वासुदेव ने कहा हे वीर, मैं निःसंदेह यह सब करूंगा लेकिन मेरे बछड़े को देखो जिसके साथ मैं इतना स्नेह करता हूं। 4.88।।",
+      "english": "Vasudeva said O valiant one I shall undoubtedly do all this But look at my calf with whom I am so affectionate 4.88 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "841c7950b039",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 89,
       "sanskrit": "समाञ्च कुरु सर्व्वत्र मां त्वं धर्मभृतां वर। यथा विस्यन्दमानं मे क्षीरं सर्व्वत्र भावयेत्।। ४.८९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे धर्म के धारकों में श्रेष्ठ, मुझे सर्वत्र समान बनाओ, सर्वत्र मेरे दूध की धारा का ध्यान करना चाहिए। 4.89।",
+      "english": "O best of upholders of righteousness make me equal everywhere One should meditate on my milk flowing everywhere 4.89.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "908644d69ec5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 90,
       "sanskrit": "लोमहर्षण उवाच तत उत्सारयामास शैलाञ्शतसहस्रशः। धनुष्टोट्या तदा वैण्यस्तेन शैला विवर्द्धिताः।। ४.९० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोमहर्षण ने कहा, फिर उसने सैकड़ों और हजारों पर्वतों को गिरा दिया, फिर वैन्य ने अपने धनुष और बाणों से पर्वतों को बड़ा कर दिया 4.90।",
+      "english": "Lomaharshana said Then he threw up hundreds and thousands of mountains Then Vainya with his bow and arrows enlarged the mountains 4.90.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6c29cfa3d392",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 91,
       "sanskrit": "न हि पूर्व्वविसर्गे वै विषमै पृथिवीतले। संविभागाःपुराणां वा ग्रामाणां वाभवत्तदा।। ४.९१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्योंकि पिछले प्रलय में पृथ्वी पर कोई असमानता नहीं है। फिर शहरों या गांवों का बंटवारा किया गया. 4.91.",
+      "english": "For there is no unevenness on the earth in the previous dissolution. Then the divisions of the cities or villages were made. 4.91.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8f935b03536b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 92,
       "sanskrit": "म शस्यानि न गोरक्ष्यं न कृषिर्न वणिक्पथः। नैव सत्यानृतं चासीन्न लोभो न च मत्सरः।। ४.९२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मेरे पास न फसल है, न पशु-पालन, न कृषि, न व्यापार मार्ग। वहां न सत्य था, न झूठ, न लोभ, न ईर्ष्या। 4.92 ..",
+      "english": "I have no crops, no cattle ranch, no agriculture, no trade routes. There was no truth nor falsehood nor greed nor envy. 4.92 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dd0c6dfe7d5d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 93,
       "sanskrit": "वैवस्वतेऽन्तरे तस्मिन् साम्प्रतं समुपस्थिते। वैण्यात्प्रभृति वै विप्राः सर्व्वस्यै तस्य सम्भवः।। ४.९३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वैवस्वत के अंतराल में अब यह निकट आ रहा है, वैन्य से लेकर ब्राह्मण ही इस सबका स्रोत हैं। 4.93.",
+      "english": "In the interval of Vaivasvata that is now approaching. The brahmins from Vainya onwards are the source of all this. 4.93.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "520053e85a32",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 94,
       "sanskrit": "यत्र यत्र समं त्वस्या भूमेरासीत्तदा द्विजाः। तत्र तत्र प्रजाः सर्वा विवासं समरोचयन्।। ४.९४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस पृथ्वी पर जहां-जहां समता थी, वहां-वहां ब्राह्मण थे, यहां-वहां सभी लोग रहना चाहते थे 4.94.",
+      "english": "Wherever there was levelness on this earth there were brahmins Here and there all the people desired to live there 4.94.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bf26ce7af984",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 95,
       "sanskrit": "आहारः फलमूलानि प्रजानामभवत्तदा। कुच्छ्रेण महता युक्त इत्येवमनुसुश्रुम।। ४.९५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोगों का भोजन फल और मूल थे। हमने सुना है कि वह बड़े कूल्हे से संपन्न था। 4.95.",
+      "english": "The food of the people was fruits and roots We heard that he was endowed with a large hip. 4.95.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bdfe270a2c6f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 96,
       "sanskrit": "सचाकल्पयित्वा वत्सं तु मनुं स्वायम्भुवं प्रभुम्। स्वपाणौ पुरुषव्याघ्रो दुदोह पृथिवीं ततः।। ४.९६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "साचा ने बछड़े की कल्पना भगवान मनु स्वायंभुव के रूप में की। तब मनुष्यों में बाघ ने अपने हाथों से पृथ्वी को दुहा 4.96॥",
+      "english": "Sacha imagined the calf to be the lord Manu Svayambhuva. Then the tiger among men milked the earth with his hands 4.96 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fcf2c209d052",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 97,
       "sanskrit": "शस्यजातानि सर्वाणि पृथुर्वैयण्यः प्रतापवान्। तेनान्नेन प्रजाः सर्वा वर्त्तन्तेऽद्यापि सर्व्वशः।। ४.९७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पराक्रमी पृथु वैय्यान्या ने सभी फसलें पैदा कीं, उसी भोजन से सभी लोग अभी भी हर तरह से जीवित रहते हैं। 4.97 ..",
+      "english": "The mighty Pruthu Vaiyanya produced all the crops By that food all the people still live in every way. 4.97 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6ecab5db685a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 98,
       "sanskrit": "ऋषयश्च तदा देवाः पितरोऽथ सरीसृपाः। दैत्या यक्षाः पण्यजना गन्धर्त्वाः पर्व्वता नगा।। ४.९८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर ऋषि, देवता, पितर और सरीसृप। दैत्य, यक्ष, व्यापारी, गंधर्व, पर्वत और वृक्ष 4.98।",
+      "english": "Then the sages, the gods, the fathers and the reptiles. Daityas yakshas merchants gandharvas mountains and trees 4.98 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1b4f51a3cac8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 99,
       "sanskrit": "एते पुरा द्विजश्रेष्ठा दुदुर्हुर्धरणीं किल। क्षीरं वत्सश्च पात्रं च तेषां दोग्धा पृथक्पृथक्।। ४.९९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पूर्वकाल में ये श्रेष्ठ ब्राह्मण पृथ्वी को दुहते थे, दूध और बछड़े तथा पात्र को अलग-अलग दुहते थे 4.99.",
+      "english": "In the past these best of brahmins milked the earth The milk and the calf and the vessel were milked separately 4.99.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ca10ef2fb0f4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 100,
       "sanskrit": "ऋषीणामभवत्सोमो वत्सो दोग्धा बृहस्पतिः। क्षीरं तेषां तपो ब्रह्म पात्रं छन्दांसि भो द्विजाः।। ४.१०० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सोम ऋषियों का बछड़ा था और बृहस्पति ग्वाले थे, उनका दूध उनकी तपस्या है, ब्राह्मण उनका बर्तन है, और हे ब्राह्मणों, मंत्र उनके बर्तन हैं। 4.100 ..",
+      "english": "Soma was the calf of the sages and Brihaspati was the milkman Their milk is their austerities, the Brahman is their vessel, and the chants, O brahmins, are their vessels. 4.100 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "39cd291379cf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 101,
       "sanskrit": "देवानां काञ्चनं पात्रं वत्सस्तेषां शतक्रतुः। क्षीरमोजस्करं चैव दोग्धा च भगवान्रविः।। ४.१०१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बछड़ा देवताओं और उनके सौ यज्ञों का स्वर्णपात्र है। दिव्य सूर्य दूध और ऊर्जा का स्रोत है 4.101।।",
+      "english": "The calf is the golden vessel of the gods and their hundred sacrifices. The divine Sun is the source of milk and energy 4.101 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "142627454523",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 102,
       "sanskrit": "पितृणां राजतं पात्रं यमो वत्सः प्रतापवान्। अन्तकश्चाभवद्देग्धा क्षीरं तेषां सुधा स्मृता ।। ४.१०२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शक्तिशाली यम, बछड़ा, पितरों का चाँदी का पात्र है। इनका दूध अन्तक 4.102 का अमृत माना जाता था।",
+      "english": "The mighty Yama, the calf, is the silver vessel of the ancestors. Their milk was considered to be the nectar of Antaka 4.102.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4e89c3b47d8b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 103,
       "sanskrit": "नागानां तक्षको वत्सः पात्रं चालाबुसंज्ञकम्। दोग्धा त्वैरावतो नगस्तेषां क्षीरं विषं स्मृतम्।। ४.१०३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नागों का बच्चा तक्षक है और जहाज चलाबू कहलाता है। ऐरावत ने पर्वतों को दुहा था और उनका दूध विष कहा गया है। 4.103 ।।",
+      "english": "The calf of the serpents is Takshaka and the vessel is called Chalabu. The mountains were milked by Airavata and their milk is said to be poison. 4.103 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0f4158b7836f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 104,
       "sanskrit": "असुराणां मधुर्दोग्धा क्षीरं मायामयं स्मृतम्। विरोचनस्तु वत्सोऽभूदायसं पात्रमेव च।। ४.१०४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राक्षसों का मीठा दूध मायावी बताया गया है। विरोकाण बछड़ा और चावल का बर्तन बन गया। 4.104 ..",
+      "english": "The sweet milk of the demons is said to be illusory. Virocana became the calf and the vessel for the rice. 4.104 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "96370d5effda",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 105,
       "sanskrit": "यक्षाणामामपात्रं तु वत्सो वैश्रवणः प्रभुः। दोग्धा रजतनाभस्तु क्षीरान्तर्धानमेव च।। ४.१०५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान वैश्रवण यक्ष के बछड़े हैं, दूधिया की चांदी जैसी नाभि दूध से गायब हो गई 4.105.",
+      "english": "The lord Vaishravana is the calf of the yakshas The silvery navel of the milky one disappeared from the milk 4.105.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e85e8d28a043",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 106,
       "sanskrit": "सुमाली राक्षसेन्द्राणां वत्सं क्षीरं च शोणितम्। दोग्धा रजतनाभस्तु कपालं पात्रमेव च।। ४.१०६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सुमाली राक्षस राजाओं का बछड़ा और दूध और रक्त है। दूधिया चाँदी की नाभि वाली खोपड़ी और पात्र। 4.106.",
+      "english": "Sumali is the calf of the demon kings and the milk and blood. The milky silver-naveled skull and the vessel. 4.106.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5d6ae73c3e77",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 107,
       "sanskrit": "गन्धर्वाणां चित्ररथो वत्सः पात्रं च पङ्कजम्। दोग्धा च सुरुचिः क्षीरं तेषां गन्धः शुचिः स्मृतः।। ४.१०७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गंधर्वों का सुरम्य रथ बछड़ा है और पात्र कमल है। इनका दूध स्वादिष्ट होता है और इसकी सुगंध शुद्ध मानी जाती है 4.107.",
+      "english": "The picturesque chariot of the gandharvas is the calf and the vessel is the lotus. Their milk is tasty and their aroma is considered pure 4.107.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ad29d26832e5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 108,
       "sanskrit": "शैलं पात्रं पर्व्वतानां क्षीरं रत्नौषधीस्तथा। वत्सस्तु हिमवानासीद्दोग्धा मेरुर्महागिरिः।। ४.१०८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पर्वत ही पर्वतों का पात्र है, पर्वतों का दूध है, और रत्नों तथा औषधियों का भी पात्र है। बछड़ा हिमालय था और दूध महान पर्वत मेरु था। 4.108 ।।",
+      "english": "The mountain is the vessel of the mountains, the milk of the mountains, and the gems and herbs. The calf was the Himalayas and the milk was the great mountain Meru. 4.108 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bd77bb4c06fa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 109,
       "sanskrit": "प्लक्षो वत्स्तु वृक्षाणां दोग्धा सालस्तु पुष्पितः। पालाशपात्रं क्षीरञ्च छिन्नदग्धप्ररोहणम्।। ४.१०९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्लक्ष बछड़े को पेड़ों द्वारा दूध दिया जाता है और साला वृक्ष खिल रहा है कटे और जले हुए अंकुरों के साथ ताड़ के पेड़ और दूध का एक बर्तन 4.109।",
+      "english": "The plaksha calf is milked by the trees and the sala tree is in bloom A vessel of palm trees and milk with cut and burnt sprouts 4.109.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e92c2ed8e14d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 110,
       "sanskrit": "सेयं धात्री विधात्री च पावनी च वसुन्धरा। चराचरस्य सर्व्वस्य प्रतिष्ठा योनिरेव च।। ४.११० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह माँ और निर्माता और पवित्र पृथ्वी है. गर्भ ही समस्त चर-अचर प्राणियों का अधिष्ठान है। 4.110 ..",
+      "english": "This is the mother and the creator and the holy earth. The womb is the establishment of all moving and nonmoving beings. 4.110 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fa81a7ef6349",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 111,
       "sanskrit": "सर्व्वकामदुधा दोग्ध्री सर्व्वशस्यप्ररोहणी। आसीदियं समुद्रान्ता मेदिनी परिविश्रुता।। ४.१११ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह सभी इच्छाओं को दूध देती है और सभी फसलों को उगाती है। यह समुद्र के अंत की प्रसिद्ध भूमि थी। 4.111 ..",
+      "english": "She milks all desires and sprouts all crops. This was the famous land at the end of the sea. 4.111 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "445edf3d71bb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 112,
       "sanskrit": "मधुकैटभयोः सृत्स्ना मेदसा समभिप्लुता। तेनेयं मेदिनी देवी उच्यते ब्रह्मवादिभिः।। ४.११२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मधु और कैटभ के जीव चर्बी से ढंके हुए थे, इसीलिए ब्रह्मवादियों ने इस पृथ्वी को देवी कहा है। 4.112.",
+      "english": "The creatures of Madhu and Kaitabha were covered with fat That is why this earth is called goddess by the Brahma-vadis. 4.112.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6ff5f3f43dc4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 113,
       "sanskrit": "ततोऽभ्युपगमाद्राज्ञः पृथोर्वैण्यस्य भो द्विजाः। दुहितृत्वमनुप्राप्ता देवी पृथ्वीति चोच्यते।। ४.११३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब हे ब्राह्मणों, वैन्य देश के राजा पृथु उनके पास आये। जिस देवी को पुत्री का दर्जा प्राप्त है उसे पृथ्वी कहा जाता है। 4.113 ..",
+      "english": "Then, O brahmins, king Prithu of Vainya approached him. The goddess who has attained the status of a daughter is called Prithvi. 4.113 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2a2d00efe295",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 114,
       "sanskrit": "पृथुना प्रविभक्ता च शोधिता च वसुन्धरा। शस्याकरवती स्फीता पुरपत्तनशालिनी।। ४.११४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथु द्वारा पृथ्वी को विभाजित और शुद्ध किया गया था यह फसलों और कस्बों के साथ एक समृद्ध शहर था 4.114।",
+      "english": "The earth was divided and purified by Pruthu It was a prosperous city with crops and towns 4.114.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "742cc4b6cb6f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 115,
       "sanskrit": "एवम्प्रभावो वैण्यः स राजासीद्राजसत्तमः। नमस्यश्चैव पूज्यश्च भूतग्रामैर्न संशयः।। ४.११५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसे प्रभाव वाला वह राजा वैन्य राजाओं में सर्वश्रेष्ठ था, वह निःसंदेह समस्त प्राणियों द्वारा नतमस्तक और पूजनीय है।।4.115।।",
+      "english": "That king Vainya of such influence was the best of kings He is undoubtedly bowed down and worshiped by the hosts of beings 4.115 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1a34bc282235",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 116,
       "sanskrit": "ब्राह्मणैश्च महाभागैर्व्वेदवेदाङ्गपारगैः। पृथुरेव नमस्कार्य्यो ब्रह्मयोनिः सनातनः।। ४.११६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और सबसे भाग्यशाली ब्राह्मणों द्वारा जो वेदों और उनके अंगों में पारंगत थे। पृथु ही पूजा के योग्य है और ब्रह्म का शाश्वत स्रोत है। 4.116.",
+      "english": "and by the most fortunate brahmins who were well versed in the Vedas and their limbs. Pruthu alone is worthy of worship and is the eternal source of Brahman. 4.116.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8bce166c9052",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 117,
       "sanskrit": "पार्थिवैश्च महाभागैः पार्थिवत्वमिहेच्छुभिः। आदिराजो नमस्कार्य्यः पृथुर्वैण्यः प्रतापवान्।। ४.११७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और सबसे भाग्यशाली पृथ्वीवासियों द्वारा जो यहां सांसारिक होने की इच्छा रखते हैं। मूल राजा, पृथु वैन्य, पूजा के योग्य हैं और शक्तिशाली हैं। 4.117.",
+      "english": "And by the most fortunate earthlings who desire to be earthly here. The original king, Prithu Vainya, is worthy of worship and is mighty. 4.117.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f4d64401d09f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 118,
       "sanskrit": "योधैरपि च विक्रान्तैः प्राप्नुकामैर्जयं युधि। आदिराजो नमस्कार्य्यो योधानां प्रथमो नृपः।। ४.११८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और यहाँ तक कि शक्तिशाली योद्धा भी युद्ध में विजय प्राप्त करने की इच्छा रखते हैं। मूल राजा योद्धाओं में प्रथम राजा है और पूजा के योग्य है। 4.118।।",
+      "english": "And even the mighty warriors, desiring to attain victory in battle. The original king is the first king among warriors and is worthy of worship 4.118 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dec6de76d73b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 119,
       "sanskrit": "यो हि योद्धा रणं याति कीर्त्तयित्वा पृथुं नृपम्। सघोररूपात्संपात्संग्रामात् क्षेमो भवति कीर्त्तिमान्।। ४.११९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक योद्धा जो राजा पृथु के नाम पर युद्ध में जाता है, वह भयानक रूप में विपत्ति के युद्ध से अपनी रक्षा के लिए प्रसिद्ध है। 4.119 ..",
+      "english": "A warrior who goes to battle in the name of King Prithu He is famous for his safety from the battle of calamity in a terrible form. 4.119 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "77c8d454ca1c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 120,
       "sanskrit": "वैश्यैरपि च वित्ताढ्यैर्वैश्यवृत्तिविधायिभिः। पृथुरेव नमस्कार्य्यों वृत्तिदाता महायशाः।। ४.१२० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और उन वैश्यों द्वारा भी जो धन से समृद्ध हैं और जो वैश्य व्यवसाय का पालन करते हैं। पृथु स्वयं पूजा के योग्य है और आजीविका का एक बहुत प्रसिद्ध दाता है। 4.120 ..",
+      "english": "And also by the Vaishyas who are rich in wealth and who practice the Vaishya profession. Pruthu himself is worthy of worship and is a greatly renowned giver of livelihood. 4.120 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "12fabc4f8011",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 121,
       "sanskrit": "तथैव शूद्रैः शुचिभिस्त्रिवर्णपरिचारिभिः। पृथुरेव नमस्कार्य्यः श्रेयः परमिहेप्सुभिः।। ४.१२१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसी प्रकार, शूद्र, पवित्र, तीन जातियों के परिचारक। केवल पृथु की पूजा उन लोगों द्वारा की जानी चाहिए जो सर्वोच्च भलाई की इच्छा रखते हैं। 4.121 ..",
+      "english": "Similarly, the Sudras, the pure, the attendants of the three castes. Pruthu alone is to be worshiped by those who desire the highest good. 4.121 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e74fa571c137",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 122,
       "sanskrit": "एते वत्सविशेषाश्च दोग्धारः क्षीरमेव च। पात्राणि च मयोक्तानि किं भूयो वर्णयामि वः।। ४.१२२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये विशेष बछड़े और दूध और दूध हैं। और जिन जहाजों का मैंने उल्लेख किया है, उनके बारे में मैं आपको और क्या बता सकता हूँ? 4.122.",
+      "english": "These are special calves and milk and milk. And what more can I describe to you about the vessels I have mentioned? 4.122.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "85c4df5b653a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 123,
       "sanskrit": "इति श्रीब्राह्मे महापुराणे पृथोर्जन्ममाहात्म्यकथनं नाम चतुर्थोऽध्यायः।। ४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीब्रह्म-महा-पुराण का चौथा अध्याय है, जिसमें पृथा के जन्म की महिमा का वर्णन है। 4..",
+      "english": "This is the fourth chapter of the Śrībrahma-maha-purāṇa, entitled the description of the greatness of the birth of Pritha. 4 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "736d9240e187",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T14:42:07.260Z"
 }
