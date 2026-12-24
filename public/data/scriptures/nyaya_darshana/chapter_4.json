@@ -1,24 +1,840 @@
 {
-  "chapterIndex": 4,
-  "chapterTitleHi": "न्याय दर्शन (महर्षि गौतम) — अध्याय ४: लोक-कल्याण व धर्म-आचरण",
-  "chapterTitleEn": "Nyaya Darshana (Gautama) — Chapter 4: Universal Welfare & Ethical Living",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "nyaya_darshana",
+  "chapterNum": 4,
+  "titleHi": "न्याय दर्शन — अध्याय 4",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%BF%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%AA",
+  "sourceTitle": "न्यायसूत्राणि/अध्यायः ४",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-24T09:48:33.578Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 118,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "अध्याय 4 • श्लोक 1",
-      "sectionTitleHi": "अध्याय ४: लोक-कल्याण व धर्म-आचरण",
-      "sectionTitleEn": "Chapter 4: Universal Welfare & Ethical Living",
-      "tattvaBodhaHi": "न्याय दर्शन (महर्षि गौतम) के अध्याय ४: लोक-कल्याण व धर्म-आचरण का सारगर्भित आध्यात्मिक बोध।",
-      "tattvaBodhaEn": "Sacred philosophical essence of Nyaya Darshana (Gautama) (Chapter 4: Universal Welfare & Ethical Living).",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः। सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत्॥",
-          "hindi": "सभी सुखी हों, सभी रोगमुक्त रहें, सभी मंगलमय घटनाओं के साक्षी बनें और कोई भी दुःख का भागी न बने।",
-          "english": "May all beings be happy, may all be free from illness, may all see auspiciousness, and may none suffer sorrow."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": ";चतुर्थोऽध्यायः प्रथम आह्निकः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "प्रवृत्तिर्यथोक्ता १॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "तत्त्रैराश्यं रागद्वेषमोहार्थान्तरभावात् ३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "नैकप्रत्यनीकभावात् ४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "तेषां मोहः पापीयान्नामूढस्ये-तरोत्पत्तेः ६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "निमित्तनैमित्तिकभावादर्थान्तरभावो दोषेभ्यः ७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "न दोषलक्षणा-वरोधान्मोहस्य ८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "निमित्तनैमित्तिकोपपत्तेश्च तुल्यजातीयानामप्रतिषेधः ९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "आत्मनित्यत्वे प्रेत्यभावसिद्धिः १०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "व्यक्ताद्व्यक्तानां प्रत्यक्षप्रामाण्यात् ११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "न घटाद्घटानिष्पत्तेः १२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "व्यक्ताद्घटनिष्पत्तेरप्रतिषेधः १३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "अभावाद्भावोत्पत्तिर्नानुपमृद्य प्रादुर्भावात् १४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "व्याघातादप्रयोगः १५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "नातीतानागतयोः कार-कशब्दप्रयोगात् १६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "न विनष्टेभ्योऽनिष्पत्तेः १७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "क्रमनिर्देशादप्रतिषेधः १८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "ईश्वरः कारणं पुरुषकर्माफल्यदर्शनात् १९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "न पुरुषकर्माभावे फलानिष्पत्तेः २०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "तत्कारितत्वादहेतुः २१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "अनिमित्ततो भावोत्पत्तिः कण्टकतैक्ष्ण्यादिदर्शनात् २२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "अनिमित्तनिमित्तत्वान्नानिमित्ततः २३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "निमित्तानिमित्तयोरर्थान्तरभावादप्रतिषेधः २४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "सर्वमनित्यमुत्पत्तिविनाशधर्मकत्वात् २५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "नानित्यतानित्यत्वात् २६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "तदनित्यत्वमग्नेर्दाह्यं विनाश्यानुविनाशवत् २७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "नित्यस्याप्रत्याख्यानं यथोपलब्धिव्यवस्थानात् २८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "सर्वं नित्यम्पञ्चभूतनित्यत्वात् २९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "नोत्पत्तिविनाशकारणोपलब्धेः ३०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "तल्लक्षणावरोधादप्रतिषेधः ३१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "नोत्पत्तितत्कारणोपलब्धेः ३२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "न व्यवस्थानुपपत्तेः ३३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "सर्वं पृथग्भावलक्षणपृथक्त्वात् ३४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "नानेकलक्षणैरेकभावनिष्पत्तेः ३५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "लक्षणव्यवस्थानादेवाप्रतिषेधः ३६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "सर्वमभावो भावेष्वितरेतराभावसिद्धेः ३७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "न स्वभावसिद्धेर्भावानाम् ३८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "न स्वभावसिद्धिरापेक्षिकत्वात् ३९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "व्याहतत्वादयुक्तम् ४०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "संख्यैकान्तासिद्धिः कारणानुपपत्त्युपपत्तिभ्याम् ४१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "न कारणावयवभावात् ४२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "निरवयवत्वादहेतुः ४३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "सद्यः कालान्तरे च फलनिष्पत्तेः संशयः ४४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "न सद्यः कालान्तरोपभोग्यत्वात् ४५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "कालान्तरेणानिष्पत्तिर्हेतुविनाशात् ४६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "प्राङ्निष्पत्तेर्वृक्षफलवत्तत्स्यात् ४७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "नासन्न सन्न सदसत्सदसतोर्वैधर्म्यात् ४८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "उत्पादव्ययदर्शनात् ४९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "बुद्धिसिद्धं तु तदसत् ५०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "आश्रयव्यतिरेकाद्वृक्षफलोत्पत्तिवदित्यहेतुः ५१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "प्रीतेरात्माश्रयत्वादप्रतिषेधः ५२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "न पुत्रपशुस्त्रीपरिच्छदहिरण्यान्नादिफलनिर्देशात् ५३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "तत्सम्बन्धात्फलनिष्पत्तेस्तेषु फलवदुपचारः ५४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "विविधबाधनायोगाद्दुःखमेव जन्मोत्पत्तिः ५५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "न सुखस्याप्यान्तरालनिष्पत्तेः ५६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "बाधनानिर्वृत्तेर्वेदयतः पर्येषणदोषादप्रतिषेधः ५७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "दुःखविकल्पे सुखाभिमानाच्च ५८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "ऋणक्लेशप्रवृत्त्यनुबन्धादपवर्गाभावः ५९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "प्रधानशब्दानुपपत्तेर्गुणशब्देनानुवादो निन्दाप्रशंसोपपत्तेः ६०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "समारोपणादात्मन्यप्रतिषेधः ६१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "पात्रचयान्तानुपपत्तेश्च फलाभावः ६२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "सुषुप्तस्य स्वप्नादर्शने क्लेशाभाववदपवर्गः ६३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "न प्रवृत्तिः प्रतिसंधानाय हीनक्लेशस्य ६४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "न क्लेशसंततेः स्वाभाविकत्वात् ६५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "प्रागुत्पत्तेरभावानित्यत्ववत्स्वाभाविकेऽप्यनित्यत्वम् ६६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "अणुश्यामतानित्यत्ववद्वा ६७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "न संकल्पनिमित्तत्वाच्च रागादीनाम् ६८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "चतुर्थोऽध्यायः द्वितीय आह्निकः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "दोषनिमित्तानां तत्त्वज्ञानादहङ्कारनिवृत्तिः १॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "दोषनिमित्तं रूपादयो विषयाः संकल्पकृताः २॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "तन्निमित्तं त्ववयव्यभिमानः ३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 72,
+      "sanskrit": "विद्याविद्याद्वैविध्यात्संशयः ४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 73,
+      "sanskrit": "तदसंशयः पूर्वहेतुप्रसिद्धत्वात् ५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 74,
+      "sanskrit": "वृत्त्यनुपपत्तेरपि तर्हि न संशयः ६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 75,
+      "sanskrit": "कृत्स्नैकदेशावृत्तित्वादवयवानामवयव्यभावः ७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 76,
+      "sanskrit": "तेषु चावृत्तेरवयव्यभावः ८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 77,
+      "sanskrit": "पृथक्चावयवेभ्योऽवृत्तेः ९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 78,
+      "sanskrit": "एकस्मिन्भेदाभावा-द्भेदशब्दप्रयोगानुपपत्तेरप्रश्नः ११॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 79,
+      "sanskrit": "अवयवान्तराभावेऽप्यवृत्तेरहेतुः १२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 80,
+      "sanskrit": "केश-समूहे तैमिरिकोपलब्धिवत्तदुपलब्धिः १३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 81,
+      "sanskrit": "स्वविषयानतिक्रमेणेन्द्रियस्य पटु-मन्दभावाद्विषयग्रहणस्य तथाभावो नाविषये प्रवृत्तिः १४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 82,
+      "sanskrit": "अवयवावयवि-प्रसङ्गश्चैवमाप्रलयात् १५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 83,
+      "sanskrit": "न प्रलयोऽणुसद्भावात् १६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 84,
+      "sanskrit": "आकाशव्यतिभेदात्तदनुपपत्तिः १८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 85,
+      "sanskrit": "आकाशासर्वगतत्वं वा १९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 86,
+      "sanskrit": "अन्तर्बहिश्च कार्यद्रव्यस्य कारणान्तरवचनादकार्ये तदभावः २०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 87,
+      "sanskrit": "शब्दसंयोगविभवाच्च सर्वगतम् २१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 88,
+      "sanskrit": "अव्यूहाविष्टम्भविभुत्वानि चाकाशधर्माः २२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 89,
+      "sanskrit": "मूर्तिमतां च संस्थानोपपत्तेरवयवसद्भावः २३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 90,
+      "sanskrit": "संयोगोपपत्तेश्च २४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 91,
+      "sanskrit": "अनवस्थाकारित्वा-दनवस्थानुपपत्तेश्चाप्रतिषेधः २५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 92,
+      "sanskrit": "बुद्ध्या विवेचनात्तु भावानां याथात्म्यानुप-लब्धिस्तन्त्वपकर्षणे पटसद्भावानुपलब्धिवत्तदनुपलब्धिः २६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 93,
+      "sanskrit": "व्याहतत्वा-दहेतुः २७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 94,
+      "sanskrit": "तदाश्रयत्वादपृथग्ग्रहणम् २८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 95,
+      "sanskrit": "प्रमाणतश्चार्थप्रतिपत्तेः २९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 96,
+      "sanskrit": "प्रमा-णानुपपत्त्युपपत्तिभ्याम् ३०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 97,
+      "sanskrit": "स्वप्नविषयाभिमानवदयं प्रमाणप्रमेयाभिमानः ३१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 98,
+      "sanskrit": "मायागन्धर्वनगरमृगतृष्णिकावद्वा ३२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 99,
+      "sanskrit": "हेत्वभावादसिद्धिः ३३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 100,
+      "sanskrit": "स्मृति-संकल्पवच्च स्वप्नविषयाभिमानः ३४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 101,
+      "sanskrit": "मिथ्योपलब्धेर्विनाशस्तत्त्वज्ञानात्स्व-प्नविषयाभिमानप्रणाशवत् प्रतिबोधे ३५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 102,
+      "sanskrit": "बुद्धेश्चैवं निमित्तसद्भावोपलम्भात् ३६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 103,
+      "sanskrit": "तत्त्वप्रधानभेदाच्च मिथ्याबुद्धेर्द्वैविध्योपपत्तिः ३७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 104,
+      "sanskrit": "समाधिविशेषाभ्यासात् ३८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 105,
+      "sanskrit": "नार्थविशेषप्राबल्यात् ३९॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 106,
+      "sanskrit": "क्षुदादिभिः प्रवर्तनाच्च ४०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 107,
+      "sanskrit": "पूर्वकृतफला-नुबन्धात्तदुत्पत्तिः ४१॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 108,
+      "sanskrit": "अरण्यगुहापुलिनादिषु योगाभ्यासोपदेशः ४२॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 109,
+      "sanskrit": "अपव-र्गेऽप्येवं प्रसङ्गः ४३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 110,
+      "sanskrit": "न निष्पन्नावश्यम्भावित्वात् ४४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 111,
+      "sanskrit": "तदभावश्चापवर्गे ४५॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 112,
+      "sanskrit": "तदर्थं यमनियमाभ्यामात्मसंस्कारो योगाच्चाध्यात्मविध्युपायैः ४६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 113,
+      "sanskrit": "ज्ञानग्रह-णाभ्यासस्तद्विद्यैश्च सह संवादः ४६॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 114,
+      "sanskrit": "तं शिष्यगुरुसब्रह्मचारिविशिष्टश्रेयोऽर्थि-भिरनसूयुभिरभ्युपेयात् ४७॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 115,
+      "sanskrit": "प्रतिपक्षहीनमपि वा प्रयोजनार्थमर्थित्वे ४८॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 116,
+      "sanskrit": "त-त्त्वाध्यवसायसंरक्षणार्थं जल्पवितण्डे वीजप्ररोहसंरक्षणार्थं कण्टकशाखा-॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 117,
+      "sanskrit": "ताभ्यां विगृह्य कथनम् ५०॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 118,
+      "sanskrit": ";इति द्वितीय आह्निकः इति चतुर्थोऽध्यायः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
