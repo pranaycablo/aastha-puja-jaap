@@ -1,0 +1,39 @@
+name: Validate Sanatan Content Library
+
+on:
+  push:
+    paths:
+      - 'public/data/**'
+      - 'scripts/generate-content-manifest.mjs'
+      - 'scripts/validate-github-content.mjs'
+  pull_request:
+    paths:
+      - 'public/data/**'
+
+jobs:
+  validate-content:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate scripture JSONs and manifest integrity
+        run: |
+          node scripts/validate-github-content.mjs
+          node -e "
+            const fs = require('fs');
+            const crypto = require('crypto');
+            const mRaw = fs.readFileSync('public/data/content-manifest.json');
+            const v = JSON.parse(fs.readFileSync('public/data/content-version.json', 'utf8'));
+            const hash = crypto.createHash('sha256').update(mRaw).digest('hex');
+            if (hash !== v.manifestSha256) {
+              console.error('Manifest SHA-256 mismatch:', hash, 'vs', v.manifestSha256);
+              process.exit(1);
+            }
+            console.log('Manifest SHA-256 verified:', hash);
+          "
