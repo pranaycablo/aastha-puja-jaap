@@ -7,302 +7,387 @@
   "sourceTitle": "मत्स्यपुराणम्/अध्यायः २",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:41:44.416Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 42,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "मत्स्य-मनुसंवादवर्णनम्।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मत्स्य-मनु संवाद का वर्णन |",
+      "english": "Description of the Matsya-Manu dialogue.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "07cc18b31440",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "सूत उवाच। एवमुक्तो मनुस्तेन पप्रच्छ मधुसूदनम्। भगवन्! कियद्भिर्वर्षैर्भविष्यत्यन्तरक्षयः।। २.१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सूत्र ने कहा. उनके इस प्रकार संबोधित होने पर मनु ने भगवान मधुसुदा से पूछा। भगवान! कितने वर्षों में अंतराल नष्ट हो जाएगा 2.1।।",
+      "english": "The source said. Thus addressed by him Manu inquired of Lord Madhusuda. Lord! In how many years will the interval be destroyed 2.1 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fd4683cc5c16",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "सत्वानि च कथं नाथ! रक्षिष्ये मधुसूदन!। त्वया सह पुनर्योगः कथं वा भविता मम।। २.२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और प्राणी कैसे हैं, हे प्रभु! मैं तुम्हारी रक्षा करूंगा, मधुसूदन! मैं आपसे पुनः कैसे मिल सकता हूँ? 2.2 ..",
+      "english": "And how are the beings, O Lord! I will protect you, Madhusoodana!. How can I be reunited with you? 2.2 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ba3e4ea7e8c3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "मत्स्य उवाच। अद्य प्रभृत्यनावृष्टिर्भविष्यति महीतले। यावद्वर्षशतं साग्रं दुर्भिक्षमशुभावहम्।। २.३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मछली ने कहा. आज से पृथ्वी पर वर्षा नहीं होगी, मैं सौ वर्ष तक अकाल और दुष्टता से भरा रहूंगा। 2.3 ..",
+      "english": "The fish said. From today onwards there will be no rain on the earth I will be full of famine and evil for a hundred years. 2.3 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a98300a94d91",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "ततोऽल्पसत्वक्षयदा रश्मयः सप्तदारुणाः। सतसतेर्भविष्यन्ति प्रतप्ताङ्गारवर्णिनः।। २.४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर सात भयानक किरणें हैं जो थोड़ी शक्ति को नष्ट कर देती हैं, वे जलते अंगारों के रंग की होंगी 2.4।।",
+      "english": "Then there are seven terrible rays that destroy little strength They will be of the color of burning coals 2.4 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bb771ba67ccd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "(१) सुषुम्ण, (२) हरिकेश, (३) विश्वकर्मा, (४) विश्वव्यचा, (५) सम्यग्वसु, (६) उदग्वलुः (७) सुराहः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "(1) सुषुम्ना, (2) हरिकेश, (3) विश्वकर्मा, (4) विश्वव्याच, (5) सम्यग्वसु, (6) उदग्वलु, (7) सूरह।",
+      "english": "(1) Sushumna, (2) Harikesha, (3) Visvakarma, (4) Visvavyacha, (5) Samyagvasu, (6) Udagvalu, (7) Surah.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2b0ffad4de24",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "और्वानलोऽपि विकृतिङ्गमिष्यति युगक्षये। विषाग्निश्चापि पातालात् सङ्कर्षणमुखच्युतः।। भवस्यापि ललाटोत्थ तृतीयनयनानलः।। २.५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "युग के अंत में और्वन की अग्नि भी विकृत हो जायेगी। पाताल से संकर्षण के मुख से भी विषैली अग्नि गिरी, भव के मस्तक से भी तृतीय नेत्र की अग्नि उठी। 2.5 ..",
+      "english": "Even the fire of Aurvan will become distorted at the end of the age. Poisonous fire also fell from the mouth of Sankarshana from the nether world The fire of the third eye rose from the forehead of Bhava too. 2.5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dcb4d2d1759d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "त्रिजगन्निर्दहन् क्षोभं समेष्यति महामुने!। एवं दग्धा मही सर्वा यदास्याद् भस्मसन्निभा।। २.६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तीनों लोकों को जलाकर, महान ऋषि में उथल-पुथल मच जाएगी। इस प्रकार जब सारी पृथ्वी जल जायेगी तो वह राख के समान हो जायेगी।",
+      "english": "Burning the three worlds, the great sage will be in turmoil. When the whole earth is thus burnt it will become like ashes 2.6 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4c0e73489df2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "आकाशमूष्मणा तप्तं भविष्यति परन्तप!। ततः सदेवनक्षत्रं जगद्यास्यति संक्षयम्‌।। २.७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आकाश गर्मी से झुलस जाएगा, हे शत्रुओं को झुलसाने वाले! तब देवताओं और तारों सहित संसार नष्ट हो जाएगा 2.7।।",
+      "english": "The sky will be scorched by the heat, O scorcher of enemies! Then the world with its gods and stars will be destroyed 2.7 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6ed997e62111",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "संवर्तो भीमनादश्च द्रोणश्चण्डो बलाहकः। विद्युत्पताकः शोणस्तु सप्तैते लयवारिदाः।। २.८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संवर्त, भयंकर गर्जना, द्रोण, भयंकर मेघ। बिजली की ध्वजा और शोना नदी ये सात तालबद्ध जल हैं 2.8॥",
+      "english": "Samvarta, the terrible roar, Drona, the fierce cloud. The lightning flag and the river Shona are the seven rhythmic waters 2.8 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "33ecc4cdf64b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "अग्निप्रस्वेदसम्भूतां प्लावयिष्यन्ति मेदिनीम्। समुद्राः क्षोभमागत्य चैकत्वेन व्यवस्थिताः।। २.९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे अग्नि के पसीने से पृथ्वी को प्लावित कर देंगे, समुद्र उत्तेजित हो गए और एकजुट रहे 2.9॥",
+      "english": "They will flood the earth with the sweat of fire The seas became agitated and remained united 2.9 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3cb66bc9d393",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "एतदेकार्णवं सर्वं करिष्यन्ति जगत्त्रयम्। वेदनावमिमां गृह्य सत्वबीजानि सर्वशः।। २.१० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तीनों लोक इस संपूर्ण महासागर का निर्माण करेंगे। दर्द की इस नाव और इसके सभी रूपों में सत्व के बीज को ले लो। 2.10.",
+      "english": "The three worlds will make this whole ocean. Take this boat of pain and the seeds of Sattva in all its forms. 2.10.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c896fd1cdbea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "आरोप्य रज्जुयोगेन मत्‌प्रदत्तेन सुव्रत। संयम्य नावं मच्छृङ्गे मत्प्रभावाभिरक्षितः।। २.११ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे धर्मात्मा उसे मेरी दी हुई रस्सी से बाँध दो उसने मेरे शिखर पर नाव को नियंत्रित किया और मेरी शक्ति से उसकी रक्षा हुई। 2.11 ..",
+      "english": "O virtuous one fasten him with the rope given to me He controlled the boat on my peak and was protected by my power. 2.11 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a2d634d6c277",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "एकः स्थास्यसि देवेषु दग्धेष्वपि परन्तप!। सोमसूर्यावहं ब्रह्मा चतुर्लोक समन्वितः।। २.१२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे शत्रुओं को जलाने वाले, देवताओं के जल जाने पर भी तुम उनके बीच अकेले रहोगे! ब्रह्मा चंद्रमा और सूर्य को धारण करते हैं और चारों लोकों से जुड़े हुए हैं। 2.12 ..",
+      "english": "You will remain alone among the gods even when they are burnt, O scorcher of enemies! Brahma carries the moon and the sun and is associated with the four worlds. 2.12 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a664435429b1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "नर्मदा च नदीपुण्या मार्कण्डेयो महान् ऋषिः। भवो वेदाः पुराणाश्च विद्याभिः सर्वतोवृतम्।। २.१३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नर्मदा एक पवित्र नदी और महान ऋषि मार्कण्डेय भी हैं। भव, वेद और पुराण सर्वत्र ज्ञान से आच्छादित हैं। 2.13 ।।",
+      "english": "The Narmada is also a holy river and the great sage Markandeya. Bhava, the Vedas and the Puranas are covered with knowledge everywhere. 2.13 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6f2d8b5a8896",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "त्वया सार्द्धमिदं विश्वं स्थास्यत्यन्तरसंक्षये। एवमेकार्णवे जाते चाक्षुषान्तरसंक्षये।। २.१४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह ब्रह्माण्ड अंत समय में तुम्हारे साथ रहेगा इस प्रकार, जब एक महासागर उत्पन्न होता है, तो आँखें नष्ट हो जाती हैं। 2.14 ..",
+      "english": "This universe will remain with you at the end of time Thus, when the one ocean is born, the eyes are destroyed. 2.14 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2ce845510fce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "वेदान् प्रवर्तयिष्यामि त्वत्सर्गादौ महीपते। एवमुक्त्वा स भगवांस्तत्रैवान्तरधीयत।। २.१५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे राजन, मैं आपकी रचना के आरंभ में वेदों का परिचय दूंगा। इतना कहकर भगवान वहां से अंतर्ध्यान हो गये। 2.15 ।।",
+      "english": "I will introduce the Vedas at the beginning of your creation, O king. Having said this the Lord disappeared from there. 2.15 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "236c51db30d9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "मनुरप्यास्थितो योगं वासुदेवप्रसादजम्। अभ्यसन् यावदाभूत संप्लवं पूर्वसूचितम्।। २.१६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वासुदेव की कृपा से मनु ने भी योगाभ्यास किया। उन्होंने 2.16 बजे बाढ़ आने की भविष्यवाणी होने तक अभ्यास किया।",
+      "english": "Manu also practiced Yoga by the grace of Vasudeva. They practiced until the flood foretold occurred 2.16 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "988f05dbd31a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "काले यथोक्ते संजाते वासुदेवमुखोद्गते। श्रृङ्गी प्रादुर्बबूवाथ मत्स्यरूपी जनार्दनः।। २.१७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसा कि कहा गया है, उसी समय वासुदेव के मुख का जन्म हुआ। तब भगवान जनार्दन मछली के रूप में सींगों सहित प्रकट हुए 2.17.",
+      "english": "At the time as stated, the mouth of Vasudeva was born. Then Lord Janardana in the form of a fish appeared with horns 2.17.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b7222d096dac",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "भुजङ्गोरज्जुरूपेण मनोः पार्श्वमुपागमत्। भूतान्‌ सर्वान्‌ समाकृष्य योगेनारोप्य धर्म्मवित्।। २.१८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह सर्प की रस्सी के रूप में मनु के पास पहुंचे, धर्म के ज्ञाता ने सभी प्राणियों को आकर्षित किया और उन्हें योग द्वारा स्थापित किया। 2.18 ।।",
+      "english": "He approached Manu in the form of a snake rope The knower of righteousness attracted all beings and seated them by Yoga. 2.18 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9e2bc75a6048",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "भुजङ्गरज्वा मत्स्यस्य श्रृङ्गे नावमयोजयत्। उपर्य्युपस्थितस्तस्याः प्रणिपत्य जनार्दनम्।। २.१९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "साँप के ब्लेड ने नाव को मछली के सींग से जोड़ दिया। वह उसके ऊपर खड़ा हो गया और भगवान जनार्दन को प्रणाम किया। 2.19.",
+      "english": "The snake's blade attached the boat to the horn of the fish. He stood above her and bowed down to Lord Janardana. 2.19.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9b0c505c1db0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "आभूतसंप्लवे तस्मिन्नतीते योगशायिना। पृष्टेन मनुना प्रोक्तं पुराणं मत्स्यरूपिणा।। २.२० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो सैलाब आया था, उस अतीत में, योग शय्या के पास। पूछने पर मत्स्यरूपी मनु ने उन्हें पुराण 2.20 सुनाये।",
+      "english": "In the flood that had come, in that past, by the yoga bed. When asked Manu in the form of a fish told him the Puranas 2.20.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "91fbc0a79922",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "तदिदानीं प्रवक्ष्यामि श्रृणुध्वमृषिसत्तमाः।। यद्भवद्भिः पुरा पृष्टः सृष्ट्यादिकमहँ द्विजाः।। २.२१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह मैं अब तुमसे कहता हूँ, हे महर्षियों, सुनो। हे ब्राह्मणों आपने पूर्व में मुझसे सृष्टि तथा अन्य पदार्थों के विषय में क्या पूछा है 2.21॥",
+      "english": "That I shall now tell you, O great sages, listen. O brahmins what you have asked me in the past about creation and other things 2.21 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3894d243ba97",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "मनुरुवाच। उत्पत्ति प्रलयञ्चैव वंशान्मन्वन्तराणि च। वंश्यानुचरितञ्चैव भुवनस्य च विस्तरम्।। २.२२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मनु ने कहा. उत्पत्ति और विनाश, और वंश और मानव। राजवंश का इतिहास एवं विश्व का विस्तार | 2.22 ।।",
+      "english": "Manu said. Origin and destruction, and the lineages and the manvas. The history of the dynasty and the extent of the world. 2.22 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2f29ef1a2180",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "दानधर्म्मविधिञ्चैव श्राद्धकल्पञ्च शाश्वतम्। वर्णाश्रमविभागञ्च तथेष्टापूर्त्तसंज्ञितम्।। २.२३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दान-धर्म और श्राद्ध का कल्प शाश्वत है। वर्ण और आश्रम के विभाजन को इच्छाओं की पूर्ति भी कहा जाता है। 2.23 ।।",
+      "english": "The rituals of charity and the Dharma and the Kalpa of Shraddha are eternal. The division of varna and ashrama is also called the fulfillment of desires. 2.23 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a19b6155bdb8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "देवतानां प्रतिष्ठादि यच्चान्यद्विद्यते भुवि। तत्सर्वं विस्तरेण त्वं धर्म्मव्याख्यातुमर्हसि।। २.२४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं तथा पृथ्वी पर जो कुछ भी विद्यमान है, उनकी स्थापना। आपको धर्म के विषय में वह सब विस्तारपूर्वक बताना चाहिये। 2.24 ।।",
+      "english": "The establishment of the gods and whatever else exists on earth. You should explain all that in detail about the Dharma. 2.24 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "16a414f7ccf6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "महाप्रलयकालान्त एतदासीत्तमोमयम्। प्रसुप्तमिव चातर्क्यमप्रज्ञातमलक्षणम्।। २.२५।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महान प्रलय के अंत में यह अंधेरा था। यह मानो सोया हुआ, तर्कहीन, अचेतन और अस्वाभाविक है। 2.25.",
+      "english": "This was dark at the end of the great cataclysm. It is as if asleep, irrational, unconscious and uncharacteristic. 2.25.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b72798a497f0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "अविज्ञेयमविज्ञातं जगत् स्थास्नु चरिष्णु च। ततः स्वयम्भूरव्यक्तः प्रभवः पुण्यकर्म्मणाम्।। २.२६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अज्ञेय एक अज्ञेय संसार है, स्थिर भी और गतिशील भी। फिर स्वयंभू, अव्यक्त, पुण्य कर्मों का स्रोत। 2.26 ।।",
+      "english": "The unknowable is the unknowable world, both stationary and moving. Then the Self-born, unmanifest, source of pious deeds. 2.26 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "768b78753bf7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "यः शरीरादभिध्याय सिसृक्षुर्विविधं जगत्। नारायण इति ख्यातः स एकः स्वयमुद्‌बभौ।। २.२७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जिसने शरीर से ध्यान करते हुए विभिन्न लोकों की रचना करने की इच्छा की। वह, जिसे नारायण के नाम से जाना जाता है, स्वयं प्रकट हुआ। 2.27 ।।",
+      "english": "He who, meditating from the body, desired to create the various worlds. That one, known as Narayana, appeared by himself. 2.27 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "20930a8bbbd2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "अथ एव ससर्जादौ तासु बीजमवासृजत्।। २.२८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर, सृष्टि के आरंभ में, उसने उनमें बीज उत्पन्न किया। 2.28 ।।",
+      "english": "Then, in the beginning of creation, He created the seed in them. 2.28 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "894d72332ce4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "तदेवाण्डं् समभवद् हेमरूप्यमयं महत्। संवत्सरसहस्रेण सूर्य्यायुतसमप्रभम्।। २.२९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अंडा एक विशाल सोने और चांदी का अंडा बन गया। यह एक हजार वर्षों तक हजारों सूर्यों के समान चमकीला था 2.29।",
+      "english": "That egg became a huge gold and silver egg. It was as bright as a thousand suns for a thousand years 2.29.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b3c6baac4498",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "प्रविश्यान्तर्महातेजाः स्वयमेवात्मसम्भवः। प्रभावादपि तद्‌व्याप्त्या विष्णुत्वमगमत्पुनः।। २.३० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भीतर प्रवेश करके महान् तेज स्वतः उत्पन्न होता है। यहाँ तक कि उस व्यापकता के प्रभाव से उसने पुनः विष्णु पद प्राप्त कर लिया। 2.30.",
+      "english": "Entering within, the great effulgence is self-born. Even by the influence of that pervasiveness he again attained the status of Vishnu. 2.30.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2e9545337547",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "तदन्तर्भगवानेष सूर्य्यः समभवत् पुरा। आदित्यश्चादिभूतत्वात् ब्रह्माब्रह्मपठन्नभूत्।। २.३१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पूर्वकाल में ये भगवान सूर्य इसके भीतर अवतरित हुए और सूर्य आदि होने के कारण ब्रह्म का जप करते हुए ब्रह्मा बन गये। 2.31 ।।",
+      "english": "In the past this Lord Sun appeared within it And the sun, being the original being, became Brahma, reciting Brahma. 2.31 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2ab9e6ffd2c8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "दिवं भूमिं समकरोत्तदण्डशकलद्वयम्। सचाकरोद्दिशः सर्व्वा मध्ये व्योम च शाश्वतम्।। २.३२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने उठाए हुए कर्मचारियों के दो टुकड़ों से स्वर्ग और पृथ्वी को समतल कर दिया। 2.32 के मध्य में उन्होंने समस्त दिशाएँ तथा अनन्त आकाश बनाया।",
+      "english": "He leveled heaven and earth with two pieces of raised staff. He made all directions and the eternal sky in the middle 2.32.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "992a60f69821",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "जरायुर्मेरुमुख्याश्च शैलास्तस्याभवंस्तदा। यदुल्बं तदभून्मेघस्तडित्‌सङ्घातमण्डलम्।। २.३३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब जरायु तथा मेरु के प्रमुख पर्वत उसके हो गये। बादल और बिजली बादलों का समूह बन गए 2.33॥",
+      "english": "Then Jarayu and the chief mountains of Meru became his. The clouds and lightning became a cluster of clouds 2.33 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aa016dff2346",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "नद्योऽण्डनाम्नः सम्भूताः पितरो मनवस्तथा। सप्त येऽमी समुद्राश्च तेऽपि चान्तर्जलोद्भवाः।। २.३४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पितरों और मनुओं का जन्म एंदा नामक नदियों से हुआ था। इन सातों महासागरों की उत्पत्ति भी जल के नीचे की दुनिया से होती है 2.34॥",
+      "english": "The ancestors and the Manus were born from the rivers called Enda. These seven oceans also originate from the underwater world 2.34 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "240f63b4ed27",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "लवणेक्षुसुराद्याश्च नानारत्नसमन्विताः।। ३५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे नमक गन्ने की शराब और अन्य रत्नों से सुशोभित थे 35।",
+      "english": "They were adorned with salt sugarcane wine and other gems 35 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a5b0afc3598d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "स सिसृक्षुरभूद्देवः प्रजापतिररिन्दम। तत्तेजसश्च तत्रैष मार्तण्डःि समजायत।। २.३६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे शत्रुओं को वश में करने वाले, वह देवता प्रजापति सृष्टि करना चाहते थे। और उस तेज से इस मार्तण्ड का जन्म हुआ। 2.36.",
+      "english": "That god Prajapati, O subduer of enemies, desired to create. And from that effulgence there was born this Martanda. 2.36.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f064f72d9ffa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "मृतेऽण्डेच जायते यस्मान्मार्तण्डस्तेन संस्मृतः। रजोगुणमयं यत्तद्रूपं तस्य महात्मनः।। २.३७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और मृत अंडे से उन्हें मार्तंड के रूप में याद किया जाता है। उस महान आत्मा का वह स्वरूप रजोगुण से बना है। 2.37 ।।",
+      "english": "And from a dead egg he is remembered as Martanda. That form of that great soul is composed of the modes of passion. 2.37 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5d6a243012df",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "चतुर्मुखः स भगवानभूल्लोकपितामहः।। ३८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह दिव्य चतुर्मुखी भगवान लोकों के पितामह बने॥38॥",
+      "english": "That divine fourfaced Lord became the grandsire of the worlds 38 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "019594389258",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "येन सृष्टं जगत्सर्वं सदेवासुरमानुषम्। तमवेहि रजोरूपं महत्‌ सत्वमुदाहृतम्।। २.३९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिनके द्वारा देवता, दानव और मनुष्य सहित संपूर्ण ब्रह्मांड की रचना हुई। उसे रजस के रूप में महान सत्त्व घोषित किया हुआ जानो। 2.39 ।।",
+      "english": "By whom the whole universe, with gods, demons and human beings, was created. Know that in the form of Rajas to be the great Sattva declared. 2.39 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dc132241d971",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "इति श्रीमत्स्यपुराणे मत्स्यमनु संवादवर्णनं नाम द्वितीयोऽध्यायः।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीमत्स्य पुराण का दूसरा अध्याय है, जिसका शीर्षक मत्स्य के साथ संवाद का वर्णन है।",
+      "english": "This is the second chapter of the Srimatsya Purana, entitled Description of the Dialogue with Matsya.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "30c813cecbe0",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:52:48.971Z"
 }

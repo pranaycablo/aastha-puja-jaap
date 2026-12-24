@@ -77,7 +77,7 @@ async function processFile(relPath) {
       v.translationVersion = 'mt-gtx-v1';
     }
     // Gentle pacing to avoid rate-limiting
-    await new Promise((r) => setTimeout(r, 80));
+    await new Promise((r) => setTimeout(r, 40));
   }
 
   if (hiAdded > 0 || enAdded > 0) {

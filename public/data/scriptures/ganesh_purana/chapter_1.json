@@ -103,9 +103,11 @@
     {
       "shlokaNum": 11,
       "sanskrit": "उपादिशामि ते मंत्रमेकाक्षरमिमं मम । पुरश्चरण मार्गेण दशलक्षं जपस्व तम्॥",
-      "hindi": "",
+      "hindi": "मैं तुम्हें अपना यह एकाक्षरी मन्त्र सिखाऊंगा। पुरस्कार के मार्ग से उस दस लाख मंत्र का जाप करें।",
       "english": "I shall teach you this one-syllable mantra of mine. By the path of Purascara chant that ten lakh mantra.",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "375782ac3dd4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
@@ -119,9 +121,11 @@
     {
       "shlokaNum": 13,
       "sanskrit": "शुशोच च कदा मे स्याद्दर्शनं परमेशितुः । दृष्टस्वप्नोऽभवं मग्न आनंदमय सागरे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने दुःख व्यक्त करते हुए कहा, \"मैं परमेश्वर को कब देख पाऊंगा?\" मैंने एक सपना देखा कि मैं आनंद के सागर में डूबा हुआ था",
+      "english": "He lamented, “When will I be able to see the Supreme Lord?” I had a dream I was immersed in the ocean of bliss",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "00e014aaf1ce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
@@ -376,5 +380,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T11:57:11.849Z"
+  "lastTranslatedAt": "2026-12-24T12:51:18.845Z"
 }
