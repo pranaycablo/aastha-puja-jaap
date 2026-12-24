@@ -1,15 +1,22 @@
 /**
- * Unified Master Content Pipeline Controller.
- * Coordinates:
- *   1. Content Acquisition Factory (resumable checkpoints)
- *   2. Translation Factory (resumable checkpoints, honest MT labels)
- *   3. Manifest & Version Generation (LF-normalized SHA-256)
- *   4. Master Inventory & Translation Coverage Dashboard
+ * Unified Autonomous Master Content Pipeline Controller.
+ *
+ * Supports:
+ *   node scripts/run-content-pipeline.mjs --all [--max-files=N]
+ *   node scripts/run-content-pipeline.mjs --skip-acquire --max-files=5
+ *   node scripts/run-content-pipeline.mjs <file1.json> <file2.json>
+ *
+ * Automatically discovers ALL untranslated scripture chapters into
+ * audit_reports/sanatan_library/MASTER_CONTENT_QUEUE.json with persistent
+ * checkpoints — ZERO manual file paths required!
  */
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
+const ROOT = process.cwd();
+const SCRIPTURES_DIR = path.join(ROOT, 'public', 'data', 'scriptures');
+const QUEUE_PATH = path.resolve('audit_reports/sanatan_library/MASTER_CONTENT_QUEUE.json');
 const DASHBOARD_PATH = path.resolve('audit_reports/sanatan_library/PIPELINE_DASHBOARD.json');
 
 function runNode(scriptPath, args = []) {
@@ -17,18 +24,98 @@ function runNode(scriptPath, args = []) {
   execFileSync('node', [scriptPath, ...args], { stdio: 'inherit' });
 }
 
+function discoverTranslationQueue() {
+  const candidates = [];
+  const bookDirs = fs
+    .readdirSync(SCRIPTURES_DIR, { withFileTypes: true })
+    .filter((d) => d.isDirectory())
+    .map((d) => d.name)
+    .sort();
+
+  for (const bookId of bookDirs) {
+    const bDir = path.join(SCRIPTURES_DIR, bookId);
+    const chFiles = fs
+      .readdirSync(bDir)
+      .filter((f) => /^chapter_\d+\.json$/.test(f))
+      .sort((a, b) => parseInt(a.match(/\d+/)[0], 10) - parseInt(b.match(/\d+/)[0], 10));
+
+    for (const cf of chFiles) {
+      const rel = `public/data/scriptures/${bookId}/${cf}`;
+      const abs = path.join(bDir, cf);
+      let j;
+      try {
+        j = JSON.parse(fs.readFileSync(abs, 'utf8'));
+      } catch {
+        continue;
+      }
+      const list = Array.isArray(j.shlokas) ? j.shlokas : [];
+      if (list.length === 0) continue;
+
+      let missingHi = 0;
+      let missingEn = 0;
+      for (const v of list) {
+        const sk = String(v.sanskrit || '').trim();
+        if (!sk) continue;
+        if (!v.hindi || !v.hindi.trim() || v.hindi.trim() === sk) missingHi++;
+        if (!v.english || !v.english.trim()) missingEn++;
+      }
+
+      if (missingHi > 0 || missingEn > 0) {
+        candidates.push({
+          relPath: rel,
+          bookId,
+          chapter: cf,
+          totalVerses: list.length,
+          missingHi,
+          missingEn,
+          priority: list.length <= 160 ? 1 : list.length <= 400 ? 2 : 3
+        });
+      }
+    }
+  }
+
+  // Translate smaller authentic chapters first for maximum verified book completion velocity
+  candidates.sort((a, b) => a.priority - b.priority || a.totalVerses - b.totalVerses);
+  return candidates;
+}
+
 function main() {
   const args = process.argv.slice(2);
+  const isAll = args.includes('--all');
   const skipAcquire = args.includes('--skip-acquire');
   const skipTranslate = args.includes('--skip-translate');
-  const translateTargets = args.filter((a) => !a.startsWith('--'));
+  const maxFilesArg = args.find((a) => a.startsWith('--max-files='));
+  const maxFiles = maxFilesArg ? Math.max(1, parseInt(maxFilesArg.split('=')[1], 10) || 3) : 3;
+  const explicitTargets = args.filter((a) => !a.startsWith('--'));
 
   if (!skipAcquire) {
     runNode('scripts/content-factory.mjs');
   }
-  if (!skipTranslate) {
+
+  // Build / refresh persistent MASTER_CONTENT_QUEUE.json automatically
+  const discovered = discoverTranslationQueue();
+  const queueDoc = {
+    generatedAt: new Date().toISOString(),
+    totalPendingTranslationChapters: discovered.length,
+    totalPendingMissingHi: discovered.reduce((a, x) => a + x.missingHi, 0),
+    totalPendingMissingEn: discovered.reduce((a, x) => a + x.missingEn, 0),
+    nextBatchPreview: discovered.slice(0, 10),
+    queue: discovered
+  };
+  fs.mkdirSync(path.dirname(QUEUE_PATH), { recursive: true });
+  fs.writeFileSync(QUEUE_PATH, JSON.stringify(queueDoc, null, 2) + '\n', 'utf8');
+
+  let translateTargets = explicitTargets;
+  if (isAll && translateTargets.length === 0) {
+    translateTargets = discovered.slice(0, maxFiles).map((x) => x.relPath);
+    console.log(`\n=== AUTONOMOUS QUEUE (--all): Selected ${translateTargets.length} / ${discovered.length} pending chapters ===`);
+    translateTargets.forEach((t, i) => console.log(`  ${i + 1}. ${t}`));
+  }
+
+  if (!skipTranslate && translateTargets.length > 0) {
     runNode('scripts/translation-factory.mjs', translateTargets);
   }
+
   runNode('scripts/generate-content-manifest.mjs');
   runNode('scripts/generate-content-audit-reports.mjs');
 
@@ -39,6 +126,9 @@ function main() {
   const trState = fs.existsSync('audit_reports/sanatan_library/FACTORY_TRANSLATION_STATE.json')
     ? JSON.parse(fs.readFileSync('audit_reports/sanatan_library/FACTORY_TRANSLATION_STATE.json', 'utf8'))
     : { totalHiAdded: 0, totalEnAdded: 0 };
+
+  // Re-evaluate remaining queue after this batch
+  const remaining = discoverTranslationQueue();
 
   const dashboard = {
     updatedAt: new Date().toISOString(),
@@ -58,7 +148,9 @@ function main() {
     factoryCompletedChapters: Object.keys(factoryState.completedChapters || {}).length,
     factoryTotalGrossVerses: factoryState.totalNewVerses || 0,
     translationFactoryGrossHi: trState.totalHiAdded || 0,
-    translationFactoryGrossEn: trState.totalEnAdded || 0
+    translationFactoryGrossEn: trState.totalEnAdded || 0,
+    pendingQueueChapters: remaining.length,
+    processedThisRun: translateTargets
   };
 
   fs.mkdirSync(path.dirname(DASHBOARD_PATH), { recursive: true });
