@@ -7,498 +7,639 @@
   "sourceTitle": "विष्णुपुराणम्/प्रथमांशः/अध्यायः २",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:41:33.109Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 70,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "श्रीपराशर उवाच अविकाराय शुद्धाय नित्याय परमात्मने । सदैकरूपरूपाय विष्णवे सर्वजिष्णवे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "श्री पाराशर ने कहा: हे दिव्य, शुद्ध, शाश्वत परमात्मा, आप दिव्य हैं। हे विष्णु, सदैव एक रूप और रूप में, हे सबके विजेता।",
+      "english": "Śrī Parāśara said: O transcendental, pure, eternal Supreme Soul, You are transcendental. O Visnu, always in one form and form, O conqueror of all.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1edbc30f6cca",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "नमो हिरण्यगर्भाय हरये शंकराय च । वासुदेवाय ताराय सर्गस्थित्यन्तकारिणे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हिरण्यगर्भ, भगवान हरि और भगवान शिव को नमस्कार। हे वासुदेव, तारे, सृजन, अस्तित्व और विनाश का कारण।",
+      "english": "Obeisances to Hiraṇyagarbha, Lord Hari and Lord Śiva. O Vasudeva, the star, the cause of creation, existence and destruction.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "329d790e0d07",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "एकानेकस्वरूपाय स्थूलसूक्ष्मात्मने नमः । अव्यक्तव्यक्तरूपाय विष्णवे मुक्तिहेतवे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे स्थूल और सूक्ष्म आत्मा, तुम एक ही हो। हे विष्णु, अव्यक्त और व्यक्त रूप में, मुक्ति के कारण।",
+      "english": "O gross and subtle soul, you are one and the same. O Visnu in the form of the unmanifest and manifest, the cause of liberation.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0008c1061c55",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "सर्गस्थितिविनाशानां जगतो यो जगन्मयः । मूलभूतो नमस्तस्मै विष्णवे परमात्मने॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह ब्रह्मांड की समस्त रचना, पालन और विनाश का स्रोत है। उस परमात्मा विष्णु को, जो मूल है, नमस्कार है।",
+      "english": "He is the source of all creation, maintenance and destruction of the universe. Obeisance to that Supreme Soul Visnu who is the root.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "240efc3f99d4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "आधारभूतं विश्वस्याप्यणीयांसमयीयसाम् । प्रणम्य सर्वभूतस्थमच्युतं पुरुषोत्तमम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह ब्रह्मांड का आधार है, यहां तक ​​कि सबसे समकालीन का भी। समस्त प्राणियों में निवास करने वाले अच्युत परमपुरुष को प्रणाम करके।",
+      "english": "It is the basis of the universe, even of the most contemporary. Having bowed down to the infallible Supreme Person residing in all beings.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "101bb4512320",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "ज्ञानस्वरूपमत्यन्तनिर्मलं परमार्थतः । तमेवार्थस्वरूपेण भ्रान्तिदर्शनतः स्थितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह अंतिम अर्थ में ज्ञान का सबसे शुद्ध रूप है। अर्थ रूप में वही आत्मा भ्रम की दृष्टि से विद्यमान है।",
+      "english": "It is the most pure form of knowledge in the ultimate sense. That very Self in the form of meaning exists from the perspective of delusion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "86cb296c7c3e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "विष्णुं ग्रसिष्णुं विश्वस्य स्थितौ सर्गे तथा प्रभुम् । प्रणम्य जगतामीशमजमक्षयमव्ययम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान विष्णु, ब्रह्मांड के भक्षक, अपनी रचना में ब्रह्मांड के स्वामी हैं। अजन्मा, अक्षय और अविनाशी जगत् के स्वामी को नमस्कार है।",
+      "english": "Lord Viṣṇu, the devourer of the universe, is the master of the universe in its creation. Bowing down to the unborn, inexhaustible and inexhaustible Lord of the worlds.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c603a6544999",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "कथयामि यथापूर्व दक्षाद्यैर्मुनिसत्तमैः । पृष्ट प्रोवाच भगवानब्जयोनिः पितामहः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब मैं तुम्हें इसका वैसे ही वर्णन करूँगा जैसा पहले महर्षि दक्ष आदि ने किया था। पूछने पर कमल जन्म के आदरणीय दादाजी ने उत्तर दिया",
+      "english": "I shall now describe it to you as it was before by the great sages Dakṣa and others. When asked the venerable grandfather of lotus birth replied",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4297a1ff6d96",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "तैश्चौक्तं पुरुकुत्साय भूभुजे निर्मदातटे । सारस्वताय तेनापि मह्मं सारस्वतेन च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने यह बात निर्मदा नदी के तट पर पृथ्वी के राजा पुरुकुत्स को बताई। मैं भी सारस्वत के पक्ष में हूं और सारस्वत के पक्ष में हूं",
+      "english": "They told this to Purukutsa, the king of the earth, on the bank of the river Nirmada. I am also for Sarasvata and by Sarasvata",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "29070f03e14c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "परः पराणां परमः परमात्मात्मसंस्थितः । रूपवर्णादिनिर्देशविशेषणविवर्जितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वोच्च सत्ता परमात्मा है और आत्मा में स्थित है। रूप, रंग आदि संकेत और विशेषण से रहित।",
+      "english": "The Supreme Being is the Supreme Being, the Supreme Soul, and is situated in the Self. devoid of form, colour, etc., indications and adjectives.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "45c791ba63ac",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "अपक्षयविनाशाभ्यां परिणामर्धिजन्मभिः । वर्जितः शक्यते वक्तुंयः सदास्तीति केवलम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्षय और नाश से, आधे-अधूरे परिणामों से। यह कहना संभव है कि उसे केवल इसलिए मना किया गया है कि वह हमेशा मौजूद रहता है",
+      "english": "By decay and destruction, by half-births of results. It is possible to say that he is forbidden only that he always exists",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "94f54a2b824f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "सर्वत्रासौ समस्तं च वसत्यत्रेति वै यतः । ततः स वासुदेवेति विद्वद्भिः परिपठ्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह हर जगह है और सब कुछ वहां है, क्योंकि वह यहीं रहता है। तब उसे विद्वानों द्वारा वासुदेव के रूप में पढ़ा जाता है।",
+      "english": "He is everywhere and everything is there, because he lives here. Then he is read by the learned as Vasudeva.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b532f6588c13",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "तद्‌ब्रह्म परंमं नित्यमजमक्षयमव्ययम् । एकस्वरूपं तु सदा हेयाभावाच्च निर्मलम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह परम सत्य शाश्वत, अजन्मा, अक्षय और अक्षय है। परंतु एक स्वरूप तुच्छता के अभाव से सदैव शुद्ध रहता है।",
+      "english": "That Supreme Absolute Truth is eternal, unborn, inexhaustible and inexhaustible. But the one form is always pure from the absence of insignificance.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a30ec56b1e11",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "तदेव सर्वमेवैतद्‌व्यक्ताव्यक्तस्वरूपवत् । तथा पुरुषरूपेण कालरूपेण च स्थितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह सब कुछ है, जैसे वह व्यक्त और अव्यक्त है। इस प्रकार यह पुरुष के रूप में और समय के रूप में विद्यमान है।",
+      "english": "That is everything, just as it is manifest and unmanifest. Thus it exists in the form of the Purusha and in the form of time.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5cd23910019a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "परस्य ब्रह्मणो रूपं पुरुषः प्रथमं द्विज । व्यक्ताव्यक्ते तथैवान्ये रूपे कालस्तथा परम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण, प्रथम पुरुष परम सत्य का स्वरूप है। व्यक्त और अव्यक्त में, और अन्य रूपों में भी, और समय से परे भी।",
+      "english": "O brāhmaṇa, the first person is the form of the Supreme Absolute Truth. In manifest and unmanifest, and also in other forms, and also time beyond.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c789f5c373c7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "प्रधानपुरुषव्यक्तकालानां परमं हि यत् । पश्यन्ति सूरयः शुद्धं तद्विष्णोः परमं पदम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो भगवान के प्रकट काल से परे है उसे श्रीमद-भागवत कहा जाता है। ऋषिगण विष्णु के उस शुद्ध, परमधाम को देखते हैं।",
+      "english": "That which is transcendental to the manifest times of the Supreme Personality of Godhead is called Śrīmad-Bhāgavatam. The sages behold that pure, supreme abode of Visnu.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c8944e418cbc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "प्रधानपुरुषव्यक्तकालास्तु प्रविभागशः । रूपाणि स्थितिसर्गान्तव्यक्तिसद्भावहेतवः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रधान व्यक्ति द्वारा प्रकट किये गये काल को विभागो में विभाजित किया गया है। रूप अस्तित्व, सृजन, अभिव्यक्ति और अच्छाई का कारण हैं।",
+      "english": "The times manifested by the principal person are divided into divisions. Forms are the causes of existence, creation, manifestation and goodness.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fea62c1e74cd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "व्यक्तं विष्णुस्तथाव्यक्तं पुरुषः काल एव च । क्रीडतो बालकस्येव चेष्टां तस्य निशामय॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्यक्त भगवान विष्णु हैं, और अव्यक्त पुरुष और समय हैं। उसकी हरकतों को ऐसे सुनो जैसे किसी खेल रहे बच्चे की हरकतों को सुनो",
+      "english": "The manifest is Lord Viṣṇu, and the unmanifest is the Puruṣa and time. Listen to his movements like those of a child playing",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "db89680ff11e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "अव्यक्तं कारणं यत्तत्प्रधानमृषिसत्तमैः । प्रोच्यते प्रकृतिः सूक्ष्मा नित्यं सदसदात्मकम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अव्यक्त कारण ही महर्षियों का मुख्य कारण है। ऐसा कहा जाता है कि प्रकृति सूक्ष्म है, कारण और प्रभाव से बनी हुई है।",
+      "english": "The unmanifest cause is the chief cause of the great sages. It is said that Nature is subtle, eternally composed of cause and effect.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c5e5a4f64f59",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "अक्षय्यं नान्यदाधारममेयमजरं ध्रुवम् । शब्दस्पर्शविहीनं तद्रूपादिभिरसंहितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह अक्षय है और इसका कोई अन्य आधार नहीं है, यह अथाह, अमर और निश्चित है। ध्वनि और स्पर्श से रहित, यह रूप और अन्य चीजों से असंबद्ध है।",
+      "english": "It is inexhaustible and has no other basis, it is immeasurable and immortal and certain. Devoid of sound and touch, it is unconnected with form and other things.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e2e33625e675",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "त्रिगुणं तज्जगद्योनिरनादिप्रभवाप्ययम् । तेनाग्रे सर्वमेवासीद्व्‌यांत्पं वै प्रलयादनु॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "त्रिगुणात्मक ब्रह्माण्ड समस्त उत्पत्ति और विनाश का स्रोत है। उससे पहले सब कुछ प्रलय के बाद बना था",
+      "english": "The threefold universe is the source of all origin and destruction. Before that everything was created after the annihilation",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4d1d00e58834",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "वेदवादविदो विद्दन्नियता ब्रह्मवादिनः । पठन्ति चैतमेवार्थ प्रधानप्रतिपादकम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे वैदिक तर्कों में पारंगत थे और वैदिक साहित्य में पारंगत थे। और उन्होंने प्रिंसिपल को समझाते हुए यही मतलब पढ़ा.",
+      "english": "They were well versed in the Vedic arguments and were well versed in the Vedic literature. And they read this very meaning, explaining the principal.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "864a78d746c9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "नाहो न रात्रिर्न नभो न भूमि- र्नासीत्ममोज्योतिरभूच्च नान्यत् । श्रोत्रादिबुद्धयानुपलभ्यमेकं प्राधानिकं ब्रह्म पुमांस्तदासीत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "न रात थी, न आकाश, न पृथ्वी, न प्रकाश, न प्रकाश, और कुछ भी नहीं। तब एक प्राथमिक ब्रह्म, पुरुष था, जिसे श्रवण और अन्य बुद्धि द्वारा देखा जा सकता था।",
+      "english": "There was no night, no sky, no earth, no light, no light, and nothing else. Then there was the one primary Brahman, the Purusha, perceivable by the sense of hearing and other intellect.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "59d69048610b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "विष्णोः स्वरूपात्प​रतो हि ते द्वे रूपे प्रधानं पुरुषश्च विप्र । तस्यैव तेऽन्येन धूते वियुक्ते रूपांन्तरं तद्‌द्विज कालसंज्ञम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण, भगवान विष्णु के रूप से परे, भगवान के दो रूप हैं, प्रमुख और पुरुष। हे ब्राह्मण, जब वही शरीर धुलकर अलग हो जाता है तो वह अपना रूप बदल लेता है जिसे समय कहते हैं",
+      "english": "O brāhmaṇa, beyond the form of Lord Viṣṇu, there are two forms of the Supreme Personality of Godhead, the principal and the puruṣa. O brahmin when that very same body is washed away and separated from it it changes its form known as time",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ae5d73998312",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "प्रकृतौ संस्थितं व्यक्तमतीतप्रलये तु यत् । तस्मात्प्राकृतसंज्ञोऽयमुच्यते प्रतिसत्र्चरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो कुछ भी प्रकृति में प्रकट रूप से स्थित है वह पारलौकिक और पारलौकिक है। इसलिए इसे प्रतिगामी प्रकृति कहा जाता है।",
+      "english": "Whatever is manifestly situated in nature is transcendental and transcendental. Therefore this is called Prakrita, the counter-moving.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0b4a59f0c847",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "अनादिर्भगवान्कालो नान्तोऽस्य द्विज विद्यते । अव्युच्छिन्नास्ततस्त्वेते सर्गस्थित्यन्तसंयमाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण, भगवान का कोई आरंभ और अंत नहीं है। इसलिए ये अखंड हैं, सृजन, अस्तित्व और अंत के प्रतिबंध।",
+      "english": "O brāhmaṇa, the Supreme Personality of Godhead has no beginning and no end. These are therefore unbroken, the restraints of creation, existence and end.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4dbe893c1106",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "गुणसाम्ये ततस्तस्मिन्पृथक्पूंसि व्यवस्थिते । कालस्वरूपं तद्विष्णोर्मैत्रेय परिवर्त्तते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब प्रकृति के गुण समान होते हैं, तो अलग-अलग पुरुष उस शरीर में स्थित होते हैं। हे मैत्रेय, विष्णु का वह समय रूप घूमता है।",
+      "english": "When the modes of nature are equal, the separate males are situated in that body. That form of time of Visnu, O Maitreya, revolves.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1e5e29d91313",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "ततस्तु तप्तरं ब्रह्मं परमात्मा जगन्मयः । सर्वगः सर्वभूतेशः सर्वात्मा परमेश्वरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब परमात्मा, जो ब्रह्मांड का अवतार है, ताप में प्रकट हुए। वह जो हर जगह जाता है, सभी प्राणियों का भगवान, सभी की आत्मा, सर्वोच्च भगवान।",
+      "english": "Then the Supreme Soul, who is the embodiment of the universe, appeared in the heat. He who goes everywhere, the Lord of all beings, the Soul of all, the Supreme Lord.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bf55275c46b8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "प्रधानपुरुषौ चापि प्रविश्यात्मेच्छया हरिः । क्षोभयामास सम्प्राप्ते सर्गकाले व्ययाव्ययौ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान हरि, स्वेच्छा से भगवान के दो सर्वोच्च व्यक्तित्वों में प्रवेश करते हैं। जब सृष्टि का समय आया तो उसने व्यय और अक्षयता को उभारा",
+      "english": "The Supreme Personality of Godhead, Hari, willingly enters into the two Supreme Personalities of Godhead. When the time of creation arrived he stirred up the expenditure and inexhaustibility",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "895eb3d270ef",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "यथा सन्निधिमात्रेण गन्धः क्षोभाय जायते । मनसो नोपकर्तृत्वात्तथाऽसौ परमेश्वरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस प्रकार गंध की उपस्थिति मात्र से अशांति उत्पन्न होती है। चूँकि मन सहायक नहीं है, अतः वह परमेश्वर भी सहायक है।",
+      "english": "Just as the mere presence of a smell causes disturbance. Because the mind is not the helper, so is that Supreme Lord.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "29be2a930094",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "स एव क्षोभको ब्रह्मन् क्षोभ्यश्र्च पुरुषोत्तमः । स संकोचविकासाभ्यां प्रधानत्वेऽपिच स्थितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण, वही परम भगवान व्याकुल और व्याकुल हैं। वह भी सिकुड़न और विकास दोनों द्वारा प्रधानता में स्थापित है।",
+      "english": "O brāhmaṇa, that very same Supreme Personality of Godhead is perturbed and perturbed. That is also established in the predominance by both shrinkage and development.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "696fe95e6568",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "विकासाणुस्वरूपैश्च ब्रह्मरूपादिभिस्तथा । व्यक्तस्वरूपश्च तथा विष्णुः सर्वेश्वरेश्वरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे विकास के परमाणुओं के रूप में तथा ब्रह्म के रूप में भी प्रकट हुए। और विष्णु, सभी भगवानों के भगवान, अपने प्रकट रूप में भी।",
+      "english": "They also appeared in the forms of atoms of development and in the form of Brahma. And also Vishnu, the Lord of all lords, in His manifest form.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "911765a4bf51",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "गुणसाम्यात्ततस्तस्मात्क्षेत्रज्ञाधिष्ठितान्मुने । गुणव्यत्र्जनसम्भूतिः सर्गकाले द्विजोत्तम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ऋषि, प्रकृति के गुणों की समानता से क्षेत्र का ज्ञाता स्थित होता है। हे द्विजों में श्रेष्ठ, प्रकृति के गुणों की अभिव्यक्ति सृष्टि के समय होती है।",
+      "english": "O sage, from the equality of the modes of nature, the knower of the field is situated. O best of the twice-born, the manifestation of the modes of nature is at the time of creation.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c7125402febf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "प्रधानतत्त्वमुद्भतं महान्तं तत्समावृणोत् । सात्विको राजसश्चैव तामसश्च त्रिधा महान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्माण्ड ने ब्रह्माण्ड के सभी तत्वों में से सबसे बड़े तत्वों को कवर किया। महान सात्विक, राजसिक और तामसिक तीन प्रकार से होता है।",
+      "english": "The universe covered the greatest of all the elements of the universe. The great is Sattvic, Rajasic and Tamasic in three ways.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6f4700186a4c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "प्रधानतत्वेन समं त्वचा बीजमिवावृतम् । वैकारिकस्तैजसश्च भूतादिश्चैव तामस्वः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "त्वचा अपने प्रमुख सार में बीज के रूप में समान रूप से ढकी हुई है। वैकारिक, तजस, भूत और अन्य भी तामसिक हैं।",
+      "english": "The skin is evenly covered as a seed in its predominant essence. Vaikarika, Tajasa, Bhuta and others are also Tamasic.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9c52f8fa3696",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "त्रिविधोऽयमहंकारो महत्तत्त्वादजायत । भूतेन्द्रियाणां हेतुस्स त्रिगुणत्वान्महामुने । यथा प्रधानेन महान्महता स तथावृतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह त्रिगुणात्मक अहंकार महतत्त्व से उत्पन्न हुआ है। हे महान ऋषि, क्योंकि वह जीवों की इंद्रियों का कारण है, वह त्रिगुणात्मक है। महान राम महान सरदार से घिरे हुए थे",
+      "english": "This threefold ego was born from the great essence. O great sage, because he is the cause of the senses of the living entities, he is threefold. The great Rama was surrounded by the great chief",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e72dd14d3ec1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "भूतादिस्तु विकुर्वाणः शब्दतन्मात्रकं ततः । ससर्ज शब्दतन्मात्रादाकाशं शब्दलक्षणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हालाँकि, भूत और अन्य ध्वनि के पदार्थ में परिवर्तित हो जाते हैं। वह ध्वनि के पदार्थ से ध्वनि की विशेषता वाले आकाश का विकास हुआ।",
+      "english": "Bhūta and others, however, are transformed into the substance of sound. He evolved from the substance of sound the sky characterized by sound.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "88837fb230fe",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "शब्दमात्रं तथाकाशं भूतादिः स समावृणोत् । आकाशस्तु विकुर्वाणः स्पर्शमात्रं ससर्ज ह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने केवल ध्वनि और आकाश, ब्रह्मांड की शुरुआत को कवर किया। हालाँकि, आकाश विकृत होने के कारण केवल एक स्पर्श उत्सर्जित करता था।",
+      "english": "He covered only sound and the sky, the beginning of the universe. The sky, however, being distorted, emitted only a touch.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e92765906a3e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "बलवानभवद्वायुस्तस्य स्पर्शो गुणो मतः । आकाशं शब्दमात्रं तु स्पर्शमात्रं समावृणोत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हवा मजबूत हो गई और स्पर्श को एक गुण माना जाने लगा। आकाश केवल ध्वनि और केवल स्पर्श से आच्छादित था।",
+      "english": "The air became stronger, and touch was considered a quality. The sky was covered with only sound and only touch.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d5e5c16b56cb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "ततो वायुर्विकुर्णाणो रूपमात्रं ससर्ज ह । ज्योतिरुत्पद्यते वायोस्तद्रूपगुणमुच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर वायु ने विकृत होकर केवल एक रूप ही रचा। प्रकाश वायु से उत्पन्न होता है; उसके रूप और गुण को कहा जाता है।",
+      "english": "Then the wind, distorted, created only a form. Light arises from the air; its form and quality are called.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "875fed93aea4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "स्पर्शमात्रं तु वै वायू रूपमात्रं समावृणोत् । ज्योतिश्चापि विकृर्वाणं रसमात्रं ससर्ज ह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वायु के स्पर्श मात्र से रूप ढक गया। ज्योति ने भी विकृत होने पर केवल स्वाद ही उत्सर्जित किया",
+      "english": "The mere touch of the air covered the form. Jyoti also emitted only taste when it was distorted",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "207f7b3907fe",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "सम्भवन्ति ततोऽम्भांसि रसाधाराणि तानि च र। रसमात्राणि चाम्भांसि रूपमात्रं समावृणोत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर जल और वे रस के स्रोत संभव हैं। उसने जल को केवल स्वाद और केवल रूप से ढक दिया।",
+      "english": "Then there are possible waters and those sources of juice. He covered the waters with only taste and only form.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1181c691d47e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "विकुर्वाणानि चाम्भांसि गन्धमात्रं ससर्जिरे । संघातो जायते तस्मात्तस्य गन्धो गुणो मतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसे ही जल परिवर्तित हुआ, उसने केवल सुगंध उत्सर्जित की। इसलिए एकत्रीकरण का जन्म होता है; इसलिए सुगंध को उसका गुण माना जाता है।",
+      "english": "As the waters transformed, they emitted only fragrance. Therefore aggregation is born; therefore fragrance is considered to be its quality.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bac81747b54a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "तस्मिंस्तस्मिंस्तु तन्मात्रं तेन तन्मात्रता स्मृता॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन उसमें और उसमें वही एकमात्र चीज़ है; इसलिए उस एकमात्र वस्तु को ही एकमात्र वस्तु घोषित किया जाता है।",
+      "english": "But in that and in that that is the only thing; therefore that only thing is declared to be the only thing.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "04d477fe8239",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "तन्मात्राण्यविशेषाणि अविशेषास्ततो हि ते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तत्व गैर-विशिष्ट हैं; इसलिए वे गैर-विशिष्ट हैं।",
+      "english": "The elements are non-specific; therefore they are non-specific.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2d379843c637",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "न शान्ता नापि घोरास्ते न मूढाश्चाविशेषिणः । भूततन्मात्रसर्गोऽयमहकांरात्तु तामसात्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे न तो शांतिपूर्ण हैं, न भयानक, न मूर्ख और न ही अद्वितीय। प्राणियों और पदार्थ की यह रचना अहंकार से है, बल्कि तमस से है।",
+      "english": "They are neither peaceful nor terrible nor foolish nor unique This creation of beings and matter is from the ego, but from Tamas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "60b37eeabd89",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "तैजसानीन्द्रीयाण्याहूर्देवा वैकारिका दश । एकादशं मनश्चात्र देवा वैकारिकाः स्मृताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दस देवता, जो दिव्य हैं, रजोगुण की इन्द्रियाँ कहलाते हैं। ग्यारहवाँ है मन; यहां देवताओं को वैकारिक कहा जाता है।",
+      "english": "The ten demigods, who are transcendental, are said to be the senses of the mode of passion. The eleventh is the mind; here the gods are said to be Vaikarikas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7b69f45aecdd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "त्वक् चक्षुर्नासिका जिह्वा श्रोत्रमत्र च पत्र्चमम् । शब्दादीनामवाप्त्यर्थं बुद्धीयुक्तानि वै द्विज॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "त्वचा, आंखें, नाक, जीभ और कान शरीर के पांचवें अंग हैं। हे ब्राह्मण, ये ध्वनि और अन्य वस्तुओं की प्राप्ति के लिए बुद्धि से संपन्न हैं",
+      "english": "The skin, the eyes, the nose, the tongue and the ears are the fifth organs of the body. O brahmin these are endowed with intelligence for the attainment of sound and other things",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7dcb633d0f5a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "पायूपस्थौ करौ पादौ वाक् च मैत्रेय पत्र्चमी । विसर्गशिल्पगत्युक्ति कर्म तेषां च कथ्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे मैत्रेय, पांचवां हाथ, पैर और वाणी है। उनकी रचना, शिल्प, गति, वाणी और क्रिया भी घोषित है।",
+      "english": "O Maitreya, the fifth is the hands, the feet and the speech. Their creation, craft, movement, speech and action are also declared.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5efb7c2644e3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "आकाशवायुतेजांसि सलिलं पृथिवी तथा । शब्दादिभिर्गुणैर्ब्रह्मन्संयुक्तान्युत्तरोत्तरैः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आकाश, वायु, प्रकाश, जल और पृथ्वी। हे ब्राह्मण, वे एक के बाद एक ध्वनि और अन्य गुणों से एकजुट हैं।",
+      "english": "The sky, the air, the light, the water and the earth. They are united, O Brahman, by sound and other alities, one after another.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ac33ca1ff2ba",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "शान्ता घोराश्च मूढाश्च विशेषास्तेन ते स्मृताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शांतिपूर्ण, भयानक और मूर्ख का उन्होंने विशिष्ट रूप से उल्लेख किया है",
+      "english": "The peaceful the dreadful and the foolish are mentioned by him as distinctive",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "518b7dd2acba",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "नानावीर्याः पृथग्भूतास्ततस्ते संहतिं विना । नाशक्रुवन्प्रजाः स्त्रष्टुमसमागम्य कृत्स्त्रशः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्माण्ड की विभिन्न ऊर्जाएँ बिना किसी संयोजन के एक दूसरे से अलग हो गई थीं, लोग उन्हें डरा नहीं सकते थे क्योंकि वे भयभीत होकर एक साथ आ गए थे।",
+      "english": "The various energies of the universe were separated from each other without any combination The people could not frighten them as they came together in terror",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7f0d5eb0316a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "समेत्यान्योन्यसंयोगं परस्परसमाश्रयाः । एकसंघातलक्ष्याश्च सम्प्राप्यैक्यमशेषतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे एक साथ आते हैं और एक साथ जुड़ते हैं और एक दूसरे पर निर्भर होते हैं। सभा के उद्देश्यों में सभी प्रकार से एकता प्राप्त करना",
+      "english": "They come together and join together and depend on each other. Having attained unity in all respects the objectives of the assembly",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "309d382a92fc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "पुरुषाधिष्ठितताच्च प्रधानानुग्रहेण च महदाद्या विशेषान्ता ह्माण्डमुत्पादयन्ति ते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वोच्च व्यक्ति द्वारा अपने व्यवसाय से और सर्वोच्च की कृपा से, महान और अन्य, विशेष अंत, ब्रह्मांड का निर्माण करते हैं।",
+      "english": "From their occupation by the Supreme Person and by the grace of the Supreme, the great and the others, the special ends, produce the universe.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fdccbb2bc782",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "तत्क्रमेण विवृद्धं सज्जलबुदबुदवत्समम् । भूतेभ्योऽण्डं महाबुद्धें महत्तदुदकेशयम् । प्राकृतं ब्रह्मरूपयस्य विष्णोः स्थानमनुत्तमम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धीरे-धीरे वह पानी के बुलबुले जैसा हो गया। अंडा, महान बुद्धिजीवी, सभी जीवित प्राणियों का स्रोत है। यह ब्रह्मा के रूप में विष्णु का सामान्य और सर्वोच्च निवास स्थान है।",
+      "english": "Gradually it grew to become like a water bubble. The egg, the great intellectual, is the source of all living entities. This is the ordinary and supreme abode of Visnu in the form of Brahma.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aee10ec66d84",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "तत्राव्यक्तस्वरूपोऽसौ व्यक्तरूपो जगत्पतिः । विष्णुर्ब्रह्मस्वरूपेण स्वयमेव व्यवस्थितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वहाँ, अपने अव्यक्त रूप में, वह ब्रह्मांड का स्वामी है। विष्णु, ब्रह्म के रूप में, स्वयंभू हैं।",
+      "english": "There, in His unmanifest form, He is the Lord of the universe. Vishnu, in the form of Brahman, is self-realized.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "54736fe6e382",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "मेरुरुल्बमभूत्तस्य जरायुश्च महीधराः । गर्भोदकं समुद्राश्च तस्यासन्सुमहात्मनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मेरु पर्वत उनके बुढ़ापे का स्रोत बन गया और पर्वत उनके बुढ़ापे का स्रोत बन गए। गर्भ और समुद्र का जल ही उस महान आत्मा का स्रोत था",
+      "english": "The mountain Meru became the source of his old age and the mountains became the source of his old age. The waters of the womb and the seas were the source of that great soul",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1adc32c7be9f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "साद्रिद्वीपसमुद्राश्च सज्योतिर्लोकसंग्रहः । तस्मिन्नण्डेऽभवद्विप्र सदेवासुरमानुषः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पर्वत, द्वीप और समुद्र प्रकाशयुक्त लोकों का संग्रह हैं। हे ब्राह्मण, सभी देवता, असुर और मनुष्य उस अंडे से पैदा हुए",
+      "english": "The mountains, islands and seas are the collection of the worlds with light. O brāhmaṇa all gods asuras and humans were born in that egg",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "47fecd26808e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "वारिवह्‌न्यनिलाकाशैस्ततो भूतादिना बहिः । वृतं दशगुणैरण्डं भूतादिर्महता तथा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वहां से जल, अग्नि, वायु और आकाश के द्वारा बाहर के तत्वों और अन्य तत्वों की उत्पत्ति होती है। अंडा दस गुना तत्वों से घिरा हुआ है और महान भूत और अन्य से भी घिरा हुआ है।",
+      "english": "From there, by water, fire, air and sky, the elements and other elements are created outside. The egg is surrounded by tenfold elements and also by the great Bhuta and others.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1e7e91f40196",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "अव्यक्तेनावृतो ब्रह्मांस्तैः सर्वोः सहितो महान् । एभिरावरणैरण्डं सप्तभिः प्राकृतैर्वृतम् । नारिकेलफलस्यान्तर्बीजं बाह्मदलैरिव॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महान् ब्रह्म अव्यक्त से आच्छादित है और उन सबके साथ है। ये आवरण अंडे को सात साधारण परतों से ढक देते हैं। नारियल के फल के भीतरी बीज ब्रह्मा वृक्ष की पत्तियों की तरह होते हैं",
+      "english": "The great Brahman is covered by the unmanifest and is with all of them. These covers cover the egg with seven ordinary layers. The inner seeds of a coconut fruit are like the leaves of a brahma tree",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a6c12c26ee32",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "जुषन रजो गुणं तत्र स्वयं विश्वेश्वरो हरिः । ब्रह्मा भूत्वास्य जगतो विसृष्टौ सम्प्रवर्त्तते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जुषाण, रजोगुण, भगवान का सर्वोच्च व्यक्तित्व, भगवान का सर्वोच्च व्यक्तित्व है। ब्रह्मा होकर वह इस संसार की रचना में संलग्न रहते हैं।",
+      "english": "Juṣaṇa, the mode of passion, is the Supreme Personality of Godhead, the Supreme Personality of Godhead. Being Brahma, He engages in the creation of this world.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d6382d4c3351",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "सृष्टं च पात्यनुयुगं यावत्कल्पविकल्पना । सत्त्वभृद्भगवान्विष्णुरप्रमेयपराक्रमः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने कल्प के विकल्प तक हर युग को बनाया और गिराया। सत्व के समर्थक भगवान विष्णु के पास अथाह शक्ति है।",
+      "english": "He created and dropped every age until the alternative of the Kalpa. Lord Visnu, the supporter of Sattva, possesses immeasurable prowess.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3a9cf2f5a3b6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "तमोद्रेकी चा कल्पान्ते रुद्ररूपी जनार्दनः । मैत्रेयाखिलभूतानि भक्षयत्यतिदारुणः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कल्प के अंत में भगवान जनार्दन भगवान शिव के रूप में प्रकट हुए। हे मैत्रेय अत्यंत भयानक सभी प्राणियों को निगल जाता है",
+      "english": "At the end of the Kalpa, Lord Janārdana appeared in the form of Lord Śiva. O Maitreya the most terrible devours all living beings",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fed44432255f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "भक्षयित्वा च भूतानि जगत्येकार्णवीकृते । नागपर्यंकशयने शेते च परमेश्वरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सभी जीवित प्राणियों को निगलने के बाद, पृथ्वी एक महासागर बन गई। भगवान हाथियों से बने बिस्तर पर लेटे हुए हैं",
+      "english": "After devouring all living beings, the earth became one ocean. The Supreme Lord is lying on a bed made of elephants",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "36b24604fa99",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "प्रबुद्धश्च पुनः सृष्टिं करोति ब्रह्मरूपधृक्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और जागृत होकर वह पुनः ब्रह्म का रूप धारण करके सृजन करता है।",
+      "english": "And awakened, he again creates, assuming the form of Brahman.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "23a725a2f52c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "सृष्टिस्थित्यन्तकरणीं ब्रह्मविष्णुशिवात्मिकाम् । स संज्ञां याति भगवानेक एव जनार्दनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह ब्रह्मा, विष्णु और शिव का अवतार है, जो सृजन, पालन और विनाश का कारण है। वे पूजनीय जनार्दन ही चैतन्य को प्राप्त होते हैं।",
+      "english": "She is the embodiment of Brahmā, Viṣṇu and Śiva, the cause of creation, maintenance and destruction. That venerable Janardana alone attains to consciousness.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c49f4082ecb3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "स्त्रष्टा सृजति चात्मानं विष्णुः पाल्यंच पाति च । उपसंह्रियते चान्ते संहर्ता च स्वयं प्रभुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान विष्णु, रक्षक, स्वयं सृजन और सुरक्षा करते हैं। और अंत में इसे वापस ले लिया जाता है, और वापस लेने वाले स्वयं भगवान हैं।",
+      "english": "Lord Viṣṇu, the protector, creates and protects Himself. And at the end it is withdrawn, and the withdrawer, the Lord Himself.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3f4875fcfa0f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "पृथिव्यापस्तथा तेजो वायुराकाश एव च ।. सर्वोन्द्रियान्तः करणं पुरुषाख्यं हि यज्जगत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पृथ्वी की सतह, प्रकाश, वायु और आकाश। क्योंकि पुरुष नामक वह संसार सभी इंद्रियों के भीतर का साधन है।",
+      "english": "The earth’s surface, the light, the air and the sky. For that world called Purusha is the instrument within all the senses.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8b4b2dede37c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "स एव सर्वभूतात्मा विश्वरूपो यतोऽव्ययः । सर्गादिकं तु तस्यैव भूतस्थमुपकारकम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह सभी प्राणियों का सर्वोच्च आत्मा है, ब्रह्मांड का रूप है, क्योंकि वह अक्षय है। लेकिन सृष्टि का आरंभ अस्तित्व में केवल उसी के लिए उपयोगी है।",
+      "english": "He is the Supreme Soul of all beings, the form of the universe, for He is inexhaustible. But the beginning of creation is useful to Him alone in the being.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4f78f2d0b59b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "स एव सृज्यः स च सर्गकर्ता स एव पात्यत्ति च पाल्यते च । ब्रह्माद्यवस्थाभिरशेषमूर्ति र्विष्णुर्वरिष्ठो वरदो वरेण्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वही रचता है और वही रचता है, वही गिराता है और वही संभालता है। विष्णु, परम वरदान देने वाले, सभी में सर्वश्रेष्ठ, ब्रह्मा से शुरू होने वाले राज्यों में अपने अनंत रूप में।",
+      "english": "He is the one who creates and He is the one who creates, He is the one who casts down and He is the one who maintains. Vishnu, the supreme bestower of boons, the best of all, in His infinite form in the states beginning with Brahma.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6f6566174d67",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:45:04.131Z"
 }

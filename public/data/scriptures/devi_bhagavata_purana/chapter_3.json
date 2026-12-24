@@ -193,9 +193,11 @@
     {
       "shlokaNum": 21,
       "sanskrit": "स्त्रीशूद्रद्विजबन्धूनां न वेदश्रवणं मतम् । तेषामेव हितार्थाय पुराणानि कृतानि च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "स्त्रियों, शूद्रों, ब्राह्मणों और रिश्तेदारों के लिए वेद सुनना स्वीकार्य नहीं है। पूर्वजों की रचना उनके कल्याण के लिए की गई थी",
+      "english": "It is not acceptable for women, śūdras, brāhmaṇas and relatives to hear the Vedas. The ancients were composed for their welfare",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a5ea8eb753ae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
@@ -405,5 +407,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T12:57:19.067Z"
+  "lastTranslatedAt": "2026-12-24T13:19:30.754Z"
 }
