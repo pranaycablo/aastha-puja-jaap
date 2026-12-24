@@ -7,71 +7,90 @@
   "sourceTitle": "प्रश्नोपनिषत्/पञ्चमः प्रश्नः",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:21:56.361Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 9,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "प्रथमः प्रश्नः द्वितीयः प्रश्नः तृतीयः प्रश्नः चतुर्थः प्रश्नः पञ्चमः प्रश्नः षष्ठः प्रश्नः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पहला सवाल, दूसरा सवाल, तीसरा सवाल, चौथा सवाल, पांचवां सवाल और छठा सवाल.",
+      "english": "The first question, the second question, the third question, the fourth question, the fifth question and the sixth question.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "206bcb29424c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "अथ हैनं शैब्यः सत्यकामः पप्रच्छ । स यो ह वै तद्भगवन्मनुष्येषु प्रायणान्तमोङ्कारमभिध्यायीत । कतमं वाव स तेन लोकं जयतीति । तस्मै स होवाच॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब शैब्या ने सत्य की इच्छा करके उससे पूछा। हे भगवान, जो अपने जीवन के अंत में ओंकार का ध्यान करता है, वही इसका ध्यान करता है। वह क्या है जिससे वह संसार पर विजय प्राप्त करता है? उसने उससे कहा.",
+      "english": "Then Shaibya, desiring truth, asked him. He who meditates on the omkara at the end of his life, O Lord, is the one who meditates on it. What is it that he conquers the world with? He said to him.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "38ad7473d752",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "एतद्वै सत्यकाम परं चापरं च ब्रह्म यदोङ्कारः । तस्माद्विद्वानेतेनैवायतनेनैकतरमन्वेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यही सच्ची इच्छा, सर्वोच्च और सर्वोच्च परम सत्य है, जो अहंकार है। इसलिए विद्वान व्यक्ति इसी विस्तार से एक की खोज करता है।",
+      "english": "This is the true desire, the Supreme and the Supreme Absolute Truth, which is the ego. Therefore the learned man seeks one by this very expansion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bb52b5120cfd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "स यद्येकमात्रमभिध्यायीत स तेनैव संवेदितस्तूर्णमेव जगत्याभिसंपद्यते । तमृचो मनुष्यलोकमुपनयन्ते स तत्र तपसा ब्रह्मचर्येण श्रद्धया संपन्नो महिमानमनुभवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यदि कोई अकेले भगवान का ध्यान करता है, तो वह तुरंत भगवान के परम व्यक्तित्व को प्राप्त हो जाता है। Ṛcas उसे मनुष्यों की दुनिया में लाते हैं; वहां वह तपस्या, ब्रह्मचर्य और आस्था से संपन्न होकर अपनी महिमा का अनुभव करता है।",
+      "english": "If one meditates on the Supreme Personality of Godhead alone, he is immediately attained by the Supreme Personality of Godhead. The Ṛcas bring him to the world of men; there he, endowed with austerities, celibacy and faith, experiences his glory.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bd4ea9b6b539",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "अथ यदि द्विमात्रेण मनसि संपद्यते सोऽन्तरिक्षं यजुर्भिरुन्नीयते सोमलोकम् । स सोमलोके विभूतिमनुभूय पुनरावर्तते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हालाँकि, यदि मन दो तत्वों से संतुष्ट है, तो उसे यजुर्वेद द्वारा चंद्रलोक तक उन्नत किया जाता है। अपनी महिमा का अनुभव करके वह सोमलोक लौट आता है",
+      "english": "If, however, the mind is satisfied with the two elements, it is elevated by the Yajur Vedas to the moon-world. Having experienced his glory he returns to the Somaloka",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2b9126f24ebc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "यः पुनरेतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं पुरुषमभि- ध्यायीत स तेजसि सूर्ये संपन्नः । यथा पादोदरस्त्वचा विनिर्मुच्यत एवं ह वै स पाप्मना विनिर्मुक्तः स सामभिरुन्नीयते ब्रह्मलोकं स एतस्माज्जीवघनात् परात्परं पुरिशयं पुरुषमीक्षते । तदेतौ श्लोकौ भवतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो व्यक्ति फिर से उसी अक्षर त्रिमात्रा वाले भगवान का ध्यान करता है, वह सूर्य के तेज से संपन्न हो जाता है। जिस प्रकार पैरों और पेट की त्वचा पाप से मुक्त हो जाती है, उसी प्रकार जो पाप से मुक्त हो जाता है वह सामवेद के द्वारा ब्रह्मलोक में पहुंच जाता है। इसीलिए ये दो श्लोक हैं.",
+      "english": "He who again meditates on the Supreme Personality of Godhead with the same syllable, Trimatra, is endowed with the effulgence of the sun. Just as the skin of the feet and abdomen is freed from sin, so one who is freed from sin is elevated by the Sāma Veda to the Brahmaloka. That is why these two verses are.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ffcc815babf7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "तिस्रो मात्रा मृत्युमत्यः प्रयुक्ता अन्योन्यसक्ताः अनविप्रयुक्ताः । क्रियासु बाह्याभ्यन्तरमध्यमासु सम्यक् प्रयुक्तासु न कम्पते ज्ञः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मृत्यु के तीन तरीकों का उपयोग किया जाता है, एक दूसरे से जुड़े होते हैं और अलग नहीं होते। बाह्य, आंतरिक और मध्यवर्ती क्रियाओं में ठीक से संलग्न होने पर ज्ञाता कांपता नहीं है।",
+      "english": "The three modes of death are used, attached to each other and not separated. The knower does not tremble when properly engaged in actions external, internal and intermediate.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "94683373ddce",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "ऋग्भिरेतं यजुर्भिरन्तरिक्षं सामभिर्यत् तत् कवयो वेदयन्ते । तमोङ्कारेणैवायतनेनान्वेति विद्वान् यत्तच्छान्तमजरममृतमभयं परं चेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विद्वान लोग ऋग्वेद, यजुर्वेद और सामवेद के बीच के स्थान का वर्णन करते हैं। जो शांतिपूर्ण, अजर, अमर, निर्भय और दिव्य है, उसे विद्वान व्यक्ति केवल ओंकार के विस्तार से ही खोजता है।",
+      "english": "Learned men describe the space between the Ṛg Veda, the Yajur Veda and the Sāma Veda. That which is peaceful, immortal, immortal, fearless and transcendental, the learned man seeks by the expanse of Omkara alone.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "855f344afcc5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "इति प्रश्नोपनिषदि पञ्चमः प्रश्नः ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रश्न उपनिषद में यह पाँचवाँ प्रश्न है।",
+      "english": "This is the fifth question in the Question Upanishad.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b977b087ec9d",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:03:17.009Z"
 }
