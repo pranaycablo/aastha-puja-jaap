@@ -229,9 +229,11 @@
     {
       "shlokaNum": 25,
       "sanskrit": "अपि लिंगे च बेरे च नित्यमभ्यर्च्यते जनैः॥",
-      "hindi": "",
+      "hindi": "लिंगा और बेरा में भी लोगों द्वारा प्रतिदिन उनकी पूजा की जाती है।",
       "english": "Even in Linga and Bera he is worshiped daily by the people.",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "37a0a9ce20d7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
@@ -621,5 +623,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T13:40:17.886Z"
+  "lastTranslatedAt": "2026-12-24T13:49:07.200Z"
 }

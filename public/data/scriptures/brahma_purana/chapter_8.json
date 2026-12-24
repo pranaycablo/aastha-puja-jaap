@@ -7,673 +7,864 @@
   "sourceTitle": "ब्रह्मपुराणम्/अध्यायः ८",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T11:53:37.771Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 95,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "सूर्यवंश-वर्णनम् लोमहर्षण उवाच सत्यव्रतस्तु भक्त्या च कृपया च प्रतिज्ञया। विश्वामित्रकलत्रं तु बभार विनये स्थितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोमहर्षण ने सूर्यवंश का वर्णन करते हुए सत्यब्रत को भक्ति, करुणा और वचन के साथ कहा। विनम्र रहकर उन्होंने विश्वामित्र की पत्नी को धारण किया",
+      "english": "Description of the Surya dynasty Lomaharshana said Satyabrata with devotion and compassion and promise. Remaining humble he carried the wife of Viswamitra",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "74141b7ed381",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "हत्वा मृगान् वराहांश्च महिषांश्च वनेचरान्। विश्वामीत्राश्रमाब्यासे मांसं वृक्षे बबन्ध च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने जंगल में घूमने वाले हिरण, सूअर और भैंसों को मारकर उसका मांस विश्वामित्र के आश्रम के पास एक पेड़ से बांध दिया।",
+      "english": "killing deer boars and buffaloes roaming in the forest He tied the meat to a tree near the hermitage of Viswamitra",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "adda115f482d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "उपांशुव्रतमास्ताय दीक्षां द्वादशवार्षिकीम्। पितुर्नियोगादवसत्तस्मिन् वनगते ऩपे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने उपांशु व्रत का पालन किया और बारह वर्ष की उम्र में दीक्षा ले ली। अपने पिता की आज्ञा से वह उस वन में रहने लगा",
+      "english": "He observed the vow of Upanshu and was initiated at the age of twelve. By the command of his father he lived in that forest",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bec80d00f1a4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "अयोध्यां चैव राज्यं च तथैवान्तः पुरं मुनिः। याज्योपाध्यायसंयोगाद्वसिष्ठः पर्य्यरक्षत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषि ने अयोध्या का दौरा किया और राज्य के साथ-साथ आंतरिक शहर वशिष्ठ ने पुजारियों और शिक्षकों के साथ मिलकर उनकी रक्षा की",
+      "english": "The sage visited Ayodhya and the kingdom as well as the inner city Vasishta protected him by his association with the priests and teachers",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c451b8444cb5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "सद्यव्रतस्तु बाल्याच्च भाविनोऽर्थस्य वै बलात्। वसिष्ठेऽभ्यधिकं मन्युं धारयामास नित्यशः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बचपन से ही सद्यव्रत का पालन किया जाता था, भावी धन के बल से उनके मन में वसिष्ठ के प्रति और भी अधिक क्रोध था",
+      "english": "Sadyavrata was observed from childhood by the force of future wealth He harbored even greater anger against Vasishta",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5d8a977b2f99",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "पित्रा हि तं तदा राष्ट्रात्त्यज्यमानं प्रियं सुतम्। निवारयामास मुनिर्बहुना कारणेन च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनके पिता अपने प्रिय पुत्र को राज्य से त्यागने वाले थे, ऋषि ने कई कारणों से उन्हें रोका",
+      "english": "His father was about to abandon his beloved son from the kingdom The sage restrained them for many reasons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a0b4188f4d5f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "पाणिग्रहणमन्त्राणां निष्ठा स्यात् सप्तमे पदे। न च सत्यव्रतस्तस्माद्धृतवान् सप्तमे पदे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हाथ पकड़ने के मंत्र की निष्ठा सातवें चरण में है। सातवें चरण में सत्यव्रत ने इसे उनसे नहीं लिया",
+      "english": "The fidelity of the mantras for grasping the hands is in the seventh step. Satyavratha did not take it from him in the seventh stage",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aa975b56d042",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "जानन् धर्म्मवसिष्ठस्तु न मां त्रातीति भो द्विजाः। सत्यव्रतस्तदा रोषं वसिष्ठे मनसाकरोत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मण वसिष्ठ धर्म को जानने से मेरा उद्धार नहीं होगा तब सत्यब्रत वसिष्ठ पर क्रोधित हो गये",
+      "english": "O brahmins Vasishta knowing the righteousness will not save me Then Satyabrata became angry with Vasishta",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "66903dba2eca",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "गुणबुद्ध्या तु भगवान् वसिष्ठः कृतवांस्तथा। न च सत्यव्रतस्तस्य तमुपांशुमबुध्यत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पूज्य वसिष्ठ ने अपनी सात्विक बुद्धि से वही किया जो सत्यब्रत ने अपने शरीर की धूल को नहीं पहचाना",
+      "english": "Venerable Vasishta with his virtuous intellect did the same Satyabrata did not recognize the dust of his body",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "002b7401ddcf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "तस्मिन्नपरितोषश्च पितुरासीन्महात्मनः। तेन द्वादश वर्षाणि नावर्षत् पाकशासनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पितामह इससे संतुष्ट नहीं थे इसलिए पाक राजा ने बारह वर्ष तक वर्षा नहीं करायी",
+      "english": "The great father was not satisfied with that Therefore the king of Paka did not send rain for twelve years",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ea87001c4d38",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "तेन त्विदानीं विहतां दीक्षां तां दुर्वहां भुवि। कुलस्य निष्कृतिर्विप्राः कृता सा वै भवेदिति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह दीक्षा अब उसके द्वारा विफल कर दी गई है और उसे पृथ्वी पर ले जाना कठिन है, हे ब्राह्मणों, वंश की शुद्धि हो जाएगी",
+      "english": "That initiation has now been thwarted by him and is difficult to carry on earth O brahmins the purification of the dynasty will be done",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dbd48935a0b0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "न तं वसिष्ठो भगवान् पित्रा त्यक्तं न्यवारयत्। अभिषेक्ष्याम्यहं पुत्रमस्येत्येवंमतिर्म्मुनिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आदरणीय वशिष्ठ ने उन्हें उनके पिता द्वारा त्यागे जाने से नहीं रोका। ऋषि ने सोचा कि 'मैं अपने पुत्र का अभिषेक करूंगा'",
+      "english": "Venerable Vasishta did not prevent him from being abandoned by his father The sage thought 'I shall consecrate my son'",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e7296156e349",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "स तु द्वादश वर्षाणि तां दीक्षामवहद्बली। अविद्यामाने मांसे तु वसिष्ठस्य महात्मनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस शक्तिशाली व्यक्ति ने उस दीक्षा को बारह वर्षों तक जारी रखा। जब महान वसिष्ठ का मांस उपलब्ध नहीं था",
+      "english": "The mighty man carried on that initiation for twelve years. When the flesh of the great Vasishta was not available",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5b88eed896a1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "सर्व्वकामदुघां दोग्ध्रीं स ददर्श नृपात्मजः। तां वै क्रोधाच्च मोहाच्च श्रमाच्चैव क्षुधान्वितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राजकुमार ने एक ग्वाले को देखा जो उसकी सभी इच्छाओं को पूरा करने के लिए दूध देती थी, उसने उसे क्रोध, भ्रम, थकावट और भूख के कारण देखा",
+      "english": "The prince saw a milkmaid who gave milk to all his desires He saw her out of anger delusion exhaustion and hunger",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7c5d98aa1dc5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "देवशधर्म्मगतो राजा जघान मुनिसत्तमाः। तन्मांसं स स्वयं चैव विश्वामित्रस्य चात्मजान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं के मार्ग पर चलने वाले राजा ने सबसे बड़े तपस्वियों को मार डाला, उसने स्वयं भी विश्वामित्र के पुत्रों का मांस खाया",
+      "english": "The king who followed the path of the gods killed the foremost of the ascetics He himself also ate the meat of Viswamitra's sons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "28781b0c05d1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "भोजयामास तच्छ्रुत्वा वसिष्ठोऽप्यस्य चुक्रुधे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह सुनकर वसिष्ठ क्रोधित हो गए और उन्होंने उन्हें खाना खिलाया",
+      "english": "On hearing this Vasishta became angry when he fed him",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "79c9156a3823",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "वसिष्ठ उवाच पातयेयमहं क्रूर तव शङ्कुमसंशयम्। यदि ते द्वाविमौ शङ्कू न स्यातां वै कृतौ पुनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वसिष्ठ ने कहा हे क्रूर मैं तेरे शंकु को निःसंदेह गिरा दूंगा यदि ये दोनों शंकु तेरे न होते तो इन्हें फिर से बना दिया होता।",
+      "english": "Vasishta said O cruel one I shall undoubtedly drop your cone If these two cones were not yours they would have been made again",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2cd774149626",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "पितुश्चापरितोषेण भुरुदोग्व्रीवधेन च। अप्रोक्षितोपयोगाच्च त्रिविधस्ते व्यतिक्रमः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और अपने पिता की अप्रसन्नता से तथा भुरुदोग्वरी की हत्या से। बिना जल छिड़के जल का प्रयोग करने से तीन प्रकार के अपराध होते हैं",
+      "english": "and by the displeasure of his father and by the killing of Bhurudogvri. Three kinds of transgressions are committed by the use of water without sprinkling water",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d97e1086d4cb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "एवं त्रीण्यस्य शङ्कूनि तानि दृष्ट्वा महातपाः। त्रिशङ्कुरिति होवाचत्रिशङ्कुस्तेन स स्मृतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार महान तपस्वी ने पेड़ के तीन शंकुओं को देखा और कहा, \"त्रिशंकु,\" इसलिए उनका नाम त्रिशंकु रखा गया।",
+      "english": "Thus the great ascetic saw the three cones of the tree He said, \"Trishanku,\" therefore he was named Trishanku.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c9f7ef85c24d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "विश्वामित्रस्य दाराणामनेन भरणं कृतम्। तेन तस्मै वरं प्रादान्मुनिः प्रीतस्त्रिशङ्कवे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने विश्वामित्र की पत्नियों का समर्थन किया। ऋषि त्रिशंकु से प्रसन्न हुए और उन्हें वरदान दिया",
+      "english": "He supported the wives of Viswamitra The sage was pleased with Trisanku and gave him a boon",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ea1aae947253",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "छन्द्यमानो वरेणाथ वरं वव्रे नृपात्मजः। शशरीरो व्रजे स्वर्गमित्येवं याचितो वरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वरदान से प्रेरित होकर राजकुमार ने वरदान माँगा, इस प्रकार वरदान माँगकर मैं सशरीर स्वर्ग जाऊँगा",
+      "english": "Persuaded by the boon the prince asked for a boon Having thus requested the boon I shall go to heaven with my body",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dce8b25db2eb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "अनावृष्टिभये तस्मिन् गते द्वादशवार्षिके । पित्र्ये राज्येऽभिषिच्याथ याजयामास पार्थिवम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब वह बारह वर्ष का था, तो उसे सूखे का डर था। इसके बाद उसने राजा को अपने पिता के राज्य में स्थापित किया और एक यज्ञ किया",
+      "english": "When he was twelve years old, he was afraid of drought. Thereafter he installed the king in his father's kingdom and performed a sacrifice",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "04279e789ef9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "मिषतां देवतानां च वसिष्ठस्य च कौशिकः। दिवमारोपयामास सशरीरं महातपाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कौशिक ने देवताओं की भाँति देखा और वशिष्ठ ने देखा। महान तपस्वी ने अपना शरीर स्वर्ग में उठा लिया",
+      "english": "Kausika looked on as the gods and Vasishta looked on. The great ascetic raised his body to heaven",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "de17aaab01f1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "तस्य सत्यरथा नाम पत्नी कैकेयवंशजा। कुमारं जनयामास हरिश्चन्द्रमकल्मषम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनकी पत्नी का नाम सत्यरथ था और वह कैकेयी की वंशज थीं। वानर ने चंद्र नामक एक निष्कलंक पुत्र को जन्म दिया।",
+      "english": "His wife was named Satyaratha and she was a descendant of Kaikeyi The monkey gave birth to a spotless son named Chandra",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0cfe0a2f6889",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "स वै राजा हरिश्चन्द्रस्क्षैशङ्कव इति स्मृतः। आहर्त्ता राजसूयस्य सम्रडिति ह विश्रुतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस राजा को हरिचंद्र और शेखिशांकव के नाम से जाना जाता था, वह समरदी के नाम से प्रसिद्ध था जिसने राजसूय यज्ञ किया था",
+      "english": "That king was known as Harichandra and Skhaishankava He was wellknown as Samradi who performed the Rajasuya sacrifice",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "baa8e5bf86df",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "हरिश्चन्द्रस्य पुत्रोऽभूद्रोहितो नाम पार्थिवः। हरितो रोहितस्याथ चञ्चुर्हारित उच्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हरिचंद्र का एक पुत्र था जिसका नाम द्रोहिता था। हरिता से रोहिता को चंचु हरिता कहा जाता था",
+      "english": "Harichandra had a son named Drohita From Harita to Rohita is called Chanchu Harita",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d2cccaefb9d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "विजयश्च मुनिश्रेष्ठाश्चञ्चुपुत्रो बभूव ह। जेता स सर्व्वपृथिवीं विजयस्तेन स स्मृतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तपस्वियों में सर्वश्रेष्ठ विजया, चंचू का पुत्र था। जिसने संपूर्ण पृथ्वी पर विजय प्राप्त की, उसे विजया के रूप में मनाया जाता है",
+      "english": "Vijaya, the best of ascetics, was the son of Chanchu. He who conquered the whole earth is therefore celebrated as Vijaya",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "107986b4d42b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "रुरुकस्तनयस्तस्य राजा धर्म्मर्थकोविदः। रुरुकस्य वृकः पुत्रो वृकाद्बाहुस्तु जज्ञिवान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनका पुत्र रुरुक राजा था जो धर्म और अर्थशास्त्र में पारंगत था। रुरुक का वृक नामक पुत्र था और वृक का बाहु नामक पुत्र था।",
+      "english": "His son Ruruka was king who was well versed in righteousness and economics Ruruka had a son named Vrika and Vrika had a son named Bahu",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8237b1462131",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "हैहयास्तलजङघाश्च निरस्यन्ति स्म तं नृपम्। तत्पत्नी गर्भमादाय और्व्वस्याश्रममाविशत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हैहय और तालजंघा राजा को खदेड़ रहे थे। उनकी पत्नी गर्भवती हो गयी और और्व के आश्रम में चली गयी",
+      "english": "The Haihayas and the Talajanghas were driving the king away. His wife became pregnant and entered the hermitage of Aurva",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "380e9bf6f320",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "नासत्यो धार्म्मकश्चैव स हि धर्मम्मुगेऽभवत्। सगरस्तु सुतो बाहोर्यज्ञे सह गरेण वै॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह न तो असत्य था और न ही धर्मात्मा था क्योंकि वह एक धर्मी व्यक्ति बन गया। बाहु का पुत्र सगर था जो गारा के साथ यज्ञ में शामिल हुआ था।",
+      "english": "He was not untruthful nor righteous for he became a righteous man The son of Bahu was Sagara who accompanied Gara in the sacrifice",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b752c753848a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "और्व्वस्याश्रममासाद्य भार्गवेमाभिरक्षितः। आग्नेयमस्त्रं लब्ध्वा च भार्गवात् सगरो नृपः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह और्व के आश्रम में पहुँचे और भृगुवेमा द्वारा उनकी रक्षा की गई। भृगु राजा सगर से आग्नेयास्त्र प्राप्त किया",
+      "english": "He reached the hermitage of Aurva and was protected by Bhriguvema. Having obtained the fire weapon from Bhrigu king Sagara",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "78c9eb5240f1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "जिगाय पृथिवीं हत्वा तालजङ्घान् सहैहयान्। शकानां पह्लवानां च धर्मं निरसदच्युतः। क्षत्रियाणां मुनिश्रेष्ठाः पारदानां च धर्म्मवित्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने पृथ्वी पर विजय प्राप्त की और ताड़ के पेड़ों और उनके घोड़ों को मार डाला। अचूक ने शकों और पहलवों की धार्मिकता को खारिज कर दिया। वह क्षत्रियों में सर्वश्रेष्ठ तपस्वी और पारदों में धर्म के ज्ञाता थे",
+      "english": "He conquered the earth and killed the palm trees and their horses The infallible rejected the righteousness of the Shakas and the Pahlavas. He was the best of ascetics among kshatriyas and knower of dharma among paradas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "86de470b9973",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "मुनय ऊचुः कथं स सगरो जातो गरेणैव सहाच्युतः। किमर्थं च शकादीनां क्षत्रियाणांमहौजसाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों ने पूछा कि सगर का जन्म कैसे हुआ और वे गारा के साथ कैसे गिर गये। और शक जैसे शक्तिशाली क्षत्रियों का क्या उपयोग?",
+      "english": "The sages asked how that Sagara was born and fell down with Gara. And what is the use of the mighty kshatriyas like Shaka",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "48545d57b489",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "धर्म्मान्कुलोचितान् राजा क्रुद्धो निरसदच्युतः। एतन्नः सर्व्वमाचक्ष्व विस्तरेण महामते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्रोध में आकर अच्युत राजा ने अपने वंश के अनुरूप धर्म को अस्वीकार कर दिया, हे उच्चात्मा हमें यह सब विस्तार से बताओ",
+      "english": "The infallible king in anger rejected the righteousness befitting his dynasty O highminded one tell us all this in detail",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e622280583fd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "लोमहर्षण उवाच वाहोर्व्यसनिनः पूर्व्वं हृतं राज्यमभूत् किल। हैहयैस्तालङ्जघैश्च शकैः सार्द्ध द्विजोत्तमाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोमहर्षण ने कहाः घोड़े के व्यसनी से पूर्वकाल में राज्य छीन लिया गया था। हैहय तलंजघों और शकों के साथ श्रेष्ठ ब्राह्मण",
+      "english": "Lomaharshana said: The kingdom was taken away from the addict of the horse in the past. The best of brahmins accompanied by haihayas talanjaghas and shakas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3eda8c8abfc4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "यवनाः पारदाश्चैव काम्बोजाः पह्लवास्तथा। एते ह्यपि गणाः पञ्च हैहयार्थे पराक्रमम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यवन, परदा, कम्बोज और पहलव। इन पाँचों यजमानों ने भी हैहया के लिये पराक्रम दिखाया",
+      "english": "The Yavanas, the Pardas, the Kambojas and the Pahlavas. These five hosts also showed prowess for the sake of Haihaya",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "75fd10ef96b9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "हृतराज्यस्तदा राजा स वै बाहुर्वनं ययौ। पत्न्या चानुगतो दुःखी तत्र प्राणानवासृजत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राजा अपने राज्य से वंचित होकर हथियार लेकर वन में चला गया और अपनी पत्नी के पीछे-पीछे चलकर दुःखी होकर उसने अपने प्राण त्याग दिये",
+      "english": "Then the king with his arms deprived of his kingdom went to the forest Followed by his wife he gave up his life in grief",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6ae47e40daeb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "पत्नी तु यादवी तस्य सगर्भा पृष्ठतोऽन्वगात्। सपत्न्या च गरस्तस्यै दत्तः पूर्व्व किलानघाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसकी गर्भवती पत्नी यादवी उसके पीछे-पीछे चली, हे पापियों, पूर्वकाल में उसकी सहपत्नी ने उसे विष दे दिया था",
+      "english": "His pregnant wife Yadavi followed behind him O sinless ones in the past his cowife gave him poison",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b3f1f8979908",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "सा तु भर्त्तुश्चितां कृत्वा वने तामभ्यरोहत। और्व्वस्तां भार्गवो विप्राः कारुण्यात् समवारयत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने अपने पति के प्रति अपना मन बना लिया और जंगल में चली गई, और्व नामक ब्राह्मण ने दयावश उसे रोक दिया",
+      "english": "She made up her mind to her husband and climbed into the forest The brahmins known as Aurva out of compassion stopped her",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3fbddce7bcac",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "तस्याश्रमे च गर्भः स गरेणैव सहाच्युतः। व्यजायत महाबाहुः सगरो नाम पार्थिवः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और उसी आश्रम में गारा सहित गर्भ गिर गया। उनसे सगर नाम का एक शक्तिशाली राजा पैदा हुआ",
+      "english": "And in that hermitage the pregnancy fell along with Gara. To him was born a mightyarmed king named Sagara",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "683b7d83ff53",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "और्व्वस्तु जातकर्म्मादींस्तस्य कृत्वा महात्मनः। अध्याप्य वेदशास्त्राणि ततोऽस्त्रं ततोऽस्त्रं प्रत्यपादयत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हालाँकि, और्व ने उस महान व्यक्ति के लिए जन्म और अन्य अनुष्ठान किये। उन्होंने उसे वेदों की शिक्षा देकर शस्त्र त्याग दिये",
+      "english": "Aurva, however, performed the birth and other rituals for the great man. Having taught him the scriptures of the Vedas he then discharged the weapon",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cbf5dc2f8de9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "आग्नेयं तु महाभागा अमरैरपि दुःसहम्। स तेनास्त्रबलेनाजौ बलेन च समन्वितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भाग्यशाली आग्नेय अमरों के लिए भी असहनीय हैं, उन्होंने उस हथियार के बल पर युद्ध किया",
+      "english": "The fortunate Agneya is unbearable even for the immortals He fought with the strength of that weapon",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ef93a7710cb7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "हचैहयान् विजघानाशु क्रुद्धो रुद्रः पशूनिव। आजहार च लोकेषु कीर्त्तिं कीर्त्तिमतां वरः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रुद्र ने क्रोध में आकर तुरंत घोड़ों को मवेशियों की तरह मार गिराया, प्रसिद्ध लोगों में सबसे अग्रणी ने दुनिया भर में प्रसिद्धि हासिल की",
+      "english": "Rudra in anger immediately struck down the horses like cattle The foremost among the renowned brought fame to the worlds",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2125f6b9475c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "ततः शकांश्च यवनान् काम्बोजान् पारदांस्तथा। पहलवांश्चैव निःशोषान् कर्त्तु व्यवसितो नृपः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर शक, यवन, कम्बोज और परदा। राजा ने पहलवानों को सूखा डालने का संकल्प लिया",
+      "english": "Then the Shakas, the Yavanas, the Kambojas and the Pardas. The king resolved to make the wrestlers dry",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1dfce194a751",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "ते वध्यमाना वीरेण सगरेम महात्मना। वसिष्ठं शरणं गत्वा प्रणिपेतुर्मनीषिणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे महानायक सगर द्वारा मारे गये। उन्होंने ऋषि वशिष्ठ की शरण ली और उन्हें प्रणाम किया",
+      "english": "They were killed by the great hero Sagara. They took refuge in the sage Vasishta and paid homage to him",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "306e2f655bb7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "वसिष्ठस्त्वथ तान् दृष्ट्वा समयेन महाद्युतिः। सगरं वारयामास तेषां दत्त्वाभयं तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब तेजस्वी वसिष्ठ ने उन्हें यथासमय देख लिया, तब राम ने उन्हें सुरक्षा देकर सगर को रोका",
+      "english": "Then the effulgent Vasishta saw them in due course Then Rama stopped Sagara by giving them safety",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a7e40ac24f84",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "सगरः स्वां प्रतिज्ञां तु गुरोर्वाक्यं निश्म्य च। धर्म्मं जघान तेषां वै वेशानन्यांश्चकार ह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हालाँकि, सगर ने अपना वादा पूरा किया और अपने स्वामी की बातें सुनीं। उसने उनके धार्मिक सिद्धांतों को नष्ट कर दिया और उन्हें दूसरों के रूप में प्रच्छन्न किया",
+      "english": "Sagara, however, fulfilled his promise and heard the words of his master. He destroyed their religious principles and disguised them as others",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b9d597dc319b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "अर्द्ध शकानां शिरसो मुण्डयित्वा व्यसर्जयत्। यवनानां शिरः सर्व्वं काम्बोजानां तथैव च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने आधे शकों के सिर मुँडवा दिये और यवनों तथा कम्बोजों के सभी सिर काट दिये।",
+      "english": "He shaved off the heads of half the shakas and sent them away All the heads of the Yavanas and also of the Kambojas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d7cc4390dc2c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "पारदा मुक्तकेशाश्च पह्लवाः श्मश्रुधारिणः। निःस्वाध्यायवषट्काराः कृतास्तेन महात्मना॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे खुले बालों वाले अभ्रक और मूंछों वाले पहलव थे। उस महान आत्मा ने वेदों का अध्ययन किये बिना ही वषट्कर कर्म किये",
+      "english": "They were asbestos with loose hair and Pahlavas with mustaches. That great soul performed Vashatkaras without studying the Vedas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0dd1f18c5dfb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "शका यवनकाम्बोजाः पारदाश्च द्विजोत्तमाः। कोणिसर्पा माहिषका दर्व्वाश्चोलाः सकेरलाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शक, यवन, कम्बोज और पारद, सर्वश्रेष्ठ ब्राह्मण। कोने में भैंसें, दरवस, चोल और साकेराला सांप रहते हैं",
+      "english": "Shakas, Yavanas, Kambojas and Paradas, the best of the Brahmins. The corner snakes the buffaloes the darvas the cholas and the sakeralas",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2e92297e23a1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "सर्व्वे ते क्षत्रिया विप्रा धर्म्मस्तेषां निराकृतः। वसिष्ठवचनाद्राज्ञा सगरेण महात्मना॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे सभी ब्राह्मण क्षत्रिय हैं और उनकी धार्मिकता को महान राजा सगर वसिष्ठ के वचनों पर अस्वीकार कर दिया गया है",
+      "english": "All those brahmins are kshatriyas and their righteousness has been rejected On the words of Vasishta the great king Sagara",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "684e63943669",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "स धर्म्मविजयी राजा विजित्येमां वसुन्धराम्। अश्वं प्रचारयामास वाजिमेधाय दीक्षितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो राजा धर्म पर विजय प्राप्त करेगा वह इस पृथ्वी पर विजय प्राप्त करेगा। अश्व यज्ञ में दीक्षित होकर उसने घोड़े को बढ़ावा दिया",
+      "english": "That king who conquers righteousness will conquer this earth Having been initiated into the horse sacrifice he promoted the horse",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1d454c7e24ab",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "तस्य चारयतः सोऽश्वः समुद्रे पूर्व्वदक्षिणे। वैलासमीपेऽपहृतो भूमिं चैव प्रवेशितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "घोड़ा दक्षिण-पूर्व में समुद्र में चर रहा था। वैला के पास उसका अपहरण कर लिया गया और उसे जमीन पर ला दिया गया",
+      "english": "The horse was grazing in the sea in the southeast. He was abducted near Vaila and brought to the ground",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "582a4aa209f8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "स तं देशं तदा पुत्रैः खानयामास पार्थिवः। आसेदुस्ते तदा तत्र ख्न्यमाने महार्णवे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब राजा ने अपने पुत्रों के साथ भूमि खोदी, और वे खोदे जानेवाले बड़े समुद्र में जा बसे",
+      "english": "Then the king dug up the land with his sons Then they settled down in the great ocean which was being dredged",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fe10a538e898",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "तमादिपुरुषं देवं हरिं कृष्णं प्रजापतिम्। विष्णुं कपिलरूपेण स्वपन्तं पुरुषं तदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह मूल व्यक्ति, भगवान हरि, कृष्ण, निर्माता। तब मैंने कपिल रूप में विष्णु को सोते हुए देखा",
+      "english": "That original person, the god Hari, Krishna, the Creator. Then I saw Vishnu in the form of Kapila asleep",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fa93a1a3ee52",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "तस्य चक्षुःसमुत्थेन तेजसा प्रतिबुध्यतः। दग्धाः सर्व्वे मुनिश्रेष्ठाश्चत्वारस्त्ववशेषिताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसकी आँखों से जो चमक उठी, उससे वह जाग उठा। सभी श्रेष्ठ तपस्वी जल गये लेकिन चार बच गये",
+      "english": "He woke up with the brightness that rose from his eyes. All the best of ascetics were burnt but four remained",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0f91c51defb6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "बर्हिकेतुः सुकेतुश्च तथआ धर्म्मरथो नृपः। शूरः पञ्चनदश्चैव तस्य वंशकरा नृपाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बर्हिकेतु और सुकेतु तथा राजा धर्मरथ भी। सुर और पंचनद उनके वंशज राजा थे",
+      "english": "Barhiketu and Suketu and also the king Dharmaratha. Sura and Panchanada were the kings who descended from him",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f9c011c6552a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "प्रादाच्च तस्मै भगवान् हरिर्नारायणो वरम्। आक्षयं वंशमिक्ष्वाकोः कीर्त्तिं चाप्यनिवर्त्तिनीम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान हरि नारायण ने उन्हें वरदान दिया कि इक्ष्वाकु का वंश अक्षय रहेगा और उनकी प्रसिद्धि कभी खत्म नहीं होगी।",
+      "english": "Lord Hari Narayana granted him a boon The inexhaustible dynasty of Ikshvaku and his fame will never cease",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6c4037195421",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "पुत्रं समुद्रं च विभुः स्वर्गे वासं तथाक्षयम्। समुद्रश्चार्ध्यमादाय ववन्दे तं महीपतिम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वशक्तिमान ने मुझे एक पुत्र और समुद्र दिया और स्वर्ग में एक अक्षय निवास दिया समुद्र ने इसका आधा हिस्सा ले लिया और राजा को प्रणाम किया",
+      "english": "The almighty gave me a son and the sea and an inexhaustible abode in heaven The sea took half of it and bowed to the king",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f0e0afa930cb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "सागरत्वं च लेभे स कर्म्मणा तेन तस्य ह। तं चाश्वमेधिकं सोऽश्वं समुद्रादुपलब्धवान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अपने कर्मों से समुद्र बन गया। अश्वमेधिक यज्ञ करने वाला वह घोड़ा समुद्र से प्राप्त हुआ था",
+      "english": "He became an ocean by his actions That horse which was performing the Asvamedhika sacrifice was obtained from the sea",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "315a579f6af0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "आजहाराश्वमेधानां शतं स सुमहातपाः। पुत्राणां च सहस्राणि षष्टिस्तस्येति नः श्रुतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस महान तपस्वी ने सौ अश्वमेध यज्ञ किये थे, हमने सुना है कि उसके साठ हजार पुत्र थे",
+      "english": "That great ascetic performed a hundred horse sacrifices We have heard that he had sixty thousand sons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5ee01db01af0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "मुनय ऊचुः सगरास्यात्मजा धीराः कथं जाता महाबलाः। विक्रान्ताः षष्टिसाहस्राः चिधिना केन सत्तम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों ने पूछा कि सगर के पुत्र वीर और पराक्रमी कैसे पैदा हुए, हे पुरुषश्रेष्ठ, चिधि ने किस उपाय से साठ हजार शक्तिशाली पुरुषों को जीत लिया था",
+      "english": "The sages asked how the sons of Sagara were born brave and mighty O best of men by what means were sixty thousand mighty men conquered by Chidhi",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8be84fe8a1aa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "लोमहर्षण उवाच द्वे भार्य्ये सगरस्यास्तां तपसा दग्धकिल्विषे। ज्येष्ठा विदर्भदुहिता केशिनी नाम नामतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोमहर्षण ने कहा कि सगर की दो पत्नियाँ थीं जो उनकी तपस्या से पाप से जल गईं थीं। विदर्भ की सबसे बड़ी बेटी का नाम केशिनी था।",
+      "english": "Lomaharsana said Sagara had two wives who were burnt with sin by his austerities The eldest daughter of Vidarbha was named Keshini",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9f39ed05c3cf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "कनीयसी तु महती पत्नी परमधर्म्मिणी। अरिष्टनेमिदुहिता रूपेणाप्रतिमा भुवि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "छोटी पत्नी एक महान पत्नी और परम धर्मात्मा थी अरिष्टनेमि की बेटी पृथ्वी पर सुंदरता में अतुलनीय थी",
+      "english": "The younger wife was a great wife and supremely righteous The daughter of Arishtanemi was incomparable in beauty on earth",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0def07c52944",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "प्रौर्व्वस्ताभ्यां वरं प्रादात्तद्बुध्यध्वं द्विजोत्तमाः। षष्टिं पुत्रसहस्राणि गृह्णात्वेका नितम्बिनी॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणश्रेष्ठ, यह समझ लें कि उन्होंने प्रौरवस्ता दोनों को वरदान दिया था, कूल्हों वाली एक अकेली महिला साठ हजार पुत्रों को जन्म देगी।",
+      "english": "O best of brahmins understand that he gave a boon to both Praurvasta A single woman with hips will bear sixty thousand sons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "22d8d238adb2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "एकं वंशधरं त्वेका यथेष्टं वरयत्विति। तत्रैका जगृहे पुत्रान् षष्टिसाहस्रसम्मितान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह अपनी इच्छानुसार वंशजों में से किसी एक को चुने। उनमें से एक ने साठ हजार पुत्रों को जन्म दिया",
+      "english": "Let her choose one of the descendants as she pleases. One of them gave birth to sixty thousand sons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1ebf427b2838",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "एकं वंशधरं त्वेका तथेत्याह ततो मुनिः। राजा पञ्चजनो नाम बभूव स महाद्युतिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब ऋषि ने कहा, \"ऐसा ही हो, वंश का एक वाहक, और एक वंश का वाहक। पंचजन नाम का एक अत्यंत तेजस्वी राजा था।\"",
+      "english": "Then the sage said, \"So be it, one bearer of the lineage, and one bearer of the lineage. There was a very effulgent king named Panchajana",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3169ef9c0589",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "इतरा सुषुवे तुम्बीं बीजपूर्णामिति श्रुतिः। तत्र षष्टिसहस्राणि गर्भास्ते तिलसम्मिताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसा कहा जाता है कि एक और ने बीजों से भरी तुम्बी को जन्म दिया जिसमें तिल के बीज के आकार के साठ हजार भ्रूण थे",
+      "english": "It is said that another gave birth to Tumbi full of seeds There were sixty thousand embryos the size of sesame seeds",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "36a5843e8378",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "संबभूवुर्यथाकालं ववृधुश्च यथासुखम्। घृतपूर्णेषु कुम्भेषु तान् गर्भान्निदधे ततः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे निश्चित समय पर पैदा हुए और खुशी से बड़े हुए। फिर उसने उन्हें गर्भ से निकालकर घी से भरे बर्तनों में रख दिया",
+      "english": "They were born in due course and grew up happily Then he placed them from the womb in pots filled with ghee",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "94aa65dd0ca5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "घात्रीश्चैकैकशः प्रादात्तावतीः पोषणे नृपः। ततो दशसु मासेषु समुत्तस्थुर्यथाक्रमम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राजा ने हत्यारों को भी एक-एक करके उनका साथ देने को कहा। फिर दस महीने के बाद वे क्रम से उठे",
+      "english": "The king also gave the murderers one by one to support them Then after ten months they rose up in order",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9c0054f8ee32",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "कुमारास्ते यथाकालं सगरप्रीतिवर्द्धनाः। षष्टिपुत्रसहस्राणि तस्यैवमभवन् द्विजाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "समय आने पर नवयुवकों ने सागर का प्रेम बढ़ाया और उसके यहां साठ हजार ब्राह्मण पैदा हुए",
+      "english": "The young men in due course enhanced the love of Sagara Sixty thousand brahmins were born to him",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "216a51712f5d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "गर्भादलाबुमध्याद्वै जातानि पृथिवीपतेः। तेषां नारायणं तेजः प्रविष्टानां महात्मनाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे पृथ्वी के स्वामी के गर्भ से उत्पन्न हुए थे। उन महान आत्माओं का तेज नारायण में प्रविष्ट हो गया",
+      "english": "They were born from the womb of the lord of the earth The effulgence of those great souls entered into Narayana",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e5e8e781ed1a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "एकः पञ्चजनो नाम पुत्रो राजा बभूव ह। शूरः पञ्चजनस्यासीदंशुमान्नाम वीर्य्यवान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पंचजन नामक पुत्र राजा बना। पाँचों पुत्रों में से एक था, जिसका नाम था अंशुमान",
+      "english": "A son named Panchajana became king There was a mighty warrior named Anshuman among the five sons",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "37d60e1963ac",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "दिलीपस्तस्य तनयः खट्वाङ्ग इति विश्रुतः। येन स्वर्गादिहागत्य मुहूर्त्त प्राप्य जीवितम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनके पुत्र दिलीप को खट्वांग के नाम से जाना जाता था, जिससे वे स्वर्ग से यहाँ आये और एक क्षण में जीवन प्राप्त कर लिया",
+      "english": "His son Dilipa was known as Khatwang By which he came here from heaven and attained life in a moment",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5875fb6c6b6a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "त्रयोऽभिसन्धिता लोका बुद्धया सत्येन चानघाः। दिलीपस्य तु दायादो महाराजो भगीरथः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे पापरहितों, तीनों लोक बुद्धि और सत्य से एकजुट हैं। महान राजा भागीरथ दिलीप के दादा थे",
+      "english": "The three worlds are united by intellect and truth, O sinless ones. Great king Bhagiratha was the grandfather of Dilipa",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2b061f3fd370",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "यः स गङ्गां सरिच्छ्रेष्ठामवातारयत प्रभुः। समुद्रमानयच्चैनां दुहितृत्वेऽप्यकल्पयत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस भगवान ने सर्वोत्तम नदियों में से गंगा को उतारा, वह उसे सागर में ले आया और उसे अपनी बेटी बना लिया",
+      "english": "The lord who brought down the Ganga the best of rivers He brought her to the ocean and made her his daughter",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b97f9826d20a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "तस्माद्भागीरथी गङ्गा कथ्यते वंशचिन्तकैः। भगीरथसुतो राजा श्रुता इत्यभिविश्रुतः॥ ८.७७ । नाभागस्तु श्रुतस्यासीत् पुत्रः परमधार्म्मिकः। अम्बरीषस्तु नाभागिः सिन्धुद्वीपपिताभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसीलिए भागीरथी को वंशावलीज्ञ गंगा कहते हैं। राजा भगीरथ के पुत्र श्रुत 8.77 के नाम से प्रसिद्ध थे। नाभाग श्रुत का पुत्र था जो बहुत धर्मात्मा था। नाभागी के पिता अम्बरीष थे जो सिंधु द्वीप के जनक थे।",
+      "english": "That is why Bhagirathi is called Ganga by genealogists King Bhagiratha's son was wellknown as Sruta 8.77. Nabhaga was the son of Shruta who was very righteous Nabhagi's father was Ambarisha who was the father of the island of Sindhu",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a134b41b145a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "अयुताजित्तु दायादः सिन्धुद्वीपस्य वीर्य्यवान्। अयुताजित्सुतस्त्वीसीदृतुपर्णो महायशाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अयुतजीत के दादा सिंधु द्वीप के एक शक्तिशाली योद्धा थे, अयुतजीत के पुत्र प्रसिद्ध द्रुतुपर्ण थे।",
+      "english": "Ayutajit's grandfather was a mighty warrior of the island of Indus Ayutajit's son was the illustrious Drutuparna",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0fbb4be12ad2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "दिव्याक्षहृदयज्ञो वै राजाच नलसखो बली। ऋतुपर्णसुतस्त्वासीदात्तपर्णिर्महायशाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह एक शक्तिशाली राजा था जो दिव्य दृष्टि के मर्म को जानता था और नल का मित्र था। ऋतुपर्ण का पुत्र प्रतापी दत्तपर्णी था।",
+      "english": "He was a mighty king who knew the heart of divine eyes and was a friend of Nala The son of Rituparna was the illustrious Dattaparni",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8ebf520691c4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "सुदासस्तस्य तनयो राजा इन्द्रसखोऽभवत्। सुदासस्य सुतः प्रोक्तः सौदासो नाम पार्थिवः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनका पुत्र सुदास राजा इंद्र का मित्र बन गया। कहा जाता है कि सुदास का एक पुत्र था जिसका नाम सौदास था",
+      "english": "His son Sudasa became the friend of King Indra It is said that Sudasa had a son named Saudasa",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "86ab5a29faaa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "ख्यातः कल्माषपादो वै राजा मित्रसहोऽभवत्। कल्माषपादस्य सुतः सर्व्वकर्म्मेति विश्रुतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रसिद्ध राजा कल्माषपाद मित्र के मित्र बन गये। कल्माषपाद का पुत्र सर्वकर्मा के नाम से प्रसिद्ध था",
+      "english": "The famous king Kalmashapada became a friend of Mitra The son of Kalmashapada was wellknown as Sarvakarma",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5fd99ef63ffd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 82,
       "sanskrit": "अनरण्यस्तु पुत्रोऽभूद्विश्रुतः सर्व्वकर्म्मणः। अनरण्यसुतो निघ्नो निघ्नतो द्वौ बभूवतुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अनरण्य का एक पुत्र था जो अपने सभी कार्यों के लिए प्रसिद्ध था। अनरण्य के पुत्र निघ्न के निघ्न से दो पुत्र थे।",
+      "english": "Anaranya had a son who was renowned for all his deeds Nighna the son of Anaranya had two sons by Nighna",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aebcef8d300e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 83,
       "sanskrit": "अनमित्रो रघुश्चैव पार्थिवर्षभसत्तमौ। अनमित्रसुतो राजा विद्वान् दुलिदुहोऽभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अनामित्र और रघु सांसारिक बैलों में सर्वश्रेष्ठ हैं। विद्वान राजा दुलिदुहा अनामित्र के पुत्र थे",
+      "english": "Anamitra and Raghu are the best of the earthly bulls. The learned king Duliduha was the son of Anamitra",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "28c9096dff84",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 84,
       "sanskrit": "दिलीपस्तनयस्तस्य रामस्य प्रपितामहः। दीर्घबाहुर्दिलीपस्य रघुर्नाम्ना सुतोऽभवत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दिलीप राम के परदादा थे दिलीप का रघु नाम का एक बेटा था जिसकी भुजाएँ लंबी थीं",
+      "english": "Dilipa was the great grandfather of Rama Dilipa had a son named Raghu who had long arms",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a2309365c4b1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 85,
       "sanskrit": "अयोध्यायां महाराजो यः पुरासीन्महाबलः। अजस्तु राघवो जज्ञे तथा दशरथोऽप्यजात्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक शक्तिशाली राजा थे जो एक बार अयोध्या में रहते थे, राम अजन्मे थे और दशरथ का जन्म हुआ था",
+      "english": "There was a mighty king who once lived in Ayodhya Rama was born unborn and Dasaratha was born",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c6b73a000653",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 86,
       "sanskrit": "रामो दशरथाज्जज्ञे धर्म्मात्मा सुमहायशः रामस्य तनयो जज्ञे कुश इत्यभिसंज्ञितः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दशरथ से अत्यंत यशस्वी धर्मात्मा राम का जन्म हुआ, राम से कुश का जन्म हुआ",
+      "english": "To Dasaratha was born righteous Rama of great fame Kusa was born to Rama",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0f9291f22110",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 87,
       "sanskrit": "अतिथिस्तु कुशाज्जज्ञे धर्म्मात्मा सुमहायशाः। अतिथेस्त्वभवत्पुत्रो निषधो नाम वीर्य्यवान्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कुशा ने एक धर्मात्मा और प्रतिष्ठित अतिथि को जन्म दिया। अतिथि का निषाध नाम का एक शक्तिशाली पुत्र था",
+      "english": "Kusha gave birth to a righteous and illustrious guest The guest had a mighty son named Nishadha",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "73bd44ff3f40",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 88,
       "sanskrit": "निषधस्य नलः पुत्रो नभः पुत्रो नलस्य तु। नभस्य पुण्डरीकस्तु क्षेमधन्वा ततः स्मृतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नल निषध के पुत्र थे और नभ नल के पुत्र थे। आकाश के कमल पुष्प को क्षेमधन्वा भी कहा जाता है",
+      "english": "Nala was the son of Nishadha and Nabha was the son of Nala. The lotus flower of the sky is also known as Kshemadhanva",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3f078f426bb5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 89,
       "sanskrit": "क्षेमधन्वसुतस्त्वासीद्देवानीकः प्रतापवान्। आसीदहीनगुर्नाम देवानीकात्मजः प्रभुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्षेमधन्वा का पुत्र पराक्रमी देवानिक था। देवनिका का हिनागुरू नाम का एक स्वामी पुत्र था",
+      "english": "The son of Kshemadhanva was the mighty Devanika. There was a lord son of Devanika named Hinaguru",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2366a48d1c3d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 90,
       "sanskrit": "अहीनगोस्तु दायादः सुधन्वा नाम पार्थिवः। सुधन्वनः सुतश्चापि ततो जज्ञे शलो नृपः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सुधन्वा नाम का एक राजा था जिसके ससुर अहिनागो थे। सुधन्वा से राजा शाल का जन्म हुआ।",
+      "english": "There was a king named Sudhanva whose father-in-law was Ahinago From Sudhanvana was born king Shala",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4b09478a2fe7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 91,
       "sanskrit": "उक्यो नाम म धर्म्मात्मा शलपुत्रो बभूव ह। वज्रनाभः सुतस्तस्य नलस्तस्य महात्मनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उक्यो, एक धर्मी व्यक्ति, शाला का पुत्र बना। उस महान आत्मा का पुत्र वज्रनाभ था",
+      "english": "Ukyo, a righteous man, became the son of Shala. The son of that great soul was Vajranabha",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5b52edc24862",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 92,
       "sanskrit": "नलौ द्वावेव विख्यातौ पुराणे मुनिसत्तमाः। वीरसेनात्मजश्चैव यश्चेक्ष्वाकुकुलोद्वहः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नल और नाला दोनों ही पुराणों में अपने महान ऋषियों के रूप में प्रसिद्ध हैं। वह वीरसेन का पुत्र था जो इक्ष्वाकु वंश का सबसे बड़ा राजा था",
+      "english": "Both Nala and Nala are famous in the Puranas for their great sages. He was the son of Veerasena who was the foremost of the Ikshvaku dynasty",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0e752a8667c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 93,
       "sanskrit": "इक्ष्वाकुवंशप्रभवाः प्राधान्येन प्रकीर्त्तिताः। एते विवस्वतो वंशे राजानो भूरितेजसः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सबसे पहले इक्ष्वाकु वंश की उत्पत्ति का उल्लेख मिलता है। विवस्वान् के वंश में ये शक्तिशाली राजा थे",
+      "english": "The origins of the Ikshvaku dynasty are mentioned in the first place. These mighty kings in the dynasty of Vivasvan",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "27387b6e8c81",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 94,
       "sanskrit": "पठन् सम्यगिमां सृष्टिमादित्यस्य विवस्वतः। श्राद्धदेवस्य देवस्य प्रजानां पुष्टिदस्य च। प्रजावानेति सायुज्यमादित्यस्य विवस्वतः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विवस्वान् द्वारा रचित सूर्य की इस रचना को विस्तार से पढ़ना। वह श्रद्धा के देवता और लोगों के पोषण के देवता हैं। सूर्य और विवस्वान के मिलन को प्रजावन कहा जाता है।",
+      "english": "Reading thoroughly this creation of the sun by Vivasvan. He is the god of shraddha and the god of nourishment to the people The union of the Sun and Vivasvan is called Prajavana.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "02eafeabf815",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 95,
       "sanskrit": "इति श्रीब्राह्मे महापुराणे आदित्यवंसानुकीर्त्तनं नामाष्टमोऽध्यायः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह महान पुराण, श्रीब्रह्मा का आठवां अध्याय है, जिसका शीर्षक सूर्य वंश का जप है।",
+      "english": "This is the eighth chapter of the Śrībrahma, the great Purāṇa, entitled the chanting of the dynasty of the sun.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "281d1b76e9f2",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T14:06:33.810Z"
 }

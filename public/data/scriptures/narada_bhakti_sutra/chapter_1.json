@@ -7,575 +7,738 @@
   "sourceTitle": "नारदभक्तिसूत्रम्",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:21:47.573Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 81,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "अथातो भक्तिं व्याख्यास्यामः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब हम भक्ति की व्याख्या करें।",
+      "english": "Now let us explain devotion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "16d77658cfbb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "सा त्वस्मिन् परमप्रेमरूपा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह इस संसार में सर्वोच्च प्रेम का अवतार है",
+      "english": "She is the embodiment of supreme love in this world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b337ffc8e828",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "अमृतस्वरूपा च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और अमृत का रूप.",
+      "english": "and the form of nectar.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a70eb6c377c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "यल्लब्ध्वा पुमान्सिद्धो भवत्यमृतो भवति तृप्तो भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे प्राप्त करके मनुष्य परिपूर्ण, अमर और संतुष्ट हो जाता है।",
+      "english": "Having attained that man becomes perfect, immortal and satisfied.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f4bebb872c08",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "यत्प्राप्य ना किञ्चिद्वाञ्छति न शोचति न द्वेष्टि न रमते नोत्साही भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह प्राप्त करके न कुछ चाहता है, न शोक करता है, न द्वेष करता है, न आनन्दित होता है, न उत्साहित होता है।",
+      "english": "That, having obtained, he desires nothing, nor grieves, nor hates, nor rejoices, nor becomes enthusiastic.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "78acd6dde675",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "यज्ज्ञात्वा मत्तो भवति स्तब्धो भवत्यात्मारामो भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह जानकर वह नशे में धुत हो जाता है, स्तब्ध हो जाता है, आत्मसंतुष्ट हो जाता है।",
+      "english": "Knowing that he becomes intoxicated, he becomes stunned, he becomes self-satisfied.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bfb02bb1bf62",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "सा न कामयमाना निरोधरूपत्वात्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह वांछनीय नहीं है, क्योंकि वह निषेध के रूप में है।",
+      "english": "That is not desirous, since it is in the form of inhibition.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cf214bba677b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "निरोधस्तु लोकवेदव्यापारन्यासः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "निरोधन संसार के वेदों के व्यापार का त्याग है।",
+      "english": "Nirodhana is the renunciation of the business of the Vedas of the world.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5279d8e86d22",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "तस्मिन्ननन्यता तद्विरोधिषूदासीनता च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनके प्रति भक्ति और उनके विरोधियों के प्रति उदासीनता।",
+      "english": "Devotion to Him and indifference to His opponents.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f351a2d59dbf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "अन्याश्रयाणां त्यागोऽनन्यता॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अन्य पराधीनताओं का त्याग ही विशिष्टता है।",
+      "english": "Renunciation of other dependencies is exclusivity.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "13878a38097d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "लोकवेदेषु तदनुकूलाचरणं तद्विरोधिषूदासीनता च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संसार के वेदों में इसके अनुकूल आचरण और इसके विरोधियों के प्रति उदासीनता।",
+      "english": "Conduct favorable to it in the Vedas of the world and indifference to those opposed to it.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ef61bf0be8e5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "भवतु निश्चयदाढ्यादूर्ध्वं शास्त्ररक्षणम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "निश्चितता के धनी लोगों के ऊपर धर्मग्रंथों की सुरक्षा हो",
+      "english": "Let there be protection of the scriptures above those rich in certainty",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "91e327e4744f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "अन्यथा पातित्यशङ्कया॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नहीं तो डर है कि गिर जायेंगे.",
+      "english": "Otherwise, fearing that he will fall.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b5b1b644e1f9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "लोकोऽपि तावदेव भोजनादिव्यापारस्त्वाशरीरधारणावधि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संसार भी शरीर धारण करने तक भोजन तथा अन्य लेन-देन में इतना व्यस्त रहता है।",
+      "english": "The world also is so much engaged in food and other transactions till the time of holding the body.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d993d317dae0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "तल्लक्षणानि वाच्यन्ते नानामतभेदात॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विभिन्न मत-मतान्तरों द्वारा उसके लक्षणों का वर्णन किया गया है।",
+      "english": "The characteristics of that are described by various differences of opinion.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a8a8bb96ae79",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "पूजादिष्वनुराग इति पाराशर्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पाराशर्य कहते हैं, पूजा और अन्य चीजों से लगाव।",
+      "english": "Attachment to worship and other things, says Paraśarya.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "119692fdc9dc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "कथादिष्विति गर्गः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गार्गा कहती हैं, कहानियों और अन्य चीज़ों में।",
+      "english": "in stories and other things, says Garga.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1eb1b186b91c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "आत्मरत्यविरोधेनेति शाण्डिल्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शांडिल्य कहते हैं, आत्म-आसक्ति के विपरीत।",
+      "english": "By contradiction to self-attachment, says Shandilya.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "914cc4110df4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "नारदस्तु तदर्पिताखिलाचारता तद्विस्मरणे परमव्याकुलतेति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन नारद, जिनका पूरा आचरण उन्हें समर्पित था, उन्हें भूलने से बहुत परेशान थे।",
+      "english": "But Narada, whose entire conduct was devoted to Him, was greatly agitated at forgetting Him.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "40ffc2194820",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "अस्त्येवमेवम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसी ही एक बात है.",
+      "english": "There is such a thing.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2216b1850fe8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "यथा व्रजगोपिकानाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "व्रज की ग्वालों के रूप में।",
+      "english": "as the cowherd women of Vraja.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "edffd3085e21",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "तत्रापि न माहात्म्यज्ञानविस्मृत्यपवादः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वहाँ भी महात्म्य के ज्ञान की विस्मृति का अपवाद नहीं है।",
+      "english": "Even there there is no exception to the forgetfulness of knowledge of the greatness.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ed758031579a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "तद्विहीनं जाराणामिव॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसके बिना यह एक जार के समान है।",
+      "english": "Without it, it is like a jar.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e55516901d0b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "नास्त्येव तस्मिंस्तत्सुखसुखित्वम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसमें आनंद या ख़ुशी जैसी कोई चीज़ नहीं है।",
+      "english": "There is no such thing as pleasure or happiness in Him.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ad245b0c46c5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "सा तु कर्मज्ञानयोगेभ्योऽप्यधिकतरा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "परंतु वह कर्म और ज्ञान योग से श्रेष्ठ है।",
+      "english": "But that is superior to the Yogas of action and knowledge.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e5f0939c1bfd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "ईश्वरस्याप्यभिमानद्वेषित्वाद्दैन्यप्रियत्वाच्च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यहाँ तक कि ईश्वर भी, उसकी घमण्ड से घृणा और दुःख से उसकी नापसंदगी के कारण।",
+      "english": "Even God, because of his hatred of pride and his dislike of misery.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "17eb8fc33331",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "तस्या ज्ञानमेव साधनमित्येके॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कुछ लोग कहते हैं कि ज्ञान ही इसका साधन है।",
+      "english": "Some say that knowledge alone is the means of that.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "537f2b4d961c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "अन्योऽन्याश्रयत्वमित्यन्ये॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दूसरे कहते हैं कि दूसरा दूसरे पर निर्भर है।",
+      "english": "Others say that another is dependent on another.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b92a3300e8ca",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "स्वयं फलरूपतेति ब्रह्मकुमारः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्मा-कुमार कहते हैं कि मैं स्वयं फल स्वरूप हूं।",
+      "english": "Brahma-kumara says that he himself is in the form of fruit.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c8dfc50ab9e0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "राजगृहभोजनादिषु तथैव दृष्टत्वात॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चूंकि इसे राजघरानों, खान-पान आदि में भी इसी तरह देखा जाता था।",
+      "english": "Since it was seen in the same way in royal houses, meals and so on.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "93611729aaf8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "न तेन राजपरितोषः, क्षुधशान्तिर्वा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इससे न तो राजा संतुष्ट हुआ और न ही उसकी भूख शांत हुई",
+      "english": "That did not satisfy the king or satisfy his hunger",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6917d81307b6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "तस्मात्सैव ग्राह्या मुमुक्षुभिः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए मुक्ति चाहने वालों को इसे ही स्वीकार करना चाहिए।",
+      "english": "Therefore it alone is to be accepted by those seeking liberation.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d101b4438045",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "तस्याः साधनानि गायन्त्याचार्याः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शिक्षक उसके साधनों के बारे में गाते हैं।",
+      "english": "The teachers sing of her means.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ef407b387184",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "तत्तु विषयत्यागात्सङ्गत्यागाच्च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह है विषयों के त्याग और आसक्ति के त्याग से।",
+      "english": "That is from the renunciation of objects and the renunciation of attachment.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e94bf5bdc9e6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "अव्यावृत्तभजनात्१२॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उल्टे की पूजा से1",
+      "english": "from the worship of the inverted1",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f6d145a9a809",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "लोकेऽपि भगवद्गुणश्रवणकीर्तनात॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस संसार में भी भगवान के गुणों को सुनने और जपने से।",
+      "english": "Even in this world by hearing and chanting the virtues of the Lord.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6d79678dae37",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "मुख्यतस्तु महत्कृपयैव भगवत्कृपालेशाद्वा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन मुख्यतः बड़ी दया से या प्रभु की थोड़ी सी दया से।",
+      "english": "But chiefly by great mercy or by a little of the mercy of the Lord.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e107798b4371",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "महत्सङ्गस्तु दुर्लभोऽगम्योऽमोघश्च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन महान लगाव दुर्लभ, अप्राप्य और अचूक है।",
+      "english": "But great attachment is rare, unattainable and infallible.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a6cb3cf90f6a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "लभ्यतेऽपि तत्कृपयैव॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भले ही वह कृपा से प्राप्त हुआ हो।",
+      "english": "Even if it is obtained by grace.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "64f75cea58fe",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "तस्मिंस्तज्जने भेदाभावात॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस व्यक्ति में अंतर न होने के कारण.",
+      "english": "Because of the absence of difference in that person.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e4a44cee5f43",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "तदेव साध्यतां तदेव साध्यताम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वो पूरा हो जाये वो पूरा हो जाये.",
+      "english": "Let that be accomplished Let that be accomplished.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5a024baadb7b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "दुःसङ्गः सर्वथैव त्याज्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बुरी आसक्ति को हर कीमत पर त्यागना चाहिए।",
+      "english": "Bad attachment should be abandoned at all costs.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "20a623dca2b1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "कामक्रोधमोहस्मृतिभ्रंशबुद्दिनाशसर्वनाशकारणत्वात॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्योंकि यह काम, क्रोध, मोह, स्मृति नाश, बुद्धि नाश आदि सभी विनाशों का कारण है।",
+      "english": "Because it is the cause of all destruction of lust, anger, delusion, loss of memory, destruction of intelligence.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "afc465e10660",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "तरङ्गायिता अपीमे सङ्गात्समुद्रायन्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये लहरें भी समुद्र से संगति द्वारा खींची जाती हैं।",
+      "english": "Even these waves are drawn out of the sea by association.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6549e3781006",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "कस्तरति कस्तरति मायां यः सङ्गं त्यजति यो महानुभावं सेवते निर्ममो भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "माया से कौन पार है? जो आसक्ति को त्यागकर भगवान् की सेवा करता है, वह आसक्ति से मुक्त हो जाता है?",
+      "english": "Who crosses the illusion? Who, abandoning attachment, who serves the Supreme Being becomes free from attachment?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d957128e104a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "यो विविक्तस्थानं सेवते, यो लोकबन्धमुन्मूलयति निस्त्रैगुण्यो भवति, यो योगक्षेमं त्यजति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो एकांत स्थान में निवास करता है, जो संसार के बंधनों को उखाड़ फेंकता है, वह प्रकृति के तीन गुणों से रहित हो जाता है, जो योग की सुरक्षा को त्याग देता है।",
+      "english": "He who abides in a secluded place, he who uproots the bonds of the worlds becomes devoid of the three modes of nature, he who abandons the security of Yoga.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5a633a8094de",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "यः कर्मफलं त्यजति, कर्माणि संन्यस्यति ततो निर्द्वन्द्वो भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो कर्म के फल का त्याग कर देता है, कर्म का त्याग कर देता है, वह द्वंद्व से मुक्त हो जाता है।",
+      "english": "He who renounces the fruits of action, renounces actions, then becomes free from duality.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8fcfefbf47fd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "यो वेदानपि सन्न्यस्यति, केवलमविच्छिन्नानुरागं लभते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो वेदों का भी त्याग कर देता है, उसे केवल अखण्ड मोह की प्राप्ति होती है।",
+      "english": "He who renounces even the Vedas, attains only unbroken attachment.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "134ad5907fea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "स तरति स तरति लोकांस्तारयति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो पार हो जाता है वह पार हो जाता है और संसारों को बचाता है।",
+      "english": "He who crosses over crosses over and saves the worlds.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f217084562a7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "अनिर्वचनीयं प्रेमस्वरूपम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रेम का अवर्णनीय रूप।",
+      "english": "The indescribable form of love.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "106557532d1f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "मूकास्वादनवत॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक मूक स्वाद की तरह.",
+      "english": "like a silent taste.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8930bececbbb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "प्रकाशयते क्वापि पात्रे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह बर्तन में कहीं चमकता है।",
+      "english": "It shines somewhere in the vessel.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4057533dfbdc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "गुणरहितं कामनारहितं प्रतिक्षणवर्धमानमविच्छिन्नं सूक्ष्मतरमनुभवरूपम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गुणों से रहित, इच्छा से रहित, प्रतिपल बढ़ता हुआ, अबाधित, अनुभव का सूक्ष्मतर रूप।",
+      "english": "Devoid of the modes, devoid of desire, increasing every moment, uninterrupted, subtler form of experience.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cba83bd149f1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "तत्प्राप्य तदेवावलोकयति, तदेव शृनोति, तदेव भाषयति, तदेव चिन्तयति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे प्राप्त करके वह वही देखता है, वही सुनता है, वही बोलता है, वही सोचता है।",
+      "english": "Having attained that, he sees that, hears that, speaks that, thinks that.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3221b37c5582",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "गौणी त्रिधा गुणभेदादार्तादिभेदाद्वा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गौण तीन प्रकार से होता है, तरीकों के अंतर से, या दर्द और अन्य के अंतर से।",
+      "english": "Secondary in three ways, by the difference of the modes, or by the difference of pain and others.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "27facc1d457b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "उत्तरस्मादुत्तरस्मात्पूर्वपूर्वा श्रेयाय भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उत्तर से उत्तर तक, पूर्व से पूर्व तक, बेहतरी के लिए है।",
+      "english": "From the north to the north, from the east to the east, is for the better.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cf3844ca674b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "अन्यस्मात्सौलभ्यं भक्तौ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "किसी भी अन्य चीज़ की तुलना में समर्पित होना आसान है।",
+      "english": "It is easier to be devoted than anything else.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6d24a65e955d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "प्रमाणान्त्रस्यानपेक्षत्वात्स्वयं प्रमाणत्वात॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आन्तरिक प्रमाण की स्वतन्त्रता के कारण, चूँकि वह स्वयं प्रमाण है।",
+      "english": "Because of the independence of the internal proof, since it is the proof itself.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fd2bfc10b329",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "शान्तिरूपात्परमानन्दरूपाच्च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शांति स्वरूप से और परम आनंद स्वरूप से।",
+      "english": "From the form of peace and the form of supreme bliss.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "33f4ac0fd35b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "लोकहानौ चिन्ता न कार्या निवेदितात्मलोकवेदत्वात॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संसार की हानि के बारे में चिंता करने की कोई आवश्यकता नहीं है, क्योंकि आत्मा को संसार का वेद घोषित किया गया है।",
+      "english": "There is no need to worry about the loss of the world, for the Self is declared to be the Veda of the world.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b4970e1561b4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "न तत्सिद्धौ लोकव्यवहारो हेयः किन्तु फलत्यागस्तत्साधनं च कार्यमेव॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसकी प्राप्ति में संसार का व्यवहार तुच्छ नहीं है, बल्कि फल और उसके साधनों का त्याग ही कर्तव्य है।",
+      "english": "In the attainment of that, the behavior of the world is not insignificant, but the renunciation of the fruits and the means of that are indeed the duty.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "491c5985a96a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "स्त्रीधननास्तिकवैरिचरित्रं न श्रवणीयम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "स्त्री, धन, नास्तिक और शत्रु का चरित्र नहीं सुनना चाहिए।",
+      "english": "The character of women, wealth, atheists and enemies should not be heard.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d28c5811e828",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "अभिमानदम्भादिकं त्याज्यम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अभिमान और अहंकार का त्याग करना चाहिए।",
+      "english": "Pride and arrogance should be abandoned.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "93942e038c69",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "तदर्पिताखिलाचारः सन्कामक्रोधाभिमानादि तस्मिन्नेव करणीयम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनके प्रति समर्पित सभी आचरण, जैसे काम, क्रोध, अहंकार आदि, केवल उन्हीं में किए जाने चाहिए।",
+      "english": "All conduct devoted to Him, such as desire, anger, egoism, etc., should be done in Him alone.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f0192d9da94c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "त्रिरूपभङ्गपूर्वकं नित्यदास्यनित्यकाञ्ताभजनात्मकं प्रेम कार्यं प्रेमैव कार्यम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वदा सेवा, सर्वदा प्रेम और भक्ति से युक्त प्रेम, तीन रूपों के टूटने से पहले, कर्तव्य है; केवल प्रेम ही कर्तव्य है।",
+      "english": "Love consisting of ever-serving, ever-loving and devotion, preceded by the breaking of the three forms, is the duty; love alone is the duty.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "15d0326303df",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "भक्ता एकान्तिनो मुख्याः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भक्त एकान्तवासी के प्रधान हैं।",
+      "english": "The devotees are the chief of the solitary.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e73cfc28f47e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
       "sanskrit": "कण्ठावरोधरोमाञ्चाश्रुभिः परस्परं लपमानाः पावयन्ति कुलानि पृथिवीं च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अपनी गर्दन और बालों से बहते आंसुओं के साथ वे एक-दूसरे को शाप देते हैं और परिवारों और पृथ्वी को शुद्ध करते हैं",
+      "english": "With tears streaming down their necks and hair they curse one another and purify families and the earth",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4dfbca006242",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 68,
       "sanskrit": "तीर्थीकुर्वन्ति तीर्थानि सुकर्मीकुर्वन्ति कर्माणि सच्छास्त्रीकुर्वन्ति शास्त्राणि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे पवित्र स्थानों को पवित्र बनाते हैं; वे अच्छे कर्म करते हैं; वे शास्त्रों को गुणवान बनाते हैं।",
+      "english": "They make holy places holy; they perform good deeds; they make the scriptures virtuous.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4632e1428eb5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 69,
       "sanskrit": "मोदन्ते पितरो नृत्यन्ति देवताः सनाथाश्चेयं भूर्भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पितर प्रसन्न होकर देवता नृत्य करते हैं और यह पृथ्वी रक्षक बन जाती है",
+      "english": "The forefathers rejoice the gods dance and this earth becomes a protector",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ba6314b2ade8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 70,
       "sanskrit": "नास्ति तेषु जातिविद्यारूपकुलधनक्रियादिभेदः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनमें जाति, शिक्षा, रूप, परिवार, धन, क्रिया आदि में कोई अंतर नहीं है।",
+      "english": "There is no difference in caste, education, form, family, wealth, activity etc. among them.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "636fb4c2046a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 71,
       "sanskrit": "वादो नावलम्ब्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तर्क विश्वसनीय नहीं है.",
+      "english": "The argument is not reliable.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b21f263a139c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 72,
       "sanskrit": "बाहुल्यावकाशत्वादनियतत्वाच्च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और अवसरों की बहुलता और अनिश्चितता के कारण।",
+      "english": "and because of the plurality of opportunities and the indeterminacy.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6d21322ba52a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 73,
       "sanskrit": "भक्तिशास्त्राणि मननीयानि तद्बोधककर्माणि करणीयानि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भक्ति के शास्त्रों का मनन करना चाहिए और उन्हें ज्ञान देने वाले कर्म करने चाहिए।",
+      "english": "The scriptures of devotion should be meditated upon and actions enlightening them should be performed.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9db1af3bcea1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 74,
       "sanskrit": "सुखदुःखेच्छालाभादित्यक्ते काले प्रतीक्षमाणे क्षणार्धमपि व्यर्थं न नेयम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सुख या दु:ख की प्राप्ति के लिए नियत समय पर प्रतीक्षा का डेढ़ क्षण भी व्यर्थ नहीं है",
+      "english": "Even a moment and a half of waiting at the appointed time for the attainment of pleasure or pain is not in vain",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cd4f260e58aa",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 75,
       "sanskrit": "अहिंसासत्यशौचदयास्तिक्यादि चारित्र्याणि परिपालनीयानि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अहिंसा, सत्यता, पवित्रता, दया, विश्वास तथा अन्य विशेषताओं का पालन करना चाहिए।",
+      "english": "Non-violence, truthfulness, purity, mercy, faith and other characteristics should be observed.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0183d6b9f2db",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 76,
       "sanskrit": "सर्वदा सर्वभावेन निश्चिन्तैर्भगवानेव भजनीयः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्व मन और दृढ़ संकल्प के साथ सदैव केवल परमेश्वर की ही पूजा की जानी चाहिए।",
+      "english": "The Supreme Lord alone should always be worshiped with all minds and with determination.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "596fdb7946df",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 77,
       "sanskrit": "स कीर्त्यमानः शीघ्रमेवाविर्भवत्यनुभावयति भक्तान॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिसकी महिमा होती है वह तुरंत प्रकट होता है और अपने भक्तों को मना लेता है।",
+      "english": "He who is glorified at once appears and persuades His devotees.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "52288e58211e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 78,
       "sanskrit": "त्रिसत्यस्य भक्तिरेव गरीयसी भक्तिरेव गरीयसी॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "त्रि-सत्य के प्रति भक्ति ही सबसे बड़ी है; भक्ति ही सबसे बड़ी है.",
+      "english": "Devotion to the Tri-Truth alone is the greatest; devotion alone is the greatest.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "560e53033286",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 79,
       "sanskrit": "गुणमाहात्म्यास्क्तिरूपासक्तिपूजासक्तिस्मरणासक्तिदास्यासक्तिसख्यासक्तिवात्सल्यासक्तिकान्तासक्तिआत्मनिवेदनासक्तितन्मयासक्तिपरमविरहासक्तिरूपैकधाप्येकादशधा भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गुणों की महानता, आसक्ति के रूप में आसक्ति, पूजा, आसक्ति, स्मरण, दासी के प्रति आसक्ति, मित्र के प्रति आसक्ति, स्नेह, प्रेमी के प्रति आसक्ति, आत्म-समर्पण के रूप में आसक्ति, मेरे प्रति आसक्ति, परम पृथक्करण के रूप में आसक्ति और अकेले मेरे प्रति आसक्ति को ग्यारह रूपों में विभाजित किया गया है।",
+      "english": "The greatness of the Gunas, attachment in the form of attachment, worship, attachment, remembrance, attachment to maidservant, attachment to friend, affection, attachment to lover, attachment to self-surrender, attachment to Me, attachment to the Supreme Separation, and attachment to Me alone is divided into eleven forms.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "47735a846b13",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 80,
       "sanskrit": "इत्येवं वदन्ति जनजल्पनिर्भया एकमताः कुमारव्यासशुकशाण्डिल्यगर्गविष्णुकौण्डिल्यचेषोद्धवारुणिबलिहनूमद्विभीषणादयो भक्ताचार्याः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इस प्रकार कुमार, व्यास, शुक, शांडिल्य, गर्ग, विष्णु, कौंडिल्य, चेश, उद्ध, वरुणी, बाली, हनुमान, विभीषण और अन्य जैसे भक्तों के शिक्षक एकमत होकर, लोगों की बातचीत से निर्भय होकर बोलते हैं।",
+      "english": "Thus speak the teachers of devotees like Kumara, Vyasa, Suka, Śāṇḍilya, Garga, Vishnu, Kauṇḍilya, Cheṣa, Uddha, Varuṇi, Bali, Hanuman, Vibhiṣaṇa and others, unanimously unanimous, fearless of the conversation of the people.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bb878994a6bc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 81,
       "sanskrit": "॥ य इदं नारदप्रोक्तं शिवानुशासनं विश्वसिति श्रद्धत्ते स भक्तिमान्भवति स प्रेष्ठं लभते स प्रेष्ठं लभते इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "॥ जो व्यक्ति नारद द्वारा कहे गए भगवान शिव के इस अनुशासन पर विश्वास करता है और विश्वास करता है वह समर्पित हो जाता है; वह सबसे प्रियतम को प्राप्त करता है; वह सबसे प्रियतम को प्राप्त करता है।",
+      "english": "॥ He who trusts and believes in this discipline of Lord Siva spoken by Narada becomes devoted; he obtains the dearest; he obtains the dearest.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "30212e79ae27",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:51:37.220Z"
 }
