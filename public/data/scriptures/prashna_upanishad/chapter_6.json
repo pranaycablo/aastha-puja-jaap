@@ -7,78 +7,99 @@
   "sourceTitle": "प्रश्नोपनिषत्/षष्ठः प्रश्नः",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:21:57.079Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 10,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "प्रथमः प्रश्नः द्वितीयः प्रश्नः तृतीयः प्रश्नः चतुर्थः प्रश्नः पञ्चमः प्रश्नः षष्ठः प्रश्नः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पहला सवाल, दूसरा सवाल, तीसरा सवाल, चौथा सवाल, पांचवां सवाल और छठा सवाल.",
+      "english": "The first question, the second question, the third question, the fourth question, the fifth question and the sixth question.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "206bcb29424c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "अथ हैनं सुकेशा भारद्वाजः पप्रच्छ । भगवन् हिरण्यनाभः कौसल्यो राजपुत्रो मामुपेत्यैतं प्रश्नमपृच्छत । षोडशकलं भारद्वाज पुरुषं वेत्थ । तमहं कुमारमब्रुवं नाहमिमं वेद । यध्यहमिममवेदिषं कथं ते नावक्ष्यमिति । समूलो वा एष परिशुष्यति योऽनृतमभिवदति तस्मान्नार्हम्यनृतं वक्तुम् । स तूष्णीं रथमारुह्य प्रवव्राज । तं त्वा पृच्छामि क्वासौ पुरुष इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तब सुकेशा भारद्वाज ने उनसे पूछा। मेरे स्वामी हिरण्यनाभ, राजा कौशल्या के पुत्र, मेरे पास आये और मुझसे यह प्रश्न पूछा। हे भारद्वाज, आप जानते हैं कि पुरुष सोलह भागों से बना है। मैंने उस लड़के से कहा कि मैं यह नहीं जानता। अगर मुझे यह पता होता, तो मैं आपको कैसे नहीं बताता? जो कोई झूठ बोलता है, वह वृक्ष की जड़ पर ही सूख जाएगा, इसलिये उसे झूठ बोलना उचित नहीं। वह चुपचाप अपने रथ पर बैठा और चल दिया। मैं तुमसे पूछता हूं कि वह आदमी कहां है?",
+      "english": "Then Sukesha Bharadwaja asked him. My lord Hiraṇyanābha, the son of King Kausalya, approached me and asked me this question. O Bhāradvāja, you know that the Puruṣa is composed of sixteen parts. I told the boy I didn’t know this. If I knew this, how could I not tell you? Anyone who tells lies will wither away at the root of the tree, and therefore it is not proper for him to tell lies. In silence he mounted his chariot and set off. I ask you where that man is.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "94088d2c63ff",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "तस्मै स होवाच । इहैवान्तःशरीरे सोभ्य स पुरुषो यस्मिन्नताः षोडशकलाः प्रभवन्तीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने उससे कहा, \"कैसे। यहाँ, आंतरिक शरीर में, उस पुरुष से, जिससे सोलह तत्व उत्पन्न होते हैं।\"",
+      "english": "He said to him, “How. Here, in the inner body, from that Purusha, from Whom the sixteen elements arise.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8cb8c86955c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "स ईक्षाञ्चक्रे । कस्मिन्नहमुत्क्रान्त उत्क्रान्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्ठास्यामीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह चाहता था कि वह ऐसा कर सके। मैं कहाँ चला गया हूँ? मैं चला जाऊंगा; और मैं किस में स्थापित होऊं?",
+      "english": "He wished he could. Wherein am I departed? I shall be departed; and in what shall I be established?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f3ae3c03149e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "स प्राणमसृजत प्राणाच्छ्रद्धां खं वायुर्ज्योतिरापः पृथिवीन्द्रियं मनः । अन्नमन्नाद्वीर्यं तपो मन्त्राः कर्म लोका लोकेषु च नाम च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जीवन-शक्ति से उन्होंने विश्वास, आकाश, वायु, प्रकाश, जल, पृथ्वी, इंद्रियाँ और मन बनाया। भोजन, पोषण, शक्ति, तपस्या, मंत्र, क्रिया, लोक और लोक में नाम।",
+      "english": "From the life-force He created the faith, the sky, the air, the light, the water, the earth, the senses and the mind. Food, nourishment, prowess, austerity, mantras, action, the worlds and names in the worlds.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b69fadd6f737",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "स यथेमा नद्यः स्यन्दमानाः समुद्रायणाः समुद्रं प्राप्यास्तं गच्छन्ति भिद्येते तासां नामरूपे समुद्र इत्येवं प्रोच्यते । एवमेवास्य परिद्रष्टुरिमाः षोडशकलाः पुरुषायणाः पुरुषं प्राप्यास्तं गच्छन्ति भिद्येते चासां नामरूपे पुरुष इत्येवं प्रोच्यते स एषोऽकलोऽमृतो भवति तदेष श्लोकः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अर्थात् जैसे ये नदियाँ समुद्र में बहती हुई समुद्र में पहुँचती हैं और डूबते हुए सूर्य के पास जाती हैं, इसलिए ये अपने नाम के अनुरूप ही महासागर कहलाती हैं। इस प्रकार पुरुष-यान के ये सोलह अंग, उसके द्रष्टा, पुरुष को प्राप्त होते हैं और डूबते सूर्य के पास जाते हैं।",
+      "english": "That is, as these rivers flowing into the ocean reach the ocean and go to the setting sun, so they are called the ocean in the form of their names. Thus these sixteen parts of the Purusha-yanas, the seers of Him, attain to the Purusha and go to the setting sun.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b7ac746a4d40",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "अरा इव रथनाभौ कला यस्मिन्प्रतिष्ठिताः । तं वेद्यं पुरुषं वेद यथ मा वो मृत्युः परिव्यथा इति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रथ की नाभि की भाँति कलाएँ उसमें स्थित हैं। वह उस जाननेवाले को जानता है, ताकि मृत्यु से तुम्हें कष्ट न हो।",
+      "english": "Like the navel of a chariot, the arts are situated in it. He knows that knowable Person, so that death may not cause you pain.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "63cf752b4200",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "तान् होवाचैतावदेवाहमेतत् परं ब्रह्म वेद । नातः परमस्तीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने उनसे कहा, \"मैं बस इतना ही जानता हूं, यही सर्वोच्च सत्य है। सर्वोच्च कुछ भी नहीं है।\"",
+      "english": "He said to them, “This is all I know, this is the Supreme Absolute Truth. There is nothing supreme.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "36c2937f23c9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "ते तमर्चयन्तस्त्वं हि नः पिता योऽस्माकमविद्यायाः परं परं तारयसीति । नमः परमऋषिभ्यो नमः परमऋषिभ्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने उनकी पूजा करते हुए कहा, \"आप हमारे पिता हैं, जो हमें अन्य सभी से परे अज्ञानता से बचाते हैं।\" ऊँ परम ऋषियों को, ऊँ परम ऋषियों को।",
+      "english": "They worshiped him, saying, “You are our father, who saves us from ignorance beyond all others.” Ome to the supreme sages, Ome to the supreme sages.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c5e65998d7d9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "इति प्रश्नोपनिषदि षष्ठः प्रश्नः ॥ ॐ भद्रं कर्णेभिः शृणुयाम देवा भद्रं पष्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्तुवाँसस्तनूभिर्व्यशेम देवहितं यदायुः ॥ स्वस्ति न इन्द्रो वृद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः स्वस्ति नो बृहस्पतिर्दधातु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्रश्न उपनिषद में यह छठा प्रश्न है। ॐ हे देवताओं, हम कानों से शुभ समाचार सुनें, और यज्ञकर्ता अपनी आंखों से शुभ समाचार देखें। हम अपने स्थिर अंगों और शरीरों से संतुष्ट हैं, और हम देवताओं के कल्याण के लिए शांति से विश्राम करते हैं। इंद्र, वृद्ध श्रवण, धन्य हो सकते हैं, और पूषा, सार्वभौमिक वेद, धन्य हो सकते हैं। तार्क्ष्य, अरिष्टनेमि और बृहस्पति हम सबको शुभता प्रदान करें। ॐ शांति, शांति, शांति.",
+      "english": "This is the sixth question in the Question Upanishad. ॐ O demigods, let us hear with our ears the good news, and may the sacrificers see with our eyes the good news. We are satisfied with our fixed limbs and bodies, and we rest in peace for the welfare of the demigods. May Indra, the old hearing, be blessed, and may Pūṣā, the universal Vedas, be blessed. May Tārkṣya, Ariṣṭanemi and Bṛhaspati bestow all auspiciousness upon us. ॐ peace, peace, peace.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1783a328c0ac",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T12:07:13.407Z"
 }

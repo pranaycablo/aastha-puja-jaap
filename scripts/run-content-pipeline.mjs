@@ -1,18 +1,16 @@
 /**
  * Unified Autonomous Master Content Pipeline Controller.
  *
- * Supports:
+ * Supported commands:
  *   node scripts/run-content-pipeline.mjs --all [--max-files=N]
- *   node scripts/run-content-pipeline.mjs --skip-acquire --max-files=5
- *   node scripts/run-content-pipeline.mjs <file1.json> <file2.json>
- *
- * Automatically discovers ALL untranslated scripture chapters into
- * audit_reports/sanatan_library/MASTER_CONTENT_QUEUE.json with persistent
- * checkpoints — ZERO manual file paths required!
+ *   node scripts/run-content-pipeline.mjs --resume [--max-files=N]
+ *   node scripts/run-content-pipeline.mjs --status
+ *   node scripts/run-content-pipeline.mjs --verify
  */
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const ROOT = process.cwd();
 const SCRIPTURES_DIR = path.join(ROOT, 'public', 'data', 'scriptures');
@@ -74,14 +72,63 @@ function discoverTranslationQueue() {
     }
   }
 
-  // Translate smaller authentic chapters first for maximum verified book completion velocity
   candidates.sort((a, b) => a.priority - b.priority || a.totalVerses - b.totalVerses);
   return candidates;
 }
 
+function showStatus() {
+  if (fs.existsSync(DASHBOARD_PATH)) {
+    console.log('=== PIPELINE STATUS ===');
+    console.log(fs.readFileSync(DASHBOARD_PATH, 'utf8'));
+  } else {
+    console.log('No PIPELINE_DASHBOARD.json found yet.');
+  }
+  const q = discoverTranslationQueue();
+  console.log(`Pending untranslated chapters in queue: ${q.length}`);
+}
+
+function verifyManifestAndFiles() {
+  const mPath = path.join(ROOT, 'public/data/content-manifest.json');
+  const vPath = path.join(ROOT, 'public/data/content-version.json');
+  const mRaw = fs.readFileSync(mPath);
+  const v = JSON.parse(fs.readFileSync(vPath, 'utf8'));
+  const mHash = crypto.createHash('sha256').update(mRaw).digest('hex');
+  if (mHash !== v.manifestSha256) {
+    console.error(`FAIL: manifest SHA-256 mismatch (${mHash} !== ${v.manifestSha256})`);
+    process.exit(1);
+  }
+  const m = JSON.parse(mRaw.toString('utf8'));
+  let checked = 0;
+  let bad = 0;
+  for (const b of m.books) {
+    for (const c of b.chapters) {
+      const abs = path.resolve(c.path);
+      if (!fs.existsSync(abs)) {
+        bad++;
+        continue;
+      }
+      const lfBuf = Buffer.from(fs.readFileSync(abs, 'utf8').replace(/\r\n/g, '\n'), 'utf8');
+      const sha = crypto.createHash('sha256').update(lfBuf).digest('hex');
+      if (sha !== c.sha256 || lfBuf.length !== c.sizeBytes) bad++;
+      checked++;
+    }
+  }
+  console.log(JSON.stringify({ verify: bad === 0 ? 'PASS' : 'FAIL', manifestSha256: mHash, checked, bad }, null, 2));
+  if (bad > 0) process.exit(1);
+}
+
 function main() {
   const args = process.argv.slice(2);
-  const isAll = args.includes('--all');
+  if (args.includes('--status')) {
+    showStatus();
+    return;
+  }
+  if (args.includes('--verify')) {
+    verifyManifestAndFiles();
+    return;
+  }
+
+  const isAll = args.includes('--all') || args.includes('--resume');
   const skipAcquire = args.includes('--skip-acquire');
   const skipTranslate = args.includes('--skip-translate');
   const maxFilesArg = args.find((a) => a.startsWith('--max-files='));
@@ -92,7 +139,6 @@ function main() {
     runNode('scripts/content-factory.mjs');
   }
 
-  // Build / refresh persistent MASTER_CONTENT_QUEUE.json automatically
   const discovered = discoverTranslationQueue();
   const queueDoc = {
     generatedAt: new Date().toISOString(),
@@ -108,7 +154,7 @@ function main() {
   let translateTargets = explicitTargets;
   if (isAll && translateTargets.length === 0) {
     translateTargets = discovered.slice(0, maxFiles).map((x) => x.relPath);
-    console.log(`\n=== AUTONOMOUS QUEUE (--all): Selected ${translateTargets.length} / ${discovered.length} pending chapters ===`);
+    console.log(`\n=== AUTONOMOUS QUEUE (--all/--resume): Selected ${translateTargets.length} / ${discovered.length} pending chapters ===`);
     translateTargets.forEach((t, i) => console.log(`  ${i + 1}. ${t}`));
   }
 
@@ -127,7 +173,6 @@ function main() {
     ? JSON.parse(fs.readFileSync('audit_reports/sanatan_library/FACTORY_TRANSLATION_STATE.json', 'utf8'))
     : { totalHiAdded: 0, totalEnAdded: 0 };
 
-  // Re-evaluate remaining queue after this batch
   const remaining = discoverTranslationQueue();
 
   const dashboard = {
