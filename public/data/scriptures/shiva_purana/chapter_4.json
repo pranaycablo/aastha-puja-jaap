@@ -355,9 +355,11 @@
     {
       "shlokaNum": 39,
       "sanskrit": "श्रवणं कीर्तनं शंभोर्मननं वेदसंमतम् १९॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान शिव का श्रवण, जप और ध्यान वेदसम्मत है।",
+      "english": "Hearing, chanting and meditating on Lord Śiva is consistent with the Vedas.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6ca3fcedba8b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
@@ -441,5 +443,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T13:00:44.300Z"
+  "lastTranslatedAt": "2026-12-24T13:19:33.184Z"
 }

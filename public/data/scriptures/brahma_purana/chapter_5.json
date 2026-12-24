@@ -7,463 +7,594 @@
   "sourceTitle": "ब्रह्मपुराणम्/अध्यायः ५",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T09:48:36.399Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 65,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "मन्वन्तर-वर्णनम् ऋषय ऊचुः मन्वन्तराणि सर्वाणि विस्तरेण महामते। तेषां पूर्व्वविसृष्टिं च लोमहर्षण कीर्त्तय।। ५.१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मन्वंतरों का वर्णन हे महान आत्मा, ऋषियों ने सभी मन्वंतरों का विस्तार से वर्णन किया है। हे रोंगटे खड़े करने वाले मुझे उनके पूर्व विघटन के बारे में बताओ 5.1।।",
+      "english": "Description of the Manvantaras The sages described all the Manvantaras in detail, O great soul. O hair-raising one tell me about their former dissolution 5.1 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e222a535132f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "यावन्तो मनवश्चैव यावन्तं कालमेव च। मन्वन्तराणि भो सूत श्रोतुमिच्छाम तत्त्वतः।। ५.२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जितने मनु और उतनी बार। हे सारथि हम मानवों के विषय में विस्तारपूर्वक सुनना चाहते हैं 5.2।।",
+      "english": "as many Manus and as many times. O charioteer we wish to hear about the manvas in detail 5.2 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3c510094e76a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "लोमहर्षण उवाच न शक्यो विस्तरो विप्रा वक्तुं वर्षशतैरपि। मन्वन्तराणां सर्व्वेषां संक्षेपाच्छृणुत द्विजाः।। ५.३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लोमहर्षण ने कहा हे ब्राह्मणों सैकड़ों वर्षों में भी विवरण बताना संभव नहीं है हे ब्राह्मण सभी मन्वों ​​के बारे में संक्षेप में सुनो 5.3।",
+      "english": "Lomaharsana said O brahmins it is not possible to tell the details even in hundreds of years O brahmins hear briefly about all the manvas 5.3 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e8c180fd9813",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "स्वायम्भुवो मनुः पूर्वं मनुः स्वारोचिषस्तथा। उत्तमस्तामसश्चैव रैवतश्चाक्षुषस्तथा।। ५.४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "स्वायंभुव मनु पहले मनु और स्वारोचिस थे। उत्तम और तमसा और रैवत और चाक्षुष। 5.4 ..",
+      "english": "Svayambhuva Manu was formerly Manu and Svarocisa. Uttama and Tamasa and Raivata and Chakshusha. 5.4 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c8f3c795619b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "वैवस्वतश्च भो विप्राः साम्प्रतं मनुरुच्यते। सावर्णिश्च मनुस्तद्वद्रैभ्यो रौच्यस्तथैव च।। ५.५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और हे ब्राह्मणों, वैवस्वत को अब मनु कहा जाता है। सावर्णि और मनु और ड्रैस से रौच्य भी। 5.5 ..",
+      "english": "And Vaivasvata, O brahmins, is now called Manu. Savarni and Manu and also Rauchya from the Drais. 5.5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ea2d9bdac2a4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "तथैव मेरुसावर्ण्यश्चत्वारो मनवः स्मृताः। अतीता वर्त्तमानाश्च तथैवानागता द्विजाः।। ५.६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसी प्रकार मेरु और सावर्ण्य के चार मनुओं का उल्लेख मिलता है। ब्राह्मण अतीत और वर्तमान के साथ-साथ जो आये हैं 5.6।।",
+      "english": "Similarly, the four Manus of Meru and Savarnya are mentioned. The brahmins past and present as well as those who have come 5.6 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a2bc7d9dfabb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "कीर्त्तिता मनवस्तुभ्यं मयैवैते यथाश्रुताः। ऋषींस्त्वेषां प्रवक्ष्यामि पुत्रान्देवगणांस्तथा।। ५.७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मैंने ये बातें तुम्हें सुनाई हैं, जैसा मैंने सुना है, मैं तुमसे ऋषियों, उनके पुत्रों और देवताओं की सेना का वर्णन करूंगा 5.7।",
+      "english": "I have related these things to you as I have heard them I shall describe to you the sages their sons and the hosts of gods 5.7 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d3295964b148",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "मरीचिरत्रिर्भगवानङ्गिराः पुलहः क्रतुः। पुलस्त्यश्च वशिष्ठश्च सप्तैते ब्रह्मणः सुताः।। ५.८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मरीचि, अत्रि, भगवान अंगिरा, पुलह और क्रतु। पुलस्त्य और वशिष्ठ ब्रह्मा के सात पुत्र थे 5.8।।",
+      "english": "Marichi, Atri, the Lord Angira, Pulaha and Kratu. Pulastya and Vasishta were the seven sons of Brahma 5.8 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0d5c9eaa2092",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "उत्तरस्यां दिशि तथा द्विजाः सप्तर्षयस्तथा। आग्निध्रश्चाग्निबाहुश्च मेध्यो मेधातिथिर्व्वसुः।। ५.९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उत्तर दिशा में ब्राह्मण और सात ऋषि आग्नीघ्र, अग्निबाहु, मेध्य, मेधातिथि और व्वसु थे। 5.9 ..",
+      "english": "In the northern direction there were brahmins and seven sages Agnidhra, Agnibahu, Medhya, Medhatithi and Vvasu. 5.9 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1a6732d5d003",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "ज्योतिष्मान्द्युतिमान्हव्यः सबलः पुत्रसंज्ञकः। मनोः महर्षयो विप्रा वायुप्रोक्ता महाव्रताः।। ५.१० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह तेजस्वी, तेजस्वी, त्यागी, बलवान और पुत्र कहलाने वाला है। मनु के महान ऋषियों और ब्राह्मणों ने वायु द्वारा कहे गए महान व्रत 5.10।",
+      "english": "He is bright, bright, sacrificial, strong, and called a son. The great sages and brahmins of Manu were great vows spoken of by the wind 5.10 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "106e7978b178",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "एतद्वै प्रथमं विप्रा मन्वन्तरमुदाहृतम्। और्वों वसिष्टपुत्रश्च स्तम्बः कश्यप एव च।। ५.११ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह ब्राह्मणों द्वारा वर्णित प्रथम मन्वन्तर है। और्व, वशिष्ठ के पुत्र और स्तम्भ, कश्यप। 5.11 ..",
+      "english": "This is the first Manvantara mentioned by the Brahmins. Aurva, the son of Vasishta, and Stamba, Kasyapa. 5.11 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2b8c334e3a1c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "प्राणो बृहस्पतिश्चैव दत्तोऽत्रिश्च्यवनस्तथा। एते महर्षयो विप्रा वायुप्रोक्ता महाव्रताः।। ५.१२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्राण, बृहस्पति, दत्त, अत्रि और च्यवन। ये महान ऋषि और ब्राह्मण पवन 5.12 द्वारा कहे गए महान व्रत हैं।",
+      "english": "Prana, Brihaspati, Datta, Atri and Cyavana. These great sages and brahmins are great vows spoken of by the wind 5.12.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "37084cd5151c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "देवाश्च तुषिता नाम स्मृताः स्वारोचिषेऽन्तरे। हविघ्नः सुकृतिर्ज्योतिरापोमूर्त्तिरपि स्मृतः।। ५.१३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं को उनके स्वयं के तेज के बीच तुशिता के रूप में भी याद किया जाता है, हविघ्न को अच्छे कर्मों, प्रकाश और पानी का स्रोत भी कहा जाता है। 5.13 ।।",
+      "english": "The gods are also remembered as Tushita in the midst of their own effulgence Havighna is also said to be the source of good deeds, light and water. 5.13 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fffe56ae48d7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "प्रतीतश्च नभस्यश्च नभ ऊर्जस्तथैव च। स्वारोचिषस्य पुत्रास्ते मनोर्विप्रा महात्मनः।। ५.१४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अनुभूत और आकाश और आकाश ऊर्जा इत्यादि। हे ब्राह्मणों, ये महान मनु 5.14 स्वारोचिस के पुत्र थे।",
+      "english": "The perceived and the sky and the sky energy and so on. O brāhmaṇas these were the sons of Svarocisa the great Manu 5.14.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e23678b0fb56",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "कीर्त्तिताः पृथिवीपाला महावीर्य्यपराक्रमाः। द्वितीयमेतत्कथितं विप्रा मन्वन्तरं मया।। ५.१५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों, पृथ्वी के शासक अपनी महान वीरता और पराक्रम के लिए प्रसिद्ध हैं, मैंने इस दूसरे मन्वन्तर का वर्णन किया है। 5.15 ।।",
+      "english": "The rulers of the earth are renowned for their great valor and valor O brāhmaṇas I have described this second manvantara. 5.15 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6bacf22cd9a7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "इदं तृतीयं वक्ष्यामि तद्बुध्यध्वं द्विजोत्तमाः। वसिष्ठपुत्राः सप्तासन् वासिष्ठा इति विश्रुताः।। ५.१६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणश्रेष्ठ, मैं तुम्हें यह तीसरी बार बताऊंगा, इसे समझो। वसिष्ठ के सात पुत्र थे जिन्हें वसिष्ठ के नाम से जाना जाता था। 5.16।।",
+      "english": "I will tell you this third time, O best of the Brahmins, understand it. Vasishta had seven sons who were known as Vasishta 5.16 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4ba4e267984b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "हिरण्यगर्भस्य सुता ऊर्जा जाताः सुतेजसः। ऋषयोऽत्र मया प्रोक्ताः कीर्त्त्यमानान्निबोधत।। ५.१७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हिरण्यगर्भ की पुत्रियाँ ऊर्जा से उत्पन्न हुई थीं और अत्यंत तेजस्वी थीं, मैंने यहाँ जिन ऋषियों का उल्लेख किया है, उनका पाठ सुनो। 5.17.",
+      "english": "The daughters of Hiranyagarbha were born Urja and were very bright Listen to the sages I have mentioned here as they are being recited. 5.17.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "96b0e8d16557",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "औत्तमेयान्मुनिश्रेष्ठा दश पुत्रान्मनोरिमान्। इष ऊर्जस्तनूर्जस्तु मधुर्माधव एव च।। ५.१८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषियों में श्रेष्ठ औत्तमेय के दस पुत्र मनोरी थे। ये ऊर्जा, तनुर्जा, मधुर और माधव हैं। 5.18 ।।",
+      "english": "Auttameya, the best of sages, had ten sons, Manori. This is Urja, Tanurja, Madhur and Madhava. 5.18 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0c32b501303d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "शुचिः शुक्रः सहश्चैव नभस्यो नभ एव च। भानवस्तत्र देवाश्च मन्वन्तरमुदाहृतम्।। ५.१९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शुचि, शुक्र, सह, नभस्य और नभ। वहां सूर्य और देवताओं को मन्वन्तर कहा गया है। 5.19 ।।",
+      "english": "Shuchi, Venus, Saha, Nabhasya and Nabha. There the suns and the gods are said to be the manvantaras. 5.19 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b345c592a788",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "मन्वन्तरं चतुर्थं वः कथयिष्यामि साम्प्रतम्। काव्यः पृथुस्तथैवाग्निर्जहनुर्धाता द्विजोत्तमाः।। ५.२० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब मैं आपको चौथे मन्वंतर काव्य, पृथु और अग्नि, जहनु और धाता, जो ब्राह्मणों में सर्वश्रेष्ठ हैं, के बारे में बताऊंगा। 5.20 ।।",
+      "english": "I shall now relate to you the fourth manvantara Kavya, Pruthu and also Agni, Jahanu and Dhata, the best of the brāhmaṇas. 5.20 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ae106ba0655c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "कपीवानकपीवांश्च तत्र सप्तर्षयो द्विजाः। पुराणे कीर्त्तिता विप्राः पुत्राः पौत्राश्च भो द्विजाः।। ५.२१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कपिवन और कपिवन नाम के सात ऋषि और ब्राह्मण थे। हे ब्राह्मणों के पुत्रों और पौत्रों का उल्लेख पुराण 5.21 में मिलता है।",
+      "english": "There were seven sages and brahmins named Kapivan and Kapivan O brahmins the sons and grandsons of the brahmins are mentioned in the Puranas 5.21 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6f31fde37fdc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "तथा देवगणाश्चैव तामसस्यान्तरे मनोः। द्युतिस्तपस्यः सुतपास्तपोभूतः सनातनः।। ५.२२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और मनु के अंधकार के बीच देवताओं की सेना भी। वे तपस्या में दीप्तिमान और तपस्या में शाश्वत थे। 5.22।।",
+      "english": "and also the hosts of the gods in the midst of the darkness of Manu. He was effulgent in austerities and eternal in austerities 5.22 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "35625ac314dd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "तपोरतिरकल्माषस्तन्वी धन्वी परन्तपः। तामसस्य मनोरेते दशा पुत्राः प्रकीर्त्तिताः।। ५.२३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह तपस्या में निष्कलंक, पतला, धनुर्धर और शत्रुओं को भस्म करने वाला था। 5.23 तमसा के इन दस पुत्रों का वर्णन किया गया है।",
+      "english": "He was immaculate in austerities, slender, archer and scorcher of enemies. These ten sons of Tamasa have been described 5.23 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "83e817ebfe19",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "वायुप्रोक्ता मुनिश्रेष्ठाश्चतुर्थं चैतदन्तरम्। देवबाहुर्यदुध्रश्च मुनिर्व्वेदशिरास्तथा।। ५.२४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "श्रेष्ठ ऋषियों ने वायु की बात कही है और यह चौथा अन्तराल है। देवबाहु यदुधर और ऋषि वेदशिरा 5.24।।",
+      "english": "The best of the sages spoke of the wind and this is the fourth interval. Devabahu Yadudhra and the sage Vvedashira 5.24 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "31c099fc418b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "हिरण्यरोमा पर्ज्जन्य ऊर्ध्वबाहुश्च सोमजः। सत्यनेत्रस्तथात्रेय एते सप्तर्षयोऽपरे।। ५.२५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनका जन्म सुनहरे बालों और बरसाती भुजाओं वाले चंद्रमा से हुआ था, सत्यनेत्र और आत्रेय अन्य सात ऋषि हैं। 5.25 ।।",
+      "english": "He was born of the moon with golden hair and rainy arms Satyanetra and Atreya are the other seven sages. 5.25 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "811acb950943",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "देवाश्चाभूतरजसस्तथा प्रकृतयः स्मृताः। वारिप्लवश्च रैभ्यश्च मनोरन्तरमुच्यते।। ५.२६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "देवताओं, प्राणियों, राजाओं और प्रकृतियों का भी उल्लेख किया गया है। बाढ़ और रैभ्य को मन का अंतराल कहा जाता है। 5.26.",
+      "english": "The gods, the beings, the Rajas and the natures are also mentioned. The flood and the raibhya are said to be the intervals of the mind. 5.26.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3df783bc8dd0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "अथ पुत्रानिमास्तस्य बुध्यध्वं गदतो मम। घृतिमानव्ययो युक्तस्तत्त्वदर्शी निरुत्सुकः।। ५.२७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब ये उसके बेटे हैं, मैं तुमसे जो कहता हूं उसे सुनो। वह अपने तेल के परिमाण में दृढ़ और अक्षय है, वह सत्य को देखता है और चिंतित नहीं होता है। 5.27.",
+      "english": "Now these are his sons, listen to what I am telling you. He is steadfast in his measure of oil and inexhaustible, he sees the truth and is not anxious. 5.27.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b2ab95844250",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "आरण्यस्च प्रकाशश्च निर्म्मोहः सत्यवाक्कृती। रैवतस्य मनोः पुत्राः पञ्चमं चैतदन्तरम्।। ५.२८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जंगल और प्रकाश है और भ्रम से मुक्त और सत्यवादी है। रैवत के मनु के पुत्र हैं और यह पांचवां अंतराल है। 5.28 ।।",
+      "english": "He is forest and light and free from delusion and truthful The sons of Manu of Raivata and this is the fifth interval. 5.28 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "43f39e2334de",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "षष्ठं तु सम्प्रवक्ष्यामि तद्बुध्यध्वं द्विजोत्तमाः। भृघुर्नभो विवस्वांश्च सुधामा विरजास्तथा।। ५.२९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब मैं छठी बात कहूंगा, हे ब्राह्मणश्रेष्ठ, इसे समझो। भृगु, नभ, विवस्वान्, सुदामा और विराजा। 5.29.",
+      "english": "I shall now declare the sixth, O best of the brahmins, understand it. Bhrigu, Nabha, Vivasvan, Sudhama and Viraja. 5.29.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6996955bc79b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "अतिनामा सहिष्णुश्च सप्तैते च महर्षयः। चाक्षुषस्यान्तरे विप्रा मनोर्देवास्त्विमे स्मृताः। ५.३० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अतिनामा और सहिष्णु और ये सात महान ऋषि। हे ब्राह्मणों ये चाक्षुष 5.30 के अंतराल में वर्णित मनु के देवता हैं।",
+      "english": "Atinama and Sahisnu and these seven great sages. O brahmins these are the gods of Manu mentioned in the interval of Chakshusha 5.30 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8a7ad6679c6f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "आबालप्रथितास्ते वै पृथक्त्वेन दिवौकसः। लेखाश्च नामतो विप्राः पञ्च देवगणाः स्मृताः।। ५.३१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्हें अलग से स्वर्गीय प्राणियों के रूप में जाना जाता है। देवताओं के पांच यजमानों का उल्लेख ब्राह्मण 5.31 के नामों से भी किया गया है।",
+      "english": "They are separately known as the heavenly beings The five hosts of gods are also mentioned by the names of the Brahmins 5.31.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f463ead68668",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "ऋषेरङ्गिरसः पुत्रा महात्मानो महौजस। नाड्वलेयाः मुनिश्रेष्ठा दशा पुत्रास्तु विश्रुताः।। ५.३२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋषि अंगिरस के पुत्र महान और शक्तिशाली थे, नदवलेय के दस पुत्र थे जो तपस्वियों में सर्वश्रेष्ठ थे 5.32।",
+      "english": "The sons of the sage Angirasa were great and mighty Nadvaleya had ten sons who were the best of ascetics 5.32.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7324acfeec35",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "रुरुप्रभृतयो विप्राश्चाक्षुषस्यान्तरे मनोः। षष्ठं मन्वन्तरं प्रोक्तं सप्तमं तु निबोधत।। ५.३३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रुरु आदि ब्राह्मण अदृश्य मनु के बीच में थे। छठे मन्वन्तर का वर्णन किया गया है परन्तु सातवें मन्वंतर को सुनो। 5.33 ।।",
+      "english": "The brahmins Ruru and others were in the midst of the invisible Manu. The sixth manvantara has been described but listen to the seventh. 5.33 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a3ac5a5abfab",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "अत्रिर्व्वसिष्ठो भगवान् कश्यपश्च महानृषिः। गौतमोऽथ भरद्वाजो विश्वामित्रस्तथैव च।। ५.३४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अत्रि, वशिष्ठ, पूज्य कश्यप और महान ऋषि। फिर गौतम भारद्वाज और विश्वामित्र भी 5.34।।",
+      "english": "Atri, Vasishta, the venerable Kasyapa and the great sage. Then Gautama Bharadwaja and also Viswamitra 5.34 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2dcb8c1f50f1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "तथैव पुत्रो भगवानृचीकस्य महात्मनः। सप्तमो जमदग्निश्च ऋषयः साम्प्रतं दिवि।। ५.३५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसी प्रकार महान ऋषि ऋचीक के आदरणीय पुत्र सातवें जमदग्नि हैं और ऋषि अब स्वर्ग में हैं। 5.35.",
+      "english": "Similarly the venerable son of the great sage Richika The seventh is Jamadagni and the sages are now in heaven. 5.35.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "91a25aa721c3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "साध्या रुद्रास्च विश्वे च वसवो मरुतस्तथा। आदित्याश्चाश्विनौ चापि देवौ वैवस्वतौ स्मृतौ।। ५.३६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "साध्य, रुद्र, विश्व, वसु और मरुत। सूर्य और अश्विन दो देवता वैवस्वत भी माने जाते हैं। 5.36.",
+      "english": "The Sadhyas, the Rudras, the Visvas, the Vasus and the Maruts. The suns and the Ashvins are also considered to be the two gods Vaivasvata. 5.36.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "70834dd94a00",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "मनोर्वैवस्वतस्यैते वर्त्तन्ते साम्प्रतेऽन्तरे। इक्ष्वाकुप्रमुखाश्चैव दश पुत्रा महात्मनः।। ५.३७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये मनु और वैवस्वत के वर्तमान अंतराल हैं। महान आत्मा के इक्ष्वाकु नामक दस पुत्र थे। 5.37।।",
+      "english": "These are the present intervals of Manu and Vaivasvata. The great soul had ten sons headed by Ikshvaku 5.37 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b28bbc94a944",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "एतेषां कीर्त्तितानान्तु महर्षीणां महौजसाम्। तेषां पुत्राश्च पौत्राश्च दिक्षु सर्वासु भो द्विजाः।। ५.३८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये वो महान और शक्तिशाली ऋषि हैं जिनका उल्लेख किया गया है। हे ब्राह्मणों, उनके सभी दिशाओं में पुत्र और पौत्र हैं। 5.38।।",
+      "english": "These are the great and mighty sages who have been mentioned. O brahmins they have sons and grandsons in all directions 5.38 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7ab5ad73fe06",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "मन्वन्तरेषु सर्व्वेषु प्रागासन् सप्त सप्तकाः। लोके धर्म्मव्यवस्थार्थं लोकसंरक्षणाय च।। ५.३९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सभी मन्वन्तरों में सात सात मन्वन्तर होते थे। संसार में धर्म की स्थापना और संसार की रक्षा के लिये। 5.39 ।।",
+      "english": "There were seven sevens in all the manvantaras. For the establishment of righteousness in the world and for the protection of the world. 5.39 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1a57da98a66f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "मन्वन्तरे व्यतिक्रान्ते चत्वारः सप्तका गणाः। कृत्वा कर्म्म दिवं यान्ति ब्रह्मलोकमनामयम्।। ५.४० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मन्वन्तर में चार सप्तगुण यजमान बीत चुके हैं। वे अपने कर्म करके स्वर्ग से स्वस्थ ब्रह्मलोक को चले जाते हैं। 5.40 ।।",
+      "english": "Four sevenfold hosts have passed in the Manvantara. Having performed their actions they go to heaven to the healthy Brahmaloka. 5.40 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b8068baf2079",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "ततोऽन्ये तपसा युक्ताः स्थानं तत्पूरयन्त्युत। अतीता वर्त्तमानाश्च क्रमेणैतेन भो द्विजाः।। ५.४१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर तपस्या से संपन्न अन्य लोग उस स्थान को भर देते हैं। हे ब्राह्मणो अतीत और वर्तमान इसी क्रम में हैं 5.41।।",
+      "english": "Then others, endowed with austerities, fill that place. O brahmins the past and the present are in this order 5.41 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "450a466572a3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "अनागताश्च सप्तैते स्मृता दिवि महर्षयः। मनोरन्तरमासाद्य सावर्णस्येह भो द्विजाः।। ५.४२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन सात महान ऋषियों को स्वर्ग में याद किया जाता है जो अभी तक नहीं आए हैं हे ब्राह्मणों यहां सवर्ण 5.42 के मनु के अंतराल तक पहुंच गए हैं।",
+      "english": "These seven great sages are remembered in heaven who have not yet come O brahmins having reached the interval of Manu here of Savarna 5.42 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fc7d944e35af",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "रामो व्यासस्तथात्रेयो दीप्तिमन्तो बहुश्रुताः। भारद्वाजस्तथा द्रौणिरश्वत्थामा महाद्युतिः।। ५.४३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "राम व्यास और आत्रेय प्रतिभाशाली और पारंगत भारद्वाज और द्रौपदी और तेजस्वी अश्वत्थामा थे। 5.43.",
+      "english": "Rama Vyasa and Atreya were brilliant and wellversed Bharadwaja and Draupadi and the effulgent Ashvatthama. 5.43.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "800a2a0d83d1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "गौतमश्चाजरश्चैव शरद्वान्नाम गौतमः। कौशिको गलवश्चैव और्वः काश्यप एव च।। ५.४४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गौतम और चजरा, और गौतम शरद्वा के नाम से। कौशिक, गाल्व, और्व और कश्यप। 5.44.",
+      "english": "Gautama and Chajara, and Gautama by the name of Sharadva. Kausika, Galva, Aurva and Kasyapa. 5.44.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "88124c969a45",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "एते सप्त महात्मानो भविष्या मुनिसत्तमाः। वैरी चैवाध्वरीवांश्च शमनो धृतिमान् वसुः।। ५.४५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये सात महान आत्माएं महान तपस्वी बनेंगे शत्रु और पुरोहित शांत करने वाले और धैर्यवान वसु हैं। 5.45 ।।",
+      "english": "These seven great souls will become great ascetics The enemy and the priest are the appeasers and the patient Vasu. 5.45 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "398b4c202388",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "अरिष्टश्चाप्यधृष्टश्च वाजी सुमतिरेव च।। सावर्णस्य मनोः पुत्रा भविष्या मुनिसत्तमाः।। ५.४६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अरिष्ट और अधृष्ट और वाजि और सुमति तपस्वियों में सबसे प्रमुख सवर्ण 5.46 के मनु के पुत्र होंगे।",
+      "english": "Arishta and Adhrishta and Vaji and Sumati The foremost of ascetics will be the sons of Manu of Savarna 5.46.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c8b44aeefe18",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "एतेषां कल्यमुत्थाय कीर्त्तनात् सुखमेधते। यश्श्चाप्नोति सुमहदायुष्मांश्च भवेन्नरः।। ५.४७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इनके जाप से काली का उदय होता है और वह प्रसन्न होकर फलती-फूलती है। और जो इसे प्राप्त कर लेगा वह महान दीर्घायु व्यक्ति बन जाएगा। 5.47 ।।",
+      "english": "By chanting these Kali rises and flourishes in happiness. And he who attains it will become a man of great longevity. 5.47 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4a326d25c238",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "एतान्युक्तानि भो विप्राः सप्तसप्त च तत्त्वतः। मन्वन्तराणि संक्षेपाच्छृणुतानागतान्यपि।। ५.४८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों, ये वस्तुतः सात और सात ही कहे गये हैं। मन्वस और जो आये हैं उन्हें संक्षेप में सुनो। 5.48 ।।",
+      "english": "These, O brahmins, have been said in fact, seven and seven. Hear briefly the manvas and the ones that have come. 5.48 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bc5e2213b102",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "सावर्णा मनवो विप्राः पञ्च तांश्च निबोधतः। एको वैवस्वतस्तेषां चत्वारस्तु प्रजापतेः।। ५.४९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पाँचों सवर्ण मनु और ब्राह्मणों ने उनकी बात सुनी। उनमें से एक वैवस्वत थे और उनमें से चार प्रजापति थे। 5.49 ।।",
+      "english": "The five Savarnas Manus and brahmins listened to them. One of them was Vaivasvata and four of them were Prajapatis. 5.49 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1c69bf4bf7f9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "परमेष्ठिसुता विप्रा मेरुसावर्ण्यतां गताः। दक्षस्यैते हि दौहित्राः प्रियायास्तनया नृपाः।। ५.५० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "परमेष्ठी की ब्राह्मण पुत्रियों ने मेरु सावर्ण्य का दर्जा प्राप्त किया। ये राजा दक्ष की पुत्रियाँ और उनके प्रिय 5.50 के पुत्र हैं।",
+      "english": "The brahmins daughters of Parameshthi attained the status of Meru Savarnya These kings are the daughters of Daksha and the sons of his beloved 5.50.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e958880d333f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "महता तपसा युक्ता मेरुपृष्ठे महौजसः। रुचेः प्रजापतेः पुत्रो रौच्यो नाम मनुः स्मृतः।। ५.५१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महान तपस्या से संपन्न वह मेरु पर्वत के शिखर पर शक्तिशाली थी। रुचि के पुत्र, निर्माता, का नाम रौच्य था, जिसका उल्लेख मनु के रूप में किया गया है। 5.51 ।।",
+      "english": "Endowed with great austerities she was mighty on the summit of mount Meru The son of Ruchi, the creator, was named Rauchya, who is mentioned as Manu. 5.51 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3388295bab72",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "भूत्यां चोत्पादितो देव्यां भौत्यो नाम रुचेः सुतः। अनागताश्च सप्तैते कल्पेऽस्मिन्मनवः स्मृताः।। ५.५२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "रुचि का भूति नाम का एक पुत्र था जिसे भूति देवी ने भूति से जन्म दिया था। ये सात मनु जो अभी तक नहीं आए हैं उनका उल्लेख इस कल्प में किया गया है। 5.52 ।।",
+      "english": "Ruchi had a son named Bhauti who was born to Bhuti by the goddess Bhuti These seven Manus who have not yet come are mentioned in this Kalpa. 5.52 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2054facc224e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "तैरियं पृथिवी सर्व्वा सप्तद्वीपा सपत्तना। पूर्णं युगसहस्रन्तु परिपाल्या द्विजोत्तमाः।। ५.५३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "संपूर्ण पृथ्वी अपने सात द्वीपों और नगरों सहित तैर रही है, हे ब्राह्मणश्रेष्ठ उन्हें पूरे एक हजार युगों तक बनाए रखें 5.53।",
+      "english": "The whole earth is floated with its seven islands and cities O best of the brāhmaṇas let them be maintained for a full thousand ages 5.53.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8e8d71b3fe3a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "प्रजापति(ते)श्च तपसा संहारं तेषु नित्यशः। युगानि सप्ततिस्तानि साग्राणि कथितानि च।। ५.५४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "और विधाता (ओं) ने तपस्या द्वारा उन्हें प्रतिदिन नष्ट कर दिया। इन सत्तर युगों का वर्णन समग्रता 5.54 में किया गया है।",
+      "english": "And the Creator(s) by austerities destroyed them daily. These seventy ages have been described in their entirety 5.54.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6b149636bd20",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "कृतत्रेतादियुक्तानि मनोरन्तरमुच्यते। चतुर्दशैते मनवः कथिताः कीर्त्तिवर्द्धनाः।। ५.५५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन्हें कृतात्रेता आदि से युक्त मन के अंतराल कहा जाता है। इन चौदह मनुओं को यश बढ़ाने वाला बताया गया है 5.55.",
+      "english": "They are called the intervals of the mind containing Kritatreta and others. These fourteen Manus have been described as enhancing fame 5.55.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5a582cd375b9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "वेदेषु सपुराणेषु सर्व्वेषु प्रभविष्णवः। प्रजानां पतयो विप्रा धन्यमेषां प्रकीर्त्तनम्।। ५.५६ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विष्णु सभी वेदों और पुराणों में प्रतिष्ठित हैं। हे ब्राह्मण, वे प्रजा के स्वामी हैं, उनकी प्रतिष्ठा धन्य है। 5.56।।",
+      "english": "Vishnu is eminent in all the Vedas and Puranas. O brāhmaṇas they are the masters of the people Blessed is their reputation 5.56 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d79e3356256",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "मन्वन्तरेषु संहाराः संहारान्तेषु सम्भवाः। न शक्यतेऽतस्तेषां वै वक्तुं वर्षशतैरपि।। ५.५७ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मन्वंतरों में विनाश के अंत में विनाश संभव है। इन्हें सैकड़ों वर्षों में भी बता पाना संभव नहीं है 5.57॥",
+      "english": "Destructions in the Manvantaras are possible at the end of the destructions. It is not possible to tell them even in hundreds of years 5.57 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6c2253c082bf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "विसर्गस्य प्रजानां वै संहारस्य च भो द्विजाः। मन्वन्तरेषु संहाराः श्रुतेन च समन्विताः।। ५.५८ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों, यह लोगों की उत्पत्ति और विनाश है, मन्वन्तरों में विनाश श्रुति के साथ होता है। 5.58 ।।",
+      "english": "O brahmins it is the creation and destruction of the people The destructions in the manvantaras are accompanied by the Sruti. 5.58 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b64812c1e4eb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "सशेषास्तत्र तिष्ठन्ति देवाः सप्तर्षिभिः सह। तपसा ब्रह्मचर्य्येण श्रुतेन च समन्विताः।। ५.५९ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सप्तऋषियों सहित शेष देवता वहीं रहते हैं। तपश्चर्या ब्रह्मचर्य तथा विद्या से सम्पन्न 5.59।।",
+      "english": "The rest of the gods with the seven sages remain there. Endowed with austerities celibacy and learning 5.59 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fa64a1cf108a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "पूर्णे युगसहस्रे तु कल्पो निःशेष उच्यते। तत्र भूतानि सर्वाणि दग्धान्यादित्यरशिमभिः।। ५.६० ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "लेकिन एक हजार युग पूरे होने पर कल्प को निशेष कहा जाता है। 5.60 सूर्य की किरणों से वहाँ के सभी प्राणी जल गये।",
+      "english": "But in a completed thousand ages, the Kalpa is called Nishesha. All beings there were burnt by the rays of the sun 5.60.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "66d1913344c6",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "ब्रह्माणमग्रतः कृत्वा सहादित्यगणैर्द्विजाः। प्रविशन्ति सुरश्रेष्ठं हरिनारायणं प्रभुम्।। ५.६१ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मणों ने सूर्यों की सेना के साथ ब्रह्मा को अपने सामने रखा और उन्होंने देवताओं में सर्वश्रेष्ठ भगवान हरि नारायण में प्रवेश किया 5.61।",
+      "english": "The brahmins placed Brahma in front of them along with hosts of suns They enter Lord Hari Narayana the best of the gods 5.61 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9964fb1e8278",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "स्रष्टारं सर्व्वभूतानां कल्पान्तेषु पुनःपुनः। अव्यक्तं शाश्वतो देवस्तस्य सर्व्वमिदं जगत्।। ५.६२ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कल्प के अंत में बार-बार सभी प्राणियों के निर्माता। अव्यक्त ही शाश्वत ईश्वर है और यह सारा संसार उसी का है। 5.62.",
+      "english": "the Creator of all beings again and again at the end of the Kalpas. The unmanifest is the eternal God and this whole world is His. 5.62.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "61687b12c349",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "अत्र वः कीर्त्तयिष्यामि मनीर्वैवस्वतस्य वै। विसर्गं मुनिशार्दूलाः साम्प्रतस्य महाद्युतेः।। ५.६३ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यहां मैं तुम्हें वैवस्वत की मणि के बारे में बताऊंगा, हे तपस्वियों के बीच बाघ, वर्तमान तेज का निर्वहन 5.63।",
+      "english": "Here I shall relate to you the mani of Vaivasvata O tiger among ascetics the discharge of the present effulgent one 5.63 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f1f450fd0ae2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "अत्र वंशप्रसङ्गेन कथ्यमानं पुरातनम्। यत्रोऽपन्नो महात्मा स हरिर्वृष्णिकुले प्रभुः।। ५.६४ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यहां वंश के संबंध में बताई गई प्राचीन कथा दी गई है। जहाँ वृष्णि वंश के स्वामी महान आत्मा हरि का जन्म 5.64 हुआ था।",
+      "english": "Here is the ancient story told in connection with the lineage. Where the great soul Hari the lord of the Vrishni dynasty was born 5.64.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "62acb0185f31",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "इति श्रीब्राह्मे महापुराणे मन्वन्तरकीर्त्तनं नाम पञ्चमोऽध्यायः।। ५ ।।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रीब्रह्म पुराण का पाँचवाँ अध्याय है, जिसका शीर्षक मन्वन्तरों का जप है। 5..",
+      "english": "This is the fifth chapter of the Śrībrahma, the great Purāṇa, entitled the chanting of the Manvantaras. 5 ।।",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "394f077570e9",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:26:45.276Z"
 }

@@ -31,9 +31,11 @@
     {
       "shlokaNum": 3,
       "sanskrit": "भर्त्तृरूपेण नातुष्यद्रूपयोवनशालिनी। संज्ञा नाम सुतपसा सुदीप्तेन समन्विता॥",
-      "hindi": "",
+      "hindi": "वह युवा और सुंदर थी और अपने पति के रूप से संतुष्ट नहीं थी, संजना महान तपस्या और तेजस्वी तेज से संपन्न थी।",
       "english": "She was young and handsome and not satisfied with her husband's appearance Sanjna was endowed with great austerities and burning brightness",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "85d1d53389a1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
@@ -486,5 +488,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T13:04:25.397Z"
+  "lastTranslatedAt": "2026-12-24T13:19:34.047Z"
 }

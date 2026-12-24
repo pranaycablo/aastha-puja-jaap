@@ -7,470 +7,603 @@
   "sourceTitle": "मुण्डकोपनिषद्",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T11:21:49.549Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 66,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "ॐ भद्रं कर्णेभिः श्रुणुयाम देवा भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवाँसस्तनूभिर्व्यशेम देवहितं यदायुः । स्वस्ति न इन्द्रो वृद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः स्वस्ति नो बृहस्पतिर्दधातु ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ॐ हे देवताओं, हम अपने कानों से सौभाग्य सुनें, और यज्ञकर्ता अपनी आंखों से शुभ समाचार देखें। हम अपने स्थिर अंगों के साथ आराम करते थे, देवताओं की भलाई के लिए अपने शरीर से खुद को संतुष्ट करते थे, जैसा कि हम जीते थे। इंद्र, वृद्ध श्रवण, धन्य हो सकते हैं, और पूषा, सार्वभौमिक वेद, धन्य हो सकते हैं। तार्क्ष्य, अरिष्टनेमि और बृहस्पति हम पर अपना आशीर्वाद प्रदान करें।",
+      "english": "ॐ O demigods, may we hear with our ears the good fortune, and may the sacrificers see with our eyes the good news. We rested with our steady limbs, satisfying ourselves with our bodies, for the good of the demigods, as we lived. May Indra, the old hearing, be blessed, and may Pūṣā, the universal Vedas, be blessed. May Tārkṣya, Arishtanemi and Bṛhaspati bestow their blessings upon us.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9dcb8b0dfc18",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "ॐ ब्रह्मा देवानां प्रथमः संबभूव विश्वस्य कर्ता भुवनस्य गोप्ता । स ब्रह्मविद्यां सर्वविद्याप्रतिष्ठामथर्वाय ज्येष्ठपुत्राय प्राह॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ॐ ब्रह्मा, देवताओं में प्रथम, ब्रह्मांड के निर्माता और ब्रह्मांड के रक्षक बने। उन्होंने अपने बड़े बेटे अथर्व को परम सत्य का ज्ञान, जो सभी ज्ञान का आधार है, बताया।",
+      "english": "ॐ Brahmā, the first of the demigods, became the creator of the universe and the protector of the universe. He spoke to his eldest son Atharva the knowledge of the Absolute Truth, the foundation of all knowledge.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "918b76fa55b0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "अथर्वणे यां प्रवदेत ब्रह्माऽथर्वा तं पुरोवाचाङ्गिरे ब्रह्मविद्याम् । स भारद्वाजाय सत्यवाहाय प्राह भारद्वाजोऽङ्गिरसे परावराम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अथर्ववेद में, जिस अथर्ववेद का वर्णन भगवान ब्रह्मा ने किया है, उसका वर्णन पहले अंगिरा वेद में किया गया था। भारद्वाज ने अंगिरस से सत्यवाह के लिए उच्चतम और निम्नतम के बारे में बात की",
+      "english": "In the Atharva Veda, the Atharva Veda, which is described by Lord Brahmā, was previously described in the Aṅgirā Veda. Bharadwaja spoke to Angirasa about the highest and the lowest for Satyavaha",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4efc8541db1f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "शौनको ह वै महाशालोऽङ्गिरसं विधिवदुपसन्नः पप्रच्छ । कस्मिन्नु भगवो विज्ञाते सर्वमिदं विज्ञातं भवतीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महान ऋषि शौनक निर्धारित अनुष्ठानों के अनुसार अंगिरा के पास पहुंचे और उनसे पूछताछ की। हे प्रभु, ज्ञात होने पर यह सब किसमें ज्ञात होता है?",
+      "english": "Śaunaka, the great sage, approached Aṅgirā in accordance with the prescribed rituals and inquired from him. In what, O Lord, when known, does all this become known?",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "901d7460c7ad",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "तस्मै स होवाच । द्वे विद्ये वेदितव्ये इति ह स्म यद्ब्रह्मविदो वदन्ति परा चैवापरा च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उन्होंने उससे कहा, \"कैसे। दो ज्ञान जानने हैं, जैसा कि निरपेक्ष के जानने वाले कहते हैं, उच्च और निम्न।",
+      "english": "He said to him, “How. Two knowledges are to be known, as the knowers of the Absolute say, the higher and the lower.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4a6305831968",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "तत्रापरा ऋग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषमिति । अथ परा यया तदक्षरमधिगम्यते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अन्य हैं ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद, शिक्षा, कल्प, व्याकरण, निरुक्त, छंद और ज्योतिष। फिर जिस परमात्मा से वह अविनाशी प्राप्त होता है।",
+      "english": "Others are the Rigveda, the Yajurveda, the Sāmaveda, the Atharvaveda, the Shikṣa, the Kalpa, the Vyākrāna, the Nirukta, the Chānda and the Jyotish. Then the Supreme by which that imperishable is attained.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "80bc69207ddb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "यत्तदद्रेश्यमग्राह्यमगोत्रमवर्ण- मचक्षुःश्रोत्रं तदपाणिपादम् । नित्यं विभुं सर्वगतं सुसूक्ष्मं तदव्ययं यद्भूतयोनिं परिपश्यन्ति धीराः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो कुछ भी दृश्यमान, अमूर्त, आदिवासी, रंगीन, आंखें, कान, हाथ और पैर है वह भगवान का सर्वोच्च व्यक्तित्व है। दृढ़ लोग प्राणियों के गर्भ में उस शाश्वत, सर्वव्यापी, सर्वव्यापी, अत्यंत सूक्ष्म, अविनाशी को देखते हैं।",
+      "english": "Whatever is visible, intangible, tribal, colourful, eyes, ears, hands and feet is the Supreme Personality of Godhead. The steadfast behold That eternal, all-pervading, all-pervading, very subtle, imperishable, in the womb of beings.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8ce0b018a5c4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "यथोर्णनाभिः सृजते गृह्णते च यथा पृथिव्यामोषधयः संभवन्ति । यथा सतः पुरुषात् केशलोमानि तथाऽक्षरात् संभवतीह विश्वम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसे मकड़ी की नाभि उत्पन्न होती है और ग्रहण करती है, वैसे ही पृथ्वी के पौधे उत्पन्न होते हैं। जैसे सत्त्वपुरुष से बाल उत्पन्न होते हैं, वैसे ही इस संसार में ब्रह्माण्ड अविनाशी पुरुष से उत्पन्न होता है।",
+      "english": "Just as the spider’s navel creates and takes in, so the plants of the earth are produced. As the hairs of hair are born from the Purusha of the Sattva, so also the universe is born in this world from the imperishable.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4a3e6100c41b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "तपसा चीयते ब्रह्म ततोऽन्नमभिजायते । अन्नात् प्राणो मनः सत्यं लोकाः कर्मसु चामृतम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तपस्या से परम सत्य की प्राप्ति होती है और उससे भोजन उत्पन्न होता है। भोजन से जीवन-शक्ति, मन, सत्य, संसार और कर्मों में अमृत आता है।",
+      "english": "By austerity, the Absolute Truth is harvested, and from that food is produced. From food comes the life-force, the mind, truth, the worlds and nectar in actions.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5556e9d1837e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "यः सर्वज्ञः सर्वविद्यस्य ज्ञानमयं तापः । तस्मादेतद्ब्रह्म नाम रूपमन्नं च जायाते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जो सर्वज्ञ है वह सभी ज्ञान का स्रोत है और सभी ज्ञान का स्रोत है। इसलिए ब्रह्म नामक यह रूप और अन्न उत्पन्न होता है।",
+      "english": "He who is omniscient is the source of all knowledge and is the source of all knowledge. Therefore this form and food called Brahman are born.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "38951886894e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "तदेतत् सत्यं मन्त्रेषु कर्माणि कवयो यान्यपश्यंस्तानि त्रेतायां बहुधा संततानि । तान्याचरथ नियतं सत्यकामा एष वः पन्थाः सुकृतस्य लोके॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यही वैदिक साहित्य का सत्य है, जिसे कवियों ने मन्त्रों में देखा और त्रेता में भी वे अनेक रूपों में जारी रहे। सत्यता के उन मार्गों का अनुसरण करो यही तुम्हारे लिए इस संसार में अच्छे कर्म करने का मार्ग है",
+      "english": "That is the truth of the Vedic literatures, which the poets saw in the mantras, and they continued in many ways in the Treta. Follow those paths of truthfulness This is the path for you to do good deeds in this world",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a65384dea478",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "यदा लेलायते ह्यर्चिः समिद्धे हव्यवाहने । तदाऽऽज्यभागावन्तरेणाऽऽहुतीः प्रतिपादयेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब यज्ञशाला में अग्नि जल रही हो, तब तेल के अंशों के बीच के अंतराल से आहुति देनी चाहिए।",
+      "english": "When the fire is playing on the sacrificial fire, Then one should offer the oblations with the interval between the parts of the oil.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6fac3a04fbe3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "यस्याग्निहोत्रमदर्शमपौर्णमास- मचातुर्मास्यमनाग्रयणमतिथिवर्जितं च । अहुतमवैश्वदेवमविधिना हुत- मासप्तमांस्तस्य लोकान् हिनस्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसने न यज्ञ देखा, न पूर्णिमा को यज्ञ किया, न चार मास तक यज्ञ किया, न अतिथियों से परहेज किया। बिना निर्धारित अनुष्ठान के वैश्वदेव को अर्पित की गई यज्ञ अग्नि का सातवाँ महीना उस देवता के लोकों को नष्ट कर देता है।",
+      "english": "He did not see the sacrificial fire, nor did he perform the sacrifice for the full moon, nor did he perform the sacrifice for the four months, nor did he avoid guests. The seventh month of the sacrificial fire which is offered to Vaisvadeva without prescribed rituals destroys the worlds of that deity.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "16b05e25dfa3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "काली कराली च मनोजवा च सुलोहिता या च सुधूम्रवर्णा । स्फुलिङ्गिनी विश्वरुची च देवी लेलायमाना इति सप्त जिह्वाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह काली, भयानक, तेज़ दिमाग वाली और बहुत लाल थी और उसका रंग धुएँ के रंग का था। देवी स्फुलिंगिनी विश्वरुचि और लेलायमना की सात जीभ हैं।",
+      "english": "She was black, terrible, quick to the mind, and very red, and she had a smoky complexion. The goddess Sphulingini Visvaruchi and Lelayamana have seven tongues.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ca96fb6c4d46",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "एतेषु यश्चरते भ्राजमानेषु यथाकालं चाहुतयो ह्याददायन् । तं नयन्त्येताः सूर्यस्य रश्मयो यत्र देवानां पतिरेकोऽधिवासः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो कोई भी इन जगमगाती रोशनी में घूमता है, वह उचित समय पर आहुति देता है। सूर्य की ये किरणें उसे उस स्थान तक ले जाती हैं जहां देवताओं के स्वामी अकेले रहते हैं।",
+      "english": "Anyone who moves about in these shining lights offers oblations at the proper time. These rays of the Sun carry him to the place where the lord of the gods alone resides.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e2d331de23c3",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "एह्येहीति तमाहुतयः सुवर्चसः सूर्यस्य रश्मिभिर्यजमानं वहन्ति । प्रियां वाचमभिवदन्त्योऽर्चयन्त्य एष वः पुण्यः सुकृतो ब्रह्मलोकः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "\"आओ, आओ\" कहते हुए उन्हें अर्पित की गई आहुतियां, यज्ञकर्ता को उज्ज्वल सूर्य की किरणों के साथ ले जाती हैं। आपके प्रिय वचन बोलने और आपकी पूजा करने से यह पवित्र और कल्याणकारी ब्रह्मा का संसार आपका है",
+      "english": "The sacrifices offered to him, saying, “Come, come,” carry the sacrificer with the rays of the bright sun. Speaking your beloved words and worshiping you this sacred and welldone world of Brahma is yours",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5be757aafecd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "प्लवा ह्येते अदृढा यज्ञरूपा अष्टादशोक्तमवरं येषु कर्म । एतच्छ्रेयो येऽभिनन्दन्ति मूढा जरामृत्युं ते पुनरेवापि यन्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ये झांकियां अस्थिर हैं और बलिदान के रूप में हैं, जिसमें अठारहवां वर्णित अनुष्ठानों में सबसे कम है। जो मूर्ख इस शुभ वस्तु की प्रशंसा करते हैं वे बार-बार बुढ़ापा और मृत्यु को प्राप्त होते हैं।",
+      "english": "These floats are unsteady and are in the form of sacrifices, in which the eighteenth is the lowest of the rituals mentioned. Those fools who praise this auspicious thing attain old age and death again and again.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7975c7b9f344",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितं मन्यमानाः । जङ्घन्यमानाः परियन्ति मूढा अन्धेनैव नीयमाना यथान्धाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो लोग अज्ञानता के बीच में हैं वे स्वयं को शांत और विद्वान मानते हैं, मूर्खों को अंधों द्वारा वैसे ही दूर ले जाया जाता है जैसे अंधों को अंधों द्वारा ले जाया जाता है।",
+      "english": "Those who are in the midst of ignorance think themselves to be sober and learned Fools are led away by the blind as the blind are led by the blind.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "98e09e195bc8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "अविद्यायां बहुधा वर्तमाना वयं कृतार्था इत्यभिमन्यन्ति बालाः । यत् कर्मिणो न प्रवेदयन्ति रागात् तेनातुराः क्षीणलोकाश्च्यवन्ते॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बच्चे अक्सर सोचते हैं कि जब वे अज्ञान में होते हैं तो वे संतुष्ट होते हैं। सक्रिय लोग आवेश के कारण जिस चीज़ का अनुभव नहीं करते, उससे पीड़ित और क्षीण लोक नष्ट हो जाते हैं।",
+      "english": "Children often think that they are satisfied when they are in ignorance. That which the active do not perceive out of passion, by that the afflicted and depleted worlds perish.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0a7e96507543",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "इष्टापूर्तं मन्यमाना वरिष्ठं नान्यच्छ्रेयो वेदयन्ते प्रमूढाः । नाकस्य पृष्ठे ते सुकृतेऽनुभूत्वेमं लोकं हीनतरं वा विशन्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो लोग सोचते हैं कि उनकी इच्छाएँ पूरी हो गई हैं वे भ्रमित हैं और जानते हैं कि श्रेष्ठ से बेहतर कुछ भी नहीं है। वे अपनी नाक के पीछे अपने अच्छे कर्मों का अनुभव करते हुए, इस दुनिया में या इससे भी बुरी दुनिया में प्रवेश करते हैं।",
+      "english": "Those who think that their desires have been fulfilled are deluded and know that there is nothing better than the superior. They enter this world or worse, experiencing their good deeds behind their noses.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dd0abc786731",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "तपःश्रद्धे ये ह्युपवसन्त्यरण्ये शान्ता विद्वांसो भैक्ष्यचर्यां चरन्तः । सूर्यद्वारेण ते विरजाः प्रयान्ति यत्रामृतः स पुरुषो ह्यव्ययात्मा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो लोग तपस्या में विश्वास करके जंगल में रहते हैं वे शांत और विद्वान होते हैं और भिक्षा पर जीवन व्यतीत करते हैं। सूर्य के द्वार से वे निष्कलंक लोग वहाँ जाते हैं जहाँ अमर पुरुष अक्षय आत्मा है।",
+      "english": "Those who live in the forest in the faith of austerities are peaceful and learned and live on almsgiving. Through the gate of the sun those spotless ones go where the immortal Purusha is the inexhaustible Self.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "91476ddea597",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "परीक्ष्य लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायान्नास्त्यकृतः कृतेन । तद्विज्ञानार्थं स गुरुमेवाभिगच्छेत् समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अपने कार्यों द्वारा निर्मित संसारों की जांच करने के बाद, ब्राह्मण कुछ भी नहीं करने के भ्रम से अलग हो गया। इसके ज्ञान के लिए, उसे आध्यात्मिक गुरु, हाथ में यज्ञ अग्नि, परम सत्य के प्रति समर्पित श्रोत्रिय के पास जाना चाहिए।",
+      "english": "After examining the worlds created by his actions, the brāhmaṇa became detached from the illusion of having done nothing. For the sake of knowledge of that, he should approach the spiritual master, the sacrificial fire in his hand, the śrotriya, devoted to the Absolute Truth.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c707a1e01c2a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "तस्मै स विद्वानुपसन्नाय सम्यक् प्रशान्तचित्ताय शमान्विताय । येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्वतो ब्रह्मविद्याम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विद्वान ऋषि उसके पास आये, और वह पूरी तरह से शांत था। जिसके द्वारा कोई अविनाशी पुरुष को, सत्य को जानता है, उसने सार रूप से उस परम तत्व के ज्ञान की बात कही।",
+      "english": "The learned sage approached him, and he was perfectly calm and peaceful. That by which one knows the imperishable Purusha, the truth, he spoke in essence that knowledge of the Absolute.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "83c8cb43f318",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "तदेतत् सत्यं यथा सुदीप्तात् पावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपाः । तथाऽक्षराद्विविधाः सोम्य भावाः प्रजायन्ते तत्र चैवापि यन्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह सच है, जैसे एक अच्छी तरह से जलाई गई आग से एक ही रूप की हजारों चिंगारियां निकलती हैं। इस प्रकार, हे सोम, अविनाशी से विभिन्न प्राणियों का जन्म होता है, और वे वहीं जाते हैं।",
+      "english": "That is true, just as thousands of sparks of the same form emanate from a well-lit fire. Thus, O Soma, from the imperishable various beings are born, and there also they go.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "11d9246af9c5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "दिव्यो ह्यमूर्तः पुरुषः स बाह्याभ्यन्तरो ह्यजः । अप्राणो ह्यमनाः शुभ्रो ह्यक्षरात् परतः परः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दिव्य, अमर व्यक्ति बाहरी और आंतरिक रूप से अजन्मा है। क्योंकि मन निर्जीव, श्वेत और अविनाशी से परे है।",
+      "english": "The divine, immortal Person is unborn, externally and internally. For the mind is lifeless, white, and beyond the imperishable.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c5e4731b39f5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "एतस्माज्जायते प्रणो मनः सर्वेन्द्रियाणि च । खं वायुर्ज्योतिरापः पृथिवी विश्वस्य धारिणी॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसी से प्राण, मन और सभी इंद्रियों का जन्म होता है। आकाश, वायु, प्रकाश, जल और पृथ्वी ब्रह्मांड को बनाए रखते हैं।",
+      "english": "From this is born the praṇa, the mind and all the senses. Sky, air, light, water and earth sustain the universe.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b1ed903637a4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "अग्नीर्मूर्धा चक्षुषी चन्द्रसूर्यौ दिशः श्रोत्रे वाग् विवृताश्च वेदाः । वायुः प्रणो हृदयं विश्वमस्य पद्भ्यां पृथिवी ह्येष सर्वभूतान्तरात्मा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अग्नि सिर है, आँखें चंद्रमा और सूर्य हैं, दिशाएँ कान हैं, और वाणी वेद हैं। वायु ही जीवन-शक्ति है, हृदय है, उसके चरणों में ब्रह्माण्ड है; यह पृथ्वी है, सभी प्राणियों के भीतर आत्मा।",
+      "english": "Fire is the head, the eyes are the moon and the sun, the directions are the ears, and speech is the Vedas. The wind is the life-force, the heart, the universe at His feet; this is the earth, the Self within all beings.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bd682b1d8e21",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "तस्मादग्निः समिधो यस्य सूर्यः सोमात् पर्जन्य ओषधयः पृथिव्याम् । पुमान् रेतः सिञ्चति योषितायां बह्वीः प्रजाः पुरुषात् संप्रसूताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उस अग्नि से यज्ञ की अग्नि उत्पन्न होती है, जिससे सूर्य उत्पन्न होता है, चंद्रमा से वर्षा होती है और पृथ्वी से औषधियां उत्पन्न होती हैं। एक पुरुष एक स्त्री पर वीर्य छिड़कता है और एक पुरुष से कई संतानें पैदा होती हैं।",
+      "english": "From that fire comes the sacrificial fire, from which the sun comes, from the moon comes the rain, and from the earth comes the herbs. A man sprinkles semen on a woman and many offspring are born of a man.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7e43733c5d83",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "तस्मादृचः साम यजूंषि दीक्षा यज्ञाश्च सर्वे क्रतवो दक्षिणाश्च । संवत्सरश्च यजमानश्च लोकाः सोमो यत्र पवते यत्र सूर्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए ऋग्वेद, सामवेद, यजुर्वेद, दीक्षा, यज्ञ, सभी यज्ञ और भिक्षाएँ की जाती हैं। वर्ष और यज्ञकर्ता वे लोक हैं जहां चंद्रमा चमकता है और जहां सूर्य चमकता है।",
+      "english": "Therefore the Ṛg Veda, the Sāma Veda, the Yajur Veda, the initiation, the sacrifices, all the sacrifices and the alms are performed. The year and the sacrificer are the worlds where the moon blows and where the sun shines.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8b9796095b7e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "तस्माच्च देवा बहुधा संप्रसूताः साध्या मनुष्याः पशवो वयांसि । प्राणापानौ व्रीहियवौ तपश्च श्रद्ध सत्यं ब्रह्मचर्यं विधिश्च॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उनसे अनेक प्रकार के देवता, साधारण मनुष्य, पशु और पक्षी उत्पन्न हुए। प्राण और अपान ही जई, तप, विश्वास, सत्य, ब्रह्मचर्य और अनुष्ठान हैं।",
+      "english": "From him the demigods, the simple human beings, the animals and the birds were born in many ways. Prana and Apana are the oats, austerity, faith, truth, celibacy and ritual.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "98ef40e25433",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "सप्त प्राणाः प्रभवन्ति तस्मात् सप्तार्चिषः समिधः सप्त होमाः । सप्त इमे लोका येषु चरन्ति प्राणा गुहाशया निहिताः सप्त सप्त॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सात जीवन-शक्तियाँ सात अग्नि, यज्ञ अग्नि और सात यज्ञों का स्रोत हैं। ये सात लोक हैं जिनमें जीवन-शक्ति विचरण करती है, सात गुफाएँ, सात।",
+      "english": "The seven life-forces are the source of the seven fires, the sacrificial fire and the seven sacrifices. These are the seven worlds in which the life-force moves, seven caves, seven.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "44b6ea5cbb99",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "अतः समुद्रा गिरयश्च सर्वेऽस्मात् स्यन्दन्ते सिन्धवः सर्वरूपाः । अतश्च सर्वा ओषधयो रसश्च येनैष भूतैस्तिष्ठते ह्यन्तरात्मा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसलिए सभी समुद्र और पर्वत और सभी प्रकार के महासागर उसी से प्रवाहित होते हैं। और इसलिए सभी जड़ी-बूटियाँ और स्वाद जिनके द्वारा यह आंतरिक आत्मा सभी प्राणियों में निवास करती है।",
+      "english": "Therefore all the seas and mountains flow from it, and all the oceans of all forms. And hence all herbs and tastes by which this inner Self abides in all beings.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "973f903f5147",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "पुरुष एवेदं विश्वं कर्म तपो ब्रह्म परामृतम् । एतद्यो वेद निहितं गुहायां सोऽविद्याग्रन्थिं विकिरतीह सोम्य॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भगवान का परम व्यक्तित्व ब्रह्मांड, काम, तपस्या, पूर्ण सत्य और परम अमृत है। हे सोम, जो यह जानता है कि यह गुफा में प्रतिष्ठित है, वह अज्ञान की गांठ को यहीं बिखेर देता है।",
+      "english": "The Supreme Personality of Godhead is the universe, the work, the austerities, the Absolute Truth and the ultimate nectar. He who knows this to be enshrined in a cave, O Soma, scatters here the knot of ignorance.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1b2b45c422ac",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "आविः संनिहितं गुहाचरं नाम महत्पदमत्रैतत् समर्पितम् । एजत्प्राणन्निमिषच्च यदेतज्जानथ सदसद्वरेण्यं परं विज्ञानाद्यद्वरिष्ठं प्रजानाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह ब्रह्मांड में स्थित गुफावासी को समर्पित महान पद है। जिसे आप जीवनदायी और तात्कालिक, कारणों और प्रभावों में सर्वोत्तम, ज्ञान में सर्वोच्च, प्राणियों में सर्वोच्च जानते हैं।",
+      "english": "This is the great position dedicated to the caveman, who is situated in the universe. That which you know to be the life-giving and the instantaneous, the best of causes and effects, the highest of knowledge, the highest of creatures.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "29f71d3f3564",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "यदर्चिमद्यदणुभ्योऽणु च यस्मिँल्लोका निहिता लोकिनश्च । तदेतदक्षरं ब्रह्म स प्राणस्तदु वाङ्मनः तदेतत्सत्यं तदमृतं तद्वेद्धव्यं सोम्य विद्धि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्माण्ड की अग्नि परमाणुओं और परमाणुओं से बनी है और उसी में सभी लोक और सभी जीव स्थित हैं। वह अविनाशी ब्रह्म है; वह जीवन-शक्ति है; वह वाणी और मन है; वह सच है; वही अमृत है; वह जानना है; हे सोमा, तू जानता है।",
+      "english": "The fire of the universe is made up of atoms and atoms, and in Him all the worlds and all living entities are situated. That is the imperishable Brahman; that is the life-force; that is the speech and the mind; that is the truth; that is the nectar; that is to be known; know thou, O Soma.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b8aa3b9726ee",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "धनुर्गृहीत्वौपनिषदं महास्त्रं शरं ह्युपासा निशितं सन्धयीत । आयम्य तद्भावगतेन चेतसा लक्ष्यं तदेवाक्षरं सोम्य विद्धि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धनुष धारण करते समय मनुष्य को एक तीक्ष्ण बाण धारण करना चाहिए, जो उपनिषदों का महान अस्त्र है। उस सत्ता में मन को लीन करके लक्ष्य को प्राप्त करके, हे सोम, तू उस अविनाशी को जानो।",
+      "english": "Holding a bow, one should fasten a sharp arrow, the great weapon of the Upaniṣads. Having attained to the goal with the mind absorbed in That Being, know thou, O Soma, to be that imperishable.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "00dd542c0f3e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "प्रणवो धनुः शारो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते । अप्रमत्तेन वेद्धव्यं शरवत् तन्मयो भवेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ओंकार धनुष और बाण है, और आत्मा परम सत्य है। जो असावधान हो उसे तीर की तरह चुभ जाना चाहिए और वह मेरा हो जाएगा।",
+      "english": "The oṁkāra is the bow and arrow, and the self is the Absolute Truth. It should be pierced by one who is careless, like an arrow, and it will become my own.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dda7e68702ae",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "यस्मिन् द्यौः पृथिवी चान्तरिक्षमोतं मनः सह प्राणैश्च सर्वैः । तमेवैकं जानथ आत्मानमन्या वाचो विमुञ्चथामृतस्यैष सेतुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसमें स्वर्ग, पृथ्वी, अंतरिक्ष, मन और सभी जीव एकजुट हैं। उसे ही अपने समान जानो; अन्य शब्द जारी करें; यह अमरता का पुल है.",
+      "english": "In Him the heavens, the earth, the space, the mind and all living entities are united. Know Him alone as yourself; release other words; this is the bridge of immortality.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3a5ae19c1fec",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "अरा इव रथनाभौ संहता यत्र नाड्यः । स एषोऽन्तश्चरते बहुधा जायमानः । ओमित्येवं ध्यायथ आत्मानं स्वस्ति वः पाराय तमसः परस्तात्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नसें रथ की नाभि में गौरैया की तरह एकत्रित होती हैं। वह वही है जो अनेक प्रकार से जन्म लेकर भीतर विचरण करता है। इस प्रकार अपना ध्यान ॐ के रूप में करें। आपका कल्याण हो, क्योंकि आप अंधकार से परे चले गए हैं।",
+      "english": "The veins are assembled in the navel of a chariot like a sparrow. That is the one who moves within, being born in many ways. Thus meditate on yourselves as Om. May you be well, for you have crossed over beyond darkness.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "65b1eebc126a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "यः सर्वज्ञः सर्वविद् यस्यैष महिमा भुवि । दिव्ये ब्रह्मपुरे ह्येष व्योम्न्यात्मा प्रतिष्ठितः ॥ मनोमयः प्राणशरीरनेता प्रतिष्ठितोऽन्ने हृदयं सन्निधाय । तद् विज्ञानेन परिपश्यन्ति धीरा आनन्दरूपममृतं यद् विभाति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह सर्वज्ञ और सर्वज्ञ है और पृथ्वी पर यही उसकी महिमा है। भगवान का परम व्यक्तित्व ब्रह्मा के दिव्य शहर में स्थित है। मन, जो जीवन शक्ति का नेता है, भोजन में स्थापित होता है, और हृदय में स्थित होता है। जो ज्ञान के द्वारा स्थिर होकर आनंदरूप अमृत के समान चमकता है, उसका अनुभव करते हैं।",
+      "english": "He is omniscient and omniscient, and this is His glory on earth. The Supreme Personality of Godhead is situated in the divine city of Brahmā. The mind, which is the leader of the life-force, is established in the food, and is placed in the heart. That, by wisdom, the steadfast perceive, that which shines as nectar in the form of bliss.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5ff43712d6b1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः । क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हृदय की गाँठ टूट जाती है और सभी संदेह कट जाते हैं, जब उसे उच्च और निम्न लोकों में देखा जाता है तो उसके कार्य नष्ट हो जाते हैं।",
+      "english": "The knot of the heart is broken and all doubts are cut off His actions are destroyed when he is seen in the higher and lower worlds.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "098a59326234",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "हिरण्मये परे कोशे विरजं ब्रह्म निष्कलम् । तच्छुभ्रं ज्योतिषं ज्योतिस्तद् यदात्मविदो विदुः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सर्वोच्च परम सत्य स्वर्ण कोष में शुद्ध और बेदाग है। वह श्वेत प्रकाश वह प्रकाश है जिसे आत्मज्ञानी जानते हैं।",
+      "english": "The Supreme Absolute Truth is pure and immaculate in the golden treasury. That white light is that light which the Self-knowers know.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ecdcced581ea",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "न वहाँ सूरज चमकता है, न चाँद-तारे चमकते हैं, न ये बिजलियाँ चमकती हैं, यह आग कहाँ है? सब कुछ उसी में चमकता है; उसके प्रकाश से यह सब चमकता है।",
+      "english": "The sun does not shine there, nor do the moon and stars, nor do these lightnings shine, where is this fire? Everything shines in Him alone; by His light all this shines.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "44becdb9d31a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "ब्रह्मैवेदममृतं पुरस्ताद् ब्रह्म पश्चाद् ब्रह्म दक्षिणतश्चोत्तरेण । अधश्चोर्ध्वं च प्रसृतं ब्रह्मैवेदं विश्वमिदं वरिष्ठम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह ब्रह्म अमृत है, और ब्रह्म इसके सामने है, और ब्रह्म इसके पीछे है, और ब्रह्म दाहिनी ओर है और ब्रह्म उत्तर में है। यह ब्रह्म, नीचे और ऊपर फैला हुआ, यह सर्वोच्च ब्रह्मांड।",
+      "english": "This Brahman is the nectar, and the Brahman is in front of it, and the Brahman is behind it, and the Brahman is on the right and the Brahman on the north. This Brahman, extending below and above, this supreme universe.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "5d06fa601e64",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दो गरुड़ अपने मित्र के साथ मिलकर उसी वृक्ष से लिपट गये। उनमें से एक अंजीर के पेड़ का स्वाद चखता है जबकि दूसरा उसे खाता है",
+      "english": "Two Garudas, together with their friend, embraced the same tree. One of them tastes the fig tree while the other eats it",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d5d64639a9f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "समाने वृक्षे पुरुषो निमग्नोऽ नीशया शोचति मुह्यमानः । जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसी वृक्ष में डूबा हुआ मनुष्य हतप्रभ होता है और अपनी नींद पर विलाप करता है। जब वह किसी अन्य को, इस भगवान की महिमा से जुड़ा हुआ देखता है, तो वह दुःख से मुक्त हो जाता है।",
+      "english": "A man who is immersed in the same tree is bewildered and laments for his sleep. When he sees another, the glory of this Lord, engaged, he is free from grief.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d9cb43298731",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "यदा पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम् । तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब आप सुनहरे रंग के सर्वोच्च व्यक्तित्व, भगवान के परम व्यक्तित्व, जो परम सत्य का अवतार हैं, को देखते हैं, तो विद्वान, पवित्र और पाप कर्मों से मुक्त होकर, आसक्ति से रहित होकर, सर्वोच्च समानता को प्राप्त करता है।",
+      "english": "When you see the golden-coloured Supreme Personality of Godhead, the Supreme Personality of Godhead, who is the embodiment of the Absolute Truth, Then the learned, freed from pious and sinful deeds, attains to the Supreme Equality, devoid of attachment.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "66eb3d3e68c4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "प्रणो ह्येष यः सर्वभूतैर्विभाति विजानन् विद्वान् भवते नातिवादी । आत्मक्रीड आत्मरतिः क्रियावा- नेष ब्रह्मविदां वरिष्ठः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "प्राणो ही वह है जो सभी प्राणियों में चमकता है, और यह जानकर वह एक विद्वान व्यक्ति बन जाता है न कि अतिवादी। आत्म-क्रीड़ा, आत्म-आसक्ति, कर्म-प्रधान, यह ब्रह्म के जानने वालों में सबसे प्रमुख है।",
+      "english": "Prano is the one who shines through all beings, and knowing this, he becomes a learned man and not an extremist. Self-play, self-attachment, action-oriented, this is the foremost among the knowers of the Brahman.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c7baadc77771",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "सत्येन लभ्यस्तपसा ह्येष आत्मा सम्यग्ज्ञानेन ब्रह्मचर्येण नित्यम् । अन्तःशरीरे ज्योतिर्मयो हि शुभ्रो यं पश्यन्ति यतयः क्षीणदोषाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह आत्मा सत्यता, तपस्या, उत्तम ज्ञान और निरंतर ब्रह्मचर्य से प्राप्त की जा सकती है। आंतरिक शरीर में श्वेत प्रकाश उन तपस्वियों को दिखाई देता है, जिनके दोष क्षीण हो चुके होते हैं।",
+      "english": "This soul can be attained by truthfulness, austerity, perfect knowledge and constant celibacy. The white light in the inner body is seen by the ascetics, whose faults are depleted.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "1864fcdc1b82",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः । येनाऽऽक्रमन्त्यृषयो ह्याप्तकामा यत्र तत् सत्यस्य परमं निधानम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सत्य ही असत्य पर विजय पाता है, क्योंकि सत्य ही वह मार्ग है जो स्वर्ग तक जाता है। जिसके द्वारा ऋषियों को अपनी इच्छाओं की पूर्ति प्राप्त होती है, वह सत्य का सर्वोच्च भंडार है।",
+      "english": "Truth alone conquers falsehood, for truth is the path that leads to the heavenly planets. That by which the sages attain to the fulfillment of their desires is the supreme treasure-house of truth.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8c68e290aa02",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "बृहच्च तद् दिव्यमचिन्त्यरूपं सूक्ष्माच्च तत् सूक्ष्मतरं विभाति । दूरात् सुदूरे तदिहान्तिके च पश्यन्त्विहैव निहितं गुहायाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो महान है वह दिव्य और अकल्पनीय है और जो सूक्ष्म है वह उससे भी अधिक सूक्ष्म प्रतीत होता है। वे इसे यहीं दूर और निकट किसी गुफा में छिपा हुआ देखें",
+      "english": "That which is great is divine and inconceivable, and that which is subtle appears subtler than that. Let them see it hidden in a cave far away and near here",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fed0ce14344e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "न चक्षुषा गृह्यते नापि वाचा नान्यैर्देवैस्तपसा कर्मण वा । ज्ञानप्रसादेन विशुद्धसत्त्व- स्ततस्तु तं पश्यते निष्कलं ध्यायमानः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसे आँखों से, वाणी से, अन्य देवताओं द्वारा, तपस्या से या अनुष्ठान समारोहों द्वारा नहीं देखा जा सकता है। ज्ञान की कृपा से शुद्ध सत्त्व उसे शुद्ध, ध्यानस्थ देखता है।",
+      "english": "It is not perceived by the eyes, by speech, by other demigods, by austerities or by performing ritualistic ceremonies. By the grace of knowledge the purified Sattva then sees Him, pure, meditating.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "16c7181d7af2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "एषोऽणुरात्मा चेतसा वेदितव्यो यस्मिन् प्राणः पञ्चधा संविवेश । प्राणैश्चित्तं सर्वमोतं प्रजानां यस्मिन् विशुद्धे विभवत्येष आत्मा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह परमाणु, आत्मा, मन द्वारा समझा जाना चाहिए, जिसमें जीवन-शक्ति पांच भागों में प्रवेश करती है। सभी प्राणियों का मन जीवन-शक्ति द्वारा नष्ट हो जाता है; उस शुद्ध आत्मा में स्वयं प्रकट होता है।",
+      "english": "This atom, the Self, is to be understood by the mind, in which the life-force entered into five parts. The mind of all beings is destroyed by the life-force; in that pure Self manifests Himself.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e808834cd82d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "यं यं लोकं मनसा संविभाति विशुद्धसत्त्वः कामयते यांश्च कामान् । तं तं लोकं जयते तांश्च कामां- स्तस्मादात्मज्ञं ह्यर्चयेत् भूतिकामः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शुद्ध प्राणी अपने मन में जिस भी संसार की कल्पना करता है और जो भी कामना करता है वह उस संसार और उन इच्छाओं को जीत लेता है; इसलिए जो सुख चाहता है उसे आत्मज्ञानी की पूजा करनी चाहिए।",
+      "english": "Whatever world a pure being conceives in his mind and whatever desires he desires He conquers that world and those desires; therefore one who desires happiness should worship the Self-knowing.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4c3f5f54e325",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "स वेदैतत् परमं ब्रह्म धाम यत्र विश्वं निहितं भाति शुभ्रम् । उपासते पुरुषं ये ह्यकामास्ते शुक्रमेतदतिवर्तन्ति धीराः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जानता है कि यह परम सत्य का सर्वोच्च निवास है, जिसमें ब्रह्मांड स्थित है, और यह सफेद दिखाई देता है। जो लोग इच्छा रहित, दृढ़ पुरुष की पूजा करते हैं, वे इस शुक्र को पार कर जाते हैं।",
+      "english": "He knows that this is the supreme abode of the Absolute Truth, in which the universe is situated, and it appears to be white. Those who worship the Purusha without desire, the steadfast, transcend this Venus.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b0eacd374e98",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "कामान् यः कामयते मन्यमानः स कामभिर्जायते तत्र तत्र । पर्याप्तकामस्य कृतात्मनस्तु इहैव सर्वे प्रविलीयन्ति कामाः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो यह सोचता है कि वह कामनाएँ चाहता है, वह सर्वत्र कामनाओं से उत्पन्न होता है। लेकिन जिसकी इच्छाएं पर्याप्त और पूरी हो जाती हैं, उसकी सभी इच्छाएं यहां-वहां गायब हो जाती हैं।",
+      "english": "He who thinks that he desires desires is born of desires everywhere. But for one whose desires are sufficient and fulfilled all his desires vanish here and there.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "caa122449e7c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यमेवैष वृणुते तेन लभ्य- स्तस्यैष आत्मा विवृणुते तनूं स्वाम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आत्मा को उपदेश से, बुद्धि से, या अधिक विद्या से प्राप्त नहीं किया जा सकता। वह जो खोजता है वह उसके द्वारा प्राप्य है; यह आत्मा अपने शरीर को प्रकट करता है।",
+      "english": "The Self cannot be attained by preaching, by intelligence, or by much learning. That which He seeks is obtainable by Him; this Self unfolds His own body.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a6890dd5a7f1",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "नायमात्मा बलहीनेन लभ्यो न च प्रमादात् तपसो वाप्यलिङ्गात् । एतैरुपायैर्यतते यस्तु विद्वां- स्तस्यैष आत्मा विशते ब्रह्मधाम॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आत्मा को न कमजोरी से, न लापरवाही से, न तपस्या से, न शरीर के दिखावे से प्राप्त किया जा सकता है। लेकिन जो इन तरीकों से प्रयास करता है, उसकी आत्मा, ब्रह्म के निवास में प्रवेश करती है।",
+      "english": "The Self cannot be attained by weakness, nor by negligence, nor by austerities, nor by the appearance of the body. But he who strives by these means, his Self, enters into the abode of Brahman.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cfc7292173fd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "संप्राप्यैनमृषयो ज्ञानतृप्ताः कृतात्मानो वीतरागाः प्रशान्ताः ते सर्वगं सर्वतः प्राप्य धीरा युक्तात्मानः सर्वमेवाविशन्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे प्राप्त करके, ज्ञान से संतुष्ट, आत्म-सिद्ध, आसक्ति से रहित, शांत, सर्वत्र सर्वव्यापी को प्राप्त करने वाले, दृढ़ और स्थिर मन वाले ऋषि, सब कुछ में प्रवेश करते हैं।",
+      "english": "Having attained to Him, the sages, satisfied with knowledge, self-accomplished, devoid of attachment, peaceful, having attained to the omnipresent everywhere, steadfast and steadfast in mind, enter into everything.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4a6e00311caf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "वेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद् यतयः शुद्धसत्त्वाः । ते ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेदांत के विज्ञान में कुछ अर्थ होने पर, संन्यासियों को त्याग के अभ्यास से शुद्ध किया जाता है। वे सभी मृत्यु के समय ब्रह्मलोक में परम अमृत को प्राप्त करते हैं।",
+      "english": "The ascetics are purified by the practice of renunciation, having certain meanings in the science of Vedanta. They all attain the supreme nectar in the world of Brahman at the time of death.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "455f2661855d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "गताः कलाः पञ्चदश प्रतिष्ठा देवाश्च सर्वे प्रतिदेवतासु । कर्माणि विज्ञानमयश्च आत्मा परेऽव्यये सर्वे एकीभवन्ति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पंद्रह कलाएँ बीत चुकी हैं, और सभी देवताओं ने स्वयं को प्रति-देवताओं के बीच स्थापित कर लिया है। कर्म और ज्ञान से युक्त आत्मा सभी परम अक्षय में एक हो जाते हैं।",
+      "english": "The fifteen arts have passed, and all the demigods have established themselves among the counter-demigods. Actions and the Self consisting of wisdom all become one in the Supreme Inexhaustible.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c1d4523f5047",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "यथा नद्यः स्यन्दमानाः समुद्रेऽ स्तं गच्छन्ति नामरूपे विहाय । तथा विद्वान् नामरूपाद्विमुक्तः परात्परं पुरुषमुपैति दिव्यम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जैसे नदियाँ समुद्र में जाकर मिल जाती हैं और अपना नाम-रूप छोड़कर बस जाती हैं। इस प्रकार ज्ञानी नाम रूप से मुक्त होकर परम, परम पुरुष, परमात्मा को प्राप्त कर लेता है।",
+      "english": "Just as rivers flow into the ocean and go to settle, leaving behind their name and form. Thus the learned, freed from the form of name, attains to the Supreme, the Supreme Person, the divine.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "68afb6683cbc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "स यो ह वै तत् परमं ब्रह्म वेद ब्रह्मैव भवति नास्याब्रह्मवित्कुले भवति । तरति शोकं तरति पाप्मानं गुहाग्रन्थिभ्यो विमुक्तोऽमृतो भवति॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह जो उस परम सत्य को जानता है वह परम सत्य बन जाता है और वह परम सत्य को जानने वालों के परिवार से संबंधित नहीं होता है। वह दुःख से पार हो जाता है, वह पाप से पार हो जाता है, वह गुफा की गांठों से मुक्त हो जाता है और अमर हो जाता है।",
+      "english": "He who knows that Supreme Absolute Truth becomes Absolute Truth and does not belong to a family of knowers of the Absolute Truth. He crosses over sorrow, he crosses over sin, he is freed from the knots of the cave and becomes immortal.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3228dd4f9da4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "तदेतदृचाऽभ्युक्तम् । क्रियावन्तः श्रोत्रिया ब्रह्मनिष्ठाः स्वयं जुह्वत एकर्षिं श्रद्धयन्तः । तेषामेवैतां ब्रह्मविद्यां वदेत शिरोव्रतं विधिवद् यैस्तु चीर्णम्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ड्रिचा ने यही कहा है. वे अनुष्ठान करते थे, श्रोत्रिय थे, वेदों के प्रति समर्पित थे और एक ऋषि में विश्वास करते हुए स्वयं बलिदान देते थे। जिसने सिर काट लिया हो उसे विधिपूर्वक इस ब्रह्मविद्या का पाठ करना चाहिए।",
+      "english": "That’s what Dricha has said. They performed rituals, were śrotriyas, were devoted to the Vedas, and offered sacrifices themselves, believing in the one sage. One should recite this Brahma-vidya to those who have cut off the head vow in accordance with rituals.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "52032d46fea0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "तदेतत् सत्यमृषिरङ्गिराः पुरोवाच नैतदचीर्णव्रतोऽधीते । नमः परमऋषिभ्यो नमः परमऋषिभ्यः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह सत्य है जो ऋषि अंगिरा ने पहले कहा था, लेकिन जिसने अपना व्रत तोड़ दिया है वह इसका अध्ययन नहीं करता है। ऊँ परम ऋषियों को, ऊँ परम ऋषियों को।",
+      "english": "That is the truth that the sage Aṅgirā previously spoken, but one who has broken his vow does not study it. Ome to the supreme sages, Ome to the supreme sages.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f0371e97ef3c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "ॐ भद्रं कर्णेभिः ॥ शान्तिः ॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ॐ कान धन्य हैं। शांति ।",
+      "english": "ॐ Blessed are the ears. peace .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b2bcfd598dbd",
+      "translationVersion": "mt-gtx-v1"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-24T13:33:32.102Z"
 }

@@ -7,469 +7,601 @@
   "sourceTitle": "मनुस्मृतिः/तृतीयोध्यायः",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-22T10:58:04.489Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "षट्त्रिंशदाब्दिकं चर्यं गुरौ त्रैवेदिकं व्रतम् ।तदर्धिकं पादिकं वा ग्रहणान्तिकं एव वा । । ३.१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "चर्या का छत्तीसवाँ वर्ष आध्यात्मिक गुरु का त्रिवेदिक व्रत है। . 3.1. .",
+      "english": "The thirty-sixth year of the charya is the Trivedic vow of the spiritual master. . 3.1. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b79a458cb61b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "वेदानधीत्य वेदौ वा वेदं वापि यथाक्रमम् ।अविप्लुतब्रह्मचर्यो गृहस्थाश्रमं आवसेत् । । ३.२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वेदों या वेदों का क्रमपूर्वक अध्ययन करने के बाद, जो अपने ब्रह्मचर्य में डगमगाया नहीं है, उसे गृहस्थ आश्रम में रहना चाहिए। . 3.2. .",
+      "english": "After studying the Vedas or the Vedas in order, one who has not wavered in his celibacy should live in a householder’s āśrama. . 3.2. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "573cc6b0ae51",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "तं प्रतीतं स्वधर्मेण ब्रह्मदायहरं पितुः ।स्रग्विणं तल्प आसीनं अर्हयेत्प्रथमं गवा । । ३.३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गाय को सबसे पहले उस पिता को बलि चढ़ानी चाहिए जिसने अपने धार्मिक कर्तव्यों के कारण अपने पिता को ब्राह्मणों के दान से वंचित कर दिया है। . 3.3. .",
+      "english": "The cow should first offer the sacrifice to the father who has been perceived by his own religious duties as having deprived his father of the gifts of the brahmins. . 3.3. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9d852cf3c3d8",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "गुरुणानुमतः स्नात्वा समावृत्तो यथाविधि ।उद्वहेत द्विजो भार्यां सवर्णां लक्षणान्विताम् । । ३.४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आध्यात्मिक गुरु की अनुमति प्राप्त करने के बाद ब्राह्मण को निर्धारित अनुष्ठानों के अनुसार स्नान करना चाहिए और कपड़े पहनना चाहिए और उसी जाति और लक्षण वाली पत्नी से विवाह करना चाहिए। 3.4. .",
+      "english": "After obtaining the permission of the spiritual master a brāhmaṇa should take his bath and dress according to the prescribed rituals and marry a wife of the same caste and characteristics . 3.4. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0217b3fe45e4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "असपिण्डा च या मातुरसगोत्रा च या पितुः ।सा प्रशस्ता द्विजातीनां दारकर्मणि मैथुने । । ३.५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो स्त्री अपनी मां से विवाहित न हो या जो पिता के कुल की हो, वह ब्राह्मणों के लिए विवाह और संभोग के लिए उपयुक्त होती है। 3.5. .",
+      "english": "A woman who is not married to her mother or who is of the father’s clan is advisable for the brāhmaṇas in marriage and in sexual intercourse . 3.5. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7a79af64ac79",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "महान्त्यपि समृद्धानि गोऽजाविधनधान्यतः ।स्त्रीसंबन्धे दशैतानि कुलानि परिवर्जयेत् । । ३.६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यद्यपि वे महान और धन-धान्य से समृद्ध हैं, फिर भी स्त्री के संबंध में इन दस परिवारों से बचना चाहिए। . 3.6. .",
+      "english": "Although they are great and rich in grain, one should avoid these ten families in connection with a woman. . 3.6. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "30560882d880",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "हीनक्रियं निष्पुरुषं निश्छन्दो रोमशार्शसम् ।क्षयामयाव्यपस्मारि श्वित्रिकुष्ठिकुलानि च । । ३.७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह निष्क्रिय, पौरुषहीन, लयहीन, बालों का झड़ना, क्षय, भूलने की बीमारी, बुखार, कुष्ठ रोग और अन्य बीमारियों से ग्रस्त था। . 3.7. .",
+      "english": "He was inactive, devoid of manhood, without rhythm, hair loss, decay, forgetfulness, fever, leprosy and other diseases. . 3.7. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "a162ed105bbc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "नोद्वहेत्कपिलां कन्यां नाधिकाङ्गीं न रोगिणीम् ।नालोमिकां नातिलोमां न वाचाटां न पिङ्गलाम् । । ३.८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उसे ऐसी लड़की से शादी नहीं करनी चाहिए जो काले शरीर वाली हो, अधिक वजन वाली या बीमार हो। 3.8. .",
+      "english": "He should not marry a girl who is of a black body or who is overweight or sick . 3.8. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "14a7d2eb6c66",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "न ऋक्षवृक्ष​नदीनाम्नीं नान्त्यपर्वतनामिकाम् ।न पक्ष्यहिप्रेष्यनाम्नीं न च भीषननामिकाम् । । ३.९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसका नाम भालू, पेड़, नदी या पहाड़ या पक्षी, साँप या दूत के नाम पर नहीं रखा गया था और न ही यह डरावना था। 3.9. .",
+      "english": "It was not named after bears trees rivers or mountains or birds snakes or messengers nor was it frightening . 3.9. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c8d3dea72fbb",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "अव्यङ्गाङ्गीं सौम्यनाम्नीं हंसवारणगामिनीम् ।तनुलोमकेशदशनां मृद्वङ्गीं उद्वहेत्स्त्रियम् । । ३.१० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसी स्त्री से विवाह करना चाहिए जिसके अंग विकृत न हों, जिसका नाम कोमल हो, जो हंस या हाथी की तरह चलती हो, जिसके बाल और दांत पतले हों, जिसका शरीर कोमल हो। . 3.10. .",
+      "english": "One should marry a woman whose limbs are not disfigured, whose name is gentle, who walks like a swan or an elephant, who has thin hair and teeth, whose body is soft. . 3.10. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "583e5b947859",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "यस्यास्तु न भवेद्भ्राता न विज्ञायेत वा पिता ।नोपयच्छेत तां प्राज्ञः पुत्रिकाधर्मशङ्कया । । ३.११ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस बुद्धिमान स्त्री का कोई भाई न हो या जिसके पिता का पता न हो, उसे अपनी पुत्री के अधर्म के डर से उससे विवाह नहीं करना चाहिए। 3.11. .",
+      "english": "A wise woman who has no brother or whose father is not known should not marry her out of fear of the iniquity of her daughter . 3.11. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3621d21f90cf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
       "sanskrit": "सवर्णाग्रे द्विजातीनां प्रशस्ता दारकर्मणि ।कामतस्तु प्रवृत्तानां इमाः स्युः क्रमशोऽवराः । । ३.१२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "उच्चतम जाति के ब्राह्मणों को विवाह की सलाह दी जाती है, लेकिन जो लोग वासना में लिप्त होते हैं वे धीरे-धीरे हीन हो जाते हैं। 3.12. .",
+      "english": "The brāhmaṇas of the highest caste are advisable in marriage but those who are engaged in lust are gradually inferior . 3.12. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e592edb33474",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 13,
       "sanskrit": "शूद्रैव भार्या शूद्रस्य सा च स्वा च विशः स्मृते ।ते च स्वा चैव राज्ञश्च ताश्च स्वा चाग्रजन्मनः । । ३.१३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शूद्र, शूद्र की पत्नी है और वह उसकी पत्नी मानी जाती है। 3.13. .",
+      "english": "A śūdra is the wife of a śūdra and she is considered to be his wife . 3.13. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d0a1b81e55d9",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 14,
       "sanskrit": "न ब्राह्मणक्षत्रिययोरापद्यपि हि तिष्ठतोः ।कस्मिंश्चिदपि वृत्तान्ते शूद्रा भार्योपदिश्यते । । ३.१४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "किसी ब्राह्मण या क्षत्रिय के किसी भी वृत्तांत में शूद्र पत्नी का उल्लेख नहीं किया गया है जो संकट के समय भी साथ रहती है। 3.14. .",
+      "english": "A śūdra wife is not mentioned in any account of a brāhmaṇa or a kṣatriya who remains together even in times of distress . 3.14. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "0bbfd987900c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 15,
       "sanskrit": "हीनजातिस्त्रियं मोहादुद्वहन्तो द्विजातयः ।कुलान्येव नयन्त्याशु ससन्तानानि शूद्रताम् । । ३.१५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "भ्रमवश जो ब्राह्मण नीची जाति की स्त्री से विवाह करते हैं, वे शीघ्र ही अपने परिवार और बच्चों सहित शूद्र बन जाते हैं। 3.15. .",
+      "english": "Out of delusion brāhmaṇas who marry a woman of low caste quickly lead their families along with their children to become śūdras . 3.15. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e2db639c68b5",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 16,
       "sanskrit": "शूद्रावेदी पतत्यत्रेरुतथ्यतनयस्य च ।शौनकस्य सुतोत्पत्त्या तदपत्यतया भृगोः । । ३.१६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शूद्रवेदी उतथ्य के पुत्र अत्रि की भूमि पर गिरती है। . 3.16. .",
+      "english": "The śūdravedi falls on the ground of Atri, the son of Utathya. . 3.16. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3f7f6dd02c46",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 17,
       "sanskrit": "शूद्रां शयनं आरोप्य ब्राह्मणो यात्यधोगतिम् ।जनयित्वा सुतं तस्यां ब्राह्मण्यादेव हीयते । । ३.१७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो ब्राह्मण शूद्र को बिस्तर पर रखता है, वह निम्नतम अवस्था में चला जाता है, उस स्त्री से पुत्र उत्पन्न करने के बाद वह अपने ब्राह्मण पद से वंचित हो जाता है। 3.17. .",
+      "english": "A brāhmaṇa who puts a śūdra on a bed goes down to the lowest stage After bearing a son in that woman he is deprived of his brāhmaṇa status . 3.17. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "19d86835a1e4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 18,
       "sanskrit": "दैवपित्र्यातिथेयानि तत्प्रधानानि यस्य तु ।नाश्नन्ति पितृदेवास्तन्न च स्वर्गं स गच्छति । । ३.१८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस मनुष्य के अतिथि भाग्य और पितरों के मुख्य अतिथि होते हैं, वह पितरों और देवताओं का भोजन नहीं करता और न ही उसे स्वर्ग की प्राप्ति होती है। . 3.18. .",
+      "english": "A person whose guests are the chief guests of fate and forefathers does not eat the food of the forefathers and demigods, nor does he attain heaven. . 3.18. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bb4c2beb0403",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 19,
       "sanskrit": "वृषलीफेनपीतस्य निःश्वासोपहतस्य च ।तस्यां चैव प्रसूतस्य निष्कृतिर्न विधीयते । । ३.१९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यदि कोई व्यक्ति बैल के फेन से पीला पड़ गया हो और उसका दम घुट गया हो तो उस महिला से पैदा होने वाले बच्चे के लिए कोई प्रायश्चित्त नहीं है। 3.19. .",
+      "english": "If a person is yellowed by the foam of a bull and is choked by breath no expiation is prescribed for a child born in that woman . 3.19. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3000c8a322f4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 20,
       "sanskrit": "चतुर्णां अपि वर्णानं प्रेत्य चेह हिताहितान् ।अष्टाविमान्समासेन स्त्रीविवाहान्निबोधत । । ३.२० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आइए मैं इस जीवन में और उसके बाद के जीवन में चारों वर्णों के लाभ और हानि का संक्षेप में वर्णन करता हूँ। . 3.20. .",
+      "english": "Let me briefly describe the benefits and harms of the four varṇas in this life and in the afterlife. . 3.20. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d62aae3c4252",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 21,
       "sanskrit": "ब्राह्मो दैवस्तथैवार्षः प्राजापत्यस्तथासुरः ।गान्धर्वो राक्षसश्चैव पैशाचश्चाष्टमोऽधमः । । ३.२१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "आठवां निम्नतम अवतार ब्राह्मण दैव अर्श प्रजापति, असुर, गंधर्व, राक्षस और पैशाच हैं। 3.21. .",
+      "english": "The eighth lowest incarnation is the brahmin daiva arsha prājapati asuras gandharvas rakshasas and paiśachas . 3.21. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "bfc22622d927",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 22,
       "sanskrit": "यो यस्य धर्म्यो वर्णस्य गुणदोषौ च यस्य यौ ।तद्वः सर्वं प्रवक्ष्यामि प्रसवे च गुणागुणान् । । ३.२२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अब मैं तुम्हें प्रत्येक वर्ण के गुण-दोष तथा उनकी धार्मिक विशेषताओं का वर्णन करूँगा। . 3.22. .",
+      "english": "I shall now describe to you the virtues and vices of each of the varṇas and their respective religious characteristics. . 3.22. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "023ffa9e6a99",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 23,
       "sanskrit": "षडानुपूर्व्या विप्रस्य क्षत्रस्य चतुरोऽवरान् ।विट्शूद्रयोस्तु तानेव विद्याद्धर्म्यानराक्षसान् । । ३.२३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मणों और क्षत्रियों के छह वर्ग चुड़ैलों और शूद्रों के चार निचले वर्ग हैं। . 3.23. .",
+      "english": "The six orders of the brāhmaṇas and the kṣatriyas are the four lower orders of the witches and śūdras. . 3.23. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "420e6f1540fe",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 24,
       "sanskrit": "चतुरो ब्राह्मणस्याद्यान्प्रशस्तान्कवयो विदुः ।राक्षसं क्षत्रियस्यैकं आसुरं वैश्यशूद्रयोः । । ३.२४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विद्वान् पुरुष ब्राह्मण के लिए चार, क्षत्रिय के लिए एक तथा वैश्य और शूद्र के लिए एक असुर को प्रशंसनीय मानते हैं। 3.24. .",
+      "english": "Learned men consider four to be praiseworthy for the brāhmaṇa and one for the kṣatriya and one asura for the vaiśya and śūdra . 3.24. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "77558ff6e00f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 25,
       "sanskrit": "पञ्चानां तु त्रयो धर्म्या द्वावधर्म्यौ स्मृताविह ।पैशाचश्चासुरश्चैव न कर्तव्यौ कदा चन । । ३.२५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पाँचों में से तीन को धार्मिक और दो को अधार्मिक माना जाता है। . 3.25. .",
+      "english": "Of the five, three are considered to be religious and two are irreligious. . 3.25. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3c83c367e43e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 26,
       "sanskrit": "पृथक्पृथग्वा मिश्रौ वा विवाहौ पूर्वचोदितौ ।गान्धर्वो राक्षसश्चैव धर्म्यौ क्षत्रस्य तौ स्मृतौ । । ३.२६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गंधर्व और राक्षसों को क्षत्रिय का धार्मिक विवाह माना जाता है, चाहे उनका विवाह अलग-अलग हो या मिश्रित रूप से। 3.26. .",
+      "english": "The gandharvas and rakshasas are considered to be religious marriages of a kṣatriya whether they are married separately or mixedly . 3.26. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4a789989f38b",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 27,
       "sanskrit": "आच्छाद्य चार्चयित्वा च श्रुतशीलवते स्वयम् ।आहूय दानं कन्याया ब्राह्मो धर्मः प्रकीर्तितः । । ३.२७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दुल्हन को ढकने और उसकी पूजा करने के बाद उन्होंने उसे दुल्हन को दान देने के लिए व्यक्तिगत रूप से आमंत्रित किया और ब्राह्मणों के धार्मिक सिद्धांतों को समझाया। 3.27. .",
+      "english": "After covering the bride and worshiping her he personally invited her to give charity to the bride and explained the religious principles of the brāhmaṇas . 3.27. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3e08bf72e779",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 28,
       "sanskrit": "यज्ञे तु वितते सम्यगृत्विजे कर्म कुर्वते ।अलङ्कृत्य सुतादानं दैवं धर्मं प्रचक्षते । । ३.२८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब बलिदान किया जाता है, तो पुजारी अनुष्ठानिक समारोह करता है, और पुत्रों का उपहार भाग्य और धार्मिक कर्तव्य माना जाता है। . 3.28. .",
+      "english": "When the sacrifice is performed, the priest performs the ritualistic ceremonies, and the gift of sons is considered to be destiny and religious duty. . 3.28. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "7403a0f91f0e",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 29,
       "sanskrit": "एकं गोमिथुनं द्वे वा वरादादाय धर्मतः ।कन्याप्रदानं विधिवदार्षो धर्मः स उच्यते । । ३.२९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "धार्मिक सिद्धांतों के अनुसार दूल्हे से एक या दो जोड़ी गायें लेना और उन्हें अनुष्ठान के अनुसार दुल्हन देना धर्म कहा जाता है। 3.29. .",
+      "english": "Taking one or two pairs of cows from a bridegroom according to religious principles and giving them a bride according to rituals is called dharma . 3.29. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "6134741ac745",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
       "sanskrit": "सहोभौ चरतां धर्मं इति वाचानुभाष्य च ।कन्याप्रदानं अभ्यर्च्य प्राजापत्यो विधिः स्मृतः । । ३.३० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे दोनों साथ-साथ चले और उससे बातें कीं और वधू अर्पित करने के बाद प्रजापति अनुष्ठान किया गया। . 3.30. .",
+      "english": "They both walked together and spoke to him in words, and after offering the bride, the Prājāpati ritual was performed. . 3.30. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "68dcf4959ec4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 31,
       "sanskrit": "ज्ञातिभ्यो द्रविणं दत्त्वा कन्यायै चैव शक्तितः ।कन्याप्रदानं स्वाच्छन्द्यादासुरो धर्म उच्यते । । ३.३१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सम्बन्धियों को धन देना, अपनी सामर्थ्य के अनुसार कन्या देना तथा अपनी इच्छा से कन्या देना आसुरी धर्म कहलाता है। . 3.31. .",
+      "english": "Giving wealth to relatives and giving a bride according to one’s ability and giving a bride at one’s own free will is called demoniac religion. . 3.31. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f15aadfc1e83",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 32,
       "sanskrit": "इच्छयान्योन्यसंयोगः कन्यायाश्च वरस्य च ।गान्धर्वः स तु विज्ञेयो मैथुन्यः कामसंभवः । । ३.३२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इच्छा से वर और वधू का मिलन वासना से उत्पन्न यौन कृत्य समझा जाता है। 3.32. .",
+      "english": "The union of a bride and groom by desire is understood to be a sexual act born of lust . 3.32. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4927c5562f56",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 33,
       "sanskrit": "हत्वा छित्त्वा च भित्त्वा च क्रोशन्तीं रुदन्तीं गृहात् ।प्रसह्य कन्याहरणं राक्षसो विधिरुच्यते । । ३.३३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऐसा कहा जाता है कि राक्षस को दुल्हन का जबरन अपहरण कर लेना चाहिए और उसके चीखने-चिल्लाने पर उसे काटकर और टुकड़े-टुकड़े कर देना चाहिए। 3.33. .",
+      "english": "It is said that a rakshasa should forcibly abduct a bride by killing her by cutting her up and breaking her into pieces while she is screaming and crying . 3.33. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "92f267dcc100",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 34,
       "sanskrit": "सुप्तां मत्तां प्रमत्तां वा रहो यत्रोपगच्छति ।स पापिष्ठो विवाहानां पैशाचश्चाष्टमोऽधमः । । ३.३४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जहां भी वह गुप्त रूप से नशे में सोई हुई या बेपरवाह किसी स्त्री के पास जाता है, वह सबसे पापी विवाह और आठवां सबसे बुरा शैतान होता है। 3.34. .",
+      "english": "Wherever he approaches a woman who is asleep drunk or inattentive in secret he is the most sinful of marriages and the eighth worst of the devils . 3.34. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "30d7d5b5da9c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 35,
       "sanskrit": "अद्भिरेव द्विजाग्र्याणां कन्यादानं विशिष्यते ।इतरेषां तु वर्णानां इतरेतरकाम्यया । । ३.३५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "श्रेष्ठ ब्राह्मणों के लिए यह बेहतर है कि वे अपनी बेटियों का विवाह जल से करें, लेकिन अन्य जातियों के लिए वे दूसरों की इच्छा रखते हैं। 3.35. .",
+      "english": "It is preferable for the foremost brāhmaṇas to give their daughters in marriage with water but for other castes they desire others . 3.35. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "060d331f0fd2",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 36,
       "sanskrit": "यो यस्यैषां विवाहानां मनुना कीर्तितो गुणः ।सर्वं शृणुत तं विप्राः सर्वं कीर्तयतो मम । । ३.३६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हे ब्राह्मणों, कृपया मनु द्वारा वर्णित प्रत्येक विवाह के गुण मुझसे सुनें। . 3.36. .",
+      "english": "O brāhmaṇas, please hear from me the merits of each of these marriages, as described by Manu. . 3.36. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2cfb8b471c92",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 37,
       "sanskrit": "दश पूर्वान्परान्वंश्यानात्मानं चैकविंशकम् ।ब्राह्मीपुत्रः सुकृतकृन्मोचयत्येनसः पितॄन् । । ३.३७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मण का पुत्र जो पवित्र कर्म करता है, वह अपने पूर्वजों को दस पूर्वजों से मुक्ति दिलाता है। 3.37. .",
+      "english": "The son of a brāhmaṇa who performs pious deeds redeems his forefathers from the ten ancestors . 3.37. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "77cba3207cd0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 38,
       "sanskrit": "दैवोढाजः सुतश्चैव सप्त सप्त परावरान् ।आर्षोढाजः सुतस्त्रींस्त्रीन्षट्षट्कायोढजः सुतः । । ३.३८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दैवोधज के सात पुत्र, सात परवर थे। अर्शधजा के तीन पुत्र, छह और छह कयोधज पुत्र थे। . 3.38. .",
+      "english": "Daivodhaja had seven sons, seven Paravaras. Arshadhaja had three sons, six and six Kayodhaja sons. . 3.38. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cc96ab551145",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 39,
       "sanskrit": "ब्राह्मादिषु विवाहेषु चतुर्ष्वेवानुपूर्वशः ।ब्रह्मवर्चस्विनः पुत्रा जायन्ते शिष्टसम्मताः । । ३.३९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मण से आरंभ करके लगातार चार विवाहों से, ब्राह्मणों के तेज से संपन्न और सभ्य लोगों द्वारा सम्मानित पुत्र पैदा होते हैं। . 3.39. .",
+      "english": "In four successive marriages, beginning with those of a brāhmaṇa, sons endowed with the effulgence of the brāhmaṇas and respected by the decent are born. . 3.39. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e3dc2b282c95",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 40,
       "sanskrit": "रूपसत्त्वगुणोपेता धनवन्तो यशस्विनः ।पर्याप्तभोगा धर्मिष्ठा जीवन्ति च शतं समाः । । ३.४० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वे सुंदरता, अच्छाइयों और गुणों से संपन्न हैं, वे धनी और प्रसिद्ध हैं, वे प्रचुर आनंद का आनंद लेते हैं, वे धर्मात्मा हैं और सौ वर्षों तक जीवित रहते हैं। 3.40. .",
+      "english": "They are endowed with beauty goodness and virtues They are wealthy and renowned They enjoy ample enjoyment They are righteous and live for a hundred years . 3.40. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "918903c16b69",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 41,
       "sanskrit": "इतरेषु तु शिष्टेषु नृशंसानृतवादिनः ।जायन्ते दुर्विवाहेषु ब्रह्मधर्मद्विषः सुताः । । ३.४१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "दूसरे जो अच्छी तरह से शादीशुदा हैं वे क्रूर और झूठे हैं और बुरे विवाह से ऐसे बेटे पैदा होते हैं जो ब्राह्मणों और धार्मिक सिद्धांतों के दुश्मन हैं। 3.41. .",
+      "english": "Others who are well married are cruel and liars and in bad marriages are born sons who are enemies of brahmins and religious principles . 3.41. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "104ec8a9d004",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 42,
       "sanskrit": "अनिन्दितैः स्त्रीविवाहैरनिन्द्या भवति प्रजा ।निन्दितैर्निन्दिता नॄणां तस्मान्निन्द्यान्विवर्जयेत् । । ३.४२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो स्त्री दोष के योग्य नहीं होती, उससे विवाह करने से लोग निर्दोष हो जाते हैं। पुरुष दोष के योग्य होते हैं, इसलिए दोष के योग्य पुरुषों से बचना चाहिए। 3.42. .",
+      "english": "By marrying women who are not blameworthy the people become blameless Men are blameworthy therefore one should avoid blameworthy men . 3.42. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4584795902fc",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 43,
       "sanskrit": "पाणिग्रहणसंस्कारः सवर्णासूपदिश्यते ।असवर्णास्वयं ज्ञेयो विधिरुद्वाहकर्मणि । । ३.४३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हाथ पकड़ने की रस्म एक ही जाति के सदस्यों को सिखाई जाती है। . 3.43. .",
+      "english": "The ritual of holding hands is taught to the members of the same caste. . 3.43. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "acae66d934de",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 44,
       "sanskrit": "शरः क्षत्रियया ग्राह्यः प्रतोदो वैश्यकन्यया ।वसनस्य दशा ग्राह्या शूद्रयोत्कृष्टवेदने । । ३.४४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "क्षत्रिय को तीर लेना चाहिए और वैश्य कन्या को प्रोटोडो लेना चाहिए। 3.44. .",
+      "english": "A kṣatriya should take an arrow and a vaiśya daughter should take a protodo . 3.44. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4c30ed3b7cf0",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 45,
       "sanskrit": "ऋतुकालाभिगामी स्यात्स्वदारनिरतः सदा ।पर्ववर्जं व्रजेच्चैनां तद्व्रतो रतिकाम्यया । । ३.४५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ऋतुकाल में सदैव अपनी पत्नी के प्रति आसक्त रहना चाहिए और दाम्पत्य आकर्षण के लिए उत्सवों से दूर रहकर इस व्रत का पालन करना चाहिए। . 3.45. .",
+      "english": "One should always be attached to his wife during the seasons and should observe this vow to avoid festivals for the sake of conjugal attraction. . 3.45. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "4e0fdc4651f7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 46,
       "sanskrit": "ऋतुः स्वाभाविकः स्त्रीणां रात्रयः षोडश स्मृताः ।चतुर्भिरितरैः सार्धं अहोभिः सद्विगर्हितैः । । ३.४६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "महिलाओं के लिए प्राकृतिक मासिक धर्म चक्र को चार अन्य दिनों के साथ सोलह रातों का माना जाता है, जिनकी अच्छे लोगों द्वारा निंदा की जाती है। . 3.46. .",
+      "english": "The natural menstrual cycle for women is considered to be sixteen nights, along with four other days, which are condemned by the good. . 3.46. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dfc9ad921b9d",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 47,
       "sanskrit": "तासां आद्याश्चतस्रस्तु निन्दितैकादशी च या ।त्रयोदशी च शेषास्तु प्रशस्ता दशरात्रयः । । ३.४७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इनमें से पहली चार रातें निंदित हैं, ग्यारहवीं और तेरहवीं निंदित हैं और शेष दस रातें प्रशंसित हैं। 3.47. .",
+      "english": "The first four of these are the condemned eleventh and the thirteenth and the remaining ten nights are praised . 3.47. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8e5b9a27ca27",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 48,
       "sanskrit": "युग्मासु पुत्रा जायन्ते स्त्रियोऽयुग्मासु रात्रिषु ।तस्माद्युग्मासु पुत्रार्थी संविशेदार्तवे स्त्रियम् । । ३.४८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो स्त्रियाँ जोड़े में होती हैं वे अयुग्मित रात्रियों में पुत्रों को जन्म देती हैं। . 3.48. .",
+      "english": "Women who are in pairs give birth to sons during unpaired nights. . 3.48. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "79a11fb93d79",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 49,
       "sanskrit": "पुमान्पुंसोऽधिके शुक्रे स्त्री भवत्यधिके स्त्रियाः ।समेऽपुमान्पुं स्त्रियौ वा क्षीणेऽल्पे च विपर्ययः । । ३.४९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पुरुष पर शुक्र की अधिकता होती है और स्त्री पर शुक्र की अधिकता होती है। . 3.49. .",
+      "english": "A man is in excess of Venus and a woman is in excess of Venus. . 3.49. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d7b76ff53cde",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 50,
       "sanskrit": "निन्द्यास्वष्टासु चान्यासु स्त्रियो रात्रिषु वर्जयन् ।ब्रह्मचार्येव भवति यत्र तत्राश्रमे वसन् । । ३.५० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह आश्रम में जहां भी रहता है वह ब्रह्मचारी रहता है और रात में महिलाओं से दूर रहता है जब वे निंदनीय और अशुद्ध होती हैं। 3.50. .",
+      "english": "Wherever he lives in the āśrama he remains a celibate and avoids women at night when they are blasphemous and unclean . 3.50. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "abb4a79cba73",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 51,
       "sanskrit": "न कन्यायाः पिता विद्वान्गृह्णीयाच्छुल्कं अण्वपि ।गृह्णञ् शुल्कं हि लोभेन स्यान्नरोऽपत्यविक्रयी । । ३.५१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "एक बेटी के विद्वान पिता को रत्ती भर भी रिश्वत नहीं लेनी चाहिए, क्योंकि जो व्यक्ति लालच के कारण रिश्वत लेता है, वह अपने बच्चों को बेच सकता है। 3.51. .",
+      "english": "A learned father of a daughter should not accept even an atom’s worth of bribes for a man who accepts bribes out of greed is likely to sell his children . 3.51. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "9e35efb6da91",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 52,
       "sanskrit": "स्त्रीधनानि तु ये मोहादुपजीवन्ति बान्धवाः ।नारी यानानि वस्त्रं वा ते पापा यान्त्यधोगतिम् । । ३.५२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जो लोग मोहवश स्त्रियों के धन, रिश्तेदारों, कारों या स्त्रियों के कपड़ों पर निर्भर रहते हैं, वे पापी होते हैं और सबसे निचले स्थान पर जाते हैं। . 3.52. .",
+      "english": "Those who, out of delusion, depend on the wealth of women, their relatives, the cars or clothes of women, are sinful and go to the lowest place. . 3.52. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "77870ce4495a",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 53,
       "sanskrit": "आर्षे गोमिथुनं शुल्कं के चिदाहुर्मृषैव तत् ।अल्पोऽप्येवं महान्वापि विक्रयस्तावदेव सः । । ३.५३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "कुछ लोग कहते हैं कि अर्ष में गायों की एक जोड़ी की कीमत झूठी है, चाहे बिक्री छोटी हो या बड़ी, एक समान है। 3.53. .",
+      "english": "Some say that the price of a pair of cows in the Ārṣa is false Whether the sale is small or large it is the same . 3.53. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c8d8f6c630f7",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 54,
       "sanskrit": "यासां नाददते शुल्कं ज्ञातयो न स विक्रयः ।अर्हणं तत्कुमारीणां आनृशंस्यं च केवलम् । । ३.५४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिनके रिश्तेदार फीस नहीं देते उनके लिए यह बिक्री नहीं है। 3.54. .",
+      "english": "For those whose relatives do not pay the fees it is not a sale . 3.54. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "3bd4bdfe4f20",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 55,
       "sanskrit": "पितृभिर्भ्रातृभिश्चैताः पतिभिर्देवरैस्तथा ।पूज्या भूषयितव्याश्च बहुकल्याणं ईप्सुभिः । । ३.५५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इन स्त्रियों की उनके पिता, भाई, पतियों और महान कल्याण की इच्छा रखने वाले देवरों द्वारा पूजा और श्रृंगार किया जाना चाहिए। 3.55. .",
+      "english": "These women should be worshiped and adorned by their fathers brothers husbands and brothers-in-law who desire great welfare . 3.55. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "b102f3ebdb89",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 56,
       "sanskrit": "यत्र नार्यस्तु पूज्यन्ते रमन्ते तत्र देवताः ।यत्रैतास्तु न पूज्यन्ते सर्वास्तत्राफलाः क्रियाः । । ३.५६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जहां नारियों की पूजा होती है वहां देवता उनका भोग करते हैं जहां इनकी पूजा नहीं होती वहां ये सभी अनुष्ठान निष्फल होते हैं। 3.56. .",
+      "english": "Where women are worshiped the gods enjoy them Where these are not worshiped all these rituals are fruitless . 3.56. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "820e8002b472",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 57,
       "sanskrit": "शोचन्ति जामयो यत्र विनश्यत्याशु तत्कुलम् ।न शोचन्ति तु यत्रैता वर्धते तद्धि सर्वदा । । ३.५७ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जहां परिवार जल्दी नष्ट हो जाता है, वहां दामाद विलाप करते हैं, लेकिन जहां पत्नियां हमेशा बढ़ती रहती हैं, वहां शोक नहीं करते। 3.57. .",
+      "english": "Where the family is quickly destroyed the sons-in-law lament but do not lament where the wives are always growing . 3.57. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "94b4a3574e61",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 58,
       "sanskrit": "जामयो यानि गेहानि शपन्त्यप्रतिपूजिताः ।तानि कृत्याहतानीव विनश्यन्ति समन्ततः । । ३.५८ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जिस घर को ससुराल वाले कोसते हैं और उसकी पूजा नहीं की जाती, वह घर इस प्रकार सब ओर से नष्ट हो जाता है, मानो वह अपने ही कर्मों का फल हो। . 3.58. .",
+      "english": "The houses which the in-laws curse and are not worshiped are destroyed on all sides as if they had been hit by their own actions. . 3.58. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d6e388de7130",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 59,
       "sanskrit": "तस्मादेताः सदा पूज्या भूषणाच्छादनाशनैः ।भूतिकामैर्नरैर्नित्यं सत्करेषूत्सवेषु च । । ३.५९ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अत: समृद्धि की इच्छा रखने वाले मनुष्यों को सदैव आभूषण, वस्त्र तथा अन्न से इन देवताओं की पूजा करनी चाहिए। 3.59. .",
+      "english": "Therefore men who desire prosperity should always worship these deities with ornaments clothing and food . 3.59. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "2ef01de0c688",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 60,
       "sanskrit": "संतुष्टो भार्यया भर्ता भर्त्रा भार्या तथैव च ।यस्मिन्नेव कुले नित्यं कल्याणं तत्र वै ध्रुवम् । । ३.६० । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पति अपनी पत्नी से संतुष्ट है, और पत्नी अपने पति से संतुष्ट है। . 3.60. .",
+      "english": "A husband is satisfied with his wife, and a wife is satisfied with her husband. . 3.60. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "57265912fd41",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 61,
       "sanskrit": "यदि हि स्त्री न रोचेत पुमांसं न प्रमोदयेत् ।अप्रमोदात्पुनः पुंसः प्रजनं न प्रवर्तते । । ३.६१ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अगर कोई महिला किसी पुरुष को पसंद नहीं करती और उसे खुश नहीं करती तो पुरुष उसकी नाराजगी के कारण प्रजनन नहीं करता। . 3.61. .",
+      "english": "If a woman does not like a man and does not please him, the man does not reproduce because of his displeasure. . 3.61. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "81244fb8190c",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 62,
       "sanskrit": "स्त्रियां तु रोचमानायां सर्वं तद्रोचते कुलम् ।तस्यां त्वरोचमानायां सर्वं एव न रोचते । । ३.६२ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जब एक महिला को अपने परिवार की हर चीज़ पसंद आती है, तो उसे हर चीज़ पसंद नहीं आती। . 3.62. .",
+      "english": "When a woman likes everything she likes her family, she doesn’t like everything. . 3.62. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "8ceacd31d2ca",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 63,
       "sanskrit": "कुविवाहैः क्रियालोपैर्वेदानध्ययनेन च ।कुलान्यकुलतां यान्ति ब्राह्मणातिक्रमेण च । । ३.६३ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बुरे विवाहों द्वारा, वेदों का अध्ययन करके कर्मकांडों की उपेक्षा करके वे दूसरे परिवारों के सदस्य बन जाते हैं और ब्राह्मणों के विरुद्ध अपराध करके। 3.63. .",
+      "english": "By bad marriages by neglecting ritualistic ceremonies by studying the Vedas they become members of other families and by transgressing against the brāhmaṇas . 3.63. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "19c1cc74b2cf",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 64,
       "sanskrit": "शिल्पेन व्यवहारेण शूद्रापत्यैश्च केवलैः ।गोभिरश्वैश्च यानैश्च कृष्या राजोपसेवया । । ३.६४ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "शिल्प कौशल द्वारा, व्यापार द्वारा शूद्रों के पुत्रों द्वारा, गायों द्वारा, घोड़ों द्वारा और रथों द्वारा, कृषि द्वारा और राजा की सेवा द्वारा। 3.64. .",
+      "english": "By craftsmanship by trade by the mere sons of śūdras by cows horses and chariots by agriculture and by the service of the king . 3.64. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "dd3f9defcf68",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 65,
       "sanskrit": "अयाज्ययाजनैश्चैव नास्तिक्येन च कर्मणाम् ।कुलान्याशु विनश्यन्ति यानि हीनानि मन्त्रतः । । ३.६५ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "बिना यज्ञ किये कर्मकाण्ड करने से तथा नास्तिक कर्मकाण्ड करने से मन्त्र जाप से रहित परिवार शीघ्र ही नष्ट हो जाते हैं। 3.65. .",
+      "english": "Families devoid of chanting mantras are quickly destroyed by performing ritualistic ceremonies without performing sacrifices and by performing atheistic rituals . 3.65. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "fbe0348159a4",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 66,
       "sanskrit": "मन्त्रतस्तु समृद्धानि कुलान्यल्पधनान्यपि ।कुलसंख्यां च गच्छन्ति कर्षन्ति च महद्यशः । । ३.६६ । ।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मंत्रों के जाप से कम धन में भी समृद्ध परिवार बढ़ते हैं और बड़ी प्रसिद्धि पाते हैं। 3.66. .",
+      "english": "By chanting mantras prosperous families even with little wealth increase the number of families and attract great fame . 3.66. .",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "f2871b4c0416",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
@@ -479,5 +611,6 @@
       "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ],
-  "totalVerses": 67
+  "totalVerses": 67,
+  "lastTranslatedAt": "2026-12-24T13:38:13.231Z"
 }
