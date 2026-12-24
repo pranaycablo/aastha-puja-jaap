@@ -1,108 +1,2114 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "चाणक्य नीति: १५ अमर जीवन प्रबंधन सूत्र",
-  "chapterTitleEn": "Chanakya Niti: 15 Immortal Wisdom Maxims",
-  "totalVersesText": "15 सूत्र सम्पूर्ण",
-  "sections": [
+  "bookId": "chanakya_niti",
+  "chapterNum": 1,
+  "titleHi": "चाणक्य नीति — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%A3%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%BF%E0%A4%83",
+  "sourceTitle": "चाणक्यनीतिः",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-24T09:13:31.178Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 300,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "सूत्र 1 - 15",
-      "sectionTitleHi": "सम्पूर्ण १५ व्यावहारिक नीति सूत्र",
-      "sectionTitleEn": "Complete 15 Maxims",
-      "tattvaBodhaHi": "महापंडित चाणक्य द्वारा रचित व्यावहारिक राजनीति, अर्थनीति, जीवन-प्रबंधन और लोक-व्यवहार के अचूक सूत्र।",
-      "tattvaBodhaEn": "Celebrated maxims of ethics, practical judgment, human nature, and righteous success.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "प्रणम्य शिरसा विष्णुं त्रैलोक्याधिपतिं प्रभुम्।\nनानाशास्त्रोद्धृतं वक्ष्ये राजनीतिसमुच्चयम्॥१॥",
-          "hindi": "तीनों लोकों के स्वामी भगवान श्री विष्णु को सिर झुकाकर प्रणाम करते हुए मैं अनेक शास्त्रों से एकत्रित की गई राजनीति (नीति-शास्त्र) को कहता हूँ।",
-          "english": "Bowing with devotion before Lord Vishnu, Sovereign of the three worlds, I set forth these maxims of statecraft and wisdom gathered from sacred treatises."
-        },
-        {
-          "shlokaNum": 2,
-          "sanskrit": "यस्य नास्ति स्वयं प्रज्ञा शास्त्रं तस्य करोति किम्।\nलोचनाभ्यां विहीनस्य दर्पणः किं करिष्यति॥२॥",
-          "hindi": "जिस मनुष्य के पास स्वयं की विवेकबुद्धि नहीं है, शास्त्र उसका क्या भला कर सकता है? जैसे आंखों से अंधे व्यक्ति के लिए दर्पण किसी काम का नहीं होता।",
-          "english": "What can sacred books do for one who lacks native intelligence? What service can a mirror render to someone devoid of eyes?"
-        },
-        {
-          "shlokaNum": 3,
-          "sanskrit": "दुर्जनस्य च सर्पस्य वरं सर्पो न दुर्जनः।\nसर्पो दंशति कालेन दुर्जनस्तु पदे पदे॥३॥",
-          "hindi": "दुर्जन और सर्प में से सर्प भला है, दुर्जन नहीं। क्योंकि सर्प तो केवल समय आने पर (छेड़ने पर) ही काटता है, परन्तु दुर्जन पग-पग पर वार करता है।",
-          "english": "Between a malicious person and a serpent, the serpent is preferable. The snake bites only when provoked, but the wicked strikes at every step."
-        },
-        {
-          "shlokaNum": 4,
-          "sanskrit": "माता शत्रुः पिता वैरी येन बालो न पाठितः।\nन शोभते सभामध्ये हंसमध्ये बको यथा॥४॥",
-          "hindi": "वे माता-पिता शत्रु के समान हैं जिन्होंने अपनी संतान को विद्या नहीं पढ़ाई; क्योंकि अशिक्षित मनुष्य विद्वानों की सभा में वैसे ही शोभा नहीं पाता जैसे हंसों के बीच बगुला।",
-          "english": "Those parents are enemies who fail to educate their child; an uneducated person is out of place in a council of scholars like a heron amidst swans."
-        },
-        {
-          "shlokaNum": 5,
-          "sanskrit": "वरमेको गुणी पुत्रो न च मूर्खशतान्यपि।\nएकश्चन्द्रस्तमो हन्ति न च तारागणैरपि॥५॥",
-          "hindi": "सैकड़ों मूर्ख पुत्रों की तुलना में एक गुणवान पुत्र ही श्रेष्ठ है; जैसे अकेला चंद्रमा ही रात्रि के संपूर्ण अंधकार को मिटा देता है, जबकि असंख्य तारे भी ऐसा नहीं कर सकते।",
-          "english": "Better is a single virtuous child than a hundred fools; one moon dispels the darkness of night which countless stars together cannot."
-        },
-        {
-          "shlokaNum": 6,
-          "sanskrit": "विद्या मित्रं प्रवासेषु भार्या मित्रं गृहेषु च।\nव्याधितस्यौषधं मित्रं धर्मो मित्रं मृतस्य च॥६॥",
-          "hindi": "विदेश यात्रा में विद्या मित्र है, घर में गुणवती पत्नी मित्र है, रोगी के लिए औषधि मित्र है, और मृत्यु के बाद केवल धर्म ही मनुष्य का सच्चा मित्र होता है।",
-          "english": "Knowledge is a friend in exile, a righteous spouse at home, medicine in illness, and Dharma alone is the soul's faithful companion beyond death."
-        },
-        {
-          "shlokaNum": 7,
-          "sanskrit": "यस्मिन् देशे न सम्मानो न वृत्तिर्न च बान्धवाः।\nन च विद्यागमोऽप्यस्ति वासस्तत्र न कारयेत्॥७॥",
-          "hindi": "जिस स्थान पर न सम्मान हो, न आजीविका का साधन हो, न कोई हितैषी मित्र-बांधव हों, और न विद्या सीखने का अवसर हो—वहाँ कभी निवास नहीं करना चाहिए।",
-          "english": "Do not reside in a country where there is no respect, no honorable livelihood, no true kindred, and no opportunity for learning."
-        },
-        {
-          "shlokaNum": 8,
-          "sanskrit": "आपदर्थे धनं रक्षेद् दारान् रक्षेद् धनैरपि।\nआत्मानं सततं रक्षेद् दारैरपि धनैरपि॥८॥",
-          "hindi": "विपत्ति के समय के लिए धन की रक्षा करनी चाहिए; धन से भी अधिक पत्नी की रक्षा करनी चाहिए; और आत्मा (जीवन व शील) की रक्षा के लिए धन और सब कुछ समर्पित कर देना चाहिए।",
-          "english": "Preserve wealth for calamities; protect family even above wealth; but preserve the purity of soul and conscience above all wealth and worldly attachments."
-        },
-        {
-          "shlokaNum": 9,
-          "sanskrit": "अतिरूपेण वै सीता अतिगर्वेण रावणः।\nअतिदानाद् बलिर्बद्धो ह्यति सर्वत्र वर्जयेत्॥९॥",
-          "hindi": "अत्यधिक सुंदरता के कारण सीता जी का हरण हुआ, अत्यधिक अहंकार से रावण नष्ट हुआ, और अत्यधिक दान के कारण राजा बलि बंधे—अतः अति सर्वत्र त्याग देनी चाहिए।",
-          "english": "Extreme beauty led to Sita's abduction, boundless pride to Ravana's ruin, and excessive generosity bound King Bali; avoid excess in all things."
-        },
-        {
-          "shlokaNum": 10,
-          "sanskrit": "उद्योगे नास्ति दारिद्र्यं जपतो नास्ति पातकम्।\nमौने च कलहो नास्ति नास्ति जाग्रतो भयम्॥१०॥",
-          "hindi": "परिश्रम करने वाले के पास दरिद्रता नहीं रहती, प्रभु-जप करने वाले का पाप नष्ट हो जाता है, मौन रहने से विवाद नहीं होता, और सावधान रहने वाले को कभी भय नहीं होता।",
-          "english": "Industry banishes poverty; prayer cleanses sin; silence averts quarrel; and vigilant awareness dispels all fear."
-        },
-        {
-          "shlokaNum": 11,
-          "sanskrit": "गुणो भूषयते रूपं शीलं भूषयते कुलम्।\nसिद्धिर्भूषयते विद्यां भोगो भूषयते धनम्॥११॥",
-          "hindi": "गुण रूप की शोभा बढ़ाता है, सदाचार कुल की शोभा बढ़ाता है, सफलता विद्या की शोभा बढ़ाती है, और परोपकार में सदुपयोग ही धन की वास्तविक शोभा है।",
-          "english": "Virtue adorns beauty; good character adorns high lineage; attainment adorns learning; and charitable enjoyment adorns wealth."
-        },
-        {
-          "shlokaNum": 12,
-          "sanskrit": "कामधेनुगुणा विद्या ह्यकाले फलदायिनी।\nप्रवासे मातृसदृशी विद्या गुप्तं धनं स्मृतम्॥१२॥",
-          "hindi": "विद्या कामधेनु के समान सभी मनोकामनाएं पूर्ण करने वाली है; वह हर समय फल देती है, विदेश में माता के समान रक्षा करती है, और सबसे गुप्त व सुरक्षित धन है।",
-          "english": "Knowledge possesses the virtues of Kamadhenu (the wishing cow), yielding fruit in all seasons, protecting like a mother abroad; it is hidden, imperishable treasure."
-        },
-        {
-          "shlokaNum": 13,
-          "sanskrit": "सत्येन धार्यते पृथ्वी सत्येन तपते रविः।\nसत्येन वाति वायुश्च सर्वं सत्ये प्रतिष्ठितम्॥१३॥",
-          "hindi": "सत्य के बल पर ही यह पृथ्वी टिकी हुई है, सत्य से ही सूर्य तपता है, और सत्य से ही वायु प्रवाहित होती है—संपूर्ण सृष्टि सत्य में ही प्रतिष्ठित है।",
-          "english": "By truth is the earth sustained; by truth the sun blazes; by truth the winds blow; indeed, the entire cosmos is anchored upon Truth."
-        },
-        {
-          "shlokaNum": 14,
-          "sanskrit": "तावद् भयेषु भेतव्यं यावद् भयमनागतम्।\nआगतं तु भयं वीक्ष्य प्रहर्तव्यमशङ्कया॥१४॥",
-          "hindi": "भय से तभी तक सावधान रहना चाहिए जब तक वह आया न हो; किंतु जब संकट सामने आ ही जाए, तो बिना किसी संकोच के निडर होकर उस पर प्रहार करना चाहिए।",
-          "english": "Dread danger only so long as it is distant; but when danger stands before you, strike back courageously without hesitation."
-        },
-        {
-          "shlokaNum": 15,
-          "sanskrit": "रूपयौवनसम्पन्ना विशालकुलसम्भवाः।\nविद्याहीना न शोभन्ते निर्गन्धा इव किंशुकाः॥१५॥",
-          "hindi": "रूप और यौवन से संपन्न तथा उच्च कुल में उत्पन्न होने पर भी जो विद्या से हीन हैं, वे गंध-रहित पलाश के लाल फूलों की भांति कभी सम्मान नहीं पाते।",
-          "english": "Endowed with beauty, youth, and noble birth, those devoid of learning shine not, resembling the scentless crimson flowers of the palasha tree."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "प्रणम्य शिरसा विष्णुं त्रैलोक्याधिपतिं प्रभुम् । नानाशास्त्रोद्धृतं वक्ष्ये राजनीतिसमुच्चयम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "अधीत्येदं यथाशास्त्रं नरो जानाति सत्तमः । धर्मोपदेशं विख्यातं कार्याकार्यं शुभाशुभम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "तद् अहं संप्रवक्ष्यामि लोकानां हितकाम्यया । येन विज्ञानामात्रेण सर्वज्ञत्वं प्रपद्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "मूर्खशिष्योपदेशेन दुष्टास्त्रीभरणेन च । दुःखितैः सम्प्रयोगेण पण्डितो ऽप्य् अवसीदति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "दुष्टा भार्या शठं मित्रं भृत्यश् चोत्तरदायकः । ससर्पे च गृहे वासो मृत्युर् एव न संशयः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "आपदर्थे धनं रक्षेद्दारान् रक्षेध्दनैरपि । आत्मानं सततं रक्षेद्दारैरपि धनैरपि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "आपदार्थे धनं रक्षेच्छ्रीमतश्च किमापदः । कदाचिच्चलेता लक्ष्मीःसंचितोऽपिविनश्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "यस्मिन् देशे न सम्मानो न वृत्तिर्न च बान्धवः । न च विद्यागमऽप्यस्ति वासस्तत्र न कारयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "धनिकः श्रोत्रियो राजा नदी वैद्यस्तु पञ्चमः । पञ्च यत्र न विद्यन्ते न तत्र दिवसं वसेत॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "लोकयात्रा भयं लज्जा दाक्षिणायं त्यागशीलता । पञ्च यत्र न विद्यन्ते न कुर्य्यात्तत्र सड्गतिम्‍॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "जानीयात् प्रेषणे भृत्यान् बान्धवान् व्यसनागमे । मित्रं चापत्तिकाले तु भार्यां च विभवक्षये॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "आतुरे व्यसने प्राप्ते दुर्भिक्षे शत्रुसंकटे । राजद्वारे श्मशाने च यस्तिष्ठति स बान्धवः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "यो ध्रुवाणि परित्यज्य अध्रुवं परिषेवते । ध्रुवाणि तस्य नश्यन्ति अध्रुवं नष्टमेव हि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "वरयेत्कुलजां प्राज्ञो विरूपामपि कन्यकाम् । रूपशीलां न नीचस्य विवाहः सद्रॄशे कुले॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "नदीनां शस्रपाणीनां नखीनां श्रृड्गिणां तथा । विश्वासो नैव कर्तव्यः स्त्रीषुराजकुलेषु च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "विषाद् अप्य् अमृतं ग्राह्यम् अमेध्याद् अपि काञ्चनम् । नीचाद् अप्युत्तमां विद्या स्त्रीरत्नं दुष्कुलाद् अपि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "स्त्रीणां द्विगुण आहारो लज्जा चापि चतुर्गणा । साहसं षड्गुणं चैव कामश् चाष्टगुणः स्मृतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "अनृतं साहसं माया मूर्खत्वम् अतिलोभिता । अशौचत्वं निर्दयत्वं स्त्रीणां दोषाः स्वभावजाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "भोज्यं भोजनशक्तिश्च रतिशक्तिर्वराड्गना । विभवो दानशक्तिश्च नाऽल्पस्य तपसः फलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "यस्य पुत्रो वशीभूतो भार्या छन्दानुगामिनी । विभवे यश्च सन्तुष्टस्तस्य स्वर्ग इहैव हि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "ते पुत्रा ये पितुर्भक्ताः स पिता यस्तु पोषकः । तन्मित्रंयत्रविश्वासःसा भार्या यत्र निवृतिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "परोक्षे कार्य्यहन्तारं प्रत्यक्षे प्रियवादिनम्॥ वर्ज्जयेत्तादृशं मित्रं विषकुम्भम्पयोमुखम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "न विश्वसेत्कुमित्रे च मित्रे चापि न विश्वसेत् । कदाचित्कुपितं मित्रं सर्वगुह्यं प्रकाशयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "मनसा चिन्तितं कार्यं वचसा न प्रकाशयेत् । मंत्रेण रक्षयेद् गूढं कार्य्य चापि नियोजयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "कष्टञ्च खलु मूर्खत्वं कष्टं च खलु यौवनम् । कष्टात् कष्टतरं चैव परगेहे निवासनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "शैले शैले न माणिक्यं मौक्तिकं न गजे गजे । साधवो नहि सर्वत्र चन्दनं न वने वने॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "पुत्राश्च विविधैः शीलैर्नियोज्याः सततं बुधैः । नीतिज्ञाः शीलसम्पन्ना भवन्ति कुलपूजिताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "माता शत्रुः पिता वैरी येन बालो न पाठितः । न शोभते सभामध्ये हंसमध्ये वको यथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "लालनाद् बहवो दोषास्ताडनाद् बहवो गुणाः । तस्मात्पुत्रं च शिष्यं च ताडयेन्नतुलालयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "श्लोकेन वा तदर्ध्दाऽर्ध्दाक्षरेण वा । अवन्घ्यं दिवसं कुर्याद्दानाध्ययनकर्मभिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "कान्ता वियोगः स्वजनापमानि । रणस्य शेषः कुनृपस्य सेवा ॥ दरिद्रभावो विषमा सभा च । विनाग्निना ते प्रदहन्ति कायम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "नदीतीरे च ये वृक्षाः परगेहेषु कामिनी । मंत्रिहीनाश्च राजानः शीघ्रं नश्यन्त्यसंशयम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "बलं विद्या च विप्राणां राज्ञां सैन्यं बलं तथा । बलंवित्तञ्चवैश्यानां शूद्राणां परिचर्यिका॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "निर्धनं पुरुषं वेश्या प्रजा भग्नं नृपं त्यजेत् । खगा वीतफलं वृक्षं भुक्त्वा चाभ्यागतो गृहम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "गृहीत्वा दक्षिणां विप्रास्त्यजन्ति यजमानकम् । प्राप्तविद्यागुरुंशिष्योदग्धारण्यंमृगास्तथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "दुराचारी दुरादृष्टिर्दुरावासी च दुर्जनः । यन्मैत्रीक्रियते पुम्भिर्नरःशीघ्रं विनश्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "समाने शोभते प्रीतिः राज्ञि सेवा च शोभते । वाणिज्यं व्यवहारेषु स्त्री दिव्या शोभते गृहे॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "कस्य दोषः कुलेनास्ति व्याधिना के न पीडितः । व्यसनं के न संप्राप्तं कस्य सौख्यं निरन्तरम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "आचारः कुलमाख्याति देशमाख्याति भाषणम् । सम्भ्रमः स्नेहमाख्यातिवपुराख्याति भोजनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "सत्कुले योजयेत्कन्यां पुत्रं विद्यासु योजतेत् । व्यसने योजयेच्छत्रुं मित्रं धर्मे नियोजयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "दुर्जनस्य च सर्पस्य वरं सर्पो न दुर्जनः । सर्पो दंशति काले तु दुर्जनस्तु पदे पदे॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "एदतर्थं कुलोनानां नृपाः कुर्वन्ति संग्रहम् । आदिमध्यावसानेषु न स्यजन्ति च ते नृपम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "प्रलये भिन्नमर्यादा भवन्ति किल सागराः । सागरा भेदमिच्छान्ति प्रलयेऽपि न साधवः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "मूर्खस्तु परिहर्त्तव्यः प्रत्यक्षो द्विपदः पशुः । भिद्यते वाक्यशूलेन अदृश्यं कण्टकं यथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "रूपयौवनसम्पन्ना विशालकुलसम्भवाः । विद्याहीना न शोभन्ते निर्गन्धा इवकिशुकाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "कोकिलानां स्वरो रूपं नारीरूपं पतिव्रतम् । विद्यारूपं कुरूपाणांक्षमा रूपं रपस्विनाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "त्यजेदेकं कुलस्यार्थे ग्रामस्यार्थे कुलं त्यजेत् । ग्रामं जनपदस्यार्थे आत्मार्थे पृथिवीं त्यजेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "उद्योगे नास्ति दारिद्र्य जपतो नास्ति पातकम् । मौनेनकलहोनास्ति नास्ति जागरितो भयम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "अतिरूपेण वै सीता अतिगर्वेणः रावणः । अतिदानाब्दलिर्बध्दो ह्यति सर्वत्र वर्जयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "कोऽतिभारः समर्थानां किं दूरं व्यवसायिनाम्। को विदेशः सुविद्यानां कः परः प्रियवादिनाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "एकेनापि सुवृक्षेण दह्यमानेन गन्धिना । वासितं तद्वनं सर्वं कुपुत्रेण कुलं यथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "एकेन शुष्कवृक्षेण दह्यमानेन वन्हिना । दह्यते तद्वनं सर्व कुपुत्रेण कुलं यथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "एकेनापि सुपुत्रेण विद्यायुक्तेन साधुना । आल्हादितं कुलं सर्वं यथा चन्द्रेण शर्वरी॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "किं जार्तैबहुभिः पुत्रैः शोकसन्तापकारकैः । वरमेकः कुलालम्बी यत्र विश्राम्यते कुलम्‍॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "लालयेत्पञ्चवर्षाणि दश वर्षाणि ताडयेत । प्राप्ते तु षोडशे वर्षे पुत्रं मित्रवदाचरेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "उपसर्गेऽन्यचक्रे च दुर्भिक्षे च भयावहे । असाधुजनसम्पर्के यः पलायति जीवति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "धर्मार्थकाममोक्षेषु यस्यैकोऽपि न विद्यते । जन्म्जन्मनि मर्त्येष मरणं तस्य केवलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "मूर्खा यत्र न पुज्यन्ते धान्यं यत्र सुसञ्चितम् । दाम्पत्ये कलहो नास्ति तत्र श्रीः स्वयमागता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "आयुः कर्म च वित्तञ्च विद्या निधनमेव च । पञ्चैतानि हि सृज्यन्ते गर्भस्थस्यैव देहिनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "साधुभ्यस्ते निवर्तन्ते पुत्रामित्राणि बान्धवाः । ये च तैः सह गन्तारस्तध्दर्मात्सुकृतं कुलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "दर्शनाध्यानसंस्पर्शैर्मत्सी कूर्मी च पक्षिणी । शिशुपालयते नित्यं तथा सज्जनसड्गतिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "यावत्स्वस्थो ह्ययं देहो यावन्मृत्युश्च दूरतः । तावदात्महितं कुर्यात् प्राणान्ते किं करिष्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "कामधेनुगुण विद्या ह्यकाले फलदायिनी । प्रवासे मातृसदृशी विद्या गुप्तं धनं स्मृतम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "एको ऽपि गुणवान् पुत्रो निर्गुणैश् च शतैर् वरः । एकश् चन्द्रस् तमो हन्ति न च ताराः सहस्रशः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "मूर्खश्चिरायुर्जातोऽपि तस्माज्जातमृतो वरः । मृतः स चाऽल्पदुःखाय यावज्जीवं जडोदहेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "कुग्रामवासः कुलहीनसेवा । कुभोजनं क्रोधमुखी च भार्या ॥ पुत्रश्च मूर्खो विधवा च कन्या । विनाग्निमेते प्रदहन्ति कायम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "किं तया क्रियते धेन्वा या न दोग्ध्री न गर्भिणी । कोऽर्थः पुत्रेण जातेन यो न विद्वान्न भक्तिमान्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "संसारतापदग्धानां त्रयो विश्रान्तेहेतवः । अपत्यं च कलत्रं च सतां सड्गतिरेव च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "सकृज्जल्पन्ति राजानः सकृज्जल्पन्ति पण्डिताः । सकृत्कन्याः प्रदीयन्ते त्रीण्येतानि सकृत्सकृत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "एकाकिना तपो द्वाभ्यां पठनं गायनं त्रिभिः । चतुर्भिर्गमनं क्षेत्रं पंचभिर्बहुभी रणम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "सा भार्या या शुचिर्दक्षा सा भार्या या पतिव्रता । सा भार्या या पतिप्रीता साभार्या सत्यवादिनो॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 72,
+      "sanskrit": "अपुत्रस्य गृहं शून्यं दिशः शुन्यास्त्वबांधवाः । मूर्खस्य हृदयं शून्यं सर्वशून्या दरिद्रता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 73,
+      "sanskrit": "अनभ्यासे विषं शास्त्रमजीर्णे भोजनं विषम् । दरिद्रस्य विषं गोष्ठी वृध्दस्य तरुणी विषम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 74,
+      "sanskrit": "त्यजेध्दर्म दयाहीनं विद्याहीनं गुरुं त्यजेत् । त्यजेत्क्रोधमुखीं भार्यान्निः स्नेहानबंधवांस्त्यजेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 75,
+      "sanskrit": "अध्वा जरा मनुष्याणां वाजिनां बंधनं जरा । अमैथुनं जरा स्त्रीणां वस्त्राणामातपं जरा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 76,
+      "sanskrit": "कः कालः कानि मित्राणि को देशः कौ व्ययागमौ । कश् चाहं का च मे शक्तिर् इति चिन्त्यं मुहुर्मुहुः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 77,
+      "sanskrit": "अग्निर्देवो द्विजातीनां मुनीनां हृदि दैवतम् । प्रतिमा त्वल्पबुध्दीनां सर्वत्र समदर्शिनाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 78,
+      "sanskrit": "गुरुर् अग्निर् द्विजातीनां वर्णानां ब्राह्मणो गुरुः । पतिर् एव गुरुः स्त्रीणां सर्वस्याभ्यागतो गुरुः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 79,
+      "sanskrit": "यथा चतुर्भिः कनकं परीक्ष्यते निघर्षणच्छेदनतापताडनैः । तथा चतुर्भिः पुरुषः परीक्ष्यते त्यागेन शीलेन गुणेन कर्मणा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 80,
+      "sanskrit": "तावद्भयेन भेतव्यं यावद् भयमनागतम् । आगतं तु भयं वीक्ष्यं प्रहर्तव्यमशंकया॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 81,
+      "sanskrit": "एकोदरसमुद्भूता एकनक्षत्रजातकाः । न भवन्ति समाः शीला यथा बदरिकण्टकाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 82,
+      "sanskrit": "निःस्पृहो नाधिकारी स्यान्नाकामो मण्डनप्रियः । नाऽविदग्धः प्रियंब्रूयात् स्पष्टवक्ता न वञ्चकः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 83,
+      "sanskrit": "मूर्खाणां पण्डिता द्वेष्या अधनानां महाधनाः । वरांगना कुलस्त्रीणां सुभगानां च दुर्भगा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 84,
+      "sanskrit": "आलस्योपगता विद्या परहस्तगतं धनम् । अल्पबीजं हतं क्षेत्रं हतं सैन्यमनायकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 85,
+      "sanskrit": "अभ्यासाध्दार्यते विद्या कुलं शीलेन धार्यते । गुणेन ज्ञायते त्वार्यः कोपो नेत्रेण गम्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 86,
+      "sanskrit": "वित्तेन रक्ष्यते धर्मो विद्या योगेन रक्ष्यते । मृदुना रक्ष्यते भूपः सत्स्त्रिया रक्ष्यते गृहम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 87,
+      "sanskrit": "अन्यथा वेदपाण्डित्यं शास्त्रमाचारमन्यथा । अन्यथा वदता शांतंलोकाःक्लिश्यन्ति चाऽन्यथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 88,
+      "sanskrit": "दारिद्र्यनाशनं दान शीलं दुर्गतिनाशनम् । अज्ञाननाशिनी प्रज्ञा भावना भयनाशिनी॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 89,
+      "sanskrit": "नास्ति कामसमो व्याधिर्नास्ति मोहसमो रिपुः । नास्ति कोपसमो वह्नि र्नास्ति ज्ञानात्परं सुखम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 90,
+      "sanskrit": "जन्ममृत्युं हि यात्येको भुनक्त्येकं शुभाशुभम् । नरकेषु पतत्येक एको याति परां गतिम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 91,
+      "sanskrit": "तृणं ब्रह्मविदः स्वर्गस्तृणं शूरस्य जीवितम् । जिताक्षस्य तृणं नारी निःस्पृहस्य तृणं जगत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 92,
+      "sanskrit": "विद्या मित्रं प्रवासेषु भार्या मित्रं गृहेषु च । व्यधितस्यौषधं मित्रं धर्मो मित्रं मृतस्य च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 93,
+      "sanskrit": "वृथा वृष्टिस्समुद्रेषु वृथा तृप्तेषु भोजनम् । वृथा दानं धनाढ्येषु वृथा दीपोऽदीवाऽपि च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 94,
+      "sanskrit": "नास्ति मेघसमं तोयं नास्ति चात्मसमं बलम् । नास्तिचक्षुः समं तेजो नास्ति धान्यसमं प्रियम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 95,
+      "sanskrit": "अधना धनमिच्छन्ति वाचं चैव चतुष्पदः । मानवाः स्वर्गमिच्छन्ति मोक्षमिच्छन्तिदेवताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 96,
+      "sanskrit": "स्त्येन धार्यते पृथ्वी स्त्येन तपते रविः । स्त्येन वाति वायुश्च सर्वं सत्ये प्रतिष्ठितम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 97,
+      "sanskrit": "चला लक्ष्मीश्चलाः प्राणश्चले जीवितमन्दिरे । चलाऽचले च संसारे धर्म एको हि निश्चलः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 98,
+      "sanskrit": "नराणां नापितो धूर्तः पक्षिणां चैव वायसः । चतुष्पदां श्रृगालस्तु स्त्रीणां धुर्ता च मालिनी॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 99,
+      "sanskrit": "जनिता चोपनेता च यस्तु विद्यां प्रयच्छति । अन्नदाता भयत्राता पञ्चैते पितरः स्मृताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 100,
+      "sanskrit": "राजपत्नी गुरोः पत्नी मित्र पत्नी तथैव च । पत्नी माता स्वमाता च पञ्चैता मातरः स्मृता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 101,
+      "sanskrit": "श्रुत्वा धर्मं विजानाति श्रुत्वा त्यजति दुर्मतिम् । श्रुत्वा ज्ञानमवाप्नोति श्रुत्वा मोक्षमवाप्नुयात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 102,
+      "sanskrit": "पक्षिणां काकचाण्डालः पशूनां चैव कुक्कुरः । मुनीनां पापी चाण्डालः सर्वचाण्डालनिन्दकः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 103,
+      "sanskrit": "भस्मना शुध्यते कांस्यं ताम्रमम्लेन शुध्यति । रजसा शुध्यते नारि नदी वेगेन शुध्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 104,
+      "sanskrit": "भ्रमन्संपूज्यते राजा भ्रमन्संपूज्यते द्विजः । भ्रमन्संपूज्यते योगी स्त्री भ्रमन्ती विनश्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 105,
+      "sanskrit": "यस्यार्थास्तस्य मित्राणि यस्यर्थास्तस्य बांधवाः । यस्याथाः स पुमांल्लोके यस्यार्थाः सच पण्डितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 106,
+      "sanskrit": "तादृशी जायते बुध्दिर्व्यवसायोऽपि तादृशः । सहायास्तादृशा एव यादृशी भवितव्यता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 107,
+      "sanskrit": "कालः पचति भूतानि कालः संहरते प्रजाः । कालः सुप्तेषु जागर्ति कालो हि दुरतिक्रमः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 108,
+      "sanskrit": "नैव पश्यति जन्माधः कामान्धो नैव पश्यति । मदोन्मत्ता न पश्यन्ति अर्थी दोषं न पश्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 109,
+      "sanskrit": "स्वयं कर्म करोत्यत्मा स्वयं तत्फलमश्नुते । स्वयं भ्रमति संसारे स्वयं तस्माद्विमुच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 110,
+      "sanskrit": "राजा राष्ट्रकृतं पापं राज्ञः पापं पुरोहितः । भर्ता च स्त्रीकृतं पापं शिष्यपापं गुरुस्तथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 111,
+      "sanskrit": "ऋणकर्ता पिता शत्रुमाता च व्यभिचारिणी । भार्या रूपवती शत्रुः पुत्रः शत्रुरपण्डितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 112,
+      "sanskrit": "लुब्धमर्थेन गृहिणीयात् स्तब्धमञ्जलिकर्मणा । मूर्खं छन्दानुवृत्या च यथार्थत्वेन पण्डितम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 113,
+      "sanskrit": "वरं न राज्यं न कुराजराज्यं वरं न मित्रं न कुमित्रमित्रम् । वरं न शिष्यो न कुशिष्यशिष्यो वरं न दारा न कुदारदाराः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 114,
+      "sanskrit": "कुराजराज्येन कुतः प्रजासुखं कुमित्रमित्रेण कुतोऽभिनिर्वृतिः । कुदारदारैश्च कुतो गृहे रतिः कुशिष्यमध्यापयतः कुतो यशः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 115,
+      "sanskrit": "सिंहादेकं वकादेकं शिक्षेच्चत्वारि कुक्कुटात् । वायसात्पञ्च शिक्षेच्चष्ट् शुनस्त्रीणिगर्दभात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 116,
+      "sanskrit": "प्रभूतं कार्यमपि वा तन्नरः कर्तुमिच्छति । सर्वारम्भेण तत्कार्यं सिंहादेकं प्रचक्षते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 117,
+      "sanskrit": "इन्द्रियाणि च संयम्य वकवत् पण्डितो नरः । देशकालबलं ज्ञात्वा सर्वकार्याणि साधयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 118,
+      "sanskrit": "प्रत्युत्थानञ्च युध्द्ञ्च संविभागञ्च बन्धुषु । स्वयमाक्रम्यभुक्तञ्चशिक्षेच्चत्वारिकुक्कुटात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 119,
+      "sanskrit": "गूढमैथुनचारित्वं काले काले च संग्रहम् । अप्रमत्तमविश्वासं पञ्च शिक्षेच्च वायसात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 120,
+      "sanskrit": "बह्वाशी स्वल्पसन्तुष्टः सनिद्रो लघुचेतनः । स्वामिभक्तश्च शूरश्च षडेतो श्वानतोगुणाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 121,
+      "sanskrit": "सुश्रान्तोऽपि वहेत भारं शीतोष्णं न च पश्यति । सन्तुष्टश्चरते नित्यं त्रीणि शिक्षेच्च गर्दभात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 122,
+      "sanskrit": "एतान् विंशतिगुणानाचरिष्यति मानवः । कार्यावस्थासु सर्वासु अजेयः स भविष्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 123,
+      "sanskrit": "अर्थनाशं मनस्तापं गृहिणीचरितानि च । नीचवाक्यं चाऽपमानं मतिमान्न प्रकाशयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 124,
+      "sanskrit": "धनधान्मप्रयोगेषु विद्यासंग्रहणेषु च । आहारे व्यवहारे च त्यक्तलज्जा सुखी भवेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 125,
+      "sanskrit": "स्न्तोषामृततृप्तानां यत्सुखं शान्तिरेव च । न च तध्दनलुब्धानामितश्चेतश्च धावताम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 126,
+      "sanskrit": "सन्तोषस्त्रिषु कर्तव्यः स्वदारे भोजने धने । त्रिषु चैव न कर्त्तव्योऽध्ययने जपदानयोः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 127,
+      "sanskrit": "विप्रयोर्विप्रह्नेश्च दम्पत्यॊः स्वामिभृत्ययोः । अन्तरेण न गन्तव्यं हलस्य वृषभस्म च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 128,
+      "sanskrit": "पादाभ्यां न स्पृशेदग्नि गुरुं ब्राह्मणमेव च । नैव गां च कुमारीन न वृध्दं न शिशुं तथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 129,
+      "sanskrit": "हस्ती हस्तसहस्त्रेण शतहस्तेन वाजिनः । श्रृड्गिणी दशहस्तेन देशत्यागेन दुर्जनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 130,
+      "sanskrit": "हस्ती अंकुशमात्रेण बाजी हस्तेन ताड्यते । श्रृड्गि लकुटहस्ते न खड्गहस्तेन दुर्जनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 131,
+      "sanskrit": "तुष्यन्ति भोजने विप्रा मयूरा घनगर्जिते । साधवः परसम्पत्तौ खलाः परविपत्तिषु॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 132,
+      "sanskrit": "अनुलोमेन बलिनं प्रतिलोमेन दुर्जन्म् । आत्मतुल्यबलं शत्रुः विनयेन बलेन वा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 133,
+      "sanskrit": "बाहुवीर्य बलं राज्ञो ब्रह्मवित् बली । रूप-यौवन-माधुर्य स्त्रीणां बलमनुत्तमम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 134,
+      "sanskrit": "नाऽत्यन्तं सरलैर्भाव्यं गत्वा पश्य वन्स्थलीम् । छिद्यन्ते सरलास्तत्र कुब्जस्तिष्ठन्ति पादपाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 135,
+      "sanskrit": "यत्रोदकस्तत्र वसन्ति हंसा- स्तथव शुष्कं परिवर्जयन्ति । नहंतुल्येन नरेण भाव्यं पुनस्त्यजन्तः पुनराश्र यन्तः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 136,
+      "sanskrit": "उपार्जितानां वित्तानां त्याग एव हि रक्षणम् । तडागोदरसंस्थानां परीस्त्र व इवाम्भसाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 137,
+      "sanskrit": "यस्यार्स्थास्तस्य मित्राणि यस्यार्स्थास्तस्य बान्धवाः । यस्यार्थाः स पुमाल्लोके यस्यार्थाः सचजीवति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 138,
+      "sanskrit": "स्वर्गस्थितानामहि जीवलोके चत्वारि चिह्नानि वसन्ति देहे । दानप्रसंगो मधुरा च वाणी देवार्चनं ब्राह्मणतर्पणं च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 139,
+      "sanskrit": "अत्यन्तकोपः कटुता च वाणी दरिद्रता च स्वजनेषु वैरम् । नीचप्रसड्गः कुलहीनसेवा चिह्नानि देहे नरकस्थितानाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 140,
+      "sanskrit": "गम्यते यदि मॄगन्द्रमन्दिरं लभ्यते करिकपीलमौक्तिकम् । जम्बुकालयगते च प्राप्यते वस्तुपुच्छखरचर्मखण्डनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 141,
+      "sanskrit": "श्वानपुच्छमिच व्यर्थ जीवितं विद्यया विना । न गुह्यगोपने शक्तं न च दंशनिवारणे॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 142,
+      "sanskrit": "वाचा शौचं च मनसः शौचमिन्द्रियनिग्रहः । सर्वभूते दया शौचमेतच्छौचं परार्थिनाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 143,
+      "sanskrit": "पुष्पे गन्धतिले तैलं काष्ठे वह्नि पयो घृतम् । इक्षौ गुडं तथा देहे पश्याऽऽत्मानं विवेकतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 144,
+      "sanskrit": "अधमा धनमिइच्छन्ति धनं मानं च मध्यमाः । उत्तमा मानमिच्छन्ति मानो हि महतां धनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 145,
+      "sanskrit": "इक्षुरापः पयो मूलं ताम्बूलं फलमौषधम् । भक्षयित्वाऽपिकर्तव्याःस्नानदानादिकाःक्रियाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 146,
+      "sanskrit": "दीपो भक्षयते ध्वान्तं कज्जलं च प्रसूयते । यदन्नं भक्ष्यते नित्यं जायते तादृशी प्रजा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 147,
+      "sanskrit": "वित्तंदेहि गुणान्वितेष मतिमन्नाऽन्यत्रदेहि क्वचित् । प्राप्तं वारिनिधेर्जलं घनमुचां माधुर्ययुक्तं सदा जीवाः स्थावरजड्गमाश्च सकला संजीव्य भूमण्डलं । भूयः पश्यतदेवकोटिगुणितंगच्छस्वमम्भोनिधिम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 148,
+      "sanskrit": "चाण्डालानां सहस्त्रैश्च सूरिभिस्तत्त्वदर्शिभिः । एको हि यवनः प्रोक्तो न नीचो यवनात्परः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 149,
+      "sanskrit": "तैलाभ्यड्गे चिताधूमे मैथुने क्षौरकर्मणि । तावद् भवति चाण्डालो यावत्स्नानं न चाचरेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 150,
+      "sanskrit": "अजीर्णे भेषजं वारि जार्णे वारि बलप्रदम् । भोजने चाऽमृतं वारि भोजनान्ते विषप्रदम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 151,
+      "sanskrit": "हतं ज्ञानं क्रियाहीनं हतश्चाऽज्ञानतो नरः । हतं निर्नायकं सैन्यं स्त्रियो नष्टा ह्यभर्तृकाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 152,
+      "sanskrit": "वृध्द्काले मृता भार्या बन्धुहस्ते गतं धनम् । भाजनं च पराधीनं स्त्रिः पुँसां विडम्बनाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 153,
+      "sanskrit": "अग्निहोत्रं विना वेदाः न च दानं विना क्रियाः । न भावेनविना सिध्दिस्तस्माद्भावो हि कारणम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 154,
+      "sanskrit": "न देवो विद्यते काष्ठे न पाषाणे न मृण्मये । भावे हि विद्यते देवस्तस्माद्भावो हि कारणम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 155,
+      "sanskrit": "काष्ठ-पाषाण-धातूनां कृत्वा भावेन सेवनम् । श्रध्दया च तया सिध्दिस्तस्य विष्णोः प्रसादतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 156,
+      "sanskrit": "शान्तितुल्यं तपो नास्ति न सन्तोषात्परं सुखम् । न तृष्णया परो व्याधिर्न च धर्मो दया परः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 157,
+      "sanskrit": "क्रोधो वैवस्वतो राहा तृष्णा वैतरणी नदी । विद्या कामदुधा धेनुः सन्तोषो नन्दनंवनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 158,
+      "sanskrit": "गुणो भूषयते रूपं शीलं भूषयते कुलम् । सिध्दिर्भूषयते वद्यां भोगी भूषयते धनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 159,
+      "sanskrit": "निर्गुणस्य हतं रूपं दुःशीलस्य हतं कुलम् । असिद्धस्य हता विद्या अभोगेन हतं धनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 160,
+      "sanskrit": "शुद्धं भूमिगतं तोयं शुद्धा नारी पतिव्रता । शुचिः क्षेमकरो राजा संतोषी ब्राह्मणः शुचिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 161,
+      "sanskrit": "असंतुष्टा द्विजा नष्टाः संतुष्टाश् च महीभृतः । सलज्जा गणिका नष्टाः निर्लज्जाश् च कुलाङ्गनाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 162,
+      "sanskrit": "किं कुलेन विशालेन विद्याहीनेन देहिनाम् । दुष्कुलीनो ऽपि विद्वांश् च देवैर् अपि सुपूज्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 163,
+      "sanskrit": "विद्वान् प्रशस्यते लोके विद्वान्सर्वत्र गौरवम् । विद्यया लभते सर्व विद्या सर्वत्र पूज्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 164,
+      "sanskrit": "रूपयौवनसंपन्ना विशालकुलसम्भवाः । विद्याहीना नशोभन्ते निर्गन्धा इवकिंशुकाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 165,
+      "sanskrit": "मांसभक्षैः सुरापानैः मूर्खैश्चाऽक्षरवर्जितैः । पशुभि पुरुषाकारर्भाराक्रान्ताऽस्ति मेदिनी॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 166,
+      "sanskrit": "अन्नहीना दहेद्राष्ट्रं मंत्रहीनश्च रिषीत्विजः । यजमानं दानहीनो नास्ति यज्ञसमो रिपुः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 167,
+      "sanskrit": "मुक्तिमिच्छासि चेत्तात ! विषयान् विषवत्त्यज । क्षमाऽऽर्जवं दया शौचं सत्यं पीयूषवत्पिब॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 168,
+      "sanskrit": "परस्परस्य मर्माणि ये भाषन्ते नराधमाः । त एव विलयं यान्ति वल्मीकोदरसर्पवत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 169,
+      "sanskrit": "गन्धः सुवर्णे फलभिक्षुदंडे- नाऽकारि पुष्पं खलु चन्दनस्य । विद्वान् धनी भूपतिदीर्घजीवी धातुः पुरा कोऽपि न बुध्दिदोऽभूत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 170,
+      "sanskrit": "सर्वौषधीनाममृतं प्रधानम् सर्वेषु सौख्येष्वशनं प्रधानम् । सर्वेन्द्रियाणां नयनं प्रधानं सर्वेषु गात्रेषु शिरः प्रधानम्।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 171,
+      "sanskrit": "दुतो न सञ्चरति खे न चलेच्च वार्ता । पुर्व न जल्पितमिदं न च सड्गमोऽस्ति । व्योम्नि स्थितं रविशाशग्रहणं प्रशस्तं जानाति यो द्विजवरः सकथं न विद्वान्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 172,
+      "sanskrit": "विद्यार्थी सेवकः पान्थः क्षुधार्तो भयकातरः । भाण्डारी प्रतिहारी च सप्त सुप्तान् प्रबोधयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 173,
+      "sanskrit": "अहिं नृपं च शार्दुलं बरटि बालकं तथा । परश्वानं च मूर्ख च सप्त सुप्तान्न बोधयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 174,
+      "sanskrit": "अर्थाधीताश्चयै र्वेदास्तथा शूद्रान्न भोजिनः । ते द्विजाः किं करिष्यन्ति निर्विषा इव पन्नगाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 175,
+      "sanskrit": "यस्मिन रुष्टे भयं नास्ति तुष्टे नैव धनागमः । निग्रहाऽनुग्रहोनास्ति स रुष्टः किं करिष्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 176,
+      "sanskrit": "निविषेणापि सर्पेण कर्तव्या महती फणा । विषमस्तु न चाप्यस्तु घटाटोप भयंकरः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 177,
+      "sanskrit": "प्रारर्द्यूतप्रसंगेन मध्यान्हे स्त्रीप्रसंगतः । रात्रौ चौरप्रसंगेन कालो गच्छति धीमताम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 178,
+      "sanskrit": "स्वहस्तग्रथिता माला स्वहस्ताद घृष्टचन्दनम् । स्वहस्तलिखितं शक्रस्यापि श्रियं हरेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 179,
+      "sanskrit": "इक्षुदंडास्तिलाः शुद्राः कान्ता कांचनमोदिनी । चन्दनं दधि ताम्बूलं मर्दनं गुणवर्ध्दनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 180,
+      "sanskrit": "दरिद्रता धीरतया विराजते । कुवस्त्रता शुभ्रतया विराजते ॥ कदन्नता चोष्णतया विराजते । कुरूपता शीलतया विराजते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 181,
+      "sanskrit": "अथ वृध्द चाणक्यस्योत्तरार्ध्दम् । धनहीनो न हीनश्च धनिकः स सुनिश्चयः । विद्यारत्नेन हीनो यः स हीनः सर्ववस्तुषु॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 182,
+      "sanskrit": "दृष्टिपुतं न्यसेत्पादं वस्त्रपूतं पिबेज्जलम् । शास्त्रपूतं वदेद्वाक्यं मनःपूतं समाचरेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 183,
+      "sanskrit": "सुखार्थी चेत्यजेद्विद्यां विद्यार्थी चेत्त्यजेत्सुखम् । सुखार्थीनः कुतो विद्या सुखं विद्यार्थिनः कुतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 184,
+      "sanskrit": "कवयः किं न पश्यन्ति कि न कुर्वन्ति योषितः । मद्यपाः किं न जल्पन्ति किंन खादन्ति वायसाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 185,
+      "sanskrit": "रंक करोति राजानं राजानं रंकमेवच । धनिनं निर्धनं चैव निर्धनं धनिनं विधिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 186,
+      "sanskrit": "लुब्धानां याचकः शत्रुमूर्खाणां बोधको रिपुः । जारस्त्रीणां पतिः शत्रुश्चौराणां चन्द्रमा रिपुः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 187,
+      "sanskrit": "येषां न विद्या न तपो न दानं न चापि शीलं न गुणो न धर्मः । ते मृत्युलोके भुवि भारभूता मनुष्यरूपेण मृगाश्चरन्ति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 188,
+      "sanskrit": "अन्तः सारविहीनानामुपदेशो न जायते । मलयाचलसंसर्गान्न वेणुश्चन्दनायते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 189,
+      "sanskrit": "यस्य नास्ति स्वयं प्रज्ञा शास्त्रं तस्य करोति किम् । लोचनाभ्यां विहीनस्य दर्पणः किं करिष्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 190,
+      "sanskrit": "दुर्जनं सज्जनं कर्तुमुपायो न हि भूतले । अपानं शतधा धौतं न श्रेष्ठमिन्द्रियं भवेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 191,
+      "sanskrit": "आप्तद्वेषाद्भवैन्मृत्युः परद्वेषाध्दनक्षयः । राजद्वेषाद्भवेन्नशो ब्रह्मद्वेषात्कुलक्षयः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 192,
+      "sanskrit": "वरं वनं व्याघ्रगजेन्द्रसेवितं द्रुमालयं पक्वफलाम्बुसेवनम् । तृणेषु शय्या शतजीर्णबल्कलं न बन्धुमध्ये धनहीनजीवनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 193,
+      "sanskrit": "विप्रो वृक्षस्तस्य मूलं च सन्ध्या वेदाः शाखा धर्मकर्माणि पत्रम् । तस्मात्‍ मूलं यत्नो रक्षणीयम् छिन्ने मूले नैव शाखा न पत्रम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 194,
+      "sanskrit": "माता च कमला देवी पिता देवो जनार्दनः । बान्धवा विष्णु भक्ताश्च स्वदेशे भुवनत्रयम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 195,
+      "sanskrit": "एकवृक्षे समारूढा नानावर्णा बिहंगमाः । प्रभाते दिक्षु दशसु का तत्र परिवेदना ?॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 196,
+      "sanskrit": "बुद्धिर् यस्य बलं तस्य निर्बुद्धेश् च कुतो बलम् । वने हस्ती मदोन्मत्तः शशकेन निपातितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 197,
+      "sanskrit": "का चिन्ता मम जीवने यदि हरिर् विश्वंभरो गीयते । नो चेद् अर्भकजीवनाय जननीस्तन्यं कथं निःसरेत् ॥ इत्यालोच्य मुहुर्मुहुर्यदुपते लक्ष्मीपते केवलम् । त्वत्पदाम्बुजसेवनेन सततं कालो मया नीयते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 198,
+      "sanskrit": "गीर्वाणवाणीषु विशिष्टबुध्दि- स्तथापि भाषान्तरलालुपोऽहम् । यथा सुधायाममरिषु सत्यां स्वर्गड्गनानामधरासवे रुचिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 199,
+      "sanskrit": "अनाद्दशगुणं पिस्टं पिस्टाद्दशगुणं पयः । पयसोऽष्टगुणं मांसं मांसाद्दशगुणं घृतम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 200,
+      "sanskrit": "शाकेन रोगा वर्ध्दते पयसो वर्ध्दते तनुः । घृतेन वर्ध्दते वीर्यं मांसान्मासं प्रवर्ध्दते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 201,
+      "sanskrit": "दातृत्वं प्रियवक्तृत्वं धीरत्वमुचितज्ञता । अभ्यासेन न लभ्यन्ते चत्वारः सहजा गुणाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 202,
+      "sanskrit": "आत्मवर्गं परित्यज्य परवर्गं समाश्रयेत् । स्वयमेव लयं याति यथा राज्यमधर्मतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 203,
+      "sanskrit": "हस्ती स्थूलतनुः सचांकुशवशः कि हस्तिमात्रेकुंशः । दीपे प्रज्वलिते प्रणश्यति तमः किं दीपमात्रं तमः ॥ वज्रेणापि हताः पतन्ति गिरयः किं वज्रमात्रन्नगाः । तेजो यस्य विराजते स बलवान्स्थूलेषुकः प्रत्ययः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 204,
+      "sanskrit": "कलोदश सहस्त्राणि हरिस्त्यजति मेदिनीम् । तदर्ध्दं जान्हवीतोयं तदर्ध्दं ग्रामदेवताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 205,
+      "sanskrit": "गृहासक्तस्य नो विद्या न दया मांस भोजिनः । द्रव्यलुब्धस्य नो सत्यं स्त्रैणस्य न पवित्रता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 206,
+      "sanskrit": "न दुर्जनः साधुदशामुपैति बहुप्रकारैरपि शिक्ष्यमाणः । आमूलसिक्तः पयसाघृतेन न निम्बवृक्षौमधुरत्वमेति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 207,
+      "sanskrit": "अन्तर्गतमलौ दुष्टः तीर्थस्नानशतैरपि । न शुध्दयति यथा भाण्डं सुरदा दाहितं च यत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 208,
+      "sanskrit": "न वेत्ति तो यस्य गुण प्रकर्ष स तं सदा निन्दति नाऽत्र चित्रम् । यथा किरती करिकुम्भलब्धां मुक्तां परित्यज्य बिभर्ति गुञ्जाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 209,
+      "sanskrit": "ये तु संवत्सरं पूर्ण नित्यं मौनेन भुंजते । युगकोटि सहस्त्रन्तु स्वर्गलोके महीयते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 210,
+      "sanskrit": "कामं क्रोधं तथा लोभं स्वादुश्रृंगारकौतुकम् । अतिनिद्राऽतिसेवा च विद्यार्थी ह्यष्ट वर्जयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 211,
+      "sanskrit": "अकृष्टफलमुलानि वनवासरितः सदा । कुरुतेऽहरहः श्राध्दमृषिर्विप्रः स उच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 212,
+      "sanskrit": "एकाहारेण सन्तुष्टः षट्कर्मनिरतः सदा । रीतुकालेऽभिगामी च स विप्रो द्विज उच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 213,
+      "sanskrit": "लौकिके कर्मणि रतः पशूनां परिपालकः । वाणिज्यकृषिकर्ता यः स विप्रो वैश्य उच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 214,
+      "sanskrit": "लाक्षादितैलनीलानां कौसुम्भमधुसर्पिषाम् । विक्रेता मद्यमांसानां स विप्रः शुद्र उच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 215,
+      "sanskrit": "परकार्यविहन्ता च दाम्भिकः स्वार्थसाधकः । छली द्वेषी मृदुक्रूरो विप्रो मार्जार उच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 216,
+      "sanskrit": "वापीकूपतडागानामारामसुरवेश्यनाम् । उच्छेदने निराशंकः स विप्रो म्लेच्छ उच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 217,
+      "sanskrit": "देवद्रव्यं गुरुद्रव्यं परदाराभिमर्षणम् । निर्वाहः सर्वभूतेषु विप्रश्चाण्डाल उच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 218,
+      "sanskrit": "देयं भोज्यधनं सुकृतिभिर्नो संचयस्तस्य व श्रीकर्णस्य बलेश्च विक्रमपतेरद्यापि कीर्तिः स्थिता । अस्माकं मधुदानभोगरहितं नष्टं चिरात्सचितं निर्वाणादिति नष्टपादयुगल घर्षन्यहो मक्षिकाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 219,
+      "sanskrit": "सानन्दं सदनं सुतास्तु सधियः कांता प्रियालापिनी इच्छापूर्तिधनं स्वयोषितिरतिः स्वाज्ञापराः सेवकाः आतिथ्यं शिवपूजनं प्रतिदिनं मिष्टान्नपानं गृहे साधोः सुड्गमुपासते च सततं धन्यो गृहस्थाश्रमः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 220,
+      "sanskrit": "आर्तेषु विप्रेषु दयान्वितश्चे- च्छ्रध्देण या स्वल्पमुपैति दानम् । अनन्तपारं समुपैति दानम् । यद्दीयते तन्न लभेद् द्विजेभ्यः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 221,
+      "sanskrit": "दाक्षिण्यं स्वजने दया परजने शाठ्यं सदा दुर्जने प्रीतिःसाधुजने स्मयः खलजने विद्वज्जने चार्जवम् । शौर्यं शत्रुजने क्षमा गुरुजने नारीजने धूर्तता इत्थं ये पुरुषा कलासु कुशलास्तेष्वे लोकस्थितिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 222,
+      "sanskrit": "हस्तौ दानविवर्जितौ श्रुतिपुटौ सारस्वतद्रोहिणौ नेत्रे साधुविलोकनेन रहिते पादौ न तीर्थं गतौ ॥ अन्यायार्जितवित्त पूर्णमुदरं गर्वेण तुड्गं शिरो । रे रे जंबुक मुञ्चमुञ्च सहसा नीचं सुनिन्द्यं वपुः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 223,
+      "sanskrit": "येषां श्रीमद्यशोदा सुतपदकमले नास्ति भक्तिर्नराणां येषामाभीरकन्याप्रियगुणकथने नानुरक्ता रसज्ञा । येषां श्रीकृष्णलीलाललितरसकथा सादरौनैव कर्णौ धिक्तांधिक्तांधिगेतांकथ यति सततं कीर्तनस्थोमॄदंगः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 224,
+      "sanskrit": "पत्रं नैव यदा करीरविटपे दोषो वसन्तस्य किं नोलूकोऽप्यवलोकते यदि दिवा सूर्यस्य किं दूषणं । वर्षा नैव पतन्ति चातकमुखे मेघस्य किं दूषणं । यत्पूर्व विधिना ललाटलिखितं तन्मार्जितुं कः क्षमः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 225,
+      "sanskrit": "सत्सङ्गाद भवति हि साधुता खलानां । साधूनां न हि खलसंगतेः खलत्वम् ॥ आमोदं कुसुमभवं मृदेव धत्ते मृदगन्धं नहि कुसुमानि धारयन्ति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 226,
+      "sanskrit": "साधूनां दर्शनं पुण्यं तीर्थीभूता हि साधवः । कालेन फलते तीर्थं सद्यः साधुसमागमः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 227,
+      "sanskrit": "विप्राऽस्मिन्नगरे महान् कथयकस्तालद्रुमाणां गणः को दाता रजको ददाति वसनं प्रातर्गृ हीत्वा निशि । को दक्षः परवित्तदारहरणे सर्वोऽपि दक्षो जनः कस्माज्जीवसि हे सखे विष कृमिन्यायेन जीवाम्यहम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 228,
+      "sanskrit": "न विप्रपादोदकपंकजानि न वेदशास्त्रध्वनिगर्जितानि । स्वाहास्वधाकारविवर्जितानि श्मशानतुल्यानिगृहाणि तानि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 229,
+      "sanskrit": "सत्यं माता पिता ज्ञानं धर्मो भ्राता दया सखा शांतिः पत्नी क्षमा पुत्रः षडेते ममबान्धवाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 230,
+      "sanskrit": "अनित्यानि शरिराणि विभवो नैव शाश्वतः । नित्यं सन्निहितो मृत्युः कर्तव्यो धर्मसंग्रहः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 231,
+      "sanskrit": "निमन्त्रणोत्सवा विप्रा गावो नवतृणोत्सवाः । पत्युत्साहयुता भार्या अहं कृष्ण ! रणोत्सवः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 232,
+      "sanskrit": "मातृवत्परदारेषु परद्रव्याणि लोष्ठवत् । आत्मवत्सर्वभूतानि यः पश्यति स पंडितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 233,
+      "sanskrit": "धर्मे तत्परता मुखे मधुरता दाने समुत्साहता मित्रेऽवंचकता गुरौ विनयता चित्तेऽतिगम्भीरता । आचारे शुचिता गुणे रसिकता शास्त्रेषु विज्ञातृता रूपे सुन्दरता शिवे भजनता त्वय्यस्तिभी राघवः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 234,
+      "sanskrit": "काष्ठं कल्पतरुः सुमेरुरचलश्चिन्तामणिः प्रस्तरः सूर्यस्तीव्रकरः शशीक्षयकरः क्षारोहि वारां निधिः । कामो नष्टतनुर्बलिदितिसुतो नित्यं पशुः कामगाः नैस्तांस्ते तुलयामि भो रघुपते कस्योपमादीयते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 235,
+      "sanskrit": "विद्या मित्रं प्रवासे च भार्या मित्र गृहे च । व्याधिस्तस्यौषधं मित्रं धर्मा मित्रं मृतस्य च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 236,
+      "sanskrit": "विनयं राजपुत्रेभ्यः पंडितेभ्यः सुभाषितम् । अनृतं द्यूतकारेभ्यः स्त्रीभ्यः शिक्षेत कैतवम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 237,
+      "sanskrit": "अनालोक्य व्ययं कर्ता अनाथः कलहप्रियः । आर्तः स्त्रीसर्वक्षेत्रेषु नरः शीघ्र विनश्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 238,
+      "sanskrit": "नाऽऽहारं चिन्तयेत्प्राज्ञो धर्ममेकं हि चिन्तयेत् । आहारो हि मनुष्याणां जन्मना सह जायते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 239,
+      "sanskrit": "धनधान्यप्रयोगेषु विद्यासंग्रहणे तथा । आहारे व्यवहारे च त्यक्तलज्जः सुखीभवेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 240,
+      "sanskrit": "जलबिन्दुनिपातेन क्रमशः पूर्यते घटः । स हेतु सर्वविद्यानां धर्मस्य च धनस्य च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 241,
+      "sanskrit": "वयसः परिणामेऽपि यः खलः खलः एव सः । सम्पक्वमपि माधुर्यं नापयातीन्द्रवारुणम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 242,
+      "sanskrit": "मुहूर्त्तं माप जीवेच्च नरः शुक्लेण कर्मणा । न कल्पमापि कष्टेन लोकद्वयविरोधिना॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 243,
+      "sanskrit": "गते शोको न कर्तव्यो भविष्यं नैव चिन्तयेत् । वर्तमानेन कालेन प्रवर्त्तन्ते विचक्षणाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 244,
+      "sanskrit": "स्वभावेन हि तुष्यन्ति देवाः सत्पुरुषाः पिता । ज्ञातयः स्नान-पानाभ्यां वाक्यदानेन पंडिताः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 245,
+      "sanskrit": "आयुः कर्म च वित्तञ्च विद्या निधनमेव च । पञ्चैतानि च सृज्यन्ते गर्भस्थस्यैव देहिनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 246,
+      "sanskrit": "अहो वत ! विचित्राणि चरितानि महात्मनाम् । लक्ष्मी तृणाय मन्यन्ते तद्भारेण नमन्ति च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 247,
+      "sanskrit": "यस्य स्नेहो भयं तस्य स्नेहो दुःखस्य भाजनम् । स्नेहमूलानि दुःखानि तानि त्यक्त्वा वसेत्सुखम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 248,
+      "sanskrit": "अनागतविधाता च प्रत्युत्पन्नमतिस्तथा । द् वावेतौ सुखमेधेते यद्भविष्यो विनश्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 249,
+      "sanskrit": "राज्ञधर्मणि धर्मिष्ठाः पापे पापाः समे समाः । राजानमनुवर्तन्ते यथा राजा तथा प्रजाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 250,
+      "sanskrit": "जीवन्तं मृतवन्मन्ये देहिनं धर्मवर्जितम् । मृतो धर्मेण संतुक्तो दीर्घजीवी न संशयः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 251,
+      "sanskrit": "धर्मार्थकाममोक्षाणां यस्यैकोऽपि न विद्यते । अजागलस्तनस्येव तस्य जन्म निरर्थकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 252,
+      "sanskrit": "दह्यमानाः सुतीब्रेण नीचाः परयशोऽग्निना । अशक्तास्तत्पदं गन्तुं ततो निन्दां प्रकुर्वते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 253,
+      "sanskrit": "बन्धाय विषयासङ्गं मुक्त्यै निर्विषयं मनः । मन एव मनुष्याणां कारणं बन्धमोक्षयोः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 254,
+      "sanskrit": "देहाभिमानगलिते ज्ञानेन परमात्मनः । यत्र यत्र मनो याति तत्र तत्र समाधयः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 255,
+      "sanskrit": "ईप्सितं मनसः सर्वं कस्य सम्पद्यते सुखम् । दैवायत्तं यतः सर्वं तस्मात्‍ संतोषमाश्रयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 256,
+      "sanskrit": "यथा धेनुसहस्त्रेषु वत्सो गच्छति मातरम् । तथा यच्च कृतं कर्म कर्तारमनुगच्छाति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 257,
+      "sanskrit": "अनवस्थितकार्यस्य न जने न वने सुखम् । जनो दहति संसर्गाद्वनं संगविवर्जनात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 258,
+      "sanskrit": "यत् खनित्वा खनित्रेण भुतले वारि विन्दति । तथा गुरुगतां विद्या शुश्रुषुरधिगच्छति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 259,
+      "sanskrit": "कर्मायत्तं फलं पुंसां बुध्दिः कर्मानुसारिणी । तथाऽपि सुधियश्चार्या सुविचार्यैव कुर्वते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 260,
+      "sanskrit": "एकाक्षरप्रदातारं यो गुरुं नाऽभिवन्दते । श्वानयोनिशतं भुक्त्वा चांडालेष्वभिजायते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 261,
+      "sanskrit": "युगान्ते प्रचलेन्मेरुः कल्पान्ते सप्त सागराः । साधवः प्रतिपन्नार्थान्न चलन्ति कदाचन॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 262,
+      "sanskrit": "पृथिव्यां त्रीणि रत्नानि अन्नमापः सुभाषितम् । मूढैः पाषाणखण्डॆषु रत्नसंख्या विधीयते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 263,
+      "sanskrit": "आत्मापराधवृक्षस्य फलान्येतानि देहिनाम् । दारिद्र्य-रोग-दुःखानि बन्धनव्यसनानि च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 264,
+      "sanskrit": "पुनर्वित्तम्पुनर्मित्रं पुनर्भार्या पुनर्मही । एतत्सर्वं पुनर्लभ्यं न शरीरं पुनः पुनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 265,
+      "sanskrit": "बहुनां चैव सत्त्वानां समवायो रिपुञ्जयः । वर्षन्धाराधरो मेघस्तृणैरपि निवार्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 266,
+      "sanskrit": "जलै तैलं खले गुह्यं पात्रे दानं मनागपि । प्राज्ञे शास्त्रं स्वयं याति विस्तारे वस्तुशक्तितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 267,
+      "sanskrit": "धर्माख्याने श्मशाने च रोगिणां या मतिर्भवेत् । सा सर्वदैव तिष्ठेच्चेत्को न मुच्येत बन्धनात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 268,
+      "sanskrit": "उत्पन्नपश्चात्तापस्य बुध्दिर्भवति यादृशी । तादृशी यदि पूर्वं स्यात्कस्य स्यान्न महोदयः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 269,
+      "sanskrit": "दाने तपसि शौर्यं वा विज्ञाने विनये नये । विस्मयो न हि कर्तव्यो बहुरत्ना वसुन्धरा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 270,
+      "sanskrit": "दरस्थोऽपि न दूरशो यो यस्य मनसि स्थितः । यो यस्य हृदये नास्ति समीपस्थोऽपि दूरतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 271,
+      "sanskrit": "यस्माच्च प्रियमिच्छेतु तस्य ब्रूयात्सदा प्रियम् । व्याधो मृगवधं गन्तुं गीतं गायति सुस्वरम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 272,
+      "sanskrit": "अत्यासन्ना विनाशाय दूरस्था न फलप्रदाः । सेव्यतां मध्यभागेन राजविह्निगुरुस्त्रियः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 273,
+      "sanskrit": "अग्निरापः स्त्रियो मूर्खाः सर्पो राजकुलानि च । नित्यं यत्नेन सेव्यानि सद्यः प्राणहराणि षट्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 274,
+      "sanskrit": "स जीवति गुणा यस्य यस्य धर्मः स जीवति । गुणधर्मविहीनस्य जीवितं निष्प्रयोजनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 275,
+      "sanskrit": "यदिच्छसि वशीकर्तुं जगदेकेन कर्मणा । पुरः पञ्चदशास्येभ्यो गां चरन्तीं निवारय॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 276,
+      "sanskrit": "प्रस्तवासदृशं वाक्यं प्रभावसदृशं प्रियम् । आत्मशक्तिसमं कोपं यो जानाति स पण्डितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 277,
+      "sanskrit": "एक एव पदार्थस्तु त्रिधा भवति वीक्षितः । कुणपंकामिनी मांसं योगिभिः कामिभिः श्वभिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 278,
+      "sanskrit": "सुसिध्दमौषधं धर्मं गृहच्छिद्रं च मैथुनम् । कुभुक्तं कुश्रुतं चैव मतिमान्न प्रकाशयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 279,
+      "sanskrit": "तावन्मौनेन नीयन्ते कोकिलैश्चैव वासराः । यावत्सर्वजनानन्ददायिनी वाक् प्रवर्तते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 280,
+      "sanskrit": "धर्मं धनं च धान्यं च गुरोर्वचनमौषधम् । सुगृहीतं च कर्त्तव्यमन्यथा तु न जीवति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 281,
+      "sanskrit": "त्यज दुर्जनसंसर्ग भज साधुसमागमम् । कुरु पुण्यमहोरात्रं स्मर नित्यमनित्यतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 282,
+      "sanskrit": "यस्य चितं द्रवीभूतं कृपया सर्वजन्तुषु । तस्य ज्ञानेन मोक्षेण किं जटाभस्मलेपनैः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 283,
+      "sanskrit": "एकमेवाक्षरं यस्तु गुरुः शिष्यं प्रबोधयेत् । पृथिव्यां नास्ति तद्द्रव्यं यद् दत्त्वा चानृणी भवेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 284,
+      "sanskrit": "खलानां कण्टकानां च द्विविधैव प्रतिक्रिया । उपानद् मुखभङ्गो वा दूरतैव विसर्जनम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 285,
+      "sanskrit": "कुचैलिनं दन्तमलोपधारिणां बह्वाशिनंनिष्ठुरभाषिणां च । सूर्योदये वाऽस्तमिते शयानं विमुञ्चति श्रीर्यदि चक्रपाणिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 286,
+      "sanskrit": "त्यजन्ति मित्राणि धनैर्विहीनं दाराश्च भृत्याश्च सुहृज्जनाश्च । तं चार्थवन्तं पुनराश्रयन्ते । ह्यर्थो हि लोके पुरुषस्य बन्धुः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 287,
+      "sanskrit": "अन्यायोपार्जितं द्रव्यं दश वर्षाणि तिष्ठति । प्राप्ते एकादशे वर्षे समूलं च विनश्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 288,
+      "sanskrit": "अयुक्तं स्वामिनो युक्तं युक्तं नीचस्य दूषणम् । अमृतं राहवे मृत्युर्विषं शंकरभूषणम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 289,
+      "sanskrit": "तद्भोजनं यद् द्विजभुक्तशेषं तत्सौहृदं यत्क्रियते परस्मिन् । सा प्राज्ञता या न करोति पापं दम्भं विना यः क्रियते पापं दम्भं विना यः क्रियते स धर्मः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 290,
+      "sanskrit": "मणिर्लुण्ठति पादाग्रे काचः शिरसि धार्यते । क्रय विक्रयवेलायां काचः काचो मणिर्मणिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 291,
+      "sanskrit": "अनन्तंशास्त्रं बहुलाश्च विद्याः अल्पं च कालो बहुविघ्नता च । यत्सारभूतं तदुपासनीयं, हंसो यथा क्षीरमिवम्बुमध्यात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 292,
+      "sanskrit": "दूरागतं पथि श्रान्तं वृथा च गृहमागतम् । अनर्चयित्वा यो भुङ्क्ते स वै चाण्डाल उच्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 293,
+      "sanskrit": "पठन्ति चतुरो वेदान् धर्मशास्त्राण्यनेकशः । आत्मानं नैव जानन्ति दवी पाकरसं यथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 294,
+      "sanskrit": "धन्या द्विजमयि नौका विपरीता भवार्णवे । तरन्त्यधोगताः सर्वे उपरिस्थाः पतन्त्यधः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 295,
+      "sanskrit": "अयममृतनिधानं नायकोऽप्यौषधीनां । अमृतमयशरीरः कान्तियुक्तोऽपि चन्द्रः ॥ भवति विगतरश्मिर्मण्डलं प्राप्य भानोः । परसदननिविष्टः को लघुत्वं न याति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 296,
+      "sanskrit": "अलिरयं नलिनीदलमध्यगः कमलिनीमकरन्दमदालसः । विधिवशात्परदेशमुपागतः कुटजपुष्परसं बहु मन्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 297,
+      "sanskrit": "पीतः क्रुध्देन तातश्चरणतलहता वल्लभो येन रोषा- दाबाल्याद्विप्रवर्यैः स्ववदनविवरे धार्यते वैरिणी में । गेहं मे छेदयन्ति प्रतिदिवसमुमाकान्तपूजानिमित्तं तस्मात्खिन्नासदात्हंद्विजकुलनिलयं नाथ युक्तं त्यजामि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 298,
+      "sanskrit": "बंधनानि खलु सन्ति बहूनि प्रेमरज्जुकृतबन्धनमन्यत् । दारुभेदनिपुणोऽपिषण्डघ्निर्निष्क्रियोभवति पंकजकोशे॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 299,
+      "sanskrit": "छिन्नोऽपि चंदनतरुर्न जहाति गन्धं वृध्दोऽपि वारणपतिर्न जहाति लीलाम् । यंत्रार्पितो मधुरतां न जहाति चेक्षुः क्षीणोऽपि न त्यजति शीलगुणान् कुलीनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 300,
+      "sanskrit": "उर्व्यां कोऽपि महीधरो लघुतरो दोर्भ्यां धृतो लीलया तेन त्वांदिवि भूतले च ससतं गोवर्धनी गीयसे । त्वां त्रैलोक्यधरं वहामि कुचयोरग्रेण तद् गण्यते किंवा केशव भाषणेन बहुनापुण्यैर्यशो लभ्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

@@ -1,78 +1,511 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "प्रथम अध्याय: त्रिविध दुःख निवृत्ति व २५ तत्त्व विवेक",
-  "chapterTitleEn": "Chapter 1: Cessation of Threefold Miseries & The 25 Principles",
-  "totalVersesText": "१० सूत्र",
-  "sections": [
+  "bookId": "samkhya_darshana",
+  "chapterNum": 1,
+  "titleHi": "सांख्य दर्शन — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%99%E0%A5%8D%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE",
+  "sourceTitle": "साङ्ख्यकारिका",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-24T09:13:30.402Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 71,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "श्लोक 1 - 10",
-      "sectionTitleHi": "त्रिविध दुःखों की आत्यंतिक निवृत्ति एवं प्रकृति-पुरुष विवेक",
-      "sectionTitleEn": "Section 1: Absolute Relief from Suffering through Discriminating Wisdom",
-      "tattvaBodhaHi": "अथ त्रिविधदुःखात्यन्तनिवृत्तिरत्यन्तपुरुषार्थः। प्रकृतिपुरुषविवेकात् कैवल्यसिद्धिः॥",
-      "tattvaBodhaEn": "Now, the complete and permanent cessation of the threefold suffering is the supreme purpose of life. Through discrimination between Consciousness and Nature, liberation is attained.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "ॐ अथ त्रिविधदुःखात्यन्तनिवृत्तिरत्यन्तपुरुषार्थः ॥ १ ॥",
-          "hindi": "आध्यात्मिक, आधिभौतिक और आधिदैविक—इन तीनों प्रकार के दुखों की आत्यंतिक (सदा-सदा के लिए) निवृत्ति ही मनुष्य का परम पुरुषार्थ (लक्ष्य) है।",
-          "english": "Now, the absolute and final termination of the threefold miseries (internal, external, and natural) is the supreme end of human existence."
-        },
-        {
-          "shlokaNum": 2,
-          "sanskrit": "न दृष्टात् तत्सिद्धिनिवृत्तेरप्यनुवृत्तिदर्शनात् ॥ २ ॥",
-          "hindi": "लौकिक (सांसारिक व औषधादि) उपायों से दुखों की आत्यंतिक निवृत्ति नहीं हो सकती, क्योंकि उनका असर खत्म होते ही दुख पुनः लौट आते हैं।",
-          "english": "Absolute cessation of suffering cannot be achieved by worldly means, for misery is seen to recur once temporary remedies cease."
-        },
-        {
-          "shlokaNum": 3,
-          "sanskrit": "मूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयः सप्त ।\nषोडशकस्तु विकारो न प्रकृतिर्न विकृतिः पुरुषः ॥ ३ ॥",
-          "hindi": "मूल प्रकृति किसी का विकार नहीं है। महत्तत्त्व (बुद्धि), अहंकार और पांच तन्मात्राएं—ये सात प्रकृति और विकृति दोनों हैं। सोलह (मन, १० इंद्रियाँ, ५ महाभूत) केवल विकार हैं। और \"पुरुष\" (आत्मा) न किसी की प्रकृति है और न विकृति।",
-          "english": "Primordial Nature is uncaused. The seven beginning with Intellect are both causes and effects. The sixteen are mere modifications. Purusha (Spirit) is neither cause nor effect."
-        },
-        {
-          "shlokaNum": 4,
-          "sanskrit": "दृष्टमनुमानमाप्तवचनं च सर्वप्रमाणसिद्धत्वात् ।\nत्रिविधं प्रमाणमिष्टं प्रमेयसिद्धिः प्रमाणाद्धि ॥ ४ ॥",
-          "hindi": "सत्य को जानने के तीन ही प्रमाण हैं: प्रत्यक्ष (इंद्रिय अनुभव), अनुमान (तर्क) और आप्तवचन (वेदों व ऋषियों के सत्य वचन)। इन्हीं से सत्य सिद्ध होता है।",
-          "english": "Direct perception, inference, and authentic testimony are the three accepted means of valid knowledge; for truth is established only through valid proof."
-        },
-        {
-          "shlokaNum": 5,
-          "sanskrit": "अतिदूरात् सामीप्यादिन्द्रियघातान्मनोऽनवस्थानात् ।\nसौक्ष्म्याद्व्यवधानादभिभवात्समानाभिहाराच्च ॥ ५ ॥",
-          "hindi": "कोई वस्तु विद्यमान होने पर भी बहुत दूर होने से, अत्यंत समीप होने से, इंद्रियों के दोष से, मन के चंचल होने से, अत्यंत सूक्ष्म होने से या ढकी होने से दिखाई नहीं देती।",
-          "english": "An existing reality may not be perceived owing to extreme distance, extreme proximity, sensory defect, mental distraction, subtlety, or obstruction."
-        },
-        {
-          "shlokaNum": 6,
-          "sanskrit": "सौक्ष्म्यात्तदनुपलब्धिर्नाभावात् कार्यतस्तदुपलब्धेः ।\nमहदादि तच्च कार्यं प्रकृतिसरूपं विरूपं च ॥ ६ ॥",
-          "hindi": "मूल प्रकृति की अनुपलब्धि उसके न होने के कारण नहीं, बल्कि उसकी अति सूक्ष्मता के कारण है; उसके कार्यों (बुद्धि, मन, संसार) को देखकर उसके अस्तित्व का ज्ञान होता है।",
-          "english": "The non-perception of Nature is due to its transcendent subtlety, not to its non-existence; for it is perceived through its cosmic effects."
-        },
-        {
-          "shlokaNum": 7,
-          "sanskrit": "असदकरणादुपादानग्रहणात् सर्वसंभवाभावात् ।\nशक्तस्य शक्यकरणात् कारणभावाच्च सत्कार्यम् ॥ ७ ॥",
-          "hindi": "सांख्य का सत्कार्यवाद: जो वस्तु पहले से कारण में विद्यमान नहीं है, वह कभी उत्पन्न नहीं हो सकती (जैसे बालू से तेल नहीं निकल सकता, तिल में तेल पहले से है)।",
-          "english": "The effect pre-exists in the cause (Satkaryavada): for what is non-existent cannot be brought into being; specific materials produce specific results."
-        },
-        {
-          "shlokaNum": 8,
-          "sanskrit": "संघातपरार्थत्वात् त्रिगुणादिविपर्ययादधिष्ठानात् ।\nपुरुषोऽस्ति भोक्तृभावात् कैवल्यार्थं प्रवृत्तेश्च ॥ ८ ॥",
-          "hindi": "शरीर और मन संघात (समूह) हैं जो दूसरे के लिए हैं; इसलिए इनके परे एक \"पुरुष\" (चेतन आत्मा) अवश्य है जो इनका साक्षी, भोक्ता और कैवल्य (मोक्ष) का अधिकारी है।",
-          "english": "Purusha (Spirit) exists: because composite objects are meant for another; because there must be a conscious controller, witness, and aspirant for liberation."
-        },
-        {
-          "shlokaNum": 9,
-          "sanskrit": "तस्माच्च विपर्यासात् सिद्धं साक्षित्वमस्य पुरुषस्य ।\nकैवल्यं माध्यस्थ्यं द्रष्टृत्वमकर्तृभावश्च ॥ ९ ॥",
-          "hindi": "प्रकृति के तीनों गुणों से भिन्न होने के कारण यह सिद्ध होता है कि पुरुष केवल साक्षी, शुद्ध, मध्यस्थ, द्रष्टा और वास्तव में अकर्ता (कर्मों से अलिप्त) है।",
-          "english": "Hence from its distinction from the Gunas, it is established that the Purusha is the witness, solitary, neutral, seer, and non-agent."
-        },
-        {
-          "shlokaNum": 10,
-          "sanskrit": "प्रकृतेः सुकुमारतरं न किञ्चिदस्तीति मे मतिर्भवति ।\nया दृष्टास्मीति पुनर्न दर्शनमुपैति पुरुषस्य ॥ १० ॥",
-          "hindi": "प्रकृति से अधिक लज्जावती और सुकुमार कोई नहीं है; जो एक बार \"पुरुष ने मुझे देख और समझ लिया है\" ऐसा जान लेने पर उस आत्मज्ञानी के सामने फिर कभी बंधन बनकर नहीं आती।",
-          "english": "Nothing is more modest and subtle than Nature; once she realizes \"I have been recognized by Spirit\", she never again presents herself to the enlightened seer."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "दु:खत्रयाभिघाताज्जिज्ञासा तदपघातके हेतौ । दृष्टे साऽपार्था चेन्नैकान्तात्यन्ततोऽभावात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "दृष्टवदानुश्रविक: स ह्यविशुद्धिक्षयातिशययुक्त: । तद्विपरीत: श्रेयान् व्यक्ताव्यक्तज्ञविज्ञानात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "मूलप्रकृतिरविकृतिर्महदाद्या: प्रकृतिविकृतय: सप्त । षोडशकस्तु विकारो न प्रकृतिर्न विकृति: पुरुष:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "दृष्टमनुमानमाप्तवचनं च सर्वप्रमाणसिद्धत्वात् । त्रिविधं प्रमाणमिष्टं प्रमेयसिद्धि: प्रमाणाद्धि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "प्रतिविषयाध्यवसायो दृष्टं त्रिविधमनुमानमाख्यातम् । तल्लिङ्गलिङ्गिपूर्वकमाप्तश्रुतिराप्तवचनं तु ॥। ५ ॥ सामान्यतस्तु दृष्टादतीन्द्रियाणां प्रतीतिरनुमानात् । तस्मादपि चासिद्धं परोक्षमाप्तागमात्सिद्धम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "अतिदूरात् सामीप्यादिन्द्रियघातान्मनोऽनवस्थानात् । सौक्ष्म्याद्व्यवधानादभिभवात् समानाभिहाराच्च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "सौक्ष्म्यात्तदनुपलब्धिर्नाभावात् कार्यतस्तदुपलब्धे: । महदादि तच्च कार्यं प्रकृतिसरूपं विरूपं च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "असदकरणादुपादानग्रहणात् सर्वसम्भवाभावात् । शक्तस्य शक्यकरणात् कारणभावाच्च सत्कार्यम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "हेतुमदनित्यमव्यापि सक्रियमनेकमाश्रितं लिंङ्गम् । सावयवं परतन्त्रं व्यक्तं विपरीतमव्यक्तम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "त्रिगुणमविवेकि विषय: सामान्यमचेतनं प्रसवधर्मि । व्यक्तं तथा प्रधानं तद्विपरीतस्तथा च पुमान्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "प्रीत्यप्रीतिविषादात्मका: प्रकाशप्रवृत्तिनियमार्था: । अन्योन्याभिभवाश्रयजननमिथुनवृत्तयश्च गुणा:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "सत्त्वं लघु प्रकाशकमिष्टमुपष्टम्भकं चलं च रज: । गुरु वरणकमेव तम: प्रदीपवच्चार्थतो वृत्ति:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "अविवेक्यादे: सिद्धिस्त्रैगुण्यात् तद्विपर्ययाभावात् । कारणगुणात्मकत्वात् कार्यस्याव्यक्तमपि सिद्धम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "भेदानां परिमाणात् समन्वयात् शक्तित: प्रवृत्तेश्च । कारणकार्यविभागादविभागाद् वैश्वरूप्यस्य॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "कारणमस्त्यव्यक्तं प्रवर्तते त्रिगुणत: समुदयाच्च । परिणामत: सलिलवत् प्रतिप्रतिगुणाश्रयविशेषात्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "संघातपरार्थत्वात् त्रिगुणादिविपर्यादधिष्ठानात् । पुरुषोऽस्ति भोक्तृभावात् कैवल्यार्थं प्रवृत्तेश्च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "जननमरणकरणानां प्रतिनियमादयुगपत्प्रवृत्तेश्च । पुरुषबहुत्वं सिद्धं त्रैगुण्यविपर्ययाच्चैव॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "तस्माच्च विपर्यासात् सिद्धं साक्षित्वमस्य पुरुषस्य । कैवल्यं माध्यस्थ्यं द्रष्टृत्वमकर्तृभावश्च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "तस्मात्तत्संयोगादचेतनं चेतनावदिव लिङ्गम् । गुणकर्तृत्वेऽपि तथा कर्तेव भवत्युदासीन:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "पुरुषस्य दर्शनार्थं कैवल्यार्थं तथा प्रधानस्य । पङ्ग्वन्धवदुभयोरपि संयोगस्तत्कृत: सर्ग:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "प्रकृतेर्महांस्ततोऽहंकारस्तस्माद् गणश्च षोडशक: । तस्मादपि षोडशकात् पञ्चभ्य: पञ्चभूतानि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "अध्यवसायो बुद्धिर्धर्मो ज्ञानं विराग ऐश्वर्यम् । सात्त्विकमेतद्रूपं तामसमस्माद्विपर्यस्तम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "अभिमानोऽहंकार: तस्माद्विविध: प्रवर्तते सर्ग: । एकादशकश्च गणस्तन्मात्रपञ्चकश्चैव॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "सात्त्विक एकादशक: प्रवर्तते वैकृतादहंकारात् । भूतादेस्तन्मात्र: स तामसस्तैजसादुभयम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "बुद्धीन्द्रियाणि चक्षु:श्रोत्रघ्राणरसनत्वगाख्यानि । वाक्पाणिपादपायूपस्थानि कर्मेन्द्रियाण्याहु:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "उभयात्मकमत्र मन: सङ्कल्पमिन्द्रियं च साधर्म्यात् । गुणपरिणामविशेषान्नानात्वं बाह्यभेदाश्च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "रूपादिषु पञ्चानामालोचनमात्रमिष्यते वृत्ति: । वचनादानविहरणोत्सर्गानन्दाश्च पञ्चानाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "स्वालक्षण्यं वृत्तिस्त्रयस्य सैषा भवत्यसामान्या । सामान्यकरणवृत्ति: प्राणाद्या वायव: पञ्च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "युगपच्चतुष्टयस्य तु वृत्ति: क्रमशश्च तस्य निर्दिष्टा । दृष्टे तथाप्यदृष्टे त्रयस्य् तत्पूर्विका वृत्ति:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "स्वां स्वां प्रतिपद्यन्ते परस्पराकूतहेतुकां वृत्तिम् । पुरुषार्थ एव हेतुर्न केनचित् कार्यते करणम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "करणं त्रयोदशविधं तदाहरणधारणप्रकाशकरम् । कार्यं च तस्य दशधाऽऽहार्यं धार्यं प्रकाश्यं च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "अन्त:करणं त्रिविधं दशधा बाह्यं त्रयस्य विषयाख्यम् । साम्प्रतकालं बाह्यं त्रिकालमाभ्यन्तरं करणम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "बुद्धिन्द्रियाणि तेषां पञ्च विशेषाविशेषविषयाणि । वाग्भवति शब्दविषया शेषाणि तु पञ्चविषयाणि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "सान्त:करणा बुद्धि: सर्वं विषयमवगाहते यस्मात् । तस्मात् त्रिविधं करणं द्वारि द्वाराणि शेषाणि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "एते प्रदीपकल्पा: परस्परविलक्षणा गुणविशेषा: । कृत्स्नं पुरुषस्यार्थं प्रकाश्य बुद्धौ प्रयच्छन्ति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "सर्वं प्रत्युपभोगं यस्मात् पुरुषस्य साधयति बुद्धि: । सैव च विशिनष्टि पुन: प्रधानपुरुषान्तरं सूक्ष्मम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "तन्मात्राण्यविशेषास्तेभ्यो भूतानि पञ्च पञ्चभ्य: । एते स्मृता विशेषा: शन्ता घोराश्च मूढाश्च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "सूक्ष्मा मातापितृजा: सह प्रभूतैस्त्रिधा विशेषा: स्यु: । सूक्ष्मास्तेषां नियता मातापितृजा निवर्तन्ते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "पूर्वोत्पन्नमसक्तं नियतं महदादिसूक्ष्मपर्यन्तम् । संसरति निरुपभोगं भावैरधिवासितं लिङ्गम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "चित्रं यथाऽऽश्रयमृते स्थाण्वादिभ्यो विना यथाच्छाया । तद्वद्विना विशेषैर्न तिष्ठति निराश्रयं लिङ्गम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "पुरुषार्थहेतुकमिदं निमित्तनैमित्तिकप्रसङ्गेन । प्रकृतेर्विभुत्वयोगान्नटवद् व्यवतिष्ठते लिङ्गम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "सांसिद्धिकाश्च भावा: प्राकृतिका वैकृताश्च धर्माद्या: । दृष्टा: करणाश्रयिण: कार्याश्रयिणश्च कललाद्या:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "धर्मेण गमनमूर्ध्वं गमनमधस्ताद् भवत्यधर्मेण । ज्ञानेन चापवर्गो विपर्ययादिष्यते बन्ध:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "वैराग्यात् प्रकृतिलय: संसारो भवति राजसाद् रागात् । ऐश्वर्यादविघातो विपर्ययात्तद्विपर्यास:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "एष प्रत्ययसर्गो विपर्ययाशक्तितुष्टिसिद्ध्याख्य: । गुणवैषम्यविमर्दात् तस्य च भेदास्तु पञ्चाशत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "पञ्च विपर्ययभेदा भवन्त्यशक्तिश्च करणवैकल्यात् । अष्टाविंशतिभेदा तुष्टिर्नवधाऽष्टधा सिद्धि:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "भेदस्तमसोऽष्टविधो मोहस्य च दशविधो महामोह: । तामिस्रोऽष्टादशधा तथा भवत्यन्धतामिस्र:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "एकादशेन्द्रियवधा: सह बुद्धिवधैरशक्तिरुद्दिष्टा । सप्तदश वधा बुद्धेर्विपर्ययात् तुष्टिसिद्धीनाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "आध्यात्मिक्यश्चतस्र: प्रकृत्युपादानकालभाग्याख्या: । बाह्या विषयोपरमात् पञ्च च नव तुष्टयोऽभिमता:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "ऊह: शब्दोऽध्ययनं दु:खविघातास्त्रय: सुहृत्प्राप्ति: । दानं च सिद्धयोऽष्टौ सिद्धे: पूर्वोऽङ्कुशस्त्रिविध:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "न विना भावैर्लिङ्गं न विना लिङ्गेन भावनिर्वृत्ति: । लिङ्गाख्यो भावाख्यस्तस्माद् द्विविध: प्रवर्तते सर्ग:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "अष्टविकल्पो दैवस्तैर्यग्योनश्च पञ्चधा भवति । मानुषकश्चैकविध: समासतो भौतिक: सर्ग:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "उर्ध्वं सत्त्वविशालस्तमोविशालश्च मूलत: सर्ग: । मध्ये रजोविशालो ब्रह्मादिस्तम्बपर्यन्त:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "तत्र जरामरणकृतं दु:खं प्राप्नोति चेतन: पुरुष: । लिङ्गस्याविनिवृत्तेस्तस्माद् दु:खं स्वभावेन॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "इत्येष प्रकृतिकृतो महदादिविशेषभूतपर्यन्त: । प्रतिपुरुषविमोक्षार्थं स्वार्थ इव परार्थ आरम्भ:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "वत्सविवृद्धिनिमित्तं क्षीरस्य यथा प्रवृत्तिरज्ञस्य । पुरुषविमोक्षनिमित्तं तथा प्रवृत्ति: प्रधानस्य॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "औत्सुक्यविनिवृत्यर्थं यथा क्रियासु प्रवर्तते लोक: । पुरुषस्य विमोक्षार्थं प्रवर्तते तद्वदव्यक्तम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "रङ्गस्य दर्शयित्वा निवर्तते नर्तकी यथा नृत्यात् । पुरुषस्य तथाऽत्मानं प्रकाश्य विनिवर्तते प्रकृति:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "नानाविधैरुपायैरुपकारिण्यनुपकारिण: पुंस: । गुणवत्यगुणस्य सत: तस्यार्थमपार्थकं चरति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "प्रकृते: सुकुमारतरं न किञ्चिदस्तीति मे मतिर्भवति । या दृष्टाऽस्मीति पुनर्न दर्शनमुपैति पुरुषस्य॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "तस्मान्न बध्यतेऽद्धा न मुच्यते नापि संसरति कञ्चित् । संसरति बध्यते मुच्यते च नानाश्रया प्रकृति:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "रूपै: सप्तभिरेव तु बध्नात्यात्मानमात्मना प्रकृति: । सैव च पुरुषार्थं प्रति विमोचयत्येकरूपेण॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "एवं तत्वाभ्यास्यान्नास्मि न मे नाहमित्यपरिशेषम् । अविपर्ययाद्विशुद्धं केवलमुत्पद्यते ज्ञानम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "तेन निवृत्तप्रसवामर्थवशात् सप्तरूपविनिवृत्ताम् । प्रकृतिं पश्यति पुरुष: प्रेक्षकवदवस्थित: स्वस्थ:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "रङ्गस्थ इत्युपेक्षक एको दृष्टाहमित्युपरमत्यन्या । सति संयोगेऽपि तयो: प्रयोजनं नास्ति सर्गस्य॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "सम्यग्ज्ञानाधिगमाद् धर्मादीनामकारणप्राप्तौ । तिष्ठति संस्कारवशाच् चक्रभ्रमिवद् धृतशरीर:॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "प्राप्ते शरीरभेदे चरितार्थत्वात् प्रधानविनिवृतौ । ऐकान्तिकमात्यन्तिकमुभयं कैवल्यमाप्नोति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "पुरुषार्थज्ञानमिदं गुह्यं परमर्षिणा समाख्यातम् । स्थित्युत्पत्तिप्रलयाश्चिन्त्यन्ते यत्र भूतानाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "एतत्पवित्रमग्र्यं मुनिरासुरयेऽनुकम्पया प्रददौ । आसुरिरपि पञ्चशिखाय तेन च बहुधा कृतं तन्त्रम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "शिष्यपरम्परयाऽऽगतमीश्वरकृष्णेन चैतदार्यादिभि: । संक्षिप्तमार्यमतिना सम्यग्विज्ञाय सिद्धान्तम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "सप्तत्यां किल येऽर्थास्तेऽर्था: कृत्स्नस्य षष्टितन्त्रस्य । आख्यायिकाविरहिता: परवादविवर्जिताश्चापि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }

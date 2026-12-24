@@ -1,24 +1,105 @@
 {
-  "chapterIndex": 1,
-  "chapterTitleHi": "भविष्य पुराण",
-  "chapterTitleEn": "Bhavishya Purana",
-  "totalVersesText": "पावन पाठ",
-  "sections": [
+  "bookId": "bhavishya_purana",
+  "chapterNum": 1,
+  "titleHi": "भविष्य पुराण — अध्याय 1",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+  "sourceTitle": "भविष्यपुराणम्",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "fetchedAt": "2026-12-24T09:13:18.731Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 13,
+  "shlokas": [
     {
-      "sectionIndex": 1,
-      "verseRange": "खण्ड 1",
-      "sectionTitleHi": "भविष्य पुराण",
-      "sectionTitleEn": "Bhavishya Purana",
-      "tattvaBodhaHi": "भविष्य पुराण में सूर्यदेव की उपासना, सोलह संस्कार, वर्ण-आश्रम धर्म, व्रत-त्योहार और आने वाले युगों का वर्णन है।",
-      "tattvaBodhaEn": "Bhavishya Purana details Sun worship, sixteen samskaras, sacred festivals, and prophecies of future ages.",
-      "verses": [
-        {
-          "shlokaNum": 1,
-          "sanskrit": "आदित्यस्य नमस्कारान् ये कुर्वन्ति दिने दिने। जन्मान्तरसहस्रेषु दारिद्र्यं नोपजायते॥",
-          "hindi": "जो प्रतिदिन भगवान सूर्य को नमस्कार करते हैं, उन्हें हजारों जन्मों तक दरिद्रता नहीं आती।",
-          "english": "Those who offer salutations to Lord Surya daily never suffer poverty across thousands of births."
-        }
-      ]
+      "shlokaNum": 1,
+      "sanskrit": "{{header | title = | author = वेदव्यासः | translator = | section = | previous = | next = | year = | notes = }}॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "type=fulltext prefix=भविष्यपुराणम् break=no width=10 searchbuttonlabel=भविष्यपुराणम् शोधः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "१. पर्व १ (ब्राह्मपर्व)॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "२.१. पर्व २ (मध्यमपर्व)/भागः १॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "२.२. पर्व २ (मध्यमपर्व)/भागः २॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "२.३. पर्व २ (मध्यमपर्व)/भागः ३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "३.१. पर्व ३ (प्रतिसर्गपर्व)/खण्डः १॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "३.२. पर्व ३ (प्रतिसर्गपर्व)/खण्डः २॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "३.३. पर्व ३ (प्रतिसर्गपर्व)/खण्डः ३॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "३.४. पर्व ३ (प्रतिसर्गपर्व)/खण्डः ४॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "४. पर्व ४ (उत्तरपर्व)॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "श्री भविष्यमहापुराणस्य एकल फाईल स्रोतः-॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "[https://drive.google.com/drive/folders/0BxohHGWivCd7ZG1KNkZNSmNhREk?usp=sharing भविष्य पुराणम्]॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
   ]
 }
