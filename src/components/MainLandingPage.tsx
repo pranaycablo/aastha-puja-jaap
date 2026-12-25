@@ -557,75 +557,59 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               <span className="text-xl">🧭</span>
               <h3 className="text-sm sm:text-base font-black text-amber-950">
                 {isHi
-                  ? (hasUserDetailsForKundali ? <><span data-no-translit="true">{userProfile.name}</span> का आज का व्यक्तिगत राशिफल</> : 'आज का व्यक्तिगत दैनिक राशिफल')
-                  : (hasUserDetailsForKundali ? <><span data-no-translit="true">{userProfile.name}</span>'s Daily Horoscope</> : "Today's Daily Horoscope")}
+                  ? (hasUserDetailsForKundali ? <><span data-no-translit="true">{userProfile.name}</span> का आज का राशिफल</> : 'आज का राशिफल')
+                  : (hasUserDetailsForKundali ? <><span data-no-translit="true">{userProfile.name}</span>'s Daily Horoscope</> : "Today's Horoscope")}
               </h3>
             </div>
             {(dailySolution.sanatanDateHi || dailySolution.sanatanDateEn) && (
-              <p className="text-[11px] font-black text-orange-800 bg-amber-100/80 border border-amber-300/80 rounded-lg px-2 py-0.5 inline-block mt-1">
+              <p className="text-[11px] font-bold text-orange-800 bg-amber-100/80 border border-amber-300/80 rounded-lg px-2 py-0.5 inline-block mt-1">
                 🪔 {isHi ? dailySolution.sanatanDateHi : dailySolution.sanatanDateEn}
               </p>
             )}
-            <p className="text-xs text-amber-900 font-bold mt-0.5 flex items-center gap-1.5 flex-wrap">
-              <span>{displayDate}</span>
-              {hasUserDetailsForKundali && (
-                <>
-                  <span>•</span>
-                  <span className="px-2 py-0.5 rounded-full bg-orange-100 text-orange-950 border border-orange-300 font-black leading-snug">
-                    {selectedRashiNum !== undefined
-                      ? (isHi ? 'चयनित राशि:' : 'Selected Sign:')
-                      : (isHi ? 'जन्म राशि:' : 'Birth Moon Sign:')}{' '}
-                    {displayRashi}
-                  </span>
-                  {displayNaamRashi && (
-                    <span className="px-2 py-0.5 rounded-full bg-rose-100 text-rose-950 border border-rose-300 font-black leading-snug">
-                      {isHi ? 'नाम राशि:' : 'Name Sign:'} {displayNaamRashi}
-                    </span>
-                  )}
-                  <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300 font-bold leading-snug">
-                    {displayLagna}
-                  </span>
-                  <span className="px-2 py-0.5 rounded-full bg-purple-100 text-purple-950 border border-purple-300 font-bold leading-snug">
-                    {isHi
-                      ? `मूलांक ${dailySolution.moolank} • भाग्यांक ${dailySolution.bhagyank}`
-                      : `Birth No. ${dailySolution.moolank} • Destiny No. ${dailySolution.bhagyank}`}
-                  </span>
-                </>
-              )}
-            </p>
           </div>
 
           <div className="flex items-center gap-1.5 self-start sm:self-auto flex-wrap">
-            <span className="text-xs font-black px-2.5 py-0.5 rounded-full bg-emerald-700 text-white shadow-2xs">
-              {isHi
-                ? `${dailySolution.dayScorePercent}% शुभ प्रभाव`
-                : `${dailySolution.dayScorePercent}% Auspicious`}
-            </span>
+            {hasUserDetailsForKundali && (
+              <button
+                type="button"
+                onClick={() => setShowAllRashiStrip((v) => !v)}
+                className="text-xs font-bold text-orange-900 bg-white border border-amber-300 hover:bg-amber-100 px-2.5 py-0.5 rounded-full transition-all cursor-pointer"
+              >
+                {isHi ? (showAllRashiStrip ? 'बंद करें ▴' : 'राशि चुनें ▾') : (showAllRashiStrip ? 'Hide ▴' : 'Choose Sign ▾')}
+              </button>
+            )}
             <button
               type="button"
               onClick={onOpenAajKaDin}
-              className="text-xs font-bold text-amber-900 bg-amber-200/80 hover:bg-amber-300 px-2 py-0.5 rounded-full border border-amber-300 transition-all cursor-pointer"
+              className="text-xs font-bold text-amber-900 bg-amber-200/80 hover:bg-amber-300 px-2.5 py-0.5 rounded-full border border-amber-300 transition-all cursor-pointer"
             >
-              {isHi ? 'पूर्ण पंचांग ➔' : 'Full Panchang ➔'}
+              {isHi ? 'पंचांग ➔' : 'Panchang ➔'}
             </button>
           </div>
         </div>
 
-        {/* 12 RASHI SELECTOR STRIP — Collapsed by default when user has their own Rashi */}
-        {hasUserDetailsForKundali && !showAllRashiStrip ? (
-          <div className="flex items-center justify-between gap-2 relative z-10">
-            <span className="text-[11px] font-bold text-orange-900">
-              {isHi ? '✨ आपका दैनिक राशिफल' : '✨ Showing your sign'}
-            </span>
-            <button
-              type="button"
-              onClick={() => setShowAllRashiStrip(true)}
-              className="text-[11px] font-bold text-orange-800 bg-white/90 border border-amber-300 px-2.5 py-0.5 rounded-full hover:bg-amber-100 cursor-pointer"
-            >
-              {isHi ? 'अन्य राशि देखें ▾' : 'Other sign ▾'}
-            </button>
-          </div>
-        ) : (
+        {/* DIRECTLY VISIBLE NEWSPAPER-STYLE RASHIFAL + ANK BHAVISHYAFAL (NO EXTRA CLICK) */}
+        <StructuredRashifalCards
+          hasUserDetails={Boolean(userProfile?.name?.trim()) && hasUserDetailsForKundali}
+          onOpenProfileSetup={onOpenProfileSetup}
+          displayRashi={displayRashi}
+          rashiNum={
+            selectedRashiNum ||
+            ALL_RASHIS_LIST.find((r) => dailySolution.userRashiHi?.includes(r.nameHi))?.num ||
+            1
+          }
+          displayDate={displayDate}
+          weekdayNameHi={dailySolution.weekdayNameHi}
+          weekdayNameEn={dailySolution.weekdayNameEn}
+          displayShortColor={displayShortColor}
+          luckyNumber={dailySolution.luckyNumber}
+          luckyColorHex={dailySolution.luckyColorHex}
+          defaultMoolank={dailySolution.moolank || 1}
+          dailyActionHi={dailySolution.dailyDaanSevaHi}
+        />
+
+        {/* 12 RASHI SELECTOR STRIP — only visible when user clicks 'राशि चुनें' */}
+        {hasUserDetailsForKundali && showAllRashiStrip && (
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none relative z-10">
             {hasUserDetailsForKundali && (
               <button
@@ -908,24 +892,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               </div>
             )}
 
-            <StructuredRashifalCards
-              hasUserDetails={Boolean(userProfile?.name?.trim()) && hasUserDetailsForKundali}
-              onOpenProfileSetup={onOpenProfileSetup}
-              displayRashi={displayRashi}
-              rashiNum={
-                selectedRashiNum ||
-                ALL_RASHIS_LIST.find((r) => dailySolution.userRashiHi?.includes(r.nameHi))?.num ||
-                1
-              }
-              displayDate={displayDate}
-              weekdayNameHi={dailySolution.weekdayNameHi}
-              weekdayNameEn={dailySolution.weekdayNameEn}
-              displayShortColor={displayShortColor}
-              luckyNumber={dailySolution.luckyNumber}
-              luckyColorHex={dailySolution.luckyColorHex}
-              defaultMoolank={dailySolution.moolank || 1}
-              dailyActionHi={dailySolution.dailyDaanSevaHi}
-            />
+            {/* StructuredRashifalCards is now displayed directly on the home screen above */}
 
             {hasUserDetailsForKundali && dailySolution.navataraGuidanceHi && (
               <div className="p-2 rounded-xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200 text-[11px] text-emerald-950 font-medium">
