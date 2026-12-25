@@ -125,9 +125,9 @@ export async function generateStatusCardPngBlob(
   ctx.fill();
 
   ctx.fillStyle = '#FFFFFF';
-  ctx.font = 'bold 28px sans-serif';
+  ctx.font = 'bold 34px sans-serif';
   ctx.textAlign = 'center';
-  ctx.fillText(`✦ ${payload.weekdayName} ✦`, W / 2, 105);
+  ctx.fillText(`✦ ${payload.weekdayName} ✦`, W / 2, 108);
 
   // Centered Complete Deity Image with soft golden frame
   const imgBoxSize = 480;
@@ -177,10 +177,10 @@ export async function generateStatusCardPngBlob(
   ctx.roundRect(imgX - 8, imgY - 8, imgBoxSize + 16, imgBoxSize + 16, 44);
   ctx.stroke();
 
-  // Deity Name
+  // Deity Name (larger & bolder for WhatsApp Status)
   ctx.fillStyle = '#7C2D12';
-  ctx.font = 'bold 48px sans-serif';
-  ctx.fillText(payload.deityName, W / 2, 704);
+  ctx.font = 'bold 56px sans-serif';
+  ctx.fillText(payload.deityName, W / 2, 708);
 
   // Ornate divider
   const divGrad = ctx.createLinearGradient(180, 0, W - 180, 0);
@@ -190,26 +190,26 @@ export async function generateStatusCardPngBlob(
   ctx.strokeStyle = divGrad;
   ctx.lineWidth = 2;
   ctx.beginPath();
-  ctx.moveTo(180, 728);
-  ctx.lineTo(W - 180, 728);
+  ctx.moveTo(180, 732);
+  ctx.lineTo(W - 180, 732);
   ctx.stroke();
 
-  // Mantra (wrapped safely)
+  // Mantra (bigger & crisper)
   ctx.fillStyle = '#9A3412';
-  ctx.font = 'bold 31px serif';
-  const mantraLines = wrapTextLines(ctx, `"${payload.mantraText}"`, W - 150).slice(0, 2);
-  let yCursor = 776;
+  ctx.font = 'bold 36px serif';
+  const mantraLines = wrapTextLines(ctx, `"${payload.mantraText}"`, W - 130).slice(0, 2);
+  let yCursor = 782;
   for (const mLine of mantraLines) {
     ctx.fillText(mLine, W / 2, yCursor);
-    yCursor += 42;
+    yCursor += 46;
   }
 
   // Luminous Cream Card Panel for Dedication + Blessing + User Name
-  const panelX = 76;
-  const panelY = Math.max(yCursor + 10, 836);
-  const panelW = W - 152;
-  const panelH = 278;
-  ctx.fillStyle = 'rgba(255, 255, 255, 0.78)';
+  const panelX = 64;
+  const panelY = Math.max(yCursor + 12, 840);
+  const panelW = W - 128;
+  const panelH = 300;
+  ctx.fillStyle = 'rgba(255, 255, 255, 0.82)';
   ctx.beginPath();
   ctx.roundRect(panelX, panelY, panelW, panelH, 28);
   ctx.fill();
@@ -218,27 +218,27 @@ export async function generateStatusCardPngBlob(
   ctx.stroke();
 
   ctx.fillStyle = '#291810';
-  ctx.font = 'bold 30px sans-serif';
-  const dedLines = wrapTextLines(ctx, payload.dedicationLine, panelW - 72).slice(0, 2);
-  let textY = panelY + 58;
+  ctx.font = 'bold 36px sans-serif';
+  const dedLines = wrapTextLines(ctx, payload.dedicationLine, panelW - 60).slice(0, 2);
+  let textY = panelY + 66;
   for (const line of dedLines) {
     ctx.fillText(line, W / 2, textY);
-    textY += 42;
+    textY += 46;
   }
 
   ctx.fillStyle = '#B45309';
-  ctx.font = 'bold 28px sans-serif';
-  const blessLines = wrapTextLines(ctx, payload.blessingLine, panelW - 72).slice(0, 2);
-  textY += 12;
+  ctx.font = 'bold 33px sans-serif';
+  const blessLines = wrapTextLines(ctx, payload.blessingLine, panelW - 60).slice(0, 2);
+  textY += 14;
   for (const line of blessLines) {
     ctx.fillText(line, W / 2, textY);
-    textY += 40;
+    textY += 44;
   }
 
   // User Name
   ctx.fillStyle = '#7C2D12';
-  ctx.font = 'bold 34px sans-serif';
-  ctx.fillText(`— ${payload.userName} 🙏`, W / 2, panelY + panelH - 36);
+  ctx.font = 'bold 40px sans-serif';
+  ctx.fillText(`— ${payload.userName} 🙏`, W / 2, panelY + panelH - 34);
 
   // Clean App Brand & Play Store Link Footer Badge
   const appUrl = (payload.appUrl || PLAY_STORE_APP_URL).replace(/^https?:\/\//, '');

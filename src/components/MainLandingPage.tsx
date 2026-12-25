@@ -255,6 +255,9 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
     : `🙏 *${displayDeityName}*\n${dedicationLine}\n${blessingLine}\n\n"${todayDeity.defaultMantraText}"${luckyShareEn}\n\n— ${suvicharAuthor} 🙏\n📲 Download Aastha : Puja Jaap:\n${playStoreUrl}`;
 
   const handleShareSuvicharWhatsApp = async () => {
+    const shortLinkCaption = isHi
+      ? `📲 आस्था : पूजा जाप\n${playStoreUrl}`
+      : `📲 Aastha : Puja Jaap\n${playStoreUrl}`;
     await shareDivineStatusCard({
       deityImageSrc: todayDeity.imageSrc,
       deityName: displayDeityName,
@@ -265,7 +268,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
       blessingLine,
       appBrandLine: isHi ? 'आस्था : पूजा जाप' : 'Aastha : Puja Jaap',
       appUrl: playStoreUrl,
-      shareText: suvicharText
+      shareText: shortLinkCaption
     });
   };
 
