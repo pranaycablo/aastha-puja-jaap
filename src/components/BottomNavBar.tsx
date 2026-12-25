@@ -328,8 +328,8 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
                 <div
                   className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-150 ${
                     isActive
-                      ? 'bg-gradient-to-br from-[#F59E0B] via-[#D97706] to-[#B45309] text-white shadow-[0_6px_18px_rgba(245,158,11,0.45)] ring-4 ring-[#5C1408] scale-105'
-                      : 'bg-gradient-to-b from-[#C2410C] to-[#8C260C] text-white shadow-[0_4px_14px_rgba(0,0,0,0.35)] ring-2 ring-amber-300/70'
+                      ? 'bg-gradient-to-br from-[#FBBF24] via-[#F59E0B] to-[#D97706] text-white shadow-[0_4px_14px_rgba(245,158,11,0.40)] ring-4 ring-[#C8460C] scale-105'
+                      : 'bg-gradient-to-b from-[#FB923C] to-[#C8460C] text-white shadow-[0_3px_10px_rgba(124,45,18,0.28)] ring-2 ring-orange-100/80'
                   }`}
                 >
                   <MalaCenterIcon active={true} />
@@ -364,7 +364,7 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
               <div className="relative z-10 flex items-center justify-center h-6">
                 {renderIcon(item.id, isActive)}
                 {item.badge && item.badge > 0 && (
-                  <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#5C1408]">
+                  <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#C8460C]">
                     {item.badge}
                   </span>
                 )}

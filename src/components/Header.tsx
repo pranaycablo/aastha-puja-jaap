@@ -135,7 +135,7 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <Bell className="w-[18px] h-[18px] text-amber-200 stroke-[1.9]" />
               {unreadNotificationsCount > 0 && (
-                <span className="absolute top-1 right-1 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#5C1408]">
+                <span className="absolute top-1 right-1 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#C8460C]">
                   {unreadNotificationsCount}
                 </span>
               )}
