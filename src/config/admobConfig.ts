@@ -1,60 +1,61 @@
 /**
  * Google AdMob Configuration for Divya Jaap App
- * 
- * निर्देश (Instructions):
- * 1. अपने Google AdMob अकाउंट (https://admob.google.com) में जाकर नया App जोड़ें।
- * 2. प्राप्त Ad Unit IDs को नीचे दिए गए स्थानों में दर्ज करें।
- * 3. टेस्टिंग के समय IS_TEST_MODE को true रखें ताकि AdMob खाता सुरक्षित रहे।
- * 4. Play Store पर पब्लिश करते समय IS_TEST_MODE को false करें।
+ *
+ * - Currently configured for Google Official Test Ads (`isTestMode: true`)
+ * - For Play Store production release, set VITE_ADMOB_TEST_MODE=false and
+ *   provide real VITE_ADMOB_* environment variables (and update AndroidManifest.xml).
  */
 
 export interface AdMobConfigType {
-  // Google AdMob Application ID (Also update in AndroidManifest.xml)
   admobAppId: string;
-  
-  // Banner Ad Unit ID (नीचे बॉटम में दिखने वाला बैनर विज्ञापन)
   bannerAdUnitId: string;
-  
-  // Native Advanced Ad Unit ID (नोटिफिकेशन व सूची के बीच दिखने वाला विज्ञापन)
   nativeAdvancedAdUnitId: string;
-  
-  // Rewarded Video Ad Unit ID (जाप शुरू करने से पहले दिखने वाला रिवॉर्डेड विज्ञापन)
   rewardedAdUnitId: string;
-  
-  // Interstitial Ad Unit ID (सत्र समाप्त होने पर दिखने वाला विज्ञापन)
   interstitialAdUnitId: string;
-
-  // Test Mode toggle (Google official test IDs used when true)
   isTestMode: boolean;
 }
 
-// Google Official Test Ad Unit IDs (सुरक्षित परीक्षण हेतु मानक टेस्ट आईडी)
+// Google Official Test Ad Unit IDs (Safe for development & testing)
 export const GOOGLE_TEST_AD_UNITS = {
   appId: 'ca-app-pub-3940256099942544~3347511713',
   banner: 'ca-app-pub-3940256099942544/6300978111',
   nativeAdvanced: 'ca-app-pub-3940256099942544/2247696110',
-  rewarded: 'ca-app-pub-3940256099942544/5224354917',
+  rewarded: 'ca-app-pub-3940256099942544/5224354917', // Official Rewarded Video Test ID
   interstitial: 'ca-app-pub-3940256099942544/1033173712'
 };
 
-// उपयोगकर्ता की वास्तविक AdMob आईडी (User's Real AdMob IDs):
-// यहां अपनी असली AdMob आईडी डालें (Replace with your actual AdMob IDs):
+const env = (import.meta as unknown as { env?: Record<string, string | undefined> }).env || {};
+
+// Production IDs (User's Aastha: Puja Jap AdMob IDs + optional Vite env overrides)
 export const USER_PRODUCTION_AD_UNITS = {
-  appId: 'ca-app-pub-3940256099942544~3347511713', // <-- अपनी असली AdMob App ID यहां डालें
-  banner: 'ca-app-pub-3940256099942544/6300978111', // <-- अपनी असली Banner ID यहां डालें
-  nativeAdvanced: 'ca-app-pub-3940256099942544/2247696110', // <-- अपनी असली Native Advanced ID यहां डालें
-  rewarded: 'ca-app-pub-3940256099942544/5224354917', // <-- अपनी असली Rewarded ID यहां डालें
-  interstitial: 'ca-app-pub-3940256099942544/1033173712' // <-- अपनी असली Interstitial ID यहां डालें
+  appId: env.VITE_ADMOB_APP_ID || 'ca-app-pub-3326388153380424~5556706590',
+  banner: env.VITE_ADMOB_BANNER_ID || 'ca-app-pub-3326388153380424/8728122853',
+  nativeAdvanced: env.VITE_ADMOB_NATIVE_ID || 'ca-app-pub-3326388153380424/8185584417',
+  rewarded: env.VITE_ADMOB_REWARDED_ID || 'ca-app-pub-3326388153380424/6241947352',
+  interstitial: env.VITE_ADMOB_INTERSTITIAL_ID || 'ca-app-pub-3326388153380424/7719835502'
 };
 
-// वर्तमान विज्ञापन सेटिंग्स
+const hasCompleteProdIds =
+  Boolean(USER_PRODUCTION_AD_UNITS.appId) &&
+  Boolean(USER_PRODUCTION_AD_UNITS.banner) &&
+  Boolean(USER_PRODUCTION_AD_UNITS.interstitial) &&
+  Boolean(USER_PRODUCTION_AD_UNITS.rewarded);
+
+// Safe Google Official TEST mode by default (Round 13 requirement).
+// Live production ads stay DISABLED until owner explicitly sets VITE_ADMOB_TEST_MODE=false.
+const isTestMode = env.VITE_ADMOB_TEST_MODE === 'false' && hasCompleteProdIds ? false : true;
+
 export const ADMOB_SETTINGS: AdMobConfigType = {
-  isTestMode: true, // लाइव रिलीज में अपनी असली आईडी डालने पर इसे false कर दें
-  admobAppId: GOOGLE_TEST_AD_UNITS.appId,
-  bannerAdUnitId: GOOGLE_TEST_AD_UNITS.banner,
-  nativeAdvancedAdUnitId: GOOGLE_TEST_AD_UNITS.nativeAdvanced,
-  rewardedAdUnitId: GOOGLE_TEST_AD_UNITS.rewarded,
-  interstitialAdUnitId: GOOGLE_TEST_AD_UNITS.interstitial
+  isTestMode,
+  admobAppId: isTestMode ? GOOGLE_TEST_AD_UNITS.appId : USER_PRODUCTION_AD_UNITS.appId,
+  bannerAdUnitId: isTestMode ? GOOGLE_TEST_AD_UNITS.banner : USER_PRODUCTION_AD_UNITS.banner,
+  nativeAdvancedAdUnitId: isTestMode
+    ? GOOGLE_TEST_AD_UNITS.nativeAdvanced
+    : USER_PRODUCTION_AD_UNITS.nativeAdvanced || USER_PRODUCTION_AD_UNITS.banner,
+  rewardedAdUnitId: isTestMode ? GOOGLE_TEST_AD_UNITS.rewarded : USER_PRODUCTION_AD_UNITS.rewarded,
+  interstitialAdUnitId: isTestMode
+    ? GOOGLE_TEST_AD_UNITS.interstitial
+    : USER_PRODUCTION_AD_UNITS.interstitial
 };
 
 /**
