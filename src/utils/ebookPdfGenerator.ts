@@ -313,8 +313,8 @@ export async function generateAndDownloadScriptureEbook(
 
   onProgress?.(95, 'PDF फाइल सुरक्षित की जा रही है...');
 
-  // Safe Filename
-  const safeTitle = (book.titleHi || 'sanatan_granth').replace(/\s+/g, '_');
+  // Safe ASCII Filename (avoids Devanagari collapsing to underscores)
+  const safeTitle = (book.titleEn || book.id || 'sanatan_granth').replace(/[^a-zA-Z0-9_-]+/g, '_').replace(/^_+|_+$/g, '') || 'sanatan_granth';
   const blob = pdf.output('blob');
   await downloadPdfWithNotification(blob, `Aastha_${safeTitle}_${normalizedLang}.pdf`, normalizedLang !== 'english');
 

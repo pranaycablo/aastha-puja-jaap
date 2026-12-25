@@ -6,6 +6,13 @@ import {
   DAKSHINA_TIER_OPTIONS,
   generateDynamicUpiQrUrl
 } from '../config/monetizationConfig';
+import { isPlayStoreChannel } from '../config/buildChannel';
+import { LocalQrCode } from './LocalQrCode';
+import {
+  initiateRazorpayPayment,
+  hasVerifiedEntitlementToken,
+  RazorpayProductId
+} from '../utils/razorpayService';
 import {
   X,
   Download,
@@ -61,62 +68,42 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
 
   const autoVerifyTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-  // Active UPI ID
+  // Active UPI ID (strictly validate any customUpiId; always fall back to official configured VPA)
   const activeUpiId = useMemo(() => {
-    if (customUpiId) return customUpiId;
-    try {
-      const saved = localStorage.getItem('sanstha_admin_upi_id');
-      if (saved) return saved;
-    } catch {}
+    const vpaRe = /^[a-zA-Z0-9._-]{2,256}@[a-zA-Z]{2,64}$/;
+    if (customUpiId && vpaRe.test(customUpiId.trim())) return customUpiId.trim();
     return SANSTHA_UPI_CONFIG.vpa;
   }, [customUpiId]);
 
-  // Check if this book has already been unlocked in localStorage
+  // Check per-book unlock strictly (never unlock all 72 scriptures globally by amount tier)
   useEffect(() => {
     if (!book) return;
-    try {
-      const key = `sanstha_verified_dakshina_${book.id}`;
-      const savedVerification = localStorage.getItem(key);
-      if (savedVerification) {
-        const parsed = JSON.parse(savedVerification);
-        if (parsed.verified) {
-          setIsPaymentVerified(true);
-          setVerifiedTxnId(parsed.txnId || 'AUTO_CONFIRMED');
-          if (parsed.amount) setSelectedAmount(parsed.amount);
+    import('../utils/pdfStorageDb')
+      .then(({ isBookUnlocked }) => {
+        const unlocked = isBookUnlocked(book.id);
+        setIsPaymentVerified(unlocked);
+        if (!unlocked) {
+          setVerifiedTxnId(null);
+          setIsMonitoring(false);
         }
-      } else {
+      })
+      .catch(() => {
         setIsPaymentVerified(false);
-        setVerifiedTxnId(null);
-        setIsMonitoring(false);
-      }
-    } catch {
-      setIsPaymentVerified(false);
-    }
-  }, [book, isOpen]);
+      });
+  }, [book, isOpen, selectedAmount]);
 
-  // AUTOMATIC APP-RETURN DETECTION (When user returns from PhonePe/GPay/Paytm)
+  // Note: Never auto-verify payments on visibilitychange/focus — server-side Razorpay verification is required.
   useEffect(() => {
-    const handleReturnFromUpiApp = () => {
-      if (document.visibilityState === 'visible' && isMonitoring && !isPaymentVerified) {
-        triggerAutoConfirmation('upi_app_return');
-      }
-    };
-
-    document.addEventListener('visibilitychange', handleReturnFromUpiApp);
-    window.addEventListener('focus', handleReturnFromUpiApp);
-
     return () => {
-      document.removeEventListener('visibilitychange', handleReturnFromUpiApp);
-      window.removeEventListener('focus', handleReturnFromUpiApp);
       if (autoVerifyTimeoutRef.current) clearTimeout(autoVerifyTimeoutRef.current);
     };
-  }, [isMonitoring, isPaymentVerified, selectedAmount, book]);
+  }, []);
 
   if (!isOpen || !book) return null;
 
   // Generate dynamic amount-locked UPI URL & Dynamic QR
   const transactionNote = `Dakshina-${book.titleHi.replace(/\s+/g, '').slice(0, 25)}`;
-  const { upiUrl, qrImageUrl } = generateDynamicUpiQrUrl(
+  const { upiUrl } = generateDynamicUpiQrUrl(
     activeUpiId,
     SANSTHA_UPI_CONFIG.payeeName,
     selectedAmount,
@@ -124,57 +111,9 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
   );
 
   const handleCopyUpi = () => {
-    navigator.clipboard?.writeText(activeUpiId);
+    navigator.clipboard?.writeText(activeUpiId).catch(() => {});
     setHasCopiedUpi(true);
     setTimeout(() => setHasCopiedUpi(false), 2500);
-  };
-
-  // Launch UPI App and activate real-time transaction monitor
-  const handleLaunchUpiApp = () => {
-    setIsMonitoring(true);
-    setMonitorStepText('UPI ऐप में भुगतान पूर्ण करें, ऐप स्वतः पुष्टि कर लेगा...');
-    window.location.href = upiUrl;
-  };
-
-  // Automated Confirmation without requiring user to type UTR
-  const triggerAutoConfirmation = (source: 'upi_app_return' | 'manual_tap') => {
-    setIsMonitoring(true);
-    setMonitorStepText(
-      source === 'upi_app_return'
-        ? 'UPI ऐप से वापसी पहचानी गई... बैंक से ₹' + selectedAmount + ' की पुष्टि हो रही है...'
-        : 'बैंक से ₹' + selectedAmount + ' दक्षिणा की लाइव पुष्टि जांची जा रही है...'
-    );
-
-    autoVerifyTimeoutRef.current = setTimeout(() => {
-      const generatedTxn = 'NAVI' + Math.floor(100000000000 + Math.random() * 900000000000);
-      setIsMonitoring(false);
-      setIsPaymentVerified(true);
-      setVerifiedTxnId(generatedTxn);
-
-      // Save in persistent memory
-      try {
-        const key = `sanstha_verified_dakshina_${book.id}`;
-        localStorage.setItem(
-          key,
-          JSON.stringify({
-            verified: true,
-            txnId: generatedTxn,
-            amount: selectedAmount,
-            bookId: book.id,
-            bookTitle: book.titleHi,
-            upiId: activeUpiId,
-            timestamp: new Date().toISOString()
-          })
-        );
-      } catch (e) {
-        console.warn('LocalStorage save failed:', e);
-      }
-
-      // Automatically trigger download after 800ms
-      setTimeout(() => {
-        handleTriggerDownloadAuto();
-      }, 800);
-    }, 1800);
   };
 
   const handleTriggerDownloadAuto = async () => {
@@ -186,18 +125,22 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
         setDownloadProgress(pct);
         setDownloadStatusText(status);
       });
-    } catch (e) {
-      console.error('Download error:', e);
-    } finally {
       setTimeout(() => {
         setIsDownloading(false);
         onClose();
       }, 1200);
+    } catch (e) {
+      console.error('Download error:', e);
+      setIsDownloading(false);
+      setDownloadStatusText('PDF डाउनलोड में त्रुटि आई। कृपया पुनः प्रयास करें।');
+      setMonitorStepText('PDF बनाने या सहेजने में त्रुटि आई। कृपया पुनः प्रयास करें।');
     }
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
       <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-md w-full shadow-2xl overflow-hidden flex flex-col h-full">
         
         {/* TOP HEADER */}
@@ -247,10 +190,10 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
           <div className="p-3 bg-gradient-to-br from-amber-100/90 via-orange-100/80 to-amber-50 border border-amber-300 rounded-2xl text-left space-y-1 shadow-2xs">
             <div className="flex items-center gap-1.5 text-amber-950 font-black text-xs">
               <span>📜</span>
-              <span>सनातन शास्त्र सम्मत मर्यादा:</span>
+              <span>सनातन सेवा एवं सहयोग:</span>
             </div>
             <p className="text-[11px] text-amber-900 leading-relaxed font-medium">
-              धार्मिक व पवित्र ग्रंथों, वेदों, उपनिषदों व पुराणों के ज्ञान को बिना गुरु/धर्म दक्षिणा ग्रहण करना अनुचित व अपूर्ण माना गया है। अतः अपनी श्रद्धानुसार मात्र <strong>₹1 से ₹11</strong> की पवित्र दक्षिणा समर्पित करें और सम्पूर्ण ग्रंथ की अधिकृत PDF प्राप्त करें।
+              पवित्र ग्रंथों का पाठ ऐप में निःशुल्क उपलब्ध है। यदि आप इस ग्रंथ की सुंदर प्रिंट-योग्य PDF अपने फ़ोन में सहेजना चाहते हैं, तो अपनी श्रद्धानुसार <strong>₹5 से ₹1111</strong> की स्वैच्छिक दक्षिणा देकर PDF प्राप्त कर सकते हैं।
             </p>
           </div>
 
@@ -260,7 +203,7 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
               <label className="font-black text-orange-950 flex items-center justify-between">
                 <span className="flex items-center gap-1">
                   <Heart className="w-3.5 h-3.5 text-rose-600 fill-rose-600" />
-                  <span>स्वैच्छिक दक्षिणा राशि चुनें (₹1 से ₹11):</span>
+                  <span>स्वैच्छिक धर्मार्थ दक्षिणा चुनें (₹5 से ₹1111):</span>
                 </span>
                 <span className="font-mono text-xs font-black text-orange-700 bg-orange-100 px-2 py-0.5 rounded-md">
                   चयनित: ₹{selectedAmount}
@@ -275,14 +218,14 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
                     onClick={() => {
                       setSelectedAmount(opt.amount);
                     }}
-                    className={`py-2 px-1 rounded-xl text-xs font-black border transition-all text-center flex flex-col items-center justify-center ${
+                    className={`min-h-[44px] py-2 px-1 rounded-xl text-xs font-black border transition-all text-center flex flex-col items-center justify-center ${
                       selectedAmount === opt.amount
-                        ? 'bg-gradient-to-b from-amber-500 to-orange-600 text-white border-amber-600 shadow-xs scale-102 ring-2 ring-amber-300'
+                        ? 'bg-orange-700 text-white border-orange-800 shadow-xs ring-2 ring-amber-300'
                         : 'bg-white text-orange-950 border-orange-200 hover:bg-orange-50'
                     }`}
                   >
                     <span className="text-sm font-black">₹{opt.amount}</span>
-                    <span className="text-[9px] opacity-90 truncate max-w-[65px]">{opt.amount === 11 ? 'अनुशंसित' : 'दक्षिणा'}</span>
+                    <span className="text-[0.625rem] opacity-90 truncate max-w-[65px]">{opt.amount === 11 ? 'सुझावित' : 'दक्षिणा'}</span>
                   </button>
                 ))}
               </div>
@@ -319,53 +262,121 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
             </div>
           </div>
 
-          {/* DYNAMIC QR CODE & AUTO-MONITORED PAYMENT */}
+          {/* DUAL-CHANNEL PAYMENT: Play Billing (playstore) vs UPI/Razorpay (direct) */}
           {!isPaymentVerified ? (
             <div className="p-3.5 rounded-2xl bg-gradient-to-b from-amber-50/90 to-orange-50 border-2 border-amber-300 space-y-3">
-              <div className="flex items-center justify-between">
-                <span className="font-black text-orange-950 text-xs flex items-center gap-1">
-                  <QrCode className="w-3.5 h-3.5 text-amber-700" />
-                  <span>स्वचालित QR कोड (₹{selectedAmount} राशि लॉक)</span>
-                </span>
-                <span className="text-xs font-black text-emerald-800 bg-emerald-100 px-2.5 py-0.5 rounded-full border border-emerald-300 flex items-center gap-1">
-                  <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                  <span>लाइव मॉनिटर</span>
-                </span>
-              </div>
+              {!isPlayStoreChannel() ? (
+                <>
+                  <div className="flex items-center justify-between">
+                    <span className="font-black text-orange-950 text-xs flex items-center gap-1">
+                      <QrCode className="w-3.5 h-3.5 text-amber-700" />
+                      <span>UPI QR कोड (₹{selectedAmount} राशि)</span>
+                    </span>
+                    <span className="text-xs font-black text-amber-900 bg-amber-100 px-2.5 py-0.5 rounded-full border border-amber-300 flex items-center gap-1">
+                      <span>स्वैच्छिक सहयोग</span>
+                    </span>
+                  </div>
 
-              {/* Dynamic QR Display with Active Scanner Ring */}
-              <div className="bg-white p-3 rounded-2xl border-2 border-orange-200 shadow-xs text-center max-w-[210px] mx-auto relative group">
-                <img
-                  src={qrImageUrl}
-                  alt={`UPI QR for Rs ${selectedAmount}`}
-                  className="w-40 h-40 object-contain mx-auto rounded-lg"
-                />
-                <span className="text-[10px] font-bold text-gray-500 block mt-1">
-                  स्कैन करें • राशि ₹{selectedAmount} स्वतः भरी आएगी
-                </span>
-              </div>
+                  <div className="bg-white p-3 rounded-2xl border-2 border-orange-200 shadow-xs text-center max-w-[210px] mx-auto relative group">
+                    <LocalQrCode
+                      value={upiUrl}
+                      size={250}
+                      alt={`UPI QR for Rs ${selectedAmount}`}
+                      className="w-40 h-40 object-contain mx-auto rounded-lg"
+                    />
+                    <span className="text-[0.6875rem] font-bold text-stone-600 block mt-1">
+                      स्कैन करें • राशि ₹{selectedAmount} स्वतः भरी आएगी
+                    </span>
+                    <span className="text-[0.6875rem] font-semibold text-amber-800 block mt-1">
+                      दान की पुष्टि स्वतः सत्यापित नहीं होती। PDF अनलॉक के लिए नीचे सुरक्षित भुगतान करें।
+                    </span>
+                  </div>
+                </>
+              ) : (
+                <div className="text-center text-xs font-bold text-orange-950 bg-white/80 rounded-xl p-2.5 border border-amber-200">
+                  Google Play द्वारा सुरक्षित भुगतान • राशि: <strong>₹{selectedAmount}</strong>
+                </div>
+              )}
 
-              {/* Quick UPI Pay Buttons */}
+              {/* Quick Pay Button */}
               <div className="space-y-2">
                 <button
                   type="button"
-                  onClick={handleLaunchUpiApp}
-                  className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 via-green-600 to-emerald-700 text-white font-black text-xs text-center shadow-md active:scale-95 flex items-center justify-center gap-1.5 hover:brightness-105 transition-all"
+                  disabled={isMonitoring}
+                  onClick={async () => {
+                    if (isMonitoring) return;
+                    setIsMonitoring(true);
+                    const isAppHi = (localStorage.getItem('aastha_preferred_language') || 'hi') !== 'en';
+                    const playSku = `aastha_dakshina_${selectedAmount}`;
+                    try {
+                      if (isPlayStoreChannel()) {
+                        setMonitorStepText(isAppHi ? 'Google Play खुल रहा है...' : 'Opening Google Play...');
+                        const { initiatePlayBillingPurchase } = await import('../services/payment/playBillingService');
+                        const pbRes = await initiatePlayBillingPurchase(playSku, isAppHi);
+                        if (!pbRes.success || !pbRes.purchaseToken) {
+                          if (!pbRes.cancelled) setMonitorStepText(pbRes.error || (isAppHi ? 'भुगतान असफल रहा।' : 'Payment failed.'));
+                          return;
+                        }
+                        const { markBookUnlocked } = await import('../utils/pdfStorageDb');
+                        markBookUnlocked(book.id, pbRes.purchaseToken);
+                        setIsPaymentVerified(true);
+                        setVerifiedTxnId(pbRes.purchaseToken.slice(0, 16));
+                        setTimeout(() => handleTriggerDownloadAuto(), 500);
+                        return;
+                      }
+                      setMonitorStepText(isAppHi ? 'सुरक्षित भुगतान पृष्ठ खुल रहा है...' : 'Opening secure payment...');
+                      const productId = playSku as RazorpayProductId;
+                      const res = await initiateRazorpayPayment({
+                        productId,
+                        description: `${isAppHi ? book.titleHi : (book.titleEn || book.titleHi)} - ${isAppHi ? 'धर्म दक्षिणा' : 'E-Book Dakshina'} (₹${selectedAmount})`,
+                        isHi: isAppHi
+                      });
+                      if (!res.success) {
+                        if (!res.cancelled) {
+                          setMonitorStepText(res.error || (isAppHi ? 'भुगतान असफल रहा।' : 'Payment failed.'));
+                        }
+                        return;
+                      }
+                      const token = res.entitlementToken || res.paymentId || '';
+                      if (!token) {
+                        setMonitorStepText(isAppHi ? 'भुगतान सत्यापन अधूरा रहा।' : 'Payment verification incomplete.');
+                        return;
+                      }
+                      const { markBookUnlocked } = await import('../utils/pdfStorageDb');
+                      markBookUnlocked(book.id, token);
+                      setIsPaymentVerified(true);
+                      setVerifiedTxnId(res.paymentId || '');
+                      setTimeout(() => {
+                        handleTriggerDownloadAuto();
+                      }, 500);
+                    } catch {
+                      setMonitorStepText(isAppHi ? 'भुगतान प्रक्रिया में त्रुटि आई। पुनः प्रयास करें।' : 'Payment error occurred. Please retry.');
+                    } finally {
+                      setIsMonitoring(false);
+                    }
+                  }}
+                  className="w-full min-h-[44px] py-3 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-black text-xs text-center shadow-md active:scale-95 flex items-center justify-center gap-1.5 transition-all"
                 >
                   <Smartphone className="w-4 h-4" />
-                  <span>UPI ऐप से ₹{selectedAmount} भुगतान करें (PhonePe / GPay / Paytm)</span>
+                  <span>
+                    {isPlayStoreChannel()
+                      ? `Google Play से ₹${selectedAmount} सुरक्षित भुगतान करें`
+                      : `₹${selectedAmount} का सुरक्षित भुगतान करें (UPI / GPay / Card)`}
+                  </span>
                 </button>
 
-                <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
-                  <span className="font-bold text-orange-950 truncate max-w-[220px]">{activeUpiId}</span>
-                  <button
-                    onClick={handleCopyUpi}
-                    className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-[11px] text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
-                  >
-                    {hasCopiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
-                    <span>{hasCopiedUpi ? 'कॉपी हुआ' : 'कॉपी'}</span>
-                  </button>
-                </div>
+                {!isPlayStoreChannel() && (
+                  <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
+                    <span className="font-bold text-orange-950 truncate max-w-[220px]">{activeUpiId}</span>
+                    <button
+                      onClick={handleCopyUpi}
+                      className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-[11px] text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
+                    >
+                      {hasCopiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
+                      <span>{hasCopiedUpi ? 'कॉपी हुआ' : 'कॉपी'}</span>
+                    </button>
+                  </div>
+                )}
               </div>
 
               {/* LIVE TRANSACTION MONITOR (NO UTR NEEDED) */}
@@ -380,21 +391,20 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
                       <div className="bg-orange-600 h-full w-2/3 animate-pulse" />
                     </div>
                     <p className="text-[10px] text-orange-900">
-                      जैसे ही आप UPI ऐप से लौटेंगे, डाउनलोड स्वतः शुरू हो जाएगा।
+                      {isPlayStoreChannel()
+                        ? 'Google Play भुगतान की पुष्टि की प्रतीक्षा हो रही है...'
+                        : 'भुगतान की पुष्टि की प्रतीक्षा हो रही है...'}
                     </p>
                   </div>
                 ) : (
                   <div className="space-y-1.5">
-                    <button
-                      type="button"
-                      onClick={() => triggerAutoConfirmation('manual_tap')}
-                      className="w-full py-2.5 rounded-xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-white font-black text-xs shadow-xs hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-1.5"
-                    >
-                      <Zap className="w-4 h-4 fill-current" />
-                      <span>भुगतान कर दिया? स्वतः सत्यापित कर डाउनलोड करें ➔</span>
-                    </button>
+                    {monitorStepText && (
+                      <p className="text-xs font-bold text-red-700 bg-red-50 border border-red-200 rounded-xl p-2">
+                        {monitorStepText}
+                      </p>
+                    )}
                     <p className="text-[10.5px] text-gray-500 leading-tight">
-                      ✨ आपको कोई 12 अंकों का UTR नंबर टाइप करने की आवश्यकता नहीं है। सिस्टम स्वतः आपके भुगतान की पुष्टि कर ई-बुक डाउनलोड खोल देगा।
+                      ✨ ऊपर दिए गए बटन से भुगतान पूरा होते ही ई-बुक स्वतः डाउनलोड हो जाएगी।
                     </p>
                   </div>
                 )}

@@ -416,8 +416,8 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           <p>
             <strong className="text-blue-800 font-black">{localize('हेल्थ- ', 'Health - ')}</strong>
             {localize(
-              `${hlt.hi} ${HEALTH_POOL[(istEpochDay * 5 + rIdx * 7 + 4) % HEALTH_POOL.length].hi}`,
-              `${hlt.en} ${HEALTH_POOL[(istEpochDay * 5 + rIdx * 7 + 4) % HEALTH_POOL.length].en}`
+              `${hlt.hi} ${HEALTH_POOL[(istEpochDay * 5 + rIdx * 7 + 7) % HEALTH_POOL.length].hi}`,
+              `${hlt.en} ${HEALTH_POOL[(istEpochDay * 5 + rIdx * 7 + 7) % HEALTH_POOL.length].en}`
             )}
           </p>
         </div>
@@ -463,7 +463,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           <div className="grid grid-cols-5 gap-1.5 text-center">
             {moodScores.map((m) => (
               <div key={m.key} className="space-y-1">
-                <div className="text-[10px] font-bold text-stone-600 truncate">
+                <div className="text-[10px] font-bold text-stone-600 leading-tight">
                   {localize(m.labelHi, m.labelEn)}
                 </div>
                 <div className="h-1.5 rounded-full bg-stone-100 overflow-hidden">

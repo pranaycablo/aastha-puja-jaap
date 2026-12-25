@@ -148,16 +148,18 @@ export async function translateTextOnDemand(
       if (text.length <= 1200) {
         const translated = await fetchSingleTranslation(text, tl, undefined, sourceLang);
         if (translated) {
-          saveTranslationCache(text, targetLang, translated);
+          saveTranslationCache(text, targetLang, translated, sourceLang);
           return translated;
         }
       } else {
         const parts = text.split('\n');
         const out: string[] = [];
         let buffer = '';
+        let anyChunkFailed = false;
         for (const p of parts) {
           if ((buffer + '\n' + p).length > 1000 && buffer) {
             const tr = await fetchSingleTranslation(buffer, tl, undefined, sourceLang);
+            if (!tr) anyChunkFailed = true;
             out.push(tr || buffer);
             buffer = p;
           } else {
@@ -166,11 +168,12 @@ export async function translateTextOnDemand(
         }
         if (buffer) {
           const tr = await fetchSingleTranslation(buffer, tl, undefined, sourceLang);
+          if (!tr) anyChunkFailed = true;
           out.push(tr || buffer);
         }
         const merged = out.join('\n').trim();
-        if (merged && merged !== text) {
-          saveTranslationCache(text, targetLang, merged);
+        if (merged && merged !== text && !anyChunkFailed) {
+          saveTranslationCache(text, targetLang, merged, sourceLang);
           return merged;
         }
       }
