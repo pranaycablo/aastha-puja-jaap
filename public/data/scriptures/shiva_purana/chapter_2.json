@@ -913,9 +913,11 @@
     {
       "shlokaNum": 101,
       "sanskrit": "संहिता द्वादशमिता महापुण्यतरा मता॥",
-      "hindi": "",
+      "hindi": "बारहवीं संहिता सबसे पवित्र मानी जाती है।",
       "english": "The twelfth Samhita is considered to be the most sacred.",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "ec1a570435de",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 102,
@@ -1233,5 +1235,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T15:14:17.903Z"
+  "lastTranslatedAt": "2026-12-24T15:24:56.897Z"
 }
