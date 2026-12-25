@@ -28,10 +28,10 @@ const TempleHomeIcon: React.FC<{ active: boolean }> = ({ active }) => (
     width="20"
     height="20"
     fill="none"
-    className={`transition-all duration-300 ${
+    className={`transition-transform duration-150 ${
       active
-        ? 'scale-110 drop-shadow-[0_0_10px_rgba(255,255,255,0.95)] brightness-125'
-        : 'opacity-85 group-hover:opacity-100 group-hover:scale-105'
+        ? 'scale-105'
+        : 'opacity-85'
     }`}
   >
     {/* Flag on Pinnacle */}
@@ -88,10 +88,10 @@ const MalaCenterIcon: React.FC<{ active: boolean }> = ({ active }) => (
     width="22"
     height="22"
     fill="none"
-    className={`transition-all duration-300 ${
+    className={`transition-transform duration-150 ${
       active
-        ? 'scale-110 drop-shadow-[0_0_12px_rgba(255,255,255,1)] brightness-125'
-        : 'opacity-90 group-hover:scale-105'
+        ? 'scale-105'
+        : 'opacity-90'
     }`}
   >
     {/* Outer Rosary Circle */}
@@ -140,10 +140,10 @@ const MantraOmIcon: React.FC<{ active: boolean }> = ({ active }) => (
     width="20"
     height="20"
     fill="none"
-    className={`transition-all duration-300 ${
+    className={`transition-transform duration-150 ${
       active
-        ? 'scale-110 drop-shadow-[0_0_10px_rgba(255,255,255,0.95)] brightness-125'
-        : 'opacity-85 group-hover:opacity-100 group-hover:scale-105'
+        ? 'scale-105'
+        : 'opacity-85'
     }`}
   >
     {/* Sacred Devanagari AUM (ॐ) Glyph Structure */}
@@ -179,10 +179,10 @@ const SiddhiKalashIcon: React.FC<{ active: boolean }> = ({ active }) => (
     width="20"
     height="20"
     fill="none"
-    className={`transition-all duration-300 ${
+    className={`transition-transform duration-150 ${
       active
-        ? 'scale-110 drop-shadow-[0_0_10px_rgba(255,255,255,0.95)] brightness-125'
-        : 'opacity-85 group-hover:opacity-100 group-hover:scale-105'
+        ? 'scale-105'
+        : 'opacity-85'
     }`}
   >
     {/* Coconut (श्रीफल) */}
@@ -213,10 +213,10 @@ const SettingsDiyaIcon: React.FC<{ active: boolean }> = ({ active }) => (
     width="20"
     height="20"
     fill="none"
-    className={`transition-all duration-300 ${
+    className={`transition-transform duration-150 ${
       active
-        ? 'scale-110 drop-shadow-[0_0_10px_rgba(255,255,255,0.95)] brightness-125'
-        : 'opacity-85 group-hover:opacity-100 group-hover:scale-105'
+        ? 'scale-105'
+        : 'opacity-85'
     }`}
   >
     {/* Sacred Akhand Flame (अखण्ड ज्योति लौ) */}

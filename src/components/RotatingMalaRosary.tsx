@@ -103,7 +103,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
         title="स्पर्श करें या जाप आगे बढ़ाएं"
       >
         {/* Center Sacred Sanctum Dial */}
-        <div className="w-48 h-48 sm:w-52 sm:h-52 rounded-full bg-gradient-to-b from-[#FFFDF9] via-amber-50/95 to-orange-100/95 border-3 border-amber-300 shadow-2xl flex flex-col items-center justify-center p-2.5 text-center relative overflow-hidden backdrop-blur-xs ring-4 ring-orange-500/20">
+        <div className="w-48 h-48 sm:w-52 sm:h-52 rounded-full bg-gradient-to-b from-[#FFFDF9] via-amber-50 to-orange-100 border-3 border-amber-300 shadow-lg flex flex-col items-center justify-center p-2.5 text-center relative overflow-hidden ring-4 ring-orange-500/20">
           {/* Circular Countdown Progress Stroke around the Dial */}
           {isAutoRunning && (
             <svg className="absolute inset-0 w-full h-full pointer-events-none -rotate-90">
@@ -161,7 +161,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
           </div>
 
           {/* Subtle touch prompt */}
-          <span className="relative z-10 text-[10px] font-black text-orange-700 mt-1 animate-pulse tracking-wide">
+          <span className="relative z-10 text-[10px] font-black text-orange-700 mt-1 tracking-wide">
             👆 स्पर्श करें
           </span>
         </div>
@@ -170,7 +170,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
       {/* SVG Container holding the entire rotating rosary */}
       <svg
         viewBox="0 0 350 350"
-        className="w-full h-full pointer-events-none drop-shadow-xl"
+        className="w-full h-full pointer-events-none"
       >
         <defs>
           {/* 1. Rudraksha Bead Radial Texture */}

@@ -224,7 +224,7 @@ export const App: React.FC = () => {
 
   // 3. Navigation Tab State: 'home' | 'jaap' | 'mantra' | 'setup' | 'siddhi' | 'alerts'
   const [activeTab, setActiveTab] = useState<BottomNavTab>('home');
-  const [visitedTabs, setVisitedTabs] = useState<Record<string, boolean>>({ home: true, jaap: true });
+  const [visitedTabs, setVisitedTabs] = useState<Record<string, boolean>>({ home: true });
 
   useEffect(() => {
     setVisitedTabs((prev) => (prev[activeTab] ? prev : { ...prev, [activeTab]: true }));
@@ -1220,7 +1220,8 @@ export const App: React.FC = () => {
               />
             </div>
           )}
-          {/* TAB 1: Sacred 108-Bead Jaap Sanctuary with Rotating Mala */}
+          {/* TAB 1: Sacred 108-Bead Jaap Sanctuary (lazy-mounted on first visit) */}
+          {visitedTabs.jaap && (
           <div className={activeTab === 'jaap' ? 'w-full' : 'hidden'}>
             <JaapPage
               mantra={currentMantra}
@@ -1291,6 +1292,7 @@ export const App: React.FC = () => {
               }}
             />
           </div>
+          )}
 
           {/* TAB 2: 50+ Vedic Mantras & Custom Mantra Granth */}
           {visitedTabs.mantra && (

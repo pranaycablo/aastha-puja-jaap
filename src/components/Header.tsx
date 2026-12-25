@@ -40,11 +40,14 @@ export const Header: React.FC<HeaderProps> = ({
             <img
               src="/logo.png?v=6"
               alt="Aastha : Puja Jaap"
+              width="36"
+              height="36"
+              decoding="async"
               className="w-full h-full object-contain"
             />
           </div>
           <div className="flex flex-col justify-center min-w-0">
-            <h1 className="text-[19px] font-extrabold tracking-tight text-white leading-none truncate drop-shadow-sm">
+            <h1 className="text-[19px] font-extrabold tracking-tight text-white leading-none truncate">
               {localize('आस्था', 'Aastha')}
             </h1>
             <span className="text-[11px] font-semibold text-amber-200 tracking-wide leading-tight mt-0.5 truncate">

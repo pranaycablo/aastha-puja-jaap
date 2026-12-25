@@ -289,7 +289,7 @@ function getLocalDayOfYear(d: Date): number {
   return Math.floor(diff / 86400000);
 }
 
-export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = ({
+export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = React.memo(({
   hasUserDetails,
   onOpenProfileSetup,
   userName,
@@ -736,4 +736,4 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
       )}
     </div>
   );
-};
+});

@@ -22,7 +22,7 @@
   --aastha-gold: #A16207;
   --aastha-gold-soft: #D99B30;
   --aastha-gold-tint: rgba(217, 155, 48, 0.16);
-  --aastha-shadow: 0 4px 18px rgba(124, 45, 18, 0.09), 0 1px 3px rgba(124, 45, 18, 0.05);
+  --aastha-shadow: 0 3px 12px rgba(124, 45, 18, 0.08);
   --aastha-header-h: 57px;
   --aastha-bottombar-h: 64px;
 }
@@ -82,13 +82,11 @@ html.brahma-dark {
   --aastha-shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
 }
 
-/* Frosted Warm Glass Bento Card */
+/* Warm Opaque Glass Bento Card (no heavy GPU blur readback on mid-range Android) */
 .aastha-glass-card {
   background: var(--aastha-surface);
   border: 1px solid var(--aastha-surface-border);
   box-shadow: var(--aastha-shadow);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
 }
 
 /* Smooth Spring Bottom-Sheet Transition (60fps compositor-only) */
@@ -108,7 +106,7 @@ html.brahma-dark {
 }
 
 .squircle-press {
-  transition: transform 180ms cubic-bezier(0.32, 0.72, 0, 1), box-shadow 180ms ease;
+  transition: transform 160ms cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 .squircle-press:active {
@@ -147,7 +145,6 @@ html.brahma-dark {
     touch-action: manipulation;
     word-break: normal;
     overflow-wrap: break-word;
-    text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     line-height: 1.5;
@@ -183,7 +180,6 @@ html.brahma-dark {
   user-select: none;
   -webkit-user-select: none;
   cursor: pointer;
-  will-change: transform;
 }
 
 .font-sanskrit {
