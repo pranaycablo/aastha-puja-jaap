@@ -810,22 +810,22 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         </div>
       </header>
 
-      {/* 2 & 3. CATEGORY TABS & VERTICAL BOOK LIST SELECTOR */}
-      <div className="bg-[#24113D] border-b border-amber-500/25 px-3 py-2 space-y-2 shrink-0 shadow-inner">
+      {/* 2 & 3. CATEGORY TABS & VERTICAL BOOK LIST SELECTOR (BRIGHT SATVIK SAFFRON-CREAM) */}
+      <div className="bg-[#FFF7ED] border-b border-orange-200 px-3 py-2 space-y-2 shrink-0">
         <div className="flex items-center justify-between gap-2">
           <button
             type="button"
             onClick={() => setIsBookListOpen((prev) => !prev)}
-            className="flex-1 min-w-0 flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-[#190B2C] border border-amber-400/60 text-amber-100 text-xs font-black hover:bg-[#2E164D] active:scale-[0.99] transition-all cursor-pointer"
+            className="flex-1 min-w-0 flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-white border border-orange-300/80 text-[#7C2D12] text-xs font-extrabold hover:bg-orange-50 active:scale-[0.99] transition-colors cursor-pointer"
             aria-expanded={isBookListOpen}
           >
             <span className="flex items-center gap-1.5 min-w-0">
-              <BookOpen className="w-3.5 h-3.5 text-amber-300 shrink-0" />
+              <BookOpen className="w-3.5 h-3.5 text-[#EA580C] shrink-0" />
               <span className="truncate">
                 {currentBook.icon} {isHi ? currentBook.titleHi : (currentBook.titleEn || currentBook.titleHi)}
               </span>
             </span>
-            <span className="text-[10px] px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-200 border border-amber-400/40 shrink-0">
+            <span className="text-[11px] px-2 py-0.5 rounded-full bg-orange-100 text-[#9A3412] border border-orange-200 shrink-0">
               {isBookListOpen
                 ? (isHi ? 'बंद करें ▲' : 'Hide ▲')
                 : (isHi ? `सूची (${currentCategory.books.length}) ▼` : `Books (${currentCategory.books.length}) ▼`)}
@@ -834,7 +834,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         </div>
 
         {isBookListOpen && (
-          <div className="bg-[#190B2C] border border-amber-400/40 rounded-2xl p-2 space-y-2 shadow-xl animate-fadeIn">
+          <div className="bg-white border border-orange-200 rounded-2xl p-2 space-y-2 shadow-md animate-fadeIn">
             {/* Category Filter Grid */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
               {SCRIPTURE_CANON_CATEGORIES.map((cat) => {

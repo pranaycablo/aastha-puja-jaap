@@ -2,6 +2,7 @@
 import { MandirDarshanItem, MANDIR_LIVE_DARSHAN_LIST } from '../data/mandirLiveDarshanData';
 import { MantraItem, LanguageCode } from '../types';
 import { audioEngine } from '../utils/audioEngine';
+import { loadCachedDarshanImage } from '../utils/cloudImageLoader';
 import { AdMobNativeCard } from './AdMobNativeCard';
 import {
   MapPin,
@@ -10,7 +11,8 @@ import {
   Search,
   Play,
   X,
-  Maximize2
+  Maximize2,
+  Tv
 } from 'lucide-react';
 
 interface MandirLiveDarshanModalProps {
@@ -19,6 +21,45 @@ interface MandirLiveDarshanModalProps {
   onSelectMantraAndChant: (mantra: MantraItem) => void;
   language?: LanguageCode;
 }
+
+function isVerifiedYoutubeEmbed(url?: string): boolean {
+  if (!url) return false;
+  return /(?:youtube\.com|youtube-nocookie\.com)\/embed\/(?:live_stream\?channel=UC[a-zA-Z0-9_-]{22}|(?!live_stream)[a-zA-Z0-9_-]{11})(?:$|[?&])/i.test(
+    url
+  );
+}
+
+const CloudDarshanImg: React.FC<{
+  src: string;
+  alt: string;
+  className?: string;
+  ariaHidden?: boolean;
+}> = ({ src, alt, className = '', ariaHidden }) => {
+  const [resolvedSrc, setResolvedSrc] = useState<string>(src);
+  useEffect(() => {
+    let cancelled = false;
+    loadCachedDarshanImage(src).then((url) => {
+      if (!cancelled && url) setResolvedSrc(url);
+    });
+    return () => { cancelled = true; };
+  }, [src]);
+
+  return (
+    <img
+      src={resolvedSrc}
+      alt={alt}
+      aria-hidden={ariaHidden}
+      decoding="async"
+      onError={(e) => {
+        const target = e.currentTarget;
+        if (!target.src.includes('real_shiva.jpg')) {
+          target.src = '/images/deities/real_shiva.jpg';
+        }
+      }}
+      className={className}
+    />
+  );
+};
 
 // Falling flower petal item definition
 interface FlowerPetal {
@@ -57,8 +98,9 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
 
   // Active Interactive Sanctum Darshan Temple
   const [activeDarshanTemple, setActiveDarshanTemple] = useState<MandirDarshanItem | null>(null);
-  const [sanctumViewMode, setSanctumViewMode] = useState<'deity' | 'mandir'>('deity');
+  const [sanctumViewMode, setSanctumViewMode] = useState<'deity' | 'mandir' | 'live'>('deity');
   const [showFullscreenZoom, setShowFullscreenZoom] = useState<boolean>(false);
+  const [isYoutubeFullscreen, setIsYoutubeFullscreen] = useState<boolean>(false);
 
   // Always reset scroll to top on open or filter change
   React.useEffect(() => {
@@ -223,11 +265,14 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
     }));
   };
 
-  // Open Full Sanctum Garbhagriha Interactive Darshan
-  const handleOpenDarshan = (temple: MandirDarshanItem) => {
+  // Open Full Sanctum Garbhagriha Interactive Darshan (supports direct in-app YouTube Live mode)
+  const handleOpenDarshan = (temple: MandirDarshanItem, initialMode: 'deity' | 'mandir' | 'live' = 'deity') => {
     setActiveDarshanTemple(temple);
-    setSanctumViewMode('deity');
-    audioEngine.playTempleBell('kashi_brass', 0.9);
+    setSanctumViewMode(initialMode);
+    setIsYoutubeFullscreen(false);
+    if (initialMode !== 'live') {
+      audioEngine.playTempleBell('kashi_brass', 0.9);
+    }
   };
 
   // ==========================================
@@ -338,28 +383,30 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/85 backdrop-blur-md animate-fadeIn">
-      <div className="relative w-full max-w-4xl h-full flex flex-col bg-gradient-to-b from-[#1C0603] via-[#2A0B06] to-[#140202] text-amber-50 rounded-3xl border-2 border-amber-500/80 shadow-[0_10px_50px_rgba(0,0,0,0.9)] overflow-hidden">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] flex items-center justify-center p-2 sm:p-4 bg-[#FFFBF5] animate-fadeIn">
+      <div className="relative w-full max-w-4xl h-full flex flex-col bg-gradient-to-b from-[#5C1A0B] via-[#7C2D12] to-[#4A1408] text-amber-50 rounded-3xl border-2 border-amber-400/70 shadow-lg overflow-hidden">
         
         {/* ======================================================== */}
         {/* HEADER BAR */}
         {/* ======================================================== */}
-        <div className="p-3.5 sm:p-4 bg-gradient-to-r from-amber-950 via-red-950 to-amber-950 border-b border-amber-600/40 flex items-center justify-between shrink-0">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-400 to-yellow-600 p-0.5 shadow-lg flex items-center justify-center text-xl shrink-0">
+        <div className="p-3.5 sm:p-4 aastha-chrome-top flex items-center justify-between gap-2 shrink-0">
+          <div className="flex items-center gap-2.5 min-w-0 flex-1">
+            <div className="w-10 h-10 rounded-2xl bg-white/20 border border-orange-100/50 flex items-center justify-center text-xl shrink-0">
               🛕
             </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <h2 className="text-lg sm:text-xl font-black text-amber-200 tracking-wide drop-shadow-md">
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center flex-wrap gap-1.5">
+                <h2 className="text-sm sm:text-xl font-extrabold text-white tracking-wide leading-snug">
                   {isHi ? 'चार धाम, 12 ज्योतिर्लिंग व 51 शक्तिपीठ दर्शन' : 'Char Dham, 12 Jyotirlinga & 51 Shaktipeeth Darshan'}
                 </h2>
-                <span className="px-2 py-0.5 rounded-full bg-amber-500 text-stone-950 text-xs font-black uppercase flex items-center gap-1 shadow-xs shrink-0">
+                <span className="px-2 py-0.5 rounded-full bg-white/25 text-white text-[10px] sm:text-xs font-bold uppercase flex items-center gap-1 shrink-0">
                   <span>🕉️</span>
                   <span>साक्षात् दर्शन</span>
                 </span>
               </div>
-              <p className="text-[11px] text-amber-300/80">
+              <p className="text-[11px] text-amber-300/80 truncate">
                 {isHi
                   ? 'असली मन्दिर व भगवान के दिव्य विग्रह • जल, पुष्प वर्षा, चन्दन, आरती व दान अर्पण'
                   : 'Real Temple & Vigraha Darshan • Jal, Flowers, Chandan, Diya & Daan Offering'}
@@ -368,7 +415,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
           </div>
           <button
             onClick={onClose}
-            className="p-2 rounded-full bg-white/10 hover:bg-white/20 text-amber-200 transition-colors cursor-pointer"
+            className="p-2 rounded-full bg-white/10 hover:bg-white/20 text-amber-200 transition-colors cursor-pointer shrink-0"
             aria-label="Close"
           >
             <X className="w-5 h-5" />
@@ -451,62 +498,52 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                     onClick={() => handleOpenDarshan(temple)}
                     className="relative h-56 sm:h-64 w-full overflow-hidden bg-stone-950 cursor-pointer flex items-center justify-center p-2"
                   >
-                    {/* Ambient blurred backdrop so no empty bars */}
-                    <img
-                      src={activeImage}
-                      alt=""
+                    {/* Lightweight radial glow backdrop (eliminates 33x duplicate image decodes & GPU blur layers) */}
+                    <div
                       aria-hidden="true"
-                      className="absolute inset-0 w-full h-full object-cover filter blur-md opacity-45 scale-110 pointer-events-none"
+                      className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(245,158,11,0.22),transparent_72%)] pointer-events-none"
                     />
                     {/* Main crisp uncropped image - 100% full view */}
-                    <img
+                    <CloudDarshanImg
                       src={activeImage}
                       alt={temple.name}
-                      decoding="sync"
-                      onError={(e) => {
-                        const target = e.currentTarget;
-                        if (!target.src.includes('real_shiva.jpg')) {
-                          target.src = '/images/deities/real_shiva.jpg';
-                        }
-                      }}
-                      className="relative z-5 max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-500 drop-shadow-[0_4px_16px_rgba(0,0,0,0.9)]"
+                      className="relative z-5 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#2A0C07] via-transparent to-black/25 pointer-events-none z-6" />
 
-                    {/* Category Badge */}
-                    <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5 z-10">
-                      <span className="px-2.5 py-0.5 rounded-full bg-black/75 backdrop-blur-md text-amber-300 text-xs font-bold border border-amber-400/50 shadow-md">
+                    {/* Category Badge & Dual Darshan Toggle Switch */}
+                    <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2 z-10 pointer-events-none">
+                      <span className="px-2 py-0.5 rounded-full bg-black/85 text-amber-300 text-[11px] font-bold border border-amber-400/50 shadow-md truncate max-w-[52%]">
                         {temple.categoryLabel}
                       </span>
-                    </div>
 
-                    {/* DUAL DARSHAN TOGGLE SWITCH (मन्दिर vs भगवान विग्रह) */}
-                    <div 
-                      onClick={(e) => e.stopPropagation()}
-                      className="absolute top-2.5 right-2.5 flex items-center bg-black/80 backdrop-blur-md rounded-xl p-0.5 border border-amber-400/60 shadow-lg z-10 text-xs"
-                    >
-                      <button
-                        type="button"
-                        onClick={() => toggleCardView(temple.id, 'mandir')}
-                        className={`px-2 py-0.5 rounded-lg font-bold transition-all cursor-pointer ${
-                          currentView === 'mandir'
-                            ? 'bg-amber-400 text-stone-950 shadow-xs'
-                            : 'text-amber-200 hover:text-white'
-                        }`}
+                      <div
+                        onClick={(e) => e.stopPropagation()}
+                        className="pointer-events-auto flex items-center bg-black/85 rounded-xl p-0.5 border border-amber-400/60 shadow-lg text-[11px] shrink-0"
                       >
-                        🛕 मन्दिर
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => toggleCardView(temple.id, 'deity')}
-                        className={`px-2 py-0.5 rounded-lg font-bold transition-all cursor-pointer ${
-                          currentView === 'deity'
-                            ? 'bg-amber-400 text-stone-950 shadow-xs'
-                            : 'text-amber-200 hover:text-white'
-                        }`}
-                      >
-                        🕉️ विग्रह
-                      </button>
+                        <button
+                          type="button"
+                          onClick={() => toggleCardView(temple.id, 'mandir')}
+                          className={`px-2 py-0.5 rounded-lg font-bold transition-all cursor-pointer whitespace-nowrap ${
+                            currentView === 'mandir'
+                              ? 'bg-amber-400 text-stone-950 shadow-xs'
+                              : 'text-amber-200 hover:text-white'
+                          }`}
+                        >
+                          🛕 मन्दिर
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => toggleCardView(temple.id, 'deity')}
+                          className={`px-2 py-0.5 rounded-lg font-bold transition-all cursor-pointer whitespace-nowrap ${
+                            currentView === 'deity'
+                              ? 'bg-amber-400 text-stone-950 shadow-xs'
+                              : 'text-amber-200 hover:text-white'
+                          }`}
+                        >
+                          🕉️ विग्रह
+                        </button>
+                      </div>
                     </div>
 
                     {/* Title & Location on Image Bottom */}
@@ -551,25 +588,35 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                       </p>
                     </div>
 
-                    {/* 2 Primary Action Buttons */}
+                    {/* Primary Action Buttons (Darshan, In-App Live Darshan Video, Chant) */}
                     <div className="grid grid-cols-2 gap-2 pt-1">
                       {/* BUTTON 1: साक्षात् दर्शन एवं पूजन अर्पण */}
                       <button
                         type="button"
-                        onClick={() => handleOpenDarshan(temple)}
+                        onClick={() => handleOpenDarshan(temple, 'deity')}
                         className="py-2.5 px-3 rounded-xl bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-600 hover:brightness-110 text-stone-950 font-black text-xs flex items-center justify-center gap-1.5 shadow-md active:scale-95 transition-all cursor-pointer ring-1 ring-yellow-200"
                       >
                         <span>🙏</span>
                         <span>दर्शन व अर्पण</span>
                       </button>
 
-                      {/* BUTTON 2: धाम का पावन मंत्र जपें */}
+                      {/* BUTTON 2: इन-ऐप लाइव दर्शन (सीधे ऐप के अंदर वीडियो चलेगा) */}
+                      <button
+                        type="button"
+                        onClick={() => handleOpenDarshan(temple, 'live')}
+                        className="py-2.5 px-3 rounded-xl bg-gradient-to-r from-red-600 via-rose-600 to-red-700 hover:brightness-110 text-white font-black text-xs flex items-center justify-center gap-1.5 shadow-md active:scale-95 transition-all ring-1 ring-rose-400/50 cursor-pointer"
+                      >
+                        <Tv className="w-3.5 h-3.5" />
+                        <span>लाइव दर्शन</span>
+                      </button>
+
+                      {/* BUTTON 3: धाम का पावन मंत्र जपें */}
                       <button
                         type="button"
                         onClick={() => handleStartChanting(temple)}
-                        className="py-2.5 px-3 rounded-xl bg-gradient-to-r from-red-700 via-rose-700 to-red-800 hover:brightness-110 text-white font-black text-xs flex items-center justify-center gap-1.5 shadow-md active:scale-95 transition-all ring-1 ring-rose-400/50 cursor-pointer"
+                        className="col-span-2 py-2 px-3 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-200 font-bold text-xs flex items-center justify-center gap-1.5 border border-amber-500/40 active:scale-95 transition-all cursor-pointer"
                       >
-                        <Play className="w-3.5 h-3.5 fill-white" />
+                        <Play className="w-3.5 h-3.5 fill-amber-300 text-amber-300" />
                         <span>📿 मंत्र जपें</span>
                       </button>
                     </div>
@@ -589,7 +636,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
         {/* 🙏 INTERACTIVE SANCTUM GARBHAGRIHA DARSHAN (साक्षात् दर्शन एवं पूजन) */}
         {/* ======================================================== */}
         {activeDarshanTemple && (
-          <div className="fixed inset-0 z-60 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+          <div className="fixed inset-0 z-[60] bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
             <div className="relative w-full max-w-xl bg-gradient-to-b from-[#1E0804] via-[#2A0C06] to-[#120202] rounded-3xl border-2 border-amber-400 p-3 sm:p-4 shadow-2xl flex flex-col gap-2.5 text-white h-full overflow-hidden">
               
               {/* Close Button */}
@@ -617,13 +664,13 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                 </h3>
               </div>
 
-              {/* View Switch: विग्रह vs मन्दिर */}
-              <div className="flex items-center justify-between bg-black/40 px-2 py-1 rounded-xl border border-amber-500/30 text-[11px]">
-                <div className="flex items-center gap-1">
+              {/* View Switch: विग्रह vs मन्दिर vs इन-ऐप लाइव YouTube */}
+              <div className="flex items-center justify-between bg-black/40 px-2 py-1 rounded-xl border border-amber-500/30 text-[11px] gap-1 overflow-x-auto">
+                <div className="flex items-center gap-1 shrink-0">
                   <button
                     type="button"
                     onClick={() => setSanctumViewMode('deity')}
-                    className={`px-3 py-1 rounded-lg font-bold transition-all cursor-pointer ${
+                    className={`px-2.5 py-1 rounded-lg font-bold transition-all cursor-pointer ${
                       sanctumViewMode === 'deity'
                         ? 'bg-amber-400 text-stone-950 shadow-md'
                         : 'text-amber-200 hover:text-white'
@@ -634,7 +681,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                   <button
                     type="button"
                     onClick={() => setSanctumViewMode('mandir')}
-                    className={`px-3 py-1 rounded-lg font-bold transition-all cursor-pointer ${
+                    className={`px-2.5 py-1 rounded-lg font-bold transition-all cursor-pointer ${
                       sanctumViewMode === 'mandir'
                         ? 'bg-amber-400 text-stone-950 shadow-md'
                         : 'text-amber-200 hover:text-white'
@@ -642,30 +689,105 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                   >
                     🛕 मन्दिर वास्तु
                   </button>
+                  <button
+                    type="button"
+                    onClick={() => setSanctumViewMode('live')}
+                    className={`px-2.5 py-1 rounded-lg font-bold transition-all cursor-pointer flex items-center gap-1 ${
+                      sanctumViewMode === 'live'
+                        ? 'bg-red-600 text-white shadow-md ring-1 ring-rose-300'
+                        : 'text-rose-300 hover:text-white'
+                    }`}
+                  >
+                    <Tv className="w-3 h-3" />
+                    <span>लाइव दर्शन</span>
+                  </button>
                 </div>
-                <div className="text-xs text-amber-300/80 hidden sm:block">
+                <div className="text-xs text-amber-300/80 hidden sm:block truncate">
                   {activeDarshanTemple.deity}
                 </div>
               </div>
 
               {/* ======================================================== */}
-              {/* SANCTUM FRAME (GARBHAGRIHA WITH REAL HIGH RES IMAGE & ANIMATIONS - 100% UNCHOPPED VIEW) */}
+              {/* SANCTUM FRAME (IN-APP YOUTUBE LIVE PLAYER WITH FULLSCREEN OR UNCHOPPED GARBHAGRIHA VIEW) */}
               {/* ======================================================== */}
+              {sanctumViewMode === 'live' ? (
+                isVerifiedYoutubeEmbed(activeDarshanTemple.embedLiveStreamUrl) ? (
+                <div
+                  className={
+                    isYoutubeFullscreen
+                      ? 'fixed inset-0 z-[120] bg-black flex flex-col w-full max-w-full h-full'
+                      : 'relative w-full h-[360px] sm:h-[440px] rounded-2xl overflow-hidden bg-black border-2 border-red-500/70 shadow-[inset_0_0_50px_rgba(0,0,0,0.95)] flex flex-col'
+                  }
+                >
+                  <iframe
+                    key={activeDarshanTemple.id}
+                    src={activeDarshanTemple.embedLiveStreamUrl}
+                    title={`${activeDarshanTemple.name} Live Darshan`}
+                    className="w-full flex-1 border-0 bg-black"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+                    allowFullScreen
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                  <div className="px-3 py-1.5 bg-stone-950/95 border-t border-amber-500/30 flex items-center justify-between text-[11px] text-amber-200">
+                    <span className="truncate">📺 {activeDarshanTemple.name} — इन-ऐप लाइव दर्शन</span>
+                    <button
+                      type="button"
+                      onClick={() => setIsYoutubeFullscreen((prev) => !prev)}
+                      className="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-stone-950 font-black shrink-0 ml-2 flex items-center gap-1 cursor-pointer active:scale-95 transition-all"
+                    >
+                      <Maximize2 className="w-3 h-3" />
+                      <span>{isYoutubeFullscreen ? 'सामान्य स्क्रीन' : 'फ़ुल स्क्रीन'}</span>
+                    </button>
+                  </div>
+                </div>
+                ) : (
+                <div className="relative w-full h-[360px] sm:h-[440px] rounded-2xl overflow-hidden bg-gradient-to-b from-[#1A0503] to-black border-2 border-amber-500/60 flex flex-col items-center justify-center p-5 text-center space-y-3">
+                  <div className="w-28 h-28 rounded-2xl overflow-hidden border-2 border-amber-400/70 shadow-lg bg-black flex items-center justify-center">
+                    <CloudDarshanImg
+                      src={activeDarshanTemple.deityImageUrl}
+                      alt={activeDarshanTemple.name}
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  </div>
+                  <div className="space-y-1 max-w-sm">
+                    <span className="inline-block px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 text-[11px] font-bold">
+                      {isHi ? 'लाइव स्ट्रीम सूचना' : 'Live Stream Notice'}
+                    </span>
+                    <h4 className="text-sm font-black text-amber-200">
+                      {isHi
+                        ? `${activeDarshanTemple.name} का सीधा YouTube लाइव अभी उपलब्ध नहीं है`
+                        : `Direct YouTube Live for ${activeDarshanTemple.nameEn} is currently unavailable`}
+                    </h4>
+                    <p className="text-xs text-stone-300">
+                      {isHi
+                        ? `आरती समय: ${activeDarshanTemple.aartiTimings}`
+                        : `Aarti Timings: ${activeDarshanTemple.aartiTimings}`}
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setSanctumViewMode('deity')}
+                    className="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 text-stone-950 font-black text-xs shadow-md active:scale-95 transition-all cursor-pointer"
+                  >
+                    {isHi ? '🕉️ साक्षात् विग्रह दर्शन व पूजन करें' : '🕉️ Open Sanctum Darshan & Puja'}
+                  </button>
+                </div>
+                )
+              ) : (
               <div className="relative w-full h-[360px] sm:h-[440px] rounded-2xl overflow-hidden bg-black border-2 border-amber-500/70 shadow-[inset_0_0_50px_rgba(0,0,0,0.95)] flex items-center justify-center p-2">
                 
                 {/* Ambient blurred backdrop layer for sacred temple atmosphere */}
-                <img
+                <CloudDarshanImg
                   src={sanctumViewMode === 'deity' ? activeDarshanTemple.deityImageUrl : activeDarshanTemple.mandirImageUrl}
                   alt=""
-                  aria-hidden="true"
+                  ariaHidden={true}
                   className="absolute inset-0 w-full h-full object-cover filter blur-xl opacity-40 scale-125 pointer-events-none"
                 />
 
                 {/* Main 100% Full Uncropped Image showing complete Shikhara, Kalash, & Deity Vigraha */}
-                <img
+                <CloudDarshanImg
                   src={sanctumViewMode === 'deity' ? activeDarshanTemple.deityImageUrl : activeDarshanTemple.mandirImageUrl}
                   alt={activeDarshanTemple.name}
-                  decoding="sync"
                   className="relative z-10 max-h-full max-w-full object-contain mx-auto drop-shadow-[0_8px_30px_rgba(0,0,0,0.95)] transition-all duration-300"
                 />
 
@@ -676,11 +798,11 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                     e.stopPropagation();
                     setShowFullscreenZoom(true);
                   }}
-                  className="absolute top-2.5 right-2.5 z-35 px-2.5 py-1 rounded-xl bg-black/80 hover:bg-black/95 text-amber-300 border border-amber-400/60 text-xs font-bold flex items-center gap-1 shadow-lg active:scale-95 transition-all cursor-pointer"
+                  className="absolute bottom-2.5 right-2.5 z-35 px-2.5 py-1 rounded-xl bg-black/80 hover:bg-black/95 text-amber-300 border border-amber-400/60 text-[11px] font-bold flex items-center gap-1 shadow-lg active:scale-95 transition-all cursor-pointer"
                   title="पूरा बड़ा चित्र देखें"
                 >
-                  <Maximize2 className="w-3.5 h-3.5" />
-                  <span>पूरा बड़ा देखें</span>
+                  <Maximize2 className="w-3 h-3" />
+                  <span>बड़ा देखें</span>
                 </button>
 
                 {/* Subtle dark gradient overlay to give garbhagriha depth */}
@@ -808,6 +930,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                   </p>
                 </div>
               </div>
+              )}
 
               {/* ======================================================== */}
               {/* 7 SACRED OFFERING BUTTONS (जल, पुष्प, चन्दन, दीपक, घण्टी, शंख, दान) */}
@@ -820,7 +943,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                   </span>
                 </div>
 
-                <div className="grid grid-cols-7 gap-1 sm:gap-1.5">
+                <div className="grid grid-cols-4 sm:grid-cols-7 gap-1.5">
                   {/* 1. जल अर्पण */}
                   <button
                     type="button"
@@ -928,7 +1051,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
         {/* 🪙 DAAN PATRA & SEVA SANKALPA MODAL (दान पात्र एवं संकल्प) */}
         {/* ======================================================== */}
         {showDaanModal && activeDarshanTemple && (
-          <div className="fixed inset-0 z-70 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+          <div className="fixed inset-0 z-[70] bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
             <div className="relative w-full max-w-md bg-gradient-to-b from-[#2B0E07] via-[#1E0804] to-[#120202] rounded-3xl border-2 border-amber-400 p-4 sm:p-5 shadow-2xl text-white h-full overflow-y-auto">
               
               <button
@@ -1041,7 +1164,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                     className="w-full py-3 rounded-2xl bg-gradient-to-r from-yellow-400 via-amber-500 to-yellow-500 text-stone-950 font-black text-sm shadow-xl active:scale-95 transition-all flex items-center justify-center gap-2 ring-2 ring-yellow-200 cursor-pointer"
                   >
                     <span>🪙</span>
-                    <span>दान अर्पण करें (₹{customAmountInput || daanAmount})</span>
+                    <span>प्रतीकात्मक संकल्प दर्ज करें (कोई शुल्क नहीं)</span>
                   </button>
                 </form>
               ) : (
@@ -1053,13 +1176,16 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                     ✅
                   </div>
                   <h3 className="text-lg font-black text-emerald-300">
-                    दान संकल्प सफलतापूर्वक समर्पित!
+                    प्रतीकात्मक सेवा संकल्प दर्ज हुआ
                   </h3>
+                  <p className="text-[11px] text-amber-200/90">
+                    सूचना: यह केवल डिजिटल भावनात्मक संकल्प है — कोई वास्तविक धनराशि नहीं काटी गई है।
+                  </p>
                   
                   {/* Certificate Card */}
                   <div className="p-3.5 rounded-2xl bg-black/60 border-2 border-amber-400/70 text-left space-y-2 text-xs">
                     <div className="flex items-center justify-between border-b border-amber-500/30 pb-2">
-                      <span className="font-bold text-amber-300">डिजिटल पुण्य संकल्प पत्र</span>
+                      <span className="font-bold text-amber-300">प्रतीकात्मक संकल्प पत्र (अ-वित्तीय)</span>
                       <span className="text-xs text-stone-400">{daanSubmittedReceipt.id}</span>
                     </div>
                     <div className="space-y-1 text-stone-200">
@@ -1068,7 +1194,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                       <p><strong>समर्पित धाम: </strong>{daanSubmittedReceipt.templeName}</p>
                       <p><strong>अधिष्ठाता देव: </strong>{daanSubmittedReceipt.deityName}</p>
                       <p><strong>सेवा कार्य: </strong>{daanSubmittedReceipt.causeName}</p>
-                      <p><strong>अर्पित राशि: </strong><span className="text-yellow-300 font-bold">₹{daanSubmittedReceipt.amount}</span></p>
+                      <p><strong>संकल्प राशि (प्रतीकात्मक): </strong><span className="text-yellow-300 font-bold">₹{daanSubmittedReceipt.amount}</span></p>
                       <p><strong>दिनांक: </strong>{daanSubmittedReceipt.date}</p>
                     </div>
                     <div className="pt-2 border-t border-amber-500/30 text-center font-serif text-[11px] text-amber-200">
@@ -1099,7 +1225,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
         {showFullscreenZoom && activeDarshanTemple && (
           <div 
             onClick={() => setShowFullscreenZoom(false)}
-            className="fixed inset-0 z-80 bg-black/98 flex flex-col items-center justify-between p-3 sm:p-6 animate-fadeIn select-none"
+            className="fixed inset-0 z-[80] bg-black/98 flex flex-col items-center justify-between p-3 sm:p-6 animate-fadeIn select-none"
           >
             <div className="w-full max-w-4xl flex items-center justify-between text-white z-20">
               <div>
@@ -1120,10 +1246,9 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
             </div>
 
             <div className="relative flex-1 w-full max-w-4xl flex items-center justify-center overflow-hidden my-2">
-              <img
+              <CloudDarshanImg
                 src={sanctumViewMode === 'deity' ? activeDarshanTemple.deityImageUrl : activeDarshanTemple.mandirImageUrl}
                 alt={activeDarshanTemple.name}
-                decoding="sync"
                 className="max-h-full max-w-full object-contain rounded-2xl drop-shadow-[0_10px_40px_rgba(245,158,11,0.5)] border border-amber-500/40"
               />
             </div>

@@ -20,7 +20,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_shiva.jpg',
     icon: '🔱',
     shlokaHi: 'कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्। सदावसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि॥',
-    bgGradient: 'from-[#0C2444] via-[#1E3A8A] to-[#0A192F]',
+    bgGradient: 'from-[#EFF6FF] via-[#DBEAFE] to-[#BFDBFE]',
     borderColor: '#38BDF8',
     accentColor: '#0284C7',
     defaultMantraText: 'ॐ नमः शिवाय'
@@ -32,7 +32,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_hanuman.jpg',
     icon: '🚩',
     shlokaHi: 'मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्। वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये॥',
-    bgGradient: 'from-[#7C1A0E] via-[#C2410C] to-[#500804]',
+    bgGradient: 'from-[#FFF7ED] via-[#FFEDD5] to-[#FED7AA]',
     borderColor: '#F97316',
     accentColor: '#EA580C',
     defaultMantraText: 'ॐ हं हनुमते नमः'
@@ -44,7 +44,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_ram.jpg',
     icon: '🏹',
     shlokaHi: 'रामो विग्रहवान् धर्मः साधुः सत्यपराक्रमः। राजा सर्वस्य लोकस्य देवानामिव वासवः॥',
-    bgGradient: 'from-[#3A1406] via-[#9A3412] to-[#451A03]',
+    bgGradient: 'from-[#FFFBEB] via-[#FEF3C7] to-[#FDE68A]',
     borderColor: '#FBBF24',
     accentColor: '#D97706',
     defaultMantraText: 'श्री राम जय राम जय जय राम'
@@ -56,7 +56,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_krishna.jpg',
     icon: '🪈',
     shlokaHi: 'कस्तूरीतिलकं ललाटपटले वक्षःस्थले कौस्तुभं नासाग्रे वरमौक्तिकं करतले वेणुं करे कङ्कणम्॥',
-    bgGradient: 'from-[#1E1B4B] via-[#4338CA] to-[#0F172A]',
+    bgGradient: 'from-[#EEF2FF] via-[#E0E7FF] to-[#FEF3C7]',
     borderColor: '#A855F7',
     accentColor: '#8B5CF6',
     defaultMantraText: 'हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे। हरे राम हरे राम राम राम हरे हरे॥'
@@ -68,7 +68,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_durga.jpg',
     icon: '🌸',
     shlokaHi: 'सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके। शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥',
-    bgGradient: 'from-[#7F1D1D] via-[#B91C1C] to-[#450A0A]',
+    bgGradient: 'from-[#FFF1F2] via-[#FFE4E6] to-[#FED7AA]',
     borderColor: '#F43F5E',
     accentColor: '#E11D48',
     defaultMantraText: 'ॐ दुं दुर्गायै नमः'
@@ -80,7 +80,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_ganesha.jpg',
     icon: '🐘',
     shlokaHi: 'वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥',
-    bgGradient: 'from-[#78350F] via-[#D97706] to-[#451A03]',
+    bgGradient: 'from-[#FFFBEB] via-[#FEF3C7] to-[#FED7AA]',
     borderColor: '#FBBF24',
     accentColor: '#F59E0B',
     defaultMantraText: 'ॐ गं गणपतये नमः'
@@ -92,7 +92,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_lakshmi.jpg',
     icon: '🪙',
     shlokaHi: 'नमस्तेऽस्तु महामाये श्रीपीठे सुरपूजिते। शङ्खचक्रगदाहस्ते महालक्ष्मि नमोऽस्तु ते॥',
-    bgGradient: 'from-[#831843] via-[#BE185D] to-[#500724]',
+    bgGradient: 'from-[#FDF2F8] via-[#FCE7F3] to-[#FEF3C7]',
     borderColor: '#FDE047',
     accentColor: '#EAB308',
     defaultMantraText: 'ॐ श्रीं ह्रीं क्लीं महालक्ष्म्यै नमः'
@@ -104,7 +104,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_saraswati.jpg',
     icon: '🪕',
     shlokaHi: 'या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता। या वीणावरदण्डमण्डितकरा या श्वेतपद्मासना॥',
-    bgGradient: 'from-[#1E293B] via-[#334155] to-[#0F172A]',
+    bgGradient: 'from-[#F8FAFC] via-[#EFF6FF] to-[#FEF9C3]',
     borderColor: '#E2E8F0',
     accentColor: '#38BDF8',
     defaultMantraText: 'ॐ ऐं सरस्वत्यै नमः'
@@ -116,7 +116,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_vishnu.jpg',
     icon: '🐚',
     shlokaHi: 'शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्॥',
-    bgGradient: 'from-[#0C4A6E] via-[#0284C7] to-[#082F49]',
+    bgGradient: 'from-[#F0F9FF] via-[#E0F2FE] to-[#FEF3C7]',
     borderColor: '#FBBF24',
     accentColor: '#0EA5E9',
     defaultMantraText: 'ॐ नमो भगवते वासुदेवाय'
@@ -128,7 +128,7 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     imageSrc: '/images/deities/real_surya.jpg',
     icon: '☀️',
     shlokaHi: 'नमः सूर्याय शान्ताय सर्वरोग निवारिणे। आयुरारोग्यमैश्वर्यं देहि देव जगत्पते॥',
-    bgGradient: 'from-[#7C2D12] via-[#C2410C] to-[#431407]',
+    bgGradient: 'from-[#FFFBEB] via-[#FFEDD5] to-[#FDE68A]',
     borderColor: '#F59E0B',
     accentColor: '#EA580C',
     defaultMantraText: 'ॐ घृणिः सूर्याय नमः'
@@ -137,10 +137,10 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     id: 'gayatri',
     nameHi: 'श्री गायत्री माता जी',
     titleHi: 'वेदमाता आदि शक्ति श्री गायत्री माता जी',
-    imageSrc: '/images/deities/gayatri.svg',
+    imageSrc: '/images/deities/real_gayatri.jpg',
     icon: '🪷',
     shlokaHi: 'ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्॥',
-    bgGradient: 'from-[#78350F] via-[#B45309] to-[#451A03]',
+    bgGradient: 'from-[#FFFDF5] via-[#FEF3C7] to-[#FFEDD5]',
     borderColor: '#FDE047',
     accentColor: '#F59E0B',
     defaultMantraText: 'ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्'
@@ -149,10 +149,10 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     id: 'shani',
     nameHi: 'श्री शनि देव जी',
     titleHi: 'कर्मफलदाता न्यायाधीश श्री शनि देव जी',
-    imageSrc: '/images/deities/shani.svg',
+    imageSrc: '/images/deities/real_shani.jpg',
     icon: '🪐',
     shlokaHi: 'नीलांजनसमाभासं रविपुत्रं यमाग्रजम्। छायामार्तण्डसम्भूतं तं नमामि शनैश्चरम्॥',
-    bgGradient: 'from-[#0F172A] via-[#1E293B] to-[#020617]',
+    bgGradient: 'from-[#EFF6FF] via-[#E0E7FF] to-[#DBEAFE]',
     borderColor: '#60A5FA',
     accentColor: '#2563EB',
     defaultMantraText: 'ॐ शं शनैश्चराय नमः'
@@ -161,10 +161,10 @@ export const DEITY_VISUAL_MAP: Record<string, DeityVisualInfo> = {
     id: 'bhairav',
     nameHi: 'श्री काल भैरव जी',
     titleHi: 'काशी कोतवाल भगवान श्री काल भैरव जी',
-    imageSrc: '/images/deities/bhairav.svg',
+    imageSrc: '/images/deities/real_bhairav.jpg',
     icon: '🕉️',
     shlokaHi: 'तीक्ष्णदंष्ट्र महाकाय कल्पान्तदहनोपम। भैरवाय नमस्तुभ्यमनुज्ञां दातुमहर्हसि॥',
-    bgGradient: 'from-[#18181B] via-[#27272A] to-[#09090B]',
+    bgGradient: 'from-[#FFF7ED] via-[#FEE2E2] to-[#FFEDD5]',
     borderColor: '#EF4444',
     accentColor: '#DC2626',
     defaultMantraText: 'ॐ भ्रां भ्रीं भ्रौं सः भैरवाय नमः'
