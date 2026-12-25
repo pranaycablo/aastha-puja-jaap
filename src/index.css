@@ -7,24 +7,49 @@
   --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
   --sal: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
   --sar: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
-  /* Apple-Grade Warm Ivory, Sandstone & Temple Gold Design System */
-  --aastha-canvas: #FAF7F2;
-  --aastha-surface: #FFFFFF;
-  --aastha-surface-muted: #F5EFE6;
-  --aastha-glass: rgba(250, 247, 242, 0.86);
-  --aastha-surface-border: rgba(120, 72, 40, 0.10);
-  --aastha-hairline: rgba(120, 72, 40, 0.10);
-  --aastha-ink: #1C1917;
-  --aastha-ink-secondary: #57534E;
-  --aastha-ink-muted: #665E57;
-  --aastha-kumkum: #8C3412;
-  --aastha-vermilion: #A63A14;
-  --aastha-gold: #9A5B0C;
-  --aastha-gold-soft: #C27B18;
-  --aastha-gold-tint: rgba(180, 118, 22, 0.10);
-  --aastha-shadow: 0 2px 14px rgba(92, 48, 16, 0.05), 0 1px 2px rgba(92, 48, 16, 0.03);
+  /* Sacred Devotional (धार्मिक) Gradient Design System */
+  --aastha-canvas: #FFF5E4;
+  --aastha-surface: #FFFDF8;
+  --aastha-surface-muted: #FCEFD9;
+  --aastha-glass: rgba(92, 20, 8, 0.96);
+  --aastha-surface-border: rgba(180, 118, 22, 0.24);
+  --aastha-hairline: rgba(217, 155, 48, 0.50);
+  --aastha-ink: #2A120A;
+  --aastha-ink-secondary: #5C3A28;
+  --aastha-ink-muted: #754E38;
+  --aastha-kumkum: #8C260C;
+  --aastha-vermilion: #B4380A;
+  --aastha-gold: #A16207;
+  --aastha-gold-soft: #D99B30;
+  --aastha-gold-tint: rgba(217, 155, 48, 0.16);
+  --aastha-shadow: 0 4px 18px rgba(124, 45, 18, 0.09), 0 1px 3px rgba(124, 45, 18, 0.05);
   --aastha-header-h: 57px;
   --aastha-bottombar-h: 64px;
+}
+
+/* Warm Sandalwood-Saffron-Ivory Sacred Canvas */
+.aastha-canvas-bg {
+  background: linear-gradient(180deg, #FFF7E9 0%, #FDEBD0 48%, #FAE0BE 100%);
+}
+
+/* Sacred Chandan-Cream Card */
+.aastha-card {
+  background: linear-gradient(180deg, #FFFDF8 0%, #FFF5E6 100%);
+  border: 1px solid var(--aastha-surface-border);
+  box-shadow: var(--aastha-shadow);
+}
+
+/* Sacred Saffron-Kumkum Primary Action Gradient */
+.aastha-btn-primary {
+  background: linear-gradient(135deg, #C2410C 0%, #8C260C 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(140, 38, 12, 0.28);
+}
+
+/* Sacred Kesar-Gold Icon Well */
+.aastha-icon-well {
+  background: linear-gradient(135deg, #FFF4DC 0%, #FBE0B4 100%);
+  border: 1px solid rgba(180, 118, 22, 0.26);
 }
 
 /* Permanently keep TopBar & BottomBar visible on EVERY page & modal */
@@ -34,21 +59,19 @@
   height: auto !important;
 }
 
-/* Frosted Apple-grade Header & Bottom Navigation Chrome */
+/* Regal Temple Kumkum-Maroon Gradient Header & Bottom Navigation Chrome */
 .aastha-chrome-top {
-  background: var(--aastha-glass);
-  backdrop-filter: saturate(180%) blur(20px);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  border-bottom: 1px solid var(--aastha-hairline);
-  color: var(--aastha-ink);
+  background: linear-gradient(90deg, #5C1408 0%, #8C260C 50%, #5C1408 100%);
+  border-bottom: 1.5px solid var(--aastha-hairline);
+  box-shadow: 0 4px 16px rgba(92, 20, 8, 0.26);
+  color: #FFF8EB;
 }
 
 .aastha-chrome-bottom {
-  background: var(--aastha-glass);
-  backdrop-filter: saturate(180%) blur(20px);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  border-top: 1px solid var(--aastha-hairline);
-  color: var(--aastha-ink-muted);
+  background: linear-gradient(90deg, #5C1408 0%, #8C260C 50%, #5C1408 100%);
+  border-top: 1.5px solid var(--aastha-hairline);
+  box-shadow: 0 -4px 18px rgba(92, 20, 8, 0.28);
+  color: #FDE6C4;
 }
 
 /* Serene Brahma Muhurta Dark Mode Tokens */
@@ -234,16 +257,16 @@ html.brahma-dark {
 }
 
 ::-webkit-scrollbar-track {
-  background: #FAF7F2;
+  background: #FFF5E4;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #D6C7B6;
+  background: #D99B30;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #8C3412;
+  background: #8C260C;
 }
 
 @keyframes slideInFromRight {

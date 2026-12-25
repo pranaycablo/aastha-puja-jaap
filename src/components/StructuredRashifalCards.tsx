@@ -451,30 +451,30 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           role="dialog"
           aria-modal="true"
           aria-label={localize('आज का राशिफल', 'Daily Horoscope')}
-          className="fixed inset-0 z-[9999] bg-[#FAF7F2] flex flex-col animate-fadeIn"
+          className="fixed inset-0 z-[9999] aastha-canvas-bg flex flex-col animate-fadeIn"
         >
-          {/* Apple-Grade Frosted Sticky Top Bar */}
+          {/* Regal Temple Gradient Top Bar */}
           <header className="sticky top-0 z-10 aastha-chrome-top px-3.5 py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))] flex items-center justify-between gap-2.5 shrink-0">
             <button
               type="button"
               onClick={() => setIsFullPageOpen(false)}
               aria-label={localize('वापस', 'Back')}
-              className="min-h-[42px] min-w-[42px] rounded-full bg-stone-900/[0.05] hover:bg-stone-900/[0.1] text-stone-900 flex items-center justify-center font-bold text-lg cursor-pointer active:scale-95 transition-colors"
+              className="min-h-[42px] min-w-[42px] rounded-full bg-white/15 hover:bg-white/25 border border-amber-300/35 text-white flex items-center justify-center font-bold text-lg cursor-pointer active:scale-95 transition-colors"
             >
               ←
             </button>
             <div className="min-w-0 flex-1">
-              <h2 className="text-[15px] font-extrabold text-stone-900 truncate leading-snug">
+              <h2 className="text-[15px] font-extrabold text-white truncate leading-snug">
                 {localize(`आज का ${cleanRashiHi} राशिफल`, `Today’s ${displayRashi} Horoscope`)}
               </h2>
-              <p className="text-[11px] font-semibold text-stone-500 truncate">
+              <p className="text-[11px] font-semibold text-amber-200 truncate">
                 {localize(`${weekdayNameHi}, ${displayDate}`, `${weekdayNameEn}, ${displayDate}`)}
               </p>
             </div>
             <button
               type="button"
               onClick={handleShareRashifal}
-              className="min-h-[40px] px-3.5 rounded-full bg-[#8C3412] hover:bg-[#762B0E] text-white font-bold text-xs shrink-0 cursor-pointer active:scale-95 transition-colors"
+              className="min-h-[40px] px-3.5 rounded-full bg-gradient-to-r from-amber-300 to-amber-400 text-[#2A120A] font-bold text-xs shrink-0 cursor-pointer active:scale-95 transition-colors"
             >
               {localize('शेयर ↗', 'Share ↗')}
             </button>

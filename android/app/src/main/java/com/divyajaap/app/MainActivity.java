@@ -14,7 +14,7 @@ import androidx.core.view.WindowInsetsControllerCompat;
 import com.getcapacitor.BridgeActivity;
 
 public class MainActivity extends BridgeActivity {
-    private static final int BAR_COLOR = Color.parseColor("#FAF7F2");
+    private static final int BAR_COLOR = Color.parseColor("#5C1408");
 
     private void applySystemBarAppearance() {
         try {
@@ -22,9 +22,9 @@ public class MainActivity extends BridgeActivity {
             WindowInsetsControllerCompat insetsController =
                 WindowCompat.getInsetsController(window, window.getDecorView());
             if (insetsController != null) {
-                // true = crisp DARK icons on warm ivory (#FAF7F2) Apple-grade background
-                insetsController.setAppearanceLightStatusBars(true);
-                insetsController.setAppearanceLightNavigationBars(true);
+                // true = dark icons; false = crisp WHITE icons on regal Temple Maroon (#5C1408)
+                insetsController.setAppearanceLightStatusBars(false);
+                insetsController.setAppearanceLightNavigationBars(false);
             }
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 window.setStatusBarContrastEnforced(false);

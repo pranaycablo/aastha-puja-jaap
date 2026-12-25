@@ -34,9 +34,9 @@ export const Header: React.FC<HeaderProps> = ({
   return (
     <header className="fixed top-0 left-0 right-0 z-[10000] w-full aastha-chrome-top select-none pt-[env(safe-area-inset-top,0px)] pl-[env(safe-area-inset-left,0px)] pr-[env(safe-area-inset-right,0px)]">
       <div className="max-w-lg mx-auto px-3.5 py-2 flex items-center justify-between gap-2">
-        {/* Clean Apple-Grade Sanatan Logo & Brand */}
+        {/* Regal Sacred Sanatan Logo & Brand */}
         <div className="flex items-center gap-2.5 flex-1 min-w-0">
-          <div className="shrink-0 w-9 h-9 rounded-[12px] overflow-hidden border border-[#8C3412]/15 bg-white shadow-xs">
+          <div className="shrink-0 w-9 h-9 rounded-[12px] overflow-hidden border border-amber-300/60 bg-gradient-to-tr from-amber-100 to-white shadow-sm">
             <img
               src="/logo.png?v=6"
               alt="Aastha : Puja Jaap"
@@ -44,27 +44,27 @@ export const Header: React.FC<HeaderProps> = ({
             />
           </div>
           <div className="flex flex-col justify-center min-w-0">
-            <h1 className="text-[19px] font-extrabold tracking-tight text-stone-900 leading-none truncate">
+            <h1 className="text-[19px] font-extrabold tracking-tight text-white leading-none truncate drop-shadow-sm">
               {localize('आस्था', 'Aastha')}
             </h1>
-            <span className="text-[11px] font-semibold text-[#8C3412]/80 tracking-wide leading-tight mt-0.5 truncate">
+            <span className="text-[11px] font-semibold text-amber-200 tracking-wide leading-tight mt-0.5 truncate">
               {localize('पूजा जाप', 'Puja Jaap')}
             </span>
           </div>
         </div>
 
-        {/* Clean 40x40 Touch-Target Action Icons */}
+        {/* Clean 40x40 Touch-Target Action Icons (Ivory/Gold on Temple Maroon) */}
         <div className="flex items-center gap-1 relative shrink-0">
           {/* Primary Language Switcher */}
           <button
             type="button"
             onClick={() => setShowLangMenu((v) => !v)}
-            className="min-w-[40px] min-h-[40px] px-2 rounded-full bg-stone-900/[0.04] hover:bg-stone-900/[0.08] text-stone-700 transition-colors active:scale-95 flex items-center justify-center gap-1 text-xs font-bold"
+            className="min-w-[40px] min-h-[40px] px-2 rounded-full bg-white/12 hover:bg-white/20 border border-amber-300/35 text-amber-100 transition-colors active:scale-95 flex items-center justify-center gap-1 text-xs font-bold"
             title={localize('भाषा बदलें', 'Change Language')}
             aria-label={localize('भाषा बदलें', 'Change Language')}
           >
-            <Globe className="w-[18px] h-[18px] text-[#8C3412] stroke-[1.9]" />
-            <span className="hidden sm:inline uppercase text-[11px]">{preferredLanguage}</span>
+            <Globe className="w-[18px] h-[18px] text-amber-200 stroke-[1.9]" />
+            <span className="hidden sm:inline uppercase text-[11px] text-white">{preferredLanguage}</span>
           </button>
 
           {showLangMenu && (
@@ -112,7 +112,7 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               type="button"
               onClick={onOpenSeva}
-              className="min-w-[40px] min-h-[40px] px-2 rounded-full bg-[#B47616]/12 hover:bg-[#B47616]/20 text-[#8C3412] font-bold text-xs transition-colors active:scale-95 flex items-center justify-center gap-1"
+              className="min-w-[40px] min-h-[40px] px-2 rounded-full bg-gradient-to-br from-amber-300/25 to-amber-500/20 hover:bg-amber-300/35 border border-amber-300/45 text-amber-100 font-bold text-xs transition-colors active:scale-95 flex items-center justify-center gap-1"
               title={localize('धर्म सेवा, दान व सहयोग', 'Seva & Support')}
               aria-label={localize('सेवा', 'Seva')}
             >
@@ -126,13 +126,13 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               type="button"
               onClick={onOpenNotifications}
-              className="relative min-w-[40px] min-h-[40px] rounded-full bg-stone-900/[0.04] hover:bg-stone-900/[0.08] text-stone-700 transition-colors active:scale-95 flex items-center justify-center"
+              className="relative min-w-[40px] min-h-[40px] rounded-full bg-white/12 hover:bg-white/20 border border-amber-300/35 text-amber-100 transition-colors active:scale-95 flex items-center justify-center"
               title={lang === 'hi' ? 'सूचनाएं' : 'Notifications'}
               aria-label={lang === 'hi' ? 'सूचनाएं' : 'Notifications'}
             >
-              <Bell className="w-[18px] h-[18px] text-stone-700 stroke-[1.9]" />
+              <Bell className="w-[18px] h-[18px] text-amber-200 stroke-[1.9]" />
               {unreadNotificationsCount > 0 && (
-                <span className="absolute top-1 right-1 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#FAF7F2]">
+                <span className="absolute top-1 right-1 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#5C1408]">
                   {unreadNotificationsCount}
                 </span>
               )}
@@ -143,11 +143,11 @@ export const Header: React.FC<HeaderProps> = ({
           <button
             type="button"
             onClick={onOpenProfile}
-            className="min-w-[40px] min-h-[40px] rounded-full bg-stone-900/[0.04] hover:bg-stone-900/[0.08] text-stone-700 transition-colors active:scale-95 flex items-center justify-center"
+            className="min-w-[40px] min-h-[40px] rounded-full bg-white/12 hover:bg-white/20 border border-amber-300/35 text-amber-100 transition-colors active:scale-95 flex items-center justify-center"
             title={t.profileBtn}
             aria-label={t.profileBtn}
           >
-            <User className="w-[18px] h-[18px] text-stone-700 stroke-[1.9]" />
+            <User className="w-[18px] h-[18px] text-amber-200 stroke-[1.9]" />
           </button>
         </div>
       </div>
