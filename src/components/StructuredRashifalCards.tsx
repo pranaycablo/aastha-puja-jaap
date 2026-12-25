@@ -302,10 +302,20 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
   const { localize } = useAppLanguage();
   const safeDefault = defaultMoolank >= 1 && defaultMoolank <= 9 ? defaultMoolank : 1;
   const [selectedNum, setSelectedNum] = useState<number>(safeDefault);
+  const [isFullPageOpen, setIsFullPageOpen] = useState<boolean>(false);
 
   useEffect(() => {
     setSelectedNum(safeDefault);
   }, [safeDefault]);
+
+  useEffect(() => {
+    if (!isFullPageOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsFullPageOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isFullPageOpen]);
 
   // Strict gate: Do not show Rashifal until user enters their name/details
   if (!hasUserDetails) {
@@ -361,10 +371,107 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
   const numAction = numMeta.action[(istEpochDay + selectedNum) % numMeta.action.length];
   const tarot = TAROT_DAILY_DECK[(istEpochDay + rIdx * 3) % TAROT_DAILY_DECK.length];
 
+  const handleShareRashifal = async () => {
+    const shareText = localize(
+      `🌟 आज का ${cleanRashiHi} राशिफल (${weekdayNameHi}, ${displayDate})\n\nपॉजिटिव- ${pos.hi}\nकरियर- ${car.hi}\nभाग्यशाली रंग- ${activeLuck.colorHi} | अंक- ${activeLuck.luckyNumber}\n\n📲 आस्था : पूजा जाप\nhttps://play.google.com/store/apps/details?id=com.aasthapujajaap.app`,
+      `🌟 Today's ${displayRashi} Horoscope (${weekdayNameEn}, ${displayDate})\n\nPositive - ${pos.en}\nCareer - ${car.en}\nLucky Color - ${activeLuck.colorEn} | # ${activeLuck.luckyNumber}\n\n📲 Aastha : Puja Jaap\nhttps://play.google.com/store/apps/details?id=com.aasthapujajaap.app`
+    );
+    try {
+      if (typeof navigator !== 'undefined' && navigator.share) {
+        await navigator.share({ text: shareText });
+      } else if (typeof navigator !== 'undefined' && navigator.clipboard) {
+        await navigator.clipboard.writeText(shareText);
+      }
+    } catch {
+      // User cancelled share sheet
+    }
+  };
+
   return (
-    <div className="space-y-3 text-xs relative z-10">
-      {/* 1. EDITORIAL NEWSPAPER-STYLE DAILY RASHIFAL */}
-      <div className="bg-white border border-stone-200 rounded-2xl p-3.5 sm:p-4 space-y-3 shadow-xs">
+    <div className="relative z-10 text-xs">
+      {/* COMPACT HOME SCREEN PREVIEW CARD (TAP TO OPEN FULL PAGE) */}
+      <button
+        type="button"
+        onClick={() => setIsFullPageOpen(true)}
+        className="w-full text-left bg-white border border-stone-200 hover:border-orange-300 rounded-2xl p-3 space-y-2 shadow-xs active:scale-[0.99] transition-all cursor-pointer"
+      >
+        <div className="flex items-center justify-between gap-2">
+          <div className="min-w-0">
+            <h4 className="text-stone-950 font-black text-sm leading-snug truncate">
+              {localize(`${cleanRashiHi} | ${displayRashi.includes('(') ? displayRashi.match(/\(([^)]+)\)/)?.[1] || '' : ''}`, displayRashi)}
+            </h4>
+            <span className="text-[11px] font-semibold text-stone-500">
+              {localize(`${weekdayNameHi}, ${displayDate}`, `${weekdayNameEn}, ${displayDate}`)}
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5 shrink-0 text-[11px] font-black text-stone-900">
+            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stone-100 border border-stone-200">
+              <span
+                className="w-2.5 h-2.5 rounded-full border border-black/15 shrink-0"
+                style={{ backgroundColor: activeLuck.colorHex }}
+              />
+              {localize(activeLuck.colorHi, activeLuck.colorEn)}
+            </span>
+            <span className="px-2 py-0.5 rounded-full bg-orange-50 border border-orange-200 text-orange-950">
+              #{activeLuck.luckyNumber}
+            </span>
+          </div>
+        </div>
+
+        <p className="text-[12px] text-stone-700 leading-relaxed line-clamp-2">
+          <strong className="text-emerald-800 font-black">{localize('पॉजिटिव- ', 'Positive - ')}</strong>
+          {localize(pos.hi, pos.en)}
+        </p>
+
+        <div className="flex items-center justify-between gap-2 pt-1.5 border-t border-stone-100">
+          <span className="text-[11px] font-bold text-stone-500">
+            {localize(`टैरो: ${tarot.card} • अंक ${selectedNum}`, `Tarot: ${tarot.card} • #${selectedNum}`)}
+          </span>
+          <span className="text-[11px] font-black text-orange-700">
+            {localize('पूरा पढ़ें →', 'Read Full →')}
+          </span>
+        </div>
+      </button>
+
+      {/* FULL-PAGE RASHIFAL + TAROT + ANK BHAVISHYAFAL MODAL */}
+      {isFullPageOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={localize('आज का राशिफल', 'Daily Horoscope')}
+          className="fixed inset-0 z-[120] bg-[#FFF8EE] flex flex-col animate-fadeIn"
+        >
+          {/* Sticky Top Bar */}
+          <header className="sticky top-0 z-10 bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] text-white px-3 py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))] flex items-center justify-between gap-2 shadow-md shrink-0">
+            <button
+              type="button"
+              onClick={() => setIsFullPageOpen(false)}
+              aria-label={localize('वापस', 'Back')}
+              className="min-h-[40px] min-w-[40px] rounded-xl bg-white/15 hover:bg-white/25 flex items-center justify-center font-black text-lg cursor-pointer active:scale-95"
+            >
+              ←
+            </button>
+            <div className="min-w-0 flex-1">
+              <h2 className="text-sm font-black truncate leading-snug">
+                {localize(`आज का ${cleanRashiHi} राशिफल`, `Today’s ${displayRashi} Horoscope`)}
+              </h2>
+              <p className="text-[11px] text-amber-200 truncate">
+                {localize(`${weekdayNameHi}, ${displayDate}`, `${weekdayNameEn}, ${displayDate}`)}
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={handleShareRashifal}
+              className="min-h-[38px] px-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-black text-[11px] shrink-0 cursor-pointer active:scale-95"
+            >
+              {localize('शेयर ↗', 'Share ↗')}
+            </button>
+          </header>
+
+          {/* Scrollable Full Editorial Content */}
+          <div className="flex-1 overflow-y-auto p-3.5 pb-[calc(1.5rem+env(safe-area-inset-bottom,0px))] space-y-3 max-w-2xl mx-auto w-full">
+            {/* 1. EDITORIAL NEWSPAPER-STYLE DAILY RASHIFAL */}
+            <div className="bg-white border border-stone-200 rounded-2xl p-3.5 sm:p-4 space-y-3 shadow-xs">
         <div className="border-b border-stone-200 pb-2.5 space-y-1">
           <div className="flex items-center justify-between flex-wrap gap-1.5">
             <h4 className="text-stone-950 font-black text-base leading-snug tracking-tight">
@@ -437,21 +544,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           </div>
           <button
             type="button"
-            onClick={async () => {
-              const shareText = localize(
-                `🌟 आज का ${cleanRashiHi} राशिफल (${weekdayNameHi}, ${displayDate})\n\nपॉजिटिव- ${pos.hi}\nकरियर- ${car.hi}\nभाग्यशाली रंग- ${activeLuck.colorHi} | अंक- ${activeLuck.luckyNumber}\n\n📲 आस्था : पूजा जाप\nhttps://play.google.com/store/apps/details?id=com.aasthapujajaap.app`,
-                `🌟 Today's ${displayRashi} Horoscope (${weekdayNameEn}, ${displayDate})\n\nPositive - ${pos.en}\nCareer - ${car.en}\nLucky Color - ${activeLuck.colorEn} | # ${activeLuck.luckyNumber}\n\n📲 Aastha : Puja Jaap\nhttps://play.google.com/store/apps/details?id=com.aasthapujajaap.app`
-              );
-              try {
-                if (typeof navigator !== 'undefined' && navigator.share) {
-                  await navigator.share({ text: shareText });
-                } else if (typeof navigator !== 'undefined' && navigator.clipboard) {
-                  await navigator.clipboard.writeText(shareText);
-                }
-              } catch {
-                // User cancelled share sheet
-              }
-            }}
+            onClick={handleShareRashifal}
             className="text-[11px] font-black text-orange-800 bg-orange-50 hover:bg-orange-100 border border-orange-200 px-2.5 py-1 rounded-full cursor-pointer"
           >
             {localize('शेयर करें ↗', 'Share ↗')}
@@ -625,6 +718,9 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           </p>
         </div>
       </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
