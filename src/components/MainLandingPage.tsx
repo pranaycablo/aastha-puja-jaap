@@ -468,22 +468,21 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         </button>
       </div>
 
-      {/* 1. TOP SHAREABLE DAILY DIVINE STATUS CARD (WITH WCAG AA SCRIM) */}
-      <div className={`bg-gradient-to-br ${todayDeity.bgGradient} text-white rounded-[20px] p-4 shadow-[0_8px_24px_rgba(28,18,12,0.14)] relative overflow-hidden`}>
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/25 via-black/30 to-black/55" />
+      {/* 1. TOP SHAREABLE DAILY DIVINE STATUS CARD (LUMINOUS SATVIK POSITIVE PALETTE) */}
+      <div className={`bg-gradient-to-br ${todayDeity.bgGradient} text-[#291810] rounded-[20px] p-4 border border-orange-200/80 shadow-[0_4px_18px_rgba(234,88,12,0.10)] relative overflow-hidden`}>
         <div className="relative z-10">
         <div className="flex items-center justify-between gap-2 mb-3">
-          <span className="text-[11px] font-bold tracking-wide px-2.5 py-0.5 rounded-full bg-white/20 text-white border border-white/25 truncate">
+          <span className="text-[11px] font-bold tracking-wide px-2.5 py-0.5 rounded-full bg-white/85 text-[#9A3412] border border-orange-200/80 truncate">
             {isHi ? `शुभ ${dailySolution.weekdayNameHi}` : dailySolution.weekdayNameEn}
           </span>
-          <span className="text-xs font-semibold text-white/90 truncate">
+          <span className="text-xs font-bold text-[#7C2D12]/80 truncate">
             — {suvicharAuthor}
           </span>
         </div>
 
         {/* Centered Complete Bhagwan Image */}
         <div className="flex flex-col items-center text-center">
-          <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-[18px] overflow-hidden border border-white/40 shadow-lg bg-black/25 flex items-center justify-center">
+          <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-[18px] overflow-hidden border-2 border-white shadow-md bg-white/80 flex items-center justify-center">
             <img
               src={todayDeity.imageSrc}
               alt={displayDeityName}
@@ -492,37 +491,37 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             />
           </div>
 
-          <h2 className="text-lg font-extrabold text-white mt-2.5 leading-snug break-words">
+          <h2 className="text-lg font-extrabold text-[#7C2D12] mt-2.5 leading-snug break-words">
             {todayDeity.icon} {displayDeityName}
           </h2>
-          <p className="text-xs font-semibold text-white/95 mt-1 leading-relaxed max-w-sm">
+          <p className="text-xs font-bold text-[#291810] mt-1 leading-relaxed max-w-sm">
             {dedicationLine}
           </p>
-          <p className="text-xs font-medium text-amber-100 mt-0.5 leading-relaxed">
+          <p className="text-xs font-semibold text-[#9A3412] mt-0.5 leading-relaxed">
             {blessingLine}
           </p>
         </div>
 
-        <div className="flex items-center gap-2 mt-3.5 pt-3 border-t border-white/20">
+        <div className="flex items-center gap-2 mt-3.5 pt-3 border-t border-orange-300/35">
           <button
             type="button"
             onClick={handleShareSuvicharWhatsApp}
-            className="flex-1 min-h-[42px] py-2 px-3 rounded-xl bg-white text-stone-900 hover:bg-stone-100 font-bold text-xs shadow-xs active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+            className="flex-1 min-h-[42px] py-2 px-3 rounded-xl aastha-btn-primary font-bold text-xs active:scale-95 transition-transform flex items-center justify-center gap-1.5 cursor-pointer"
           >
-            <Share2 className="w-3.5 h-3.5 text-[#8C3412]" />
+            <Share2 className="w-3.5 h-3.5 text-white" />
             <span>{localize('स्टेटस शेयर', 'Share Status')}</span>
           </button>
           <button
             type="button"
             onClick={handleCopySuvichar}
-            className="min-h-[42px] py-2 px-3.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs border border-white/25 active:scale-95 transition-all cursor-pointer"
+            className="min-h-[42px] py-2 px-3.5 rounded-xl bg-white/90 hover:bg-white text-[#7C2D12] font-bold text-xs border border-orange-200 active:scale-95 transition-colors cursor-pointer"
           >
             {copiedSuvichar ? localize('✓ कॉपी', '✓ Copied') : localize('कॉपी', 'Copy')}
           </button>
           <button
             type="button"
             onClick={() => handleStartJaapDirect(displayDeityName, todayDeity.defaultMantraText)}
-            className="min-h-[42px] py-2 px-3.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs border border-white/25 active:scale-95 transition-all cursor-pointer"
+            className="min-h-[42px] py-2 px-3.5 rounded-xl bg-white/90 hover:bg-white text-[#9A3412] font-bold text-xs border border-orange-200 active:scale-95 transition-colors cursor-pointer"
           >
             {localize('जपें', 'Chant')}
           </button>
