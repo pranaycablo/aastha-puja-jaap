@@ -310,6 +310,12 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
   }, [safeDefault]);
 
   useEffect(() => {
+    const onCloseOverlays = () => setIsFullPageOpen(false);
+    window.addEventListener('aastha:close-overlays', onCloseOverlays);
+    return () => window.removeEventListener('aastha:close-overlays', onCloseOverlays);
+  }, []);
+
+  useEffect(() => {
     if (!isFullPageOpen) return;
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
