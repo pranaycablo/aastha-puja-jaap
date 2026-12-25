@@ -37,6 +37,7 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
   const isHi = language === 'hi';
   const [activeTab, setActiveTab] = useState<'gita' | 'sundarkand' | 'ramayan' | 'stotram'>('gita');
   const [selectedItemId, setSelectedItemId] = useState<string>('gita-ch-1');
+  const [isItemListOpen, setIsItemListOpen] = useState<boolean>(false);
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
 
@@ -118,24 +119,29 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
-      <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
-        {/* HEADER */}
-        <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white flex items-center justify-between shadow-md">
-          <div className="flex items-center gap-2">
-            <span className="text-2xl p-1.5 rounded-xl bg-white/20">📜</span>
-            <div>
-              <h2 className="text-sm sm:text-base font-black tracking-wide">
-                {isHi ? 'सनातन पवित्र ग्रन्थ व शास्त्र' : 'Sacred Sanatan Scriptures'}
+    <div
+      role="dialog"
+      aria-modal="true"
+      className="fixed inset-0 z-[100] bg-[#FAF7F2] flex flex-col w-full h-full pb-[env(safe-area-inset-bottom,0px)] overflow-hidden animate-fadeIn"
+    >
+      <div className="bg-[#FAF7F2] w-full h-full flex flex-col overflow-hidden select-none">
+        {/* APPLE-GRADE FROSTED HEADER */}
+        <div className="px-3.5 py-2.5 pt-[max(0.625rem,env(safe-area-inset-top,0px))] aastha-chrome-top flex items-center justify-between gap-2 shrink-0">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="w-9 h-9 rounded-xl bg-[#B47616]/12 flex items-center justify-center text-lg shrink-0">📜</span>
+            <div className="min-w-0">
+              <h2 className="text-[15px] font-extrabold text-stone-900 truncate leading-snug">
+                {isHi ? 'पवित्र ग्रन्थ' : 'Sacred Scriptures'}
               </h2>
-              <p className="text-[11px] text-amber-100">
-                {isHi ? 'श्रीमद्भगवद्गीता, सुंदरकांड, रामचरितमानस व स्तोत्र' : 'Gita, Sundarkand & Stotras'}
+              <p className="text-[11px] font-semibold text-stone-500 truncate">
+                {isHi ? 'गीता • सुंदरकांड • रामायण • स्तोत्र' : 'Gita • Ramayan • Stotras'}
               </p>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="p-1 rounded-full hover:bg-white/20 active:scale-95 transition-all text-amber-200"
+            aria-label="Close"
+            className="min-w-[40px] min-h-[40px] rounded-full bg-stone-900/[0.05] hover:bg-stone-900/[0.1] active:scale-95 transition-colors text-stone-700 flex items-center justify-center shrink-0 cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -213,26 +219,48 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
           </button>
         </div>
 
-        {/* DROPDOWN CHAPTER / SECTION SELECTOR */}
-        <div className="p-2.5 bg-orange-50 border-b border-orange-200">
-          <label className="text-[11px] font-black text-orange-900 block mb-1">
-            {isHi ? `पाठ / कथा / ग्रंथ चुनें (${currentCategoryList.length} उपलब्ध):` : `Select Katha / Granth (${currentCategoryList.length} available):`}
-          </label>
-          <select
-            value={selectedItemId}
-            onChange={(e) => {
-              ttsEngine.stop();
-              setIsPlayingAudio(false);
-              setSelectedItemId(e.target.value);
-            }}
-            className="w-full px-3 py-2 rounded-xl border-2 border-orange-300 bg-white text-xs sm:text-sm font-black text-orange-950 focus:outline-none focus:ring-2 focus:ring-orange-500 shadow-2xs"
+        {/* VERTICAL BOOK / CHAPTER LIST SELECTOR */}
+        <div className="p-2.5 bg-orange-50 border-b border-orange-200 space-y-2">
+          <button
+            type="button"
+            onClick={() => setIsItemListOpen((prev) => !prev)}
+            className="w-full px-3 py-2 rounded-xl border-2 border-orange-300 bg-white text-xs sm:text-sm font-black text-orange-950 flex items-center justify-between gap-2 shadow-2xs cursor-pointer"
+            aria-expanded={isItemListOpen}
           >
-            {currentCategoryList.map((item) => (
-              <option key={item.id} value={item.id}>
-                📖 {item.name}
-              </option>
-            ))}
-          </select>
+            <span className="truncate">📖 {activeItem.name}</span>
+            <span className="text-[10px] px-2 py-0.5 rounded-full bg-orange-100 text-orange-900 border border-orange-200 shrink-0 flex items-center gap-0.5">
+              <span>{isHi ? `सूची (${currentCategoryList.length})` : `List (${currentCategoryList.length})`}</span>
+              {isItemListOpen ? <ChevronUp className="w-3 h-3" /> : <ChevronDown className="w-3 h-3" />}
+            </span>
+          </button>
+
+          {isItemListOpen && (
+            <div className="max-h-52 overflow-y-auto space-y-1.5 pr-0.5">
+              {currentCategoryList.map((item) => {
+                const isActive = item.id === activeItem.id;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => {
+                      ttsEngine.stop();
+                      setIsPlayingAudio(false);
+                      setSelectedItemId(item.id);
+                      setIsItemListOpen(false);
+                    }}
+                    className={`w-full px-3 py-2 rounded-xl text-left text-xs font-bold flex items-center justify-between gap-2 border transition-all cursor-pointer ${
+                      isActive
+                        ? 'bg-orange-600 text-white border-orange-700 font-black shadow-xs'
+                        : 'bg-white text-orange-950 border-orange-200 hover:bg-orange-100/70'
+                    }`}
+                  >
+                    <span className="break-words leading-snug">📖 {item.name}</span>
+                    {isActive && <span className="text-[10px] shrink-0 px-1.5 py-0.5 rounded bg-white/20">{isHi ? 'खुला है' : 'Active'}</span>}
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
 
         {/* SCRIPTURE CONTENT DISPLAY */}

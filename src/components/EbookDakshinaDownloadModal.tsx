@@ -140,8 +140,8 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
   return (
     <div
       role="dialog"
-      aria-modal="true" className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
-      <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-md w-full shadow-2xl overflow-hidden flex flex-col h-full">
+      aria-modal="true" className="fixed inset-0 z-[110] bg-[#FAF7F2] flex flex-col w-full h-full overflow-hidden select-none animate-fadeIn">
+      <div className="bg-[#FAF7F2] max-w-md mx-auto w-full overflow-hidden flex flex-col flex-1 min-h-0">
         
         {/* TOP HEADER */}
         <div className="p-4 bg-gradient-to-r from-amber-700 via-orange-600 to-amber-800 text-white flex items-center justify-between shadow-md">
@@ -168,7 +168,7 @@ export const EbookDakshinaDownloadModal: React.FC<EbookDakshinaDownloadModalProp
         </div>
 
         {/* BODY */}
-        <div className="p-4 overflow-y-auto space-y-3.5 text-amber-950 text-xs">
+        <div className="p-4 flex-1 min-h-0 overflow-y-auto pb-[max(1.5rem,env(safe-area-inset-bottom,0px))] space-y-3.5 text-amber-950 text-xs">
           
           {/* Book Summary Card */}
           <div className="p-3 rounded-2xl bg-gradient-to-r from-orange-50 to-amber-50 border border-orange-200 flex items-center justify-between">

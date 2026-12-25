@@ -248,7 +248,7 @@ const SettingsDiyaIcon: React.FC<{ active: boolean }> = ({ active }) => (
   </svg>
 );
 
-export const BottomNavBar: React.FC<BottomNavBarProps> = ({
+export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
   activeTab,
   onTabChange,
   language = 'hi'
@@ -285,8 +285,9 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
   ];
 
   const handleTabClick = (tabId: BottomNavTab) => {
-    audioEngine.triggerVibration(15);
+    if (tabId === activeTab) return;
     onTabChange(tabId);
+    queueMicrotask(() => audioEngine.triggerVibration(12));
   };
 
   const renderIcon = (tabId: BottomNavTab, isActive: boolean) => {
@@ -307,41 +308,36 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
   };
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-[60] bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] border-t-2 border-amber-400/90 shadow-[0_-8px_30px_rgba(124,45,18,0.4)] backdrop-blur-xl select-none pb-[env(safe-area-inset-bottom,0px)]">
-      <div className="max-w-lg mx-auto flex items-end justify-around px-2 py-0.5">
+    <nav className="fixed bottom-0 left-0 right-0 z-40 aastha-chrome-bottom select-none touch-manipulation pb-[env(safe-area-inset-bottom,0px)]">
+      <div className="max-w-lg mx-auto flex items-end justify-around px-2 pt-1 pb-1.5">
         {navItems.map((item) => {
           const isActive = activeTab === item.id;
           const isJaapCenter = item.id === 'jaap';
 
-          // SPECIAL ELEVATED 3D FLOATING CENTER BUTTON FOR JAAP
+          // REFINED ELEVATED CENTER BUTTON FOR JAAP (Apple-grade warm kumkum circle)
           if (isJaapCenter) {
             return (
               <button
                 key={item.id}
                 type="button"
+                aria-label={item.label}
+                aria-current={isActive ? 'page' : undefined}
                 onClick={() => handleTabClick(item.id)}
-                className="relative -top-2.5 flex flex-col items-center justify-center transition-all duration-300 active:scale-95 group focus:outline-none z-10"
+                className="relative -top-2 flex flex-col items-center justify-center min-w-[56px] transition-transform duration-150 active:scale-95 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8C3412]/40 z-10 touch-manipulation"
               >
-                {/* 24K Gold Ambient Pulsing Halo Ring */}
                 <div
-                  className={`w-11 h-11 rounded-full flex items-center justify-center p-0.5 transition-all duration-300 shadow-xl ${
+                  className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-150 ${
                     isActive
-                      ? 'bg-gradient-to-b from-white via-amber-100 to-white shadow-[0_0_20px_rgba(255,255,255,0.9)] ring-2 ring-white scale-105'
-                      : 'bg-gradient-to-b from-amber-400 via-orange-600 to-amber-700 shadow-[0_4px_16px_rgba(0,0,0,0.5)] ring-2 ring-amber-400/50 hover:scale-105'
+                      ? 'bg-[#8C3412] text-white shadow-[0_6px_18px_rgba(140,52,18,0.38)] ring-4 ring-[#FAF7F2] scale-105'
+                      : 'bg-gradient-to-b from-[#A63A14] to-[#8C3412] text-white shadow-[0_4px_12px_rgba(140,52,18,0.28)] ring-4 ring-[#FAF7F2]'
                   }`}
                 >
-                  {/* Inner Satvik Sanctum Dome */}
-                  <div className="w-full h-full rounded-full bg-gradient-to-b from-[#9A3412] to-[#7C2D12] flex items-center justify-center border border-amber-300/50">
-                    <MalaCenterIcon active={isActive} />
-                  </div>
+                  <MalaCenterIcon active={true} />
                 </div>
 
-                {/* Center Title Badge */}
                 <span
-                  className={`mt-0.5 text-[10px] sm:text-[11px] font-black tracking-wide leading-none transition-all ${
-                    isActive
-                      ? 'text-white drop-shadow-[0_1px_4px_rgba(255,255,255,0.75)]'
-                      : 'text-amber-200 font-bold group-hover:text-amber-100'
+                  className={`mt-1 text-[11px] font-bold tracking-tight leading-none ${
+                    isActive ? 'text-[#8C3412]' : 'text-[#665E57]'
                   }`}
                 >
                   {item.label}
@@ -350,43 +346,40 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
             );
           }
 
-          // STANDARD DOCK BUTTONS
+          // STANDARD APPLE-GRADE TAB BUTTONS (>= 44px touch height)
           return (
             <button
               key={item.id}
               type="button"
+              aria-label={item.label}
               onClick={() => handleTabClick(item.id)}
-              className="flex-1 flex flex-col items-center justify-center py-0.5 px-1 rounded-2xl transition-all duration-200 relative group active:scale-95 focus:outline-none"
+              className="flex-1 min-h-[46px] flex flex-col items-center justify-center gap-0.5 px-1 rounded-2xl transition-colors duration-150 relative group active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8C3412]/40 touch-manipulation"
+              aria-current={isActive ? 'page' : undefined}
             >
-              {/* Active White Shrine Beacon Bar & Ambient Glow */}
               {isActive && (
-                <>
-                  <div className="absolute -top-0.5 w-7 h-1 rounded-full bg-white shadow-[0_0_10px_#FFFFFF]" />
-                  <div className="absolute inset-0 bg-gradient-to-b from-white/15 via-black/30 to-black/45 rounded-2xl border border-white/70 shadow-[0_0_12px_rgba(255,255,255,0.3)] -z-10" />
-                </>
+                <div className="w-6 h-0.5 rounded-full bg-[#8C3412] absolute top-0.5" />
               )}
 
-              {/* Inactive Hover Capsule */}
-              {!isActive && (
-                <div className="absolute inset-0 rounded-2xl hover:bg-black/20 transition-all -z-10" />
-              )}
-
-              {/* Icon Container */}
-              <div className="relative leading-normal mb-0 flex items-center justify-center h-5">
-                {renderIcon(item.id, isActive)}
+              {/* Icon Container with clean color swap (no harsh glow) */}
+              <div
+                className={`relative z-10 flex items-center justify-center h-6 transition-transform ${
+                  isActive ? 'scale-105 text-[#8C3412]' : 'text-[#78716C]'
+                }`}
+                style={isActive ? { filter: 'invert(20%) sepia(79%) saturate(1893%) hue-rotate(358deg) brightness(80%) contrast(94%)' } : { filter: 'invert(46%) sepia(7%) saturate(260%) hue-rotate(15deg) brightness(86%) contrast(86%)' }}
+              >
+                {renderIcon(item.id, false)}
                 {item.badge && item.badge > 0 && (
-                  <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-red-600 text-white text-[9px] font-black leading-none flex items-center justify-center shadow-md ring-1 ring-white">
+                  <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#FAF7F2]">
                     {item.badge}
                   </span>
                 )}
               </div>
 
-              {/* Tab Title: Bright White when active */}
               <span
-                className={`tracking-wide text-center leading-none py-0.5 transition-all duration-150 ${
+                className={`text-[11px] leading-none tracking-tight ${
                   isActive
-                    ? 'text-[11px] sm:text-xs font-black text-white drop-shadow-[0_1px_4px_rgba(255,255,255,0.75)]'
-                    : 'text-[10px] sm:text-[11px] font-bold text-amber-200/85 group-hover:text-amber-100'
+                    ? 'font-bold text-[#8C3412]'
+                    : 'font-semibold text-[#665E57]'
                 }`}
               >
                 {item.label}
@@ -397,4 +390,4 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
       </div>
     </nav>
   );
-};
+});

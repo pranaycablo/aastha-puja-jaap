@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback, Suspense, lazy } from 'react';
+import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
 import {
   UserProfile,
@@ -12,25 +13,63 @@ import {
   AmbienceSoundType,
   VoiceProfileId
 } from './types';
-import { PRELOADED_MANTRAS } from './data/mantraDatabase';
 import { NetworkGuard } from './components/NetworkGuard';
 import { Header } from './components/Header';
-import { MantraSelectionPage } from './components/MantraSelectionPage';
-import { MantraGuidePage } from './components/MantraGuidePage';
-import { SadhanaSetupPage } from './components/SadhanaSetupPage';
-import { FullScreenRewardAdModal } from './components/FullScreenRewardAdModal';
-import { JaapPage } from './components/JaapPage';
-import { SankalpOnboarding, VerificationRedirectTarget } from './components/SankalpOnboarding';
-import { NotificationCenterModal } from './components/NotificationCenterModal';
 import { AdMobNativeCard } from './components/AdMobNativeCard';
-import { AutoUpdateModal } from './components/AutoUpdateModal';
 import { BottomNavBar, BottomNavTab } from './components/BottomNavBar';
-import { SiddhiStatsPage } from './components/SiddhiStatsPage';
-import { SiddhiCertificateModal } from './components/SiddhiCertificateModal';
+import type { VerificationRedirectTarget } from './components/SankalpOnboarding';
 import type { JyotishTabType } from './components/KundaliSamadhanModal';
-import { MainLandingPage } from './components/MainLandingPage';
 import type { ScriptureCategory } from './components/SacredGranthReaderModal';
 import type { SevaTab } from './components/SevaCommunityModal';
+import { IS_RAZORPAY_DEMO_MODE } from './utils/razorpayService';
+
+import { MainLandingPage } from './components/MainLandingPage';
+const RazorpayDemoModal = lazy(() =>
+  import('./components/RazorpayDemoModal').then((m) => ({ default: m.RazorpayDemoModal }))
+);
+
+const DEFAULT_FALLBACK_MANTRA: MantraItem = {
+  id: 'nitya-shiva-panchakshari',
+  name: 'शिव पंचाक्षरी महामंत्र',
+  text: 'ॐ नमः शिवाय',
+  deity: 'shiva',
+  deityLabel: 'श्री शिव जी',
+  category: 'sadhu',
+  categoryLabel: 'साधु, सिद्ध व नाम मंत्र',
+  meaning: 'मैं समस्त जगत के आधार कल्याणकारी भगवान शिव को नमन करता हूँ।',
+  benefits: 'मानसिक शांति, भय मुक्ति एवं आध्यात्मिक उन्नति।'
+};
+
+const MantraSelectionPage = lazy(() =>
+  import('./components/MantraSelectionPage').then((m) => ({ default: m.MantraSelectionPage }))
+);
+const MantraGuidePage = lazy(() =>
+  import('./components/MantraGuidePage').then((m) => ({ default: m.MantraGuidePage }))
+);
+const SadhanaSetupPage = lazy(() =>
+  import('./components/SadhanaSetupPage').then((m) => ({ default: m.SadhanaSetupPage }))
+);
+const FullScreenRewardAdModal = lazy(() =>
+  import('./components/FullScreenRewardAdModal').then((m) => ({ default: m.FullScreenRewardAdModal }))
+);
+const JaapPage = lazy(() =>
+  import('./components/JaapPage').then((m) => ({ default: m.JaapPage }))
+);
+const SankalpOnboarding = lazy(() =>
+  import('./components/SankalpOnboarding').then((m) => ({ default: m.SankalpOnboarding }))
+);
+const NotificationCenterModal = lazy(() =>
+  import('./components/NotificationCenterModal').then((m) => ({ default: m.NotificationCenterModal }))
+);
+const AutoUpdateModal = lazy(() =>
+  import('./components/AutoUpdateModal').then((m) => ({ default: m.AutoUpdateModal }))
+);
+const SiddhiStatsPage = lazy(() =>
+  import('./components/SiddhiStatsPage').then((m) => ({ default: m.SiddhiStatsPage }))
+);
+const SiddhiCertificateModal = lazy(() =>
+  import('./components/SiddhiCertificateModal').then((m) => ({ default: m.SiddhiCertificateModal }))
+);
 
 const KundaliSamadhanModal = lazy(() =>
   import('./components/KundaliSamadhanModal').then((m) => ({ default: m.KundaliSamadhanModal }))
@@ -71,6 +110,9 @@ const MandirLiveDarshanModal = lazy(() =>
 const SacredYantraMahakoshModal = lazy(() =>
   import('./components/SacredYantraMahakoshModal').then((m) => ({ default: m.SacredYantraMahakoshModal }))
 );
+const KarMalaMudraGuide = lazy(() =>
+  import('./components/KarMalaMudraGuide').then((m) => ({ default: m.KarMalaMudraGuide }))
+);
 const RatnaGyanModal = lazy(() =>
   import('./components/RatnaGyanModal').then((m) => ({ default: m.RatnaGyanModal }))
 );
@@ -92,7 +134,6 @@ const WidgetGuideModal = lazy(() =>
 const SanskritPronunciationStudioModal = lazy(() =>
   import('./components/SanskritPronunciationStudioModal').then((m) => ({ default: m.SanskritPronunciationStudioModal }))
 );
-import { notificationEngine } from './utils/notificationEngine';
 import { updateEngine, UpdateCheckResult } from './utils/updateEngine';
 import { calculateMantraRecommendedDuration } from './utils/ttsEngine';
 import { scriptureBookmarkManager } from './utils/scriptureBookmarkManager';
@@ -101,6 +142,7 @@ import { LanguageProvider } from './contexts/LanguageContext';
 import { getAppLanguageMeta } from './utils/indicScriptEngine';
 import { admobService } from './utils/admobService';
 import { verifyAppIntegrity } from './utils/securityGuard';
+import { getSecureJson, setSecureJson } from './utils/secureStorage';
 
 const DEFAULT_PROFILE: UserProfile = {
   name: '',
@@ -118,10 +160,13 @@ const DEFAULT_PROFILE: UserProfile = {
 function calculateNewStreak(lastJaapDateStr?: string, currentStreak: number = 1): number {
   if (!lastJaapDateStr) return 1;
   try {
-    const now = new Date();
-    const last = new Date(lastJaapDateStr);
-    const nowDate = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
-    const lastDate = new Date(last.getFullYear(), last.getMonth(), last.getDate()).getTime();
+    // Compare IST calendar dates consistently with sadhanaHistoryManager
+    const toIstMidnightMs = (d: Date) => {
+      const ist = new Date(d.getTime() + 5.5 * 60 * 60 * 1000);
+      return Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), ist.getUTCDate());
+    };
+    const nowDate = toIstMidnightMs(new Date());
+    const lastDate = toIstMidnightMs(new Date(lastJaapDateStr));
     const diffDays = Math.round((nowDate - lastDate) / (1000 * 60 * 60 * 24));
 
     if (diffDays === 0) {
@@ -140,9 +185,8 @@ export const App: React.FC = () => {
   // 1. User Profile State
   const [userProfile, setUserProfile] = useState<UserProfile>(() => {
     try {
-      const saved = localStorage.getItem('divya_jaap_profile');
-      if (saved) {
-        const parsed = JSON.parse(saved);
+      const parsed = getSecureJson<UserProfile>('divya_jaap_profile');
+      if (parsed) {
         if (!parsed.language) parsed.language = 'hi';
         return parsed;
       }
@@ -165,16 +209,71 @@ export const App: React.FC = () => {
     } catch (e) {
       console.warn('LocalStorage error:', e);
     }
-    return [PRELOADED_MANTRAS[0]];
+    return [DEFAULT_FALLBACK_MANTRA];
   });
 
-  const [activeMantraIndex, setActiveMantraIndex] = useState<number>(0);
-  const currentMantra = selectedMantras[activeMantraIndex] || selectedMantras[0] || PRELOADED_MANTRAS[0];
+  const [activeMantraIndex, setActiveMantraIndex] = useState<number>(() => {
+    try {
+      const saved = parseInt(localStorage.getItem('divya_jaap_active_mantra_idx') || '0', 10);
+      return Number.isFinite(saved) && saved >= 0 ? saved : 0;
+    } catch {
+      return 0;
+    }
+  });
+  const currentMantra = selectedMantras[activeMantraIndex] || selectedMantras[0] || DEFAULT_FALLBACK_MANTRA;
 
   // 3. Navigation Tab State: 'home' | 'jaap' | 'mantra' | 'setup' | 'siddhi' | 'alerts'
   const [activeTab, setActiveTab] = useState<BottomNavTab>('home');
-  const [sessionMalas, setSessionMalas] = useState<number>(0);
-  const [sessionBeads, setSessionBeads] = useState<number>(0);
+  const [visitedTabs, setVisitedTabs] = useState<Record<string, boolean>>({ home: true, jaap: true });
+
+  useEffect(() => {
+    setVisitedTabs((prev) => (prev[activeTab] ? prev : { ...prev, [activeTab]: true }));
+  }, [activeTab]);
+  const [sessionMalas, setSessionMalas] = useState<number>(() => {
+    try {
+      const saved = parseInt(localStorage.getItem('divya_jaap_session_malas') || '0', 10);
+      return Number.isFinite(saved) && saved >= 0 ? saved : 0;
+    } catch {
+      return 0;
+    }
+  });
+  const [sessionBeads, setSessionBeads] = useState<number>(() => {
+    try {
+      const saved = parseInt(localStorage.getItem('divya_jaap_session_beads') || '0', 10);
+      return Number.isFinite(saved) && saved >= 0 ? saved : 0;
+    } catch {
+      return 0;
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('divya_jaap_active_mantra_idx', String(activeMantraIndex));
+    } catch {}
+  }, [activeMantraIndex]);
+
+  // Debounce bead-tap localStorage writes; flush immediately on 108 completion or backgrounding
+  useEffect(() => {
+    const flushNow = () => {
+      try {
+        localStorage.setItem('divya_jaap_session_beads', String(sessionBeads));
+        localStorage.setItem('divya_jaap_session_malas', String(sessionMalas));
+      } catch {}
+    };
+    if (sessionBeads === 0 || sessionBeads % 108 === 0) {
+      flushNow();
+      return;
+    }
+    const timer = window.setTimeout(flushNow, 1500);
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') flushNow();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.clearTimeout(timer);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, [sessionBeads, sessionMalas]);
   const [showSiddhiCertModal, setShowSiddhiCertModal] = useState<boolean>(false);
 
   // 4. Modals State
@@ -190,9 +289,7 @@ export const App: React.FC = () => {
   const [isEditingProfile, setIsEditingProfile] = useState<boolean>(false);
   const [showRewardAd, setShowRewardAd] = useState<boolean>(false);
   const [showNotifications, setShowNotifications] = useState<boolean>(false);
-  const [unreadNotifications, setUnreadNotifications] = useState<number>(() => {
-    return notificationEngine.getUnreadCount();
-  });
+  const [unreadNotifications, setUnreadNotifications] = useState<number>(0);
   const [showKundaliModal, setShowKundaliModal] = useState<boolean>(false);
   const [kundaliInitialTab, setKundaliInitialTab] = useState<JyotishTabType>('kundali');
   const [availableUpdate, setAvailableUpdate] = useState<UpdateCheckResult | null>(null);
@@ -222,6 +319,7 @@ export const App: React.FC = () => {
   const [showNaamMantraModal, setShowNaamMantraModal] = useState<boolean>(false);
   const [showWidgetGuideModal, setShowWidgetGuideModal] = useState<boolean>(false);
   const [showPronunciationModal, setShowPronunciationModal] = useState<boolean>(false);
+  const [showMudraModal, setShowMudraModal] = useState<boolean>(false);
   const [pronunciationMantra, setPronunciationMantra] = useState<MantraItem | undefined>(undefined);
 
   const handleOpenSeva = (tab: SevaTab = 'donation') => {
@@ -251,8 +349,7 @@ export const App: React.FC = () => {
     showTotkeModal,
     showAyurvedaModal,
     showYogaModal,
-    showAyurvedaModal,
-    showYogaModal,
+    showMudraModal,
     showNaamMantraModal,
     showWidgetGuideModal,
     showPronunciationModal,
@@ -339,7 +436,7 @@ export const App: React.FC = () => {
   useEffect(() => {
     const handler = setTimeout(() => {
       try {
-        localStorage.setItem('divya_jaap_profile', JSON.stringify(userProfile));
+        setSecureJson('divya_jaap_profile', userProfile);
       } catch (e) {
         console.warn('Could not save profile:', e);
       }
@@ -426,14 +523,20 @@ export const App: React.FC = () => {
   // Auto-Update, Security Guard & AdMob Engine: initialize on app launch
   useEffect(() => {
     verifyAppIntegrity().then((status) => {
-      if (!status.trusted) {
+      // Only revoke ad-free pass on active tampering/cloning reasons so Play App Signing
+      // re-signed builds do not wipe passes before Google's app signing SHA-256 is pinned.
+      if (!status.trusted && status.reason && /package|hook|debug|host/i.test(status.reason)) {
         try {
           localStorage.removeItem('divya_jaap_ad_free_pass');
         } catch {}
       }
     });
-    admobService.initialize();
-    updateEngine.onUpdateAvailable((res) => {
+    try {
+      const isLarge = localStorage.getItem('divya_jaap_large_text') === 'true';
+      document.documentElement.classList.toggle('large-text-mode', isLarge);
+    } catch {}
+    admobService.initialize(false);
+    const unsubscribeUpdate = updateEngine.onUpdateAvailable((res) => {
       setAvailableUpdate(res);
     });
 
@@ -445,34 +548,92 @@ export const App: React.FC = () => {
       });
     }, 2500);
 
-    return () => clearTimeout(timer);
+    return () => {
+      clearTimeout(timer);
+      if (typeof unsubscribeUpdate === 'function') unsubscribeUpdate();
+    };
   }, []);
 
-  // Initialize notifications on app start if profile is set
+  // Centralized Banner Policy:
+  // Suppress native floating AdMob banner on Onboarding, Profile Edit, Active Jaap,
+  // Payment/Seva, and ALL full-screen modals so zero buttons or text are ever obstructed.
+  const isBannerSuppressed =
+    showOnboarding ||
+    isEditingProfile ||
+    showRewardAd ||
+    showNotifications ||
+    showSiddhiCertModal ||
+    showKundaliModal ||
+    showAajKaDinModal ||
+    showChalisaModal ||
+    showAartiModal ||
+    showGranthModal ||
+    showVedUpanishadModal ||
+    showAnkaGyanModal ||
+    showGranthReader ||
+    showMantraSuggestionModal ||
+    showMantraMahakoshModal ||
+    showMandirDarshanModal ||
+    showYantraMahakoshModal ||
+    showRatnaGyanModal ||
+    showSevaModal ||
+    showTotkeModal ||
+    showAyurvedaModal ||
+    showYogaModal ||
+    showNaamMantraModal ||
+    showWidgetGuideModal ||
+    showPronunciationModal ||
+    showMudraModal ||
+    activeTab === 'jaap';
+
   useEffect(() => {
-    if (userProfile.isProfileSet) {
-      notificationEngine.scheduleDailyDivineReminders(userProfile);
-      notificationEngine.checkAndNotifyMissedJaap(userProfile);
+    if (isBannerSuppressed) {
+      admobService.hideBottomBanner();
+    } else {
+      admobService.showBottomBanner('home_bottom');
     }
+  }, [isBannerSuppressed]);
+
+  // Initialize notifications on app start (lazy-loaded after first paint)
+  useEffect(() => {
+    import('./utils/notificationEngine')
+      .then(({ notificationEngine }) => {
+        setUnreadNotifications(notificationEngine.getUnreadCount());
+        if (userProfile.isProfileSet) {
+          notificationEngine.scheduleDailyDivineReminders(userProfile);
+          notificationEngine.checkAndNotifyMissedJaap(userProfile);
+        }
+      })
+      .catch(() => {});
   }, [userProfile.isProfileSet, userProfile.name, userProfile.ishtDevta, userProfile.language]);
 
   // Handle Profile Save from Onboarding or Edit
   const handleSaveProfile = (newProfile: UserProfile) => {
+    const wasAlreadySet = userProfile.isProfileSet;
     setUserProfile(newProfile);
     setShowOnboarding(false);
     setIsEditingProfile(false);
 
-    // If initial setup, automatically recommend their Ishtdevta's top mantra!
-    const matchingMantra = PRELOADED_MANTRAS.find(
-      (m) => m.deity === newProfile.ishtDevta && m.category === 'sadhu'
-    ) || PRELOADED_MANTRAS.find((m) => m.deity === newProfile.ishtDevta);
-
-    if (matchingMantra) {
-      handleSelectMantra(matchingMantra);
+    // Only auto-select Ishtdevta mantra on initial setup (never overwrite user's active mantra on edit)
+    if (!wasAlreadySet) {
+      import('./data/mantraDatabase')
+        .then(({ PRELOADED_MANTRAS }) => {
+          const matchingMantra =
+            PRELOADED_MANTRAS.find((m) => m.deity === newProfile.ishtDevta && m.category === 'sadhu') ||
+            PRELOADED_MANTRAS.find((m) => m.deity === newProfile.ishtDevta);
+          if (matchingMantra) {
+            handleSelectMantra(matchingMantra);
+          }
+        })
+        .catch(() => {});
     }
 
-    // Schedule personalized notifications
-    notificationEngine.scheduleDailyDivineReminders(newProfile);
+    // Schedule personalized notifications (lazy-loaded)
+    import('./utils/notificationEngine')
+      .then(({ notificationEngine }) => {
+        notificationEngine.scheduleDailyDivineReminders(newProfile);
+      })
+      .catch(() => {});
 
     // Handle seamless redirection to the feature user wanted to access
     if (postProfileRedirect) {
@@ -528,56 +689,45 @@ export const App: React.FC = () => {
   };
 
   const handleSelectMantra = (mantra: MantraItem) => {
-    setHasChosenMantra(true);
-    try {
-      localStorage.setItem('divya_jaap_has_chosen', 'true');
-    } catch (e) {}
+    const existsIndex = selectedMantras.findIndex((m) => m.id === mantra.id);
+    const nextList = existsIndex >= 0 ? selectedMantras : [...selectedMantras, mantra];
+    const nextIndex = existsIndex >= 0 ? existsIndex : nextList.length - 1;
 
-    setSelectedMantras((prev) => {
-      const existsIndex = prev.findIndex((m) => m.id === mantra.id);
-      let nextList: MantraItem[];
-      if (existsIndex >= 0) {
-        nextList = prev;
-        setActiveMantraIndex(existsIndex);
-      } else {
-        nextList = [...prev, mantra];
-        setActiveMantraIndex(nextList.length - 1);
-      }
-      try {
-        localStorage.setItem('divya_jaap_selected_mantras', JSON.stringify(nextList));
-        localStorage.setItem('divya_jaap_current_mantra', JSON.stringify(mantra));
-      } catch (e) {}
-      return nextList;
-    });
+    setHasChosenMantra(true);
+    setSelectedMantras(nextList);
+    setActiveMantraIndex(nextIndex);
 
     const optimalSec = calculateMantraRecommendedDuration(mantra.text, speechSpeed);
     setTimerInterval(optimalSec);
+
     try {
+      localStorage.setItem('divya_jaap_has_chosen', 'true');
+      localStorage.setItem('divya_jaap_selected_mantras', JSON.stringify(nextList));
+      localStorage.setItem('divya_jaap_current_mantra', JSON.stringify(mantra));
       localStorage.setItem('divya_jaap_timer_interval', optimalSec.toString());
     } catch (e) {}
   };
 
   const handleRemoveMantra = (mantraId: string) => {
-    setSelectedMantras((prev) => {
-      const nextList = prev.filter((m) => m.id !== mantraId);
-      if (nextList.length === 0) {
-        setHasChosenMantra(false);
-        try {
-          localStorage.setItem('divya_jaap_selected_mantras', '[]');
-          localStorage.setItem('divya_jaap_has_chosen', 'false');
-          localStorage.removeItem('divya_jaap_current_mantra');
-        } catch (e) {}
-        setActiveMantraIndex(0);
-        return [];
-      }
-      const safeIndex = Math.min(activeMantraIndex, nextList.length - 1);
-      setActiveMantraIndex(safeIndex);
+    const nextList = selectedMantras.filter((m) => m.id !== mantraId);
+    if (nextList.length === 0) {
+      setSelectedMantras([]);
+      setHasChosenMantra(false);
+      setActiveMantraIndex(0);
       try {
-        localStorage.setItem('divya_jaap_selected_mantras', JSON.stringify(nextList));
-        localStorage.setItem('divya_jaap_current_mantra', JSON.stringify(nextList[safeIndex] || nextList[0]));
+        localStorage.setItem('divya_jaap_selected_mantras', '[]');
+        localStorage.setItem('divya_jaap_has_chosen', 'false');
+        localStorage.removeItem('divya_jaap_current_mantra');
       } catch (e) {}
-      return nextList;
-    });
+      return;
+    }
+    const safeIndex = Math.min(activeMantraIndex, nextList.length - 1);
+    setSelectedMantras(nextList);
+    setActiveMantraIndex(safeIndex);
+    try {
+      localStorage.setItem('divya_jaap_selected_mantras', JSON.stringify(nextList));
+      localStorage.setItem('divya_jaap_current_mantra', JSON.stringify(nextList[safeIndex] || nextList[0]));
+    } catch (e) {}
   };
 
   const handleToggleSelectMantra = (mantra: MantraItem) => {
@@ -590,8 +740,14 @@ export const App: React.FC = () => {
   };
 
   const handleStartJaapFromAajKaDin = (name: string, text: string) => {
+    const rawKey = `${name}::${text}`;
+    let hash = 0;
+    for (let i = 0; i < rawKey.length; i += 1) {
+      hash = ((hash << 5) - hash + rawKey.charCodeAt(i)) | 0;
+    }
+    const stableId = `daily-mantra-${(hash >>> 0).toString(36)}`;
     const customItem: MantraItem = {
-      id: `daily-mantra-${Date.now()}`,
+      id: stableId,
       name,
       text,
       deity: 'custom',
@@ -609,8 +765,14 @@ export const App: React.FC = () => {
     handleOpenJaapSafe();
   };
 
-  // Full Screen Reward Ad Trigger
+  // Full Screen Reward Ad Trigger (Real Google AdMob Rewarded Interstitial on Android)
   const handleProceedToJaapWithRewardAd = () => {
+    if (Capacitor.isNativePlatform()) {
+      admobService.showRewardedAd(() => {
+        handleOpenJaapSafe();
+      });
+      return;
+    }
     setShowRewardAd(true);
   };
 
@@ -687,6 +849,20 @@ export const App: React.FC = () => {
       setShowGranthReader(false);
       return true;
     }
+    if (showMudraModal) {
+      setShowMudraModal(false);
+      return true;
+    }
+    if (showYantraMahakoshModal) {
+      setShowYantraMahakoshModal(false);
+      setSelectedYantraId(undefined);
+      return true;
+    }
+    if (showRatnaGyanModal) {
+      setShowRatnaGyanModal(false);
+      setSelectedGemstoneId(undefined);
+      return true;
+    }
     if (showKundaliModal) {
       setShowKundaliModal(false);
       return true;
@@ -727,16 +903,6 @@ export const App: React.FC = () => {
       setShowMandirDarshanModal(false);
       return true;
     }
-    if (showYantraMahakoshModal) {
-      setShowYantraMahakoshModal(false);
-      setSelectedYantraId(undefined);
-      return true;
-    }
-    if (showRatnaGyanModal) {
-      setShowRatnaGyanModal(false);
-      setSelectedGemstoneId(undefined);
-      return true;
-    }
     if (showSevaModal) {
       setShowSevaModal(false);
       return true;
@@ -774,6 +940,9 @@ export const App: React.FC = () => {
       return true;
     }
     if (availableUpdate) {
+      if (availableUpdate.isMandatory) {
+        return true; // Do not let hardware Back bypass mandatory updates
+      }
       setAvailableUpdate(null);
       return true;
     }
@@ -819,8 +988,7 @@ export const App: React.FC = () => {
     showTotkeModal,
     showAyurvedaModal,
     showYogaModal,
-    showAyurvedaModal,
-    showYogaModal,
+    showMudraModal,
     showNaamMantraModal,
     showWidgetGuideModal,
     showPronunciationModal,
@@ -886,21 +1054,24 @@ export const App: React.FC = () => {
     };
   }, []);
 
-  const handleTabChange = (tab: BottomNavTab) => {
+  const handleTabChange = useCallback((tab: BottomNavTab) => {
     if (tab === 'alerts') {
       setShowNotifications(true);
       return;
     }
     if (tab === 'jaap') {
-      handleOpenJaapSafe();
+      setActiveTab('jaap');
+      scrollToTop();
       return;
     }
     if (tab === 'mantra') {
-      handleOpenMantraSafe();
+      setActiveTab('mantra');
+      scrollToTop();
       return;
     }
     setActiveTab(tab);
-  };
+    scrollToTop();
+  }, []);
 
   const handleUpdateCountingMode = (mode: CountingMode) => {
     setCountingMode(mode);
@@ -934,7 +1105,7 @@ export const App: React.FC = () => {
       onSelectLanguage={handleSelectPreferredLanguage}
     >
       <NetworkGuard>
-      <div className="min-h-screen bg-gradient-to-b from-[#FCFAF6] via-[#FFF8EB] to-[#FFF2D9] flex flex-col justify-between text-amber-950 select-none pb-[calc(4.5rem+env(safe-area-inset-bottom,0px))] font-sans">
+      <div className="min-h-[100dvh] bg-[#FAF7F2] flex flex-col justify-between text-stone-900 select-none pb-[calc(4.75rem+env(safe-area-inset-bottom,0px))]">
         {/* Divine Header with Daily Streak, Language Toggle, Profile */}
         <Header
           userProfile={userProfile}
@@ -959,11 +1130,24 @@ export const App: React.FC = () => {
           }}
         />
 
-        {/* Dynamic Multi-Page Content */}
+        {/* Dynamic Multi-Page Content (Lazy-loaded per active tab) */}
         <main className="flex-1 flex flex-col justify-start">
+          <Suspense
+            fallback={
+              <div className="w-full max-w-lg mx-auto px-4 pt-3 space-y-3" aria-busy="true">
+                <div className="h-44 rounded-[20px] bg-stone-200/60 animate-pulse" />
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="h-24 rounded-[18px] bg-stone-200/50 animate-pulse" />
+                  <div className="h-24 rounded-[18px] bg-stone-200/50 animate-pulse" />
+                  <div className="h-24 rounded-[18px] bg-stone-200/50 animate-pulse" />
+                  <div className="h-24 rounded-[18px] bg-stone-200/50 animate-pulse" />
+                </div>
+              </div>
+            }
+          >
           {/* TAB 0: Master Landing Page (Home Hub) */}
-          {activeTab === 'home' && (
-            <div className="w-full">
+          {visitedTabs.home && (
+            <div className={activeTab === 'home' ? 'w-full' : 'hidden'}>
               <MainLandingPage
                 userProfile={userProfile}
                 currentMantra={currentMantra}
@@ -986,7 +1170,6 @@ export const App: React.FC = () => {
                 }}
                 onOpenJap={handleOpenJaapSafe}
                 onOpenAnkaGyan={handleOpenAnkaGyanSafe}
-                onOpenMantraSuggestion={() => setShowMantraSuggestionModal(true)}
                 onOpenMantraMahakosh={() => setShowMantraMahakoshModal(true)}
                 onOpenMandirDarshan={() => setShowMandirDarshanModal(true)}
                 onOpenYantraMahakosh={() => setShowYantraMahakoshModal(true)}
@@ -994,13 +1177,8 @@ export const App: React.FC = () => {
                 onOpenTotke={() => setShowTotkeModal(true)}
                 onOpenAyurveda={() => setShowAyurvedaModal(true)}
                 onOpenYoga={() => setShowYogaModal(true)}
-                onOpenNaamMantra={() => setShowNaamMantraModal(true)}
                 onOpenHastRekha={() => handleOpenKundaliSafe('hastrekha')}
-                onOpenWidgetGuide={() => setShowWidgetGuideModal(true)}
-                onOpenPronunciationStudio={() => {
-                  setPronunciationMantra(currentMantra);
-                  setShowPronunciationModal(true);
-                }}
+                onOpenMudra={() => setShowMudraModal(true)}
                 onOpenSeva={handleOpenSeva}
                 onStartJaapWithMantra={handleStartJaapFromAajKaDin}
                 onOpenProfileSetup={() => {
@@ -1084,8 +1262,8 @@ export const App: React.FC = () => {
           </div>
 
           {/* TAB 2: 50+ Vedic Mantras & Custom Mantra Granth */}
-          {activeTab === 'mantra' && (
-            <div className="w-full">
+          {visitedTabs.mantra && (
+            <div className={activeTab === 'mantra' ? 'w-full' : 'hidden'}>
               <MantraSelectionPage
                 currentMantra={currentMantra}
                 selectedMantras={selectedMantras}
@@ -1104,7 +1282,7 @@ export const App: React.FC = () => {
                 userIshtDevta={userProfile.ishtDevta}
                 language={userProfile.language}
               />
-              <div className="max-w-xl mx-auto px-4 pb-20 pt-2">
+              <div className="max-w-xl mx-auto px-4 pb-32 pt-2">
                 <AdMobNativeCard
                   language={userProfile.language}
                   variant="native_advanced"
@@ -1129,7 +1307,7 @@ export const App: React.FC = () => {
                 }}
                 language={userProfile.language}
               />
-              <div className="max-w-xl mx-auto px-4 pb-20 pt-2">
+              <div className="max-w-xl mx-auto px-4 pb-32 pt-2">
                 <AdMobNativeCard
                   language={userProfile.language}
                   variant="banner"
@@ -1182,7 +1360,7 @@ export const App: React.FC = () => {
                 onOpenWidgetGuide={() => setShowWidgetGuideModal(true)}
                 language={userProfile.language}
               />
-              <div className="max-w-xl mx-auto px-4 pb-20 pt-2">
+              <div className="max-w-xl mx-auto px-4 pb-32 pt-2">
                 <AdMobNativeCard
                   language={userProfile.language}
                   variant="banner"
@@ -1204,7 +1382,7 @@ export const App: React.FC = () => {
                 onGoToJaap={handleOpenJaapSafe}
                 language={userProfile.language}
               />
-              <div className="max-w-xl mx-auto px-4 pb-20 pt-2">
+              <div className="max-w-xl mx-auto px-4 pb-32 pt-2">
                 <AdMobNativeCard
                   language={userProfile.language}
                   variant="native_advanced"
@@ -1213,6 +1391,7 @@ export const App: React.FC = () => {
               </div>
             </div>
           )}
+          </Suspense>
         </main>
 
         {/* Fixed 5-Tab Royal Spiritual Bottom Navigation Bar (hidden during onboarding) */}
@@ -1225,6 +1404,8 @@ export const App: React.FC = () => {
           />
         )}
 
+        {/* Lazy-loaded Modals & Portals */}
+        <Suspense fallback={null}>
         {/* Intermediate Gate: Full Screen Rewarded Ad */}
         {showRewardAd && (
           <FullScreenRewardAdModal
@@ -1305,7 +1486,6 @@ export const App: React.FC = () => {
         )}
 
         {/* Real Offline Kundali & Samasya Samadhan Modal */}
-        <Suspense fallback={null}>
         {showKundaliModal && (
           <KundaliSamadhanModal
             isOpen={showKundaliModal}
@@ -1398,6 +1578,7 @@ export const App: React.FC = () => {
             language={userProfile.language}
             onOpenProfileSetup={() => {
               setShowAnkaGyanModal(false);
+              setPostProfileRedirect('ank_gyan');
               setIsEditingProfile(true);
               setShowOnboarding(true);
             }}
@@ -1445,7 +1626,7 @@ export const App: React.FC = () => {
           />
         )}
 
-        {/* 11. सम्पूर्ण सिद्ध यन्त्र महाकोश (३१ यन्त्र व दैनिक कागज विधि) */}
+        {/* 11. सम्पूर्ण सिद्ध यन्त्र महाकोश (१८ यन्त्र व दैनिक कागज विधि) */}
         {showYantraMahakoshModal && (
           <SacredYantraMahakoshModal
             isOpen={showYantraMahakoshModal}
@@ -1455,6 +1636,16 @@ export const App: React.FC = () => {
             }}
             language={userProfile.language}
             initialYantraId={selectedYantraId}
+          />
+        )}
+
+        {/* 11B. हस्त मुद्रा एवं करमाला मार्गदर्शिका */}
+        {showMudraModal && (
+          <KarMalaMudraGuide
+            isOpen={showMudraModal}
+            onClose={() => setShowMudraModal(false)}
+            language={userProfile.language}
+            initialTab="mudra"
           />
         )}
 
@@ -1479,19 +1670,23 @@ export const App: React.FC = () => {
           />
         )}
 
-        {/* 14. आयुर्वेद व घरेलू उपचार */}
-        <AyurvedaModal
-          isOpen={showAyurvedaModal}
-          onClose={() => setShowAyurvedaModal(false)}
-          language={userProfile.language || 'hi'}
-        />
+        {/* 14. आयुर्वेद व घरेलू उपचार (lazy-mounted only when open) */}
+        {showAyurvedaModal && (
+          <AyurvedaModal
+            isOpen={showAyurvedaModal}
+            onClose={() => setShowAyurvedaModal(false)}
+            language={userProfile.language || 'hi'}
+          />
+        )}
 
-        {/* 15. योग, आसन व प्राणायाम */}
-        <YogaModal
-          isOpen={showYogaModal}
-          onClose={() => setShowYogaModal(false)}
-          language={userProfile.language || 'hi'}
-        />
+        {/* 15. योग, आसन व प्राणायाम (lazy-mounted only when open) */}
+        {showYogaModal && (
+          <YogaModal
+            isOpen={showYogaModal}
+            onClose={() => setShowYogaModal(false)}
+            language={userProfile.language || 'hi'}
+          />
+        )}
 
         {/* 14. नाम-सहित संपुटित सिद्ध जप महामंत्र */}
         {showNaamMantraModal && (
@@ -1548,6 +1743,7 @@ export const App: React.FC = () => {
             redirectReason={postProfileRedirect}
           />
         )}
+        {IS_RAZORPAY_DEMO_MODE && <RazorpayDemoModal />}
         </Suspense>
       </div>
       </NetworkGuard>

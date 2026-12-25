@@ -43,7 +43,7 @@ export const WidgetGuideModal: React.FC<WidgetGuideModalProps> = ({
     setIsPinning(true);
     setPinStatusMessage(null);
     try {
-      const result = await requestAutoPinWidget();
+      const result = await requestAutoPinWidget(isHi);
       setPinStatusMessage({
         text: result.message,
         isSuccess: result.success
@@ -57,7 +57,9 @@ export const WidgetGuideModal: React.FC<WidgetGuideModalProps> = ({
       }
     } catch (err: any) {
       setPinStatusMessage({
-        text: 'ऑटो विजेट सेटअप विफल। कृपया नीचे दिए गए 3 चरणों से मैनुअल विजेट जोड़ें।',
+        text: isHi
+          ? 'ऑटो विजेट सेटअप विफल। कृपया नीचे दिए गए 3 चरणों से मैनुअल विजेट जोड़ें।'
+          : 'Auto widget setup failed. Please add the widget using the 3 manual steps below.',
         isSuccess: false
       });
     } finally {
@@ -66,8 +68,10 @@ export const WidgetGuideModal: React.FC<WidgetGuideModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
-      <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden flex flex-col h-full">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] bg-[#FAF7F2] flex flex-col w-full h-full overflow-hidden select-none animate-fadeIn">
+      <div className="bg-[#FAF7F2] w-full max-w-lg mx-auto overflow-hidden flex flex-col flex-1 min-h-0">
         {/* HEADER */}
         <div className="p-4 bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white flex items-center justify-between border-b-2 border-amber-400/80 shadow-md shrink-0">
           <div className="flex items-center gap-2.5">
@@ -80,7 +84,7 @@ export const WidgetGuideModal: React.FC<WidgetGuideModalProps> = ({
                   {isHi ? 'एंड्रॉइड होम स्क्रीन विजेट' : 'Android Home Screen Widget'}
                 </span>
                 <span className="text-[11px] text-amber-200 font-bold">
-                  नित्य दर्शन
+                  {isHi ? 'नित्य दर्शन' : 'Daily View'}
                 </span>
               </div>
               <h2 className="text-base sm:text-lg font-black text-white leading-tight">
@@ -97,7 +101,7 @@ export const WidgetGuideModal: React.FC<WidgetGuideModalProps> = ({
         </div>
 
         {/* MODAL BODY */}
-        <div className="p-4 overflow-y-auto space-y-4">
+        <div className="p-4 flex-1 min-h-0 overflow-y-auto pb-[max(1.5rem,env(safe-area-inset-bottom,0px))] space-y-4">
           {/* 1. REALISTIC LIVE WIDGET PREVIEW (Phone Mockup) */}
           <div>
             <span className="text-xs font-black uppercase text-amber-900 tracking-wider block mb-1.5">
@@ -115,25 +119,29 @@ export const WidgetGuideModal: React.FC<WidgetGuideModalProps> = ({
                   </span>
                 </div>
                 <span className="text-[11px] font-black bg-yellow-400/20 text-yellow-300 border border-yellow-400/50 px-2 py-0.5 rounded-full">
-                  {dailySolution.weekdayNameHi} • {dailySolution.rulingPlanetHi.split('(')[0].trim()}
+                  {isHi ? `${dailySolution.weekdayNameHi} • ${dailySolution.rulingPlanetHi.split('(')[0].trim()}` : dailySolution.weekdayNameEn}
                 </span>
               </div>
 
-              {/* Middle Row: Choghadiya + Rahu Kaal */}
+              {/* Middle Row: Muhurat + Rahu Kaal */}
               <div className="grid grid-cols-2 gap-2 text-xs">
-                {/* Shubh Choghadiya */}
+                {/* Shubh Muhurat */}
                 <div className="bg-yellow-400/15 border border-yellow-400/40 rounded-2xl p-2 space-y-0.5">
-                  <span className="text-[10px] font-bold text-yellow-200 block">🌟 शुभ चौघड़िया:</span>
+                  <span className="text-[10px] font-bold text-yellow-200 block">
+                    {isHi ? '🌟 शुभ मुहूर्त:' : '🌟 Auspicious Time:'}
+                  </span>
                   <strong className="text-xs font-black text-white block">
-                    {dailySolution.luckyTimeHi.split('(')[0].trim()} (अमृत)
+                    {dailySolution.luckyTimeHi.split('(')[0].trim()}
                   </strong>
                 </div>
 
                 {/* Rahu Kaal */}
                 <div className="bg-red-500/20 border border-red-500/40 rounded-2xl p-2 space-y-0.5">
-                  <span className="text-[10px] font-bold text-red-200 block">⚠️ राहुकाल (वर्जित):</span>
+                  <span className="text-[10px] font-bold text-red-200 block">
+                    {isHi ? '⚠️ राहुकाल (वर्जित):' : '⚠️ Rahu Kaal:'}
+                  </span>
                   <strong className="text-xs font-black text-red-100 block">
-                    {dailySolution.rahuKaalHi}
+                    {dailySolution.rahuKaalHi.split('(')[0].trim()}
                   </strong>
                 </div>
               </div>
@@ -142,10 +150,12 @@ export const WidgetGuideModal: React.FC<WidgetGuideModalProps> = ({
               <div className="flex items-center justify-between pt-1 border-t border-amber-400/20 text-[11px]">
                 <div className="flex items-center gap-1 truncate text-amber-100">
                   <span>📿</span>
-                  <span className="truncate">{dailySolution.todaysMantra.titleHi}: <b>{dailySolution.todaysMantra.textHi.slice(0, 26)}...</b></span>
+                  <span data-no-translit="true" className="truncate">
+                    {isHi ? `${dailySolution.todaysMantra.titleHi}: ` : ''}<b>{dailySolution.todaysMantra.textHi}</b>
+                  </span>
                 </div>
                 <span className="text-[10px] font-bold text-yellow-400 shrink-0 ml-1">
-                  जाप ➔
+                  {isHi ? 'जाप ➔' : 'Chant ➔'}
                 </span>
               </div>
             </div>

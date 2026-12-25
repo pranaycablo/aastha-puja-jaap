@@ -3,10 +3,84 @@
 @tailwind utilities;
 
 :root {
-  --sat: env(safe-area-inset-top, 0px);
-  --sab: env(safe-area-inset-bottom, 0px);
-  --sal: env(safe-area-inset-left, 0px);
-  --sar: env(safe-area-inset-right, 0px);
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --sal: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
+  --sar: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+  /* Apple-Grade Warm Ivory, Sandstone & Temple Gold Design System */
+  --aastha-canvas: #FAF7F2;
+  --aastha-surface: #FFFFFF;
+  --aastha-surface-muted: #F5EFE6;
+  --aastha-glass: rgba(250, 247, 242, 0.86);
+  --aastha-surface-border: rgba(120, 72, 40, 0.10);
+  --aastha-hairline: rgba(120, 72, 40, 0.10);
+  --aastha-ink: #1C1917;
+  --aastha-ink-secondary: #57534E;
+  --aastha-ink-muted: #665E57;
+  --aastha-kumkum: #8C3412;
+  --aastha-vermilion: #A63A14;
+  --aastha-gold: #9A5B0C;
+  --aastha-gold-soft: #C27B18;
+  --aastha-gold-tint: rgba(180, 118, 22, 0.10);
+  --aastha-shadow: 0 2px 14px rgba(92, 48, 16, 0.05), 0 1px 2px rgba(92, 48, 16, 0.03);
+}
+
+/* Frosted Apple-grade Header & Bottom Navigation Chrome */
+.aastha-chrome-top {
+  background: var(--aastha-glass);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid var(--aastha-hairline);
+  color: var(--aastha-ink);
+}
+
+.aastha-chrome-bottom {
+  background: var(--aastha-glass);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-top: 1px solid var(--aastha-hairline);
+  color: var(--aastha-ink-muted);
+}
+
+/* Serene Brahma Muhurta Dark Mode Tokens */
+html.brahma-dark {
+  --aastha-canvas: #160C08;
+  --aastha-surface: rgba(38, 22, 16, 0.88);
+  --aastha-surface-border: rgba(245, 158, 11, 0.22);
+  --aastha-shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
+}
+
+/* Frosted Warm Glass Bento Card */
+.aastha-glass-card {
+  background: var(--aastha-surface);
+  border: 1px solid var(--aastha-surface-border);
+  box-shadow: var(--aastha-shadow);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Smooth Spring Bottom-Sheet Transition (60fps compositor-only) */
+@keyframes sheetSlideUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-sheetUp {
+  animation: sheetSlideUp 320ms cubic-bezier(0.32, 0.72, 0, 1) forwards;
+}
+
+.squircle-press {
+  transition: transform 180ms cubic-bezier(0.32, 0.72, 0, 1), box-shadow 180ms ease;
+}
+
+.squircle-press:active {
+  transform: scale(0.97);
 }
 
 .safe-top {
@@ -24,13 +98,13 @@
   padding-right: env(safe-area-inset-right, 0px);
 }
 
-/* Modal and dialog safe-area containment across all Android devices */
+/* Modal and dialog containment without double safe-area padding */
 .fixed.inset-0 {
-  padding-top: max(0.25rem, env(safe-area-inset-top, 0px));
-  padding-bottom: max(0.25rem, env(safe-area-inset-bottom, 0px));
-  padding-left: max(0.25rem, env(safe-area-inset-left, 0px));
-  padding-right: max(0.25rem, env(safe-area-inset-right, 0px));
   box-sizing: border-box;
+}
+
+:root {
+  --admob-banner-height: 0px;
 }
 
 @layer base {
@@ -82,32 +156,66 @@
 
 .font-sanskrit {
   font-family: 'Mukta', 'Noto Sans Devanagari', -apple-system, sans-serif;
-  word-break: keep-all;
-  overflow-wrap: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
   letter-spacing: 0.015em;
   line-height: 1.6;
 }
 
 .font-sanskrit-display {
   font-family: 'Rozha One', 'Yatra One', 'Mukta', serif;
-  word-break: keep-all;
-  overflow-wrap: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
   line-height: 1.5;
 }
 
 .font-hindi {
   font-family: 'Mukta', 'Noto Sans Devanagari', sans-serif;
-  word-break: keep-all;
-  overflow-wrap: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
   line-height: 1.5;
 }
 
 .scripture-text {
   font-family: 'Mukta', 'Noto Sans Devanagari', -apple-system, sans-serif;
-  word-break: keep-all;
-  overflow-wrap: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
   line-height: 2.2;
   letter-spacing: 0.02em;
+}
+
+/* Opacity-only fade so parent wrappers never create a containing block that traps fixed modals */
+@keyframes aasthaFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fadeIn {
+  animation: aasthaFadeIn 0.18s ease-out;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #d97706 transparent;
+}
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #d97706;
+  border-radius: 9999px;
+}
+.shadow-xs {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+.shadow-2xs {
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.04);
 }
 
 /* Custom subtle scrollbar */
@@ -117,16 +225,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #fff7ed;
+  background: #FAF7F2;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #fdba74;
+  background: #D6C7B6;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #ea580c;
+  background: #8C3412;
 }
 
 @keyframes slideInFromRight {
@@ -191,26 +299,31 @@
   }
 }
 
-/* Water (Jal Abhishek) Cascading Stream */
+/* Water (Jal Abhishek) Cascading Stream (compositor-only transform) */
 @keyframes jalStreamFlow {
   0% {
-    height: 0%;
+    transform: scaleY(0);
+    transform-origin: top;
     opacity: 0;
   }
   20% {
-    height: 70%;
+    transform: scaleY(0.7);
+    transform-origin: top;
     opacity: 0.9;
   }
   50% {
-    height: 100%;
+    transform: scaleY(1);
+    transform-origin: top;
     opacity: 1;
   }
   85% {
-    height: 100%;
+    transform: scaleY(1);
+    transform-origin: top;
     opacity: 0.9;
   }
   100% {
-    height: 100%;
+    transform: scaleY(1);
+    transform-origin: top;
     opacity: 0;
   }
 }
@@ -298,5 +411,20 @@
   100% {
     transform: translateY(20px) rotate(240deg) scale(0.95);
     opacity: 0;
+  }
+}
+
+/* Senior Citizen / Large Text Accessibility Mode */
+html.large-text-mode {
+  font-size: 118%;
+}
+
+/* Respect Android/OS Reduced Motion preference for battery & accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

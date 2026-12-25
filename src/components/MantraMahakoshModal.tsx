@@ -341,7 +341,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
           ===================================================================== */}
       {activeSiddhiMantra && (
         <div className="fixed inset-0 z-[110] flex items-center justify-center p-3 bg-black/85 animate-fadeIn">
-          <div className="relative w-full max-w-xl max-h-[88vh] flex flex-col bg-gradient-to-b from-[#240A06] to-[#120202] text-amber-50 rounded-3xl border-2 border-yellow-500 shadow-2xl overflow-hidden">
+          <div className="relative w-full max-w-xl max-h-[88dvh] flex flex-col bg-gradient-to-b from-[#240A06] to-[#120202] text-amber-50 rounded-3xl border-2 border-yellow-500 shadow-2xl overflow-hidden">
             <div className="p-4 bg-gradient-to-r from-amber-900 to-yellow-900 border-b border-amber-600/40 flex items-center justify-between shrink-0">
               <div className="flex items-center gap-2">
                 <Flame className="w-5 h-5 text-yellow-300" />
@@ -449,7 +449,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
           ===================================================================== */}
       {activeWarningMantra && (
         <div className="fixed inset-0 z-[110] flex items-center justify-center p-3 bg-black/85 animate-fadeIn">
-          <div className="relative w-full max-w-xl max-h-[88vh] flex flex-col bg-gradient-to-b from-[#2B0808] via-[#1E0404] to-[#120202] text-amber-50 rounded-3xl border-2 border-red-500 shadow-2xl overflow-hidden">
+          <div className="relative w-full max-w-xl max-h-[88dvh] flex flex-col bg-gradient-to-b from-[#2B0808] via-[#1E0404] to-[#120202] text-amber-50 rounded-3xl border-2 border-red-500 shadow-2xl overflow-hidden">
             <div className="p-4 bg-gradient-to-r from-red-950 to-rose-950 border-b border-red-600/40 flex items-center justify-between shrink-0">
               <div className="flex items-center gap-2">
                 <ShieldAlert className="w-5 h-5 text-red-400" />
