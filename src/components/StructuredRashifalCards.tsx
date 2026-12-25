@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useAppLanguage } from '../contexts/LanguageContext';
 import {
   getActiveRashiLuck,
@@ -310,11 +311,16 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
 
   useEffect(() => {
     if (!isFullPageOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setIsFullPageOpen(false);
     };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKey);
+    };
   }, [isFullPageOpen]);
 
   // Strict gate: Do not show Rashifal until user enters their name/details
@@ -433,13 +439,13 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
         </div>
       </button>
 
-      {/* FULL-PAGE RASHIFAL + TAROT + ANK BHAVISHYAFAL MODAL */}
-      {isFullPageOpen && (
+      {/* FULL-PAGE RASHIFAL + TAROT + ANK BHAVISHYAFAL MODAL (PORTAL TO BODY) */}
+      {isFullPageOpen && typeof document !== 'undefined' && createPortal(
         <div
           role="dialog"
           aria-modal="true"
           aria-label={localize('आज का राशिफल', 'Daily Horoscope')}
-          className="fixed inset-0 z-[120] bg-[#FFF8EE] flex flex-col animate-fadeIn"
+          className="fixed inset-0 z-[9999] bg-[#FFF8EE] flex flex-col animate-fadeIn"
         >
           {/* Sticky Top Bar */}
           <header className="sticky top-0 z-10 bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] text-white px-3 py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))] flex items-center justify-between gap-2 shadow-md shrink-0">
@@ -719,7 +725,8 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
         </div>
       </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </div>
   );
