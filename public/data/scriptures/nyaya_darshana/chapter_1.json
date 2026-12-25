@@ -598,9 +598,11 @@
     {
       "shlokaNum": 66,
       "sanskrit": "विष्टं ह्यपर-म्परेण ६६॥",
-      "hindi": "",
+      "hindi": "इसमें दूसरे का निवास है",
       "english": "It is inhabited by the other",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "cc29fb1a163f",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 67,
@@ -1305,5 +1307,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T15:23:00.231Z"
+  "lastTranslatedAt": "2026-12-24T15:24:57.087Z"
 }

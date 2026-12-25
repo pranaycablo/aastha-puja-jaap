@@ -103,9 +103,11 @@
     {
       "shlokaNum": 11,
       "sanskrit": "रूपं च मे कृष्णसहस्रनाम पठेत्तु मद्रूप इव प्रसिद्धः । दातव्यमेवं न शठाय कुत्र न दाम्भिकायोपदिशेत् कदापि॥",
-      "hindi": "",
+      "hindi": "जो मेरे स्वरूप में भगवान कृष्ण के हजारों नामों का पाठ करता है, वह मेरे स्वरूप के समान ही प्रसिद्ध है। इसकी सलाह किसी धोखेबाज व्यक्ति को नहीं देनी चाहिए और न ही किसी कपटी व्यक्ति को इसकी सलाह देनी चाहिए",
       "english": "One who recites the thousand names of Lord Kṛṣṇa in My form is as famous as My form. It should not be given in this way to a deceitful person nor should it ever be advised to a hypocrite",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "d4750c4a6610",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 12,
@@ -263,9 +265,11 @@
     {
       "shlokaNum": 29,
       "sanskrit": "रसी रासयुङ्मालतीनां वनेऽपि प्रियाराधयाऽऽरधितार्थो रमेशः । var राधिकार्थं धरानाथ आनन्ददः श्रीनिकेतो वनेशो धनी सुन्दरो गोपिकेशः॥",
-      "hindi": "",
+      "hindi": "यहां तक ​​कि रसदार रसी यंग मालती के जंगल में भी, भगवान रामेश की पूजा उनके प्रिय भक्तों द्वारा की जाती है। पृथ्वी के स्वामी, आनंद के दाता, देवी के निवास, वन के स्वामी, धनवान, सुंदर, ग्वालों के स्वामी, राधिका के लिए वर।",
       "english": "Even in the forest of the juicy rasi yung mālatīs, Lord Rāmeśa is worshiped by his beloved devotees. var for the sake of Radhika, lord of the earth, the giver of joy, the abode of the goddess, the lord of the forest, the rich, the beautiful, the lord of the cowherd women.",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "c05195dae1fd",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 30,
@@ -1168,5 +1172,5 @@
       "translationVersion": "mt-gtx-v1"
     }
   ],
-  "lastTranslatedAt": "2026-12-24T15:00:19.110Z"
+  "lastTranslatedAt": "2026-12-24T15:24:56.176Z"
 }
