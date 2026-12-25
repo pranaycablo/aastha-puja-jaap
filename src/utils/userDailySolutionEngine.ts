@@ -1139,7 +1139,7 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     2: { short: 'सिंदूरी लाल', full: 'लाल व केसरिया', hex: '#DC2626' },
     3: { short: 'पन्ना हरा', full: 'हरा व हल्का पीला', hex: '#059669' },
     4: { short: 'हल्दी पीला', full: 'पीला व स्वर्णिम', hex: '#D97706' },
-    5: { short: 'गुलाबी श्वेत', full: 'चमकदार सफेद व गुलाबी', hex: '#DB2777' },
+    5: { short: 'गुलाबी', full: 'चमकदार सफेद व गुलाबी', hex: '#DB2777' },
     6: { short: 'नीला', full: 'गहरा नीला व बैंगनी', hex: '#4338CA' }
   };
   const todayDayIdx = now.getDay();
@@ -1500,7 +1500,19 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
       const rwEn = rashiWearingEn[rwIdx] || rashiWearingEn[1];
       return {
         dailyColorHi: computedShortColor,
-        dailyColorEn: weekdayColorsEn[dayIdx]?.split('/')[0].trim() || 'Gold',
+        dailyColorEn:
+          grahaSynergy === 'friend'
+            ? (weekdayColorsEn[dayIdx]?.split('/')[0].trim() || 'Gold')
+            : (rashiCfg.shortColorName === 'हरा' ? 'Green' :
+               rashiCfg.shortColorName === 'लाल' ? 'Red' :
+               rashiCfg.shortColorName === 'पीला' ? 'Yellow' :
+               rashiCfg.shortColorName === 'नीला' ? 'Blue' :
+               rashiCfg.shortColorName === 'सफेद' ? 'White' :
+               rashiCfg.shortColorName === 'केसरिया' ? 'Saffron' :
+               rashiCfg.shortColorName === 'गुलाबी' ? 'Pink' :
+               rashiCfg.shortColorName === 'मैरून' ? 'Maroon' :
+               rashiCfg.shortColorName === 'सिल्वर' ? 'Silver' :
+               rashiCfg.shortColorName === 'जामुनी' ? 'Purple' : 'Gold'),
         ratnaHi: rw.ratna,
         ratnaEn: rwEn.ratna,
         yantraHi: rashiCfg.yantraName,

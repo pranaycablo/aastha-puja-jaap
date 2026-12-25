@@ -92,6 +92,7 @@ function syncTextNodeInstant(node: Text, targetLang: AppLanguageId, liveQueue: M
   const cached = getCachedTranslation(trimmed, targetLang);
   if (cached && cached !== trimmed) {
     const replaced = baseText.replace(trimmed, cached);
+    lastAppliedTextMap.set(node, replaced);
     if (node.nodeValue !== replaced) node.nodeValue = replaced;
     return;
   }
@@ -108,9 +109,11 @@ function syncTextNodeInstant(node: Text, targetLang: AppLanguageId, liveQueue: M
   if (!DEVANAGARI_NATIVE_LANGS.has(targetLang)) {
     const converted = transliterateDevanagariForAppLang(baseText, targetLang);
     if (converted && converted !== currentVal) {
+      lastAppliedTextMap.set(node, converted);
       node.nodeValue = converted;
     }
   } else if (currentVal !== baseText) {
+    lastAppliedTextMap.set(node, baseText);
     node.nodeValue = baseText;
   }
 }

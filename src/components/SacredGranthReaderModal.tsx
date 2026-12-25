@@ -497,9 +497,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       return;
     }
     const targetLang = resolveTranslationTargetLang(langMode);
-    if (typeof navigator !== 'undefined' && !navigator.onLine) {
-      return;
-    }
+    const isOffline = typeof navigator !== 'undefined' && !navigator.onLine;
     let cancelled = false;
     const allVerses = (currentChapter.sections || []).flatMap((s) => s.verses || []);
     const toTranslate = allVerses.slice(0, translationBatchLimit).filter((v) => {
@@ -521,7 +519,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     (async () => {
       const CHUNK_SIZE = 4;
       for (let i = 0; i < toTranslate.length; i += CHUNK_SIZE) {
-        if (cancelled || (typeof navigator !== 'undefined' && !navigator.onLine)) break;
+        if (cancelled) break;
         const batch = toTranslate.slice(i, i + CHUNK_SIZE);
         const batchUpdates: Record<string, string> = {};
         const settled = await Promise.allSettled(
@@ -532,6 +530,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             const key = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, v.shlokaNum, sourceLang, targetLang, src);
             const cached = getCachedTranslation(src, targetLang, sourceLang);
             if (cached) return { key, val: cached };
+            if (isOffline || (typeof navigator !== 'undefined' && !navigator.onLine)) return null;
             const translated = await translateTextOnDemand(src, targetLang, undefined, sourceLang);
             return translated ? { key, val: translated } : null;
           })

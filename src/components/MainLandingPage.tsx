@@ -454,7 +454,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             )}
           </div>
           <p data-no-translit="true" className="text-sm font-black text-stone-900 truncate mt-0.5">
-            {userProfile.name && userProfile.name !== 'साधक' ? userProfile.name : (isHi ? 'नमस्ते, साधक' : 'Namaste, Devotee')}
+            {hasCustomUserName ? userProfile.name.trim() : (isHi ? 'नमस्ते, साधक' : 'Namaste, Devotee')}
           </p>
         </div>
         <button
@@ -696,28 +696,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
           </div>
         )}
 
-        {/* IF USER HAS NOT ENTERED DETAILS YET: FRIENDLY PROMPT */}
-        {!hasUserDetailsForKundali && (
-          <div className="p-3 bg-amber-100/90 border-2 border-dashed border-amber-400 rounded-2xl text-center space-y-1.5 relative z-10">
-            <span className="text-lg">🔒</span>
-            <h4 className="text-xs font-black text-amber-950">
-              {isHi ? 'दैनिक समाधान अनलॉक करें' : 'Unlock Daily Solution'}
-            </h4>
-            <p className="text-xs text-amber-900 leading-snug">
-              {isHi
-                ? 'जन्म विवरण दर्ज कर अपनी राशि व मूलांक अनुसार मार्गदर्शन पाएं।'
-                : 'Set birth details to unlock personalized daily guidance.'}
-            </p>
-            <button
-              type="button"
-              onClick={onOpenProfileSetup}
-              className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-md hover:brightness-105 active:scale-95 transition-all inline-flex items-center gap-1 mt-1 cursor-pointer"
-            >
-              <span>✏️</span>
-              <span>{isHi ? 'विवरण दर्ज करें' : 'Set Profile'}</span>
-            </button>
-          </div>
-        )}
+        {/* Duplicate unlock prompt removed — StructuredRashifalCards already renders the setup CTA above */}
 
         {/* QUICK METRICS STRIP (NO ICONS, SIMPLE & COMPACT) */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 text-center relative z-10">

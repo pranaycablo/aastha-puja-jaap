@@ -327,10 +327,12 @@ export class CloudScriptureLoader {
         }
       }
 
-      const wikisourceChapter = await fetchChapterFromWikisource(bookId, chapterNum);
-      if (wikisourceChapter && wikisourceChapter.sections.length > 0) {
-        this.saveToCache(bookId, chapterNum, wikisourceChapter);
-        return wikisourceChapter;
+      if (isOnline) {
+        const wikisourceChapter = await fetchChapterFromWikisource(bookId, chapterNum);
+        if (wikisourceChapter && wikisourceChapter.sections.length > 0) {
+          this.saveToCache(bookId, chapterNum, wikisourceChapter);
+          return wikisourceChapter;
+        }
       }
 
       // If remote refresh failed for a stale cached chapter, fall back safely to the stale IDB copy
