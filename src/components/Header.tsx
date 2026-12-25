@@ -32,7 +32,7 @@ export const Header: React.FC<HeaderProps> = ({
   const [showLangMenu, setShowLangMenu] = useState(false);
 
   return (
-    <header className="w-full aastha-chrome-top sticky top-0 z-50 select-none pt-[env(safe-area-inset-top,0px)] pl-[env(safe-area-inset-left,0px)] pr-[env(safe-area-inset-right,0px)]">
+    <header className="fixed top-0 left-0 right-0 z-[10000] w-full aastha-chrome-top select-none pt-[env(safe-area-inset-top,0px)] pl-[env(safe-area-inset-left,0px)] pr-[env(safe-area-inset-right,0px)]">
       <div className="max-w-lg mx-auto px-3.5 py-2 flex items-center justify-between gap-2">
         {/* Clean Apple-Grade Sanatan Logo & Brand */}
         <div className="flex items-center gap-2.5 flex-1 min-w-0">
@@ -70,12 +70,12 @@ export const Header: React.FC<HeaderProps> = ({
           {showLangMenu && (
             <>
               <div
-                className="fixed inset-0 z-40"
+                className="fixed inset-0 z-[10001]"
                 onClick={() => setShowLangMenu(false)}
               />
               <div
                 data-no-translit="true"
-                className="absolute right-0 top-12 z-50 w-56 max-w-[calc(100vw-1rem)] max-h-80 overflow-y-auto bg-white text-stone-900 rounded-2xl shadow-xl border border-stone-200/90 p-1.5 grid grid-cols-1 gap-0.5"
+                className="absolute right-0 top-12 z-[10002] w-56 max-w-[calc(100vw-1rem)] max-h-80 overflow-y-auto bg-white text-stone-900 rounded-2xl shadow-xl border border-stone-200/90 p-1.5 grid grid-cols-1 gap-0.5"
               >
                 {APP_LANGUAGES_META.map((item) => {
                   const active = item.id === preferredLanguage;

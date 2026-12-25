@@ -308,7 +308,7 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
   };
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-40 aastha-chrome-bottom select-none touch-manipulation pb-[env(safe-area-inset-bottom,0px)]">
+    <nav className="fixed bottom-0 left-0 right-0 z-[10000] aastha-chrome-bottom select-none touch-manipulation pb-[env(safe-area-inset-bottom,0px)]">
       <div className="max-w-lg mx-auto flex items-end justify-around px-2 pt-1 pb-1.5">
         {navItems.map((item) => {
           const isActive = activeTab === item.id;

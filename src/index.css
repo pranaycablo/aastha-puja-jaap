@@ -23,6 +23,15 @@
   --aastha-gold-soft: #C27B18;
   --aastha-gold-tint: rgba(180, 118, 22, 0.10);
   --aastha-shadow: 0 2px 14px rgba(92, 48, 16, 0.05), 0 1px 2px rgba(92, 48, 16, 0.03);
+  --aastha-header-h: 57px;
+  --aastha-bottombar-h: 64px;
+}
+
+/* Permanently keep TopBar & BottomBar visible on EVERY page & modal */
+[role="dialog"].fixed.inset-0:not([data-fullscreen-overlay="true"]) {
+  top: calc(var(--aastha-header-h) + env(safe-area-inset-top, 0px)) !important;
+  bottom: calc(var(--aastha-bottombar-h) + env(safe-area-inset-bottom, 0px)) !important;
+  height: auto !important;
 }
 
 /* Frosted Apple-grade Header & Bottom Navigation Chrome */

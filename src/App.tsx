@@ -1054,11 +1054,42 @@ export const App: React.FC = () => {
     };
   }, []);
 
+  const closeAllOverlays = useCallback(() => {
+    setShowKundaliModal(false);
+    setShowAajKaDinModal(false);
+    setShowChalisaModal(false);
+    setShowAartiModal(false);
+    setShowGranthModal(false);
+    setShowGranthReader(false);
+    setShowVedUpanishadModal(false);
+    setShowAnkaGyanModal(false);
+    setShowMantraSuggestionModal(false);
+    setShowMantraMahakoshModal(false);
+    setShowMandirDarshanModal(false);
+    setShowYantraMahakoshModal(false);
+    setShowRatnaGyanModal(false);
+    setShowSevaModal(false);
+    setShowTotkeModal(false);
+    setShowAyurvedaModal(false);
+    setShowYogaModal(false);
+    setShowNaamMantraModal(false);
+    setShowWidgetGuideModal(false);
+    setShowPronunciationModal(false);
+    setShowNotifications(false);
+    setShowSiddhiCertModal(false);
+    setShowMudraModal(false);
+    setIsEditingProfile(false);
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new Event('aastha:close-overlays'));
+    }
+  }, []);
+
   const handleTabChange = useCallback((tab: BottomNavTab) => {
     if (tab === 'alerts') {
       setShowNotifications(true);
       return;
     }
+    closeAllOverlays();
     if (tab === 'jaap') {
       setActiveTab('jaap');
       scrollToTop();
@@ -1071,7 +1102,7 @@ export const App: React.FC = () => {
     }
     setActiveTab(tab);
     scrollToTop();
-  }, []);
+  }, [closeAllOverlays]);
 
   const handleUpdateCountingMode = (mode: CountingMode) => {
     setCountingMode(mode);
@@ -1105,7 +1136,7 @@ export const App: React.FC = () => {
       onSelectLanguage={handleSelectPreferredLanguage}
     >
       <NetworkGuard>
-      <div className="min-h-[100dvh] bg-[#FAF7F2] flex flex-col justify-between text-stone-900 select-none pb-[calc(4.75rem+env(safe-area-inset-bottom,0px))]">
+      <div className="min-h-[100dvh] bg-[#FAF7F2] flex flex-col justify-between text-stone-900 select-none pt-[calc(var(--aastha-header-h)+env(safe-area-inset-top,0px))] pb-[calc(var(--aastha-bottombar-h)+env(safe-area-inset-bottom,0px))]">
         {/* Divine Header with Daily Streak, Language Toggle, Profile */}
         <Header
           userProfile={userProfile}
