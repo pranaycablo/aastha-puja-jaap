@@ -806,13 +806,13 @@ const RASHI_CONFIGS: Record<number, RashiProfileConfig> = {
 
 // Weekday Astro Timing & Planetary Ruler (0 = Sun, 1 = Mon, ..., 6 = Sat)
 const WEEKDAY_BASICS = [
-  { nameHi: 'रविवार', nameEn: 'Sunday', planetHi: 'भगवान सूर्यनारायण', grahaKey: 'sun', baseNum: 1, luckyTime: '11:45 - 12:35', rahuKaal: '04:30 - 06:00', dishaShool: 'पश्चिम दिशा', dishaRemedy: 'घी अथवा पान खाकर निकलें।' },
-  { nameHi: 'सोमवार', nameEn: 'Monday', planetHi: 'चंद्र देव व देवाधिदेव महादेव', grahaKey: 'moon', baseNum: 2, luckyTime: '12:00 - 12:48', rahuKaal: '07:30 - 09:00', dishaShool: 'पूर्व दिशा', dishaRemedy: 'दर्पण देखकर या दूध पीकर निकलें।' },
-  { nameHi: 'मंगलवार', nameEn: 'Tuesday', planetHi: 'श्री हनुमान जी व मंगल देव', grahaKey: 'mars', baseNum: 9, luckyTime: '11:52 - 12:42', rahuKaal: '03:00 - 04:30', dishaShool: 'उत्तर दिशा', dishaRemedy: 'गुड़ अथवा धनिया खाकर निकलें।' },
-  { nameHi: 'बुधवार', nameEn: 'Wednesday', planetHi: 'प्रथम पूज्य श्री गणेश जी व बुध देव', grahaKey: 'mercury', baseNum: 5, luckyTime: '10:30 - 11:55 (लाभ वेला)', rahuKaal: '12:00 - 01:30', dishaShool: 'उत्तर दिशा', dishaRemedy: 'सौंफ खाकर निकलें।' },
-  { nameHi: 'गुरुवार', nameEn: 'Thursday', planetHi: 'देवगुरु बृहस्पति व श्री हरि विष्णु', grahaKey: 'jupiter', baseNum: 3, luckyTime: '11:50 - 12:40', rahuKaal: '01:30 - 03:00', dishaShool: 'दक्षिण दिशा', dishaRemedy: 'दही अथवा पीली सरसों खाकर निकलें।' },
-  { nameHi: 'शुक्रवार', nameEn: 'Friday', planetHi: 'माँ महालक्ष्मी व शुक्र देव', grahaKey: 'venus', baseNum: 6, luckyTime: '11:54 - 12:44', rahuKaal: '10:30 - 12:00', dishaShool: 'पश्चिम दिशा', dishaRemedy: 'दही या शक्कर खाकर निकलें।' },
-  { nameHi: 'शनिवार', nameEn: 'Saturday', planetHi: 'कर्मफलदाता शनि देव व श्री भैरव बाबा', grahaKey: 'saturn', baseNum: 8, luckyTime: '11:48 - 12:38', rahuKaal: '09:00 - 10:30', dishaShool: 'पूर्व दिशा', dishaRemedy: 'अदरक अथवा तिल खाकर निकलें।' }
+  { nameHi: 'रविवार', nameEn: 'Sunday', planetHi: 'भगवान सूर्यनारायण', grahaKey: 'sun', baseNum: 1, luckyTime: '11:45 AM - 12:35 PM', rahuKaal: '04:30 - 06:00 PM', dishaShool: 'पश्चिम दिशा', dishaRemedy: 'घी अथवा पान खाकर निकलें।' },
+  { nameHi: 'सोमवार', nameEn: 'Monday', planetHi: 'चंद्र देव व देवाधिदेव महादेव', grahaKey: 'moon', baseNum: 2, luckyTime: '12:00 - 12:48 PM', rahuKaal: '07:30 - 09:00 AM', dishaShool: 'पूर्व दिशा', dishaRemedy: 'दर्पण देखकर या दूध पीकर निकलें।' },
+  { nameHi: 'मंगलवार', nameEn: 'Tuesday', planetHi: 'श्री हनुमान जी व मंगल देव', grahaKey: 'mars', baseNum: 9, luckyTime: '11:52 AM - 12:42 PM', rahuKaal: '03:00 - 04:30 PM', dishaShool: 'उत्तर दिशा', dishaRemedy: 'गुड़ अथवा धनिया खाकर निकलें।' },
+  { nameHi: 'बुधवार', nameEn: 'Wednesday', planetHi: 'प्रथम पूज्य श्री गणेश जी व बुध देव', grahaKey: 'mercury', baseNum: 5, luckyTime: '10:30 - 11:55 AM (लाभ वेला)', rahuKaal: '12:00 - 01:30 PM', dishaShool: 'उत्तर दिशा', dishaRemedy: 'सौंफ खाकर निकलें।' },
+  { nameHi: 'गुरुवार', nameEn: 'Thursday', planetHi: 'देवगुरु बृहस्पति व श्री हरि विष्णु', grahaKey: 'jupiter', baseNum: 3, luckyTime: '11:50 AM - 12:40 PM', rahuKaal: '01:30 - 03:00 PM', dishaShool: 'दक्षिण दिशा', dishaRemedy: 'दही अथवा पीली सरसों खाकर निकलें।' },
+  { nameHi: 'शुक्रवार', nameEn: 'Friday', planetHi: 'माँ महालक्ष्मी व शुक्र देव', grahaKey: 'venus', baseNum: 6, luckyTime: '11:54 AM - 12:44 PM', rahuKaal: '10:30 AM - 12:00 PM', dishaShool: 'पश्चिम दिशा', dishaRemedy: 'दही या शक्कर खाकर निकलें।' },
+  { nameHi: 'शनिवार', nameEn: 'Saturday', planetHi: 'कर्मफलदाता शनि देव व श्री भैरव बाबा', grahaKey: 'saturn', baseNum: 8, luckyTime: '11:48 AM - 12:38 PM', rahuKaal: '09:00 - 10:30 AM', dishaShool: 'पूर्व दिशा', dishaRemedy: 'अदरक अथवा तिल खाकर निकलें।' }
 ];
 
 // Compatibility between Day Ruler and User Rashi Lord (1 = Friend, 0 = Neutral, -1 = Inimical/Challenging)
@@ -1495,12 +1495,12 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
         11: { ratna: 'Blue Sapphire / Lapis (silver or panchdhatu)', yantra: 'Shri Shani Yantra', dhaga: 'Black or deep blue thread (Saturday)', watchBelt: 'Black / navy blue watch & black belt', mala: 'Rudraksha or blue agate mala' },
         12: { ratna: 'Yellow Sapphire (index finger)', yantra: 'Shri Guru Yantra', dhaga: 'Yellow or white thread (Thursday)', watchBelt: 'Gold / silver watch & brown belt', mala: 'Turmeric, Sphatik or Tulsi mala' },
       };
-      const rwIdx = overrideRashiNum ? rashiNum : lagnaNum;
+      const rwIdx = isPersonalized && !overrideRashiNum ? lagnaNum : rashiNum;
       const rw = rashiWearing[rwIdx] || rashiWearing[1];
       const rwEn = rashiWearingEn[rwIdx] || rashiWearingEn[1];
       return {
-        dailyColorHi: `${weekdayColors[dayIdx] || rashiCfg.shortColorName} + ${rashiCfg.shortColorName}`,
-        dailyColorEn: weekdayColorsEn[dayIdx] || 'Gold / Saffron',
+        dailyColorHi: computedShortColor,
+        dailyColorEn: weekdayColorsEn[dayIdx]?.split('/')[0].trim() || 'Gold',
         ratnaHi: rw.ratna,
         ratnaEn: rwEn.ratna,
         yantraHi: rashiCfg.yantraName,

@@ -249,27 +249,27 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
     );
   }
 
-  // Independent daily rotation per Rashi × Day-of-Year (12^5 = 248,832 unique combinations)
-  // Using coprime strides ensures zero category repeats for 12 consecutive days per Rashi
-  const now = new Date();
-  const dayOfYear = getLocalDayOfYear(now);
-  const yearOffset = now.getFullYear() % 12;
-  const rIdx = Math.max(0, (rashiNum - 1) % 12);
+  // Monotonic IST epoch day avoids year-boundary repeats (Dec 28 -> Jan 1) and DST drift
+  const istEpochDay = Math.floor((Date.now() + 5.5 * 3600000) / 86400000);
+  const safeRashi = rashiNum >= 1 && rashiNum <= 12 ? Math.floor(rashiNum) : 1;
+  const rIdx = safeRashi - 1;
 
-  const pos = POSITIVE_POOL[(dayOfYear + rIdx * 5 + yearOffset) % POSITIVE_POOL.length];
-  const neg = NEGATIVE_POOL[(dayOfYear + rIdx * 7 + 3 + yearOffset) % NEGATIVE_POOL.length];
-  const car = CAREER_POOL[(dayOfYear + rIdx * 11 + 5 + yearOffset) % CAREER_POOL.length];
-  const lov = LOVE_POOL[(dayOfYear + rIdx * 3 + 7 + yearOffset) % LOVE_POOL.length];
-  const hlt = HEALTH_POOL[(dayOfYear + rIdx * 9 + 11 + yearOffset) % HEALTH_POOL.length];
+  // All multipliers coprime with 12 (1, 5, 7, 11) so no two Rashis share a category on the same day
+  const pos = POSITIVE_POOL[(istEpochDay + rIdx * 5) % POSITIVE_POOL.length];
+  const neg = NEGATIVE_POOL[(istEpochDay + rIdx * 7 + 3) % NEGATIVE_POOL.length];
+  const car = CAREER_POOL[(istEpochDay + rIdx * 11 + 5) % CAREER_POOL.length];
+  const lov = LOVE_POOL[(istEpochDay + rIdx * 1 + 7) % LOVE_POOL.length];
+  const hlt = HEALTH_POOL[(istEpochDay * 5 + rIdx * 7 + 11) % HEALTH_POOL.length];
 
-  const rashiInitials = RASHI_INITIALS_HI[rashiNum] || '';
+  const cleanRashiHi = displayRashi.split('(')[0].trim();
+  const rashiInitials = RASHI_INITIALS_HI[safeRashi] || '';
   const numMeta = MOOLANK_META[selectedNum] || MOOLANK_META[1];
-  const morning = MOOLANK_COMMON_MORNING[(dayOfYear + selectedNum) % MOOLANK_COMMON_MORNING.length];
-  const afternoon = MOOLANK_COMMON_AFTERNOON[(dayOfYear + selectedNum * 2 + 1) % MOOLANK_COMMON_AFTERNOON.length];
-  const evening = MOOLANK_COMMON_EVENING[(dayOfYear + selectedNum * 3 + 2) % MOOLANK_COMMON_EVENING.length];
-  const numProf = numMeta.profession[(dayOfYear + selectedNum) % numMeta.profession.length];
-  const numLove = numMeta.love[(dayOfYear + selectedNum) % numMeta.love.length];
-  const numAction = numMeta.action[(dayOfYear + selectedNum) % numMeta.action.length];
+  const morning = MOOLANK_COMMON_MORNING[(istEpochDay + selectedNum) % MOOLANK_COMMON_MORNING.length];
+  const afternoon = MOOLANK_COMMON_AFTERNOON[(istEpochDay + selectedNum * 5 + 1) % MOOLANK_COMMON_AFTERNOON.length];
+  const evening = MOOLANK_COMMON_EVENING[(istEpochDay * 5 + selectedNum + 2) % MOOLANK_COMMON_EVENING.length];
+  const numProf = numMeta.profession[(istEpochDay + selectedNum) % numMeta.profession.length];
+  const numLove = numMeta.love[(istEpochDay + selectedNum + 1) % numMeta.love.length];
+  const numAction = numMeta.action[(istEpochDay + selectedNum) % numMeta.action.length];
 
   return (
     <div className="space-y-3 text-xs relative z-10">
@@ -278,7 +278,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
         <div className="border-b border-amber-100 pb-2 space-y-1">
           <div className="flex items-center justify-between flex-wrap gap-1">
             <strong className="text-amber-950 font-black text-sm leading-snug">
-              {localize(`आज का ${displayRashi} राशिफल`, `Today’s ${displayRashi} Horoscope`)}
+              {localize(`आज का ${cleanRashiHi} राशिफल`, `Today’s ${displayRashi} Horoscope`)}
             </strong>
             <span className="text-[11px] text-stone-500 font-semibold">
               {localize(`${weekdayNameHi}, ${displayDate}`, `${weekdayNameEn}, ${displayDate}`)}
@@ -364,7 +364,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
 
         <div className="text-[11px] text-stone-600 font-semibold">
           {localize(
-            `अंक - ${selectedNum} (जिनका जन्म ${numMeta.dates} तारीख को हुआ है।)`,
+            `अंक - ${selectedNum} (जिनका जन्म ${numMeta.dates} तारीख को हुआ है)`,
             `Number - ${selectedNum} (Born on ${numMeta.dates})`
           )}
         </div>
@@ -401,7 +401,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           </div>
           <div className="text-emerald-900 font-bold">
             {localize(
-              `क्या करें - ${selectedNum === safeDefault && dailyActionHi ? dailyActionHi : numAction.hi}`,
+              `क्या करें - ${numAction.hi}`,
               `What to do - ${numAction.en}`
             )}
           </div>

@@ -93,16 +93,17 @@ async function processFile(relPath) {
 
       if (hi && hi !== sk) {
         v.hindi = hi;
+        v.hindiTranslationStatus = 'machine_translated_unverified';
+        v.translationStatus = 'machine_translated_unverified';
+        v.sourceContentHash = sha1Short(sk);
+        v.translationVersion = 'mt-gtx-v1';
         hiAdded++;
       }
       if (en && en !== sk) {
         v.english = en;
+        v.englishTranslationStatus = 'machine_translated_unverified';
+        if (!v.sourceContentHash) v.sourceContentHash = sha1Short(sk);
         enAdded++;
-      }
-      if (v.hindi && v.hindi.trim() && v.hindi.trim() !== sk) {
-        v.translationStatus = 'machine_translated_unverified';
-        v.sourceContentHash = sha1Short(sk);
-        v.translationVersion = 'mt-gtx-v1';
       }
 
       completed++;

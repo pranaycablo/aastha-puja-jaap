@@ -99,12 +99,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
     };
   }, []);
 
+  const normalizedUserName = (userProfile.name || '').trim().toLowerCase();
   const hasCustomUserName = Boolean(
-    userProfile.name &&
-    userProfile.name.trim() !== '' &&
-    userProfile.name !== 'साधक' &&
-    userProfile.name !== 'भक्त' &&
-    userProfile.name !== 'Devotee'
+    normalizedUserName &&
+    normalizedUserName !== 'साधक' &&
+    normalizedUserName !== 'भक्त' &&
+    normalizedUserName !== 'devotee'
   );
 
   const hasUserDetailsForKundali = Boolean(
@@ -242,9 +242,15 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
     : 'May your day be blessed with divine grace.';
 
   const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.aasthapujajaap.app';
+  const luckyShareHi = hasUserDetailsForKundali
+    ? `\n🎨 शुभ रंग: ${dailySolution.shortColorName} | 🔢 अंक: ${dailySolution.luckyNumber}`
+    : '';
+  const luckyShareEn = hasUserDetailsForKundali
+    ? `\n🎨 Lucky Color: ${displayShortColor} | 🔢 Lucky #: ${dailySolution.luckyNumber}`
+    : '';
   const suvicharText = isHi
-    ? `🙏 *${todayDeity.nameHi}*\n${dedicationLine}\n${blessingLine}\n\n"${todayDeity.defaultMantraText}"\n🎨 शुभ रंग: ${dailySolution.shortColorName} | 🔢 अंक: ${dailySolution.luckyNumber}\n\n— ${suvicharAuthor} 🙏\n📲 आस्था : पूजा जाप ऐप डाउनलोड करें:\n${playStoreUrl}`
-    : `🙏 *${displayDeityName}*\n${dedicationLine}\n${blessingLine}\n\n"${todayDeity.defaultMantraText}"\n\n— ${suvicharAuthor} 🙏\n📲 Download Aastha : Puja Jaap:\n${playStoreUrl}`;
+    ? `🙏 *${todayDeity.nameHi}*\n${dedicationLine}\n${blessingLine}\n\n"${todayDeity.defaultMantraText}"${luckyShareHi}\n\n— ${suvicharAuthor} 🙏\n📲 आस्था : पूजा जाप ऐप डाउनलोड करें:\n${playStoreUrl}`
+    : `🙏 *${displayDeityName}*\n${dedicationLine}\n${blessingLine}\n\n"${todayDeity.defaultMantraText}"${luckyShareEn}\n\n— ${suvicharAuthor} 🙏\n📲 Download Aastha : Puja Jaap:\n${playStoreUrl}`;
 
   const handleShareSuvicharWhatsApp = async () => {
     await shareDivineStatusCard({
@@ -814,7 +820,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 : 'bg-white border border-pink-200 text-pink-800'
             }`}
           >
-            {isHi ? '✍️ भाग्य अंक' : '✍️ Palm Code'}
+            {isHi ? '✍️ हथेली अंक' : '✍️ Palm Code'}
           </button>
         </div>
 
