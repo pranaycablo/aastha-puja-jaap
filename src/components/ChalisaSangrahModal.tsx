@@ -147,7 +147,9 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-[env(safe-area-inset-bottom,0px)] overflow-hidden animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
         {/* HEADER */}
         <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white flex items-center justify-between shadow-md">
@@ -257,10 +259,10 @@ export const ChalisaSangrahModal: React.FC<ChalisaSangrahModalProps> = ({
             {!isKatha && (
               <div className="bg-orange-100/90 border border-orange-300 rounded-xl p-2 text-center">
                 <span className="text-[10px] font-black text-orange-800 block">
-                  🔱 समापन सिद्धि मंत्र (पाठ के बाद ११ बार जपें)
+                  {localize('🔱 समापन सिद्धि मंत्र (पाठ के बाद ११ बार जपें)', '🔱 Closing Sacred Mantra (Chant 11 times after recitation)')}
                 </span>
                 <p className="text-sm font-black text-orange-950 mt-0.5">
-                  {siddhiMantraText}
+                  {localize(siddhiMantraText)}
                 </p>
               </div>
             )}

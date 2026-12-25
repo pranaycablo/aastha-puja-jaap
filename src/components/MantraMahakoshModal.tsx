@@ -115,7 +115,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                   {isHi ? 'सम्पूर्ण सनातन व शाबर मंत्र महाकोश' : 'Sanatan & Shabar Mantra Mahakosh'}
                 </h2>
                 <span className="px-2 py-0.5 rounded-full bg-amber-500/30 text-amber-300 text-xs font-bold border border-amber-400/50">
-                  9 श्रेणियां
+                  {localize('9 श्रेणियां', '9 Categories')}
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-amber-300/80">
@@ -157,7 +157,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                 onClick={() => setSearchQuery('')}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-xs bg-amber-900/60 hover:bg-amber-800 text-amber-200 px-2 py-1 rounded"
               >
-                हटाएं
+                {localize('हटाएं', 'Clear')}
               </button>
             )}
           </div>
@@ -207,7 +207,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
 
           {filteredMantras.length === 0 ? (
             <div className="text-center py-12 text-amber-300/60">
-              कोई मंत्र नहीं मिला। कृपया अन्य शब्द लिखकर खोजें।
+              {localize('कोई मंत्र नहीं मिला। कृपया अन्य शब्द लिखकर खोजें।', 'No mantras found. Please try a different search term.')}
             </div>
           ) : (
             filteredMantras.map((mantra, idx) => {
@@ -519,7 +519,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                 onClick={() => setActiveWarningMantra(null)}
                 className="w-full py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-rose-700 text-white font-black text-sm"
               >
-                मैंने सभी सावधानियां व नियम समझ लिए हैं
+                {localize('मैंने सभी सावधानियां व नियम समझ लिए हैं', 'I understand these guidelines and precautions')}
               </button>
             </div>
           </div>

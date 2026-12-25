@@ -20,6 +20,7 @@ import { GITHUB_CONTENT_REPO_BASE } from '../utils/contentManifestService';
 import { admobService, hasActiveAdFreePass, grantTemporaryAdFreePass, revokeAdFreePass } from '../utils/admobService';
 import { translateTextOnDemand, getCachedTranslation } from '../utils/liveTranslator';
 import {
+  APP_LANGUAGES_META,
   ScriptureDisplayLanguage,
   SCRIPTURE_LANGUAGE_OPTIONS,
   getSingleLanguageVerseContent,
@@ -461,14 +462,9 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
   const currentChapter = loadedChapter || availableChapters[safeChapterIndex] || availableChapters[0];
 
+  // Explicitly map ALL 16 ReaderLanguageMode values (never silently leak global preferredLanguage)
   const resolveTranslationTargetLang = (mode: ReaderLanguageMode): typeof preferredLanguage =>
-    mode === 'english' ? 'en' :
-    mode === 'bengali' ? 'bn' :
-    mode === 'tamil' ? 'ta' :
-    mode === 'marathi' ? 'mr' :
-    mode === 'maithili' ? 'mai' :
-    mode === 'konkani' ? 'kok' :
-    preferredLanguage;
+    APP_LANGUAGES_META.find((m) => m.scriptureMode === mode)?.id || preferredLanguage;
 
   const buildVerseTranslationCacheKey = (
     bookId: string,
@@ -686,7 +682,11 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         textToChant = currentChapter.sections
           .flatMap((s) =>
             s.verses.map((v) => {
-              const trKey = `${currentBook.id}_${safeChapterIndex}_${v.shlokaNum}_${preferredLanguage}`;
+              const trLang = resolveTranslationTargetLang(langMode);
+              const hasRealHindi = Boolean(v.hindi && v.hindi.trim() && v.hindi.trim() !== (v.sanskrit || '').trim());
+              const trSourceLang = hasRealHindi ? 'hi' : 'sa';
+              const trSourceText = hasRealHindi ? v.hindi : v.sanskrit;
+              const trKey = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, v.shlokaNum, trSourceLang, trLang, trSourceText || '');
               return liveTranslatedMap[trKey] || v.hindi || v.sanskrit;
             })
           )
@@ -1240,7 +1240,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         {/* Voluntary Swachha Dakshina Card (Respectful, 100% Free Reading Guaranteed) */}
         <div className="my-4 rounded-2xl bg-gradient-to-br from-amber-50 via-orange-50 to-amber-50 border border-amber-300 p-4 text-center space-y-2.5 shadow-xs">
           <div className="text-sm font-black text-amber-950">
-            {isHi ? '🙏 स्वैच्छिक धर्मार्थ दक्षिणा (Voluntary Dakshina)' : '🙏 Voluntary Dharmic Support'}
+            {isHi ? '🙏 स्वैच्छिक धर्मार्थ दक्षिणा' : '🙏 Voluntary Dharmic Support'}
           </div>
           <p className="text-xs text-stone-700 leading-relaxed max-w-md mx-auto">
             {isHi
