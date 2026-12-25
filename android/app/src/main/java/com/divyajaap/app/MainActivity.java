@@ -14,7 +14,7 @@ import androidx.core.view.WindowInsetsControllerCompat;
 import com.getcapacitor.BridgeActivity;
 
 public class MainActivity extends BridgeActivity {
-    private static final int BAR_COLOR = Color.parseColor("#5C1408");
+    private static final int BAR_COLOR = Color.parseColor("#C8460C");
 
     private void applySystemBarAppearance() {
         try {
@@ -22,7 +22,7 @@ public class MainActivity extends BridgeActivity {
             WindowInsetsControllerCompat insetsController =
                 WindowCompat.getInsetsController(window, window.getDecorView());
             if (insetsController != null) {
-                // true = dark icons; false = crisp WHITE icons on regal Temple Maroon (#5C1408)
+                // false = crisp WHITE icons on bright Kesariya-Saffron (#C8460C)
                 insetsController.setAppearanceLightStatusBars(false);
                 insetsController.setAppearanceLightNavigationBars(false);
             }

@@ -11,12 +11,12 @@
     <style name="AppTheme.NoActionBar" parent="Theme.AppCompat.DayNight.NoActionBar">
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
-        <item name="android:background">#FFF5E4</item>
-        <item name="android:windowBackground">#FFF5E4</item>
-        <!-- Regal Sacred Temple Maroon system bars (#5C1408) with crisp WHITE icons -->
-        <item name="android:statusBarColor">#5C1408</item>
+        <item name="android:background">#FFFBF5</item>
+        <item name="android:windowBackground">#FFFBF5</item>
+        <!-- Bright Kesariya-Saffron system bars (#C8460C) with crisp WHITE icons -->
+        <item name="android:statusBarColor">#C8460C</item>
         <item name="android:windowLightStatusBar">false</item>
-        <item name="android:navigationBarColor">#5C1408</item>
+        <item name="android:navigationBarColor">#C8460C</item>
         <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
         <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
         <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
@@ -24,7 +24,7 @@
 
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
         <item name="android:background">@drawable/splash</item>
-        <item name="windowSplashScreenBackground">#5C1408</item>
+        <item name="windowSplashScreenBackground">#C8460C</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
         <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
     </style>
