@@ -1,22 +1,22 @@
 {
-  "latestVersion": "2.6.0",
-  "versionCode": 6,
+  "latestVersion": "2.6.3",
+  "versionCode": 9,
   "minSupportedVersion": "1.0.0",
   "forceUpdate": false,
-  "title": "आस्था : पूजा जाप (Aastha : Puja Jaap) v2.6 Golden Release",
-  "releaseDate": "21 नवम्बर 2026",
+  "title": "आस्था : पूजा जाप (Aastha : Puja Jaap) v2.6.3",
+  "releaseDate": "25 दिसम्बर 2026",
   "releaseNotesHi": [
-    "श्रीमद्भगवद्गीता के सम्पूर्ण १८ अध्याय व श्रीरामचरितमानस के सातों काण्ड",
-    "श्री दुर्गा सप्तशती सम्पूर्ण चण्डी पाठ व पातञ्जल योगसूत्र सम्पूर्ण ४ पाद",
-    "अगला पृष्ठ लोड करें (Load Next Page) एवं श्लोक पॉज/ऑटो-रिज़्यूम सुविधा",
-    "चार धाम व २४x७ लाइव मन्दिर दर्शन, सनातन मन्त्र महाकोश व वैदिक कुण्डली"
+    "उज्ज्वल सात्विक केसरिया-भगवा थीम एवं सभी पेजों पर स्थायी TopBar व BottomBar",
+    "कॉम्पैक्ट राशिफल कार्ड व फुल-पेज टैरो/अंक भविष्यफल मॉडल",
+    "नेटिव WhatsApp PNG स्टेटस शेयर (बड़ा संदेश + क्लिकेबल ऐप लिंक)",
+    "Android 12+ स्प्लैश स्क्रीन लोगो सुधार व तेज़ स्मूद परफॉर्मेंस"
   ],
   "releaseNotesEn": [
-    "All 18 chapters of Bhagavad Gita and all 7 Kandas of Ramcharitmanas",
-    "Complete Durga Saptashati Chandi Path and Patanjali Yoga Sutras",
-    "Load Next Page feature and Shloka pause/auto-resume bookmarking",
-    "Char Dham 24x7 Live Darshan, Mantra Mahakosh and Vedic Kundali"
+    "Bright Satvik Kesariya-Saffron theme with permanent TopBar and BottomBar",
+    "Compact Rashifal preview card with full-page Tarot & Numerology modal",
+    "Native Android PNG status sharing with larger text and clickable app link",
+    "Android 12+ splash screen logo fix and faster smooth scrolling"
   ],
-  "apkDownloadUrl": "https://github.com/pranaycablo/aastha-puja-jaap/releases/download/v2.6.0/Aastha-Puja-Jaap-v2.6-FINAL-GOLDEN.apk",
-  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.divyajaap.app"
+  "apkDownloadUrl": "https://play.google.com/store/apps/details?id=com.aasthapujajaap.app",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.aasthapujajaap.app"
 }

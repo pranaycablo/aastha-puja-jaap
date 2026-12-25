@@ -11,18 +11,28 @@
 
 import jsPDF from 'jspdf';
 import { downloadPdfWithNotification } from './pdfDownloadHelper';
+import { escapePdfHtml } from './pdfHtmlSecurity';
+import {
+  generatePdfDakshinaQrDataUrl,
+  buildBrandedDakshinaQrCardHtml,
+  buildStandaloneDakshinaPageHtml
+} from './pdfDakshinaFooterPage';
+import { isPlayStoreChannel } from '../config/buildChannel';
 import html2canvas from 'html2canvas';
-import { UserProfile, LanguageCode } from '../types';
+import { UserProfile, LanguageCode, AppLanguageId } from '../types';
+import { translateTextOnDemand } from './liveTranslator';
 import {
   analyzeMobileNumber,
   analyzeNameNumerology,
   calculateMoolank,
   calculateBhagyank,
   PLANET_RULERS,
+  NUMBER_RELATIONS,
   MobileAnalysisResult,
   NameAnalysisResult
 } from './ankaJyotishEngine';
 import { generateOfflineKundali, KundaliAnalysis } from './kundaliEngine';
+import { getNaamRashiFromName, NaamRashiResult } from './naamRashiEngine';
 import {
   getYantrasForKundali,
   SACRED_YANTRAS_COLLECTION
@@ -103,10 +113,9 @@ export async function generateAndDownloadVedicReport(
     onProgress
   } = config;
 
-  const isHi = language === 'hi';
-  if (!userProfile.dob || !userProfile.dob.trim()) {
-    throw new Error('Date of birth is required for authentic Vedic Kundali.');
-  }
+  const targetLang: AppLanguageId =
+    userProfile.preferredLanguage || (language === 'en' ? 'en' : 'hi');
+  const isHi = targetLang === 'hi' || targetLang === 'sa' || targetLang === 'mai' || targetLang === 'kok';
 
   const cleanName = (userProfile.name && userProfile.name.trim() !== '' && userProfile.name !== 'साधक' && userProfile.name !== 'भक्त' && userProfile.name !== 'Devotee')
     ? userProfile.name.trim()
@@ -114,11 +123,20 @@ export async function generateAndDownloadVedicReport(
 
   const cleanPhone = (phoneInput && phoneInput.replace(/\D/g, '').length >= 10)
     ? phoneInput.replace(/\D/g, '').slice(-10)
-    : (userProfile.phone ? userProfile.phone.replace(/\D/g, '').slice(-10) : 'XXXXXXXXXX');
+    : (userProfile.phone && userProfile.phone.replace(/\D/g, '').length >= 10
+      ? userProfile.phone.replace(/\D/g, '').slice(-10)
+      : '');
 
-  const cleanDob = userProfile.dob.trim();
-  const cleanTob = userProfile.birthTime || '12:00';
-  const cleanPob = (userProfile.birthPlace || userProfile.address || '').trim() || (isHi ? 'वाराणसी (काशी)' : 'Varanasi');
+  const cleanDob = (userProfile.dob || '').trim();
+  const cleanPob = (userProfile.birthPlace || userProfile.address || '').trim();
+  if (!cleanDob || !cleanPob) {
+    throw new Error(
+      isHi
+        ? 'कुण्डली PDF बनाने के लिए जन्म तिथि (DOB) और जन्म स्थान अनिवार्य हैं।'
+        : 'Date of Birth and Birth Place are required to generate the Kundli PDF.'
+    );
+  }
+  const cleanTob = (userProfile.birthTime || '').trim() || '12:00';
   const cleanIsht = userProfile.ishtDevta || (isHi ? 'भगवान शिव (महादेव)' : 'Lord Shiva');
 
   onProgress?.(8, isHi ? 'वैदिक लग्न कुण्डली व नवग्रह स्थिति संकलन...' : 'Calculating Vedic natal positions...');
@@ -130,6 +148,7 @@ export async function generateAndDownloadVedicReport(
   const bhagyankRuler = PLANET_RULERS[bhagyank] || PLANET_RULERS[1];
   const mobileData: MobileAnalysisResult = analyzeMobileNumber(cleanPhone, cleanDob);
   const nameData: NameAnalysisResult = analyzeNameNumerology(cleanName, cleanDob);
+  const naamRashi: NaamRashiResult | null = getNaamRashiFromName(cleanName);
 
   const totalPages: number = expectedPages || 11;
 
@@ -152,6 +171,10 @@ export async function generateAndDownloadVedicReport(
   document.body.appendChild(offscreenContainer);
 
   try {
+    const allowDakshinaQr = !isPlayStoreChannel();
+    const dakshinaQrDataUrl = allowDakshinaQr
+      ? await generatePdfDakshinaQrDataUrl('Swachha Dakshina - Vedic Report')
+      : '';
     for (let pageNum = 1; pageNum <= totalPages; pageNum++) {
       const stepPercent = Math.min(95, Math.round(25 + ((pageNum / totalPages) * 65)));
       onProgress?.(
@@ -165,35 +188,43 @@ export async function generateAndDownloadVedicReport(
         pageNum,
         totalPages,
         tier,
-        cleanName,
-        cleanPhone,
-        cleanDob,
-        cleanTob,
-        cleanPob,
-        cleanIsht,
+        cleanName: escapePdfHtml(cleanName),
+        cleanPhone: escapePdfHtml(cleanPhone),
+        cleanDob: escapePdfHtml(cleanDob),
+        cleanTob: escapePdfHtml(cleanTob),
+        cleanPob: escapePdfHtml(cleanPob),
+        cleanIsht: escapePdfHtml(cleanIsht),
         moolank,
         bhagyank,
         moolankRuler,
         bhagyankRuler,
         mobileData,
         nameData,
+        naamRashi,
         kundaliData,
-        isHi
+        isHi,
+        dakshinaQrDataUrl
       });
 
       offscreenContainer.innerHTML = pageHtml;
+      await translateContainerDom(offscreenContainer, targetLang);
       await new Promise((resolve) => setTimeout(resolve, 15));
 
+      if (pageNum === 1 && typeof document !== 'undefined' && (document as any).fonts?.ready) {
+        await (document as any).fonts.ready.catch(() => {});
+      }
       const canvas = await html2canvas(offscreenContainer, {
-        scale: totalPages >= 21 ? 1.6 : 2,
+        scale: totalPages >= 15 ? 1.4 : 1.8,
         useCORS: true,
-        allowTaint: true,
         backgroundColor: '#FFFDF9',
         logging: false,
         windowWidth: 794
       });
 
       const imgData = canvas.toDataURL('image/jpeg', 0.94);
+      // Free WebView canvas backing store immediately to prevent OOM on 2-3GB RAM phones
+      canvas.width = 0;
+      canvas.height = 0;
 
       if (pageNum > 1) {
         pdf.addPage('a4', 'portrait');
@@ -202,16 +233,43 @@ export async function generateAndDownloadVedicReport(
       pdf.addImage(imgData, 'JPEG', 0, 0, 210, 297, undefined, 'FAST');
     }
 
+    // For report tiers without a dedicated conclusion page (e.g. 2, 5, 11, 21 pages / Anka Gyan),
+    // append one royal branded voluntary Dakshina QR closing page so every PDF has it.
+    let finalPageCount = totalPages;
+    if (allowDakshinaQr && totalPages !== 51 && totalPages !== 54) {
+      finalPageCount = totalPages + 1;
+      offscreenContainer.innerHTML = buildStandaloneDakshinaPageHtml(dakshinaQrDataUrl, {
+        isHi,
+        userName: cleanName,
+        contextTitle: 'VEDIC REPORT',
+        pageNum: finalPageCount,
+        totalPages: finalPageCount
+      });
+      await new Promise((resolve) => setTimeout(resolve, 15));
+      const qrCanvas = await html2canvas(offscreenContainer, {
+        scale: totalPages >= 15 ? 1.4 : 1.8,
+        useCORS: true,
+        backgroundColor: '#FFFDF9',
+        logging: false,
+        windowWidth: 794
+      });
+      const qrImgData = qrCanvas.toDataURL('image/jpeg', 0.94);
+      qrCanvas.width = 0;
+      qrCanvas.height = 0;
+      pdf.addPage('a4', 'portrait');
+      pdf.addImage(qrImgData, 'JPEG', 0, 0, 210, 297, undefined, 'FAST');
+    }
+
     onProgress?.(98, isHi ? 'PDF संकलन पूर्ण! फाइल डाउनलोड हो रही है...' : 'Finalizing PDF download...');
 
-    const rawFileName = `Aastha_Kundali_${cleanName.replace(/\s+/g, '_')}_${totalPages}Pages.pdf`;
+    const rawFileName = `Aastha_Kundali_${cleanName.replace(/\s+/g, '_')}_${finalPageCount}Pages.pdf`;
     const blob = pdf.output('blob');
     const { fileName } = await downloadPdfWithNotification(blob, rawFileName, isHi);
 
     return {
       blob,
       fileName,
-      pageCount: totalPages
+      pageCount: finalPageCount
     };
   } finally {
     if (offscreenContainer.parentNode) {
@@ -303,10 +361,12 @@ function renderPageHtml(ctx: {
   bhagyankRuler: any;
   mobileData: MobileAnalysisResult;
   nameData: NameAnalysisResult;
+  naamRashi: NaamRashiResult | null;
   kundaliData: KundaliAnalysis;
   isHi: boolean;
+  dakshinaQrDataUrl?: string;
 }): string {
-  const { pageNum, totalPages, cleanName } = ctx;
+  const { pageNum, totalPages, cleanName, isHi } = ctx;
 
   const getPageBody = (): string => {
     // 2-PAGE BASIC FREE REPORT CONTENT (Tier 1 - ₹0 Free Basic Kundali)
@@ -470,24 +530,24 @@ function renderPageHtml(ctx: {
           <span style="font-size: 22px;">🕉️</span>
           <div>
             <div style="font-size: 13px; font-weight: 900; color: #7C2D12; letter-spacing: 0.5px;">
-              आस्था : पूजा जाप • अधिकृत वैदिक जन्म पत्रिका व जीवन संहिता
+              ${isHi ? 'आस्था : पूजा जाप • अधिकृत वैदिक जन्म पत्रिका व जीवन संहिता' : 'Aastha : Puja Jaap • Authentic Vedic Natal Horoscope & Life Guide'}
             </div>
             <div style="font-size: 8.5px; font-weight: bold; color: #B45309;">
-              ॥ महर्षि पराशर, जैमिनी एवं चालडियन अंक पद्धति सम्मत प्रामाणिक फलादेश ॥
+              ${isHi ? '॥ महर्षि पराशर, जैमिनी एवं चालडियन अंक पद्धति सम्मत प्रामाणिक फलादेश ॥' : 'Vedic Parashar, Jaimini & Chaldean Numerology Synthesis'}
             </div>
           </div>
         </div>
 
         <div style="text-align: right; display: flex; align-items: center; gap: 6px;">
           <div style="background: #FEF3C7; border: 1px solid #FCD34D; border-radius: 4px; padding: 2px 6px; font-size: 8px; font-weight: 900; color: #9A3412;">
-            🏅 पराशर प्रमाणित
+            ${isHi ? '🏅 पराशर प्रमाणित' : '🏅 Vedic Certified'}
           </div>
           <div>
             <div style="font-size: 11px; font-weight: 900; color: #7C2D12;">
-              श्री ${cleanName}
+              ${isHi ? `श्री ${cleanName}` : cleanName}
             </div>
             <div style="font-size: 8.5px; font-weight: 900; color: #D97706;">
-              पृष्ठ ${pageNum} / ${totalPages}
+              ${isHi ? `पृष्ठ ${pageNum} / ${totalPages}` : `Page ${pageNum} / ${totalPages}`}
             </div>
           </div>
         </div>
@@ -510,14 +570,65 @@ function renderPageHtml(ctx: {
         color: #78716C;
       ">
         <div>
-          ॥ ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः • आस्था सनातन आध्यात्मिक सेवा ॥
+          ${isHi ? '॥ ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः • आस्था सनातन आध्यात्मिक सेवा ॥' : 'Om Sarve Bhavantu Sukhinah • Aastha Sanatan Spiritual Service'}
         </div>
         <div style="font-weight: bold; color: #9A3412;">
-          गोपनीय एवं व्यक्तिगत आध्यात्मिक दस्तावेज • आस्था
+          ${isHi ? 'गोपनीय एवं व्यक्तिगत आध्यात्मिक दस्तावेज • आस्था' : 'Confidential Personal Spiritual Document • Aastha'}
         </div>
       </div>
     </div>
   `;
+}
+
+async function translateContainerDom(
+  container: HTMLElement,
+  targetLang: AppLanguageId
+): Promise<void> {
+  if (targetLang === 'hi' || targetLang === 'sa' || targetLang === 'mai' || targetLang === 'kok') {
+    return;
+  }
+
+  const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+  const textNodes: Text[] = [];
+  let node: Node | null;
+  while ((node = walker.nextNode())) {
+    const parentTag = node.parentElement?.tagName?.toLowerCase();
+    if (parentTag === 'svg' || parentTag === 'text' || parentTag === 'style' || parentTag === 'script') {
+      continue;
+    }
+    if (node.parentElement?.closest('[data-no-translit="true"]')) {
+      continue;
+    }
+    const raw = node.nodeValue || '';
+    const trimmed = raw.trim();
+    // Skip pure numbers/punctuation/short symbols
+    if (trimmed.length >= 2 && /[^\d\s.,:/\-+%°()[\]•|ॐ॥]/.test(trimmed)) {
+      textNodes.push(node as Text);
+    }
+  }
+
+  const uniqueTexts = Array.from(new Set(textNodes.map((n) => (n.nodeValue || '').trim())));
+  const translatedMap = new Map<string, string>();
+
+  const BATCH_SIZE = 12;
+  for (let i = 0; i < uniqueTexts.length; i += BATCH_SIZE) {
+    const batch = uniqueTexts.slice(i, i + BATCH_SIZE);
+    const results = await Promise.all(
+      batch.map((t) => translateTextOnDemand(t, targetLang).catch(() => t))
+    );
+    batch.forEach((orig, idx) => {
+      translatedMap.set(orig, results[idx] || orig);
+    });
+  }
+
+  for (const tNode of textNodes) {
+    const orig = tNode.nodeValue || '';
+    const trimmed = orig.trim();
+    const tr = translatedMap.get(trimmed);
+    if (tr && tr !== trimmed) {
+      tNode.nodeValue = orig.replace(trimmed, tr);
+    }
+  }
 }
 
 // ============================================================================
@@ -525,7 +636,7 @@ function renderPageHtml(ctx: {
 // ============================================================================
 
 function renderCoverAndKundaliPage(ctx: any): string {
-  const { cleanName, cleanPhone, cleanDob, cleanTob, cleanPob, cleanIsht, kundaliData, moolank, bhagyank, isHi } = ctx;
+  const { cleanName, cleanPhone, cleanDob, cleanTob, cleanPob, cleanIsht, kundaliData, moolank, bhagyank, naamRashi, isHi } = ctx;
   const svgChart = buildNorthIndianDiamondKundaliSvg(kundaliData);
 
   return `
@@ -540,19 +651,21 @@ function renderCoverAndKundaliPage(ctx: any): string {
         box-shadow: 0 2px 4px rgba(0,0,0,0.1);
       ">
         <div style="font-size: 10px; font-weight: bold; color: #FDE047; text-transform: uppercase; letter-spacing: 1px;">
-          ॥ श्री गणेशाय नमः • श्री गुरुवे नमः ॥
+          ${isHi ? '॥ श्री गणेशाय नमः • श्री गुरुवे नमः ॥' : 'Om Ganeshaya Namah • Vedic Birth Chart'}
         </div>
         <div style="font-size: 16px; font-weight: 900; margin: 2px 0; color: #FFFDF9;">
-          सम्पूर्ण वैदिक जन्म पत्रिका एवं जीवन फलादेश
+          ${isHi ? 'सम्पूर्ण वैदिक जन्म पत्रिका एवं जीवन फलादेश' : 'Complete Vedic Birth Chart & Life Analysis'}
         </div>
         <div style="font-size: 9.5px; color: #FED7AA;">
-          प्रामाणिक वैदिक ज्योतिष गणना • 100% शुद्ध व्यक्तिगत विवेचन
+          ${isHi ? 'प्रामाणिक वैदिक ज्योतिष गणना • 100% शुद्ध व्यक्तिगत विवेचन' : 'Authentic Vedic Astronomical Calculation • Personalized Reading'}
         </div>
       </div>
 
       <!-- PRAAPT JANKARI NOTE -->
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 6px; padding: 4.5px 8px; font-size: 8.5px; color: #78350F; text-align: center; font-weight: bold;">
-        📜 <strong>शास्त्रोक्त सूचना:</strong> प्राप्त जानकारी के आधार पर आपकी यह रिपोर्ट निर्मित की गई है। अन्य / अतिरिक्त जानकारी देने पर रिपोर्ट में कुछ सूक्ष्म परिवर्तन आ सकते हैं।
+        ${isHi
+          ? '📜 <strong>शास्त्रोक्त सूचना:</strong> प्राप्त जानकारी के आधार पर आपकी यह रिपोर्ट निर्मित की गई है। अन्य / अतिरिक्त जानकारी देने पर रिपोर्ट में कुछ सूक्ष्म परिवर्तन आ सकते हैं।'
+          : '📜 <strong>Note:</strong> This report is generated strictly from the birth details you provided. Traditional spiritual guidance is not a substitute for medical/legal advice.'}
       </div>
 
       <!-- DEVOTEE METADATA GRID -->
@@ -567,37 +680,46 @@ function renderCoverAndKundaliPage(ctx: any): string {
         font-size: 9px;
       ">
         <div>
-          <span style="color: #78716C; display: block; font-size: 8px;">नाम:</span>
-          <strong style="color: #7C2D12; font-size: 10px;">${cleanName}</strong>
+          <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'नाम:' : 'Name:'}</span>
+          <strong style="color: #7C2D12; font-size: 10px;">${String(cleanName).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</strong>
         </div>
         <div>
-          <span style="color: #78716C; display: block; font-size: 8px;">जन्म तिथि:</span>
+          <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'जन्म तिथि:' : 'Birth Date:'}</span>
           <strong style="color: #292524;">${cleanDob}</strong>
         </div>
         <div>
-          <span style="color: #78716C; display: block; font-size: 8px;">जन्म समय:</span>
+          <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'जन्म समय:' : 'Birth Time:'}</span>
           <strong style="color: #292524;">${cleanTob}</strong>
         </div>
         <div>
-          <span style="color: #78716C; display: block; font-size: 8px;">जन्म स्थान (अक्षांश/देशांतर):</span>
-          <strong style="color: #292524;">${cleanPob} (${kundaliData.coordinates?.lat?.toFixed(1) || '25.3'}°N, ${kundaliData.coordinates?.lng?.toFixed(1) || '82.9'}°E)</strong>
+          <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'जन्म स्थान (अक्षांश/देशांतर):' : 'Birth Place (Lat/Lng):'}</span>
+          <strong style="color: #292524;">${String(cleanPob).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')} (${kundaliData.coordinates?.lat?.toFixed(1) || '25.3'}°N, ${kundaliData.coordinates?.lng?.toFixed(1) || '82.9'}°E)${kundaliData.isBirthPlaceFallback ? (isHi ? ' *' : ' *') : ''}</strong>
+          ${kundaliData.isBirthPlaceFallback ? `<span style="display:block;font-size:6.5px;color:#B45309;">${isHi ? '*अज्ञात नगर: निकटतम मानक (काशी) निर्देशांक प्रयुक्त' : '*Nearest standard location (Varanasi) used'}</span>` : ''}
         </div>
         <div>
-          <span style="color: #78716C; display: block; font-size: 8px;">लग्न राशि (अंश):</span>
-          <span style="font-weight: 900; color: #9A3412;">${kundaliData.lagnaSign} (${kundaliData.lagnaDegree || '12.4'}°)</span>
+          <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'लग्न राशि (अंश):' : 'Ascendant (Lagna):'}</span>
+          <span style="font-weight: 900; color: #9A3412;">${kundaliData.lagnaSign} (${kundaliData.lagnaDegree ?? 0}°)</span>
         </div>
         <div>
-          <span style="color: #78716C; display: block; font-size: 8px;">चन्द्र राशि (स्वामी):</span>
+          <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'चन्द्र राशि (स्वामी):' : 'Moon Sign (Lord):'}</span>
           <span style="font-weight: 900; color: #9A3412;">${kundaliData.moonSign} (${kundaliData.moonSignLord})</span>
         </div>
         <div>
-          <span style="color: #78716C; display: block; font-size: 8px;">जन्म नक्षत्र (चरण):</span>
-          <span style="font-weight: 800; color: #451A03;">${kundaliData.nakshatra} (चरण ${kundaliData.charan}) • ${kundaliData.nakshatraLordHi}</span>
+          <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'जन्म नक्षत्र (चरण):' : 'Nakshatra (Pada):'}</span>
+          <span style="font-weight: 800; color: #451A03;">${kundaliData.nakshatra} (${isHi ? `चरण ${kundaliData.charan}` : `Pada ${kundaliData.charan}`}) • ${kundaliData.nakshatraLordHi}</span>
         </div>
         <div>
-          <span style="color: #78716C; display: block; font-size: 8px;">मूलांक व भाग्यांक:</span>
+          <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'मूलांक व भाग्यांक:' : 'Root & Destiny No.:'}</span>
           <span style="font-weight: 900; color: #047857;">${moolank} / ${bhagyank}</span>
         </div>
+        ${naamRashi ? `
+          <div style="grid-column: span 4; border-top: 1px dashed #FCD34D; padding-top: 4px; margin-top: 2px; font-size: 8.5px; color: #7C2D12;">
+            ${isHi
+              ? `<strong>प्रचलित नाम राशि (${cleanName}):</strong> ${naamRashi.rashiHi} (स्वामी: ${naamRashi.lordHi}) • <em>जन्म तिथि/समय से चन्द्र राशि: ${kundaliData.moonSign}</em>`
+              : `<strong>Name Rashi (${cleanName}):</strong> ${naamRashi.rashiEn} (Lord: ${naamRashi.lordHi}) • <em>Birth Moon Sign: ${kundaliData.moonSign}</em>`
+            }
+          </div>
+        ` : ''}
       </div>
 
       <!-- CENTER: AUTHENTIC NORTH INDIAN DIAMOND KUNDALI CHART -->
@@ -722,7 +844,23 @@ function renderHouses7to12Page(ctx: any): string {
 }
 
 function renderNumerologyAndMobilePage(ctx: any): string {
-  const { cleanPhone, moolank, bhagyank, moolankRuler, mobileData, isHi } = ctx;
+  const { cleanPhone, moolank, bhagyank, moolankRuler, bhagyankRuler, mobileData, isHi } = ctx;
+  const moolankRel = NUMBER_RELATIONS[moolank] || NUMBER_RELATIONS[1];
+  const luckyNumsStr = moolankRel.friends.join(', ');
+  const avoidNumsStr = moolankRel.enemies.length > 0 ? moolankRel.enemies.join(', ') : 'कोई प्रबल शत्रु अंक नहीं';
+  const safeBhagyankRuler = bhagyankRuler || PLANET_RULERS[bhagyank] || moolankRuler;
+  const compatLabel =
+    mobileData?.compatibilityWithMoolank === 'friendly'
+      ? 'अति शुभ (मित्र)'
+      : mobileData?.compatibilityWithMoolank === 'anti'
+      ? 'सावधानी (शत्रु)'
+      : 'संतुलित (सम)';
+  const compatColor =
+    mobileData?.compatibilityWithMoolank === 'friendly'
+      ? '#047857'
+      : mobileData?.compatibilityWithMoolank === 'anti'
+      ? '#B91C1C'
+      : '#1D4ED8';
 
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
@@ -734,19 +872,19 @@ function renderNumerologyAndMobilePage(ctx: any): string {
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px;">
         <div style="background: #FFFBEB; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 9px 11px; font-size: 10.5px;">
           <div style="font-weight: 900; color: #9A3412; font-size: 12px; margin-bottom: 2px;">
-            ✨ मूलांक: ${moolank} (स्वामी: ${moolankRuler.nameHi})
+            ✨ मूलांक: ${moolank} (स्वामी: ${moolankRuler?.planetHi || 'सूर्यदेव'})
           </div>
           <div style="color: #451A03; line-height: 1.45;">
-            मूलांक जन्म तारीख की आत्मिक ऊर्जा है। आपका मूलांक ${moolank} होने से आपके व्यक्तित्व में तेज, दृढ़ संकल्प एवं अद्वितीय कार्यक्षमता है। आप दूसरों पर निर्भर रहने के बजाय स्वयं मार्ग बनाते हैं।
+            मूलांक जन्म तारीख की आत्मिक ऊर्जा है। आपका मूलांक ${moolank} होने से मुख्य गुण: ${moolankRuler?.natureHi || 'दृढ़ संकल्प व आत्मबल'}।
           </div>
         </div>
 
         <div style="background: #FFFBEB; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 9px 11px; font-size: 10.5px;">
           <div style="font-weight: 900; color: #9A3412; font-size: 12px; margin-bottom: 2px;">
-            🌟 भाग्यांक: ${bhagyank} (स्वामी: ${moolankRuler.nameHi})
+            🌟 भाग्यांक: ${bhagyank} (स्वामी: ${safeBhagyankRuler?.planetHi || 'सूर्यदेव'})
           </div>
           <div style="color: #451A03; line-height: 1.45;">
-            भाग्यांक सम्पूर्ण जन्म तिथि का योग है जो जीवन के अंतिम लक्ष्य को दर्शाता है। भाग्यांक ${bhagyank} जीवन के मध्यकाल में अचानक बड़ी समृद्धि, मान-सम्मान एवं आत्मिक शांति प्रदान करता है।
+            भाग्यांक सम्पूर्ण जन्म तिथि का योग है जो जीवन के लक्ष्य को दर्शाता है। प्रमुख प्रभाव: ${safeBhagyankRuler?.natureHi || 'स्थिर प्रगति व सम्मान'}।
           </div>
         </div>
       </div>
@@ -754,31 +892,31 @@ function renderNumerologyAndMobilePage(ctx: any): string {
       <!-- MOBILE ANALYSIS BOX -->
       <div style="background: #FFFFFF; border: 2px solid #D97706; border-radius: 8px; padding: 9px 12px; font-size: 10.5px;">
         <div style="font-weight: 900; color: #7C2D12; font-size: 12px; margin-bottom: 4px;">
-          📱 मोबाइल नंबर (${cleanPhone}) का सूक्ष्म प्रभाव स्कोर: ${mobileData.overallScore}/100
+          📱 मोबाइल नंबर (${cleanPhone}) का सूक्ष्म प्रभाव स्कोर: ${mobileData?.compatibilityScorePercent ?? 0}/100
         </div>
         <div style="color: #451A03; line-height: 1.45; margin-bottom: 6px;">
-          वैदिक अंक विज्ञान के अनुसार मोबाइल नंबर आधुनिक जीवन में आपकी आभा को प्रभावित करता है। इस नंबर के अंकों का संयुक्त योग एवं अंतिम अंक आपके आर्थिक लेन-देन व संबंधों में महत्वपूर्ण भूमिका निभाते हैं।
+          ${mobileData?.verdictTitleHi || 'वैदिक अंक विज्ञान के अनुसार मोबाइल नंबर के अंकों का संयुक्त योग आपके आर्थिक लेन-देन व संबंधों में महत्वपूर्ण भूमिका निभाता है।'}
         </div>
 
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; text-align: center; font-size: 9.5px;">
           <div style="background: #FEF3C7; padding: 5px; border-radius: 6px; border: 1px solid #FCD34D;">
-            <strong style="color: #92400E; display: block;">अंतिम अंक योग</strong>
-            <span style="font-size: 12px; font-weight: 900; color: #78350F;">${mobileData.lastFourTotal}</span>
+            <strong style="color: #92400E; display: block;">कुल संयुक्त योग</strong>
+            <span style="font-size: 12px; font-weight: 900; color: #78350F;">${mobileData?.compoundTotal ?? 0} (मूल: ${mobileData?.singleRoot ?? 0})</span>
           </div>
           <div style="background: #ECFDF5; padding: 5px; border-radius: 6px; border: 1px solid #6EE7B7;">
-            <strong style="color: #065F46; display: block;">धन आकर्षण प्रभाव</strong>
-            <span style="font-size: 10.5px; font-weight: 800; color: #047857;">अति शुभ</span>
+            <strong style="color: #065F46; display: block;">मूलांक अनुकूलता</strong>
+            <span style="font-size: 10.5px; font-weight: 800; color: ${compatColor};">${compatLabel}</span>
           </div>
           <div style="background: #EFF6FF; padding: 5px; border-radius: 6px; border: 1px solid #93C5FD;">
-            <strong style="color: #1E3A8A; display: block;">पारिवारिक साख</strong>
-            <span style="font-size: 10.5px; font-weight: 800; color: #1D4ED8;">संतुलित</span>
+            <strong style="color: #1E3A8A; display: block;">स्वामी ग्रह</strong>
+            <span style="font-size: 10px; font-weight: 800; color: #1D4ED8;">${mobileData?.planetInfo?.planetHi || 'बुध ग्रह'}</span>
           </div>
         </div>
       </div>
 
       <!-- NUMEROLOGY RECOMMENDATIONS -->
       <div style="background: #FFF7ED; border: 1.5px solid #FB923C; border-radius: 8px; padding: 7px 11px; font-size: 10px; color: #7C2D12;">
-        <strong>🎯 अंक विज्ञान अनुकूलता:</strong> शुभ अंक: <strong>${moolankRuler.luckyNumbers.join(', ')}</strong> • शुभ वार: <strong>${moolankRuler.luckyDaysHi.join(', ')}</strong> • शुभ रंग: <strong>${moolankRuler.colorHi}</strong> • त्याज्य अंक: <strong>8, 4</strong> (इन अंकों से महत्वपूर्ण अनुबंध करते समय सतर्क रहें)।
+        <strong>🎯 अंक विज्ञान अनुकूलता:</strong> शुभ मित्र अंक: <strong>${luckyNumsStr}</strong> • शुभ वार: <strong>${moolankRuler?.luckyDayHi || 'रविवार'}</strong> • शुभ रंग: <strong>${moolankRuler?.luckyColorHi || 'केसरिया'}</strong> • सावधानी अंक: <strong>${avoidNumsStr}</strong>।
       </div>
 
       <!-- NEW NUMBER D1-D10 SUMMARY CARD -->
@@ -877,24 +1015,37 @@ function renderRemediesAndGuruSuggestionsPage(ctx: any): string {
   const doshas: string[] = [];
   if (kundaliData?.doshAnalysis?.isManglik) doshas.push('मांगलिक दोष');
   if (kundaliData?.doshAnalysis?.hasKaalSarp) doshas.push('कालसर्प योग');
-  if (kundaliData?.doshAnalysis?.sadeSatiStatus?.includes('साढ़ेसाती') || kundaliData?.doshAnalysis?.sadeSatiStatus?.includes('ढैय्या')) {
+  if (
+    kundaliData?.doshAnalysis?.sadeSatiStatus &&
+    !kundaliData.doshAnalysis.sadeSatiStatus.includes('मुक्त') &&
+    (kundaliData.doshAnalysis.sadeSatiStatus.includes('साढ़ेसाती') || kundaliData.doshAnalysis.sadeSatiStatus.includes('ढैय्या'))
+  ) {
     doshas.push('शनि साढ़ेसाती');
   }
 
-  const yantras = getYantrasForKundali(kundaliData?.lagnaSign || 'मेष', kundaliData?.moonSign || 'मेष', doshas);
+  const yantras = getYantrasForKundali(
+    kundaliData?.lagnaSign || 'मेष',
+    kundaliData?.moonSign || 'मेष',
+    doshas,
+    kundaliData?.vimshottariDasha?.currentMahadasha
+  );
   const bestYantra = yantras[0] || SACRED_YANTRAS_COLLECTION[0];
   const gemRec = getRecommendedGemstoneForKundali(kundaliData?.lagnaSign || 'मेष', kundaliData?.moonSign || 'मेष', doshas);
   const bestGem = gemRec.recommendedGemstone;
 
-  // Exact Rudraksha based on lagna lord / ruling planet
+  // Exact Rudraksha based on Lagna Lord / ruling planet (with full aliases incl. Rahu/Ketu)
   const rudrakshaMap: Record<string, string> = {
     'सूर्य': '1 मुखी अथवा 12 मुखी रुद्राक्ष (आत्मबल, तेज व नेतृत्व संवर्धन)',
     'चन्द्रमा': '2 मुखी गौरी-शंकर रुद्राक्ष (मानसिक शांति व चित्त एकाग्रता)',
-    'मंगल': '3 मुखी रुद्राक्ष (अदम्य साहस, ऊर्जा व मांगलिक शांति)',
+    'चन्द्र': '2 मुखी गौरी-शंकर रुद्राक्ष (मानसिक शांति व चित्त एकाग्रता)',
+    'मंगल': '3 मुखी रुद्राक्ष (अदम्य साहस, ऊर्जा व आत्मविश्वास)',
     'बुध': '4 मुखी रुद्राक्ष (वाकसिद्धि, व्यापार व विद्या लाभ)',
-    'बृहस्पति': '5 मुखी नेपाली रुद्राक्ष (ज्ञान, गुरु कृपा व संतान सुख)',
-    'शुक्र': '6 मुखी कार्तिकेय रुद्राक्ष (ऐश्वर्य, आकर्षण व दांपत्य मधुरता)',
-    'शनि': '7 मुखी महालक्ष्मी रुद्राक्ष (शनि साढ़ेसाती शमन व अकूत धन)'
+    'बृहस्पति': '5 मुखी नेपाली रुद्राक्ष (ज्ञान, गुरु कृपा व सौभाग्य)',
+    'गुरु': '5 मुखी नेपाली रुद्राक्ष (ज्ञान, गुरु कृपा व सौभाग्य)',
+    'शुक्र': '6 मुखी कार्तिकेय रुद्राक्ष (ऐश्वर्य, कला व दांपत्य मधुरता)',
+    'शनि': '7 मुखी महालक्ष्मी रुद्राक्ष (कर्म स्थिरता, धैर्य व समृद्धि)',
+    'राहु': '8 मुखी गणेश रुद्राक्ष (मानसिक स्पष्टता व एकाग्रता)',
+    'केतु': '9 मुखी दुर्गा रुद्राक्ष (आत्मरक्षा व आध्यात्मिक उन्नति)'
   };
   const bestRudraksha = rudrakshaMap[kundaliData?.lagnaLord] || '5 मुखी नेपाली रुद्राक्ष (समस्त मनोरथ सिद्धि)';
 
@@ -970,6 +1121,18 @@ function renderRemediesAndGuruSuggestionsPage(ctx: any): string {
           <div style="color: #451A03; line-height: 1.4;">
             इष्ट देव <strong>${cleanIsht}</strong> का पावन मन्त्र: नित्य 108 बार जपें। साथ ही माह की प्रत्येक पूर्णिमा को गौमाता को हरा चारा व गुड़ खिलाएं। अन्न व जल दान समस्त अनिष्टों को नष्ट कर अक्षय पुण्य प्रदान करता है।
           </div>
+        </div>
+      </div>
+
+      <!-- ACTIONABLE LIFE QUESTIONS, ANSWERS & GUIDANCE -->
+      <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 7px; padding: 6px 8px; font-size: 8.5px; color: #064E3B; line-height: 1.4;">
+        <div style="font-weight: 900; color: #065F46; font-size: 9.5px; margin-bottom: 3px;">
+          🎯 ${isHi ? 'आपके मुख्य प्रश्नों के सटीक उत्तर व जीवन सुधार सुझाव (Authentic Guidance):' : 'Authentic Answers & Practical Life Guidance:'}
+        </div>
+        <div>
+          <strong>1. करियर व धन उन्नति:</strong> ${kundaliData.lagnaSign} लग्न होने से आपके लिए अनुशासन, स्पष्ट लक्ष्य और ${bestGem.wearingDayHi} को नई शुरुआत अत्यंत शुभ रहेगी। अनावश्यक उधार या जल्दबाज़ी के निवेश से बचें।<br/>
+          <strong>2. संबंध व पारिवारिक सुख:</strong> ${kundaliData.moonSign} चंद्र राशि के कारण भावनात्मक निर्णय लेने से पहले 24 घंटे रुककर सोचें। ${doshas.length > 0 ? `(${doshas.join(', ')} के शमन हेतु नियमित इष्ट आराधना करें।)` : 'परिवार में संवाद व विनम्रता से सुख स्थायी रहेगा।'}<br/>
+          <strong>3. क्या करें (Do's) / क्या न करें (Don'ts):</strong> प्रातः सूर्य दर्शन व ${cleanIsht} स्मरण करें; झूठ, क्रोध और तामसिक आचरण से दूर रहें।
         </div>
       </div>
 
@@ -1395,21 +1558,103 @@ function renderSinglePlanetDeepDivePage(ctx: any, planetIdx: number): string {
   `;
 }
 
+function buildDivisionalVargaSvg(kundali: KundaliAnalysis, division: number): string {
+  const getVargaSignIdx = (signIdx: number, deg: number): number => {
+    const isOdd = signIdx % 2 === 0; // 0=Aries(odd sign 1), 1=Taurus(even sign 2)
+    switch (division) {
+      case 2: // D2 Hora (Leo=4 Sun, Cancer=3 Moon)
+        return isOdd ? (deg < 15 ? 4 : 3) : (deg < 15 ? 3 : 4);
+      case 3: // D3 Drekkana
+        return (signIdx + Math.floor(deg / 10) * 4) % 12;
+      case 4: // D4 Chaturthamsa
+        return (signIdx + Math.floor(deg / 7.5) * 3) % 12;
+      case 7: // D7 Saptamsa
+        return ((isOdd ? signIdx : signIdx + 6) + Math.floor(deg / (30 / 7))) % 12;
+      case 9: { // D9 Navamsha
+        let start = signIdx;
+        if ([1, 4, 7, 10].includes(signIdx)) start = (signIdx + 8) % 12;
+        else if ([2, 5, 8, 11].includes(signIdx)) start = (signIdx + 4) % 12;
+        return (start + Math.min(8, Math.floor(deg / (30 / 9)))) % 12;
+      }
+      case 10: // D10 Dashamsha
+        return ((isOdd ? signIdx : signIdx + 8) + Math.floor(deg / 3)) % 12;
+      case 12: // D12 Dwadashamsha
+        return (signIdx + Math.floor(deg / 2.5)) % 12;
+      case 60: // D60 Shashtiamsha (Parashara cyclic rule)
+        return (signIdx + Math.floor(deg / 0.5)) % 12;
+      default:
+        return signIdx;
+    }
+  };
+
+  const lagnaSignIdx = ((kundali.lagnaNumber || 1) - 1) % 12;
+  const lagnaDeg = Number(kundali.lagnaDegree ?? 0);
+  const vargaLagnaIdx = getVargaSignIdx(lagnaSignIdx, lagnaDeg);
+
+  const houses: Record<number, { signNum: number; planets: string[] }> = {};
+  for (let h = 1; h <= 12; h++) {
+    houses[h] = { signNum: ((vargaLagnaIdx + h - 1) % 12) + 1, planets: [] };
+  }
+  (kundali.planets || []).forEach((p) => {
+    const pVargaSign = getVargaSignIdx(p.signIndex, Number(p.degree ?? 0)) + 1;
+    for (let h = 1; h <= 12; h++) {
+      if (houses[h].signNum === pVargaSign) {
+        houses[h].planets.push(p.symbol);
+        break;
+      }
+    }
+  });
+  const pf = (a: string[]) => (a.length > 0 ? a.join(' ') : '•');
+  return `
+    <svg viewBox="0 0 300 300" style="width: 210px; height: 210px; margin: 0 auto; display: block;" xmlns="http://www.w3.org/2000/svg">
+      <rect x="6" y="6" width="288" height="288" fill="#FFFDF8" stroke="#B45309" stroke-width="2.2" />
+      <line x1="6" y1="6" x2="294" y2="294" stroke="#B45309" stroke-width="1.5" />
+      <line x1="294" y1="6" x2="6" y2="294" stroke="#B45309" stroke-width="1.5" />
+      <polygon points="150,6 294,150 150,294 6,150" fill="none" stroke="#B45309" stroke-width="2" />
+      <text x="150" y="78" font-size="12" font-weight="900" fill="#9A3412" text-anchor="middle">${houses[1].signNum}</text>
+      <text x="150" y="112" font-size="10.5" font-weight="900" fill="#7C2D12" text-anchor="middle">${pf(houses[1].planets)}</text>
+      <text x="75" y="45" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">${houses[2].signNum}</text>
+      <text x="75" y="65" font-size="9.5" font-weight="bold" fill="#7C2D12" text-anchor="middle">${pf(houses[2].planets)}</text>
+      <text x="40" y="75" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">${houses[3].signNum}</text>
+      <text x="40" y="95" font-size="9.5" font-weight="bold" fill="#7C2D12" text-anchor="middle">${pf(houses[3].planets)}</text>
+      <text x="85" y="145" font-size="12" font-weight="900" fill="#9A3412" text-anchor="middle">${houses[4].signNum}</text>
+      <text x="85" y="168" font-size="10.5" font-weight="900" fill="#7C2D12" text-anchor="middle">${pf(houses[4].planets)}</text>
+      <text x="40" y="215" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">${houses[5].signNum}</text>
+      <text x="40" y="235" font-size="9.5" font-weight="bold" fill="#7C2D12" text-anchor="middle">${pf(houses[5].planets)}</text>
+      <text x="75" y="250" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">${houses[6].signNum}</text>
+      <text x="75" y="270" font-size="9.5" font-weight="bold" fill="#7C2D12" text-anchor="middle">${pf(houses[6].planets)}</text>
+      <text x="150" y="215" font-size="12" font-weight="900" fill="#9A3412" text-anchor="middle">${houses[7].signNum}</text>
+      <text x="150" y="240" font-size="10.5" font-weight="900" fill="#7C2D12" text-anchor="middle">${pf(houses[7].planets)}</text>
+      <text x="225" y="250" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">${houses[8].signNum}</text>
+      <text x="225" y="270" font-size="9.5" font-weight="bold" fill="#7C2D12" text-anchor="middle">${pf(houses[8].planets)}</text>
+      <text x="260" y="215" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">${houses[9].signNum}</text>
+      <text x="260" y="235" font-size="9.5" font-weight="bold" fill="#7C2D12" text-anchor="middle">${pf(houses[9].planets)}</text>
+      <text x="215" y="145" font-size="12" font-weight="900" fill="#9A3412" text-anchor="middle">${houses[10].signNum}</text>
+      <text x="215" y="168" font-size="10.5" font-weight="900" fill="#7C2D12" text-anchor="middle">${pf(houses[10].planets)}</text>
+      <text x="260" y="75" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">${houses[11].signNum}</text>
+      <text x="260" y="95" font-size="9.5" font-weight="bold" fill="#7C2D12" text-anchor="middle">${pf(houses[11].planets)}</text>
+      <text x="225" y="45" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle">${houses[12].signNum}</text>
+      <text x="225" y="65" font-size="9.5" font-weight="bold" fill="#7C2D12" text-anchor="middle">${pf(houses[12].planets)}</text>
+    </svg>
+  `;
+}
+
 function renderSingleVargaChartPage(ctx: any, vargaIdx: number): string {
   const { cleanName, kundaliData } = ctx;
 
   const vargas = [
-    { code: 'D-2 होरा चक्र (Hora)', title: 'धन, समृद्धि, कोष व लक्ष्मी योग', desc: 'होरा चक्र जातक के वित्तीय भाग्य, संचित कोष और भौतिक संपदा का सूक्ष्मदर्शी है। सूर्य व चन्द्रमा के होरा में ग्रहों का संतुलन यह दर्शाता है कि आपकी कमाई का सदुपयोग होगा और समय के साथ संपत्ति में वृद्धि होगी।' },
-    { code: 'D-3 द्रेष्काण चक्र (Drekkana)', title: 'पराक्रम, उद्यम व भाई-बहन सुख', desc: 'द्रेष्काण चक्र आपके पराक्रम, साहस और बंधु-बांधवों के सहयोग को दर्शाता है। यह चक्र बताता है कि कठिन परिस्थितियों में आपका आत्मबल आपको आगे रखेगा और उद्यम में सफलता मिलेगी।' },
-    { code: 'D-4 चतुर्थांश चक्र (Chaturthamsa)', title: 'अचल संपत्ति, भूमि, भवन व वाहन', desc: 'चतुर्थांश चक्र से स्थायी संपत्ति और गृह सुख का विचार होता है। आपके भाग्य में स्वतंत्र आवास व उत्तम वाहन के शुभ संकेत हैं। पैतृक आशीर्वाद से घर में शांति बनी रहेगी।' },
-    { code: 'D-7 सप्तांश चक्र (Saptamsa)', title: 'संतान सुख, वंश वृद्धि व संतति योग', desc: 'सप्तांश चक्र संतान के स्वास्थ्य, विद्या व उनके साथ संबंधों का विचार करता है। आपकी पत्रिका में शुभ ग्रहों के प्रभाव से संतान संस्कारी और कुल का नाम रोशन करने वाली होगी।' },
-    { code: 'D-9 नवांश चक्र (Navamsha)', title: 'दांपत्य जीवन, जीवनसाथी व आत्मिक उत्थान', desc: 'नवांश कुण्डली को लग्न कुण्डली का प्राण कहा जाता है। जीवन के उत्तरार्ध में नवांश के ग्रह सर्वाधिक प्रभावी होते हैं। आपका वैवाहिक जीवन सौहार्दपूर्ण रहेगा और जीवनसाथी आध्यात्मिक रूप से सहयोगी होगा।' },
-    { code: 'D-10 दशमांश चक्र (Dashamsha)', title: 'करियर, आजीविका, व्यवसाय व राज्य सम्मान', desc: 'दशमांश चक्र कार्यक्षेत्र के सर्वोच्च शिखर को दर्शाता है। आपके द्वारा किए गए प्रयासों का प्रतिफल पदोन्नति, व्यापारिक विस्तार व सामाजिक प्रतिष्ठा के रूप में प्राप्त होगा।' },
-    { code: 'D-12 द्वादशांश चक्र (Dwadashamsha)', title: 'माता-पिता, पूर्वज ऋण मुक्ति व कुल कृपा', desc: 'द्वादशांश चक्र पितृ कुल और मातृ कुल के आशीर्वाद को प्रकट करता है। पूर्वजों के पुण्य कर्म आपके संकटों में सुरक्षा कवच का कार्य करेंगे।' },
-    { code: 'D-60 षष्ट्यंश चक्र (Shashtiamsha)', title: 'सूक्ष्म पूर्व जन्म संस्कार व प्रारब्ध शुद्धि', desc: 'महर्षि पराशर अनुसार षष्ट्यंश चक्र समस्त सूक्ष्म कर्मों का दर्पण है। यह चक्र दर्शाता है कि नित्य धर्म पालन व सत्य आचरण से पूर्व जन्म के सभी दोष भस्म हो जाते हैं।' }
+    { div: 2, code: 'D-2 होरा चक्र (Hora)', title: 'धन, समृद्धि, कोष व लक्ष्मी योग', desc: 'होरा चक्र जातक के वित्तीय भाग्य, संचित कोष और भौतिक संपदा का सूक्ष्मदर्शी है। सूर्य व चन्द्रमा के होरा में ग्रहों का संतुलन यह दर्शाता है कि आपकी कमाई का सदुपयोग होगा और समय के साथ संपत्ति में वृद्धि होगी।' },
+    { div: 3, code: 'D-3 द्रेष्काण चक्र (Drekkana)', title: 'पराक्रम, उद्यम व भाई-बहन सुख', desc: 'द्रेष्काण चक्र आपके पराक्रम, साहस और बंधु-बांधवों के सहयोग को दर्शाता है। यह चक्र बताता है कि कठिन परिस्थितियों में आपका आत्मबल आपको आगे रखेगा और उद्यम में सफलता मिलेगी।' },
+    { div: 4, code: 'D-4 चतुर्थांश चक्र (Chaturthamsa)', title: 'अचल संपत्ति, भूमि, भवन व वाहन', desc: 'चतुर्थांश चक्र से स्थायी संपत्ति और गृह सुख का विचार होता है। इस चक्र में चतुर्थेश व लग्नेश की स्थिति स्थायी आवास व वाहन योग को प्रकट करती है।' },
+    { div: 7, code: 'D-7 सप्तांश चक्र (Saptamsa)', title: 'संतान सुख, वंश वृद्धि व संतति योग', desc: 'सप्तांश चक्र संतान के स्वास्थ्य, विद्या व उनके साथ संबंधों का विचार करता है। पंचम भाव व गुरु की स्थिति से संतति सुख का सूक्ष्म आकलन होता है।' },
+    { div: 9, code: 'D-9 नवांश चक्र (Navamsha)', title: 'दांपत्य जीवन, जीवनसाथी व आत्मिक उत्थान', desc: 'नवांश कुण्डली को लग्न कुण्डली का प्राण कहा जाता है। जीवन के उत्तरार्ध में नवांश के ग्रह सर्वाधिक प्रभावी होते हैं तथा दांपत्य सामंजस्य को स्पष्ट करते हैं।' },
+    { div: 10, code: 'D-10 दशमांश चक्र (Dashamsha)', title: 'करियर, आजीविका, व्यवसाय व राज्य सम्मान', desc: 'दशमांश चक्र कार्यक्षेत्र के सर्वोच्च शिखर, पदोन्नति, व्यापारिक विस्तार व सामाजिक प्रतिष्ठा को दर्शाता है।' },
+    { div: 12, code: 'D-12 द्वादशांश चक्र (Dwadashamsha)', title: 'माता-पिता, पूर्वज ऋण मुक्ति व कुल कृपा', desc: 'द्वादशांश चक्र पितृ कुल और मातृ कुल के आशीर्वाद एवं पारिवारिक संस्कारों को प्रकट करता है।' },
+    { div: 60, code: 'D-60 षष्ट्यंश चक्र (Shashtiamsha)', title: 'सूक्ष्म पूर्व जन्म संस्कार व प्रारब्ध शुद्धि', desc: 'महर्षि पराशर अनुसार षष्ट्यंश चक्र समस्त सूक्ष्म कर्मों का दर्पण है जो जन्मकालीन लग्न अंशों से सीधे निर्मित होता है।' }
   ];
 
   const v = vargas[vargaIdx] || vargas[0];
+  const vargaSvg = buildDivisionalVargaSvg(kundaliData, v.div);
 
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
@@ -1417,18 +1662,25 @@ function renderSingleVargaChartPage(ctx: any, vargaIdx: number): string {
         ☸️ ${v.code} - ${v.title}
       </div>
 
-      <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 11px 13px; font-size: 10.5px; line-height: 1.6; color: #451A03;">
-        <strong style="color: #9A3412; font-size: 12px; display: block; margin-bottom: 3px;">
-          ✨ वैदिक षोडशवर्ग सूक्ष्म विश्लेषण:
-        </strong>
-        ${cleanName}, महर्षि पराशर विरचित बृहत्पाराशर होराशास्त्र अनुसार ${v.code} का यह विवेचन अत्यंत महत्वपूर्ण है। ${v.desc}
+      <div style="background: #FFFBEB; border: 1.5px solid #D97706; border-radius: 8px; padding: 8px; text-align: center;">
+        ${vargaSvg}
+        <div style="font-size: 8.5px; color: #78350F; margin-top: 4px; font-weight: bold;">
+          वास्तविक जन्म ग्रह अंशों से निर्मित ${v.code} (पराशर षोडशवर्ग सूत्र)
+        </div>
       </div>
 
-      <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #065F46; line-height: 1.5;">
-        <strong style="color: #047857; font-size: 11px; display: block; margin-bottom: 2px;">
+      <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 10px 12px; font-size: 10px; line-height: 1.55; color: #451A03;">
+        <strong style="color: #9A3412; font-size: 11px; display: block; margin-bottom: 2px;">
+          ✨ वैदिक षोडशवर्ग सूक्ष्म विश्लेषण:
+        </strong>
+        ${cleanName}, महर्षि पराशर विरचित बृहत्पाराशर होराशास्त्र अनुसार ${v.code} का यह वास्तविक वर्ग चक्र ऊपर प्रस्तुत है। ${v.desc}
+      </div>
+
+      <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 8px 12px; font-size: 9.5px; color: #065F46; line-height: 1.45;">
+        <strong style="color: #047857; font-size: 10.5px; display: block; margin-bottom: 2px;">
           🌿 ${v.code} की शुभता हेतु विशेष आचरण:
         </strong>
-        अपने इष्ट देव ${kundaliData.lagnaLord} व कुल देवता का नित्य स्मरण करें। गुरुवार के दिन किसी निर्धन को अन्न या पठन सामग्री दान करें। इससे इस वर्ग चक्र की समस्त बाधाएं समाप्त होकर पूर्ण फल प्राप्त होता है।
+        अपने लग्नेश <strong>${kundaliData.lagnaLord}</strong> व कुल देवता का नित्य स्मरण करें। शुभ वार को अन्न अथवा ज्ञान का दान इस वर्ग चक्र के दोष शांत करता है।
       </div>
     </div>
   `;
@@ -1510,7 +1762,7 @@ function render5YearForecastPage(ctx: any): string {
           <div style="background: #FFFDF9; border: 1.5px solid #FDE68A; border-radius: 8px; padding: 7px 11px; font-size: 10px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
               <span style="font-weight: 900; color: #9A3412; font-size: 11px;">वर्ष ${item.y}</span>
-              <span style="font-size: 9px; font-weight: bold; color: #166534; background: #F0FDF4; padding: 2px 6px; rounded: 4px;">शुभ कालखंड</span>
+              <span style="font-size: 9px; font-weight: bold; color: #166534; background: #F0FDF4; padding: 2px 6px; border-radius: 4px;">शुभ कालखंड</span>
             </div>
             <div style="color: #451A03; line-height: 1.4;">
               <strong>करियर व आजीविका:</strong> ${item.t}<br>
@@ -1592,6 +1844,21 @@ function renderDoshAnalysisPage(ctx: any): string {
 
 function renderNameNumerologyPage(ctx: any): string {
   const { cleanName, nameData } = ctx;
+  const compound = nameData?.compoundTotal ?? 0;
+  const root = nameData?.singleRoot ?? 1;
+  const moolankCompat =
+    nameData?.compatibilityWithMoolank === 'friendly'
+      ? 'मित्रवत (अति शुभ)'
+      : nameData?.compatibilityWithMoolank === 'anti'
+      ? 'शत्रुतापूर्ण (संशोधन योग्य)'
+      : 'संतुलित (सम)';
+  const bhagyankCompat =
+    nameData?.compatibilityWithBhagyank === 'friendly'
+      ? 'मित्रवत (अति शुभ)'
+      : nameData?.compatibilityWithBhagyank === 'anti'
+      ? 'शत्रुतापूर्ण (संशोधन योग्य)'
+      : 'संतुलित (सम)';
+  const firstSuggestion = nameData?.spellingCorrectionSuggestions?.[0];
 
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
@@ -1601,16 +1868,25 @@ function renderNameNumerologyPage(ctx: any): string {
 
       <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 10px 12px; font-size: 10.5px; line-height: 1.55; color: #451A03;">
         <strong style="color: #9A3412; font-size: 11.5px; display: block; margin-bottom: 3px;">
-          🔤 नाम: ${cleanName} (संयुक्त अंक: ${nameData ? nameData.compoundNumber : 33})
+          🔤 नाम: ${cleanName} (संयुक्त अंक: ${compound} | मूल अंक: ${root} | स्वामी: ${nameData?.planetInfo?.planetHi || 'सूर्यदेव'})
         </strong>
-        नाम का प्रत्येक अक्षर ब्रह्मांड में एक विशिष्ट ध्वनि तरंग उत्पन्न करता है। आपका नाम अंक आपके मूलांक व भाग्यांक के साथ पूर्णतः मित्रवत है, जो सामाजिक साख और आकर्षण में वृद्धि करता है।
+        ${nameData?.compoundMeaning ? `<strong>${nameData.compoundMeaning.titleHi}:</strong> ${nameData.compoundMeaning.meaningHi}<br/>` : ''}
+        मूलांक (${nameData?.userMoolank ?? '-'}) से संबंध: <strong>${moolankCompat}</strong> • भाग्यांक (${nameData?.userBhagyank ?? '-'}) से संबंध: <strong>${bhagyankCompat}</strong>।<br/>
+        ${nameData?.correctionReasonHi || ''}
       </div>
+
+      ${nameData?.isCorrectionRecommended && firstSuggestion ? `
+        <div style="background: #FFF7ED; border: 1.5px solid #FB923C; border-radius: 8px; padding: 8px 12px; font-size: 9.5px; color: #7C2D12;">
+          <strong style="display: block; margin-bottom: 2px;">✨ नाम स्पेलिंग सुधार सुझाव:</strong>
+          अनुशंसित रूप: <strong>${firstSuggestion.suggestedSpelling}</strong> (नया योग: <strong>${firstSuggestion.newCompoundTotal}</strong>, मूल: <strong>${firstSuggestion.newSingleRoot}</strong>) — ${firstSuggestion.benefitTitleHi}
+        </div>
+      ` : ''}
 
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #065F46; line-height: 1.5;">
         <strong style="color: #047857; font-size: 10.5px; display: block; margin-bottom: 2px;">
           🌟 हस्ताक्षर एवं नाम प्रयोग नियम:
         </strong>
-        हस्ताक्षर करते समय कलम को कभी पीछे न खींचे; हस्ताक्षर ऊपर की ओर उठता हुआ होना चाहिए। अपने नाम को लिखते समय अक्षरों को स्पष्ट रखें।
+        • ${(nameData?.signatureGuidanceHi || ['हस्ताक्षर करते समय कलम को कभी पीछे न खींचें; हस्ताक्षर ऊपर की ओर उठता हुआ होना चाहिए।']).slice(0, 3).join('<br/>• ')}
       </div>
     </div>
   `;
@@ -1670,51 +1946,153 @@ function renderKaalSarpAndPitruDoshPage(ctx: any): string {
 
 function renderRajYogaAndDhanYogaPage(ctx: any): string {
   const { cleanName, kundaliData } = ctx;
+  const allYogas = kundaliData?.yogas || [];
+  const auspiciousYogas = allYogas.filter((y: any) => y.type === 'auspicious');
+  const challengingYogas = allYogas.filter((y: any) => y.type !== 'auspicious');
 
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 6px 10px; font-weight: 900; color: #78350F; font-size: 11.5px; text-align: center;">
-        👑 राजयोग, धनयोग व गजकेसरी योग विवेचन
+        👑 आपकी कुण्डली के वास्तविक ग्रह योग एवं दोष विवेचन
       </div>
 
-      <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 10px 12px; font-size: 10.5px; line-height: 1.55; color: #451A03;">
-        <strong style="color: #9A3412; font-size: 11.5px; display: block; margin-bottom: 3px;">
-          आपकी कुण्डली के शुभ योग:
+      <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 10px 12px; font-size: 10px; line-height: 1.5; color: #451A03;">
+        <strong style="color: #9A3412; font-size: 11px; display: block; margin-bottom: 4px;">
+          ✨ ${cleanName} की जन्म पत्रिका में वास्तव में निर्मित शुभ योग (${auspiciousYogas.length}):
         </strong>
-        ${cleanName}, आपकी पत्रिका में केंद्र व त्रिकोण के स्वामियों का संबंध राजयोग का निर्माण करता है। गजकेसरी व लक्ष्मी योग के प्रभाव से आपके जीवन में अचानक बड़े वित्तीय अवसर व सामाजिक मान-प्रतिष्ठा के द्वार खुलेंगे।
+        ${auspiciousYogas.length > 0
+          ? auspiciousYogas.map((y: any) => `
+              <div style="margin-bottom: 5px; padding: 5px 8px; background: #ECFDF5; border-left: 3px solid #10B981; border-radius: 4px;">
+                <strong style="color: #065F46;">• ${y.nameHi}</strong><br/>
+                <span>${y.descriptionHi} — <em>${y.effectsHi}</em></span>
+              </div>
+            `).join('')
+          : `<div>वर्तमान ग्रह स्थिति में गजकेसरी, बुधादित्य या रुचक महापुरुष योग सीधे निर्मित नहीं हो रहे हैं, परंतु लग्नेश <strong>${kundaliData?.lagnaLord || 'लग्न स्वामी'}</strong> व राशि स्वामी <strong>${kundaliData?.moonSignLord || 'चन्द्र स्वामी'}</strong> की शुभता एवं कर्म द्वारा उन्नति का मार्ग प्रशस्त है।</div>`
+        }
       </div>
+
+      ${challengingYogas.length > 0 ? `
+        <div style="background: #FEF2F2; border: 1.5px solid #FCA5A5; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #7F1D1D; line-height: 1.5;">
+          <strong style="color: #B91C1C; font-size: 10.5px; display: block; margin-bottom: 3px;">
+            ⚠️ ध्यान देने योग्य योग / दोष (${challengingYogas.length}):
+          </strong>
+          ${challengingYogas.map((y: any) => `
+            <div style="margin-bottom: 3px;"><strong>• ${y.nameHi}:</strong> ${y.descriptionHi} — ${y.effectsHi}</div>
+          `).join('')}
+        </div>
+      ` : ''}
 
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #065F46; line-height: 1.5;">
         <strong style="color: #047857; font-size: 10.5px; display: block; margin-bottom: 2px;">
-          🌟 राजयोग सक्रियण नियम:
+          🌟 शुभ योग सक्रियण नियम:
         </strong>
-        अपने आचरण में सत्य और न्याय का पालन करें। किसी निर्धन की सहायता करने से राजयोग का प्रभाव तुरंत फलित होता है।
+        अपने आचरण में सत्य और न्याय का पालन करें तथा लग्नेश <strong>${kundaliData?.lagnaLord || 'इष्ट देव'}</strong> के अनुकूल उपाय नियमित रूप से करें।
       </div>
     </div>
   `;
 }
 
 function renderYoginiAndCharDashaPage(ctx: any): string {
-  const { cleanName } = ctx;
+  const { cleanName, kundaliData, cleanDob } = ctx;
+  const NAKSHATRA_ORDER = [
+    'अश्विनी', 'भरणी', 'कृत्तिका', 'रोहिणी', 'मृगशिरा', 'आर्द्रा',
+    'पुनर्वसु', 'पुष्य', 'अश्लेषा', 'मघा', 'पूर्वाफाल्गुनी', 'उत्तराफाल्गुनी',
+    'हस्त', 'चित्रा', 'स्वाती', 'विशाखा', 'अनुराधा', 'ज्येष्ठा',
+    'मूल', 'पूर्वाषाढ़ा', 'उत्तराषाढ़ा', 'श्रवण', 'धनिष्ठा', 'शतभिषा',
+    'पूर्वाभाद्रपद', 'उत्तराभाद्रपद', 'रेवती'
+  ];
+  const YOGINI_CYCLE = [
+    { name: 'मंगला', lord: 'चन्द्रमा', years: 1 },
+    { name: 'पिंगला', lord: 'सूर्य', years: 2 },
+    { name: 'धन्या', lord: 'गुरु', years: 3 },
+    { name: 'भ्रामरी', lord: 'मंगल', years: 4 },
+    { name: 'भद्रिका', lord: 'बुध', years: 5 },
+    { name: 'उल्का', lord: 'शनि', years: 6 },
+    { name: 'सिद्धा', lord: 'शुक्र', years: 7 },
+    { name: 'संकटा', lord: 'राहु', years: 8 }
+  ];
+
+  const nakName = kundaliData?.nakshatra || 'अश्विनी';
+  const nakIdx = Math.max(0, NAKSHATRA_ORDER.findIndex((n) => nakName.includes(n)));
+  const startYoginiIdx = (nakIdx + 3) % 8;
+
+  const moonPlanet = (kundaliData?.planets || []).find((p: any) => p.name === 'Moon');
+  const moonAbsDeg = moonPlanet ? moonPlanet.signIndex * 30 + (moonPlanet.degree || 0) : nakIdx * (360 / 27);
+  const nakSpan = 360 / 27;
+  const fracElapsed = ((moonAbsDeg % nakSpan) + nakSpan) % nakSpan / nakSpan;
+
+  const dobParts = String(cleanDob || '1995-01-01').split(String(cleanDob).includes('/') ? '/' : '-').map((x) => parseInt(x, 10));
+  const birthYear = dobParts.length === 3 ? (dobParts[0] > 1000 ? dobParts[0] : dobParts[2]) : 1995;
+  const nowYear = new Date().getFullYear();
+
+  const rows: { name: string; lord: string; years: number; start: number; end: number; isCurrent: boolean }[] = [];
+  let cursor = birthYear;
+  for (let i = 0; i < 8; i++) {
+    const y = YOGINI_CYCLE[(startYoginiIdx + i) % 8];
+    const dur = i === 0 ? Math.max(0.2, Number((y.years * (1 - fracElapsed)).toFixed(1))) : y.years;
+    const end = cursor + dur;
+    rows.push({
+      name: y.name,
+      lord: y.lord,
+      years: dur,
+      start: Math.round(cursor),
+      end: Math.round(end),
+      isCurrent: nowYear >= cursor && nowYear < end
+    });
+    cursor = end;
+  }
+
+  // If user is past first 36-year cycle, compute second cycle indicator
+  let activeName = rows.find((r) => r.isCurrent)?.name || '';
+  if (!activeName && nowYear >= cursor) {
+    let c2 = cursor;
+    for (let i = 0; i < 8; i++) {
+      const y = YOGINI_CYCLE[(startYoginiIdx + i) % 8];
+      const end2 = c2 + y.years;
+      if (nowYear >= c2 && nowYear < end2) {
+        activeName = `${y.name} (द्वितीय चक्र: ${Math.round(c2)}–${Math.round(end2)})`;
+        break;
+      }
+      c2 = end2;
+    }
+  }
 
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 6px 10px; font-weight: 900; color: #78350F; font-size: 11.5px; text-align: center;">
-        🌀 योगिनी दशा एवं जैमिनी चर दशा समन्वय
+        🌀 वास्तविक योगिनी दशा गणना (36 वर्षीय चक्र — नक्षत्र आधारित)
       </div>
 
-      <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 10px 12px; font-size: 10.5px; line-height: 1.55; color: #451A03;">
-        <strong style="color: #9A3412; font-size: 11.5px; display: block; margin-bottom: 3px;">
-          सूक्ष्म दशा कालखंड:
-        </strong>
-        योगिनी दशा 36 वर्ष के चक्र में चलती है। मंगला, पिंगला, धन्या, भ्रामरी, भद्रिका, उल्का, सिद्धा व संकटा दशाओं का सूक्ष्म फल आपके कार्यक्षेत्र और पारिवारिक सुख को निरंतर संतुलित रखेगा।
+      <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 8px; padding: 8px 11px; font-size: 9.5px; line-height: 1.45; color: #451A03;">
+        ${cleanName}, आपके जन्म नक्षत्र <strong>${nakName}</strong> के आधार पर आपकी जन्मकालीन योगिनी दशा <strong>${rows[0]?.name} (${rows[0]?.lord})</strong> से आरंभ हुई।${activeName ? ` वर्तमान में सक्रिय: <strong style="color:#047857;">${activeName}</strong>।` : ''}
       </div>
 
-      <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 9px 12px; font-size: 10px; color: #065F46; line-height: 1.5;">
-        <strong style="color: #047857; font-size: 10.5px; display: block; margin-bottom: 2px;">
-          🌿 योगिनी दशा शांति विधान:
-        </strong>
-        माता दुर्गा अथवा नवदुर्गा के किसी भी पावन मंत्र का नित्य स्मरण करें।
+      <table style="width: 100%; border-collapse: collapse; font-size: 9px; text-align: center; border: 1px solid #D97706;">
+        <thead>
+          <tr style="background: #B45309; color: #FFFFFF; font-weight: bold;">
+            <th style="padding: 4px; border: 1px solid #D97706;">योगिनी दशा</th>
+            <th style="padding: 4px; border: 1px solid #D97706;">स्वामी ग्रह</th>
+            <th style="padding: 4px; border: 1px solid #D97706;">अवधि (वर्ष)</th>
+            <th style="padding: 4px; border: 1px solid #D97706;">प्रारंभ – समाप्ति (प्रथम चक्र)</th>
+            <th style="padding: 4px; border: 1px solid #D97706;">स्थिति</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${rows.map((r, idx) => `
+            <tr style="background: ${r.isCurrent ? '#FEF3C7' : idx % 2 === 0 ? '#FFFFFF' : '#FFFBEB'}; font-weight: ${r.isCurrent ? '900' : 'normal'};">
+              <td style="padding: 3.5px; border: 1px solid #FDE68A; color: #9A3412;">${r.name}</td>
+              <td style="padding: 3.5px; border: 1px solid #FDE68A;">${r.lord}</td>
+              <td style="padding: 3.5px; border: 1px solid #FDE68A;">${r.years}</td>
+              <td style="padding: 3.5px; border: 1px solid #FDE68A;">${r.start} – ${r.end}</td>
+              <td style="padding: 3.5px; border: 1px solid #FDE68A; color: ${r.isCurrent ? '#047857' : '#78716C'};">${r.isCurrent ? '★ सक्रिय' : (r.end < nowYear ? 'व्यतीत' : 'आगामी')}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+
+      <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 8px; padding: 8px 12px; font-size: 9.5px; color: #065F46; line-height: 1.45;">
+        <strong style="color: #047857; display: block; margin-bottom: 2px;">🌿 योगिनी दशा शांति विधान:</strong>
+        यह चक्र प्रत्येक 36 वर्ष में पुनः दोहराया जाता है। सभी योगिनियों की अनुकूलता हेतु माँ दुर्गा अथवा अपने इष्ट देव के पावन मंत्र का नित्य स्मरण करें।
       </div>
     </div>
   `;
@@ -1757,66 +2135,106 @@ function renderComprehensiveRemediesPage(ctx: any): string {
 function renderKpSystemCuspalSubLordsPage(ctx: any): string {
   const { cleanName, kundaliData } = ctx;
   const lagnaNum = kundaliData.lagnaNumber || 1;
+  const lagnaDeg = Number(kundaliData.lagnaDegree ?? 0);
   const signs = ['मेष','वृषभ','मिथुन','कर्क','सिंह','कन्या','तुला','वृश्चिक','धनु','मकर','कुंभ','मीन'];
   const lords = ['मंगल','शुक्र','बुध','चंद्र','सूर्य','बुध','शुक्र','मंगल','गुरु','शनि','शनि','गुरु'];
-  const stars = ['अश्विनी','भरणी','कृत्तिका','रोहिणी','मृगशिरा','आर्द्रा','पुनर्वसु','पुष्य','आश्लेषा','मघा','पूर्वाफाल्गुनी','उत्तराफाल्गुनी'];
-  const subLords = ['बुध','केतु','शुक्र','सूर्य','चंद्र','मंगल','राहु','गुरु','शनि','बुध','केतु','शुक्र'];
+  const nakNames = [
+    'अश्विनी','भरणी','कृत्तिका','रोहिणी','मृगशिरा','आर्द्रा','पुनर्वसु','पुष्य','आश्लेषा',
+    'मघा','पूर्वाफाल्गुनी','उत्तराफाल्गुनी','हस्त','चित्रा','स्वाती','विशाखा','अनुराधा','ज्येष्ठा',
+    'मूल','पूर्वाषाढ़ा','उत्तराषाढ़ा','श्रवण','धनिष्ठा','शतभिषा','पूर्वाभाद्रपद','उत्तराभाद्रपद','रेवती'
+  ];
+  const vimOrder = [
+    { name: 'केतु', years: 7 },
+    { name: 'शुक्र', years: 20 },
+    { name: 'सूर्य', years: 6 },
+    { name: 'चन्द्र', years: 10 },
+    { name: 'मंगल', years: 7 },
+    { name: 'राहु', years: 18 },
+    { name: 'गुरु', years: 16 },
+    { name: 'शनि', years: 19 },
+    { name: 'बुध', years: 17 }
+  ];
+
+  const computeStarAndSubLord = (absDeg: number) => {
+    const normDeg = ((absDeg % 360) + 360) % 360;
+    const nakSpan = 360 / 27;
+    const nakIdx = Math.floor(normDeg / nakSpan) % 27;
+    const degInNak = normDeg - nakIdx * nakSpan;
+    const starIdx = nakIdx % 9;
+    let acc = 0;
+    let subLord = vimOrder[starIdx].name;
+    for (let k = 0; k < 9; k++) {
+      const m = vimOrder[(starIdx + k) % 9];
+      acc += (nakSpan * m.years) / 120;
+      if (degInNak <= acc) {
+        subLord = m.name;
+        break;
+      }
+    }
+    return { starName: nakNames[nakIdx], starLord: vimOrder[starIdx].name, subLord };
+  };
+
+  const formatDegMin = (degInSign: number) => {
+    const d = Math.floor(degInSign);
+    const m = Math.round((degInSign - d) * 60);
+    return `${String(d).padStart(2, '0')}°${String(m >= 60 ? 59 : m).padStart(2, '0')}'`;
+  };
+
+  const purposes = [
+    'व्यक्तित्व, स्वास्थ्य व जीवन शक्ति',
+    'धन संचय, कुटुम्ब व वाणी प्रभाव',
+    'पराक्रम, छोटे भाई-बहन व यात्रा',
+    'माता, भूमि, भवन, वाहन व मानसिक शांति',
+    'संतान, बुद्धि, उच्च विद्या व रचनात्मकता',
+    'शत्रु विजय, रोग मुक्ति व नौकरी',
+    'विवाह, जीवनसाथी व व्यावसायिक साझेदारी',
+    'आयु, गुप्त धन, वसीयत व शोध',
+    'भाग्य, धर्म, तीर्थ यात्रा व गुरु कृपा',
+    'कर्म, आजीविका, पद-प्रतिष्ठा व अधिकार',
+    'आय, मित्र, अभिलाषा पूर्ति व सिद्धि',
+    'विदेश गमन, व्यय, शयन सुख व मोक्ष'
+  ];
 
   return `
     <div style="display: flex; flex-direction: column; gap: 8px;">
       <div style="background: #1E1B4B; color: #FFFFFF; border-radius: 8px; padding: 7px 10px; font-weight: 900; font-size: 11.5px; text-align: center; border: 1.5px solid #818CF8;">
-        🌌 कृष्णमूर्ति पद्धति (K.P. System): द्वादश भाव कस्पल सब-लॉर्ड एवं ग्रह कारकत्व
+        🌌 कृष्णमूर्ति पद्धति (K.P.): भाव-मध्य कस्पल नक्षत्र एवं उप-स्वामी (Sub-Lord)
       </div>
 
-      <div style="background: #FFFDF9; border: 1.5px solid #C7D2FE; border-radius: 8px; padding: 8px 10px; font-size: 10px; line-height: 1.5; color: #1E1B4B;">
-        <strong style="color: #4338CA; font-size: 10.5px; display: block; margin-bottom: 2px;">
-          केपी ज्योतिष का मूल नियम:
+      <div style="background: #FFFDF9; border: 1.5px solid #C7D2FE; border-radius: 8px; padding: 8px 10px; font-size: 9.5px; line-height: 1.45; color: #1E1B4B;">
+        <strong style="color: #4338CA; font-size: 10px; display: block; margin-bottom: 2px;">
+          वास्तविक लग्न-आधारित गणना सूचना:
         </strong>
-        "ग्रह अपना फल अपने नक्षत्र स्वामी के अनुसार देता है और उप-स्वामी (Sub Lord) यह निश्चित करता है कि घटना शुभ होगी या अशुभ।" नीचे जातक ${cleanName} के सभी 12 भावों के कस्पल सब-लॉर्ड्स का गणित दिया गया है।
+        जातक ${String(cleanName).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')} के वास्तविक लग्न अंश (<strong>${signs[(lagnaNum - 1) % 12]} ${formatDegMin(lagnaDeg)}</strong>) के आधार पर समान-भाव (Equal House) कस्प अनुमान (पूर्ण Placidus KP कस्प नहीं) तथा 120-वर्षीय विंशोत्तरी विभाजन द्वारा नक्षत्र स्वामी और सब-लॉर्ड नीचे दिए गए हैं।
       </div>
 
       <!-- 12 Cusps Table -->
-      <table style="width: 100%; border-collapse: collapse; font-size: 9px; text-align: center; background: #FFFFFF; border: 1px solid #CBD5E1;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 8.5px; text-align: center; background: #FFFFFF; border: 1px solid #CBD5E1;">
         <thead>
           <tr style="background: #312E81; color: #FFFFFF; font-weight: bold;">
             <th style="padding: 4px; border: 1px solid #CBD5E1;">भाव</th>
-            <th style="padding: 4px; border: 1px solid #CBD5E1;">कस्प डिग्री</th>
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">कस्प अंश</th>
             <th style="padding: 4px; border: 1px solid #CBD5E1;">राशि</th>
             <th style="padding: 4px; border: 1px solid #CBD5E1;">राशि स्वामी</th>
-            <th style="padding: 4px; border: 1px solid #CBD5E1;">नक्षत्र स्वामी</th>
+            <th style="padding: 4px; border: 1px solid #CBD5E1;">नक्षत्र (स्वामी)</th>
             <th style="padding: 4px; border: 1px solid #CBD5E1;">सब-लॉर्ड</th>
             <th style="padding: 4px; border: 1px solid #CBD5E1;">कार्य क्षेत्र फल</th>
           </tr>
         </thead>
         <tbody>
-          ${[
-            { h: 1, deg: '05°32\'', purpose: 'व्यक्तित्व, स्वास्थ्य व जीवन शक्ति' },
-            { h: 2, deg: '01°45\'', purpose: 'धन संचय, कुटुम्ब व वाणी प्रभाव' },
-            { h: 3, deg: '25°33\'', purpose: 'पराक्रम, छोटे भाई-बहन व यात्रा' },
-            { h: 4, deg: '20°57\'', purpose: 'माता, भूमि, भवन, वाहन व मानसिक शांति' },
-            { h: 5, deg: '21°16\'', purpose: 'संतान, बुद्धि, उच्च विद्या व सट्टा लाभ' },
-            { h: 6, deg: '27°43\'', purpose: 'शत्रु विजय, रोग मुक्ति व नौकरी' },
-            { h: 7, deg: '05°37\'', purpose: 'विवाह, जीवनसाथी व व्यावसायिक साझेदारी' },
-            { h: 8, deg: '01°45\'', purpose: 'आयु, गुप्त धन, वसीयत व शोध' },
-            { h: 9, deg: '25°33\'', purpose: 'भाग्य, धर्म, तीर्थ यात्रा व गुरु कृपा' },
-            { h: 10, deg: '20°57\'', purpose: 'कर्म, आजीविका, पद-प्रतिष्ठा व अधिकार' },
-            { h: 11, deg: '21°16\'', purpose: 'आय, मित्र, अभिलाषा पूर्ति व सिद्धि' },
-            { h: 12, deg: '27°43\'', purpose: 'विदेश गमन, व्यय, शयन सुख व मोक्ष' }
-          ].map((row, idx) => {
+          ${purposes.map((purpose, idx) => {
             const sIdx = (lagnaNum - 1 + idx) % 12;
-            const signName = signs[sIdx];
-            const lordName = lords[sIdx];
-            const starName = stars[(sIdx * 2 + idx) % stars.length];
-            const subLord = subLords[(sIdx + idx * 3) % subLords.length];
+            const absDeg = sIdx * 30 + lagnaDeg;
+            const kp = computeStarAndSubLord(absDeg);
             return `
               <tr style="background: ${idx % 2 === 0 ? '#F8FAFC' : '#FFFFFF'};">
-                <td style="padding: 3px; border: 1px solid #CBD5E1; font-weight: bold; color: #312E81;">${row.h}</td>
-                <td style="padding: 3px; border: 1px solid #CBD5E1;">${row.deg}</td>
-                <td style="padding: 3px; border: 1px solid #CBD5E1;">${signName}</td>
-                <td style="padding: 3px; border: 1px solid #CBD5E1;">${lordName}</td>
-                <td style="padding: 3px; border: 1px solid #CBD5E1;">${starName}</td>
-                <td style="padding: 3px; border: 1px solid #CBD5E1; font-weight: bold; color: #4338CA;">${subLord}</td>
-                <td style="padding: 3px; border: 1px solid #CBD5E1; text-align: left; font-size: 8px;">${row.purpose}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1; font-weight: bold; color: #312E81;">${idx + 1}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1;">${formatDegMin(lagnaDeg)}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1;">${signs[sIdx]}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1;">${lords[sIdx]}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1;">${kp.starName} (${kp.starLord})</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1; font-weight: bold; color: #4338CA;">${kp.subLord}</td>
+                <td style="padding: 3px; border: 1px solid #CBD5E1; text-align: left; font-size: 8px;">${purpose}</td>
               </tr>
             `;
           }).join('')}
@@ -1827,11 +2245,11 @@ function renderKpSystemCuspalSubLordsPage(ctx: any): string {
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px; font-size: 9.5px; margin-top: 4px;">
         <div style="background: #EEF2FF; border: 1.5px solid #6366F1; border-radius: 8px; padding: 7px;">
           <strong style="color: #3730A3; display: block; margin-bottom: 2px;">💼 करियर व आजीविका निर्णय (भाव 2, 6, 10, 11):</strong>
-          दशमेश का सब-लॉर्ड जब 2, 6, 10 या 11 से जुड़ता है तो जातक को स्वतंत्र व्यवसाय या उच्च स्तरीय सेवा में अप्रत्याशित सफलता प्राप्त होती है।
+          दशमेश का सब-लॉर्ड जब 2, 6, 10 या 11 से जुड़ता है तो जातक को स्वतंत्र व्यवसाय या उच्च सेवा में सफलता प्राप्त होती है।
         </div>
         <div style="background: #EEF2FF; border: 1.5px solid #6366F1; border-radius: 8px; padding: 7px;">
           <strong style="color: #3730A3; display: block; margin-bottom: 2px;">💍 वैवाहिक व साझेदारी सुख (भाव 2, 7, 11):</strong>
-          सप्तम भाव का सब-लॉर्ड जब शुभ भावों का कार्येश बने तो दांपत्य जीवन में आजीवन सौहार्द और परस्पर सहयोग बना रहता है।
+          सप्तम भाव का सब-लॉर्ड जब शुभ भावों का कार्येश बने तो दांपत्य जीवन में सौहार्द और सहयोग बना रहता है।
         </div>
       </div>
     </div>
@@ -1982,21 +2400,27 @@ function render16ZoneVastuBlueprintPage(ctx: any): string {
 }
 
 function renderConclusionAndBlessingsPage(ctx: any): string {
-  const { cleanName, cleanIsht, totalPages } = ctx;
+  const { cleanName, totalPages, isHi, dakshinaQrDataUrl = '' } = ctx;
 
   return `
     <div style="display: flex; flex-direction: column; gap: 9px; text-align: center;">
       <div style="background: #7C1D13; color: #FFFFFF; border-radius: 8px; padding: 10px;">
         <div style="font-size: 11px; font-weight: bold; color: #FDE047;">॥ ॐ तत्सत् ॥</div>
-        <div style="font-size: 16px; font-weight: 900; margin: 3px 0;">महर्षि पराशर महाग्रंथ सम्पूर्ण फलश्रुति व गुरु आशीर्वाद</div>
-        <div style="font-size: 10px; color: #FED7AA;">आस्था सनातन सेवा प्रकल्प द्वारा प्रमाणित</div>
+        <div style="font-size: 16px; font-weight: 900; margin: 3px 0;">
+          ${isHi ? 'महर्षि पराशर महाग्रंथ सम्पूर्ण फलश्रुति व गुरु आशीर्वाद' : 'Vedic Horoscope Conclusion & Spiritual Blessings'}
+        </div>
+        <div style="font-size: 10px; color: #FED7AA;">
+          ${isHi ? 'आस्था सनातन सेवा प्रकल्प द्वारा प्रमाणित' : 'Prepared by Aastha Sanatan Seva'}
+        </div>
       </div>
 
       <div style="background: #FFFDF9; border: 2px solid #D97706; border-radius: 8px; padding: 14px; font-size: 11px; line-height: 1.6; color: #451A03; text-align: left;">
         <strong style="color: #9A3412; font-size: 12.5px; display: block; margin-bottom: 4px; text-align: center;">
-          🌸 ${cleanName} के कल्याण हेतु गुरु संकल्प:
+          ${isHi ? `🌸 ${cleanName} के कल्याण हेतु गुरु संकल्प:` : `🌸 Spiritual Blessings for ${cleanName}:`}
         </strong>
-        यह ${totalPages} पृष्ठों का महाग्रंथ आपकी पत्रिका के प्रत्येक ग्रह, भाव, वर्ग चक्र, दशा व भविष्य के 10 वर्षों का दर्पण है। वैदिक सूत्रों का यह अमृत आपके जीवन के अंधकार को दूर कर प्रकाश का संचार करे। आपके घर में सुख, शांति, समृद्धि, उत्तम स्वास्थ्य एवं अखण्ड ऐश्वर्य का वास रहे।
+        ${isHi
+          ? `यह ${totalPages} पृष्ठों का महाग्रंथ आपकी पत्रिका के प्रत्येक ग्रह, भाव, वर्ग चक्र, दशा व भविष्य के 10 वर्षों का दर्पण है। वैदिक सूत्रों का यह अमृत आपके जीवन के अंधकार को दूर कर प्रकाश का संचार करे। आपके घर में सुख, शांति, समृद्धि, उत्तम स्वास्थ्य एवं अखण्ड ऐश्वर्य का वास रहे।`
+          : `This ${totalPages}-page Vedic Horoscope report reflects your natal planetary positions, houses, dasha cycles, and numerology insights. May this traditional spiritual guidance bring clarity, peace, and prosperity to your life.`}
       </div>
 
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 8px; padding: 10px; font-size: 11px; color: #78350F; font-weight: bold;">
@@ -2004,12 +2428,24 @@ function renderConclusionAndBlessingsPage(ctx: any): string {
       </div>
 
       <div style="background: #FFFBEB; border: 2px solid #D97706; border-radius: 8px; padding: 12px 14px; font-size: 10px; line-height: 1.6; color: #78350F; text-align: center; margin-top: 6px;">
-        <strong style="color: #9A3412; font-size: 11px; display: block; margin-bottom: 3px;">🔒 व्यक्तिगत गोपनीयता एवं साधना निर्देश:</strong>
-        यह रिपोर्ट आपके द्वारा दी गई जानकारी और ज्योतिष (Astro), अंक शास्त्र (Numro), एवं शास्त्र के आधार पर बनाई गई है जो सिर्फ आपके लिए है। इसे किसी के साथ साझा (Share) नहीं करें। अपने जप, शुद्धि या सिद्धि मंत्र को किसी और को नहीं करने दें। यह सिर्फ और सिर्फ आपके लिए बना हुआ है।
+        <strong style="color: #9A3412; font-size: 11px; display: block; margin-bottom: 3px;">
+          ${isHi ? '🔒 व्यक्तिगत गोपनीयता एवं साधना निर्देश:' : '🔒 Privacy & Spiritual Guidance Disclaimer:'}
+        </strong>
+        ${isHi
+          ? 'यह रिपोर्ट आपके द्वारा दी गई जानकारी और ज्योतिष (Astro), अंक शास्त्र (Numro), एवं शास्त्र के आधार पर बनाई गई है जो सिर्फ आपके लिए है। इसे किसी के साथ साझा (Share) नहीं करें। अपने जप, शुद्धि या सिद्धि मंत्र को किसी और को नहीं करने दें। यह सिर्फ और सिर्फ आपके लिए बना हुआ है।'
+          : 'This report is generated exclusively for you based on your birth details using traditional Vedic astrology and numerology. Keep it private. Spiritual interpretations are not a substitute for medical, legal, or financial advice.'}
         <div style="margin-top: 6px; padding-top: 5px; border-top: 1px dashed #D97706; font-size: 9px; color: #9A3412; font-weight: bold;">
-          📜 प्राप्त जानकारी के आधार पर आपकी यह रिपोर्ट निर्मित की गई है। अन्य / अतिरिक्त जानकारी देने पर रिपोर्ट में कुछ सूक्ष्म परिवर्तन आ सकते हैं।
+          ${isHi
+            ? '📜 प्राप्त जानकारी के आधार पर आपकी यह रिपोर्ट निर्मित की गई है। अन्य / अतिरिक्त जानकारी देने पर रिपोर्ट में कुछ सूक्ष्म परिवर्तन आ सकते हैं।'
+            : '📜 Report generated strictly from the birth details provided.'}
         </div>
       </div>
+
+      ${!isPlayStoreChannel() ? buildBrandedDakshinaQrCardHtml(dakshinaQrDataUrl, {
+        isHi,
+        compact: true,
+        contextTitle: 'VEDIC MAHA-GRANTH'
+      }) : ''}
     </div>
   `;
 }

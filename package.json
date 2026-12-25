@@ -1,12 +1,14 @@
 {
   "name": "nitya-jaap-app",
   "private": true,
-  "version": "2.0.0",
+  "version": "2.6.3",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "build:playstore": "node -e \"process.env.VITE_BUILD_CHANNEL='playstore'; require('child_process').execSync('npm run build', {stdio:'inherit'})\"",
+    "preview": "vite preview",
+    "test": "node scripts/run-tests.mjs"
   },
   "dependencies": {
     "@capacitor-community/admob": "^8.5.1",
@@ -15,12 +17,16 @@
     "@capacitor/browser": "^8.0.5",
     "@capacitor/cli": "^8.6.0",
     "@capacitor/core": "^8.6.0",
+    "@capacitor/filesystem": "^8.1.7",
     "@capacitor/local-notifications": "^8.3.1",
     "@capacitor/network": "^8.0.1",
+    "@capacitor/share": "^8.0.4",
+    "@types/qrcode": "^1.5.6",
     "canvas-confetti": "^1.9.2",
     "html2canvas": "^1.4.1",
     "jspdf": "^4.2.1",
     "lucide-react": "^0.344.0",
+    "qrcode": "^1.5.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
