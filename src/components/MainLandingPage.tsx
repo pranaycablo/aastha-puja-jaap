@@ -473,7 +473,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/25 via-black/30 to-black/55" />
         <div className="relative z-10">
         <div className="flex items-center justify-between gap-2 mb-3">
-          <span className="text-[11px] font-bold tracking-wide px-2.5 py-0.5 rounded-full bg-white/20 backdrop-blur-sm text-white border border-white/25 truncate">
+          <span className="text-[11px] font-bold tracking-wide px-2.5 py-0.5 rounded-full bg-white/20 text-white border border-white/25 truncate">
             {isHi ? `शुभ ${dailySolution.weekdayNameHi}` : dailySolution.weekdayNameEn}
           </span>
           <span className="text-xs font-semibold text-white/90 truncate">
@@ -487,6 +487,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             <img
               src={todayDeity.imageSrc}
               alt={displayDeityName}
+              decoding="async"
               className="w-full h-full object-contain"
             />
           </div>

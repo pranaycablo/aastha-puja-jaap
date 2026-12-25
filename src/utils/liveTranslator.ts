@@ -40,20 +40,40 @@ const TARGET_LANG_CODE: Partial<Record<AppLanguageId, string>> = {
 };
 
 const inFlightRequests = new Map<string, Promise<string>>();
+const memoryCache = new Map<string, string>();
+const MAX_MEM_ENTRIES = 800;
 
 export function getCachedTranslation(text: string, targetLang: AppLanguageId, sourceLang?: string): string | null {
   if (!text) return text;
   if (targetLang === 'hi' && (!sourceLang || sourceLang === 'hi')) return text;
+  const srcTag = sourceLang || 'auto';
+  const hash = simpleHash(text);
+  const key = `${CACHE_PREFIX}${srcTag}_${targetLang}_${hash}`;
+  const memHit = memoryCache.get(key);
+  if (memHit !== undefined) return memHit;
   try {
-    const srcTag = sourceLang || 'auto';
-    const key = `${CACHE_PREFIX}${srcTag}_${targetLang}_${simpleHash(text)}`;
-    return localStorage.getItem(key) || localStorage.getItem(`${CACHE_PREFIX}${targetLang}_${simpleHash(text)}`);
+    const val = localStorage.getItem(key) || localStorage.getItem(`${CACHE_PREFIX}${targetLang}_${hash}`);
+    if (val !== null) {
+      if (memoryCache.size >= MAX_MEM_ENTRIES) {
+        const firstKey = memoryCache.keys().next().value;
+        if (firstKey) memoryCache.delete(firstKey);
+      }
+      memoryCache.set(key, val);
+    }
+    return val;
   } catch {
     return null;
   }
 }
 
 function saveTranslationCache(text: string, targetLang: AppLanguageId, translated: string, sourceLang?: string): void {
+  const srcTag = sourceLang || 'auto';
+  const key = `${CACHE_PREFIX}${srcTag}_${targetLang}_${simpleHash(text)}`;
+  if (memoryCache.size >= MAX_MEM_ENTRIES) {
+    const firstKey = memoryCache.keys().next().value;
+    if (firstKey) memoryCache.delete(firstKey);
+  }
+  memoryCache.set(key, translated);
   try {
     // Keep cache strictly bounded so localStorage never fills up
     const keys: string[] = [];
@@ -65,8 +85,6 @@ function saveTranslationCache(text: string, targetLang: AppLanguageId, translate
       const toEvict = keys.slice(0, keys.length - MAX_CACHE_ENTRIES + 25);
       toEvict.forEach((k) => localStorage.removeItem(k));
     }
-    const srcTag = sourceLang || 'auto';
-    const key = `${CACHE_PREFIX}${srcTag}_${targetLang}_${simpleHash(text)}`;
     localStorage.setItem(key, translated);
   } catch {
     // Ignore storage quota errors
