@@ -445,30 +445,30 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           role="dialog"
           aria-modal="true"
           aria-label={localize('आज का राशिफल', 'Daily Horoscope')}
-          className="fixed inset-0 z-[9999] bg-[#FFF8EE] flex flex-col animate-fadeIn"
+          className="fixed inset-0 z-[9999] bg-[#FAF7F2] flex flex-col animate-fadeIn"
         >
-          {/* Sticky Top Bar */}
-          <header className="sticky top-0 z-10 bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] text-white px-3 py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))] flex items-center justify-between gap-2 shadow-md shrink-0">
+          {/* Apple-Grade Frosted Sticky Top Bar */}
+          <header className="sticky top-0 z-10 aastha-chrome-top px-3.5 py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))] flex items-center justify-between gap-2.5 shrink-0">
             <button
               type="button"
               onClick={() => setIsFullPageOpen(false)}
               aria-label={localize('वापस', 'Back')}
-              className="min-h-[40px] min-w-[40px] rounded-xl bg-white/15 hover:bg-white/25 flex items-center justify-center font-black text-lg cursor-pointer active:scale-95"
+              className="min-h-[42px] min-w-[42px] rounded-full bg-stone-900/[0.05] hover:bg-stone-900/[0.1] text-stone-900 flex items-center justify-center font-bold text-lg cursor-pointer active:scale-95 transition-colors"
             >
               ←
             </button>
             <div className="min-w-0 flex-1">
-              <h2 className="text-sm font-black truncate leading-snug">
+              <h2 className="text-[15px] font-extrabold text-stone-900 truncate leading-snug">
                 {localize(`आज का ${cleanRashiHi} राशिफल`, `Today’s ${displayRashi} Horoscope`)}
               </h2>
-              <p className="text-[11px] text-amber-200 truncate">
+              <p className="text-[11px] font-semibold text-stone-500 truncate">
                 {localize(`${weekdayNameHi}, ${displayDate}`, `${weekdayNameEn}, ${displayDate}`)}
               </p>
             </div>
             <button
               type="button"
               onClick={handleShareRashifal}
-              className="min-h-[38px] px-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-black text-[11px] shrink-0 cursor-pointer active:scale-95"
+              className="min-h-[40px] px-3.5 rounded-full bg-[#8C3412] hover:bg-[#762B0E] text-white font-bold text-xs shrink-0 cursor-pointer active:scale-95 transition-colors"
             >
               {localize('शेयर ↗', 'Share ↗')}
             </button>
@@ -559,7 +559,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
 
         {/* PERSONAL DAILY MOOD METERS & 1-MINUTE SANKALP */}
         <div className="pt-2.5 border-t border-stone-100 space-y-2">
-          <div className="grid grid-cols-5 gap-1.5 text-center">
+          <div className="grid grid-cols-3 sm:grid-cols-5 gap-2 text-center">
             {moodScores.map((m) => (
               <div key={m.key} className="space-y-1">
                 <div className="text-[10px] font-bold text-stone-600 leading-tight">
@@ -648,7 +648,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           </span>
         </div>
 
-        <div className="grid grid-cols-9 gap-1.5">
+        <div className="grid grid-cols-5 sm:grid-cols-9 gap-2">
           {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => {
             const active = selectedNum === n;
             return (
@@ -656,7 +656,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
                 key={n}
                 type="button"
                 onClick={() => setSelectedNum(n)}
-                className={`min-h-[36px] rounded-full text-xs font-black transition-all cursor-pointer ${
+                className={`min-h-[42px] rounded-full text-xs font-extrabold transition-all cursor-pointer ${
                   active
                     ? 'bg-orange-600 text-white shadow-sm ring-2 ring-orange-200'
                     : 'bg-stone-100 text-stone-800 border border-stone-200 hover:bg-orange-50'

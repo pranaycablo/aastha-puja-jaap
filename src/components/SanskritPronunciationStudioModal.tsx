@@ -86,6 +86,7 @@ export const SanskritPronunciationStudioModal: React.FC<SanskritPronunciationStu
   const [evaluationResult, setEvaluationResult] = useState<PronunciationEvaluationResult | null>(null);
   const [hasSpeechSupport, setHasSpeechSupport] = useState<boolean>(true);
   const [selectedWordDetail, setSelectedWordDetail] = useState<WordPronunciationFeedback | null>(null);
+  const [speechBannerMsg, setSpeechBannerMsg] = useState<string>('');
 
   const recognitionRef = useRef<any>(null);
 
@@ -152,11 +153,12 @@ export const SanskritPronunciationStudioModal: React.FC<SanskritPronunciationStu
       (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
 
     if (!SpeechRecognition) {
-      alert(
+      setSpeechBannerMsg(
         isHi
-          ? 'आपके ब्राउज़र में आवाज़ पहचान (Web Speech API) उपलब्ध नहीं है। कृपया Chrome या Android ऐप में खोलें।'
+          ? 'आपके ब्राउज़र में आवाज़ पहचान उपलब्ध नहीं है। कृपया Chrome या Android ऐप में खोलें।'
           : 'Speech recognition is not supported in this browser. Please use Chrome.'
       );
+      setTimeout(() => setSpeechBannerMsg(''), 4000);
       return;
     }
 
@@ -214,7 +216,16 @@ export const SanskritPronunciationStudioModal: React.FC<SanskritPronunciationStu
     }
     setIsListening(false);
 
-    const spoken = textToEvaluate || spokenTranscript || selectedShlokaText;
+    const spoken = (textToEvaluate ?? spokenTranscript).trim();
+    if (!spoken) {
+      setSpeechBannerMsg(
+        isHi
+          ? 'कोई आवाज़ सुनाई नहीं दी। कृपया माइक्रोफ़ोन में स्पष्ट उच्चारण कर पुनः प्रयास करें।'
+          : 'No speech detected. Please speak clearly into the microphone and try again.'
+      );
+      return;
+    }
+    setSpeechBannerMsg('');
     const result = evaluatePronunciation(selectedShlokaText, spoken);
     setEvaluationResult(result);
 
@@ -245,8 +256,10 @@ export const SanskritPronunciationStudioModal: React.FC<SanskritPronunciationStu
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
-      <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden flex flex-col h-full">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] bg-[#FAF7F2] flex flex-col w-full h-full overflow-hidden select-none animate-fadeIn">
+      <div className="bg-[#FAF7F2] w-full max-w-lg mx-auto overflow-hidden flex flex-col flex-1 min-h-0">
         {/* HEADER */}
         <div className="p-3.5 sm:p-4 bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white flex items-center justify-between border-b-2 border-amber-400/80 shadow-md shrink-0">
           <div className="flex items-center gap-2.5">
@@ -276,7 +289,7 @@ export const SanskritPronunciationStudioModal: React.FC<SanskritPronunciationStu
         </div>
 
         {/* MODAL BODY */}
-        <div className="p-3.5 sm:p-4 overflow-y-auto space-y-3.5">
+        <div className="p-3.5 sm:p-4 flex-1 min-h-0 overflow-y-auto pb-[max(1.5rem,env(safe-area-inset-bottom,0px))] space-y-3.5">
           {/* Preset Shloka Selector Chips */}
           <div>
             <span className="text-xs font-black uppercase text-amber-900 tracking-wider block mb-1">
@@ -598,6 +611,11 @@ export const SanskritPronunciationStudioModal: React.FC<SanskritPronunciationStu
           </div>
         </div>
       </div>
+      {speechBannerMsg && (
+        <div className="fixed bottom-20 left-1/2 -translate-x-1/2 z-[120] max-w-[90vw] px-4 py-2.5 rounded-xl text-xs font-bold shadow-lg bg-amber-800 text-white border border-amber-500">
+          {speechBannerMsg}
+        </div>
+      )}
     </div>
   );
 };

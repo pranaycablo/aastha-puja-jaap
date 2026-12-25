@@ -112,7 +112,7 @@ export const KarMalaMudraGuide: React.FC<KarMalaMudraGuideProps> = ({
       x: 82,
       y: 95,
       desc: isHi
-        ? 'अंगूठे को तर्जनी (पहिली उंगली) के सबसे ऊपरी पोर पर लाएं।'
+        ? 'अंगूठे को तर्जनी (पहली उंगली) के सबसे ऊपरी पोर पर लाएं।'
         : 'Touch top joint of index finger.'
     },
     {
@@ -156,7 +156,7 @@ export const KarMalaMudraGuide: React.FC<KarMalaMudraGuideProps> = ({
         : 'Eliminates anger, insomnia, and stress. Sharply boosts memory, concentration, and spiritual insight.',
       timing: isHi ? 'प्रातः ब्रह्ममुहूर्त या संध्या समय; जप व ध्यान के समय 30-45 मिनट।' : 'Early morning Brahma Muhurta or sunset during meditation; 30-45 mins.',
       technique: isHi
-        ? 'तर्जनी (पहिली उंगली) के अग्रभाग को अंगूठे के अग्रभाग से हल्के से मिलाकर चक्र बनाएं। बाकी तीनों उंगलियां सीधी रखें। हथेली आकाश की ओर घुटनों पर रखें।'
+        ? 'तर्जनी (पहली उंगली) के अग्रभाग को अंगूठे के अग्रभाग से हल्के से मिलाकर चक्र बनाएं। बाकी तीनों उंगलियां सीधी रखें। हथेली आकाश की ओर घुटनों पर रखें।'
         : 'Join the tip of index finger with tip of thumb forming a gentle circle. Keep other three fingers extended. Rest on knees facing upwards.',
       precautions: isHi ? 'कोई दुष्प्रभाव नहीं, सभी साधक किसी भी अवस्था में कर सकते हैं।' : 'Universal safety. Anyone can practice anytime.'
     },
@@ -531,7 +531,7 @@ export const KarMalaMudraGuide: React.FC<KarMalaMudraGuideProps> = ({
       title: isHi ? '1. मध्यमा व अंगूठे का नियम (तर्जनी वर्जित)' : '1. Middle Finger & Thumb Rule',
       icon: '🚫',
       status: 'critical',
-      heading: isHi ? 'तर्जनी (पहिली उंगली) का स्पर्श महादोष है' : 'Index Finger Must Never Touch',
+      heading: isHi ? 'तर्जनी (पहली उंगली) का स्पर्श महादोष है' : 'Index Finger Must Never Touch',
       shloka: '"तर्जन्या न स्पृशेत् सूत्रं न चालयेत् कदाचन । तर्जनी स्पर्शात् सर्वं कर्म निष्फलं भवति ॥"',
       detail: isHi
         ? 'शास्त्रों के अनुसार तर्जनी उंगली अहंकार व क्रोध की द्योतक है। जप करते समय माला केवल मध्यमा (बड़ी उंगली) के तीसरे पोर पर रखी जाती है और अंगूठे से मणके को अपनी ओर (हृदय की दिशा में) खींचा जाता है। तर्जनी को माला से अलग, ऊपर उठाकर रखें।'
@@ -824,8 +824,8 @@ export const KarMalaMudraGuide: React.FC<KarMalaMudraGuideProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-4 bg-black/80 backdrop-blur-md animate-fadeIn">
-      <div className="relative w-full max-w-lg bg-gradient-to-b from-[#180A2D] via-[#100620] to-[#0A0414] text-white rounded-3xl border-2 border-amber-500/40 shadow-2xl overflow-hidden flex flex-col max-h-[94vh]">
+    <div className="fixed inset-0 z-[100] flex items-center justify-center p-2.5 sm:p-4 bg-black/75 backdrop-blur-md animate-fadeIn">
+      <div className="relative w-full max-w-lg bg-gradient-to-b from-[#180A2D] via-[#100620] to-[#0A0414] text-white rounded-3xl border-2 border-amber-500/40 shadow-2xl overflow-hidden flex flex-col max-h-[92dvh]">
         
         {/* MODAL HEADER */}
         <div className="relative px-4 sm:px-5 pt-3.5 pb-3 bg-gradient-to-r from-orange-950/70 via-amber-900/50 to-purple-950/70 border-b border-amber-500/30 flex items-center justify-between">

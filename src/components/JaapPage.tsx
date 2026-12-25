@@ -157,9 +157,36 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   }, [hasChosenMantra]);
   const plan = React.useMemo(() => getPersonalizedSadhanaPlan(userProfile, language), [userProfile, language]);
 
-  const [currentBead, setCurrentBead] = useState<number>(0);
-  const [completedMalasInSession, setCompletedMalasInSession] = useState<number>(0);
-  const [totalSessionBeads, setTotalSessionBeads] = useState<number>(0);
+  const [currentBead, setCurrentBead] = useState<number>(() => {
+    try {
+      const saved = parseInt(localStorage.getItem('divya_jaap_current_bead') || '0', 10);
+      return Number.isFinite(saved) && saved >= 0 && saved < 108 ? saved : 0;
+    } catch {
+      return 0;
+    }
+  });
+  const [completedMalasInSession, setCompletedMalasInSession] = useState<number>(() => {
+    try {
+      const saved = parseInt(localStorage.getItem('divya_jaap_session_malas') || '0', 10);
+      return Number.isFinite(saved) && saved >= 0 ? saved : 0;
+    } catch {
+      return 0;
+    }
+  });
+  const [totalSessionBeads, setTotalSessionBeads] = useState<number>(() => {
+    try {
+      const saved = parseInt(localStorage.getItem('divya_jaap_session_beads') || '0', 10);
+      return Number.isFinite(saved) && saved >= 0 ? saved : 0;
+    } catch {
+      return 0;
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('divya_jaap_current_bead', String(currentBead));
+    } catch {}
+  }, [currentBead]);
   const [showVoiceModal, setShowVoiceModal] = useState<boolean>(false);
   const [showCustomIntervalModal, setShowCustomIntervalModal] = useState<boolean>(false);
   const [customSecondsInput, setCustomSecondsInput] = useState<string>(timerInterval.toString());
@@ -170,6 +197,8 @@ export const JaapPage: React.FC<JaapPageProps> = ({
 
   // Timer State - ALWAYS START PAUSED (User must explicitly click Play or Tap)
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(false);
+  const [showAutoStartConfirm, setShowAutoStartConfirm] = useState<boolean>(false);
+  const [showResetConfirm, setShowResetConfirm] = useState<boolean>(false);
   const [timerSecondsLeft, setTimerSecondsLeft] = useState<number>(timerInterval);
   const [chantProgress, setChantProgress] = useState<number>(0);
 
@@ -186,6 +215,31 @@ export const JaapPage: React.FC<JaapPageProps> = ({
     setTimerSecondsLeft(timerInterval);
     setCustomSecondsInput(timerInterval.toString());
   }, [timerInterval]);
+
+  // Screen Wake-Lock so phone screen never turns off during Jaap
+  useEffect(() => {
+    let wakeLock: any = null;
+    const requestWakeLock = async () => {
+      try {
+        if ('wakeLock' in navigator) {
+          wakeLock = await (navigator as any).wakeLock.request('screen');
+        }
+      } catch {}
+    };
+    requestWakeLock();
+    const handleVisibility = () => {
+      if (document.visibilityState === 'visible') {
+        requestWakeLock();
+      }
+    };
+    document.addEventListener('visibilitychange', handleVisibility);
+    return () => {
+      document.removeEventListener('visibilitychange', handleVisibility);
+      try {
+        wakeLock?.release?.();
+      } catch {}
+    };
+  }, []);
 
   // Mode Selection Handlers: Exactly ONE working at a time ('tap' OR 'timer')
   const handleSelectMode = (mode: CountingMode) => {
@@ -324,11 +378,12 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       setMalaCompletionBanner(bannerMsg);
       setTimeout(() => setMalaCompletionBanner(null), 4500);
 
-      // If reached target, prompt certificate but DO NOT disable chanting!
-      if (nextCompleted === targetMalas) {
+      // Pause auto-jaap immediately when target mala(s) complete (after Shankh plays)
+      if (nextCompleted >= targetMalas) {
+        setIsTimerRunning(false);
         setTimeout(() => {
           setShowCertificateModal(true);
-        }, 1200);
+        }, 1400);
       }
     } else {
       setCurrentBead(nextBead);
@@ -342,6 +397,14 @@ export const JaapPage: React.FC<JaapPageProps> = ({
     advanceBead();
   };
 
+  const handleToggleAutoTimer = () => {
+    if (isTimerRunning) {
+      setIsTimerRunning(false);
+    } else {
+      setShowAutoStartConfirm(true);
+    }
+  };
+
   // Instant Touch / Click Dispatcher
   const handleCentralAction = (e: React.TouchEvent | React.MouseEvent) => {
     const now = Date.now();
@@ -350,14 +413,14 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       if (countingMode === 'tap') {
         incrementCount();
       } else if (countingMode === 'timer') {
-        setIsTimerRunning(!isTimerRunning);
+        handleToggleAutoTimer();
       }
     } else if (e.type === 'click') {
       if (now - lastTouchTimeRef.current < 400) return;
       if (countingMode === 'tap') {
         incrementCount();
       } else if (countingMode === 'timer') {
-        setIsTimerRunning(!isTimerRunning);
+        handleToggleAutoTimer();
       }
     }
   };
@@ -433,18 +496,18 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   ]);
 
   const handleResetSession = () => {
-    const confirmMsg = isHindi
-      ? 'क्या आप वर्तमान जाप सत्र को पुनः आरंभ (0) करना चाहते हैं?'
-      : 'Do you want to reset this chanting session to 0?';
-    if (window.confirm(confirmMsg)) {
-      setIsTimerRunning(false);
-      setCurrentBead(0);
-      setCompletedMalasInSession(0);
-      setTotalSessionBeads(0);
-      setTimerSecondsLeft(timerInterval);
-      if (onResetSession) {
-        onResetSession();
-      }
+    setShowResetConfirm(true);
+  };
+
+  const confirmResetSession = () => {
+    setShowResetConfirm(false);
+    setIsTimerRunning(false);
+    setCurrentBead(0);
+    setCompletedMalasInSession(0);
+    setTotalSessionBeads(0);
+    setTimerSecondsLeft(timerInterval);
+    if (onResetSession) {
+      onResetSession();
     }
   };
 
@@ -470,7 +533,10 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   // =========================================================================
   if (isSelectingSadhana) {
     return (
-      <div className="w-full max-w-md mx-auto flex flex-col select-none pb-28 animate-fadeIn px-2 sm:px-3 space-y-3">
+      <div
+        className="w-full max-w-md mx-auto flex flex-col select-none animate-fadeIn px-3 space-y-3"
+        style={{ paddingBottom: 'calc(7rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
+      >
         {/* Royal Sadhana Header */}
         <div className="bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white p-4 rounded-3xl shadow-lg border-2 border-amber-400/90 text-center relative overflow-hidden">
           <div className="flex items-center justify-between mb-2">
@@ -684,13 +750,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
           </div>
         </div>
 
-        {/* NATIVE AD CARD EMBEDDED IN SADHANA GUIDE */}
-        <AdMobNativeCard
-          language={language}
-          variant="compact"
-          slotName="Jaap Sadhana Guide"
-          adIndex={1}
-        />
+        {/* Active jaap sadhana guide stays ad-free per STRICT_NO_ADS policy */}
 
         {/* BROWSE ALL MANTRAS LINK */}
         {onNavigateToTab && (
@@ -710,7 +770,10 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   // VIEW B: ACTIVE 108 MALA ROSARY CHANTING COUNTER
   // =========================================================================
   return (
-    <div className="w-full max-w-md mx-auto flex flex-col items-center select-none pb-28 animate-fadeIn px-2 sm:px-3">
+    <div
+      className="w-full max-w-md mx-auto flex flex-col items-center select-none animate-fadeIn px-3"
+      style={{ paddingBottom: 'calc(7rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
+    >
       {/* 1. TOP BAR CONTROLS (Quick Bell, Voice & Ambience Controls) */}
       <div className="w-full flex items-center justify-between mb-2 gap-1.5 pt-1">
         {/* Back to Setup Button */}
@@ -1064,7 +1127,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
             {timerInterval === recommendedMantraSeconds ? (
               <span className="px-2.5 py-1 rounded-xl bg-emerald-600 text-white font-bold text-[11px] shrink-0 flex items-center gap-1 shadow-2xs">
                 <Check className="w-3 h-3 stroke-[3]" />
-                <span>{isHindi ? `मंत्र अनुसार (${recommendedMantraSeconds}s)` : `Synced (${recommendedMantraSeconds}s)`}</span>
+                <span>{isHindi ? `मंत्र अनुसार (${recommendedMantraSeconds}s)` : `Auto-paced (${recommendedMantraSeconds}s)`}</span>
               </span>
             ) : (
               <button
@@ -1100,7 +1163,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       <div className="w-full max-w-[340px] flex items-center justify-center gap-2 mt-2">
         {countingMode === 'timer' ? (
           <button
-            onClick={() => setIsTimerRunning(!isTimerRunning)}
+            onClick={handleToggleAutoTimer}
             className={`w-full py-4 px-4 rounded-2xl font-black text-sm sm:text-base shadow-2xl flex items-center justify-center gap-2.5 transition-all active:scale-95 ${
               isTimerRunning
                 ? 'bg-gradient-to-r from-red-600 via-rose-600 to-orange-600 text-white ring-4 ring-red-300/60'
@@ -1142,15 +1205,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         )}
       </div>
 
-      {/* 5. NATIVE BANNER AD ON JAAP CHANTING PAGE */}
-      <div className="w-full max-w-[360px] mx-auto mt-4 pt-1">
-        <AdMobNativeCard
-          language={language}
-          variant="compact"
-          slotName="Jaap Chanting Screen Bottom"
-          adIndex={0}
-        />
-      </div>
+      {/* Active jaap chanting screen stays ad-free per STRICT_NO_ADS policy */}
 
       {/* 5.5 CUSTOM TIMER INTERVAL MODAL */}
       {showCustomIntervalModal && (
@@ -1333,6 +1388,72 @@ export const JaapPage: React.FC<JaapPageProps> = ({
               >
                 <span>📿</span>
                 <span>{isHindi ? 'यह मंत्र माला पर सेट करें' : 'Set on Rosary Mala'}</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Confirmation Modal for Starting Timed Auto-Jaap */}
+      {showAutoStartConfirm && (
+        <div className="fixed inset-0 z-[90] bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white rounded-3xl border-2 border-amber-300 shadow-2xl max-w-sm w-full p-5 text-center space-y-3">
+            <div className="text-3xl">📿</div>
+            <h3 className="text-base font-black text-orange-950">
+              {isHindi ? 'स्वचालित जाप प्रारंभ करें?' : 'Start Timed Auto Chant?'}
+            </h3>
+            <p className="text-xs text-gray-700 font-medium leading-relaxed">
+              {isHindi
+                ? `प्रत्येक ${timerInterval} सेकंड में जाप आगे बढ़ेगा और ${targetMalas} माला (${targetMalas * 108} मनके) पूर्ण होने पर शंखनाद के साथ स्वतः रुक जाएगा।`
+                : `Chant will advance every ${timerInterval}s and pause automatically with conch sound upon completing ${targetMalas} mala(s).`}
+            </p>
+            <div className="flex gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setShowAutoStartConfirm(false)}
+                className="flex-1 py-2.5 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold text-xs border border-gray-200"
+              >
+                {isHindi ? 'रद्द करें' : 'Cancel'}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setShowAutoStartConfirm(false);
+                  setIsTimerRunning(true);
+                }}
+                className="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-md"
+              >
+                {isHindi ? 'हाँ, शुरू करें' : 'Yes, Start'}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Confirmation Modal for Resetting Session */}
+      {showResetConfirm && (
+        <div className="fixed inset-0 z-[90] bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white rounded-3xl border-2 border-amber-300 shadow-2xl max-w-sm w-full p-5 text-center space-y-3">
+            <h3 className="text-base font-black text-orange-950">
+              {isHindi ? 'जाप सत्र पुनः आरंभ करें?' : 'Reset Chanting Session?'}
+            </h3>
+            <p className="text-xs text-gray-700 font-medium">
+              {isHindi ? 'क्या आप वर्तमान जाप गिनती को 0 पर लाना चाहते हैं?' : 'Do you want to reset current count to 0?'}
+            </p>
+            <div className="flex gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setShowResetConfirm(false)}
+                className="flex-1 py-2.5 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold text-xs border border-gray-200"
+              >
+                {isHindi ? 'नहीं' : 'Cancel'}
+              </button>
+              <button
+                type="button"
+                onClick={confirmResetSession}
+                className="flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-black text-xs shadow-md"
+              >
+                {isHindi ? 'हाँ, रीसेट करें' : 'Yes, Reset'}
               </button>
             </div>
           </div>

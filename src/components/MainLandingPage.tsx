@@ -28,6 +28,7 @@ import {
 import { shareDivineStatusCard } from '../utils/statusCardShareHelper';
 import { AdMobNativeCard } from './AdMobNativeCard';
 import { StructuredRashifalCards } from './StructuredRashifalCards';
+import { getActiveRashiLuck, getIstEpochDay } from '../utils/premiumRashifalBrain';
 
 interface MainLandingPageProps {
   userProfile: UserProfile;
@@ -431,14 +432,14 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
 
   return (
     <div
-      className="w-full max-w-lg mx-auto flex flex-col p-3 sm:p-4 select-none animate-fadeIn space-y-3.5 overflow-x-hidden bg-[#FAF7F2]"
-      style={{ paddingBottom: 'calc(7.5rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
+      className="w-full max-w-lg mx-auto flex flex-col px-3.5 pt-3 select-none animate-fadeIn space-y-3.5 overflow-x-hidden bg-[#FAF7F2]"
+      style={{ paddingBottom: 'calc(1.25rem + var(--admob-banner-height, 0px))' }}
     >
       {/* 0. APPLE-GRADE HERO GREETING & 1-TAP DAILY 108 JAAP BAR */}
-      <div className="aastha-glass-card rounded-3xl px-4 py-3 flex items-center justify-between gap-2.5">
+      <div className="bg-white border border-stone-200/75 rounded-[20px] px-4 py-3 shadow-[0_2px_12px_rgba(92,48,16,0.04)] flex items-center justify-between gap-3">
         <div className="min-w-0">
           <div className="flex items-center gap-1.5">
-            <span className="text-[0.6875rem] font-black text-amber-800 uppercase tracking-wider">
+            <span className="text-[11px] font-bold text-[#9A5B0C] tracking-wide">
               {(() => {
                 const h = new Date().getHours();
                 if (h < 12) return isHi ? 'सुप्रभात • प्रातः वंदन' : 'Good Morning';
@@ -448,39 +449,41 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               })()}
             </span>
             {isDailyJaapActive && (userProfile.dailyStreak || 0) > 0 && (
-              <span className="text-[0.625rem] font-black px-2 py-0.5 rounded-full bg-orange-100 text-orange-900 border border-orange-300">
+              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[#B47616]/12 text-[#8C3412]">
                 🔥 {userProfile.dailyStreak} {isHi ? 'दिन' : 'd'}
               </span>
             )}
           </div>
-          <p data-no-translit="true" className="text-sm font-black text-stone-900 truncate mt-0.5">
+          <p data-no-translit="true" className="text-[15px] font-extrabold text-stone-900 truncate mt-0.5">
             {hasCustomUserName ? userProfile.name.trim() : (isHi ? 'नमस्ते, साधक' : 'Namaste, Devotee')}
           </p>
         </div>
         <button
           type="button"
           onClick={onOpenJap}
-          className="squircle-press min-h-[44px] px-3.5 rounded-2xl bg-gradient-to-r from-[#9A3412] to-[#C2410C] text-white font-black text-xs shadow-sm flex items-center gap-1.5 shrink-0 cursor-pointer"
+          className="squircle-press min-h-[44px] px-4 rounded-2xl bg-[#8C3412] hover:bg-[#762B0E] text-white font-bold text-xs shadow-sm flex items-center gap-1.5 shrink-0 cursor-pointer"
         >
           <span>📿</span>
           <span>{isHi ? '108 जाप करें' : '108 Jaap'}</span>
         </button>
       </div>
 
-      {/* 1. TOP SHAREABLE DAILY DIVINE STATUS CARD (CENTERED DEITY IMAGE + DEDICATION + BLESSING + USER NAME) */}
-      <div className={`bg-gradient-to-br ${todayDeity.bgGradient} text-white rounded-[24px] p-3.5 sm:p-4 shadow-[0_10px_28px_rgba(0,0,0,0.16)] border border-amber-300/45 relative overflow-hidden`}>
-        <div className="flex items-center justify-between gap-2 mb-2.5">
-          <span className="text-[10px] sm:text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-400 text-stone-950 truncate">
+      {/* 1. TOP SHAREABLE DAILY DIVINE STATUS CARD (WITH WCAG AA SCRIM) */}
+      <div className={`bg-gradient-to-br ${todayDeity.bgGradient} text-white rounded-[20px] p-4 shadow-[0_8px_24px_rgba(28,18,12,0.14)] relative overflow-hidden`}>
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/25 via-black/30 to-black/55" />
+        <div className="relative z-10">
+        <div className="flex items-center justify-between gap-2 mb-3">
+          <span className="text-[11px] font-bold tracking-wide px-2.5 py-0.5 rounded-full bg-white/20 backdrop-blur-sm text-white border border-white/25 truncate">
             {isHi ? `शुभ ${dailySolution.weekdayNameHi}` : dailySolution.weekdayNameEn}
           </span>
-          <span className="text-[11px] sm:text-xs font-bold text-amber-200 truncate">
+          <span className="text-xs font-semibold text-white/90 truncate">
             — {suvicharAuthor}
           </span>
         </div>
 
         {/* Centered Complete Bhagwan Image */}
         <div className="flex flex-col items-center text-center">
-          <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-2xl overflow-hidden border-2 border-amber-300/90 shadow-lg bg-black/30 flex items-center justify-center">
+          <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-[18px] overflow-hidden border border-white/40 shadow-lg bg-black/25 flex items-center justify-center">
             <img
               src={todayDeity.imageSrc}
               alt={displayDeityName}
@@ -488,68 +491,48 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             />
           </div>
 
-          <h2 className="text-base sm:text-lg font-black text-white mt-2.5 leading-snug break-words">
+          <h2 className="text-lg font-extrabold text-white mt-2.5 leading-snug break-words">
             {todayDeity.icon} {displayDeityName}
           </h2>
-          <p className="text-[11px] sm:text-xs font-bold text-amber-100 mt-1 leading-relaxed max-w-sm">
+          <p className="text-xs font-semibold text-white/95 mt-1 leading-relaxed max-w-sm">
             {dedicationLine}
           </p>
-          <p className="text-[11px] sm:text-xs font-semibold text-amber-300 mt-0.5 leading-relaxed">
+          <p className="text-xs font-medium text-amber-100 mt-0.5 leading-relaxed">
             {blessingLine}
           </p>
         </div>
 
-        <div className="flex items-center gap-2 mt-3 pt-2.5 border-t border-white/15">
+        <div className="flex items-center gap-2 mt-3.5 pt-3 border-t border-white/20">
           <button
             type="button"
             onClick={handleShareSuvicharWhatsApp}
-            className="flex-1 min-h-[40px] py-1.5 px-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-black text-xs shadow-xs active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+            className="flex-1 min-h-[42px] py-2 px-3 rounded-xl bg-white text-stone-900 hover:bg-stone-100 font-bold text-xs shadow-xs active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
           >
-            <Share2 className="w-3.5 h-3.5" />
+            <Share2 className="w-3.5 h-3.5 text-[#8C3412]" />
             <span>{localize('स्टेटस शेयर', 'Share Status')}</span>
           </button>
           <button
             type="button"
             onClick={handleCopySuvichar}
-            className="min-h-[40px] py-1.5 px-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs border border-white/20 active:scale-95 transition-all cursor-pointer"
+            className="min-h-[42px] py-2 px-3.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs border border-white/25 active:scale-95 transition-all cursor-pointer"
           >
             {copiedSuvichar ? localize('✓ कॉपी', '✓ Copied') : localize('कॉपी', 'Copy')}
           </button>
           <button
             type="button"
             onClick={() => handleStartJaapDirect(displayDeityName, todayDeity.defaultMantraText)}
-            className="min-h-[40px] py-1.5 px-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-black text-xs active:scale-95 transition-all cursor-pointer"
+            className="min-h-[42px] py-2 px-3.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs border border-white/25 active:scale-95 transition-all cursor-pointer"
           >
             {localize('जपें', 'Chant')}
           </button>
         </div>
-      </div>
-
-      {/* 1.2 SACRED SADHANA STREAK (User side se jab jap active ho tabhi dikhega) */}
-      {isDailyJaapActive && (
-        <div className="flex items-center justify-between gap-2 px-1 animate-fadeIn">
-          <div className="w-full flex items-center justify-between px-3.5 py-2 rounded-2xl bg-gradient-to-r from-amber-500/20 via-orange-500/15 to-amber-500/20 border border-amber-400/80 shadow-2xs">
-            <div className="flex items-center gap-2">
-              <span className="text-base">{isCompletedToday ? '✅' : '🔥'}</span>
-              <span className="text-xs font-black text-amber-950">
-                {isCompletedToday
-                  ? (isHi ? 'आज का साधना जप पूर्ण हुआ' : "Today's Sadhana Done")
-                  : (isHi ? 'आज का आपका साधना जप बाकी है' : "Today's Sadhana Pending")}
-              </span>
-            </div>
-            <span className="text-xs font-black text-orange-900 bg-white/80 px-2.5 py-0.5 rounded-full border border-orange-200 shadow-2xs">
-              {isHi ? `${userProfile.dailyStreak || 1} दिन स्ट्रीक` : `${userProfile.dailyStreak || 1} Day Streak`}
-            </span>
-          </div>
         </div>
-      )}
+      </div>
 
       {/* ======================================================== */}
       {/* 🌟 2. USER'S PERSONALIZED DAILY SANATAN SOLUTION DASHBOARD */}
       {/* ======================================================== */}
-      <div className="bg-gradient-to-br from-[#FFFDF9] via-[#FFF9EE] to-[#FFF3DC] border-2 border-amber-400 rounded-3xl p-3.5 sm:p-4 shadow-md space-y-3 relative overflow-hidden">
-        {/* Subtle decorative glow */}
-        <div className="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-amber-400/20 blur-xl pointer-events-none" />
+      <div className="bg-white border border-stone-200/80 rounded-[20px] p-4 shadow-[0_2px_14px_rgba(92,48,16,0.05)] space-y-3 relative">
 
         {/* Top Header of the Daily Solution */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 border-b border-amber-200 pb-2.5 relative z-10">
@@ -698,40 +681,65 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
 
         {/* Duplicate unlock prompt removed — StructuredRashifalCards already renders the setup CTA above */}
 
-        {/* QUICK METRICS STRIP (NO ICONS, SIMPLE & COMPACT) */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 text-center relative z-10">
-          {/* 1. Shubh Rang */}
-          <div className="bg-white/95 border border-amber-200 rounded-xl py-1.5 px-2 shadow-2xs min-w-0">
-            <span className="text-[10px] text-stone-500 font-bold block">{isHi ? 'शुभ रंग' : 'Color'}</span>
-            <span className="font-black text-stone-900 text-[11px] sm:text-xs block leading-snug break-words mt-0.5">
-              {hasUserDetailsForKundali ? displayShortColor : (isHi ? '🔒 अनलॉक' : '🔒 Unlock')}
-            </span>
-          </div>
+        {/* QUICK METRICS STRIP — SYNCED WITH ACTIVE RASHI */}
+        {(() => {
+          const naamEntry = dailySolution.userNaamRashiHi
+            ? ALL_RASHIS_LIST.find((r) => dailySolution.userNaamRashiHi?.includes(r.nameHi.split('(')[0].trim()))
+            : undefined;
+          const janmaEntry = dailySolution.userRashiHi
+            ? ALL_RASHIS_LIST.find((r) => dailySolution.userRashiHi?.includes(r.nameHi.split('(')[0].trim()))
+            : undefined;
+          const activeForMetrics =
+            (selectedRashiNum ? ALL_RASHIS_LIST.find((r) => r.num === selectedRashiNum) : undefined) ||
+            (rashiBasis === 'naam' && naamEntry ? naamEntry : janmaEntry) ||
+            naamEntry ||
+            janmaEntry ||
+            ALL_RASHIS_LIST[0];
+          const syncedLuck = getActiveRashiLuck(activeForMetrics.num, getIstEpochDay());
+          return (
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center relative z-10">
+              {/* 1. Shubh Rang */}
+              <div className="bg-[#FAF7F2] border border-stone-200/70 rounded-[14px] py-2 px-2.5 min-w-0">
+                <span className="text-[11px] text-stone-500 font-semibold block">{isHi ? 'शुभ रंग' : 'Color'}</span>
+                <span className="font-bold text-stone-900 text-xs inline-flex items-center justify-center gap-1.5 leading-snug mt-0.5">
+                  {hasUserDetailsForKundali ? (
+                    <>
+                      <span
+                        className="w-2.5 h-2.5 rounded-full border border-black/15 shrink-0"
+                        style={{ backgroundColor: syncedLuck.colorHex }}
+                      />
+                      {isHi ? syncedLuck.colorHi : syncedLuck.colorEn}
+                    </>
+                  ) : (isHi ? '🔒 अनलॉक' : '🔒 Unlock')}
+                </span>
+              </div>
 
-          {/* 2. Bhagya Ank */}
-          <div className="bg-white/95 border border-amber-200 rounded-xl py-1.5 px-2 shadow-2xs min-w-0">
-            <span className="text-[10px] text-stone-500 font-bold block">{isHi ? 'भाग्य अंक' : 'Lucky #'}</span>
-            <span className="font-black text-stone-900 text-[11px] sm:text-xs block leading-snug break-words mt-0.5">
-              {hasUserDetailsForKundali ? dailySolution.luckyNumber : (isHi ? '🔒 अनलॉक' : '🔒 Unlock')}
-            </span>
-          </div>
+              {/* 2. Bhagya Ank */}
+              <div className="bg-[#FAF7F2] border border-stone-200/70 rounded-[14px] py-2 px-2.5 min-w-0">
+                <span className="text-[11px] text-stone-500 font-semibold block">{isHi ? 'भाग्य अंक' : 'Lucky #'}</span>
+                <span className="font-bold text-stone-900 text-xs block leading-snug mt-0.5">
+                  {hasUserDetailsForKundali ? syncedLuck.luckyNumber : (isHi ? '🔒 अनलॉक' : '🔒 Unlock')}
+                </span>
+              </div>
 
-          {/* 3. Shubh Muhurat */}
-          <div className="bg-white/95 border border-emerald-200 rounded-xl py-1.5 px-2 shadow-2xs min-w-0">
-            <span className="text-[10px] text-emerald-800 font-bold block">{isHi ? 'शुभ मुहूर्त' : 'Auspicious Time'}</span>
-            <span className="font-black text-emerald-950 text-[11px] sm:text-xs block leading-snug break-words mt-0.5">
-              {displayLuckyTime}
-            </span>
-          </div>
+              {/* 3. Shubh Muhurat */}
+              <div className="bg-emerald-50/60 border border-emerald-200/60 rounded-[14px] py-2 px-2.5 min-w-0">
+                <span className="text-[11px] text-emerald-800 font-semibold block">{isHi ? 'शुभ मुहूर्त' : 'Auspicious Time'}</span>
+                <span className="font-bold text-emerald-950 text-xs block leading-snug break-words mt-0.5">
+                  {displayLuckyTime}
+                </span>
+              </div>
 
-          {/* 4. Rahu Kaal */}
-          <div className="bg-white/95 border border-rose-200 rounded-xl py-1.5 px-2 shadow-2xs min-w-0">
-            <span className="text-[10px] text-rose-800 font-bold block">{isHi ? 'राहुकाल' : 'Rahu Kaal'}</span>
-            <span className="font-black text-rose-950 text-[11px] sm:text-xs block leading-snug break-words mt-0.5">
-              {displayRahuKaal}
-            </span>
-          </div>
-        </div>
+              {/* 4. Rahu Kaal */}
+              <div className="bg-rose-50/60 border border-rose-200/60 rounded-[14px] py-2 px-2.5 min-w-0">
+                <span className="text-[11px] text-rose-800 font-semibold block">{isHi ? 'राहुकाल' : 'Rahu Kaal'}</span>
+                <span className="font-bold text-rose-950 text-xs block leading-snug break-words mt-0.5">
+                  {displayRahuKaal}
+                </span>
+              </div>
+            </div>
+          );
+        })()}
 
         {isRashifalExpanded && (
           <>
@@ -1237,14 +1245,14 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
       {/* ======================================================== */}
       <div className="space-y-2 pt-1">
         <div className="flex items-center justify-between px-1">
-          <span className="text-xs font-black tracking-wide text-stone-700 uppercase">
+          <span className="text-xs font-extrabold tracking-wide text-stone-700 uppercase">
             {localize('साधना संग्रह', 'Explore')}
           </span>
           {onOpenMudra && (
             <button
               type="button"
               onClick={onOpenMudra}
-              className="min-h-[44px] min-w-[44px] text-xs font-bold text-purple-900 bg-purple-50 hover:bg-purple-100 active:scale-95 px-3.5 py-2 rounded-full border border-purple-200/80 flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
+              className="min-h-[40px] text-xs font-bold text-[#8C3412] bg-[#B47616]/10 hover:bg-[#B47616]/18 active:scale-95 px-3.5 py-1.5 rounded-full flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
             >
               <span>🖐️</span>
               <span>{localize('मुद्रा', 'Mudras')}</span>
@@ -1258,12 +1266,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               key={p.id}
               type="button"
               onClick={p.onClick}
-              className={`aastha-glass-card squircle-press min-h-[82px] rounded-3xl p-2.5 ${p.accentBorder} flex flex-col items-center justify-center gap-1.5 cursor-pointer`}
+              className="bg-white border border-stone-200/75 shadow-[0_2px_10px_rgba(92,48,16,0.04)] squircle-press min-h-[86px] rounded-[18px] p-2.5 flex flex-col items-center justify-center gap-1.5 cursor-pointer"
             >
-              <span className={`w-10 h-10 rounded-2xl ${p.iconBg} text-lg flex items-center justify-center shadow-2xs`}>
+              <span className="w-10 h-10 rounded-[14px] bg-[#FAF7F2] border border-[#8C3412]/10 text-xl flex items-center justify-center">
                 {p.icon}
               </span>
-              <span className="text-[0.6875rem] font-extrabold text-stone-900 truncate w-full text-center">
+              <span className="text-xs font-bold text-stone-800 truncate w-full text-center">
                 {p.title}
               </span>
             </button>

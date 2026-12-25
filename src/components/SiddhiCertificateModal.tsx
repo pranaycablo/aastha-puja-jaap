@@ -1,4 +1,4 @@
-﻿import React from 'react';
+﻿import React, { useState } from 'react';
 import { UserProfile, MantraItem } from '../types';
 import { DEITY_CONFIG, DEITY_CONFIG_EN } from '../data/mantraDatabase';
 import { getTranslations } from '../utils/i18n';
@@ -29,6 +29,8 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
     year: 'numeric'
   });
 
+  const [copiedMsg, setCopiedMsg] = useState<string>('');
+
   const handleShare = () => {
     const text = lang === 'hi'
       ? `🚩 आस्था सिद्धि प्रमाण पत्र 🚩\nनाम: ${userProfile.name}\nगोत्र: ${userProfile.gotra}\nइष्टदेव: ${deityLabel}\nमंत्र: ${mantra.text}\nसंपन्न माला: ${completedMalas} (${completedMalas * 108} जाप)\nतिथि: ${currentDate}\n\nआस्था : पूजा जाप ऐप द्वारा प्रमाणित 🔱`
@@ -41,13 +43,16 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
       }).catch(() => {});
     } else {
       navigator.clipboard?.writeText(text);
-      alert(lang === 'hi' ? 'प्रमाण पत्र विवरण कॉपी हो गया है! अब आप व्हाट्सएप पर शेयर कर सकते हैं।' : 'Certificate details copied! You can now paste and share on WhatsApp.');
+      setCopiedMsg(lang === 'hi' ? 'प्रमाण पत्र विवरण कॉपी हो गया है! अब आप व्हाट्सएप पर शेयर कर सकते हैं।' : 'Certificate details copied! You can now paste and share on WhatsApp.');
+      setTimeout(() => setCopiedMsg(''), 3500);
     }
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
-      <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl border-4 border-amber-500/80 shadow-2xl p-5 sm:p-7 relative overflow-hidden flex flex-col text-center">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] overflow-y-auto bg-[#FAF7F2] flex flex-col items-center w-full h-full p-3 sm:p-5 pb-[max(1.5rem,env(safe-area-inset-bottom,0px))] select-none animate-fadeIn">
+      <div className="bg-[#FFFDF9] w-full max-w-lg mx-auto my-auto rounded-3xl border-2 border-amber-400/80 shadow-xl p-5 sm:p-7 relative flex flex-col text-center">
         {/* Background Auspicious Watermark */}
         <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none text-9xl">
           🕉️
@@ -65,12 +70,18 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
         <div className="border-2 border-dashed border-amber-600/50 p-4 sm:p-5 rounded-2xl bg-gradient-to-b from-amber-50/60 via-orange-50/30 to-amber-50/60">
           {/* Header with Satvik App Logo Emblem */}
           <div className="text-center mb-3 flex flex-col items-center">
-            <div className="w-14 h-14 rounded-2xl p-0.5 bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-500 shadow-md ring-2 ring-yellow-200/90 mb-1.5">
-              <img
-                src="/logo.png?v=5"
-                alt="Aastha Logo"
-                className="w-full h-full object-contain rounded-2xl drop-shadow-md"
+            <div className="relative mb-1.5">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-3 rounded-full bg-[radial-gradient(circle,rgba(254,240,138,0.85)_0%,rgba(245,158,11,0.4)_50%,transparent_75%)] blur-sm"
               />
+              <div className="relative w-14 h-14 rounded-2xl p-[1.5px] bg-gradient-to-tr from-yellow-100 via-amber-400 to-orange-500 shadow-[0_0_22px_rgba(251,191,36,0.8)]">
+                <img
+                  src="/logo.png?v=6"
+                  alt="Aastha Logo"
+                  className="w-full h-full object-contain rounded-[14px]"
+                />
+              </div>
             </div>
             <h2 className="text-xl sm:text-2xl font-bold font-sanskrit text-orange-950 mt-0.5">
               {t.certTitle}
@@ -157,6 +168,11 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
           </button>
         </div>
       </div>
+      {copiedMsg && (
+        <div className="fixed bottom-20 left-1/2 -translate-x-1/2 z-[120] max-w-[90vw] px-4 py-2.5 rounded-xl text-xs font-bold shadow-lg bg-emerald-700 text-white border border-emerald-500">
+          {copiedMsg}
+        </div>
+      )}
     </div>
   );
 };

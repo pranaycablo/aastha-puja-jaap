@@ -129,7 +129,9 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-md animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] flex items-center justify-center p-2 sm:p-4 bg-black/80 animate-fadeIn">
       <div className="relative w-full max-w-2xl bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF5E5] rounded-3xl shadow-2xl border-2 border-amber-400 h-full flex flex-col overflow-hidden text-stone-900">
         
         {/* MODAL HEADER */}
@@ -144,15 +146,16 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
               </h2>
               <p className="text-xs text-amber-100/90 font-bold">
                 {isHi
-                  ? '31 सिद्ध यन्त्र • दैनिक कागज पर निर्माण विधि • धारण व स्थापना'
-                  : '31 Vedic, Tantrik & Daivik Yantras with Daily Drawing Vidhi'}
+                  ? `${SACRED_YANTRAS_COLLECTION.length} सिद्ध यन्त्र • दैनिक कागज पर निर्माण विधि • धारण व स्थापना`
+                  : `${SACRED_YANTRAS_COLLECTION.length} Vedic, Tantrik & Daivik Yantras with Daily Drawing Vidhi`}
               </p>
             </div>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 active:scale-95 flex items-center justify-center text-white transition-all cursor-pointer"
+            aria-label="Close"
+            className="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 active:scale-95 flex items-center justify-center text-white transition-all cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -421,7 +424,7 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
             {/* Category Filter Pills */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
               {[
-                { id: 'all', label: isHi ? 'सभी (31)' : 'All (31)' },
+                { id: 'all', label: isHi ? `सभी (${SACRED_YANTRAS_COLLECTION.length})` : `All (${SACRED_YANTRAS_COLLECTION.length})` },
                 { id: 'grah', label: isHi ? '🪐 नवग्रह यन्त्र' : 'Navagraha' },
                 { id: 'devi', label: isHi ? '🌸 देवी यन्त्र' : 'Devi Yantras' },
                 { id: 'devta', label: isHi ? '🔱 देवता यन्त्र' : 'Devta Yantras' },
@@ -503,13 +506,13 @@ export const SacredYantraMahakoshModal: React.FC<SacredYantraMahakoshModalProps>
         {/* MODAL FOOTER */}
         <div className="px-4 py-2.5 bg-amber-100/70 border-t border-amber-300/80 flex items-center justify-between text-[11px] text-amber-950 font-bold shrink-0">
           <span>🚩 शास्त्र सम्मत सिद्ध यन्त्र महाकोश</span>
-          <span>आस्था पूजा व जाप</span>
+          <span>आस्था : पूजा जाप</span>
         </div>
 
         {/* FULLSCREEN YANTRA DARSHAN / ZOOM MODAL */}
         {showDarshanModal && activeYantra && (
-          <div className="fixed inset-0 z-60 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
-            <div className="relative w-full max-w-lg bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF5E5] rounded-3xl border-3 border-amber-400 p-4 sm:p-6 shadow-2xl flex flex-col items-center gap-3.5 text-stone-900">
+          <div className="fixed inset-0 z-[110] bg-[#FAF7F2] flex flex-col items-center justify-center w-full h-full p-3 sm:p-5 overflow-y-auto animate-fadeIn">
+            <div className="relative w-full max-w-lg mx-auto my-auto bg-white rounded-3xl border border-stone-200 p-4 sm:p-6 shadow-xl flex flex-col items-center gap-3.5 text-stone-900">
               <button
                 type="button"
                 onClick={() => setShowDarshanModal(false)}
