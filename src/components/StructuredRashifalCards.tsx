@@ -193,6 +193,88 @@ const MOOLANK_META: Record<number, Omit<MoolankMeta, 'morning' | 'afternoon' | '
     action: [{ hi: 'हनुमान जी को चमेली का तेल या प्रणाम अर्पित करें।', en: 'Offer a calm prayer to Lord Hanuman today.' }, { hi: 'जरूरतमंद मित्र की हौसला-अफजाई करें।', en: 'Encourage a friend who needs support.' }] }
 };
 
+interface TarotCardEntry {
+  card: string;
+  colorHi: string;
+  colorEn: string;
+  colorHex: string;
+  num: number;
+  summaryHi: string;
+  summaryEn: string;
+  careerHi: string;
+  careerEn: string;
+  loveHi: string;
+  loveEn: string;
+  healthHi: string;
+  healthEn: string;
+}
+
+const TAROT_DAILY_DECK: TarotCardEntry[] = [
+  { card: 'Ace of Swords', colorHi: 'ऑलिव ग्रीन', colorEn: 'Olive Green', colorHex: '#4D7C0F', num: 5,
+    summaryHi: 'धैर्य रखने और पहले किए गए कामों के नतीजों का आकलन करने का दिन है। अपनी मेहनत पर पूरा भरोसा रखें।',
+    summaryEn: 'A day for patience and reviewing the results of past efforts. Trust your steady work.',
+    careerHi: 'बड़े प्रोजेक्ट के अंतिम परिणाम में थोड़ा इंतजार संभव है। कार्यशैली में सुधार के लिए अच्छा समय है।',
+    careerEn: 'Major projects may need a little more patience. A good time to refine your workflow.',
+    loveHi: 'रिश्ते मजबूत बनाने के लिए साथी को समय दें और शांत मन से बातचीत करें।',
+    loveEn: 'Give time and calm attention to your partner to deepen trust.',
+    healthHi: 'लगातार मेहनत से थकान हो सकती है। काम के बीच आराम और पौष्टिक आहार लें।',
+    healthEn: 'Continuous effort may bring fatigue. Rest between tasks and eat nourishing food.' },
+  { card: 'The Sun', colorHi: 'सुनहरा पीला', colorEn: 'Golden Yellow', colorHex: '#CA8A04', num: 1,
+    summaryHi: 'आज स्पष्टता और सकारात्मक ऊर्जा बनी रहेगी। रुके कामों में आत्मविश्वास से आगे बढ़ें।',
+    summaryEn: 'Clarity and warm optimism stay strong today. Move ahead confidently on pending plans.',
+    careerHi: 'आपकी मेहनत की सराहना हो सकती है। नई शुरुआत व प्रस्तुति के लिए अनुकूल दिन है।',
+    careerEn: 'Honest effort draws appreciation. A favorable day for fresh starts and presentations.',
+    loveHi: 'घर-परिवार में खुलकर हँसी-खुशी साझा होगी। आपसी अपनापन बढ़ेगा।',
+    loveEn: 'Openness and warmth brighten family moments today.',
+    healthHi: 'ऊर्जा अच्छी रहेगी। सुबह की ताज़ी हवा व पानी से तरोताज़ा महसूस करेंगे।',
+    healthEn: 'Energy feels buoyant—fresh morning air and hydration keep you balanced.' },
+  { card: 'The Star', colorHi: 'आसमानी नीला', colorEn: 'Sky Blue', colorHex: '#0284C7', num: 7,
+    summaryHi: 'मन में नई आशा और शांति का संचार होगा। पुराने तनाव से बाहर निकलने के लिए अच्छा दिन है।',
+    summaryEn: 'Calm hope and quiet clarity return today. Good day to release older stress.',
+    careerHi: 'रचनात्मक सोच और दीर्घकालिक योजना बनाने में सफलता मिल सकती है।',
+    careerEn: 'Creative thinking and long-term planning flow smoothly.',
+    loveHi: 'सहयोग और कोमल शब्दों से रिश्तों में नया विश्वास जगेगा।',
+    loveEn: 'Gentle words and steady support rebuild quiet trust.',
+    healthHi: 'पर्याप्त नींद व हल्का ध्यान मन को संतुलित रखेगा।',
+    healthEn: 'Sound sleep and calm breathing keep your mind steady.' },
+  { card: 'Wheel of Fortune', colorHi: 'केसरिया', colorEn: 'Saffron', colorHex: '#EA580C', num: 3,
+    summaryHi: 'बदलाव को सहज भाव से स्वीकार करें। नए अवसर सही समय पर सामने आ सकते हैं।',
+    summaryEn: 'Welcome change calmly—fresh opportunities arrive at the right moment.',
+    careerHi: 'लचीलापन दिखाने से नए संपर्क व अवसर लाभदायक हो सकते हैं।',
+    careerEn: 'Staying adaptable helps new contacts and openings turn productive.',
+    loveHi: 'पुरानी बातों को छोड़कर आज के अच्छे पलों को महत्व दें।',
+    loveEn: 'Let go of yesterday and enjoy today’s shared moments.',
+    healthHi: 'दिनचर्या बदलती लगे तो भोजन और आराम का समय नियमित रखें।',
+    healthEn: 'Keep meal and rest times steady even on a busy schedule.' },
+  { card: 'Strength', colorHi: 'लाल', colorEn: 'Red', colorHex: '#DC2626', num: 8,
+    summaryHi: 'शांत आत्मविश्वास और धैर्य आपकी सबसे बड़ी ताकत है। जल्दबाज़ी से बचकर चलें।',
+    summaryEn: 'Quiet confidence and patience are your greatest strengths today.',
+    careerHi: 'चुनौतीपूर्ण काम को संतुलन और समझदारी से संभाल पाएंगे।',
+    careerEn: 'You can navigate demanding responsibilities with calm poise.',
+    loveHi: 'विनम्रता और समझदारी से संवेदनशील बातचीत आसान होगी।',
+    loveEn: 'Patience and kindness make sensitive talks easier.',
+    healthHi: 'हल्के व्यायाम व संतुलित आहार से सहनशक्ति बनी रहेगी।',
+    healthEn: 'Gentle movement and balanced meals support steady stamina.' },
+  { card: 'The Hermit', colorHi: 'सफेद', colorEn: 'White', colorHex: '#64748B', num: 9,
+    summaryHi: 'थोड़ा समय एकांत में सोचकर निर्णय लेने के लिए अच्छा दिन है। अनुभव काम आएगा।',
+    summaryEn: 'A thoughtful pause helps you choose wisely today. Lean on experience.',
+    careerHi: 'समीक्षा, अध्ययन और बारीकी वाले कामों में उत्कृष्ट परिणाम मिलेंगे।',
+    careerEn: 'Review, study, and detail-oriented tasks go especially well.',
+    loveHi: 'साथी को अपनी सोच शांति से समझाएं और उनका दृष्टिकोण सुनें।',
+    loveEn: 'Share your thoughts gently and listen with an open heart.',
+    healthHi: 'आँखों और मन को स्क्रीन से छोटा विराम दें।',
+    healthEn: 'Give your mind and eyes a quiet break from screens.' },
+  { card: 'The Empress', colorHi: 'पन्ना हरा', colorEn: 'Emerald Green', colorHex: '#059669', num: 6,
+    summaryHi: 'देखभाल, सृजन और घर की खुशियों से मन संतुष्ट रहेगा। स्थिर प्रगति के संकेत हैं।',
+    summaryEn: 'Care, creativity, and home comfort bring deep satisfaction today.',
+    careerHi: 'सेवा, डिज़ाइन और टीम प्रबंधन से जुड़े प्रयास फलदायी रहेंगे।',
+    careerEn: 'Design, care, and team efforts yield steady rewards.',
+    loveHi: 'परिवार और जीवनसाथी के साथ स्नेहपूर्ण समय बीतेगा।',
+    loveEn: 'Warm, affectionate moments enrich home life.',
+    healthHi: 'घर का सादा और ताज़ा भोजन स्वास्थ्य के लिए उत्तम रहेगा।',
+    healthEn: 'Simple, fresh home-cooked meals keep you feeling light.' }
+];
+
 function getLocalDayOfYear(d: Date): number {
   const start = new Date(d.getFullYear(), 0, 0);
   const diff = d.getTime() - start.getTime();
@@ -270,6 +352,7 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
   const numProf = numMeta.profession[(istEpochDay + selectedNum) % numMeta.profession.length];
   const numLove = numMeta.love[(istEpochDay + selectedNum + 1) % numMeta.love.length];
   const numAction = numMeta.action[(istEpochDay + selectedNum) % numMeta.action.length];
+  const tarot = TAROT_DAILY_DECK[(istEpochDay + rIdx * 3) % TAROT_DAILY_DECK.length];
 
   return (
     <div className="space-y-3 text-xs relative z-10">
@@ -331,7 +414,48 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
         </div>
       </div>
 
-      {/* 2. ANK BHAVISHYAFAL (DAILY NON-REPEATING 1–9) */}
+      {/* 2. TAROT RASHIFAL (DAILY CARD, ORIGINAL COPY) */}
+      <div className="bg-white/95 border border-emerald-200 rounded-2xl p-3 space-y-2.5 shadow-2xs">
+        <div className="flex items-center justify-between flex-wrap gap-1 border-b border-emerald-100 pb-2">
+          <div>
+            <strong className="text-emerald-950 font-black text-sm block leading-snug">
+              {localize('टैरो राशिफल', 'Tarot Horoscope')}
+            </strong>
+            <span className="text-[11px] text-stone-600 font-bold">
+              {localize(`कार्ड - ${tarot.card}`, `Card - ${tarot.card}`)}
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5 flex-wrap text-[10px] font-black text-emerald-950">
+            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200">
+              <span
+                className="w-2.5 h-2.5 rounded-full border border-black/15 shrink-0"
+                style={{ backgroundColor: tarot.colorHex }}
+              />
+              {localize(`लकी कलर - ${tarot.colorHi}`, `Lucky Color - ${tarot.colorEn}`)}
+            </span>
+            <span className="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200">
+              {localize(`लकी नंबर - ${tarot.num}`, `Lucky Number - ${tarot.num}`)}
+            </span>
+          </div>
+        </div>
+        <div className="space-y-1.5 text-[12px] leading-relaxed text-stone-800">
+          <p>{localize(tarot.summaryHi, tarot.summaryEn)}</p>
+          <p>
+            <strong className="text-emerald-900 font-black">{localize('करियर- ', 'Career - ')}</strong>
+            {localize(tarot.careerHi, tarot.careerEn)}
+          </p>
+          <p>
+            <strong className="text-pink-800 font-black">{localize('लव- ', 'Love - ')}</strong>
+            {localize(tarot.loveHi, tarot.loveEn)}
+          </p>
+          <p>
+            <strong className="text-blue-800 font-black">{localize('हेल्थ- ', 'Health - ')}</strong>
+            {localize(tarot.healthHi, tarot.healthEn)}
+          </p>
+        </div>
+      </div>
+
+      {/* 3. ANK BHAVISHYAFAL (DAILY NON-REPEATING 1–9) */}
       <div className="bg-white/95 border border-purple-200 rounded-2xl p-3 space-y-2.5 shadow-2xs">
         <div className="border-b border-purple-100 pb-2">
           <strong className="text-purple-950 font-black text-sm block leading-snug">
