@@ -328,8 +328,8 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
                 <div
                   className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-150 ${
                     isActive
-                      ? 'bg-[#8C3412] text-white shadow-[0_6px_18px_rgba(140,52,18,0.38)] ring-4 ring-[#FAF7F2] scale-105'
-                      : 'bg-gradient-to-b from-[#A63A14] to-[#8C3412] text-white shadow-[0_4px_12px_rgba(140,52,18,0.28)] ring-4 ring-[#FAF7F2]'
+                      ? 'bg-gradient-to-br from-[#F59E0B] via-[#D97706] to-[#B45309] text-white shadow-[0_6px_18px_rgba(245,158,11,0.45)] ring-4 ring-[#5C1408] scale-105'
+                      : 'bg-gradient-to-b from-[#C2410C] to-[#8C260C] text-white shadow-[0_4px_14px_rgba(0,0,0,0.35)] ring-2 ring-amber-300/70'
                   }`}
                 >
                   <MalaCenterIcon active={true} />
@@ -337,7 +337,7 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
 
                 <span
                   className={`mt-1 text-[11px] font-bold tracking-tight leading-none ${
-                    isActive ? 'text-[#8C3412]' : 'text-[#665E57]'
+                    isActive ? 'text-white' : 'text-amber-200'
                   }`}
                 >
                   {item.label}
@@ -346,30 +346,25 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
             );
           }
 
-          // STANDARD APPLE-GRADE TAB BUTTONS (>= 44px touch height)
+          // STANDARD SACRED TAB BUTTONS (>= 44px touch height)
           return (
             <button
               key={item.id}
               type="button"
               aria-label={item.label}
               onClick={() => handleTabClick(item.id)}
-              className="flex-1 min-h-[46px] flex flex-col items-center justify-center gap-0.5 px-1 rounded-2xl transition-colors duration-150 relative group active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8C3412]/40 touch-manipulation"
+              className="flex-1 min-h-[46px] flex flex-col items-center justify-center gap-0.5 px-1 rounded-2xl transition-colors duration-150 relative group active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300/60 touch-manipulation"
               aria-current={isActive ? 'page' : undefined}
             >
               {isActive && (
-                <div className="w-6 h-0.5 rounded-full bg-[#8C3412] absolute top-0.5" />
+                <div className="w-6 h-0.5 rounded-full bg-amber-300 absolute top-0.5" />
               )}
 
-              {/* Icon Container with clean color swap (no harsh glow) */}
-              <div
-                className={`relative z-10 flex items-center justify-center h-6 transition-transform ${
-                  isActive ? 'scale-105 text-[#8C3412]' : 'text-[#78716C]'
-                }`}
-                style={isActive ? { filter: 'invert(20%) sepia(79%) saturate(1893%) hue-rotate(358deg) brightness(80%) contrast(94%)' } : { filter: 'invert(46%) sepia(7%) saturate(260%) hue-rotate(15deg) brightness(86%) contrast(86%)' }}
-              >
-                {renderIcon(item.id, false)}
+              {/* Icon Container with crisp gold/white state */}
+              <div className="relative z-10 flex items-center justify-center h-6">
+                {renderIcon(item.id, isActive)}
                 {item.badge && item.badge > 0 && (
-                  <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#FAF7F2]">
+                  <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[#DC2626] text-white text-[10px] font-bold leading-none flex items-center justify-center ring-2 ring-[#5C1408]">
                     {item.badge}
                   </span>
                 )}
@@ -378,8 +373,8 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
               <span
                 className={`text-[11px] leading-none tracking-tight ${
                   isActive
-                    ? 'font-bold text-[#8C3412]'
-                    : 'font-semibold text-[#665E57]'
+                    ? 'font-bold text-white'
+                    : 'font-semibold text-amber-200/90'
                 }`}
               >
                 {item.label}

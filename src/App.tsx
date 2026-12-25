@@ -1136,7 +1136,7 @@ export const App: React.FC = () => {
       onSelectLanguage={handleSelectPreferredLanguage}
     >
       <NetworkGuard>
-      <div className="min-h-[100dvh] bg-[#FAF7F2] flex flex-col justify-between text-stone-900 select-none pt-[calc(var(--aastha-header-h)+env(safe-area-inset-top,0px))] pb-[calc(var(--aastha-bottombar-h)+env(safe-area-inset-bottom,0px))]">
+      <div className="min-h-[100dvh] aastha-canvas-bg flex flex-col justify-between text-[#2A120A] select-none pt-[calc(var(--aastha-header-h)+env(safe-area-inset-top,0px))] pb-[calc(var(--aastha-bottombar-h)+env(safe-area-inset-bottom,0px))]">
         {/* Divine Header with Daily Streak, Language Toggle, Profile */}
         <Header
           userProfile={userProfile}

@@ -9,12 +9,12 @@ const config: CapacitorConfig = {
   },
   android: {
     allowMixedContent: false,
-    backgroundColor: '#FAF7F2'
+    backgroundColor: '#FFF5E4'
   },
   plugins: {
     SystemBars: {
       insetsHandling: 'disable',
-      style: 'LIGHT'
+      style: 'DARK'
     }
   }
 };

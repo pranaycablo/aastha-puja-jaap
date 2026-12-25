@@ -432,11 +432,11 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
 
   return (
     <div
-      className="w-full max-w-lg mx-auto flex flex-col px-3.5 pt-3 select-none animate-fadeIn space-y-3.5 overflow-x-hidden bg-[#FAF7F2]"
+      className="w-full max-w-lg mx-auto flex flex-col px-3.5 pt-3 select-none animate-fadeIn space-y-3.5 overflow-x-hidden"
       style={{ paddingBottom: 'calc(1.25rem + var(--admob-banner-height, 0px))' }}
     >
-      {/* 0. APPLE-GRADE HERO GREETING & 1-TAP DAILY 108 JAAP BAR */}
-      <div className="bg-white border border-stone-200/75 rounded-[20px] px-4 py-3 shadow-[0_2px_12px_rgba(92,48,16,0.04)] flex items-center justify-between gap-3">
+      {/* 0. SACRED GRADIENT HERO GREETING & 1-TAP DAILY 108 JAAP BAR */}
+      <div className="aastha-card rounded-[20px] px-4 py-3 flex items-center justify-between gap-3">
         <div className="min-w-0">
           <div className="flex items-center gap-1.5">
             <span className="text-[11px] font-bold text-[#9A5B0C] tracking-wide">
@@ -461,7 +461,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         <button
           type="button"
           onClick={onOpenJap}
-          className="squircle-press min-h-[44px] px-4 rounded-2xl bg-[#8C3412] hover:bg-[#762B0E] text-white font-bold text-xs shadow-sm flex items-center gap-1.5 shrink-0 cursor-pointer"
+          className="squircle-press min-h-[44px] px-4 rounded-2xl aastha-btn-primary font-bold text-xs flex items-center gap-1.5 shrink-0 cursor-pointer"
         >
           <span>📿</span>
           <span>{isHi ? '108 जाप करें' : '108 Jaap'}</span>
@@ -532,7 +532,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
       {/* ======================================================== */}
       {/* 🌟 2. USER'S PERSONALIZED DAILY SANATAN SOLUTION DASHBOARD */}
       {/* ======================================================== */}
-      <div className="bg-white border border-stone-200/80 rounded-[20px] p-4 shadow-[0_2px_14px_rgba(92,48,16,0.05)] space-y-3 relative">
+      <div className="aastha-card rounded-[20px] p-4 space-y-3 relative">
 
         {/* Top Header of the Daily Solution */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 border-b border-amber-200 pb-2.5 relative z-10">
@@ -1266,12 +1266,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               key={p.id}
               type="button"
               onClick={p.onClick}
-              className="bg-white border border-stone-200/75 shadow-[0_2px_10px_rgba(92,48,16,0.04)] squircle-press min-h-[86px] rounded-[18px] p-2.5 flex flex-col items-center justify-center gap-1.5 cursor-pointer"
+              className="aastha-card squircle-press min-h-[86px] rounded-[18px] p-2.5 flex flex-col items-center justify-center gap-1.5 cursor-pointer"
             >
-              <span className="w-10 h-10 rounded-[14px] bg-[#FAF7F2] border border-[#8C3412]/10 text-xl flex items-center justify-center">
+              <span className="w-10 h-10 rounded-[14px] aastha-icon-well text-xl flex items-center justify-center">
                 {p.icon}
               </span>
-              <span className="text-xs font-bold text-stone-800 truncate w-full text-center">
+              <span className="text-xs font-bold text-[#2A120A] truncate w-full text-center">
                 {p.title}
               </span>
             </button>
