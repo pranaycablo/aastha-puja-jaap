@@ -85,6 +85,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
   const isHi = !isEn;
   const [activeDailyTab, setActiveDailyTab] = useState<DailySolutionTab>('overview');
   const [selectedRashiNum, setSelectedRashiNum] = useState<number | undefined>(undefined);
+  const [rashiBasis, setRashiBasis] = useState<'naam' | 'janma'>('naam');
   const [showAllRashiStrip, setShowAllRashiStrip] = useState(false);
   const [isRashifalExpanded, setIsRashifalExpanded] = useState(false);
   const [rashifalAdKey, setRashifalAdKey] = useState(0);
@@ -588,25 +589,71 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
           </div>
         </div>
 
-        {/* DIRECTLY VISIBLE NEWSPAPER-STYLE RASHIFAL + ANK BHAVISHYAFAL (NO EXTRA CLICK) */}
-        <StructuredRashifalCards
-          hasUserDetails={Boolean(userProfile?.name?.trim()) && hasUserDetailsForKundali}
-          onOpenProfileSetup={onOpenProfileSetup}
-          displayRashi={displayRashi}
-          rashiNum={
-            selectedRashiNum ||
-            ALL_RASHIS_LIST.find((r) => dailySolution.userRashiHi?.includes(r.nameHi))?.num ||
-            1
-          }
-          displayDate={displayDate}
-          weekdayNameHi={dailySolution.weekdayNameHi}
-          weekdayNameEn={dailySolution.weekdayNameEn}
-          displayShortColor={displayShortColor}
-          luckyNumber={dailySolution.luckyNumber}
-          luckyColorHex={dailySolution.luckyColorHex}
-          defaultMoolank={dailySolution.moolank || 1}
-          dailyActionHi={dailySolution.dailyDaanSevaHi}
-        />
+        {/* 1-TAP NAAM RASHI vs JANMA RASHI SWITCHER (DEFAULTS TO NAAM RASHI LIKE NEWSPAPERS) */}
+        {(() => {
+          const naamRashiEntry = dailySolution.userNaamRashiHi
+            ? ALL_RASHIS_LIST.find((r) => dailySolution.userNaamRashiHi?.includes(r.nameHi.split('(')[0].trim()))
+            : undefined;
+          const janmaRashiEntry = dailySolution.userRashiHi
+            ? ALL_RASHIS_LIST.find((r) => dailySolution.userRashiHi?.includes(r.nameHi.split('(')[0].trim()))
+            : undefined;
+          const activeEntry =
+            (selectedRashiNum ? ALL_RASHIS_LIST.find((r) => r.num === selectedRashiNum) : undefined) ||
+            (rashiBasis === 'naam' && naamRashiEntry ? naamRashiEntry : janmaRashiEntry) ||
+            naamRashiEntry ||
+            janmaRashiEntry ||
+            ALL_RASHIS_LIST[0];
+          const activeDisplayRashi = isHi
+            ? `${activeEntry.nameHi} (${activeEntry.nameEn})`
+            : activeEntry.nameEn;
+
+          return (
+            <>
+              {hasUserDetailsForKundali && naamRashiEntry && janmaRashiEntry && naamRashiEntry.num !== janmaRashiEntry.num && !selectedRashiNum && (
+                <div className="flex items-center gap-1.5 flex-wrap relative z-10 text-[11px]">
+                  <button
+                    type="button"
+                    onClick={() => setRashiBasis('naam')}
+                    className={`px-2.5 py-1 rounded-full font-black border transition-all cursor-pointer ${
+                      rashiBasis === 'naam'
+                        ? 'bg-orange-700 text-white border-orange-800 shadow-2xs'
+                        : 'bg-white text-orange-950 border-amber-300 hover:bg-amber-50'
+                    }`}
+                  >
+                    {isHi ? `नाम राशि: ${naamRashiEntry.nameHi}` : `Name Sign: ${naamRashiEntry.nameEn}`}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setRashiBasis('janma')}
+                    className={`px-2.5 py-1 rounded-full font-black border transition-all cursor-pointer ${
+                      rashiBasis === 'janma'
+                        ? 'bg-orange-700 text-white border-orange-800 shadow-2xs'
+                        : 'bg-white text-orange-950 border-amber-300 hover:bg-amber-50'
+                    }`}
+                  >
+                    {isHi ? `जन्म राशि: ${janmaRashiEntry.nameHi}` : `Moon Sign: ${janmaRashiEntry.nameEn}`}
+                  </button>
+                </div>
+              )}
+
+              {/* DIRECTLY VISIBLE NEWSPAPER-STYLE RASHIFAL + TAROT + ANK BHAVISHYAFAL */}
+              <StructuredRashifalCards
+                hasUserDetails={Boolean(userProfile?.name?.trim()) && hasUserDetailsForKundali}
+                onOpenProfileSetup={onOpenProfileSetup}
+                displayRashi={activeDisplayRashi}
+                rashiNum={activeEntry.num}
+                displayDate={displayDate}
+                weekdayNameHi={dailySolution.weekdayNameHi}
+                weekdayNameEn={dailySolution.weekdayNameEn}
+                displayShortColor={displayShortColor}
+                luckyNumber={dailySolution.luckyNumber}
+                luckyColorHex={dailySolution.luckyColorHex}
+                defaultMoolank={dailySolution.moolank || 1}
+                dailyActionHi={dailySolution.dailyDaanSevaHi}
+              />
+            </>
+          );
+        })()}
 
         {/* 12 RASHI SELECTOR STRIP — only visible when user clicks 'राशि चुनें' */}
         {hasUserDetailsForKundali && showAllRashiStrip && (
