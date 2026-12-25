@@ -14,24 +14,41 @@ const DEFAULT_TARGETS = [
   'public/data/scriptures/samkhya_darshana/chapter_1.json',
   'public/data/scriptures/brahma_purana/chapter_1.json'
 ];
+const CONCURRENCY = Math.max(1, Math.min(8, parseInt(process.env.TRANSLATION_CONCURRENCY || '3', 10) || 3));
 
 const sha1Short = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
 
+const memCache = new Map();
+
+function writeJsonAtomic(absPath, obj) {
+  const tmpPath = `${absPath}.tmp`;
+  fs.writeFileSync(tmpPath, JSON.stringify(obj, null, 2) + '\n', 'utf8');
+  fs.renameSync(tmpPath, absPath);
+}
+
 async function translateText(text, tl) {
+  const cacheKey = `${tl}:${sha1Short(text)}`;
+  if (memCache.has(cacheKey)) return memCache.get(cacheKey);
+
   const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=sa&tl=${tl}&dt=t&q=${encodeURIComponent(text)}`;
-  for (let attempt = 0; attempt < 2; attempt++) {
-    if (attempt > 0) await new Promise((r) => setTimeout(r, 900));
+  const backoffs = [0, 700, 1800, 3500];
+  for (let attempt = 0; attempt < backoffs.length; attempt++) {
+    if (backoffs[attempt] > 0) await new Promise((r) => setTimeout(r, backoffs[attempt]));
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(12000) });
+      const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
       if (res.status === 429 || res.status === 503) continue;
       if (!res.ok) return null;
       const data = await res.json();
       if (Array.isArray(data) && Array.isArray(data[0])) {
-        return data[0].map((seg) => (Array.isArray(seg) ? String(seg[0] || '') : '')).join('').trim();
+        const out = data[0].map((seg) => (Array.isArray(seg) ? String(seg[0] || '') : '')).join('').trim();
+        if (out && out !== text) {
+          memCache.set(cacheKey, out);
+          return out;
+        }
       }
       return null;
     } catch {
-      if (attempt === 1) return null;
+      if (attempt === backoffs.length - 1) return null;
     }
   }
   return null;
@@ -48,44 +65,66 @@ async function processFile(relPath) {
   let hiAdded = 0;
   let enAdded = 0;
 
+  const jobs = [];
   for (let i = 0; i < list.length; i++) {
     const v = list[i];
     const sk = String(v.sanskrit || '').trim();
     if (!sk) continue;
-
     const needsHi = !v.hindi || !v.hindi.trim() || v.hindi.trim() === sk;
     const needsEn = !v.english || !v.english.trim();
-    if (!needsHi && !needsEn) continue;
+    if (needsHi || needsEn) jobs.push({ v, sk, needsHi, needsEn });
+  }
 
-    if (needsHi) {
-      const hi = await translateText(sk, 'hi');
+  let nextIdx = 0;
+  let completed = 0;
+  const startedAt = Date.now();
+
+  async function worker() {
+    while (true) {
+      const idx = nextIdx++;
+      if (idx >= jobs.length) break;
+      const { v, sk, needsHi, needsEn } = jobs[idx];
+
+      // Run HI and EN in parallel for each verse, writing strictly back to its own object `v`
+      const [hi, en] = await Promise.all([
+        needsHi ? translateText(sk, 'hi') : Promise.resolve(null),
+        needsEn ? translateText(sk, 'en') : Promise.resolve(null)
+      ]);
+
       if (hi && hi !== sk) {
         v.hindi = hi;
         hiAdded++;
       }
-    }
-    if (needsEn) {
-      const en = await translateText(sk, 'en');
       if (en && en !== sk) {
         v.english = en;
         enAdded++;
       }
+      if (v.hindi && v.hindi.trim() && v.hindi.trim() !== sk) {
+        v.translationStatus = 'machine_translated_unverified';
+        v.sourceContentHash = sha1Short(sk);
+        v.translationVersion = 'mt-gtx-v1';
+      }
+
+      completed++;
+      // Periodic crash-safe checkpoint every 100 verses
+      if (completed % 100 === 0 && (hiAdded > 0 || enAdded > 0)) {
+        j.translationStatus = 'machine_translated_unverified_partial_or_full';
+        j.lastTranslatedAt = new Date().toISOString();
+        writeJsonAtomic(abs, j);
+      }
     }
-    if (v.hindi && v.hindi !== sk) {
-      v.translationStatus = 'machine_translated_unverified';
-      v.sourceContentHash = sha1Short(sk);
-      v.translationVersion = 'mt-gtx-v1';
-    }
-    // Gentle pacing to avoid rate-limiting
-    await new Promise((r) => setTimeout(r, 40));
   }
+
+  const workerCount = Math.min(CONCURRENCY, jobs.length);
+  await Promise.all(Array.from({ length: workerCount }, () => worker()));
 
   if (hiAdded > 0 || enAdded > 0) {
     j.translationStatus = 'machine_translated_unverified_partial_or_full';
     j.lastTranslatedAt = new Date().toISOString();
-    fs.writeFileSync(abs, JSON.stringify(j, null, 2) + '\n', 'utf8');
+    writeJsonAtomic(abs, j);
   }
-  console.log(`TRANSLATED: ${relPath} -> +${hiAdded} HI, +${enAdded} EN (total verses: ${list.length})`);
+  const sec = ((Date.now() - startedAt) / 1000).toFixed(1);
+  console.log(`TRANSLATED: ${relPath} -> +${hiAdded} HI, +${enAdded} EN (total verses: ${list.length}, concurrency: ${workerCount}, ${sec}s)`);
   return { relPath, hiAdded, enAdded };
 }
 

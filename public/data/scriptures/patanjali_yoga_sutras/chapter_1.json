@@ -7,7 +7,7 @@
   "sourceTitle": "चतुरध्यायात्मक-पातञ्जल-योग-सूत्रम्",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-24T09:17:25.638Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 501,
   "shlokas": [
     {
@@ -902,9 +902,11 @@
     {
       "shlokaNum": 128,
       "sanskrit": "2.2. तत्संस्करणं विभूतिः।",
-      "hindi": "",
+      "hindi": "2.2. वह संस्करण महिमा है.",
       "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "579751ea1add",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 129,
@@ -916,9 +918,11 @@
     {
       "shlokaNum": 130,
       "sanskrit": "2.4 तच्च प्रमाणपरम्।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "2.4 और यह प्रमाण से परे है।",
+      "english": "2.4 And that is beyond proof.",
+      "translationStatus": "machine_translated_unverified",
+      "sourceContentHash": "e5024cedbb16",
+      "translationVersion": "mt-gtx-v1"
     },
     {
       "shlokaNum": 131,
@@ -3517,5 +3521,6 @@
       "english": "",
       "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-25T09:43:25.714Z"
 }
