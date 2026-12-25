@@ -1,9 +1,16 @@
 import React, { useEffect, useState } from 'react';
 import { useAppLanguage } from '../contexts/LanguageContext';
+import {
+  getActiveRashiLuck,
+  getDailyMicroSankalp,
+  getDailyMoodScores,
+  getIstEpochDay
+} from '../utils/premiumRashifalBrain';
 
 interface StructuredRashifalCardsProps {
   hasUserDetails: boolean;
   onOpenProfileSetup?: () => void;
+  userName?: string;
   displayRashi: string;
   rashiNum: number;
   displayDate: string;
@@ -284,16 +291,13 @@ function getLocalDayOfYear(d: Date): number {
 export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = ({
   hasUserDetails,
   onOpenProfileSetup,
+  userName,
   displayRashi,
   rashiNum,
   displayDate,
   weekdayNameHi,
   weekdayNameEn,
-  displayShortColor,
-  luckyNumber,
-  luckyColorHex,
-  defaultMoolank,
-  dailyActionHi
+  defaultMoolank
 }) => {
   const { localize } = useAppLanguage();
   const safeDefault = defaultMoolank >= 1 && defaultMoolank <= 9 ? defaultMoolank : 1;
@@ -332,9 +336,12 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
   }
 
   // Monotonic IST epoch day avoids year-boundary repeats (Dec 28 -> Jan 1) and DST drift
-  const istEpochDay = Math.floor((Date.now() + 5.5 * 3600000) / 86400000);
+  const istEpochDay = getIstEpochDay();
   const safeRashi = rashiNum >= 1 && rashiNum <= 12 ? Math.floor(rashiNum) : 1;
   const rIdx = safeRashi - 1;
+  const activeLuck = getActiveRashiLuck(safeRashi, istEpochDay);
+  const moodScores = getDailyMoodScores(safeRashi, istEpochDay);
+  const microSankalp = getDailyMicroSankalp(safeRashi, userName, istEpochDay);
 
   // All multipliers coprime with 12 (1, 5, 7, 11) so no two Rashis share a category on the same day
   const pos = POSITIVE_POOL[(istEpochDay + rIdx * 5) % POSITIVE_POOL.length];
@@ -415,17 +422,64 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           </p>
         </div>
 
-        <div className="flex items-center flex-wrap gap-2 pt-2.5 border-t border-stone-200 text-[12px] font-black text-stone-900">
-          <span className="inline-flex items-center gap-1.5">
-            <span
-              className="w-3 h-3 rounded-full border border-black/15 shrink-0"
-              style={{ backgroundColor: luckyColorHex }}
-            />
-            {localize(`भाग्यशाली रंग- ${displayShortColor},`, `Lucky Color - ${displayShortColor},`)}
-          </span>
-          <span>
-            {localize(`भाग्यशाली अंक- ${luckyNumber}`, `Lucky Number - ${luckyNumber}`)}
-          </span>
+        <div className="flex items-center justify-between flex-wrap gap-2 pt-2.5 border-t border-stone-200 text-[12px] font-black text-stone-900">
+          <div className="flex items-center flex-wrap gap-2">
+            <span className="inline-flex items-center gap-1.5">
+              <span
+                className="w-3 h-3 rounded-full border border-black/15 shrink-0"
+                style={{ backgroundColor: activeLuck.colorHex }}
+              />
+              {localize(`भाग्यशाली रंग- ${activeLuck.colorHi},`, `Lucky Color - ${activeLuck.colorEn},`)}
+            </span>
+            <span>
+              {localize(`भाग्यशाली अंक- ${activeLuck.luckyNumber}`, `Lucky Number - ${activeLuck.luckyNumber}`)}
+            </span>
+          </div>
+          <button
+            type="button"
+            onClick={async () => {
+              const shareText = localize(
+                `🌟 आज का ${cleanRashiHi} राशिफल (${weekdayNameHi}, ${displayDate})\n\nपॉजिटिव- ${pos.hi}\nकरियर- ${car.hi}\nभाग्यशाली रंग- ${activeLuck.colorHi} | अंक- ${activeLuck.luckyNumber}\n\n📲 आस्था : पूजा जाप\nhttps://play.google.com/store/apps/details?id=com.aasthapujajaap.app`,
+                `🌟 Today's ${displayRashi} Horoscope (${weekdayNameEn}, ${displayDate})\n\nPositive - ${pos.en}\nCareer - ${car.en}\nLucky Color - ${activeLuck.colorEn} | # ${activeLuck.luckyNumber}\n\n📲 Aastha : Puja Jaap\nhttps://play.google.com/store/apps/details?id=com.aasthapujajaap.app`
+              );
+              try {
+                if (typeof navigator !== 'undefined' && navigator.share) {
+                  await navigator.share({ text: shareText });
+                } else if (typeof navigator !== 'undefined' && navigator.clipboard) {
+                  await navigator.clipboard.writeText(shareText);
+                }
+              } catch {
+                // User cancelled share sheet
+              }
+            }}
+            className="text-[11px] font-black text-orange-800 bg-orange-50 hover:bg-orange-100 border border-orange-200 px-2.5 py-1 rounded-full cursor-pointer"
+          >
+            {localize('शेयर करें ↗', 'Share ↗')}
+          </button>
+        </div>
+
+        {/* PERSONAL DAILY MOOD METERS & 1-MINUTE SANKALP */}
+        <div className="pt-2.5 border-t border-stone-100 space-y-2">
+          <div className="grid grid-cols-5 gap-1.5 text-center">
+            {moodScores.map((m) => (
+              <div key={m.key} className="space-y-1">
+                <div className="text-[10px] font-bold text-stone-600 truncate">
+                  {localize(m.labelHi, m.labelEn)}
+                </div>
+                <div className="h-1.5 rounded-full bg-stone-100 overflow-hidden">
+                  <div
+                    className={`h-full rounded-full ${m.colorClass}`}
+                    style={{ width: `${m.score}%` }}
+                  />
+                </div>
+                <div className="text-[10px] font-black text-stone-900">{m.score}%</div>
+              </div>
+            ))}
+          </div>
+          <div className="p-2.5 rounded-xl bg-amber-50/80 border border-amber-200 text-[12px] text-amber-950 leading-snug">
+            <strong className="font-black text-orange-900">{localize('आज का 1 मिनट संकल्प: ', 'Today’s 1-Minute Focus: ')}</strong>
+            {localize(microSankalp.hi, microSankalp.en)}
+          </div>
         </div>
       </div>
 

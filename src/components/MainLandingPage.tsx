@@ -640,6 +640,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               <StructuredRashifalCards
                 hasUserDetails={Boolean(userProfile?.name?.trim()) && hasUserDetailsForKundali}
                 onOpenProfileSetup={onOpenProfileSetup}
+                userName={userProfile.name}
                 displayRashi={activeDisplayRashi}
                 rashiNum={activeEntry.num}
                 displayDate={displayDate}
