@@ -356,19 +356,19 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
 
   return (
     <div className="space-y-3 text-xs relative z-10">
-      {/* 1. CLEAN NEWSPAPER-STYLE DAILY RASHIFAL (NO KUNDALI/PLANET JARGON, DAILY NON-REPEATING) */}
-      <div className="bg-white/95 border border-amber-200 rounded-2xl p-3 space-y-2.5 shadow-2xs">
-        <div className="border-b border-amber-100 pb-2 space-y-1">
-          <div className="flex items-center justify-between flex-wrap gap-1">
-            <strong className="text-amber-950 font-black text-sm leading-snug">
-              {localize(`आज का ${cleanRashiHi} राशिफल`, `Today’s ${displayRashi} Horoscope`)}
-            </strong>
-            <span className="text-[11px] text-stone-500 font-semibold">
+      {/* 1. EDITORIAL NEWSPAPER-STYLE DAILY RASHIFAL */}
+      <div className="bg-white border border-stone-200 rounded-2xl p-3.5 sm:p-4 space-y-3 shadow-xs">
+        <div className="border-b border-stone-200 pb-2.5 space-y-1">
+          <div className="flex items-center justify-between flex-wrap gap-1.5">
+            <h4 className="text-stone-950 font-black text-base leading-snug tracking-tight">
+              {localize(`${cleanRashiHi} | ${displayRashi.includes('(') ? displayRashi.match(/\(([^)]+)\)/)?.[1] || '' : ''}`, displayRashi)}
+            </h4>
+            <span className="text-[11px] font-bold text-stone-600 bg-stone-100 border border-stone-200 px-2.5 py-0.5 rounded-full">
               {localize(`${weekdayNameHi}, ${displayDate}`, `${weekdayNameEn}, ${displayDate}`)}
             </span>
           </div>
           {rashiInitials && (
-            <p className="text-[11px] text-stone-500 font-medium">
+            <p className="text-[11px] text-stone-500 font-medium leading-snug">
               {localize(
                 `(जिनका नाम ${rashiInitials} से शुरू होता है)`,
                 `(For names starting with traditional ${displayRashi} letters)`
@@ -377,96 +377,125 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           )}
         </div>
 
-        <div className="space-y-2 text-[12px] leading-relaxed text-stone-800">
+        <div className="space-y-2.5 text-[13px] leading-[1.68] text-stone-800">
           <p>
             <strong className="text-emerald-800 font-black">{localize('पॉजिटिव- ', 'Positive - ')}</strong>
-            {localize(pos.hi, pos.en)}
+            {localize(
+              `${pos.hi} ${POSITIVE_POOL[(istEpochDay + rIdx * 5 + 4) % POSITIVE_POOL.length].hi}`,
+              `${pos.en} ${POSITIVE_POOL[(istEpochDay + rIdx * 5 + 4) % POSITIVE_POOL.length].en}`
+            )}
           </p>
           <p>
             <strong className="text-rose-800 font-black">{localize('नेगेटिव- ', 'Negative - ')}</strong>
-            {localize(neg.hi, neg.en)}
+            {localize(
+              `${neg.hi} ${NEGATIVE_POOL[(istEpochDay + rIdx * 7 + 8) % NEGATIVE_POOL.length].hi}`,
+              `${neg.en} ${NEGATIVE_POOL[(istEpochDay + rIdx * 7 + 8) % NEGATIVE_POOL.length].en}`
+            )}
           </p>
           <p>
             <strong className="text-amber-900 font-black">{localize('करियर- ', 'Career - ')}</strong>
-            {localize(car.hi, car.en)}
+            {localize(
+              `${car.hi} ${CAREER_POOL[(istEpochDay + rIdx * 11 + 10) % CAREER_POOL.length].hi}`,
+              `${car.en} ${CAREER_POOL[(istEpochDay + rIdx * 11 + 10) % CAREER_POOL.length].en}`
+            )}
           </p>
           <p>
             <strong className="text-pink-800 font-black">{localize('लव- ', 'Love - ')}</strong>
-            {localize(lov.hi, lov.en)}
+            {localize(
+              `${lov.hi} ${LOVE_POOL[(istEpochDay + rIdx * 1 + 11) % LOVE_POOL.length].hi}`,
+              `${lov.en} ${LOVE_POOL[(istEpochDay + rIdx * 1 + 11) % LOVE_POOL.length].en}`
+            )}
           </p>
           <p>
             <strong className="text-blue-800 font-black">{localize('हेल्थ- ', 'Health - ')}</strong>
-            {localize(hlt.hi, hlt.en)}
+            {localize(
+              `${hlt.hi} ${HEALTH_POOL[(istEpochDay * 5 + rIdx * 7 + 4) % HEALTH_POOL.length].hi}`,
+              `${hlt.en} ${HEALTH_POOL[(istEpochDay * 5 + rIdx * 7 + 4) % HEALTH_POOL.length].en}`
+            )}
           </p>
         </div>
 
-        <div className="flex items-center flex-wrap gap-2 pt-2 border-t border-amber-100 text-[11px] font-black text-amber-950">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200">
+        <div className="flex items-center flex-wrap gap-2 pt-2.5 border-t border-stone-200 text-[12px] font-black text-stone-900">
+          <span className="inline-flex items-center gap-1.5">
             <span
-              className="w-2.5 h-2.5 rounded-full border border-black/15 shrink-0"
+              className="w-3 h-3 rounded-full border border-black/15 shrink-0"
               style={{ backgroundColor: luckyColorHex }}
             />
-            {localize(`भाग्यशाली रंग- ${displayShortColor}`, `Lucky Color - ${displayShortColor}`)}
+            {localize(`भाग्यशाली रंग- ${displayShortColor},`, `Lucky Color - ${displayShortColor},`)}
           </span>
-          <span className="px-2.5 py-1 rounded-full bg-orange-50 border border-orange-200">
+          <span>
             {localize(`भाग्यशाली अंक- ${luckyNumber}`, `Lucky Number - ${luckyNumber}`)}
           </span>
         </div>
       </div>
 
-      {/* 2. TAROT RASHIFAL (DAILY CARD, ORIGINAL COPY) */}
-      <div className="bg-white/95 border border-emerald-200 rounded-2xl p-3 space-y-2.5 shadow-2xs">
-        <div className="flex items-center justify-between flex-wrap gap-1 border-b border-emerald-100 pb-2">
-          <div>
-            <strong className="text-emerald-950 font-black text-sm block leading-snug">
-              {localize('टैरो राशिफल', 'Tarot Horoscope')}
-            </strong>
-            <span className="text-[11px] text-stone-600 font-bold">
-              {localize(`कार्ड - ${tarot.card}`, `Card - ${tarot.card}`)}
-            </span>
-          </div>
-          <div className="flex items-center gap-1.5 flex-wrap text-[10px] font-black text-emerald-950">
-            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200">
-              <span
-                className="w-2.5 h-2.5 rounded-full border border-black/15 shrink-0"
-                style={{ backgroundColor: tarot.colorHex }}
-              />
-              {localize(`लकी कलर - ${tarot.colorHi}`, `Lucky Color - ${tarot.colorEn}`)}
-            </span>
-            <span className="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200">
-              {localize(`लकी नंबर - ${tarot.num}`, `Lucky Number - ${tarot.num}`)}
-            </span>
-          </div>
+      {/* 2. TAROT RASHIFAL (DETAILED EDITORIAL CARD) */}
+      <div className="bg-white border border-stone-200 rounded-2xl p-3.5 sm:p-4 space-y-3 shadow-xs">
+        <div className="border-b border-stone-200 pb-2.5 space-y-0.5">
+          <h4 className="text-stone-950 font-black text-base leading-snug tracking-tight">
+            {localize('टैरो राशिफल', 'Tarot Horoscope')}
+          </h4>
+          <p className="text-[12px] text-amber-900 font-extrabold">
+            {localize(`कार्ड - ${tarot.card}`, `Card - ${tarot.card}`)}
+          </p>
         </div>
-        <div className="space-y-1.5 text-[12px] leading-relaxed text-stone-800">
-          <p>{localize(tarot.summaryHi, tarot.summaryEn)}</p>
+
+        <div className="space-y-2.5 text-[13px] leading-[1.68] text-stone-800">
           <p>
-            <strong className="text-emerald-900 font-black">{localize('करियर- ', 'Career - ')}</strong>
-            {localize(tarot.careerHi, tarot.careerEn)}
+            {localize(
+              `${tarot.summaryHi} कार्य और निजी जीवन दोनों में शांत रहकर योजना बनाने से दीर्घकालिक लाभ मिलेगा। जल्दबाज़ी में लिए गए निर्णय के बजाय संतुलित कदम उठाना आज ज़्यादा हितकर रहेगा।`,
+              `${tarot.summaryEn} Calm planning in both work and personal life brings lasting comfort today. Balanced steps outperform rushed choices.`
+            )}
+          </p>
+          <p>
+            <strong className="text-amber-900 font-black">{localize('करियर- ', 'Career - ')}</strong>
+            {localize(
+              `${tarot.careerHi} सहकर्मियों के साथ स्पष्ट संवाद से अटके हुए काम आसानी से पूरे होंगे।`,
+              `${tarot.careerEn} Clear dialogue with teammates keeps pending work moving smoothly.`
+            )}
           </p>
           <p>
             <strong className="text-pink-800 font-black">{localize('लव- ', 'Love - ')}</strong>
-            {localize(tarot.loveHi, tarot.loveEn)}
+            {localize(
+              `${tarot.loveHi} साथी की छोटी-छोटी खुशियों का ध्यान रखने से रिश्तों में अपनापन और भरोसा गहरा होगा।`,
+              `${tarot.loveEn} Thoughtful care for small moments deepens trust and warmth.`
+            )}
           </p>
           <p>
             <strong className="text-blue-800 font-black">{localize('हेल्थ- ', 'Health - ')}</strong>
-            {localize(tarot.healthHi, tarot.healthEn)}
+            {localize(
+              `${tarot.healthHi} काम के बीच पानी पर्याप्त पिएं और रात को समय से आराम करने की आदत रखें।`,
+              `${tarot.healthEn} Stay well hydrated between tasks and keep a restful bedtime.`
+            )}
           </p>
+        </div>
+
+        <div className="flex items-center flex-wrap gap-2 pt-2.5 border-t border-stone-200 text-[12px] font-black text-stone-900">
+          <span className="inline-flex items-center gap-1.5">
+            <span
+              className="w-3 h-3 rounded-full border border-black/15 shrink-0"
+              style={{ backgroundColor: tarot.colorHex }}
+            />
+            {localize(`लकी कलर- ${tarot.colorHi},`, `Lucky Color - ${tarot.colorEn},`)}
+          </span>
+          <span>
+            {localize(`लकी नंबर- ${tarot.num}`, `Lucky Number - ${tarot.num}`)}
+          </span>
         </div>
       </div>
 
-      {/* 3. ANK BHAVISHYAFAL (DAILY NON-REPEATING 1–9) */}
-      <div className="bg-white/95 border border-purple-200 rounded-2xl p-3 space-y-2.5 shadow-2xs">
-        <div className="border-b border-purple-100 pb-2">
-          <strong className="text-purple-950 font-black text-sm block leading-snug">
+      {/* 3. ANK BHAVISHYAFAL (DETAILED EDITORIAL 1–9) */}
+      <div className="bg-white border border-stone-200 rounded-2xl p-3.5 sm:p-4 space-y-3 shadow-xs">
+        <div className="border-b border-stone-200 pb-2.5 space-y-0.5">
+          <h4 className="text-stone-950 font-black text-base leading-snug tracking-tight">
             {localize('अंक भविष्यफल', 'Daily Numerology')}
-          </strong>
-          <span className="text-[11px] text-stone-500 font-medium">
+          </h4>
+          <span className="text-[12px] text-stone-500 font-medium block">
             {localize('अपनी जन्म तारीख के अनुसार अंक चुनें', 'Choose your birth-date number')}
           </span>
         </div>
 
-        <div className="grid grid-cols-9 gap-1">
+        <div className="grid grid-cols-9 gap-1.5">
           {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => {
             const active = selectedNum === n;
             return (
@@ -474,10 +503,10 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
                 key={n}
                 type="button"
                 onClick={() => setSelectedNum(n)}
-                className={`min-h-[34px] rounded-xl text-xs font-black transition-all cursor-pointer ${
+                className={`min-h-[36px] rounded-full text-xs font-black transition-all cursor-pointer ${
                   active
-                    ? 'bg-purple-700 text-white shadow-sm ring-1 ring-purple-300'
-                    : 'bg-purple-50 text-purple-900 border border-purple-200 hover:bg-purple-100'
+                    ? 'bg-orange-600 text-white shadow-sm ring-2 ring-orange-200'
+                    : 'bg-stone-100 text-stone-800 border border-stone-200 hover:bg-orange-50'
                 }`}
               >
                 {n}
@@ -486,14 +515,19 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
           })}
         </div>
 
-        <div className="text-[11px] text-stone-600 font-semibold">
-          {localize(
-            `अंक - ${selectedNum} (जिनका जन्म ${numMeta.dates} तारीख को हुआ है)`,
-            `Number - ${selectedNum} (Born on ${numMeta.dates})`
-          )}
+        <div className="space-y-0.5">
+          <strong className="text-stone-950 font-black text-sm block">
+            {localize(`अंक - ${selectedNum}`, `Number - ${selectedNum}`)}
+          </strong>
+          <span className="text-[12px] text-stone-500 font-medium block">
+            {localize(
+              `(जिनका जन्म ${numMeta.dates} तारीख को हुआ है)`,
+              `(Born on ${numMeta.dates})`
+            )}
+          </span>
         </div>
 
-        <div className="space-y-2 text-[12px] leading-relaxed text-stone-800">
+        <div className="space-y-2.5 text-[13px] leading-[1.68] text-stone-800">
           <p>
             {localize(
               `${morning.hi} ${afternoon.hi} ${evening.hi}`,
@@ -501,34 +535,40 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = (
             )}
           </p>
           <p>
-            <strong className="text-purple-950 font-black">{localize('प्रोफेशन - ', 'Profession - ')}</strong>
-            {localize(numProf.hi, numProf.en)}
+            <strong className="text-stone-950 font-black">{localize('प्रोफेशन - ', 'Profession - ')}</strong>
+            {localize(
+              `${numProf.hi} कार्यक्षेत्र में समयबद्धता और सहयोग से आपकी स्थिति मजबूत बनी रहेगी।`,
+              `${numProf.en} Steady focus and teamwork keep your standing strong at work.`
+            )}
           </p>
           <p>
             <strong className="text-pink-800 font-black">{localize('लव लाइफ - ', 'Love Life - ')}</strong>
-            {localize(numLove.hi, numLove.en)}
+            {localize(
+              `${numLove.hi} आपसी विश्वास और शांत बातचीत से घर के वातावरण में मधुरता बनी रहेगी।`,
+              `${numLove.en} Mutual trust and gentle dialogue preserve warmth at home.`
+            )}
           </p>
         </div>
 
-        <div className="flex flex-col gap-1.5 pt-2 border-t border-purple-100 text-[11px]">
-          <div className="flex items-center flex-wrap gap-2 font-black text-purple-950">
+        <div className="space-y-1.5 pt-2.5 border-t border-stone-200 text-[12px]">
+          <div className="flex items-center flex-wrap gap-2 font-black text-stone-900">
             <span>
-              {localize(`शुभ अंक - ${numMeta.luckyNums.join(', ')}`, `Lucky Numbers - ${numMeta.luckyNums.join(', ')}`)}
+              {localize(`शुभ अंक - ${numMeta.luckyNums.join(', ')},`, `Lucky Numbers - ${numMeta.luckyNums.join(', ')},`)}
             </span>
-            <span className="inline-flex items-center gap-1">
+            <span className="inline-flex items-center gap-1.5">
               <span
-                className="w-2.5 h-2.5 rounded-full border border-black/15 shrink-0"
+                className="w-3 h-3 rounded-full border border-black/15 shrink-0"
                 style={{ backgroundColor: numMeta.colorHex }}
               />
               {localize(`रंग - ${numMeta.colorHi}`, `Color - ${numMeta.colorEn}`)}
             </span>
           </div>
-          <div className="text-emerald-900 font-bold">
+          <p className="text-emerald-900 font-bold leading-snug">
             {localize(
               `क्या करें - ${numAction.hi}`,
               `What to do - ${numAction.en}`
             )}
-          </div>
+          </p>
         </div>
       </div>
     </div>
