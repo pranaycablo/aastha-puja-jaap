@@ -1,15 +1,33 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useRef, useEffect } from 'react';
+import { Share2 } from 'lucide-react';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import { UserProfile, MantraItem, LanguageCode } from '../types';
 import {
   getUserDailySolution,
   UserDailySolution,
   ALL_RASHIS_LIST
 } from '../utils/userDailySolutionEngine';
-import { getDeityVisualInfo } from '../utils/deityImageHelper';
-import { audioEngine } from '../utils/audioEngine';
+import { getDeityVisualInfo, getWeekdayDeityKey } from '../utils/deityImageHelper';
+import {
+  getLocalizedDeityName,
+  getLocalizedGuidanceDate,
+  getLocalizedRashiName,
+  getLocalizedLagnaName,
+  getLocalizedPlanetName,
+  getLocalizedNavataraName,
+  getLocalizedNakshatraName,
+  getLocalizedColorText,
+  getLocalizedTimeRange,
+  getLocalizedVerdictSummary,
+  getLocalizedForecastSummary,
+  getLocalizedHealthSummary,
+  getLocalizedWhatToDo,
+  getLocalizedWhatToAvoid,
+  getLocalizedDishaShool
+} from '../utils/dailyGuidanceI18n';
+import { shareDivineStatusCard } from '../utils/statusCardShareHelper';
 import { AdMobNativeCard } from './AdMobNativeCard';
-import { DeityDarshanHeroCard } from './DeityDarshanHeroCard';
-import { KarMalaMudraGuide } from './KarMalaMudraGuide';
+import { StructuredRashifalCards } from './StructuredRashifalCards';
 
 interface MainLandingPageProps {
   userProfile: UserProfile;
@@ -23,7 +41,6 @@ interface MainLandingPageProps {
   onOpenJap: () => void;
   onOpenAnkaGyan: () => void;
   onOpenProfileSetup: () => void;
-  onOpenMantraSuggestion?: () => void;
   onOpenMantraMahakosh?: () => void;
   onOpenMandirDarshan?: () => void;
   onOpenYantraMahakosh?: () => void;
@@ -31,10 +48,8 @@ interface MainLandingPageProps {
   onOpenTotke?: () => void;
   onOpenAyurveda?: () => void;
   onOpenYoga?: () => void;
-  onOpenNaamMantra?: () => void;
   onOpenHastRekha?: () => void;
-  onOpenWidgetGuide?: () => void;
-  onOpenPronunciationStudio?: () => void;
+  onOpenMudra?: () => void;
   onOpenSeva?: (tab?: 'donation' | 'rating' | 'share' | 'feedback') => void;
   onStartJaapWithMantra?: (name: string, text: string) => void;
   language?: LanguageCode;
@@ -53,7 +68,6 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
   onOpenJap,
   onOpenAnkaGyan,
   onOpenProfileSetup,
-  onOpenMantraSuggestion,
   onOpenMantraMahakosh,
   onOpenMandirDarshan,
   onOpenYantraMahakosh,
@@ -61,20 +75,29 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
   onOpenTotke,
   onOpenAyurveda,
   onOpenYoga,
-  onOpenNaamMantra,
   onOpenHastRekha,
-  onOpenWidgetGuide,
-  onOpenPronunciationStudio,
+  onOpenMudra,
   onOpenSeva,
   onStartJaapWithMantra,
   language = 'hi'
 }) => {
-  const isHi = language === 'hi';
+  const { isEn, localize } = useAppLanguage();
+  const isHi = !isEn;
   const [activeDailyTab, setActiveDailyTab] = useState<DailySolutionTab>('overview');
   const [selectedRashiNum, setSelectedRashiNum] = useState<number | undefined>(undefined);
+  const [showAllRashiStrip, setShowAllRashiStrip] = useState(false);
   const [isRashifalExpanded, setIsRashifalExpanded] = useState(false);
   const [rashifalAdKey, setRashifalAdKey] = useState(0);
-  const [showMudraModal, setShowMudraModal] = useState<boolean>(false);
+  const [copiedSuvichar, setCopiedSuvichar] = useState<boolean>(false);
+  const copyTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+    };
+  }, []);
 
   const hasCustomUserName = Boolean(
     userProfile.name &&
@@ -93,10 +116,22 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
      (userProfile.address && userProfile.address.trim().length > 0))
   );
 
-  // Compute hyper-personalized daily solution for this user
+  // Compute hyper-personalized daily solution using primitive astro deps (avoids recompute on bead taps)
   const dailySolution: UserDailySolution = useMemo(() => {
     return getUserDailySolution(userProfile, selectedRashiNum);
-  }, [userProfile, selectedRashiNum]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [
+    userProfile.name,
+    userProfile.dob,
+    userProfile.birthTime,
+    userProfile.birthPlace,
+    userProfile.address,
+    userProfile.gender,
+    userProfile.language,
+    userProfile.ishtDevta,
+    userProfile.isProfileSet,
+    selectedRashiNum
+  ]);
 
   // Daily Japa Sadhana streak is ONLY shown if user has actively set up or started daily japa
   const isDailyJaapActive = useMemo(() => {
@@ -109,9 +144,29 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
 
   const isCompletedToday = useMemo(() => {
     if (!userProfile.lastJaapDate) return false;
-    const todayStr = new Date().toISOString().split('T')[0];
-    return userProfile.lastJaapDate.split('T')[0] === todayStr;
-  }, [userProfile.lastJaapDate]);
+    const todayStr = (() => {
+      try {
+        return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+      } catch {
+        return new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().split('T')[0];
+      }
+    })();
+    const lastDateStr = userProfile.lastJaapDate.includes('T')
+      ? (() => {
+          const parsed = new Date(userProfile.lastJaapDate!);
+          if (Number.isNaN(parsed.getTime())) return userProfile.lastJaapDate!.split('T')[0];
+          try {
+            return parsed.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+          } catch {
+            return new Date(parsed.getTime() + 5.5 * 3600 * 1000).toISOString().split('T')[0];
+          }
+        })()
+      : userProfile.lastJaapDate;
+    const isToday = lastDateStr === todayStr;
+    const totalBeads = userProfile.totalBeadsAllTime || 0;
+    const totalMalas = userProfile.totalMalasCompletedAllTime || 0;
+    return isToday && totalMalas > 0 && totalBeads >= 108;
+  }, [userProfile.lastJaapDate, userProfile.totalBeadsAllTime, userProfile.totalMalasCompletedAllTime]);
 
   const handleStartJaapDirect = (name: string, text: string) => {
     if (onStartJaapWithMantra) {
@@ -121,192 +176,346 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
     }
   };
 
+  const todayDeity = useMemo(
+    () => getDeityVisualInfo(getWeekdayDeityKey()),
+    []
+  );
+
+  const suvicharAuthor = hasCustomUserName ? userProfile.name.trim() : (isHi ? 'साधक' : 'Devotee');
+  const weekdayLabel = isEn ? dailySolution.weekdayNameEn : dailySolution.weekdayNameHi;
+  const displayDeityName = getLocalizedDeityName(todayDeity.id, todayDeity.nameHi, todayDeity.titleEn, isEn);
+  const displayDate = getLocalizedGuidanceDate(dailySolution.dateStr, isEn);
+  const displayRashi = getLocalizedRashiName(dailySolution.userRashiHi, isEn);
+  const displayNaamRashi = getLocalizedRashiName(dailySolution.userNaamRashiHi, isEn);
+  const displayLagna = getLocalizedLagnaName(dailySolution.userLagnaHi, isEn);
+  const displayRashiLord = getLocalizedPlanetName(dailySolution.userRashiLordHi, isEn);
+  const displayNaamRashiLord = getLocalizedPlanetName(dailySolution.userNaamRashiLordHi, isEn);
+  const displayNavatara = getLocalizedNavataraName(dailySolution.navataraNameHi, isEn);
+  const displayNakshatra = getLocalizedNakshatraName(dailySolution.userNakshatraHi, isEn);
+  const displayShortColor = getLocalizedColorText(dailySolution.shortColorName, isEn);
+  const displayLuckyTime = getLocalizedTimeRange(dailySolution.luckyTimeHi, isEn);
+  const displayRahuKaal = getLocalizedTimeRange(dailySolution.rahuKaalHi, isEn);
+  const displayDishaShool = getLocalizedDishaShool(dailySolution.dishaShoolHi, isEn);
+  const displayForecast = getLocalizedForecastSummary(
+    hasUserDetailsForKundali,
+    userProfile.name,
+    displayRashi,
+    displayLagna,
+    dailySolution.moolank,
+    dailySolution.bhagyank,
+    dailySolution.dayScorePercent,
+    weekdayLabel,
+    displayRahuKaal,
+    isEn,
+    dailySolution.forecastSummaryHi
+  );
+  const displayHealth = getLocalizedHealthSummary(
+    hasUserDetailsForKundali,
+    displayNavatara,
+    isEn,
+    dailySolution.healthPeaceSummaryHi
+  );
+  const displayWhatToDo = getLocalizedWhatToDo(
+    hasUserDetailsForKundali,
+    displayShortColor,
+    displayLuckyTime,
+    isEn,
+    dailySolution.whatToDo
+  );
+  const displayWhatToAvoid = getLocalizedWhatToAvoid(
+    displayRahuKaal,
+    displayDishaShool,
+    isEn,
+    dailySolution.whatToAvoid
+  );
+  const displayDayVerdict = getLocalizedVerdictSummary(
+    dailySolution.navataraNameHi,
+    dailySolution.dayScorePercent,
+    isEn,
+    dailySolution.dayVerdictHi
+  );
+  const dedicationLine = isHi
+    ? `शुभ ${dailySolution.weekdayNameHi} — आज का दिन ${todayDeity.nameHi} को समर्पित करें`
+    : `Happy ${dailySolution.weekdayNameEn} — Dedicate today to ${displayDeityName}`;
+  const blessingLine = isHi
+    ? 'आपका दिन मंगलमय हो, प्रभु कृपा बनी रहे।'
+    : 'May your day be blessed with divine grace.';
+
+  const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.aasthapujajaap.app';
+  const suvicharText = isHi
+    ? `🙏 *${todayDeity.nameHi}*\n${dedicationLine}\n${blessingLine}\n\n"${todayDeity.defaultMantraText}"\n🎨 शुभ रंग: ${dailySolution.shortColorName} | 🔢 अंक: ${dailySolution.luckyNumber}\n\n— ${suvicharAuthor} 🙏\n📲 आस्था : पूजा जाप ऐप डाउनलोड करें:\n${playStoreUrl}`
+    : `🙏 *${displayDeityName}*\n${dedicationLine}\n${blessingLine}\n\n"${todayDeity.defaultMantraText}"\n\n— ${suvicharAuthor} 🙏\n📲 Download Aastha : Puja Jaap:\n${playStoreUrl}`;
+
+  const handleShareSuvicharWhatsApp = async () => {
+    await shareDivineStatusCard({
+      deityImageSrc: todayDeity.imageSrc,
+      deityName: displayDeityName,
+      weekdayName: weekdayLabel,
+      mantraText: todayDeity.defaultMantraText,
+      userName: suvicharAuthor,
+      dedicationLine,
+      blessingLine,
+      appBrandLine: isHi ? 'आस्था : पूजा जाप' : 'Aastha : Puja Jaap',
+      appUrl: playStoreUrl,
+      shareText: suvicharText
+    });
+  };
+
+  const handleCopySuvichar = async () => {
+    let copied = false;
+    try {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        await navigator.clipboard.writeText(suvicharText);
+        copied = true;
+      }
+    } catch {
+      copied = false;
+    }
+    if (!copied) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = suvicharText;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        copied = document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch {
+        copied = false;
+      }
+    }
+    if (copied) {
+      setCopiedSuvichar(true);
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+      copyTimerRef.current = window.setTimeout(() => {
+        setCopiedSuvichar(false);
+        copyTimerRef.current = null;
+      }, 2500);
+    }
+  };
+
 
   const sanatanTiles = [
     {
       id: 'kundali',
-      title: isHi ? 'वैदिक कुण्डली' : 'Vedic Kundali',
-      subtitle: isHi ? 'लग्न चक्र, नवग्रह व दशा फल' : 'Birth Chart & Planetary Dasha',
-      badge: isHi ? 'कुण्डली' : 'Kundali',
+      title: localize('कुण्डली', 'Kundali'),
       icon: '🪐',
-      gradient: 'from-[#1E1B4B] via-[#312E81] to-[#1E1B4B]',
-      border: 'border-indigo-400/80',
-      textAccent: 'text-indigo-200',
-      badgeBg: 'bg-indigo-400 text-stone-950',
+      iconBg: 'bg-indigo-500/15 text-indigo-600',
+      accentBorder: 'hover:border-indigo-300',
       onClick: onOpenKundali
     },
     {
-      id: 'granth',
-      title: isHi ? 'धर्मग्रंथ' : 'Holy Scriptures',
-      subtitle: isHi ? 'गीता, रामायण व पुराण' : 'Gita, Ramayan & Purana',
-      badge: isHi ? 'ग्रंथ' : 'Granth',
-      icon: '📖',
-      gradient: 'from-[#3B0764] via-[#581C87] to-[#3B0764]',
-      border: 'border-purple-400/80',
-      textAccent: 'text-purple-200',
-      badgeBg: 'bg-purple-400 text-stone-950',
-      onClick: onOpenGranth
-    },
-    {
-      id: 'ved-upanishad',
-      title: isHi ? 'वेद व उपनिषद' : 'Ved & Upanishad',
-      subtitle: isHi ? '४ वेद व १०८ उपनिषद' : '4 Vedas & 108 Upanishads',
-      badge: isHi ? 'वेद' : 'Vedas',
-      icon: '🕉️',
-      gradient: 'from-[#0C4A6E] via-[#075985] to-[#0C4A6E]',
-      border: 'border-sky-400/80',
-      textAccent: 'text-sky-200',
-      badgeBg: 'bg-sky-400 text-stone-950',
-      onClick: onOpenVedUpanishad
-    },
-    {
       id: 'hast-rekha',
-      title: isHi ? 'हस्तरेखा स्कैन' : 'Palmistry Scan',
-      subtitle: isHi ? 'हथेली की रेखाएं व फलादेश' : 'Palm Reading & Report',
-      badge: isHi ? 'हस्तरेखा' : 'Palmistry',
+      title: localize('हस्तरेखा', 'Palmistry'),
       icon: '✋',
-      gradient: 'from-[#064E3B] via-[#047857] to-[#064E3B]',
-      border: 'border-emerald-400/80',
-      textAccent: 'text-emerald-200',
-      badgeBg: 'bg-emerald-400 text-stone-950',
+      iconBg: 'bg-emerald-500/15 text-emerald-600',
+      accentBorder: 'hover:border-emerald-300',
       onClick: onOpenHastRekha || (() => {})
     },
     {
       id: 'ank-sastra',
-      title: isHi ? 'अंक शास्त्र' : 'Numerology',
-      subtitle: isHi ? 'मूलांक, भाग्यांक व नामांक' : 'Life Path & Lucky Numbers',
-      badge: isHi ? 'अंक' : 'Numbers',
+      title: localize('अंकज्ञान', 'Numerology'),
       icon: '🔢',
-      gradient: 'from-[#701A75] via-[#A21CAF] to-[#701A75]',
-      border: 'border-fuchsia-400/80',
-      textAccent: 'text-fuchsia-200',
-      badgeBg: 'bg-fuchsia-400 text-stone-950',
+      iconBg: 'bg-fuchsia-500/15 text-fuchsia-600',
+      accentBorder: 'hover:border-fuchsia-300',
       onClick: onOpenAnkaGyan
     },
     {
-      id: 'yantra-mahakosh',
-      title: isHi ? 'यन्त्र महाकोश' : 'Sacred Yantras',
-      subtitle: isHi ? '३१ सिद्ध यन्त्र व विधि' : '31 Sacred Geometries & Puja',
-      badge: isHi ? 'यन्त्र' : 'Yantra',
-      icon: '🔯',
-      gradient: 'from-[#312E81] via-[#4338CA] to-[#312E81]',
-      border: 'border-violet-400/80',
-      textAccent: 'text-violet-200',
-      badgeBg: 'bg-violet-400 text-stone-950',
-      onClick: onOpenYantraMahakosh || (() => {})
+      id: 'jaap',
+      title: localize('जाप', 'Jaap'),
+      icon: '🌸',
+      iconBg: 'bg-orange-500/15 text-orange-600',
+      accentBorder: 'hover:border-orange-300',
+      onClick: onOpenJap
+    },
+    {
+      id: 'chalisa-sangrah',
+      title: localize('चालीसा', 'Chalisa'),
+      icon: '🚩',
+      iconBg: 'bg-red-500/15 text-red-600',
+      accentBorder: 'hover:border-red-300',
+      onClick: onOpenChalisa
+    },
+    {
+      id: 'granth',
+      title: localize('ग्रंथ', 'Scriptures'),
+      icon: '📖',
+      iconBg: 'bg-purple-500/15 text-purple-600',
+      accentBorder: 'hover:border-purple-300',
+      onClick: onOpenGranth
+    },
+    {
+      id: 'ved-upanishad',
+      title: localize('वेद', 'Vedas'),
+      icon: '🕉️',
+      iconBg: 'bg-sky-500/15 text-sky-600',
+      accentBorder: 'hover:border-sky-300',
+      onClick: onOpenVedUpanishad
+    },
+    {
+      id: 'aarti-sangrah',
+      title: localize('आरती', 'Aarti'),
+      icon: '🪔',
+      iconBg: 'bg-amber-500/15 text-amber-600',
+      accentBorder: 'hover:border-amber-300',
+      onClick: onOpenAarti
     },
     {
       id: 'mantra-mahasagar',
-      title: isHi ? 'मन्त्र महासागर' : 'Mantra Mahasagar',
-      subtitle: isHi ? '९ महा-श्रेणियां व सिद्धि' : '9 Grand Categories of Mantras',
-      badge: isHi ? 'मन्त्र' : 'Mantra',
+      title: localize('मन्त्र', 'Mantras'),
       icon: '📿',
-      gradient: 'from-[#500804] via-[#85160A] to-[#500804]',
-      border: 'border-yellow-400/80',
-      textAccent: 'text-yellow-200',
-      badgeBg: 'bg-yellow-400 text-stone-950',
+      iconBg: 'bg-rose-500/15 text-rose-600',
+      accentBorder: 'hover:border-rose-300',
       onClick: onOpenMantraMahakosh || (() => {})
     },
     {
-      id: 'sanatan-totke',
-      title: isHi ? 'सनातन उपाय व टोटके' : 'Vedic Remedies & Totke',
-      subtitle: isHi ? 'नजर दोष, व्यापार व गृह बाधा शांति' : 'Protection, Business & Peace Remedies',
-      badge: isHi ? 'अचूक उपाय' : 'Remedies',
-      icon: '🔮',
-      gradient: 'from-[#4C0519] via-[#831843] to-[#4C0519]',
-      border: 'border-pink-400/80',
-      textAccent: 'text-pink-200',
-      badgeBg: 'bg-pink-400 text-stone-950',
-      onClick: onOpenTotke || (() => {})
+      id: 'mandir-darshan',
+      title: localize('दर्शन', 'Darshan'),
+      icon: '🛕',
+      iconBg: 'bg-cyan-500/15 text-cyan-600',
+      accentBorder: 'hover:border-cyan-300',
+      onClick: onOpenMandirDarshan || (() => {})
+    },
+    {
+      id: 'yantra-mahakosh',
+      title: localize('यन्त्र', 'Yantras'),
+      icon: '🔯',
+      iconBg: 'bg-violet-500/15 text-violet-600',
+      accentBorder: 'hover:border-violet-300',
+      onClick: onOpenYantraMahakosh || (() => {})
+    },
+    {
+      id: 'ratna-science',
+      title: localize('रत्न', 'Gemstones'),
+      icon: '💎',
+      iconBg: 'bg-slate-500/15 text-slate-700',
+      accentBorder: 'hover:border-slate-300',
+      onClick: onOpenRatnaGyan || (() => {})
     },
     {
       id: 'ayurveda-remedies',
-      title: isHi ? 'आयुर्वेद व घरेलू उपाय' : 'Ayurveda Remedies',
-      subtitle: isHi ? '100+ रोगों के आयुर्वेदिक उपाय' : '100+ Natural Remedies',
-      badge: isHi ? 'आयुर्वेद' : 'Ayurveda',
+      title: localize('आयुर्वेद', 'Ayurveda'),
       icon: '🌿',
-      gradient: 'from-[#064E3B] via-[#047857] to-[#064E3B]',
-      border: 'border-emerald-400/80',
-      textAccent: 'text-emerald-200',
-      badgeBg: 'bg-emerald-400 text-stone-950',
+      iconBg: 'bg-teal-500/15 text-teal-600',
+      accentBorder: 'hover:border-teal-300',
       onClick: onOpenAyurveda || (() => {})
     },
     {
       id: 'yoga-pranayama',
-      title: isHi ? 'योग व प्राणायाम' : 'Yoga & Pranayama',
-      subtitle: isHi ? '50+ आसन, विधि व चित्र' : '50+ Asanas & Guide',
-      badge: isHi ? 'योगाभ्यास' : 'Yoga',
+      title: localize('योग', 'Yoga'),
       icon: '🧘‍♂️',
-      gradient: 'from-[#7C2D12] via-[#C2410C] to-[#9A3412]',
-      border: 'border-amber-400/80',
-      textAccent: 'text-amber-200',
-      badgeBg: 'bg-amber-400 text-stone-950',
+      iconBg: 'bg-amber-500/15 text-amber-600',
+      accentBorder: 'hover:border-amber-300',
       onClick: onOpenYoga || (() => {})
     },
     {
-      id: 'ratna-science',
-      title: isHi ? 'रत्न विज्ञान' : 'Gemstone Science',
-      subtitle: isHi ? '९ नवग्रह रत्न व पहचान विधि' : '9 Gemstones & Real Test',
-      badge: isHi ? 'रत्न' : 'Gems',
-      icon: '💎',
-      gradient: 'from-[#0F172A] via-[#1E293B] to-[#0F172A]',
-      border: 'border-slate-400/80',
-      textAccent: 'text-slate-200',
-      badgeBg: 'bg-slate-300 text-stone-950',
-      onClick: onOpenRatnaGyan || (() => {})
-    },
-    {
-      id: 'aarti-sangrah',
-      title: isHi ? 'आरती संग्रह' : 'Aarti Sangrah',
-      subtitle: isHi ? 'देवी-देवताओं की पावन आरती' : 'Devotional Aartis',
-      badge: isHi ? 'आरती' : 'Aarti',
-      icon: '🪔',
-      gradient: 'from-[#78350F] via-[#B45309] to-[#78350F]',
-      border: 'border-amber-400/80',
-      textAccent: 'text-amber-200',
-      badgeBg: 'bg-amber-400 text-stone-950',
-      onClick: onOpenAarti
-    },
-    {
-      id: 'chalisa-sangrah',
-      title: isHi ? 'चालीसा संग्रह' : 'Chalisa Sangrah',
-      subtitle: isHi ? 'समस्त चालीसा व स्तोत्र पाठ' : 'Sacred 40 Verses',
-      badge: isHi ? 'चालीसा' : 'Chalisa',
-      icon: '🚩',
-      gradient: 'from-[#7C1A0E] via-[#A82B14] to-[#7C1A0E]',
-      border: 'border-orange-400/80',
-      textAccent: 'text-orange-200',
-      badgeBg: 'bg-orange-400 text-stone-950',
-      onClick: onOpenChalisa
-    },
-    {
-      id: 'naam-mantra',
-      title: isHi ? 'नाम संपुटित मंत्र' : 'Name Samputit Mantra',
-      subtitle: isHi ? 'आपके नाम सहित सिद्ध महामंत्र' : 'Personalized Chants',
-      badge: isHi ? 'नाम सिद्धि' : 'Name Jaap',
-      icon: '✨',
-      gradient: 'from-[#581C87] via-[#7E22CE] to-[#581C87]',
-      border: 'border-fuchsia-400/80',
-      textAccent: 'text-fuchsia-200',
-      badgeBg: 'bg-fuchsia-400 text-stone-950',
-      onClick: onOpenNaamMantra || (() => {})
+      id: 'sanatan-totke',
+      title: localize('टोटका', 'Remedies'),
+      icon: '🔮',
+      iconBg: 'bg-pink-500/15 text-pink-600',
+      accentBorder: 'hover:border-pink-300',
+      onClick: onOpenTotke || (() => {})
     }
   ];
 
   return (
-    <div className="w-full max-w-lg mx-auto flex flex-col p-3 sm:p-4 pb-28 select-none animate-fadeIn space-y-3.5 overflow-x-hidden">
-      
-      {/* 1. TOP DEVOTEE GREETING & AUSPICIOUS DAY BANNER */}
-      <div className="flex items-center justify-between px-1 pt-1">
+    <div
+      className="w-full max-w-lg mx-auto flex flex-col p-3 sm:p-4 select-none animate-fadeIn space-y-3.5 overflow-x-hidden bg-[#FAF7F2]"
+      style={{ paddingBottom: 'calc(7.5rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
+    >
+      {/* 0. APPLE-GRADE HERO GREETING & 1-TAP DAILY 108 JAAP BAR */}
+      <div className="aastha-glass-card rounded-3xl px-4 py-3 flex items-center justify-between gap-2.5">
         <div className="min-w-0">
-          <h2 className="text-xl sm:text-2xl font-black text-amber-950 drop-shadow-2xs leading-snug">
-            {hasCustomUserName ? userProfile.name : (isHi ? 'साधक' : 'Seeker')}
-          </h2>
+          <div className="flex items-center gap-1.5">
+            <span className="text-[0.6875rem] font-black text-amber-800 uppercase tracking-wider">
+              {(() => {
+                const h = new Date().getHours();
+                if (h < 12) return isHi ? 'सुप्रभात • प्रातः वंदन' : 'Good Morning';
+                if (h < 17) return isHi ? 'शुभ मध्याह्न' : 'Good Afternoon';
+                if (h < 21) return isHi ? 'शुभ संध्या' : 'Good Evening';
+                return isHi ? 'शुभ रात्रि • शांति' : 'Peaceful Night';
+              })()}
+            </span>
+            {isDailyJaapActive && (userProfile.dailyStreak || 0) > 0 && (
+              <span className="text-[0.625rem] font-black px-2 py-0.5 rounded-full bg-orange-100 text-orange-900 border border-orange-300">
+                🔥 {userProfile.dailyStreak} {isHi ? 'दिन' : 'd'}
+              </span>
+            )}
+          </div>
+          <p data-no-translit="true" className="text-sm font-black text-stone-900 truncate mt-0.5">
+            {userProfile.name && userProfile.name !== 'साधक' ? userProfile.name : (isHi ? 'नमस्ते, साधक' : 'Namaste, Devotee')}
+          </p>
         </div>
-        <span className="text-xs font-black bg-gradient-to-r from-amber-200 to-yellow-300 text-amber-950 px-3 py-1 rounded-full border border-amber-400 shadow-xs shrink-0 flex items-center gap-1">
-          <span>🪔</span>
-          <span>{dailySolution.weekdayNameHi}</span>
-        </span>
+        <button
+          type="button"
+          onClick={onOpenJap}
+          className="squircle-press min-h-[44px] px-3.5 rounded-2xl bg-gradient-to-r from-[#9A3412] to-[#C2410C] text-white font-black text-xs shadow-sm flex items-center gap-1.5 shrink-0 cursor-pointer"
+        >
+          <span>📿</span>
+          <span>{isHi ? '108 जाप करें' : '108 Jaap'}</span>
+        </button>
+      </div>
+
+      {/* 1. TOP SHAREABLE DAILY DIVINE STATUS CARD (CENTERED DEITY IMAGE + DEDICATION + BLESSING + USER NAME) */}
+      <div className={`bg-gradient-to-br ${todayDeity.bgGradient} text-white rounded-[24px] p-3.5 sm:p-4 shadow-[0_10px_28px_rgba(0,0,0,0.16)] border border-amber-300/45 relative overflow-hidden`}>
+        <div className="flex items-center justify-between gap-2 mb-2.5">
+          <span className="text-[10px] sm:text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-400 text-stone-950 truncate">
+            {isHi ? `शुभ ${dailySolution.weekdayNameHi}` : dailySolution.weekdayNameEn}
+          </span>
+          <span className="text-[11px] sm:text-xs font-bold text-amber-200 truncate">
+            — {suvicharAuthor}
+          </span>
+        </div>
+
+        {/* Centered Complete Bhagwan Image */}
+        <div className="flex flex-col items-center text-center">
+          <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-2xl overflow-hidden border-2 border-amber-300/90 shadow-lg bg-black/30 flex items-center justify-center">
+            <img
+              src={todayDeity.imageSrc}
+              alt={displayDeityName}
+              className="w-full h-full object-contain"
+            />
+          </div>
+
+          <h2 className="text-base sm:text-lg font-black text-white mt-2.5 leading-snug break-words">
+            {todayDeity.icon} {displayDeityName}
+          </h2>
+          <p className="text-[11px] sm:text-xs font-bold text-amber-100 mt-1 leading-relaxed max-w-sm">
+            {dedicationLine}
+          </p>
+          <p className="text-[11px] sm:text-xs font-semibold text-amber-300 mt-0.5 leading-relaxed">
+            {blessingLine}
+          </p>
+        </div>
+
+        <div className="flex items-center gap-2 mt-3 pt-2.5 border-t border-white/15">
+          <button
+            type="button"
+            onClick={handleShareSuvicharWhatsApp}
+            className="flex-1 min-h-[40px] py-1.5 px-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-black text-xs shadow-xs active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+          >
+            <Share2 className="w-3.5 h-3.5" />
+            <span>{localize('स्टेटस शेयर', 'Share Status')}</span>
+          </button>
+          <button
+            type="button"
+            onClick={handleCopySuvichar}
+            className="min-h-[40px] py-1.5 px-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs border border-white/20 active:scale-95 transition-all cursor-pointer"
+          >
+            {copiedSuvichar ? localize('✓ कॉपी', '✓ Copied') : localize('कॉपी', 'Copy')}
+          </button>
+          <button
+            type="button"
+            onClick={() => handleStartJaapDirect(displayDeityName, todayDeity.defaultMantraText)}
+            className="min-h-[40px] py-1.5 px-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-black text-xs active:scale-95 transition-all cursor-pointer"
+          >
+            {localize('जपें', 'Chant')}
+          </button>
+        </div>
       </div>
 
       {/* 1.2 SACRED SADHANA STREAK (User side se jab jap active ho tabhi dikhega) */}
@@ -328,15 +537,6 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         </div>
       )}
 
-      {/* 1.5 DIVINE DEITY DARSHAN HERO CARD (भगवान का पावन दिव्य विग्रह व दर्शन) */}
-      <DeityDarshanHeroCard
-        userProfile={userProfile}
-        language={language}
-        onStartJaap={handleStartJaapDirect}
-        onOpenAarti={onOpenAarti}
-        onOpenChalisa={onOpenChalisa}
-      />
-
       {/* ======================================================== */}
       {/* 🌟 2. USER'S PERSONALIZED DAILY SANATAN SOLUTION DASHBOARD */}
       {/* ======================================================== */}
@@ -351,81 +551,112 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               <span className="text-xl">🧭</span>
               <h3 className="text-sm sm:text-base font-black text-amber-950">
                 {isHi
-                  ? (hasUserDetailsForKundali ? `${userProfile.name} का आज का व्यक्तिगत राशिफल` : 'आज का व्यक्तिगत दैनिक राशिफल')
-                  : (hasUserDetailsForKundali ? `${userProfile.name}'s Daily Horoscope` : "Today's Daily Horoscope")}
+                  ? (hasUserDetailsForKundali ? <><span data-no-translit="true">{userProfile.name}</span> का आज का व्यक्तिगत राशिफल</> : 'आज का व्यक्तिगत दैनिक राशिफल')
+                  : (hasUserDetailsForKundali ? <><span data-no-translit="true">{userProfile.name}</span>'s Daily Horoscope</> : "Today's Daily Horoscope")}
               </h3>
             </div>
+            {(dailySolution.sanatanDateHi || dailySolution.sanatanDateEn) && (
+              <p className="text-[11px] font-black text-orange-800 bg-amber-100/80 border border-amber-300/80 rounded-lg px-2 py-0.5 inline-block mt-1">
+                🪔 {isHi ? dailySolution.sanatanDateHi : dailySolution.sanatanDateEn}
+              </p>
+            )}
             <p className="text-xs text-amber-900 font-bold mt-0.5 flex items-center gap-1.5 flex-wrap">
-              <span>{dailySolution.dateStr}</span>
+              <span>{displayDate}</span>
               {hasUserDetailsForKundali && (
                 <>
                   <span>•</span>
-                  <span className="px-2 py-0.5 rounded-full bg-orange-100 text-orange-950 border border-orange-300 font-black">
-                    {selectedRashiNum !== undefined ? 'चयनित राशि:' : 'जन्म राशि:'} {dailySolution.userRashiHi}
+                  <span className="px-2 py-0.5 rounded-full bg-orange-100 text-orange-950 border border-orange-300 font-black leading-snug">
+                    {selectedRashiNum !== undefined
+                      ? (isHi ? 'चयनित राशि:' : 'Selected Sign:')
+                      : (isHi ? 'जन्म राशि:' : 'Birth Moon Sign:')}{' '}
+                    {displayRashi}
                   </span>
-                  {dailySolution.userNaamRashiHi && (
-                    <span className="px-2 py-0.5 rounded-full bg-rose-100 text-rose-950 border border-rose-300 font-black">
-                      नाम राशि: {dailySolution.userNaamRashiHi}
+                  {displayNaamRashi && (
+                    <span className="px-2 py-0.5 rounded-full bg-rose-100 text-rose-950 border border-rose-300 font-black leading-snug">
+                      {isHi ? 'नाम राशि:' : 'Name Sign:'} {displayNaamRashi}
                     </span>
                   )}
-                  <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300 font-bold">
-                    {dailySolution.userLagnaHi}
+                  <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300 font-bold leading-snug">
+                    {displayLagna}
                   </span>
-                  <span className="px-2 py-0.5 rounded-full bg-purple-100 text-purple-950 border border-purple-300 font-bold">
-                    मूलांक {dailySolution.moolank} • भाग्यांक {dailySolution.bhagyank}
+                  <span className="px-2 py-0.5 rounded-full bg-purple-100 text-purple-950 border border-purple-300 font-bold leading-snug">
+                    {isHi
+                      ? `मूलांक ${dailySolution.moolank} • भाग्यांक ${dailySolution.bhagyank}`
+                      : `Birth No. ${dailySolution.moolank} • Destiny No. ${dailySolution.bhagyank}`}
                   </span>
                 </>
               )}
             </p>
           </div>
 
-          <div className="flex items-center gap-1.5 self-start sm:self-auto">
-            <span className="text-xs font-black px-2.5 py-0.5 rounded-full bg-gradient-to-r from-emerald-600 to-green-600 text-white shadow-2xs">
-              {dailySolution.dayScorePercent}% शुभ प्रभाव
+          <div className="flex items-center gap-1.5 self-start sm:self-auto flex-wrap">
+            <span className="text-xs font-black px-2.5 py-0.5 rounded-full bg-emerald-700 text-white shadow-2xs">
+              {isHi
+                ? `${dailySolution.dayScorePercent}% शुभ प्रभाव`
+                : `${dailySolution.dayScorePercent}% Auspicious`}
             </span>
             <button
               type="button"
               onClick={onOpenAajKaDin}
               className="text-xs font-bold text-amber-900 bg-amber-200/80 hover:bg-amber-300 px-2 py-0.5 rounded-full border border-amber-300 transition-all cursor-pointer"
             >
-              पूर्ण पंचांग ➔
+              {isHi ? 'पूर्ण पंचांग ➔' : 'Full Panchang ➔'}
             </button>
           </div>
         </div>
 
-        {/* 12 RASHI SELECTOR STRIP (मेष से मीन) */}
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none relative z-10">
-          {hasUserDetailsForKundali && (
+        {/* 12 RASHI SELECTOR STRIP — Collapsed by default when user has their own Rashi */}
+        {hasUserDetailsForKundali && !showAllRashiStrip ? (
+          <div className="flex items-center justify-between gap-2 relative z-10">
+            <span className="text-[11px] font-bold text-orange-900">
+              {isHi ? '✨ आपका दैनिक राशिफल' : '✨ Showing your sign'}
+            </span>
             <button
               type="button"
-              onClick={() => setSelectedRashiNum(undefined)}
-              className={`shrink-0 px-2.5 py-1 rounded-full text-[11px] font-black transition-all border cursor-pointer ${
-                selectedRashiNum === undefined
-                  ? 'bg-orange-700 text-white border-orange-800 shadow-xs'
-                  : 'bg-white/90 text-orange-950 border-amber-300 hover:bg-amber-100'
-              }`}
+              onClick={() => setShowAllRashiStrip(true)}
+              className="text-[11px] font-bold text-orange-800 bg-white/90 border border-amber-300 px-2.5 py-0.5 rounded-full hover:bg-amber-100 cursor-pointer"
             >
-              {isHi ? '✨ मेरी राशि' : '✨ My Rashi'}
+              {isHi ? 'अन्य राशि देखें ▾' : 'Other sign ▾'}
             </button>
-          )}
-          {ALL_RASHIS_LIST.map((rashi) => {
-            const isSelected = selectedRashiNum === rashi.num;
-            return (
+          </div>
+        ) : (
+          <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none relative z-10">
+            {hasUserDetailsForKundali && (
               <button
-                key={rashi.num}
                 type="button"
-                onClick={() => setSelectedRashiNum(rashi.num)}
-                className={`shrink-0 px-2.5 py-1 rounded-full text-[11px] font-bold transition-all border cursor-pointer ${
-                  isSelected
-                    ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white border-orange-700 font-black shadow-xs'
-                    : 'bg-white/90 text-amber-950 border-amber-200 hover:bg-amber-100'
+                onClick={() => {
+                  setSelectedRashiNum(undefined);
+                  setShowAllRashiStrip(false);
+                }}
+                className={`shrink-0 px-2.5 py-1 rounded-full text-[11px] font-black transition-all border cursor-pointer ${
+                  selectedRashiNum === undefined
+                    ? 'bg-orange-700 text-white border-orange-800 shadow-xs'
+                    : 'bg-white/90 text-orange-950 border-amber-300 hover:bg-amber-100'
                 }`}
               >
-                {isHi ? rashi.nameHi : rashi.nameEn}
+                {isHi ? '✨ मेरी राशि' : '✨ My Rashi'}
               </button>
-            );
-          })}
-        </div>
+            )}
+            {ALL_RASHIS_LIST.map((rashi) => {
+              const isSelected = selectedRashiNum === rashi.num;
+              return (
+                <button
+                  key={rashi.num}
+                  type="button"
+                  aria-pressed={isSelected}
+                  onClick={() => setSelectedRashiNum(rashi.num)}
+                  className={`shrink-0 px-2.5 py-1.5 rounded-full text-[11px] font-bold transition-all border cursor-pointer ${
+                    isSelected
+                      ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white border-orange-700 font-black shadow-xs'
+                      : 'bg-white/90 text-amber-950 border-amber-200 hover:bg-amber-100'
+                  }`}
+                >
+                  {isHi ? rashi.nameHi : rashi.nameEn}
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         {/* IF USER HAS NOT ENTERED DETAILS YET: FRIENDLY PROMPT */}
         {!hasUserDetailsForKundali && (
@@ -453,34 +684,34 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         {/* QUICK METRICS STRIP (NO ICONS, SIMPLE & COMPACT) */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 text-center relative z-10">
           {/* 1. Shubh Rang */}
-          <div className="bg-white/95 border border-amber-200 rounded-xl py-1.5 px-2 shadow-2xs">
+          <div className="bg-white/95 border border-amber-200 rounded-xl py-1.5 px-2 shadow-2xs min-w-0">
             <span className="text-[10px] text-stone-500 font-bold block">{isHi ? 'शुभ रंग' : 'Color'}</span>
-            <span className="font-black text-stone-900 text-xs block truncate mt-0.5">
-              {hasUserDetailsForKundali ? dailySolution.shortColorName : '🔒 अनलॉक'}
+            <span className="font-black text-stone-900 text-[11px] sm:text-xs block leading-snug break-words mt-0.5">
+              {hasUserDetailsForKundali ? displayShortColor : (isHi ? '🔒 अनलॉक' : '🔒 Unlock')}
             </span>
           </div>
 
           {/* 2. Bhagya Ank */}
-          <div className="bg-white/95 border border-amber-200 rounded-xl py-1.5 px-2 shadow-2xs">
+          <div className="bg-white/95 border border-amber-200 rounded-xl py-1.5 px-2 shadow-2xs min-w-0">
             <span className="text-[10px] text-stone-500 font-bold block">{isHi ? 'भाग्य अंक' : 'Lucky #'}</span>
-            <span className="font-black text-stone-900 text-xs block truncate mt-0.5">
-              {hasUserDetailsForKundali ? dailySolution.luckyNumber : '🔒 अनलॉक'}
+            <span className="font-black text-stone-900 text-[11px] sm:text-xs block leading-snug break-words mt-0.5">
+              {hasUserDetailsForKundali ? dailySolution.luckyNumber : (isHi ? '🔒 अनलॉक' : '🔒 Unlock')}
             </span>
           </div>
 
           {/* 3. Shubh Muhurat */}
-          <div className="bg-white/95 border border-emerald-200 rounded-xl py-1.5 px-2 shadow-2xs">
-            <span className="text-[10px] text-emerald-800 font-bold block">{isHi ? 'शुभ मुहूर्त' : 'Best Time'}</span>
-            <span className="font-black text-emerald-950 text-xs block mt-0.5">
-              {dailySolution.luckyTimeHi}
+          <div className="bg-white/95 border border-emerald-200 rounded-xl py-1.5 px-2 shadow-2xs min-w-0">
+            <span className="text-[10px] text-emerald-800 font-bold block">{isHi ? 'शुभ मुहूर्त' : 'Auspicious Time'}</span>
+            <span className="font-black text-emerald-950 text-[11px] sm:text-xs block leading-snug break-words mt-0.5">
+              {displayLuckyTime}
             </span>
           </div>
 
           {/* 4. Rahu Kaal */}
-          <div className="bg-white/95 border border-rose-200 rounded-xl py-1.5 px-2 shadow-2xs">
+          <div className="bg-white/95 border border-rose-200 rounded-xl py-1.5 px-2 shadow-2xs min-w-0">
             <span className="text-[10px] text-rose-800 font-bold block">{isHi ? 'राहुकाल' : 'Rahu Kaal'}</span>
-            <span className="font-black text-rose-950 text-xs block mt-0.5">
-              {dailySolution.rahuKaalHi}
+            <span className="font-black text-rose-950 text-[11px] sm:text-xs block leading-snug break-words mt-0.5">
+              {displayRahuKaal}
             </span>
           </div>
         </div>
@@ -489,13 +720,15 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
           <>
             {/* Preloaded Native Advanced Ad on View More */}
             <div className="relative z-10">
-              <AdMobNativeCard key={rashifalAdKey} placement="rashifal_view_more" />
+              <AdMobNativeCard key={rashifalAdKey} placement="rashifal_view_more" language={language} />
             </div>
 
         {/* 7 DEDICATED SOLUTION NAVIGATION PILLS */}
-        <div className="flex items-center gap-1 overflow-x-auto pb-1 scrollbar-none text-xs relative z-10">
+        <div role="tablist" aria-label={isHi ? 'दैनिक समाधान अनुभाग' : 'Daily Solution Sections'} className="flex items-center gap-1 overflow-x-auto pb-1 scrollbar-none text-xs relative z-10">
           <button
             type="button"
+            role="tab"
+            aria-selected={activeDailyTab === 'overview'}
             onClick={() => setActiveDailyTab('overview')}
             className={`px-2.5 py-1 rounded-xl font-black shrink-0 transition-all cursor-pointer ${
               activeDailyTab === 'overview'
@@ -503,10 +736,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 : 'bg-white border border-amber-200 text-stone-700'
             }`}
           >
-            🧭 आपका राशिफल
+            {isHi ? '🧭 आपका राशिफल' : '🧭 Horoscope'}
           </button>
           <button
             type="button"
+            role="tab"
+            aria-selected={activeDailyTab === 'whatToDo'}
             onClick={() => setActiveDailyTab('whatToDo')}
             className={`px-2.5 py-1 rounded-xl font-black shrink-0 transition-all cursor-pointer ${
               activeDailyTab === 'whatToDo'
@@ -514,10 +749,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 : 'bg-white border border-emerald-200 text-emerald-800'
             }`}
           >
-            ✅ क्या करें
+            {isHi ? '✅ क्या करें' : '✅ To Do'}
           </button>
           <button
             type="button"
+            role="tab"
+            aria-selected={activeDailyTab === 'whatToAvoid'}
             onClick={() => setActiveDailyTab('whatToAvoid')}
             className={`px-2.5 py-1 rounded-xl font-black shrink-0 transition-all cursor-pointer ${
               activeDailyTab === 'whatToAvoid'
@@ -525,10 +762,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 : 'bg-white border border-red-200 text-red-800'
             }`}
           >
-            🚨 क्या न करें
+            {isHi ? '🚨 क्या न करें' : '🚨 Avoid'}
           </button>
           <button
             type="button"
+            role="tab"
+            aria-selected={activeDailyTab === 'puja'}
             onClick={() => setActiveDailyTab('puja')}
             className={`px-2.5 py-1 rounded-xl font-black shrink-0 transition-all cursor-pointer ${
               activeDailyTab === 'puja'
@@ -536,10 +775,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 : 'bg-white border border-orange-200 text-orange-800'
             }`}
           >
-            🪔 शुभ पूजा
+            {isHi ? '🪔 शुभ पूजा' : '🪔 Puja'}
           </button>
           <button
             type="button"
+            role="tab"
+            aria-selected={activeDailyTab === 'mantra'}
             onClick={() => setActiveDailyTab('mantra')}
             className={`px-2.5 py-1 rounded-xl font-black shrink-0 transition-all cursor-pointer ${
               activeDailyTab === 'mantra'
@@ -547,10 +788,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 : 'bg-white border border-amber-200 text-amber-900'
             }`}
           >
-            📿 दैनिक मंत्र
+            {isHi ? '📿 दैनिक मंत्र' : '📿 Mantra'}
           </button>
           <button
             type="button"
+            role="tab"
+            aria-selected={activeDailyTab === 'yantra'}
             onClick={() => setActiveDailyTab('yantra')}
             className={`px-2.5 py-1 rounded-xl font-black shrink-0 transition-all cursor-pointer ${
               activeDailyTab === 'yantra'
@@ -558,10 +801,12 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 : 'bg-white border border-purple-200 text-purple-800'
             }`}
           >
-            🔯 यन्त्र
+            {isHi ? '🔯 यन्त्र' : '🔯 Yantra'}
           </button>
           <button
             type="button"
+            role="tab"
+            aria-selected={activeDailyTab === 'palmCode'}
             onClick={() => setActiveDailyTab('palmCode')}
             className={`px-2.5 py-1 rounded-xl font-black shrink-0 transition-all cursor-pointer ${
               activeDailyTab === 'palmCode'
@@ -569,7 +814,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 : 'bg-white border border-pink-200 text-pink-800'
             }`}
           >
-            ✍️ भाग्य अंक
+            {isHi ? '✍️ भाग्य अंक' : '✍️ Palm Code'}
           </button>
         </div>
 
@@ -577,24 +822,24 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         {activeDailyTab === 'overview' && (
           <div className="bg-white/95 border border-amber-200 rounded-2xl p-3 space-y-2.5 text-xs shadow-2xs animate-fadeIn relative z-10">
             <div className="flex items-center justify-between flex-wrap gap-1">
-              <strong className="text-amber-950 font-black text-xs flex items-center gap-1">
+              <strong className="text-amber-950 font-black text-xs flex items-center gap-1 leading-snug">
                 <span>🌟</span>
-                <span>{dailySolution.dayVerdictHi}</span>
+                <span>{displayDayVerdict}</span>
               </strong>
               {hasUserDetailsForKundali ? (
                 <div className="flex items-center gap-1.5 flex-wrap">
-                  <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-orange-100 text-orange-950 border border-orange-300">
-                    जन्म राशि: {dailySolution.userRashiHi} • स्वामी: {dailySolution.userRashiLordHi}
+                  <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-orange-100 text-orange-950 border border-orange-300 leading-snug">
+                    {isHi ? `जन्म राशि: ${displayRashi} • स्वामी: ${displayRashiLord}` : `Birth Moon Sign: ${displayRashi} • Lord: ${displayRashiLord}`}
                   </span>
-                  {dailySolution.userNaamRashiHi && (
-                    <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-rose-100 text-rose-950 border border-rose-300">
-                      नाम राशि: {dailySolution.userNaamRashiHi} • स्वामी: {dailySolution.userNaamRashiLordHi}
+                  {displayNaamRashi && (
+                    <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-rose-100 text-rose-950 border border-rose-300 leading-snug">
+                      {isHi ? `नाम राशि: ${displayNaamRashi} • स्वामी: ${displayNaamRashiLord}` : `Name Sign: ${displayNaamRashi} • Lord: ${displayNaamRashiLord}`}
                     </span>
                   )}
                 </div>
               ) : (
                 <span className="text-xs text-amber-800 font-bold">
-                  {dailySolution.weekdayNameHi} का प्रभाव
+                  {isHi ? `${dailySolution.weekdayNameHi} का प्रभाव` : `${dailySolution.weekdayNameEn} Influence`}
                 </span>
               )}
             </div>
@@ -608,70 +853,86 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px]">
                 <div className="bg-white/90 rounded-lg px-2 py-1.5 border border-amber-100">
                   <span className="text-stone-500 font-bold block text-[10px]">🎨 {isHi ? 'आज का शुभ रंग' : 'Daily Color'}</span>
-                  <span className="font-black text-amber-950">{dailySolution.kundaliWearingGuide.dailyColorHi}</span>
+                  <span className="font-black text-amber-950">{isHi ? dailySolution.kundaliWearingGuide.dailyColorHi : (dailySolution.kundaliWearingGuide.dailyColorEn || dailySolution.kundaliWearingGuide.dailyColorHi)}</span>
                 </div>
                 <div className="bg-white/90 rounded-lg px-2 py-1.5 border border-amber-100">
-                  <span className="text-stone-500 font-bold block text-[10px]">💍 {isHi ? 'कुण्डली रत्न' : 'Gemstone (Ratna)'}</span>
-                  <span className="font-black text-amber-950">{dailySolution.kundaliWearingGuide.ratnaHi}</span>
+                  <span className="text-stone-500 font-bold block text-[10px]">💍 {isHi ? 'कुण्डली रत्न' : 'Gemstone'}</span>
+                  <span className="font-black text-amber-950">{isHi ? dailySolution.kundaliWearingGuide.ratnaHi : (dailySolution.kundaliWearingGuide.ratnaEn || dailySolution.kundaliWearingGuide.ratnaHi)}</span>
                 </div>
                 <div className="bg-white/90 rounded-lg px-2 py-1.5 border border-amber-100">
                   <span className="text-stone-500 font-bold block text-[10px]">🔱 {isHi ? 'सिद्ध यन्त्र' : 'Sacred Yantra'}</span>
-                  <span className="font-black text-amber-950">{dailySolution.kundaliWearingGuide.yantraHi}</span>
+                  <span className="font-black text-amber-950">{isHi ? dailySolution.kundaliWearingGuide.yantraHi : (dailySolution.kundaliWearingGuide.yantraEn || dailySolution.kundaliWearingGuide.yantraHi)}</span>
                 </div>
                 <div className="bg-white/90 rounded-lg px-2 py-1.5 border border-amber-100">
                   <span className="text-stone-500 font-bold block text-[10px]">🧵 {isHi ? 'हाथ का धागा' : 'Wrist Thread'}</span>
-                  <span className="font-black text-amber-950">{dailySolution.kundaliWearingGuide.dhagaHi}</span>
+                  <span className="font-black text-amber-950">{isHi ? dailySolution.kundaliWearingGuide.dhagaHi : (dailySolution.kundaliWearingGuide.dhagaEn || dailySolution.kundaliWearingGuide.dhagaHi)}</span>
                 </div>
                 <div className="bg-white/90 rounded-lg px-2 py-1.5 border border-amber-100">
                   <span className="text-stone-500 font-bold block text-[10px]">⌚ {isHi ? 'घड़ी व बेल्ट का रंग' : 'Watch & Belt'}</span>
-                  <span className="font-black text-amber-950">{dailySolution.kundaliWearingGuide.watchBeltHi}</span>
+                  <span className="font-black text-amber-950">{isHi ? dailySolution.kundaliWearingGuide.watchBeltHi : (dailySolution.kundaliWearingGuide.watchBeltEn || dailySolution.kundaliWearingGuide.watchBeltHi)}</span>
                 </div>
                 <div className="bg-white/90 rounded-lg px-2 py-1.5 border border-amber-100">
                   <span className="text-stone-500 font-bold block text-[10px]">📿 {isHi ? 'गले की माला' : 'Neck Mala'}</span>
-                  <span className="font-black text-amber-950">{dailySolution.kundaliWearingGuide.malaHi}</span>
+                  <span className="font-black text-amber-950">{isHi ? dailySolution.kundaliWearingGuide.malaHi : (dailySolution.kundaliWearingGuide.malaEn || dailySolution.kundaliWearingGuide.malaHi)}</span>
                 </div>
               </div>
             </div>
 
             {/* Personalized Kundali & Astro Identity Badges */}
             {hasUserDetailsForKundali && (
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-1 text-[11px] font-bold">
-                <div className="bg-orange-50 border border-orange-200 rounded-lg p-1.5 text-center">
-                  <span className="text-stone-500 block text-[10px]">जन्म लग्न</span>
-                  <span className="text-orange-950 font-black">{dailySolution.userLagnaHi}</span>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 text-[11px] font-bold">
+                <div className="bg-orange-50 border border-orange-200 rounded-lg p-1.5 text-center min-w-0">
+                  <span className="text-stone-500 block text-[10px] leading-tight">{isHi ? 'जन्म लग्न' : 'Ascendant'}</span>
+                  <span className="text-orange-950 font-black block leading-snug break-words mt-0.5">{displayLagna}</span>
                 </div>
-                <div className="bg-amber-50 border border-amber-200 rounded-lg p-1.5 text-center">
-                  <span className="text-stone-500 block text-[10px]">जन्म नक्षत्र</span>
-                  <span className="text-amber-950 font-black truncate block">{dailySolution.userNakshatraHi}</span>
+                <div className="bg-amber-50 border border-amber-200 rounded-lg p-1.5 text-center min-w-0">
+                  <span className="text-stone-600 block text-[10px] leading-tight">{isHi ? 'जन्म नक्षत्र' : 'Nakshatra'}</span>
+                  <span className="text-amber-950 font-black block leading-snug break-words mt-0.5">{displayNakshatra}</span>
                 </div>
-                <div className="bg-emerald-50 border border-emerald-200 rounded-lg p-1.5 text-center">
-                  <span className="text-stone-500 block text-[10px]">नवतारा चक्र</span>
-                  <span className="text-emerald-950 font-black truncate block">{dailySolution.navataraNameHi || 'शुभ तारा'}</span>
+                <div className="bg-emerald-50 border border-emerald-200 rounded-lg p-1.5 text-center min-w-0">
+                  <span className="text-stone-500 block text-[10px] leading-tight">{isHi ? 'नवतारा चक्र' : 'Navatara'}</span>
+                  <span className="text-emerald-950 font-black block leading-snug break-words mt-0.5">{displayNavatara || (isHi ? 'शुभ तारा' : 'Auspicious Tara')}</span>
                 </div>
-                <div className="bg-purple-50 border border-purple-200 rounded-lg p-1.5 text-center">
-                  <span className="text-stone-500 block text-[10px]">मूलांक व भाग्यांक</span>
-                  <span className="text-purple-950 font-black">मू {dailySolution.moolank} • भा {dailySolution.bhagyank}</span>
+                <div className="bg-purple-50 border border-purple-200 rounded-lg p-1.5 text-center min-w-0">
+                  <span className="text-stone-500 block text-[10px] leading-tight">{isHi ? 'मूलांक व भाग्यांक' : 'Birth & Destiny No.'}</span>
+                  <span className="text-purple-950 font-black block leading-snug break-words mt-0.5">
+                    {isHi ? `मू ${dailySolution.moolank} • भा ${dailySolution.bhagyank}` : `Birth ${dailySolution.moolank} • Destiny ${dailySolution.bhagyank}`}
+                  </span>
                 </div>
               </div>
             )}
 
-            <p className="text-stone-700 font-medium leading-relaxed bg-amber-50/60 p-2.5 rounded-xl border border-amber-100">
-              {dailySolution.forecastSummaryHi}
-            </p>
+            <StructuredRashifalCards
+              hasUserDetails={Boolean(userProfile?.name?.trim()) && hasUserDetailsForKundali}
+              onOpenProfileSetup={onOpenProfileSetup}
+              displayRashi={displayRashi}
+              rashiNum={
+                selectedRashiNum ||
+                ALL_RASHIS_LIST.find((r) => dailySolution.userRashiHi?.includes(r.nameHi))?.num ||
+                1
+              }
+              displayDate={displayDate}
+              weekdayNameHi={dailySolution.weekdayNameHi}
+              weekdayNameEn={dailySolution.weekdayNameEn}
+              displayShortColor={displayShortColor}
+              luckyNumber={dailySolution.luckyNumber}
+              luckyColorHex={dailySolution.luckyColorHex}
+              defaultMoolank={dailySolution.moolank || 1}
+              dailyActionHi={dailySolution.dailyDaanSevaHi}
+            />
 
             {hasUserDetailsForKundali && dailySolution.navataraGuidanceHi && (
               <div className="p-2 rounded-xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200 text-[11px] text-emerald-950 font-medium">
-                <strong className="text-emerald-900 block font-bold mb-0.5">🧭 नवतारा शास्त्रीय संकेत ({dailySolution.navataraMeaningHi}):</strong>
-                <span>{dailySolution.navataraGuidanceHi}</span>
+                <strong className="text-emerald-900 block font-bold mb-0.5">
+                  🧭 {isHi ? `नवतारा शास्त्रीय संकेत (${dailySolution.navataraMeaningHi}):` : `Navatara Traditional Guidance (${displayNavatara}):`}
+                </strong>
+                <span>
+                  {isHi
+                    ? dailySolution.navataraGuidanceHi
+                    : 'Use today’s Navatara indication as a gentle focus tool for steady effort and calm choices.'}
+                </span>
               </div>
             )}
-
-            <div className="pt-0.5">
-              <div className="p-2.5 rounded-xl bg-blue-50/80 border border-blue-200">
-                <strong className="text-blue-900 block font-bold text-xs mb-0.5">🧘 स्वास्थ्य व मन की शांति:</strong>
-                <span className="text-stone-700 font-medium text-xs leading-relaxed">{dailySolution.healthPeaceSummaryHi}</span>
-              </div>
-            </div>
           </div>
         )}
 
@@ -681,16 +942,16 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             <div className="flex items-center justify-between">
               <strong className="text-emerald-950 font-black text-xs flex items-center gap-1">
                 <span>✅</span>
-                <span>आज क्या करें</span>
+                <span>{isHi ? 'आज क्या करें' : 'What To Do Today'}</span>
               </strong>
               <span className="text-xs font-black px-2 py-0.5 rounded-full bg-emerald-700 text-white">
-                सफलता सूत्र
+                {isHi ? 'सफलता सूत्र' : 'Focus Guide'}
               </span>
             </div>
             <div className="space-y-1.5">
-              {dailySolution.whatToDo.map((item, idx) => (
-                <div key={idx} className="bg-white p-2 rounded-xl border border-emerald-200 flex items-start justify-between gap-2">
-                  <div className="space-y-0.5">
+              {displayWhatToDo.map((item, idx) => (
+                <div key={idx} className="bg-white p-2 rounded-xl border border-emerald-200 flex flex-wrap items-start justify-between gap-2">
+                  <div className="space-y-0.5 min-w-0 flex-1">
                     <strong className="text-emerald-900 block font-bold text-[11px]">{idx + 1}. {item.title}</strong>
                     <p className="text-xs text-stone-600 font-medium">{item.description}</p>
                   </div>
@@ -709,17 +970,17 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             <div className="flex items-center justify-between">
               <strong className="text-red-950 font-black text-xs flex items-center gap-1">
                 <span>🚨</span>
-                <span>आज क्या न करें</span>
+                <span>{isHi ? 'आज क्या न करें' : 'What To Avoid'}</span>
               </strong>
               <span className="text-xs font-black px-2 py-0.5 rounded-full bg-red-600 text-white">
-                वर्जित कार्य
+                {isHi ? 'वर्जित कार्य' : 'Caution'}
               </span>
             </div>
             <div className="space-y-1.5">
-              {dailySolution.whatToAvoid.map((item, idx) => (
+              {displayWhatToAvoid.map((item, idx) => (
                 <div key={idx} className="bg-white p-2 rounded-xl border border-red-200 space-y-0.5">
                   <strong className="text-red-900 block font-bold text-[11px]">❌ {idx + 1}. {item.title}</strong>
-                  <p className="text-xs text-stone-600 font-medium">⚠️ <strong>कारण:</strong> {item.reason}</p>
+                  <p className="text-xs text-stone-600 font-medium">⚠️ <strong>{isHi ? 'कारण:' : 'Reason:'}</strong> {item.reason}</p>
                 </div>
               ))}
             </div>
@@ -734,15 +995,15 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               <div className="flex items-center justify-between flex-wrap gap-1">
                 <strong className="text-orange-950 font-black text-xs flex items-center gap-1">
                   <span>🪔</span>
-                  <span>आज का पूजन: {dailySolution.todaysPuja.deityNameHi}</span>
+                  <span>{localize(`आज का पूजन: ${dailySolution.todaysPuja.deityNameHi}`, `Today's Puja: ${displayDeityName}`)}</span>
                 </strong>
                 {hasUserDetailsForKundali ? (
                   <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-orange-600 text-white">
-                    {dailySolution.userRashiHi.split('(')[0].trim()} राशि इष्ट पूजन
+                    {localize(`${dailySolution.userRashiHi.split('(')[0].trim()} राशि इष्ट पूजन`, `${displayRashi} Sign Worship`)}
                   </span>
                 ) : (
                   <span className="text-xs font-black px-2 py-0.5 rounded-full bg-orange-600 text-white">
-                    नित्य पूजन
+                    {localize('नित्य पूजन', 'Daily Puja')}
                   </span>
                 )}
               </div>
@@ -760,33 +1021,33 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                   />
                 </div>
                 <div className="min-w-0">
-                  <span className="text-xs font-black text-orange-800 uppercase block tracking-wider">पावन नित्य आराध्य</span>
+                  <span className="text-xs font-black text-orange-800 uppercase block tracking-wider">{localize('पावन नित्य आराध्य', 'Sacred Daily Deity')}</span>
                   <h4 className="text-xs sm:text-sm font-black text-orange-950 truncate">
-                    {dailySolution.todaysPuja.deityTitleHi}
+                    {isEn ? displayDeityName : dailySolution.todaysPuja.deityTitleHi}
                   </h4>
                   <p className="text-xs text-stone-600 font-medium">
-                    {dailySolution.weekdayNameHi} का पावन पूजन एवं दीप आराधना
+                    {localize(`${dailySolution.weekdayNameHi} का पावन पूजन एवं दीप आराधना`, `${weekdayLabel} Sacred Worship & Lamp Offering`)}
                   </p>
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 text-xs">
                 <div className="bg-white p-2 rounded-xl border border-orange-200">
-                  <strong className="text-orange-900 block font-bold">🪔 दीपक नियम:</strong>
-                  <span className="text-stone-700">{dailySolution.todaysPuja.diyaType}</span>
+                  <strong className="text-orange-900 block font-bold">🪔 {localize('दीपक नियम:', 'Lamp Offering:')}</strong>
+                  <span className="text-stone-700">{isEn ? 'Ghee or sesame oil lamp facing East' : dailySolution.todaysPuja.diyaType}</span>
                 </div>
                 <div className="bg-white p-2 rounded-xl border border-orange-200">
-                  <strong className="text-orange-900 block font-bold">🌺 प्रिय पुष्प:</strong>
-                  <span className="text-stone-700">{dailySolution.todaysPuja.flowerOffering}</span>
+                  <strong className="text-orange-900 block font-bold">🌺 {localize('प्रिय पुष्प:', 'Flowers:')}</strong>
+                  <span className="text-stone-700">{isEn ? 'Fresh seasonal flowers' : dailySolution.todaysPuja.flowerOffering}</span>
                 </div>
                 <div className="bg-white p-2 rounded-xl border border-orange-200">
-                  <strong className="text-orange-900 block font-bold">🍯 नैवेद्य (भोग):</strong>
-                  <span className="text-stone-700">{dailySolution.todaysPuja.bhogOffering}</span>
+                  <strong className="text-orange-900 block font-bold">🍯 {localize('नैवेद्य (भोग):', 'Offering (Bhog):')}</strong>
+                  <span className="text-stone-700">{isEn ? 'Fruits, sweets or mishri' : dailySolution.todaysPuja.bhogOffering}</span>
                 </div>
               </div>
               <div className="bg-white p-2.5 rounded-xl border border-orange-200 text-[11px] text-stone-800 leading-relaxed font-medium">
-                <strong className="text-orange-950 block mb-0.5 font-bold">📜 1 मिनट सरल पूजा विधि:</strong>
-                <p>{dailySolution.todaysPuja.procedure}</p>
+                <strong className="text-orange-950 block mb-0.5 font-bold">📜 {localize('1 मिनट सरल पूजा विधि:', 'Simple 1-Minute Ritual:')}</strong>
+                <p>{isEn ? 'Light a clean lamp, offer flowers and water with devotion, and chant the daily mantra calmly for 1 minute.' : dailySolution.todaysPuja.procedure}</p>
               </div>
             </div>
           );
@@ -798,25 +1059,28 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             <div className="flex items-center justify-between flex-wrap gap-1">
               <strong className="text-amber-950 font-black text-xs flex items-center gap-1">
                 <span>📿</span>
-                <span>आज का मंत्र: {dailySolution.todaysMantra.titleHi}</span>
+                <span>{localize(`आज का मंत्र: ${dailySolution.todaysMantra.titleHi}`, `Today's Mantra: ${displayDeityName}`)}</span>
               </strong>
               {hasUserDetailsForKundali ? (
                 <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-amber-700 text-white">
-                  {dailySolution.userRashiHi.split('(')[0].trim()} राशि बीज मंत्र
+                  {localize(`${dailySolution.userRashiHi.split('(')[0].trim()} राशि बीज मंत्र`, `${displayRashi} Beej Mantra`)}
                 </span>
               ) : (
                 <span className="text-xs font-black px-2 py-0.5 rounded-full bg-amber-700 text-white">
-                  {dailySolution.todaysMantra.countRecommendation}
+                  {isEn ? '108 / 11 Chants' : dailySolution.todaysMantra.countRecommendation}
                 </span>
               )}
             </div>
             <div className="p-3 bg-white border border-amber-300 rounded-xl text-center space-y-1">
-              <span className="text-xs text-amber-800 font-bold block uppercase tracking-wider">सिद्ध दैनिक मंत्र</span>
-              <p className="text-sm sm:text-base font-black text-amber-950 font-serif leading-snug">
+              <span className="text-xs text-amber-800 font-bold block uppercase tracking-wider">{localize('सिद्ध दैनिक मंत्र', 'Daily Sacred Mantra')}</span>
+              <p
+                data-no-translit="true"
+                className="text-sm sm:text-base font-black text-amber-950 font-serif leading-snug"
+              >
                 {dailySolution.todaysMantra.textHi}
               </p>
               <p className="text-xs text-emerald-800 font-bold pt-1">
-                🌿 लाभ: {dailySolution.todaysMantra.benefitsHi}
+                🌿 {localize(`लाभ: ${dailySolution.todaysMantra.benefitsHi}`, 'Traditional Benefit: Calm focus, devotion, and inner clarity.')}
               </p>
             </div>
             <button
@@ -825,7 +1089,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               className="w-full py-2.5 rounded-xl bg-gradient-to-r from-amber-600 via-orange-600 to-amber-700 text-white font-black text-xs shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
             >
               <span>📿</span>
-              <span>माला जप आरंभ करें ➔</span>
+              <span>{localize('माला जप आरंभ करें ➔', 'Start Mala Chanting ➔')}</span>
             </button>
           </div>
         )}
@@ -836,15 +1100,15 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             <div className="flex items-center justify-between flex-wrap gap-1">
               <strong className="text-purple-950 font-black text-xs flex items-center gap-1">
                 <span>🔯</span>
-                <span>आज का यन्त्र: {dailySolution.todaysYantraKavach.nameHi}</span>
+                <span>{localize(`आज का यन्त्र: ${dailySolution.todaysYantraKavach.nameHi}`, `Today's Sacred Yantra`)}</span>
               </strong>
               {hasUserDetailsForKundali ? (
                 <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-purple-700 text-white">
-                  {dailySolution.userRashiHi.split('(')[0].trim()} राशि यन्त्र
+                  {localize(`${dailySolution.userRashiHi.split('(')[0].trim()} राशि यन्त्र`, `${displayRashi} Sign Yantra`)}
                 </span>
               ) : (
                 <span className="text-xs font-black px-2 py-0.5 rounded-full bg-purple-700 text-white">
-                  1 मिनट दर्शन
+                  {localize('1 मिनट दर्शन', '1 Min Focus')}
                 </span>
               )}
             </div>
@@ -861,13 +1125,13 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               </div>
               <div className="space-y-1 text-left min-w-0">
                 <strong className="text-purple-950 font-black text-xs block">
-                  👁️ 1 मिनट यन्त्र दर्शन ध्यान:
+                  👁️ {localize('1 मिनट यन्त्र दर्शन ध्यान:', '1-Minute Yantra Meditation:')}
                 </strong>
                 <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                  {dailySolution.todaysYantraKavach.darshanVidhi}
+                  {isEn ? 'Gaze calmly at the center (Bindu) of the sacred geometric yantra for 1 minute while breathing steadily.' : dailySolution.todaysYantraKavach.darshanVidhi}
                 </p>
                 <p className="text-xs text-purple-900 font-bold">
-                  ✍️ कागज पर निर्माण: {dailySolution.todaysYantraKavach.paperDrawingVidhi}
+                  ✍️ {localize(`कागज पर निर्माण: ${dailySolution.todaysYantraKavach.paperDrawingVidhi}`, 'Traditional note: Keep cleanly printed or drawn in a quiet prayer space.')}
                 </p>
               </div>
             </div>
@@ -878,7 +1142,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 className="w-full py-2 rounded-xl bg-purple-100 hover:bg-purple-200 text-purple-950 font-black text-xs border border-purple-300 transition-all flex items-center justify-center gap-1 cursor-pointer"
               >
                 <span>🔯</span>
-                <span>31 सिद्ध यन्त्र देखें ➔</span>
+                <span>{localize('18 सिद्ध यन्त्र देखें ➔', 'Explore 18 Sacred Yantras ➔')}</span>
               </button>
             )}
           </div>
@@ -890,39 +1154,39 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
             <div className="flex items-center justify-between">
               <strong className="text-rose-950 font-black text-xs flex items-center gap-1.5">
                 <span className="text-base">✍️</span>
-                <span>हस्त अंक व स्विच कोड</span>
+                <span>{localize('हथेली का शुभ अंक', 'Traditional Palm Focus Code')}</span>
               </strong>
               <span className="text-xs font-black px-2 py-0.5 rounded-full bg-rose-600 text-white">
-                चमत्कारी आकर्षण
+                {localize('दैनिक संकल्प', 'Daily Practice')}
               </span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[11px]">
               <div className="bg-white p-2 rounded-xl border border-rose-200">
-                <span className="text-stone-500 font-bold block text-xs">✋ निर्धारित हाथ:</span>
-                <span className="font-black text-stone-900">{dailySolution.magicPalmRemedy.targetHand}</span>
+                <span className="text-stone-500 font-bold block text-xs">✋ {localize('निर्धारित हाथ:', 'Hand:')}</span>
+                <span className="font-black text-stone-900">{isEn ? 'Left palm (non-dominant)' : dailySolution.magicPalmRemedy.targetHand}</span>
               </div>
               <div className="bg-white p-2 rounded-xl border border-rose-200">
-                <span className="text-stone-500 font-bold block text-xs">🎨 निर्धारित पेन का रंग:</span>
+                <span className="text-stone-500 font-bold block text-xs">🎨 {localize('निर्धारित पेन का रंग:', 'Pen Color:')}</span>
                 <div className="flex items-center gap-1.5 font-black text-rose-950">
                   <span
                     className="w-3 h-3 rounded-full border border-stone-400 shrink-0"
                     style={{ backgroundColor: dailySolution.magicPalmRemedy.penColorHex }}
                   />
-                  <span>{dailySolution.magicPalmRemedy.penColor}</span>
+                  <span>{isEn ? getLocalizedColorText(dailySolution.magicPalmRemedy.penColor, true) : dailySolution.magicPalmRemedy.penColor}</span>
                 </div>
               </div>
               <div className="bg-white p-2 rounded-xl border border-rose-200">
-                <span className="text-stone-500 font-bold block text-xs">✨ क्या लिखना है:</span>
+                <span className="text-stone-500 font-bold block text-xs">✨ {localize('क्या लिखना है:', 'Code / Focus:')}</span>
                 <span className="font-black text-rose-900 text-xs">{dailySolution.magicPalmRemedy.codeOrWord}</span>
               </div>
             </div>
 
             <div className="bg-white p-2.5 rounded-xl border border-rose-200 text-[11px] text-stone-800 leading-relaxed font-medium space-y-1">
-              <strong className="text-rose-950 block font-bold">📋 सरल प्रयोग विधि:</strong>
-              <p>{dailySolution.magicPalmRemedy.procedure}</p>
+              <strong className="text-rose-950 block font-bold">📋 {localize('सरल प्रयोग विधि:', 'Simple Practice:')}</strong>
+              <p>{isEn ? 'After bathing, note the traditional focus number/word lightly as a mindfulness reminder for the day.' : dailySolution.magicPalmRemedy.procedure}</p>
               <div className="p-1.5 rounded-lg bg-rose-50 text-rose-900 font-bold text-xs">
-                🌟 चमत्कारी प्रभाव: {dailySolution.magicPalmRemedy.magicalEffect}
+                🌟 {localize(`प्रभाव: ${dailySolution.magicPalmRemedy.magicalEffect}`, 'Intent: Positive mindset & mindful intention (traditional practice).')}
               </div>
             </div>
           </div>
@@ -940,7 +1204,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
               }
               setIsRashifalExpanded((prev) => !prev);
             }}
-            className="w-full py-1.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 text-white font-black text-xs shadow-sm hover:brightness-105 active:scale-98 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+            className="squircle-press w-full min-h-[44px] py-2 rounded-2xl bg-orange-700 hover:bg-orange-800 text-white font-black text-xs shadow-sm flex items-center justify-center gap-1.5 cursor-pointer"
           >
             <span>{isRashifalExpanded ? (isHi ? 'कम देखें ▲' : 'View Less ▲') : (isHi ? 'और देखें (विस्तृत राशिफल व उपाय) ▼' : 'View More ▼')}</span>
           </button>
@@ -950,136 +1214,58 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         <div className="flex items-center justify-between gap-2 text-xs text-amber-900 pt-1 border-t border-amber-200/80 relative z-10">
           <span className="font-medium text-[11px] min-w-0">
             {hasUserDetailsForKundali
-              ? `${userProfile.name}, आज का दान व सेवा संकल्प: ${dailySolution.dailyDaanSevaHi}`
-              : 'जन्म कुण्डली व सम्पूर्ण महा-फलादेश देखने हेतु क्लिक करें।'}
+              ? (isHi
+                  ? `${userProfile.name}, आज का दान व सेवा संकल्प: ${dailySolution.dailyDaanSevaHi}`
+                  : `${userProfile.name}, explore today's personalized guidance & chart.`)
+              : (isHi
+                  ? 'जन्म कुण्डली व सम्पूर्ण महा-फलादेश देखने हेतु क्लिक करें।'
+                  : 'Tap to view your complete birth chart & insights.')}
           </span>
           <button
             type="button"
             onClick={onOpenKundali}
             className="font-black text-amber-800 hover:text-amber-950 shrink-0 ml-2 cursor-pointer flex items-center gap-0.5"
           >
-            <span>कुण्डली देखें</span>
+            <span>{localize('कुण्डली देखें', 'View Kundali')}</span>
             <span>➔</span>
           </button>
         </div>
       </div>
 
       {/* ======================================================== */}
-      {/* 🛕 3. GRAND HERO PORTALS: CHAR DHAM LIVE DARSHAN & 108 MALA */}
-      {/* ======================================================== */}
-      <div className="space-y-2.5 pt-1">
-        {/* Char Dham & 24x7 Live Mandir Darshan with Real Wallpaper Imagery */}
-        <button
-          type="button"
-          onClick={onOpenMandirDarshan}
-          className="w-full bg-gradient-to-r from-[#0C2444] via-[#1E3A8A] to-[#0C2444] text-white border-2 border-cyan-400 p-2.5 sm:p-3 rounded-2xl shadow-xl flex items-center justify-between ring-1 ring-cyan-400/40 active:scale-[0.98] transition-all cursor-pointer group relative overflow-hidden"
-        >
-          <div className="flex items-center gap-3 min-w-0 relative z-10">
-            <div
-              className="w-14 h-14 rounded-2xl overflow-hidden border-2 border-cyan-300/80 shadow-md shrink-0 bg-stone-900 flex items-center justify-center"
-              style={{ width: '56px', height: '56px', minWidth: '56px', maxWidth: '56px' }}
-            >
-              <img
-                src="/images/wallpapers/kedarnath_dham_hd.jpg"
-                alt="Char Dham Live Mandir Darshan"
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                onError={(e) => {
-                  (e.target as HTMLElement).style.display = 'none';
-                }}
-              />
-            </div>
-            <div className="text-left min-w-0">
-              <div className="flex items-center gap-1.5">
-                <span className="text-xs font-black uppercase px-2 py-0.2 rounded-full bg-cyan-400 text-stone-950 shadow-xs">
-                  {isHi ? 'तीर्थ दर्शन' : 'Darshan'}
-                </span>
-              </div>
-              <span className="text-xs sm:text-sm font-black text-white tracking-wide block truncate mt-0.5">
-                {isHi ? 'चार धाम, १२ ज्योतिर्लिंग व शक्तिपीठ' : 'Char Dham & 12 Jyotirlingas'}
-              </span>
-              <span className="text-xs font-bold text-cyan-200/90 truncate block">
-                {isHi ? 'लाइव मन्दिर व गर्भगृह विग्रह दर्शन' : 'Live Mandir & Vigraha Darshan'}
-              </span>
-            </div>
-          </div>
-          <span className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-cyan-300 via-teal-300 to-cyan-400 text-stone-950 font-black text-xs shadow-md group-hover:translate-x-1 transition-transform shrink-0 relative z-10">
-            {isHi ? 'दर्शन करें ❯' : 'Darshan ❯'}
-          </span>
-        </button>
-
-        {/* 108 Mala Jaap Sanctuary */}
-        <button
-          type="button"
-          onClick={onOpenJap}
-          className="w-full bg-gradient-to-r from-[#7A160A] via-[#B83814] to-[#7A160A] text-white border-2 border-amber-400 p-3 sm:p-3.5 rounded-3xl shadow-xl flex items-center justify-between ring-2 ring-amber-400/40 active:scale-[0.98] transition-all cursor-pointer group"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <span className="w-12 h-12 rounded-2xl bg-white/20 border border-white/30 text-2xl flex items-center justify-center shadow-xs group-hover:scale-110 transition-transform shrink-0">
-              🌸
-            </span>
-            <div className="text-left min-w-0">
-              <span className="text-sm sm:text-base font-black text-white tracking-wide block truncate">
-                {isHi ? '१०८ मनका माला जाप' : '108 Mala Jaap'}
-              </span>
-              <span className="text-[11px] font-bold text-amber-200/90 truncate block">
-                {isHi ? 'डिजिटल माला काउंटर व मंत्र साधना' : 'Bead Counter & Chanting'}
-              </span>
-            </div>
-          </div>
-          <span className="px-3.5 py-1.5 rounded-2xl bg-gradient-to-r from-yellow-300 via-amber-400 to-amber-500 text-stone-950 font-black text-xs shadow-md group-hover:translate-x-1 transition-transform shrink-0">
-            {isHi ? 'जाप करें ❯' : 'Chant Now ❯'}
-          </span>
-        </button>
-      </div>
-
-      {/* ======================================================== */}
-      {/* ======================================================== */}
-      
-      {/* ======================================================== */}
-      {/* 🔱 ALL SANATAN FEATURE TILES (RESTORED CLEAN 2-COL GRID) */}
+      {/* 🔱 COMPACT SMALL TILES GRID (APPLE-GRADE MINIMAL ICONS) */}
       {/* ======================================================== */}
       <div className="space-y-2 pt-1">
         <div className="flex items-center justify-between px-1">
-          <span className="text-xs font-black uppercase tracking-wider text-amber-950 flex items-center gap-1">
-            <span>🔱</span>
-            <span>{isHi ? 'सनातन ज्ञान व साधना संग्रह' : 'Sacred Portals'}</span>
+          <span className="text-xs font-black tracking-wide text-stone-700 uppercase">
+            {localize('साधना संग्रह', 'Explore')}
           </span>
-          <div className="flex items-center gap-1.5">
+          {onOpenMudra && (
             <button
               type="button"
-              onClick={() => setShowMudraModal(true)}
-              className="text-[11px] font-black text-purple-950 bg-gradient-to-r from-purple-100 to-amber-100 hover:brightness-105 active:scale-95 px-2.5 py-0.5 rounded-full border border-purple-300 shadow-2xs flex items-center gap-1 cursor-pointer"
+              onClick={onOpenMudra}
+              className="min-h-[44px] min-w-[44px] text-xs font-bold text-purple-900 bg-purple-50 hover:bg-purple-100 active:scale-95 px-3.5 py-2 rounded-full border border-purple-200/80 flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
             >
               <span>🖐️</span>
-              <span>{isHi ? 'मुद्रा व चक्र ज्ञान' : 'Mudras & Chakras'}</span>
+              <span>{localize('मुद्रा', 'Mudras')}</span>
             </button>
-            <span className="text-[11px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full border border-amber-300">
-              {sanatanTiles.length} अनुभाग
-            </span>
-          </div>
+          )}
         </div>
 
-        <div className="grid grid-cols-2 gap-2.5">
+        <div className="grid grid-cols-3 sm:grid-cols-5 gap-2.5">
           {sanatanTiles.map((p) => (
             <button
               key={p.id}
               type="button"
               onClick={p.onClick}
-              className={`bg-gradient-to-br ${p.gradient} text-white rounded-3xl p-3 sm:p-3.5 shadow-md hover:shadow-xl active:scale-[0.97] transition-all text-left border-2 ${p.border} flex flex-col justify-between group cursor-pointer min-h-[118px]`}
+              className={`aastha-glass-card squircle-press min-h-[82px] rounded-3xl p-2.5 ${p.accentBorder} flex flex-col items-center justify-center gap-1.5 cursor-pointer`}
             >
-              <div className="flex items-center justify-between w-full mb-1.5">
-                <span className="w-9 h-9 rounded-xl bg-white/15 border border-white/20 text-xl flex items-center justify-center shadow-2xs group-hover:scale-110 transition-transform">
-                  {p.icon}
-                </span>
-                <span className={`text-[10px] font-black uppercase px-2 py-0.5 rounded-full ${p.badgeBg} shadow-xs whitespace-nowrap leading-normal`}>
-                  {p.badge}
-                </span>
-              </div>
-              <div>
-                <h4 className={`text-xs sm:text-sm font-black ${p.textAccent} line-clamp-1 leading-snug py-0.5`}>
-                  {p.title}
-                </h4>
-              </div>
+              <span className={`w-10 h-10 rounded-2xl ${p.iconBg} text-lg flex items-center justify-center shadow-2xs`}>
+                {p.icon}
+              </span>
+              <span className="text-[0.6875rem] font-extrabold text-stone-900 truncate w-full text-center">
+                {p.title}
+              </span>
             </button>
           ))}
         </div>
@@ -1088,59 +1274,49 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
       {/* 🪔 5. SANATAN SEVA, RATING, SHARE & FEEDBACK HUB */}
       {/* ======================================================== */}
       {onOpenSeva && (
-        <div className="p-3.5 sm:p-4 rounded-3xl bg-gradient-to-br from-amber-500/15 via-orange-500/10 to-amber-600/15 border-2 border-amber-300 shadow-sm space-y-2.5">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <span className="text-xl">🪔</span>
-              <div>
-                <h3 className="text-xs sm:text-sm font-black text-amber-950">
-                  {isHi ? 'धर्म सेवा एवं सहयोग' : 'Sanatan Seva & Community'}
-                </h3>
-                <p className="text-xs text-amber-900/80">
-                  {isHi ? 'दान, 5-स्टार रेटिंग, शेयर व सुझाव' : 'Donation, Rating, Share & Feedback'}
-                </p>
-              </div>
-            </div>
-            <span className="text-xs font-black text-amber-900 bg-amber-200/90 px-2 py-0.5 rounded-full border border-amber-300">
-              पुण्य कर्म
-            </span>
+        <div className="p-3.5 rounded-[22px] bg-white/95 border border-stone-200/80 shadow-[0_2px_10px_rgba(0,0,0,0.04)] space-y-2.5">
+          <div className="flex items-center justify-between px-0.5">
+            <h3 className="text-xs font-black tracking-wide text-stone-700 uppercase flex items-center gap-1.5">
+              <span>🪔</span>
+              <span>{localize('धर्म सेवा', 'Seva')}</span>
+            </h3>
           </div>
 
-          <div className="grid grid-cols-4 gap-1.5 pt-1">
+          <div className="grid grid-cols-4 gap-2">
             <button
               type="button"
               onClick={() => onOpenSeva('donation')}
-              className="p-2 rounded-2xl bg-white border border-amber-300 hover:bg-amber-50 active:scale-95 transition-all flex flex-col items-center gap-1 shadow-2xs cursor-pointer"
+              className="p-2.5 rounded-2xl bg-amber-50/70 border border-amber-200/70 hover:bg-amber-50 active:scale-95 transition-all flex flex-col items-center gap-1 cursor-pointer"
             >
-              <span className="text-xl">🪔</span>
-              <span className="text-xs font-black text-orange-950">दान</span>
+              <span className="text-lg">🪔</span>
+              <span className="text-[11px] font-bold text-stone-800">{localize('दान', 'Donate')}</span>
             </button>
 
             <button
               type="button"
               onClick={() => onOpenSeva('rating')}
-              className="p-2 rounded-2xl bg-white border border-amber-300 hover:bg-amber-50 active:scale-95 transition-all flex flex-col items-center gap-1 shadow-2xs cursor-pointer"
+              className="p-2.5 rounded-2xl bg-amber-50/70 border border-amber-200/70 hover:bg-amber-50 active:scale-95 transition-all flex flex-col items-center gap-1 cursor-pointer"
             >
-              <span className="text-xl">⭐</span>
-              <span className="text-xs font-black text-orange-950">रेटिंग</span>
+              <span className="text-lg">⭐</span>
+              <span className="text-[11px] font-bold text-stone-800">{localize('रेटिंग', 'Rate')}</span>
             </button>
 
             <button
               type="button"
               onClick={() => onOpenSeva('share')}
-              className="p-2 rounded-2xl bg-white border border-amber-300 hover:bg-amber-50 active:scale-95 transition-all flex flex-col items-center gap-1 shadow-2xs cursor-pointer"
+              className="p-2.5 rounded-2xl bg-amber-50/70 border border-amber-200/70 hover:bg-amber-50 active:scale-95 transition-all flex flex-col items-center gap-1 cursor-pointer"
             >
-              <span className="text-xl">📲</span>
-              <span className="text-xs font-black text-orange-950">शेयर</span>
+              <span className="text-lg">📲</span>
+              <span className="text-[11px] font-bold text-stone-800">{localize('शेयर', 'Share')}</span>
             </button>
 
             <button
               type="button"
               onClick={() => onOpenSeva('feedback')}
-              className="p-2 rounded-2xl bg-white border border-amber-300 hover:bg-amber-50 active:scale-95 transition-all flex flex-col items-center gap-1 shadow-2xs cursor-pointer"
+              className="p-2.5 rounded-2xl bg-amber-50/70 border border-amber-200/70 hover:bg-amber-50 active:scale-95 transition-all flex flex-col items-center gap-1 cursor-pointer"
             >
-              <span className="text-xl">💌</span>
-              <span className="text-xs font-black text-orange-950">सुझाव</span>
+              <span className="text-lg">💌</span>
+              <span className="text-[11px] font-bold text-stone-800">{localize('सुझाव', 'Feedback')}</span>
             </button>
           </div>
         </div>
@@ -1153,16 +1329,6 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
         slotName="Landing Page Bottom Feed"
         adIndex={2}
       />
-
-      {/* 7. HASTA MUDRA, ASANA & CHAKRA MODAL */}
-      {showMudraModal && (
-        <KarMalaMudraGuide
-          isOpen={showMudraModal}
-          onClose={() => setShowMudraModal(false)}
-          language={language}
-          initialTab="mudra"
-        />
-      )}
     </div>
   );
 };
