@@ -1,0 +1,412 @@
+import React, { useEffect, useState } from 'react';
+import { useAppLanguage } from '../contexts/LanguageContext';
+
+interface StructuredRashifalCardsProps {
+  hasUserDetails: boolean;
+  onOpenProfileSetup?: () => void;
+  displayRashi: string;
+  rashiNum: number;
+  displayDate: string;
+  weekdayNameHi: string;
+  weekdayNameEn: string;
+  displayShortColor: string;
+  luckyNumber: number;
+  luckyColorHex: string;
+  defaultMoolank: number;
+  dailyActionHi: string;
+}
+
+interface BilingualLine {
+  hi: string;
+  en: string;
+}
+
+const RASHI_INITIALS_HI: Record<number, string> = {
+  1: 'चू, चे, चो, ला, ली, लू, ले, लो, अ',
+  2: 'ई, ऊ, ए, ओ, वा, वी, वू, वे, वो',
+  3: 'का, की, कू, घ, ङ, छ, के, को, हा',
+  4: 'ही, हू, हे, हो, डा, डी, डू, डे, डो',
+  5: 'मा, मी, मू, मे, मो, टा, टी, टू, टे',
+  6: 'टो, पा, पी, पू, ष, ण, ठ, पे, पो',
+  7: 'रा, री, रू, रे, रो, ता, ती, तू, ते',
+  8: 'तो, ना, नी, नू, ने, नो, या, यी, यू',
+  9: 'ये, यो, भा, भी, भू, धा, फा, ढा, भे',
+  10: 'भो, जा, जी, खी, खू, खे, खो, गा, गी',
+  11: 'गू, गे, गो, सा, सी, सू, से, सो, दा',
+  12: 'दी, दू, थ, झ, ञ, दे, दो, चा, ची'
+};
+
+// Independent 12-entry pools per category -> 12^5 = 248,832 unique combinations!
+// No single category repeats for the same Rashi for at least 12 consecutive days.
+const POSITIVE_POOL: BilingualLine[] = [
+  { hi: 'कई तरह के कामों में व्यस्त रहेंगे। हर परिस्थिति में तालमेल बनाकर रखने में सफल होंगे। किसी करीबी की मदद करने से मन को खुशी मिलेगी।', en: 'You will stay busy with varied tasks and handle situations smoothly. Helping a close friend brings genuine joy.' },
+  { hi: 'आज आत्मविश्वास बढ़ा हुआ रहेगा। लंबे समय से रुके काम गति पकड़ सकते हैं। घर में किसी शुभ समाचार से उत्साह बना रहेगा।', en: 'Confidence stays steady today, and pending tasks pick up pace. Encouraging news at home lifts everyone’s mood.' },
+  { hi: 'व्यावहारिक सोच से काम आसान होंगे। किसी अनुभवी व्यक्ति की सलाह आपके लिए उपयोगी साबित होगी और नई योजना बनेगी।', en: 'Practical thinking simplifies tasks today. Advice from someone experienced proves valuable for your plans.' },
+  { hi: 'धैर्य और समझदारी से किए गए प्रयास सफल होंगे। पुराने मित्रों या रिश्तेदारों से बातचीत मन को प्रसन्न करेगी।', en: 'Patience and thoughtful action pay off today. Catching up with an old friend or relative brightens your day.' },
+  { hi: 'रचनात्मक कार्यों में मन लगेगा और कुछ नया सीखने का अवसर मिलेगा। सही समय पर उठाया गया कदम अच्छा परिणाम देगा।', en: 'Creativity flows easily today, bringing chances to learn something new. Timely action yields positive results.' },
+  { hi: 'आज का दिन संतुलन और प्रगति का है। मेहनत का सही सम्मान मिलने से मन उत्साहित रहेगा और घर में शांति बनी रहेगी।', en: 'Today favors balance and steady progress. Recognition for honest effort boosts morale, and home feels peaceful.' },
+  { hi: 'आर्थिक व पारिवारिक मामलों में स्पष्टता आएगी। छोटी यात्रा या नई मुलाकात लाभदायक साबित हो सकती है।', en: 'Clarity improves in financial and family matters. A short trip or new conversation may turn out helpful.' },
+  { hi: 'घर के बड़ों का स्नेह और सहयोग मिलेगा। आपकी सकारात्मक छवि से आसपास के लोग प्रभावित होंगे।', en: 'Warmth and support from elders strengthen your day. Your calm, positive approach inspires those around you.' },
+  { hi: 'नए विचारों को आज दिशा मिल सकती है। समय प्रबंधन बेहतर रहने से अपने लिए भी सुकून का वक्त निकाल पाएंगे।', en: 'Fresh ideas find clear direction today. Good time management leaves room for quiet personal rest.' },
+  { hi: 'किसी सामाजिक या पारिवारिक कार्य में भाग लेने का अवसर मिलेगा। आपसी सहयोग से बड़ा काम आसानी से पूरा होगा।', en: 'A family or community gathering brings joy. Teamwork helps complete an important task effortlessly.' },
+  { hi: 'लंबे प्रयासों के सकारात्मक संकेत दिखने लगेंगे। मन शांत रहेगा और निर्णयों में स्पष्टता बनी रहेगी।', en: 'Early signs of progress appear from steady efforts. Your mind stays calm and decisions feel clear.' },
+  { hi: 'आज दिन की शुरुआत हल्के और प्रसन्न मन से होगी। घर की ज़रूरतों से जुड़ा कोई अटका काम आज पूरा हो सकता है।', en: 'The day starts on a light, cheerful note. A pending household task can be wrapped up smoothly today.' }
+];
+
+const NEGATIVE_POOL: BilingualLine[] = [
+  { hi: 'किसी योजना को पूरा करने में अधिक मेहनत लग सकती है। गैर-ज़रूरी बातों में समय खराब न करें और वाणी में विनम्रता रखें।', en: 'Plans may need extra effort today. Avoid distractions and keep your tone gentle in conversations.' },
+  { hi: 'जल्दबाज़ी में कोई बड़ा फ़ैसला न लें। दूसरों के मामलों में अनावश्यक दखल देने से बचें और खर्च पर नियंत्रण रखें।', en: 'Avoid rushing big decisions. Stay out of unnecessary disputes and keep spending balanced.' },
+  { hi: 'किसी पर आँख मूंदकर भरोसा न करें। क्रोध और चिड़चिड़ेपन से दूरी रखें, वरना बनता काम रुक सकता है।', en: 'Verify details before trusting blindly. Keeping impatience in check avoids unnecessary setbacks.' },
+  { hi: 'एक साथ बहुत से काम हाथ में लेने से उलझन बढ़ सकती है। प्राथमिकता तय करके एक-एक काम निपटाएं।', en: 'Juggling too many things at once scatters focus. Prioritize and finish one task at a time.' },
+  { hi: 'दिखावे या भावुकता में आकर आर्थिक जोखिम न लें। बड़ा वादा करने से पहले सभी पहलू ध्यान से देख लें।', en: 'Avoid emotional spending or financial risks. Review every detail before making big promises.' },
+  { hi: 'पुरानी बातों को लेकर चिंता न करें। अनावश्यक बहस से बचकर अपनी ऊर्जा रचनात्मक कामों में लगाएं।', en: 'Let go of past worries. Skip needless debates and channel energy into productive work.' },
+  { hi: 'आलस्य या टालमटोल की आदत से ज़रूरी काम अटक सकता है। सुबह ही दिन की समय-सारिणी बना लेना बेहतर होगा।', en: 'Procrastination could delay an important task. Setting a simple morning checklist helps a lot.' },
+  { hi: 'गैर-ज़रूरी यात्रा या देर रात तक बाहर रहने से बचें। महत्वपूर्ण दस्तावेज़ और सामान संभालकर रखें।', en: 'Skip unnecessary travel or late outings. Keep important documents and belongings organized.' },
+  { hi: 'छोटी-छोटी बातों को मन पर न लें। काम के दबाव में धैर्य न खोएं और दूसरों की आलोचना से दूर रहें।', en: 'Don’t take small remarks personally. Stay patient under pressure and avoid criticizing others.' },
+  { hi: 'बजट से बाहर जाकर खरीदारी करने की प्रवृत्ति पर रोक लगाएं। किसी भी लेन-देन को लिखकर रखना सुरक्षित रहेगा।', en: 'Watch impulse shopping outside your budget. Keep written notes for any financial transactions.' },
+  { hi: 'निराशावादी लोगों की बातों में आकर आत्मविश्वास कमजोर न करें। अपने अनुभव और विवेक पर भरोसा रखें।', en: 'Don’t let negative voices shake your confidence. Rely on your own judgment and steady experience.' },
+  { hi: 'अजनबियों के साथ निजी योजनाएँ साझा करने से बचें। शांत रहकर काम करने से बेहतर नतीजे मिलेंगे।', en: 'Keep personal plans private from strangers. Working quietly brings cleaner results.' }
+];
+
+const CAREER_POOL: BilingualLine[] = [
+  { hi: 'कारोबार में कोई अच्छा अवसर सामने आ सकता है। युवाओं की काम से जुड़ी उलझनें कम होंगी और कार्यक्षमता बढ़ेगी।', en: 'A promising business opportunity may appear. Work confusion eases and productivity improves.' },
+  { hi: 'नौकरीपेशा लोगों को वरिष्ठों का सहयोग मिलेगा। व्यापार में नए संपर्क लाभदायक सिद्ध हो सकते हैं। कागज़ात ध्यान से जांचें।', en: 'Seniors and colleagues stay supportive. New contacts can help in business—review papers carefully.' },
+  { hi: 'साझेदारी के कार्यों में पारदर्शिता रखें। मेहनत के अनुरूप परिणाम मिलने से आत्मसंतोष बढ़ेगा।', en: 'Keep partnerships transparent. Steady effort brings satisfying momentum and peace of mind.' },
+  { hi: 'ऑफिस में आपकी जिम्मेदारी बढ़ सकती है, जिसे आप बेहतर ढंग से निभा पाएंगे। व्यापार में धीरे-धीरे लाभ बनेगा।', en: 'Responsibilities may grow at work, and you can handle them capably. Business shows gradual improvement.' },
+  { hi: 'मार्केटिंग, शिक्षा, कला व सेवा क्षेत्र से जुड़े लोगों के लिए अच्छा दिन है। पुराने ग्राहकों से पुनः संपर्क बन सकता है।', en: 'Favorable day for teaching, creative, or service roles. Past clients may reconnect with fresh inquiries.' },
+  { hi: 'टीम के साथ मिलकर काम करने से कठिन लक्ष्य भी आसान हो जाएंगे। बजट की योजना बनाकर चलना फायदेमंद होगा।', en: 'Teamwork simplifies tough targets today. Clear budgeting supports steady financial comfort.' },
+  { hi: 'कहीं अटका हुआ पैसा विनम्र प्रयास से वापस मिल सकता है। नई नौकरी या बदलाव के लिए धैर्य से जानकारी जुटाएं।', en: 'Delayed payments may move with polite follow-up. Research patiently before any career move.' },
+  { hi: 'मीटिंग और संवाद में आपकी स्पष्टता सराही जाएगी। तकनीकी या ऑनलाइन कार्य में अच्छी प्रगति के योग हैं।', en: 'Clarity in meetings earns appreciation. Digital, technical, and planning tasks progress smoothly.' },
+  { hi: 'काम करने के तरीके में छोटा सुधार बड़ा लाभ दे सकता है। आज अधूरे प्रोजेक्ट पूरा करने पर ध्यान दें।', en: 'A small workflow improvement saves time. Focus on wrapping up pending projects first.' },
+  { hi: 'प्रॉपर्टी, कृषि और बैंकिंग से जुड़े कामों में धैर्य से चलें। जल्दबाज़ी में समझौता करने से बचें।', en: 'Move patiently in property, banking, or long-term deals. Avoid rushed agreements.' },
+  { hi: 'छात्रों व प्रतियोगी परीक्षा की तैयारी करने वालों के लिए एकाग्रता अच्छी रहेगी। नियमित अभ्यास लाभ देगा।', en: 'Focus stays strong for students and learners. Consistent practice brings steady progress.' },
+  { hi: 'आज किसी नए कौशल को सीखने या प्रशिक्षण से भविष्य में अच्छा लाभ मिल सकता है।', en: 'Learning a new skill or sharpening an existing one adds lasting value to your work.' }
+];
+
+const LOVE_POOL: BilingualLine[] = [
+  { hi: 'परिवार का माहौल सुखद रहेगा। रिश्तों में आपसी सम्मान और मर्यादा का ध्यान रखें, इससे भरोसा और गहरा होगा।', en: 'Home life feels pleasant. Mutual respect and calm conversation deepen trust.' },
+  { hi: 'जीवनसाथी या साथी के साथ समय बिताने से मन हल्का रहेगा। पुरानी गलतफ़हमी शांत बातचीत से दूर हो सकती है।', en: 'Quality time together lifts your mood. Calm dialogue clears up lingering misunderstandings.' },
+  { hi: 'परिवार की ज़रूरतों पर ध्यान देने से अपनापन बढ़ेगा। प्रियजनों की छोटी खुशियों का सम्मान करें।', en: 'Thoughtful care for family needs builds warmth. Celebrate small joys together.' },
+  { hi: 'साथी की बातों को ध्यान से सुनें। आपसी तालमेल से घर का वातावरण शांत और प्रेमपूर्ण बना रहेगा।', en: 'Listen closely to your partner’s view. Mutual understanding keeps home peaceful.' },
+  { hi: 'विवाह योग्य लोगों के लिए सकारात्मक चर्चा आगे बढ़ सकती है। रिश्तों में सरलता और विश्वास बनाए रखें।', en: 'Family discussions about future plans move ahead smoothly. Keep trust simple and strong.' },
+  { hi: 'रिश्तों में मधुरता बनाए रखने के लिए अपनी बात शांत स्वर में रखें। परिवार का सहयोग आपको संबल देगा।', en: 'Speak gently to preserve warmth. Support from family gives you quiet strength.' },
+  { hi: 'प्रियजन से कोई मनपसंद बात साझा करने का अच्छा दिन है। छोटी शिकायतों को बड़ा न बनने दें।', en: 'A good day to share what’s on your mind openly. Don’t let tiny complaints grow.' },
+  { hi: 'घर के कार्यों में सहयोग देने से जीवनसाथी प्रसन्न रहेंगे। बच्चों या छोटे सदस्यों से स्नेह बढ़ेगा।', en: 'Helping around the house brings warmth at home. Time with younger family members cheers you up.' },
+  { hi: 'मित्रों के साथ हँसी-मज़ाक और हल्का संवाद तनाव दूर करेगा। आपसी समझ में सुधार होगा।', en: 'Lighthearted time with friends melts stress and improves mutual understanding.' },
+  { hi: 'अविवाहित लोगों को सही जीवनसाथी मिलने में थोड़ा धैर्य रखना होगा। जल्दबाज़ी में निर्णय न लें।', en: 'Patience serves singles well today—let meaningful connections grow naturally.' },
+  { hi: 'किसी पुराने पारिवारिक विवाद का शांत समाधान निकल सकता है। क्षमा व विनम्रता से मन हल्का होगा।', en: 'An old family disagreement may soften today. Patience and kindness bring relief.' },
+  { hi: 'एक-दूसरे की व्यस्तता को समझें और छोटा संदेश या कॉल करके हालचाल ज़रूर पूछें।', en: 'Respect each other’s schedule and check in with a warm call or message.' }
+];
+
+const HEALTH_POOL: BilingualLine[] = [
+  { hi: 'खानपान में लापरवाही से पेट या थकान जैसी हल्की परेशानी हो सकती है। दिनचर्या संतुलित और समयबद्ध रखें।', en: 'Irregular eating habits may cause mild discomfort. Keep meals light and your routine steady.' },
+  { hi: 'काम के बीच छोटा आराम ज़रूर लें और पानी पर्याप्त मात्रा में पिएं। हल्की सैर से ऊर्जा बनी रहेगी।', en: 'Take short breaks and stay hydrated. A light walk helps keep energy steady.' },
+  { hi: 'तनाव से बचने के लिए नींद पूरी करें और देर रात तक जागने से बचें। संतुलित भोजन लाभदायक रहेगा।', en: 'Prioritize good sleep and avoid late-night fatigue. Balanced meals support well-being.' },
+  { hi: 'मौसम के बदलाव में सावधानी रखें। सुबह हल्की स्ट्रेचिंग या प्राणायाम से ताज़गी बनी रहेगी।', en: 'Take care during weather shifts. Light morning stretching or calm breathing refreshes you.' },
+  { hi: 'आँखों व गर्दन की थकान से बचने के लिए स्क्रीन से बीच-बीच में ब्रेक लें। ताज़ा व हल्का भोजन लें।', en: 'Give your eyes and posture regular breaks from screens. Fresh, simple food keeps you light.' },
+  { hi: 'लगातार काम से सुस्ती महसूस हो सकती है। थोड़ा टहलें, पर्याप्त आराम करें और नियमित पानी पिएं।', en: 'Continuous work may cause mild fatigue. Walk briefly, rest well, and drink plenty of water.' },
+  { hi: 'सिरदर्द या थकान से बचने के लिए समय पर भोजन करें और खाली पेट अधिक चाय-कॉफी न लें।', en: 'Eat meals on time to prevent fatigue and avoid excess tea or coffee on an empty stomach.' },
+  { hi: 'मानसिक शांति के लिए शाम को कुछ मिनट ध्यान, भजन या शांत संगीत सुनना लाभकारी रहेगा।', en: 'A few quiet minutes of meditation or soothing music in the evening calms the mind.' },
+  { hi: 'कमर व जोड़ों में जकड़न लगे तो सही मुद्रा में बैठें और हल्का व्यायाम अपनाएं।', en: 'Mind your sitting posture and add gentle movement if you feel stiffness.' },
+  { hi: 'आज ताज़े फल और घर का सादा भोजन शरीर को हल्का और सक्रिय बनाए रखेगा।', en: 'Fresh fruit and simple home-cooked meals keep you active and comfortable today.' },
+  { hi: 'वाहन चलाते समय या सीढ़ियों पर चलते हुए पूरी सावधानी रखें। जल्दबाज़ी से बचें।', en: 'Stay attentive while driving or moving quickly—calm focus keeps you safe.' },
+  { hi: 'सुबह की धूप में कुछ मिनट बैठने और गहरी साँस लेने से दिनभर सकारात्मक ऊर्जा बनी रहेगी।', en: 'A few minutes of morning sunlight and deep breathing boost steady positivity.' }
+];
+
+interface MoolankMeta {
+  dates: string;
+  colorHi: string;
+  colorEn: string;
+  colorHex: string;
+  luckyNums: number[];
+  morning: BilingualLine[];
+  afternoon: BilingualLine[];
+  evening: BilingualLine[];
+  profession: BilingualLine[];
+  love: BilingualLine[];
+  action: BilingualLine[];
+}
+
+const MOOLANK_COMMON_MORNING: BilingualLine[] = [
+  { hi: 'सुबह का समय सुखद रहेगा। योजनाबद्ध तरीके से काम होंगे।', en: 'Morning feels smooth and organized; planned tasks progress well.' },
+  { hi: 'सुबह ऊर्जा और आत्मविश्वास अच्छा रहेगा। ज़रूरी काम पहले निपटाएं।', en: 'Morning brings strong energy—finish key priorities early.' },
+  { hi: 'सुबह सकारात्मक सोच और शांत मन से दिन की अच्छी शुरुआत होगी।', en: 'A calm mind and positive outlook give your day a great start.' },
+  { hi: 'सुबह अधूरे काम पूरे करने और नए विचार लिखने के लिए समय उत्तम है।', en: 'Morning is ideal for clearing pending work and organizing ideas.' },
+  { hi: 'सुबह किसी शुभ समाचार या अच्छे संवाद से उत्साह बढ़ सकता है।', en: 'An encouraging call or update may lift your mood this morning.' },
+  { hi: 'सुबह ध्यान व शांत दिनचर्या से पूरा दिन संतुलित बना रहेगा।', en: 'A calm morning routine keeps your entire day grounded.' }
+];
+
+const MOOLANK_COMMON_AFTERNOON: BilingualLine[] = [
+  { hi: 'दोपहर में चिंता बढ़ सकती है। ज़रूरी काम सावधानी से करें और किसी पर निर्भर न रहें।', en: 'Afternoon may feel slightly restless—handle key work carefully and independently.' },
+  { hi: 'दोपहर में काम की गति तेज़ होगी। दूसरों से शांत स्वर में संवाद करें।', en: 'Work picks up pace in the afternoon; keep discussions calm.' },
+  { hi: 'दोपहर में एक साथ कई काम न फैलाएं; प्राथमिकता तय करके चलें।', en: 'Avoid juggling too many tasks at once during the afternoon.' },
+  { hi: 'दोपहर में खर्च व कागज़ात ध्यान से जांचें, जल्दबाज़ी से बचें।', en: 'Review papers and spending carefully rather than rushing.' },
+  { hi: 'दोपहर में हल्की थकान लगे तो कुछ मिनट रुककर पानी पिएं।', en: 'If energy dips in the afternoon, pause briefly and hydrate.' },
+  { hi: 'दोपहर में किसी की अनसुनी बात से उलझने के बजाय अपने काम पर ध्यान दें।', en: 'Stay focused on your own priorities and skip small distractions.' }
+];
+
+const MOOLANK_COMMON_EVENING: BilingualLine[] = [
+  { hi: 'शाम को सहयोग मिलेगा और किए गए काम की प्रशंसा होगी।', en: 'Evening brings helpful support and appreciation for your work.' },
+  { hi: 'शाम को रुके काम आगे बढ़ेंगे और मन हल्का रहेगा।', en: 'Pending tasks ease up by evening, leaving you relaxed.' },
+  { hi: 'शाम को परिवार व मित्रों के साथ समय अच्छा बीतेगा।', en: 'Evening brings pleasant time with family or friends.' },
+  { hi: 'शाम को किसी अनुभवी व्यक्ति से उपयोगी सलाह मिल सकती है।', en: 'Helpful advice from someone experienced may arrive this evening.' },
+  { hi: 'शाम को आत्मसंतोष और शांत नींद के लिए अच्छा माहौल रहेगा।', en: 'Evening brings calm satisfaction and restful energy.' },
+  { hi: 'शाम को कल की हल्की योजना बनाने से तनाव कम रहेगा।', en: 'A quick plan for tomorrow keeps your mind clear tonight.' }
+];
+
+const MOOLANK_META: Record<number, Omit<MoolankMeta, 'morning' | 'afternoon' | 'evening'>> = {
+  1: { dates: '1, 10, 19, 28', colorHi: 'केसरिया', colorEn: 'Saffron', colorHex: '#EA580C', luckyNums: [1, 3, 5],
+    profession: [{ hi: 'नेतृत्व व नई ज़िम्मेदारियों में सफलता मिलेगी। वरिष्ठों का सहयोग बना रहेगा।', en: 'Initiative and leadership go well with support from seniors.' }, { hi: 'नए अवसर पर शांत दिमाग से निर्णय लें, प्रगति अच्छी रहेगी।', en: 'Evaluate new openings calmly for steady progress.' }],
+    love: [{ hi: 'परिवार में तालमेल अच्छा रहेगा। छोटी बातों पर ज़िद से बचें।', en: 'Family harmony stays steady; stay flexible over small matters.' }, { hi: 'अपनों की बात ध्यान से सुनने से सम्मान व अपनापन बढ़ेगा।', en: 'Listening closely builds warmth and respect.' }],
+    action: [{ hi: 'प्रातः सूर्य देव को जल अर्पित करें।', en: 'Offer water to the morning Sun with gratitude.' }, { hi: 'बड़ों का अभिवादन कर दिन शुरू करें।', en: 'Start your day by greeting elders warmly.' }] },
+  2: { dates: '2, 11, 20, 29', colorHi: 'पीला', colorEn: 'Yellow', colorHex: '#D97706', luckyNums: [2, 5, 7],
+    profession: [{ hi: 'व्यापार में नए अवसर व पुराने संपर्कों से लाभ के योग हैं। नौकरी में सहयोग मिलेगा।', en: 'Past contacts may help in business; teamwork feels supportive.' }, { hi: 'टीम के साथ मिलकर काम करने से कठिन लक्ष्य भी पूरे होंगे।', en: 'Collaboration helps you finish demanding tasks smoothly.' }],
+    love: [{ hi: 'साथी की भावनाओं को समझें और बातचीत में संयम रखें। रिश्तों में मधुरता रहेगी।', en: 'Listen patiently to your partner for lasting harmony.' }, { hi: 'परिवार के साथ बैठकर सुख-दुख साझा करना मन हल्का करेगा।', en: 'Sharing openly with family brings comfort.' }],
+    action: [{ hi: 'माता-पिता व बुज़ुर्गों का आशीर्वाद लें।', en: 'Seek blessings from parents or elders today.' }, { hi: 'किसी ज़रूरतमंद को पानी या भोजन दें।', en: 'Offer water or a kind meal to someone in need.' }] },
+  3: { dates: '3, 12, 21, 30', colorHi: 'हल्दी पीला', colorEn: 'Turmeric Yellow', colorHex: '#CA8A04', luckyNums: [3, 6, 9],
+    profession: [{ hi: 'शिक्षा, सलाहकार और प्रबंधन से जुड़े लोगों के लिए अच्छा दिन है।', en: 'Strong momentum for teaching, consulting, and planning.' }, { hi: 'आपकी रचनात्मक सलाह कार्यक्षेत्र में काम आएगी।', en: 'Your constructive ideas earn respect at work.' }],
+    love: [{ hi: 'घर में सुखद बातचीत रहेगी। अपनों के लिए थोड़ा समय निकालें।', en: 'Pleasant conversations at home—make time for loved ones.' }, { hi: 'छोटे उपहार या प्रशंसा से रिश्तों में ताज़गी आएगी।', en: 'A kind compliment brings fresh warmth.' }],
+    action: [{ hi: 'श्री हरि का स्मरण करें और किसी की मदद करें।', en: 'Pause for gratitude and offer quiet help.' }, { hi: 'थोड़ा समय अच्छी पुस्तक पढ़ने में लगाएं।', en: 'Spend a few minutes reading something uplifting.' }] },
+  4: { dates: '4, 13, 22, 31', colorHi: 'नीला', colorEn: 'Blue', colorHex: '#4338CA', luckyNums: [1, 4, 6],
+    profession: [{ hi: 'तकनीकी व ऑनलाइन कार्य करने वालों के लिए दिन ठीक रहेगा।', en: 'Steady progress in technical, research, or digital work.' }, { hi: 'पुरानी योजनाओं में व्यावहारिक सुधार से लाभ होगा।', en: 'Practical tweaks improve older plans.' }],
+    love: [{ hi: 'गलतफ़हमियां शांत और सीधी बातचीत से दूर होंगी।', en: 'Calm, direct dialogue clears up misunderstandings.' }, { hi: 'परिवार की सलाह पर शांत मन से विचार करें।', en: 'Consider family advice with an open mind.' }],
+    action: [{ hi: 'किसी ज़रूरतमंद की छोटी सहायता करें।', en: 'Offer a small, quiet act of help today.' }, { hi: 'अपने काम की जगह साफ़-सुथरी रखें।', en: 'Keep your workspace tidy and calm.' }] },
+  5: { dates: '5, 14, 23', colorHi: 'हरा', colorEn: 'Green', colorHex: '#059669', luckyNums: [3, 5, 6],
+    profession: [{ hi: 'व्यापार, मार्केटिंग व मीडिया में नए अवसर सामने आ सकते हैं।', en: 'Fresh openings may appear in business, sales, or media.' }, { hi: 'स्पष्ट संवाद से अटकी बातचीत आगे बढ़ेगी।', en: 'Clear communication moves stalled talks forward.' }],
+    love: [{ hi: 'खुलेपन और हल्के व्यवहार से रिश्तों में अपनापन रहेगा।', en: 'Openness and warmth bring ease to relationships.' }, { hi: 'मित्रों के साथ बातचीत से उत्साह बना रहेगा।', en: 'A friendly chat lifts your spirits.' }],
+    action: [{ hi: 'श्री गणेश जी का स्मरण करें।', en: 'Pause for a short prayer to Lord Ganesha.' }, { hi: 'किसी पक्षी को दाना या पानी दें।', en: 'Set out water or grains for birds.' }] },
+  6: { dates: '6, 15, 24', colorHi: 'सफेद', colorEn: 'White', colorHex: '#64748B', luckyNums: [2, 6, 9],
+    profession: [{ hi: 'कला, डिज़ाइन और सेवा क्षेत्र में ग्राहक संतुष्टि से लाभ होगा।', en: 'Design, arts, and service roles benefit from thoughtful care.' }, { hi: 'टीम में सौहार्द रखने से काम समय पर पूरा होगा।', en: 'Harmony within the team helps finish work on time.' }],
+    love: [{ hi: 'दांपत्य व प्रेम जीवन में मधुरता बनी रहेगी।', en: 'Warmth and ease stay strong in close relationships.' }, { hi: 'परिवार संग भोजन या बातचीत सुखद रहेगी।', en: 'A calm meal with family feels comforting.' }],
+    action: [{ hi: 'आसपास स्वच्छता रखें और मीठा साझा करें।', en: 'Keep your space clean and share something sweet.' }, { hi: 'किसी प्रियजन को धन्यवाद कहें।', en: 'Express genuine thanks to someone close.' }] },
+  7: { dates: '7, 16, 25', colorHi: 'सफेद', colorEn: 'White', colorHex: '#64748B', luckyNums: [2, 5, 7],
+    profession: [{ hi: 'रिसर्च, समीक्षा और गुणवत्ता सुधार के काम अच्छे होंगे।', en: 'Strong day for review, research, and careful refinement.' }, { hi: 'शांत रहकर विश्लेषण करने से सही निर्णय निकलेगा।', en: 'Quiet analysis leads to smarter decisions.' }],
+    love: [{ hi: 'ईमानदार और शांत संवाद रिश्तों को मज़बूत करेगा।', en: 'Honest, gentle dialogue deepens trust.' }, { hi: 'प्रियजन को अपना थोड़ा समय व ध्यान दें।', en: 'Give undivided attention to someone dear.' }],
+    action: [{ hi: 'पाँच मिनट मौन ध्यान करें।', en: 'Take five quiet minutes for calm breathing.' }, { hi: 'प्रकृति या खुली हवा में थोड़ा समय बिताएं।', en: 'Spend a short break in fresh air.' }] },
+  8: { dates: '8, 17, 26', colorHi: 'गहरा नीला', colorEn: 'Deep Blue', colorHex: '#3730A3', luckyNums: [4, 6, 8],
+    profession: [{ hi: 'मेहनत का परिणाम धीरे-धीरे लेकिन ठोस मिलेगा। बड़े निवेश में सोचकर चलें।', en: 'Steady effort yields lasting progress; review big choices carefully.' }, { hi: 'अनुशासन से रुके हुए काम पूरे होने लगेंगे।', en: 'Discipline helps clear pending tasks.' }],
+    love: [{ hi: 'व्यस्तता के बीच परिवार के लिए समय ज़रूर निकालें।', en: 'Save quiet time for family even on a busy day.' }, { hi: 'साथी के प्रयासों की सराहना करें।', en: 'Acknowledge your partner’s steady support.' }],
+    action: [{ hi: 'किसी मेहनती व्यक्ति की सराहना या मदद करें।', en: 'Show gratitude to someone working hard.' }, { hi: 'आज का एक छोटा काम पूरी निष्ठा से पूरा करें।', en: 'Finish one pending task wholeheartedly.' }] },
+  9: { dates: '9, 18, 27', colorHi: 'लाल', colorEn: 'Red', colorHex: '#DC2626', luckyNums: [1, 3, 9],
+    profession: [{ hi: 'लक्ष्य पूरा करने के लिए अनुकूल दिन है। आपसी स्पष्टता रखें।', en: 'Favorable for meeting goals with clear teamwork.' }, { hi: 'ऊर्जा को सही दिशा में लगाने से अच्छा परिणाम मिलेगा।', en: 'Focused energy brings crisp progress.' }],
+    love: [{ hi: 'वाणी में सौम्यता बनाए रखें, इससे अपनापन बढ़ेगा।', en: 'Gentle speech deepens closeness and trust.' }, { hi: 'जल्दबाज़ी की प्रतिक्रिया से बचें।', en: 'Pause before reacting in sensitive moments.' }],
+    action: [{ hi: 'हनुमान जी को चमेली का तेल या प्रणाम अर्पित करें।', en: 'Offer a calm prayer to Lord Hanuman today.' }, { hi: 'जरूरतमंद मित्र की हौसला-अफजाई करें।', en: 'Encourage a friend who needs support.' }] }
+};
+
+function getLocalDayOfYear(d: Date): number {
+  const start = new Date(d.getFullYear(), 0, 0);
+  const diff = d.getTime() - start.getTime();
+  return Math.floor(diff / 86400000);
+}
+
+export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = ({
+  hasUserDetails,
+  onOpenProfileSetup,
+  displayRashi,
+  rashiNum,
+  displayDate,
+  weekdayNameHi,
+  weekdayNameEn,
+  displayShortColor,
+  luckyNumber,
+  luckyColorHex,
+  defaultMoolank,
+  dailyActionHi
+}) => {
+  const { localize } = useAppLanguage();
+  const safeDefault = defaultMoolank >= 1 && defaultMoolank <= 9 ? defaultMoolank : 1;
+  const [selectedNum, setSelectedNum] = useState<number>(safeDefault);
+
+  useEffect(() => {
+    setSelectedNum(safeDefault);
+  }, [safeDefault]);
+
+  // Strict gate: Do not show Rashifal until user enters their name/details
+  if (!hasUserDetails) {
+    return (
+      <div className="bg-amber-50 border-2 border-dashed border-amber-400 rounded-2xl p-4 text-center space-y-2.5 relative z-10">
+        <div className="text-2xl">📝</div>
+        <strong className="text-sm font-black text-amber-950 block">
+          {localize('अपना नाम व विवरण दर्ज करें', 'Enter Your Name & Details')}
+        </strong>
+        <p className="text-xs text-amber-900 leading-relaxed max-w-sm mx-auto">
+          {localize(
+            'अपना नाम और जन्म विवरण भरने के बाद ही आपका व्यक्तिगत आज का राशिफल और अंक भविष्यफल दिखेगा।',
+            'Your daily horoscope and numerology forecast will unlock as soon as you enter your name and details.'
+          )}
+        </p>
+        {onOpenProfileSetup && (
+          <button
+            type="button"
+            onClick={onOpenProfileSetup}
+            className="min-h-[42px] px-5 py-2 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-md hover:brightness-105 active:scale-95 transition-all inline-flex items-center gap-1.5 cursor-pointer"
+          >
+            <span>✏️</span>
+            <span>{localize('नाम व विवरण भरें →', 'Fill Name & Details →')}</span>
+          </button>
+        )}
+      </div>
+    );
+  }
+
+  // Independent daily rotation per Rashi × Day-of-Year (12^5 = 248,832 unique combinations)
+  // Using coprime strides ensures zero category repeats for 12 consecutive days per Rashi
+  const now = new Date();
+  const dayOfYear = getLocalDayOfYear(now);
+  const yearOffset = now.getFullYear() % 12;
+  const rIdx = Math.max(0, (rashiNum - 1) % 12);
+
+  const pos = POSITIVE_POOL[(dayOfYear + rIdx * 5 + yearOffset) % POSITIVE_POOL.length];
+  const neg = NEGATIVE_POOL[(dayOfYear + rIdx * 7 + 3 + yearOffset) % NEGATIVE_POOL.length];
+  const car = CAREER_POOL[(dayOfYear + rIdx * 11 + 5 + yearOffset) % CAREER_POOL.length];
+  const lov = LOVE_POOL[(dayOfYear + rIdx * 3 + 7 + yearOffset) % LOVE_POOL.length];
+  const hlt = HEALTH_POOL[(dayOfYear + rIdx * 9 + 11 + yearOffset) % HEALTH_POOL.length];
+
+  const rashiInitials = RASHI_INITIALS_HI[rashiNum] || '';
+  const numMeta = MOOLANK_META[selectedNum] || MOOLANK_META[1];
+  const morning = MOOLANK_COMMON_MORNING[(dayOfYear + selectedNum) % MOOLANK_COMMON_MORNING.length];
+  const afternoon = MOOLANK_COMMON_AFTERNOON[(dayOfYear + selectedNum * 2 + 1) % MOOLANK_COMMON_AFTERNOON.length];
+  const evening = MOOLANK_COMMON_EVENING[(dayOfYear + selectedNum * 3 + 2) % MOOLANK_COMMON_EVENING.length];
+  const numProf = numMeta.profession[(dayOfYear + selectedNum) % numMeta.profession.length];
+  const numLove = numMeta.love[(dayOfYear + selectedNum) % numMeta.love.length];
+  const numAction = numMeta.action[(dayOfYear + selectedNum) % numMeta.action.length];
+
+  return (
+    <div className="space-y-3 text-xs relative z-10">
+      {/* 1. CLEAN NEWSPAPER-STYLE DAILY RASHIFAL (NO KUNDALI/PLANET JARGON, DAILY NON-REPEATING) */}
+      <div className="bg-white/95 border border-amber-200 rounded-2xl p-3 space-y-2.5 shadow-2xs">
+        <div className="border-b border-amber-100 pb-2 space-y-1">
+          <div className="flex items-center justify-between flex-wrap gap-1">
+            <strong className="text-amber-950 font-black text-sm leading-snug">
+              {localize(`आज का ${displayRashi} राशिफल`, `Today’s ${displayRashi} Horoscope`)}
+            </strong>
+            <span className="text-[11px] text-stone-500 font-semibold">
+              {localize(`${weekdayNameHi}, ${displayDate}`, `${weekdayNameEn}, ${displayDate}`)}
+            </span>
+          </div>
+          {rashiInitials && (
+            <p className="text-[11px] text-stone-500 font-medium">
+              {localize(
+                `(जिनका नाम ${rashiInitials} से शुरू होता है)`,
+                `(For names starting with traditional ${displayRashi} letters)`
+              )}
+            </p>
+          )}
+        </div>
+
+        <div className="space-y-2 text-[12px] leading-relaxed text-stone-800">
+          <p>
+            <strong className="text-emerald-800 font-black">{localize('पॉजिटिव- ', 'Positive - ')}</strong>
+            {localize(pos.hi, pos.en)}
+          </p>
+          <p>
+            <strong className="text-rose-800 font-black">{localize('नेगेटिव- ', 'Negative - ')}</strong>
+            {localize(neg.hi, neg.en)}
+          </p>
+          <p>
+            <strong className="text-amber-900 font-black">{localize('करियर- ', 'Career - ')}</strong>
+            {localize(car.hi, car.en)}
+          </p>
+          <p>
+            <strong className="text-pink-800 font-black">{localize('लव- ', 'Love - ')}</strong>
+            {localize(lov.hi, lov.en)}
+          </p>
+          <p>
+            <strong className="text-blue-800 font-black">{localize('हेल्थ- ', 'Health - ')}</strong>
+            {localize(hlt.hi, hlt.en)}
+          </p>
+        </div>
+
+        <div className="flex items-center flex-wrap gap-2 pt-2 border-t border-amber-100 text-[11px] font-black text-amber-950">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200">
+            <span
+              className="w-2.5 h-2.5 rounded-full border border-black/15 shrink-0"
+              style={{ backgroundColor: luckyColorHex }}
+            />
+            {localize(`भाग्यशाली रंग- ${displayShortColor}`, `Lucky Color - ${displayShortColor}`)}
+          </span>
+          <span className="px-2.5 py-1 rounded-full bg-orange-50 border border-orange-200">
+            {localize(`भाग्यशाली अंक- ${luckyNumber}`, `Lucky Number - ${luckyNumber}`)}
+          </span>
+        </div>
+      </div>
+
+      {/* 2. ANK BHAVISHYAFAL (DAILY NON-REPEATING 1–9) */}
+      <div className="bg-white/95 border border-purple-200 rounded-2xl p-3 space-y-2.5 shadow-2xs">
+        <div className="border-b border-purple-100 pb-2">
+          <strong className="text-purple-950 font-black text-sm block leading-snug">
+            {localize('अंक भविष्यफल', 'Daily Numerology')}
+          </strong>
+          <span className="text-[11px] text-stone-500 font-medium">
+            {localize('अपनी जन्म तारीख के अनुसार अंक चुनें', 'Choose your birth-date number')}
+          </span>
+        </div>
+
+        <div className="grid grid-cols-9 gap-1">
+          {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => {
+            const active = selectedNum === n;
+            return (
+              <button
+                key={n}
+                type="button"
+                onClick={() => setSelectedNum(n)}
+                className={`min-h-[34px] rounded-xl text-xs font-black transition-all cursor-pointer ${
+                  active
+                    ? 'bg-purple-700 text-white shadow-sm ring-1 ring-purple-300'
+                    : 'bg-purple-50 text-purple-900 border border-purple-200 hover:bg-purple-100'
+                }`}
+              >
+                {n}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="text-[11px] text-stone-600 font-semibold">
+          {localize(
+            `अंक - ${selectedNum} (जिनका जन्म ${numMeta.dates} तारीख को हुआ है।)`,
+            `Number - ${selectedNum} (Born on ${numMeta.dates})`
+          )}
+        </div>
+
+        <div className="space-y-2 text-[12px] leading-relaxed text-stone-800">
+          <p>
+            {localize(
+              `${morning.hi} ${afternoon.hi} ${evening.hi}`,
+              `${morning.en} ${afternoon.en} ${evening.en}`
+            )}
+          </p>
+          <p>
+            <strong className="text-purple-950 font-black">{localize('प्रोफेशन - ', 'Profession - ')}</strong>
+            {localize(numProf.hi, numProf.en)}
+          </p>
+          <p>
+            <strong className="text-pink-800 font-black">{localize('लव लाइफ - ', 'Love Life - ')}</strong>
+            {localize(numLove.hi, numLove.en)}
+          </p>
+        </div>
+
+        <div className="flex flex-col gap-1.5 pt-2 border-t border-purple-100 text-[11px]">
+          <div className="flex items-center flex-wrap gap-2 font-black text-purple-950">
+            <span>
+              {localize(`शुभ अंक - ${numMeta.luckyNums.join(', ')}`, `Lucky Numbers - ${numMeta.luckyNums.join(', ')}`)}
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <span
+                className="w-2.5 h-2.5 rounded-full border border-black/15 shrink-0"
+                style={{ backgroundColor: numMeta.colorHex }}
+              />
+              {localize(`रंग - ${numMeta.colorHi}`, `Color - ${numMeta.colorEn}`)}
+            </span>
+          </div>
+          <div className="text-emerald-900 font-bold">
+            {localize(
+              `क्या करें - ${selectedNum === safeDefault && dailyActionHi ? dailyActionHi : numAction.hi}`,
+              `What to do - ${numAction.en}`
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};

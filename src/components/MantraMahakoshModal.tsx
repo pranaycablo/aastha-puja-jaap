@@ -99,7 +99,9 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-md animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] flex items-center justify-center p-2 sm:p-4 bg-black/80 animate-fadeIn">
       <div className="relative w-full max-w-4xl h-full flex flex-col bg-gradient-to-b from-[#1C0603] via-[#2B0B07] to-[#120202] text-amber-50 rounded-3xl border-2 border-amber-500/80 shadow-[0_10px_50px_rgba(0,0,0,0.9)] overflow-hidden">
         {/* Header Bar */}
         <div className="p-4 sm:p-5 bg-gradient-to-r from-amber-950 via-red-950 to-amber-950 border-b border-amber-600/40 flex items-center justify-between shrink-0">
@@ -297,7 +299,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                       className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-amber-600/30 to-yellow-600/30 hover:from-amber-600/50 hover:to-yellow-600/50 border border-amber-400/60 text-amber-200 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition-all active:scale-95 shadow-sm"
                     >
                       <Flame className="w-4 h-4 text-amber-400" />
-                      <span>सिद्ध कैसे करें? पूजा विधि</span>
+                      <span>{localize('सिद्ध कैसे करें? पूजा विधि', 'Puja & Chanting Guide')}</span>
                     </button>
 
                     {/* BUTTON 2: मंत्र उपयोग व चेतावनी */}
@@ -306,7 +308,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                       className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-rose-900/40 to-red-900/40 hover:from-rose-900/60 hover:to-red-900/60 border border-red-500/60 text-rose-200 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition-all active:scale-95 shadow-sm"
                     >
                       <ShieldAlert className="w-4 h-4 text-red-400" />
-                      <span>उपयोग व चेतावनी (परिणाम)</span>
+                      <span>{localize('उपयोग व चेतावनी', 'Usage & Safety')}</span>
                     </button>
 
                     {/* BUTTON 3: माला जप करें */}
@@ -319,7 +321,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                       className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-yellow-500 via-amber-400 to-yellow-500 hover:brightness-110 text-stone-950 text-xs sm:text-sm font-black flex items-center justify-center gap-1.5 transition-all active:scale-95 shadow-md ring-1 ring-yellow-200"
                     >
                       <Play className="w-4 h-4 fill-stone-950 text-stone-950" />
-                      <span>108 माला जप करें</span>
+                      <span>{localize('108 माला जप करें', 'Chant 108 Mala')}</span>
                     </button>
                   </div>
                 </div>
@@ -338,17 +340,19 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
           MODAL 1: सिद्ध कैसे करें? (पूजा विधि)
           ===================================================================== */}
       {activeSiddhiMantra && (
-        <div className="fixed inset-0 z-60 flex items-center justify-center p-3 bg-black/85 backdrop-blur-md animate-fadeIn">
+        <div className="fixed inset-0 z-[110] flex items-center justify-center p-3 bg-black/85 animate-fadeIn">
           <div className="relative w-full max-w-xl max-h-[88vh] flex flex-col bg-gradient-to-b from-[#240A06] to-[#120202] text-amber-50 rounded-3xl border-2 border-yellow-500 shadow-2xl overflow-hidden">
             <div className="p-4 bg-gradient-to-r from-amber-900 to-yellow-900 border-b border-amber-600/40 flex items-center justify-between shrink-0">
               <div className="flex items-center gap-2">
                 <Flame className="w-5 h-5 text-yellow-300" />
                 <h3 className="text-lg font-black text-amber-100">
-                  सिद्ध कैसे करें? पूजा व साधना विधान
+                  {localize('सिद्ध कैसे करें? पूजा व साधना विधान', 'How to Practice: Puja & Sadhana Guide')}
                 </h3>
               </div>
               <button
+                type="button"
                 onClick={() => setActiveSiddhiMantra(null)}
+                aria-label="Close"
                 className="p-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white"
               >
                 <X className="w-5 h-5" />
@@ -368,7 +372,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                 <div className="p-2.5 rounded-xl bg-amber-950/50 border border-amber-800/40">
                   <div className="text-[11px] text-amber-400 font-bold flex items-center gap-1">
                     <Clock className="w-3.5 h-3.5" />
-                    <span>सिद्धि समय अवधि:</span>
+                    <span>{localize('सिद्धि समय अवधि:', 'Practice Duration:')}</span>
                   </div>
                   <div className="text-xs text-white font-semibold mt-0.5">
                     {activeSiddhiMantra.siddhiDays || '21 से 41 दिन'}
@@ -378,7 +382,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                 <div className="p-2.5 rounded-xl bg-amber-950/50 border border-amber-800/40">
                   <div className="text-[11px] text-amber-400 font-bold flex items-center gap-1">
                     <Sparkles className="w-3.5 h-3.5" />
-                    <span>लक्ष्य जप संख्या:</span>
+                    <span>{localize('लक्ष्य जप संख्या:', 'Target Chant Count:')}</span>
                   </div>
                   <div className="text-xs text-white font-semibold mt-0.5">
                     {activeSiddhiMantra.targetCountSiddhi || '11,000 या 1,25,000'}
@@ -391,7 +395,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                 <div className="p-3 rounded-xl bg-black/30 border border-amber-800/40">
                   <strong className="text-amber-300 flex items-center gap-1 text-xs">
                     <Compass className="w-3.5 h-3.5 text-amber-400" />
-                    <span>श्रेष्ठ समय व मुहूर्त:</span>
+                    <span>{localize('श्रेष्ठ समय व मुहूर्त:', 'Best Timing:')}</span>
                   </strong>
                   <p className="text-xs text-stone-200 mt-1">{activeSiddhiMantra.bestTiming}</p>
                 </div>
@@ -402,7 +406,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                 <div className="p-3 rounded-xl bg-black/30 border border-amber-800/40">
                   <strong className="text-amber-300 flex items-center gap-1 text-xs">
                     <span className="text-sm">🪔</span>
-                    <span>आवश्यक पूजन सामग्री व आसन:</span>
+                    <span>{localize('आवश्यक पूजन सामग्री व आसन:', 'Required Puja Items & Seat:')}</span>
                   </strong>
                   <p className="text-xs text-stone-200 mt-1">{activeSiddhiMantra.samagri}</p>
                 </div>
@@ -413,7 +417,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                 <div className="p-3 rounded-xl bg-amber-950/30 border border-yellow-600/40">
                   <strong className="text-yellow-300 flex items-center gap-1 text-xs mb-1">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                    <span>चरणबद्ध सिद्धि व अनुष्ठान विधि:</span>
+                    <span>{localize('चरणबद्ध सिद्धि व अनुष्ठान विधि:', 'Step-by-Step Practice Guide:')}</span>
                   </strong>
                   <p className="text-xs text-stone-100 leading-relaxed whitespace-pre-line">
                     {activeSiddhiMantra.siddhiVidhi}
@@ -433,7 +437,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
                 className="w-full py-2.5 rounded-xl bg-gradient-to-r from-yellow-500 to-amber-500 text-stone-950 font-black text-sm flex items-center justify-center gap-2"
               >
                 <Play className="w-4 h-4 fill-stone-950" />
-                <span>इस मंत्र का जप अभी शुरू करें</span>
+                <span>{localize('इस मंत्र का जप अभी शुरू करें', 'Start Chanting This Mantra Now')}</span>
               </button>
             </div>
           </div>
@@ -444,17 +448,19 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
           MODAL 2: मंत्र उपयोग व चेतावनी (गलत प्रयोग का परिणाम)
           ===================================================================== */}
       {activeWarningMantra && (
-        <div className="fixed inset-0 z-60 flex items-center justify-center p-3 bg-black/85 backdrop-blur-md animate-fadeIn">
+        <div className="fixed inset-0 z-[110] flex items-center justify-center p-3 bg-black/85 animate-fadeIn">
           <div className="relative w-full max-w-xl max-h-[88vh] flex flex-col bg-gradient-to-b from-[#2B0808] via-[#1E0404] to-[#120202] text-amber-50 rounded-3xl border-2 border-red-500 shadow-2xl overflow-hidden">
             <div className="p-4 bg-gradient-to-r from-red-950 to-rose-950 border-b border-red-600/40 flex items-center justify-between shrink-0">
               <div className="flex items-center gap-2">
                 <ShieldAlert className="w-5 h-5 text-red-400" />
                 <h3 className="text-lg font-black text-red-200">
-                  मंत्र उपयोग, नियम व चेतावनी (परिणाम)
+                  {localize('मंत्र उपयोग, नियम व चेतावनी', 'Mantra Usage, Rules & Precautions')}
                 </h3>
               </div>
               <button
+                type="button"
                 onClick={() => setActiveWarningMantra(null)}
+                aria-label="Close"
                 className="p-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white"
               >
                 <X className="w-5 h-5" />
@@ -471,7 +477,7 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
               <div className="p-3.5 rounded-xl bg-emerald-950/40 border border-emerald-600/40">
                 <div className="flex items-center gap-1.5 text-emerald-300 font-bold text-xs mb-1">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                  <span>सात्विक उपयोग, परिस्थिति व लाभ:</span>
+                  <span>{localize('सात्विक उपयोग, परिस्थिति व लाभ:', 'Positive Usage & Context:')}</span>
                 </div>
                 <p className="text-xs text-stone-200 leading-relaxed">
                   {activeWarningMantra.usageGuide || activeWarningMantra.benefits}
@@ -482,13 +488,13 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
               <div className="p-3.5 rounded-xl bg-black/40 border border-amber-800/40">
                 <div className="flex items-center gap-1.5 text-amber-300 font-bold text-xs mb-1">
                   <Info className="w-4 h-4 text-amber-400" />
-                  <span>शारीरिक पवित्रता व अवस्था नियम:</span>
+                  <span>{localize('शारीरिक पवित्रता व अवस्था नियम:', 'Cleanliness & Posture Guidelines:')}</span>
                 </div>
                 <ul className="text-xs text-stone-300 space-y-1 list-disc list-inside">
-                  <li>साधना काल में पूर्ण सात्विक आहार लें (प्याज, लहसुन, मांसाहार व मदिरा पूर्णतः वर्जित)।</li>
-                  <li>भूमि पर सीधे न बैठें, कुशा या ऊनी आसन का प्रयोग अनिवार्य है।</li>
-                  <li>तर्जनी (अंगूठे के पास वाली उंगली) का स्पर्श जप माला से न होने दें।</li>
-                  <li>जप के उपरांत आसन के नीचे जल छिड़ककर नेत्रों पर अवश्य लगाएं।</li>
+                  <li>{localize('साधना काल में शुद्ध व सात्विक आहार लें।', 'Prefer pure, light, sattvic food during practice.')}</li>
+                  <li>{localize('भूमि पर सीधे न बैठें, कुशा या ऊनी आसन का प्रयोग करें।', 'Sit on a clean mat (kusha or wool asana) rather than bare ground.')}</li>
+                  <li>{localize('तर्जनी (अंगूठे के पास वाली उंगली) का स्पर्श जप माला से न होने दें।', 'Avoid touching the mala beads with the index finger.')}</li>
+                  <li>{localize('जप के उपरांत शांत भाव से प्रणाम व आचमन करें।', 'Close your chanting calmly with a prayer of gratitude.')}</li>
                 </ul>
               </div>
 
@@ -496,11 +502,14 @@ export const MantraMahakoshModal: React.FC<MantraMahakoshModalProps> = ({
               <div className="p-3.5 rounded-xl bg-red-950/60 border-2 border-red-500 shadow-inner">
                 <div className="flex items-center gap-1.5 text-red-300 font-black text-xs mb-1.5">
                   <AlertTriangle className="w-5 h-5 text-red-400 shrink-0" />
-                  <span>⚠️ कठोर चेतावनी: गलत प्रयोग का परिणाम (Parinam)</span>
+                  <span>{localize('⚠️ महत्वपूर्ण निर्देश व सावधानी', '⚠️ Important Guidance & Precaution')}</span>
                 </div>
                 <p className="text-xs text-rose-100 leading-relaxed whitespace-pre-line font-medium">
                   {activeWarningMantra.warning ||
-                    '⚠️ इस मंत्र का प्रयोग किसी भी अनैतिक, असत्य या दूसरों को कष्ट देने की भावना से कदापि न करें। शाबर व तांत्रिक मंत्रों में अनिष्ट करने पर उलट विद्या स्वयं कर्ता के ही कुल व मानसिक स्वास्थ्य पर प्रहार करती है।'}
+                    localize(
+                      'कृपया इस मंत्र का प्रयोग सदैव सकारात्मक भावना, श्रद्धा व लोक-कल्याण के लिए ही करें। किसी भी अनुचित भावना से जप न करें।',
+                      'Please practice this mantra always with positive intent, devotion, and goodwill toward all.'
+                    )}
                 </p>
               </div>
             </div>

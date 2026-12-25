@@ -34,6 +34,17 @@ export interface UserDailySolution {
   weekdayNameEn: string;
   rulingPlanetHi: string;
   tithiHi: string;
+  tithiFullEn?: string;
+  vikramSamvat?: number;
+  masaHi?: string;
+  masaEn?: string;
+  pakshaHi?: string;
+  pakshaEn?: string;
+  tithiNameHi?: string;
+  tithiNameEn?: string;
+  sanatanDateHi?: string;
+  sanatanDateEn?: string;
+  todayNakshatraHi?: string;
   isPersonalized: boolean;
 
   // Personalized Astrological Profile info
@@ -137,11 +148,17 @@ export interface UserDailySolution {
   // 9. कुण्डली व आज के दिन अनुसार धारण करने योग्य रत्न, यन्त्र, धागा, घड़ी/बेल्ट व माला
   kundaliWearingGuide: {
     dailyColorHi: string;
+    dailyColorEn?: string;
     ratnaHi: string;
+    ratnaEn?: string;
     yantraHi: string;
+    yantraEn?: string;
     dhagaHi: string;
+    dhagaEn?: string;
     watchBeltHi: string;
+    watchBeltEn?: string;
     malaHi: string;
+    malaEn?: string;
   };
 }
 
@@ -274,7 +291,7 @@ const RASHI_CONFIGS: Record<number, RashiProfileConfig> = {
     healthFocus: 'गले व कफ संबंधी विकार से बचाव हेतु गुनगुने जल का सेवन करें।',
     whatToDoList: [
       { title: 'माँ लक्ष्मी को श्वेत पुष्प व मिश्री अर्पित करें', desc: 'प्रातः स्नान के बाद घर के मंदिर में लक्ष्मी स्तुति करें।', timing: 'प्रातः 06:30 से 08:30' },
-      { title: 'सफेद, क्रीम या हल्के गुलाबी रंग के वस्त्र पहनें', desc: 'शुक्र देव की कृपा से आभा मंडल (Aura) प्रखर रहेगा।', timing: 'पूरे दिन प्रभावी' },
+      { title: 'सफेद, क्रीम या हल्के गुलाबी रंग के वस्त्र पहनें', desc: 'शुक्र देव की कृपा से व्यक्तित्व में निखार व तेज बना रहेगा।', timing: 'पूरे दिन प्रभावी' },
       { title: 'दीर्घकालिक आर्थिक योजनाओं की रूपरेखा बनाएं', desc: 'आज किए गए वित्तीय निर्णय स्थायी लाभ देंगे।', timing: 'दोपहर 11:30 से 01:00' },
       { title: 'किसी सौभाग्यवती स्त्री या कन्या को सम्मान दें', desc: 'मातृशक्ति का सम्मान शुक्र को प्रबल करता है।', timing: 'संध्या काल' }
     ],
@@ -812,7 +829,7 @@ function getGrahaSynergy(userGraha: string, todayGraha: string): 'friend' | 'neu
   };
   const challengingMap: Record<string, string[]> = {
     sun: ['venus', 'saturn'],
-    moon: ['saturn'],
+    moon: [], // Parashari Naisargika Maitri: Moon has no natural enemies (Saturn is neutral)
     mars: ['mercury'],
     mercury: ['moon'],
     jupiter: ['mercury', 'venus'],
@@ -908,17 +925,14 @@ export const NAVATARA_DEFINITIONS: Record<number, {
 };
 
 /**
- * Calculates current real Gochar Moon Nakshatra using sidereal ephemeris
+ * Calculates current real Gochar Moon Nakshatra using accurate Meeus-Lahiri ephemeris
  */
 export function getGocharMoonNakshatra(targetDate: Date = new Date()): { index: number; name: string; lordHi: string } {
-  const daysSinceEpoch = targetDate.getTime() / (1000 * 60 * 60 * 24);
-  const moonDailyMotion = 13.176396;
-  // Accurate sidereal Moon offset at Unix epoch (1970-01-01 00:00 UTC) ~ 183.4 deg
-  const rawMoonLong = 183.4 + daysSinceEpoch * moonDailyMotion;
-  const moonLongitude = ((rawMoonLong % 360) + 360) % 360;
-  const nakshatraIndex = Math.floor((moonLongitude / 360) * 27) % 27;
-  const nakData = NAKSHATRAS[nakshatraIndex] || NAKSHATRAS[0];
-  return { index: nakshatraIndex, name: nakData.name, lordHi: nakData.lordHi };
+  const panchang = computeRealPanchang(targetDate);
+  const idx = NAKSHATRAS.findIndex((n) => n.name === panchang.nakshatraHi);
+  const safeIdx = idx >= 0 ? idx : 0;
+  const nakData = NAKSHATRAS[safeIdx] || NAKSHATRAS[0];
+  return { index: safeIdx, name: nakData.name, lordHi: nakData.lordHi };
 }
 
 /**
@@ -992,7 +1006,13 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   const dayIdx = now.getDay();
   const todayBase = WEEKDAY_BASICS[dayIdx];
 
-  const hasName = Boolean(userProfile.name && userProfile.name.trim() !== '' && userProfile.name !== 'साधक');
+  const trimmedName = (userProfile.name || '').trim();
+  const hasName = Boolean(
+    trimmedName !== '' &&
+      trimmedName !== 'साधक' &&
+      trimmedName !== 'भक्त' &&
+      trimmedName.toLowerCase() !== 'devotee'
+  );
   const hasDob = Boolean(userProfile.dob && userProfile.dob.trim().length > 0);
   const isPersonalized = Boolean(userProfile.isProfileSet && hasName && hasDob);
 
@@ -1000,6 +1020,7 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
 
   // 1. Calculate or Default Astrological Details
   let rashiNum = 1; // Default Aries
+  let lagnaNum = 1; // Lagna Number for Ratna alignment with Kundali engine
   let lagnaSignName = 'मेष लग्न';
   let nakshatraName = 'अश्विनी नक्षत्र';
   let nakshatraLordHi = 'केतु देव';
@@ -1033,12 +1054,14 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
         rashiNum = (((moolank + bhagyank - 1) % 12) + 1);
       }
 
+      lagnaNum = offlineKundali.lagnaNumber || rashiNum;
       lagnaSignName = offlineKundali.lagnaSign ? `${offlineKundali.lagnaSign.split('(')[0].trim()} लग्न` : `${cleanName} लग्न`;
       nakshatraName = offlineKundali.nakshatra ? `${offlineKundali.nakshatra} नक्षत्र` : 'शुभ नक्षत्र';
       nakshatraLordHi = offlineKundali.nakshatraLordHi || 'शुभ ग्रह';
       charanNum = offlineKundali.charan || 1;
       currentMahadashaHi = offlineKundali.vimshottariDasha?.currentMahadasha ? `${offlineKundali.vimshottariDasha.currentMahadasha} महादशा` : 'अनुकूल महादशा';
-      currentAntardashaHi = offlineKundali.vimshottariDasha?.currentAntardasha ? `${offlineKundali.vimshottariDasha.currentAntardasha} अंतर्दशा` : 'शुभ अंतर्दशा';
+      const rawAd = offlineKundali.vimshottariDasha?.currentAntardasha || '';
+      currentAntardashaHi = rawAd ? (rawAd.includes('अंतरदशा') || rawAd.includes('अंतर्दशा') ? rawAd : `${rawAd} अंतर्दशा`) : 'शुभ अंतर्दशा';
     } catch (e) {
       rashiNum = (((moolank + bhagyank - 1) % 12) + 1);
     }
@@ -1064,10 +1087,10 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   let moolankScoreBonus = 0;
 
   if (moolankRelations.friends.includes(universalDayNumber)) {
-    moolankDaySynergyHi = 'अति अनुकूल व मित्र अंक (Peak Vibration)';
+    moolankDaySynergyHi = 'अति अनुकूल व शुभ अंक';
     moolankScoreBonus = 3;
   } else if (moolankRelations.enemies.includes(universalDayNumber)) {
-    moolankDaySynergyHi = 'सतर्कता व धैर्य अंक (Remedial Mode)';
+    moolankDaySynergyHi = 'सतर्कता व धैर्य रखने का दिन';
     moolankScoreBonus = -3;
   }
 
@@ -1084,30 +1107,131 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     baseScore = 80;
   }
 
-  // Adjust score using Navatara and Moolank
+  // Adjust score using Navatara and Moolank (classic caution taras MUST NOT produce peak "93% Golden" verdicts)
   let navataraBonus = 0;
   if (navatara.natureHi === 'अति शुभ') navataraBonus = 4;
   else if (navatara.natureHi === 'शुभ') navataraBonus = 2;
-  else if (navatara.natureHi === 'सतर्कता') navataraBonus = -3;
+  else if (navatara.natureHi === 'सतर्कता') navataraBonus = -12;
 
   const rawScore = baseScore + navataraBonus + moolankScoreBonus + (isPersonalized ? ((moolank + bhagyank) % 3) : 0);
-  const dayScorePercent = Math.max(76, Math.min(98, rawScore));
+  const maxAllowedScore = navatara.natureHi === 'सतर्कता' ? 79 : 98;
+  const dayScorePercent = Math.max(66, Math.min(maxAllowedScore, rawScore));
 
   let dayVerdictHi: string;
-  if (dayScorePercent >= 92) {
-    dayVerdictHi = `${navatara.taraNameHi}: अत्यंत शुभ, सिद्ध व भाग्योदयकारी दिन (Golden Cosmic Energy)`;
-  } else if (dayScorePercent >= 84) {
-    dayVerdictHi = `${navatara.taraNameHi}: अनुकूल, प्रगतिशील व शांतिदायक दिन (Balanced Harmonious Flow)`;
-  } else {
+  if (navatara.natureHi === 'सतर्कता' || dayScorePercent < 80) {
     dayVerdictHi = `${navatara.taraNameHi}: सतर्कता, धैर्य व शांतिपूर्वक साधना का दिन (सुरक्षा उपाय सहित)`;
+  } else if (dayScorePercent >= 92) {
+    dayVerdictHi = `${navatara.taraNameHi}: अत्यंत शुभ, सिद्ध व भाग्योदयकारी दिन`;
+  } else {
+    dayVerdictHi = `${navatara.taraNameHi}: अनुकूल, प्रगतिशील व शांतिदायक दिन`;
   }
 
-  // 5. Dynamic Unique Lucky Number for this User Today
+  // 5. Dynamic Unique Lucky Number, Colour, Shubh Samay & Rahu Kaal (Day + User Rashi)
   // Synthesizes User Moolank + User Bhagyank + Rashi Base + Today's Transit
   const luckyNumber = isPersonalized
     ? (((moolank * 2 + bhagyank + todayBase.baseNum + rashiCfg.luckyBase - 1) % 9) + 1)
     : rashiCfg.luckyBase;
   const secondaryLuckyNumber = (((luckyNumber + 4) % 9) + 1);
+
+  const weekdayColorMap: Record<number, { short: string; full: string; hex: string }> = {
+    0: { short: 'सुनहरा केसरिया', full: 'सुनहरा व केसरिया', hex: '#EA580C' },
+    1: { short: 'मोतिया श्वेत', full: 'श्वेत व चांदी', hex: '#64748B' },
+    2: { short: 'सिंदूरी लाल', full: 'लाल व केसरिया', hex: '#DC2626' },
+    3: { short: 'पन्ना हरा', full: 'हरा व हल्का पीला', hex: '#059669' },
+    4: { short: 'हल्दी पीला', full: 'पीला व स्वर्णिम', hex: '#D97706' },
+    5: { short: 'गुलाबी श्वेत', full: 'चमकदार सफेद व गुलाबी', hex: '#DB2777' },
+    6: { short: 'नीला', full: 'गहरा नीला व बैंगनी', hex: '#4338CA' }
+  };
+  const todayDayIdx = now.getDay();
+  const vaarColor = weekdayColorMap[todayDayIdx] || weekdayColorMap[0];
+  const rashiShortColor = rashiCfg.shortColorName || 'शुभ रंग';
+  const grahaSynergy = getGrahaSynergy(rashiCfg.lordGrahaKey, todayBase.grahaKey);
+
+  const rawColorMerge = (a: string, b: string) =>
+    a === b || a.includes(b) || b.includes(a);
+  const isSameColorFamily =
+    rawColorMerge(rashiShortColor, vaarColor.short) ||
+    rawColorMerge(rashiShortColor, vaarColor.full) ||
+    (rashiShortColor.includes('पीला') && vaarColor.full.includes('पीला')) ||
+    (rashiShortColor.includes('सफेद') && vaarColor.full.includes('सफेद')) ||
+    (rashiShortColor.includes('हरा') && vaarColor.full.includes('हरा')) ||
+    (rashiShortColor.includes('लाल') && vaarColor.full.includes('लाल'));
+
+  // Always suggest a single crisp primary auspicious color matching computedColorHex
+  const computedShortColor = isPersonalized
+    ? grahaSynergy === 'friend'
+      ? vaarColor.short
+      : rashiShortColor
+    : vaarColor.short;
+
+  const computedFullColorName = isPersonalized
+    ? grahaSynergy === 'friend'
+      ? `${vaarColor.short} (${todayBase.nameHi} + ${rashiCfg.nameHi.split('(')[0].trim()})`
+      : grahaSynergy === 'challenging'
+      ? `${rashiShortColor} (${rashiCfg.nameHi.split('(')[0].trim()} रक्षा रंग)`
+      : `${rashiShortColor} (${todayBase.nameHi} + राशि योग)`
+    : `${vaarColor.short} (${todayBase.nameHi})`;
+
+  const computedColorHex = isPersonalized
+    ? (grahaSynergy === 'friend' ? vaarColor.hex : rashiCfg.luckyColorHex)
+    : vaarColor.hex;
+
+  // Rashi-Lord auspicious Hora window strictly avoiding today's Rahu Kaal (handles 12h AM/PM & afternoon rollover)
+  const horaSlots = ['06:30 - 07:45 AM', '09:15 - 10:25 AM', '04:45 - 06:00 PM', '07:15 - 08:30 AM'];
+  const toMinutes = (hhmm: string, defaultPm = false) => {
+    const m = hhmm.match(/(\d{1,2}):(\d{2})\s*(AM|PM)?/i);
+    if (!m) return 0;
+    let h = parseInt(m[1], 10);
+    const min = parseInt(m[2], 10);
+    const mer = (m[3] || '').toUpperCase();
+    if (mer === 'PM' && h < 12) h += 12;
+    else if (mer === 'AM' && h === 12) h = 0;
+    else if (!mer && defaultPm && h < 12) h += 12;
+    return h * 60 + min;
+  };
+  const parseRange = (rangeStr: string, assumeAfternoonIfNoMer = false) => {
+    const p = rangeStr.split('-');
+    const rawStart = p[0] || '';
+    const rawEnd = p[1] || '';
+    const hasMer = /AM|PM/i.test(rangeStr);
+    const endIsPm = /PM/i.test(rawEnd);
+    let s = toMinutes(rawStart, assumeAfternoonIfNoMer && !hasMer ? true : !/AM/i.test(rawStart) && endIsPm);
+    let e = toMinutes(rawEnd, assumeAfternoonIfNoMer && !hasMer);
+    if (e <= s) {
+      if (endIsPm && !/PM/i.test(rawStart) && s >= 12 * 60 && s < 24 * 60) {
+        s -= 12 * 60; // e.g. "11:50 - 12:40 PM" => 11:50 AM to 12:40 PM
+      } else {
+        e += 12 * 60;
+      }
+    }
+    return [s, e] as const;
+  };
+  const [rahuStart, rahuEnd] = parseRange(todayBase.rahuKaal, todayDayIdx === 0 || todayDayIdx === 2 || todayDayIdx === 3 || todayDayIdx === 4);
+  const isOverlappingRahu = (slot: string) => {
+    if (rahuStart < 0 || rahuEnd < 0) return false;
+    const [s, e] = parseRange(slot, false);
+    return s < rahuEnd && e > rahuStart;
+  };
+  const safeHoraSlots = horaSlots.filter((s) => !isOverlappingRahu(s));
+  const activeSlots = safeHoraSlots.length > 0 ? safeHoraSlots : ['06:10 - 07:15 AM'];
+  const pickedHora = activeSlots[(rashiCfg.luckyBase + todayDayIdx) % activeSlots.length];
+  const abhijitRaw = todayBase.luckyTime.split('(')[0].trim();
+  const abhijitLabel = /AM|PM/i.test(abhijitRaw) ? abhijitRaw : `${abhijitRaw} PM`;
+  const [pickedStartMin] = parseRange(pickedHora, false);
+  const [abhijitStartMin] = parseRange(abhijitLabel, false);
+  const computedShubhSamay = isPersonalized
+    ? (pickedStartMin < abhijitStartMin
+        ? `${pickedHora} • ${abhijitLabel}`
+        : `${abhijitLabel} • ${pickedHora}`)
+    : abhijitLabel;
+
+  const isAfternoonRahu = todayDayIdx === 0 || todayDayIdx === 2 || todayDayIdx === 3 || todayDayIdx === 4;
+  const rahuLabel = /AM|PM/i.test(todayBase.rahuKaal)
+    ? todayBase.rahuKaal
+    : `${todayBase.rahuKaal} ${isAfternoonRahu ? 'PM' : 'AM'}`;
+  const computedRahuKaal = isPersonalized
+    ? `${rahuLabel} (${grahaSynergy === 'challenging' ? 'अति सतर्कता' : 'सामान्य सतर्कता'})`
+    : rahuLabel;
 
   const dateOptions: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long', year: 'numeric' };
   const dateStr = now.toLocaleDateString('hi-IN', dateOptions);
@@ -1117,12 +1241,13 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     ? `${cleanName}, आपकी जन्म कुण्डली अनुसार आपकी चन्द्र राशि ${rashiCfg.nameHi.split('(')[0].trim()} (स्वामी: ${rashiCfg.lordHi}), ${lagnaSignName} तथा जन्म नक्षत्र ${nakshatraName} (चरण ${charanNum}) है। आज गोचर में आपके लिए "${navatara.taraNameHi}" सक्रिय है, जो ${navatara.meaningHi} को दर्शाता है। आपका मूलांक ${moolank} (${moolankLordHi}) आज के सार्वभौमिक अंक ${universalDayNumber} के साथ "${moolankDaySynergyHi}" में है। आपकी वर्तमान ${currentMahadashaHi} के साथ आज का दिन आंतरिक संकल्प व कर्मसिद्धि हेतु विशेष मार्गदर्शन प्रदान कर रहा है।`
     : `आज ${todayBase.nameHi} को ${todayBase.planetHi} की ऊर्जा सक्रिय है। आपकी राशि, जन्म नक्षत्र व मूलांक के अनुसार शत-प्रतिशत सटीक व सूक्ष्म फलादेश पाने के लिए अपना जन्म विवरण दर्ज करें।`;
 
+  const muhuratLabel = todayDayIdx === 3 ? 'शुभ लाभ वेला' : 'अभिजित मुहूर्त';
   const careerFinanceSummaryHi = isPersonalized
-    ? `${rashiCfg.careerFocus} आज आपके लिए तारा संकेत "${navatara.meaningHi}" है। महत्वपूर्ण आर्थिक व व्यावसायिक निर्णय अभिजित मुहूर्त (${todayBase.luckyTime}) में लें। आपके लिए आज का मुख्य भाग्य अंक ${luckyNumber} तथा सहायक अंक ${secondaryLuckyNumber} अत्यंत लाभकारी सिद्ध होगा।`
+    ? `${rashiCfg.careerFocus} आज आपके लिए तारा संकेत "${navatara.meaningHi}" है। महत्वपूर्ण आर्थिक व व्यावसायिक निर्णय ${muhuratLabel} (${todayBase.luckyTime}) में लें। आपके लिए आज का मुख्य भाग्य अंक ${luckyNumber} तथा सहायक अंक ${secondaryLuckyNumber} अत्यंत लाभकारी सिद्ध होगा।`
     : `कार्यक्षेत्र में धैर्य व एकाग्रता से लाभ होगा। किसी भी बड़े आर्थिक निर्णय से पूर्व बड़ों का मार्गदर्शन लें।`;
 
   const healthPeaceSummaryHi = isPersonalized
-    ? `${rashiCfg.healthFocus} आज ${navatara.taraNameHi} अनुसार ${navatara.guidanceHi} प्रातःकाल 10 मिनट अपने इष्ट देव का ध्यान करने से आपकी आभा मंडल (Aura) प्रखर व संरक्षित रहेगी।`
+    ? `${rashiCfg.healthFocus} आज ${navatara.taraNameHi} अनुसार ${navatara.guidanceHi} प्रातःकाल 10 मिनट अपने इष्ट देव का ध्यान करने से आपका मन शांत व तेज बना रहेगा।`
     : `प्रातःकाल ताजी वायु और ध्यान से स्वास्थ्य उत्तम रहेगा।`;
 
   // 7. Kya Kare (What to DO) customized to User's Navatara + Moolank + Bhagyank + Rashi + Day + Active Dasha
@@ -1130,52 +1255,85 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   const pickedTodo = rashiCfg.whatToDoList[todoIdx] || rashiCfg.whatToDoList[0];
   const dashaPlanet = (currentMahadashaHi || rashiCfg.lordHi).replace(' महादशा', '').trim();
 
-  const whatToDo = [
-    {
-      title: `नवतारा कर्म: ${navatara.actionHi}`,
-      description: `आज आपकी जन्म तारा ${navatara.taraNameHi} व भाग्यांक ${bhagyank} के प्रभाव से यह कार्य त्वरित और निर्विघ्न संपन्न होगा।`,
-      timing: 'प्रातः अथवा दोपहर पूर्व'
-    },
-    {
-      title: pickedTodo.title,
-      description: pickedTodo.desc,
-      timing: pickedTodo.timing
-    },
-    {
-      title: `शुभ रंग वस्त्र धारण करें: ${rashiCfg.luckyColorName.split('(')[0].trim()}`,
-      description: `आपकी ${rashiCfg.nameHi.split('(')[0].trim()} राशि के स्वामी ${rashiCfg.lordHi}, मूलांक ${moolank} व ${todayBase.nameHi.split('(')[0].trim()} के अनुसार यह रंग आभा प्रखर करेगा।`,
-      timing: 'पूरे दिन प्रभावी'
-    },
-    {
-      title: `${dashaPlanet} दशा व ${todayBase.nameHi.split('(')[0].trim()} विशेष संकल्प`,
-      description: `${rashiCfg.daan} (शुभ मुहूर्त: ${todayBase.luckyTime} में मुख्य कार्य आरंभ करें)।`,
-      timing: todayBase.luckyTime
-    }
-  ];
+  const whatToDo = isPersonalized
+    ? [
+        {
+          title: `नवतारा कर्म: ${navatara.actionHi}`,
+          description: `आज आपकी जन्म तारा ${navatara.taraNameHi} व भाग्यांक ${bhagyank} के प्रभाव से यह कार्य त्वरित और निर्विघ्न संपन्न होगा।`,
+          timing: 'प्रातः अथवा दोपहर पूर्व'
+        },
+        {
+          title: pickedTodo.title,
+          description: pickedTodo.desc,
+          timing: pickedTodo.timing
+        },
+        {
+          title: `शुभ रंग वस्त्र धारण करें: ${computedShortColor}`,
+          description: `आपकी ${rashiCfg.nameHi.split('(')[0].trim()} राशि के स्वामी ${rashiCfg.lordHi}, मूलांक ${moolank} व ${todayBase.nameHi.split('(')[0].trim()} के अनुसार ${computedFullColorName} आभा प्रखर करेगा।`,
+          timing: 'पूरे दिन प्रभावी'
+        },
+        {
+          title: `${dashaPlanet} दशा व ${todayBase.nameHi.split('(')[0].trim()} विशेष संकल्प`,
+          description: `${rashiCfg.daan} (शुभ मुहूर्त: ${todayBase.luckyTime} में मुख्य कार्य आरंभ करें)।`,
+          timing: todayBase.luckyTime
+        }
+      ]
+    : [
+        {
+          title: 'प्रातः शांत मन से प्रार्थना व स्मरण करें',
+          description: 'दिन की शुरुआत 5–10 मिनट ध्यान, कृतज्ञता अथवा मंत्र स्मरण से करें।',
+          timing: 'प्रातःकाल'
+        },
+        {
+          title: `शुभ मुहूर्त में मुख्य कार्य करें (${todayBase.luckyTime})`,
+          description: 'आज के महत्वपूर्ण निर्णय व प्राथमिकता वाले कार्य शांत चित्त से पूर्ण करें।',
+          timing: todayBase.luckyTime
+        },
+        {
+          title: 'सामान्य दान व सेवा करें',
+          description: `आज ${todayBase.nameHi} के अनुसार अन्न, जल अथवा किसी जरूरतमंद की यथाशक्ति सहायता करें।`,
+          timing: 'पूरे दिन प्रभावी'
+        }
+      ];
 
   // 8. Kya Na Kare (What to AVOID) customized to Navatara Warning + Weak/Challenging Planet + Moolank + Rashi + Disha Shool
   const avoidIdx = (new Date().getDate() + moolank + bhagyank) % Math.max(1, rashiCfg.whatToAvoidList.length);
   const pickedAvoid = rashiCfg.whatToAvoidList[avoidIdx] || rashiCfg.whatToAvoidList[0];
   const challengingPl = dashaPlanet || rashiCfg.lordHi;
 
-  const whatToAvoid = [
-    {
-      title: `नवतारा सतर्कता: ${navatara.avoidHi}`,
-      reason: `${navatara.taraNameHi} के काल में ऊर्जा क्षय और गलत निर्णय से बचना सबसे बड़ा सुरक्षा कवच है।`
-    },
-    {
-      title: pickedAvoid.title,
-      reason: `${pickedAvoid.reason} (आपकी राशि व मूलांक ${moolank} / भाग्यांक ${bhagyank} अनुसार विशेष सावधानी)`
-    },
-    {
-      title: `${challengingPl} संतुलन: जल्दबाजी व अकारण विवाद से बचें`,
-      reason: `आज राहुकाल (${todayBase.rahuKaal}) में ${challengingPl} से जुड़े बड़े आर्थिक सौदे, गारंटी या उग्र संवाद न करें।`
-    },
-    {
-      title: `दिशाशूल: ${todayBase.dishaShool} में अकारण यात्रा से बचें`,
-      reason: todayBase.dishaRemedy
-    }
-  ];
+  const whatToAvoid = isPersonalized
+    ? [
+        {
+          title: `नवतारा सतर्कता: ${navatara.avoidHi}`,
+          reason: `${navatara.taraNameHi} के काल में ऊर्जा क्षय और गलत निर्णय से बचना सबसे बड़ा सुरक्षा कवच है।`
+        },
+        {
+          title: pickedAvoid.title,
+          reason: `${pickedAvoid.reason} (आपकी राशि व मूलांक ${moolank} / भाग्यांक ${bhagyank} अनुसार विशेष सावधानी)`
+        },
+        {
+          title: `${challengingPl} संतुलन: जल्दबाजी व अकारण विवाद से बचें`,
+          reason: `आज राहुकाल (${todayBase.rahuKaal}) में ${challengingPl} से जुड़े बड़े आर्थिक सौदे, गारंटी या उग्र संवाद न करें।`
+        },
+        {
+          title: `दिशाशूल: ${todayBase.dishaShool} में अकारण यात्रा से बचें`,
+          reason: todayBase.dishaRemedy
+        }
+      ]
+    : [
+        {
+          title: 'जल्दबाजी व क्रोध में बड़े निर्णय न लें',
+          reason: 'संयम व धैर्य रखने से अनावश्यक त्रुटियां टलती हैं।'
+        },
+        {
+          title: `राहुकाल (${todayBase.rahuKaal}) में बड़े सौदे टालें`,
+          reason: 'इस समय नए महत्वपूर्ण समझौते अथवा उग्र संवाद से बचना पारंपरिक रूप से उचित माना जाता है।'
+        },
+        {
+          title: `दिशाशूल: ${todayBase.dishaShool} में अकारण यात्रा से बचें`,
+          reason: todayBase.dishaRemedy
+        }
+      ];
 
   // 9. Personalized Todays Puja (integrating Rashi Lord + Devotee's Isht Devta)
   const ishtName = getIshtDevtaNameHi(userProfile.ishtDevta);
@@ -1197,6 +1355,17 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     weekdayNameEn: todayBase.nameEn,
     rulingPlanetHi: todayBase.planetHi,
     tithiHi: `${realPanchang.tithiFullHi} (${realPanchang.nakshatraHi} नक्षत्र)`,
+    tithiFullEn: realPanchang.tithiFullEn,
+    vikramSamvat: realPanchang.vikramSamvat,
+    masaHi: realPanchang.masaHi,
+    masaEn: realPanchang.masaEn,
+    pakshaHi: realPanchang.pakshaHi,
+    pakshaEn: realPanchang.pakshaEn,
+    tithiNameHi: realPanchang.tithiNameHi,
+    tithiNameEn: realPanchang.tithiNameEn,
+    sanatanDateHi: realPanchang.sanatanDateHi,
+    sanatanDateEn: realPanchang.sanatanDateEn,
+    todayNakshatraHi: `${realPanchang.nakshatraHi} नक्षत्र`,
     isPersonalized,
 
     userRashiHi: rashiCfg.nameHi,
@@ -1269,13 +1438,13 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
       magicalEffect: `${rashiCfg.palmEffect} मूलांक ${moolank} व भाग्यांक ${bhagyank} के समन्वय से शुभ फल मिलता है।`
     },
 
-    luckyColorName: rashiCfg.luckyColorName,
-    luckyColorHex: rashiCfg.luckyColorHex,
-    shortColorName: rashiCfg.shortColorName || 'शुभ रंग',
+    luckyColorName: computedFullColorName,
+    luckyColorHex: computedColorHex,
+    shortColorName: computedShortColor,
     luckyNumber,
     secondaryLuckyNumber,
-    luckyTimeHi: todayBase.luckyTime,
-    rahuKaalHi: todayBase.rahuKaal,
+    luckyTimeHi: computedShubhSamay,
+    rahuKaalHi: computedRahuKaal,
     dishaShoolHi: todayBase.dishaShool,
     dishaShoolRemedyHi: todayBase.dishaRemedy,
     dailyDaanSevaHi: rashiCfg.daan,
@@ -1303,14 +1472,45 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
         11: { ratna: 'नीलम / लाजवर्त (चांदी या पंचधातु में)', dhaga: 'काला या गहरा नीला धागा (शनिवार को)', watchBelt: 'ब्लैक / नेवी ब्लू घड़ी व काला बेल्ट', mala: 'रुद्राक्ष माला या नीले हकीक की माला' },
         12: { ratna: 'पीला पुखराज (Yellow Sapphire - तर्जनी में)', dhaga: 'पीला या सफेद धागा (गुरुवार को)', watchBelt: 'गोल्डन / सिल्वर घड़ी व भूरा बेल्ट', mala: 'हल्दी माला, स्फटिक या तुलसी माला' },
       };
-      const rw = rashiWearing[rashiNum] || rashiWearing[1];
+      const weekdayColorsEn: Record<number, string> = {
+        0: 'Gold / Saffron',
+        1: 'White / Silver',
+        2: 'Red / Vermilion',
+        3: 'Green',
+        4: 'Yellow / Gold',
+        5: 'White / Light Pink',
+        6: 'Black / Navy Blue',
+      };
+      const rashiWearingEn: Record<number, { ratna: string; yantra: string; dhaga: string; watchBelt: string; mala: string }> = {
+        1: { ratna: 'Red Coral (copper or gold)', yantra: 'Shri Mangal Yantra', dhaga: 'Red or saffron thread (right wrist)', watchBelt: 'Gold / copper watch or brown belt', mala: 'Red sandalwood or 3-Mukhi Rudraksha' },
+        2: { ratna: 'Diamond / Opal (silver)', yantra: 'Shri Shukra Yantra', dhaga: 'White silk or light pink thread', watchBelt: 'Silver / white watch or cream belt', mala: 'Crystal (Sphatik) or Lotus-seed mala' },
+        3: { ratna: 'Emerald (gold or silver)', yantra: 'Shri Budh Yantra', dhaga: 'Green thread (tie on Wednesday)', watchBelt: 'Green / silver watch or dark brown belt', mala: 'Tulsi or green agate mala' },
+        4: { ratna: 'Pearl (silver ring)', yantra: 'Shri Chandra Yantra', dhaga: 'White thread (tie on Monday)', watchBelt: 'Silver / white dial watch', mala: 'Pearl or 2-Mukhi Rudraksha mala' },
+        5: { ratna: 'Ruby (gold or copper)', yantra: 'Shri Surya Yantra', dhaga: 'Red / golden kalawa (Sunday)', watchBelt: 'Golden watch or brown/tan belt', mala: 'Surya or Rudraksha mala' },
+        6: { ratna: 'Emerald (little finger)', yantra: 'Shri Budh Yantra', dhaga: 'Green or white thread', watchBelt: 'Silver / green strap watch', mala: 'Tulsi or green agate mala' },
+        7: { ratna: 'Diamond / White Sapphire (silver/platinum)', yantra: 'Shri Shukra Yantra', dhaga: 'White or light blue thread', watchBelt: 'Silver / white watch or light belt', mala: 'Sphatik or Vaijayanti mala' },
+        8: { ratna: 'Red Coral (ring finger)', yantra: 'Shri Mangal Yantra', dhaga: 'Red / vermilion thread (Tuesday)', watchBelt: 'Gold / dark red watch or brown belt', mala: 'Red sandalwood or 5-Mukhi Rudraksha' },
+        9: { ratna: 'Yellow Sapphire (gold)', yantra: 'Shri Guru Yantra', dhaga: 'Yellow / saffron thread (Thursday)', watchBelt: 'Golden watch or yellow/brown belt', mala: 'Turmeric or Tulsi mala' },
+        10: { ratna: 'Blue Sapphire (middle finger, after consultation)', yantra: 'Shri Shani Yantra', dhaga: 'Black thread (Saturday, right wrist)', watchBelt: 'Black watch & black belt', mala: '7-Mukhi Rudraksha or black agate mala' },
+        11: { ratna: 'Blue Sapphire / Lapis (silver or panchdhatu)', yantra: 'Shri Shani Yantra', dhaga: 'Black or deep blue thread (Saturday)', watchBelt: 'Black / navy blue watch & black belt', mala: 'Rudraksha or blue agate mala' },
+        12: { ratna: 'Yellow Sapphire (index finger)', yantra: 'Shri Guru Yantra', dhaga: 'Yellow or white thread (Thursday)', watchBelt: 'Gold / silver watch & brown belt', mala: 'Turmeric, Sphatik or Tulsi mala' },
+      };
+      const rwIdx = overrideRashiNum ? rashiNum : lagnaNum;
+      const rw = rashiWearing[rwIdx] || rashiWearing[1];
+      const rwEn = rashiWearingEn[rwIdx] || rashiWearingEn[1];
       return {
         dailyColorHi: `${weekdayColors[dayIdx] || rashiCfg.shortColorName} + ${rashiCfg.shortColorName}`,
+        dailyColorEn: weekdayColorsEn[dayIdx] || 'Gold / Saffron',
         ratnaHi: rw.ratna,
+        ratnaEn: rwEn.ratna,
         yantraHi: rashiCfg.yantraName,
+        yantraEn: rwEn.yantra,
         dhagaHi: rw.dhaga,
+        dhagaEn: rwEn.dhaga,
         watchBeltHi: rw.watchBelt,
+        watchBeltEn: rwEn.watchBelt,
         malaHi: rw.mala,
+        malaEn: rwEn.mala,
       };
     })(),
   };

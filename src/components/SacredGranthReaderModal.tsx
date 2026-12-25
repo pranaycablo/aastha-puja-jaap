@@ -11,16 +11,13 @@ import {
 import { scriptureBookmarkManager, ScriptureBookmark } from '../utils/scriptureBookmarkManager';
 import { GITA_COMPLETE_MANTRAS } from '../data/gitaCompleteData';
 import { RAMAYAN_SEVEN_KAANDS } from '../data/ramayanData';
-import { DURGA_SAPTASHATI_MANTRAS } from '../data/durgaSaptashatiData';
-import { VED_UPANISHAD_GITA_MANTRAS } from '../data/vedUpanishadGitaData';
-import { UPANISHAD_COMPLETE_MANTRAS } from '../data/upanishadCompleteData';
-import { CHALISA_SUNDARKAND_MANTRAS } from '../data/chalisaSundarkandData';
 import { ttsEngine } from '../utils/ttsEngine';
 import { AdMobNativeCard } from './AdMobNativeCard';
 import { DivineDeityDarshanCard } from './DivineDeityDarshanCard';
 import { EbookDakshinaDownloadModal } from './EbookDakshinaDownloadModal';
 import { cloudScriptureLoader } from '../utils/cloudScriptureLoader';
-import { admobService } from '../utils/admobService';
+import { GITHUB_CONTENT_REPO_BASE } from '../utils/contentManifestService';
+import { admobService, hasActiveAdFreePass, grantTemporaryAdFreePass, revokeAdFreePass } from '../utils/admobService';
 import { translateTextOnDemand, getCachedTranslation } from '../utils/liveTranslator';
 import {
   ScriptureDisplayLanguage,
@@ -74,12 +71,12 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   language = 'hi'
 }) => {
   const { preferredLanguage, localize } = useAppLanguage();
-  const isHi = language === 'hi';
 
   // 1. Navigation State
   const [activeCategoryKey, setActiveCategoryKey] = useState<string>('epics');
   const [selectedBookId, setSelectedBookId] = useState<string>('gita_complete');
   const [selectedChapterIndex, setSelectedChapterIndex] = useState<number>(0);
+  const [isBookListOpen, setIsBookListOpen] = useState<boolean>(false);
 
   // 2. Reader Mode: Automatically syncs with user's chosen primary language
   const [langMode, setLangMode] = useState<ReaderLanguageMode>(() =>
@@ -89,6 +86,11 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   useEffect(() => {
     setLangMode(getScriptureDisplayLanguageForApp(preferredLanguage, language));
   }, [preferredLanguage, language]);
+
+  // Reader-scoped language flag: follows reader's explicit langMode (defaulting from global language)
+  const isHi = langMode !== 'english';
+  const formatVerseRange = (range: string) =>
+    isHi ? range : range.replace(/श्लोक/g, 'Verses').replace(/मन्त्र/g, 'Mantras');
   const [fontSizeOffset, setFontSizeOffset] = useState<number>(0); // -2 to +6
 
   // 3. Audio & Bookmark state
@@ -99,24 +101,31 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   // 4. Long press timer ref
   const longPressTimerRef = useRef<NodeJS.Timeout | null>(null);
   const sectionRefs = useRef<{ [key: string]: HTMLDivElement | null }>({});
+  const mainRef = useRef<HTMLElement | null>(null);
 
   // 5. E-book Dakshina Modal & Ad-Free Pass State
   const [showEbookDakshinaModal, setShowEbookDakshinaModal] = useState<boolean>(false);
-  const [isAdFreePassActive, setIsAdFreePassActive] = useState<boolean>(() => {
-    try {
-      return localStorage.getItem('divya_jaap_ad_free_pass') === 'true';
-    } catch (e) {
-      return false;
-    }
-  });
+  const [isAdFreePassActive, setIsAdFreePassActive] = useState<boolean>(() => hasActiveAdFreePass());
 
   const handleToggleAdFreePass = () => {
-    const next = !isAdFreePassActive;
-    setIsAdFreePassActive(next);
-    try {
-      localStorage.setItem('divya_jaap_ad_free_pass', next ? 'true' : 'false');
-    } catch (e) {}
-    showToast(next ? '✨ विज्ञापन मुक्त पठन सक्रिय हो गया!' : 'विज्ञापन मोड पुनः सक्रिय');
+    if (isAdFreePassActive) {
+      setIsAdFreePassActive(false);
+      revokeAdFreePass();
+      showToast(isHi ? 'विज्ञापन मोड पुनः सक्रिय' : 'Ad mode re-enabled');
+      return;
+    }
+
+    admobService.showRewardedAd(
+      () => {
+        setIsAdFreePassActive(true);
+        grantTemporaryAdFreePass();
+        showToast(isHi ? '✨ 24 घंटे के लिए विज्ञापन मुक्त पठन सक्रिय हो गया!' : '✨ 24-hour ad-free reading pass activated!');
+      },
+      {
+        requireReward: true,
+        onError: () => showToast(isHi ? 'विज्ञापन लोड नहीं हो सका। कृपया इंटरनेट जांचें।' : 'Unable to load ad. Please check your internet connection.')
+      }
+    );
   };
 
   // Auto-restore reading position and bookmarks on modal open
@@ -229,19 +238,26 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
   useEffect(() => {
     let cancelled = false;
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 6000);
     setCloudChapterNums(null);
     const localIdxUrl = `/data/scriptures/${currentBook.id}/index.json`;
-    const ghIdxUrl = `https://raw.githubusercontent.com/pranaycablo/aastha-puja-jaap/main/public/data/scriptures/${currentBook.id}/index.json`;
-    fetch(localIdxUrl)
-      .then((r) => (r.ok ? r.json() : fetch(ghIdxUrl).then((gr) => (gr.ok ? gr.json() : null))))
+    const ghIdxUrl = `${GITHUB_CONTENT_REPO_BASE}/public/data/scriptures/${currentBook.id}/index.json`;
+    fetch(localIdxUrl, { signal: controller.signal })
+      .then((r) => (r.ok ? r.json() : fetch(ghIdxUrl, { signal: controller.signal }).then((gr) => (gr.ok ? gr.json() : null))))
       .then((idxData) => {
         if (!cancelled && idxData && Array.isArray(idxData.chapters) && idxData.chapters.length > 0) {
           setCloudChapterNums(idxData.chapters);
         }
       })
-      .catch(() => {});
+      .catch(() => {})
+      .finally(() => {
+        window.clearTimeout(timeoutId);
+      });
     return () => {
       cancelled = true;
+      window.clearTimeout(timeoutId);
+      controller.abort();
     };
   }, [currentBook.id]);
 
@@ -366,14 +382,15 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     };
     const finalBase = resolveBaseChapters();
     if (cloudChapterNums && cloudChapterNums.length > finalBase.length) {
-      return cloudChapterNums.map((chNum, idx) => {
-        const existing = finalBase.find((c) => c.chapterIndex === chNum) || finalBase[idx];
+      return cloudChapterNums.map((chNum) => {
+        const existing = finalBase.find((c) => c.chapterIndex === chNum);
         if (existing) return existing;
+        const isVedaMandal = currentBook.id === 'rigveda_complete';
         return {
           chapterIndex: chNum,
-          chapterTitleHi: `अध्याय / खण्ड ${chNum}`,
-          chapterTitleEn: `Chapter ${chNum}`,
-          totalVersesText: 'GitHub क्लाउड पाठ',
+          chapterTitleHi: isVedaMandal ? `मण्डल ${chNum}` : `अध्याय / खण्ड ${chNum}`,
+          chapterTitleEn: isVedaMandal ? `Mandala ${chNum}` : `Chapter ${chNum}`,
+          totalVersesText: 'पावन ग्रंथ पाठ',
           sections: []
         };
       });
@@ -389,11 +406,14 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
   const [loadedChapter, setLoadedChapter] = useState<ScriptureChapter | null>(null);
   const [isLoadingCloudChapter, setIsLoadingCloudChapter] = useState<boolean>(false);
+  const [cloudLoadError, setCloudLoadError] = useState<boolean>(false);
+  const [cloudRetryTick, setCloudRetryTick] = useState<number>(0);
 
   useEffect(() => {
     let isCancelled = false;
     const bundledFallback = availableChapters[safeChapterIndex];
     const targetChapterNum = bundledFallback?.chapterIndex || (safeChapterIndex + 1);
+    setCloudLoadError(false);
 
     // 1. Check if already cached (On-Demand only: no automatic background preloading)
     const cached = cloudScriptureLoader.getCachedChapter(currentBook.id, targetChapterNum);
@@ -406,6 +426,8 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     // 2. Set bundledFallback immediately as instant preview so UI is never blank
     if (bundledFallback && bundledFallback.sections && bundledFallback.sections.length > 0) {
       setLoadedChapter(bundledFallback);
+    } else {
+      setLoadedChapter(null);
     }
 
     // 3. Cloud / Local asset fetch on user demand only
@@ -415,14 +437,19 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       .then((data) => {
         if (!isCancelled) {
           setLoadedChapter(data);
+          setCloudLoadError(false);
           setIsLoadingCloudChapter(false);
         }
       })
       .catch((err) => {
         if (!isCancelled) {
           setIsLoadingCloudChapter(false);
-          if (bundledFallback) {
+          if (bundledFallback && bundledFallback.sections && bundledFallback.sections.length > 0) {
             setLoadedChapter(bundledFallback);
+          } else {
+            setCloudLoadError(true);
+            console.warn('Cloud chapter load failed:', err);
+            showToast(isHi ? 'यह अध्याय लोड नहीं हो सका। कृपया इंटरनेट कनेक्शन जांचें और पुनः प्रयास करें।' : 'Unable to load this chapter. Please check your internet connection and try again.');
           }
         }
       });
@@ -430,47 +457,103 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     return () => {
       isCancelled = true;
     };
-  }, [currentBook.id, safeChapterIndex, availableChapters]);
+  }, [currentBook.id, safeChapterIndex, availableChapters, cloudRetryTick]);
 
   const currentChapter = loadedChapter || availableChapters[safeChapterIndex] || availableChapters[0];
 
-  // Live On-Demand Translator for non-Devanagari languages (cached per verse)
+  const resolveTranslationTargetLang = (mode: ReaderLanguageMode): typeof preferredLanguage =>
+    mode === 'english' ? 'en' :
+    mode === 'bengali' ? 'bn' :
+    mode === 'tamil' ? 'ta' :
+    mode === 'marathi' ? 'mr' :
+    mode === 'maithili' ? 'mai' :
+    mode === 'konkani' ? 'kok' :
+    preferredLanguage;
+
+  const buildVerseTranslationCacheKey = (
+    bookId: string,
+    chapterIdx: number,
+    shlokaNum: number | string,
+    sourceLang: string,
+    targetLang: string,
+    sourceText: string
+  ): string => {
+    let h = 5381;
+    const s = sourceText || '';
+    for (let i = 0; i < s.length; i += 1) {
+      h = (h * 33) ^ s.charCodeAt(i);
+    }
+    const srcHash = (h >>> 0).toString(36);
+    return `${bookId}_${chapterIdx}_${shlokaNum}_${sourceLang}_${targetLang}_${srcHash}_v2`;
+  };
+
+  // Live On-Demand Translator for Indic/English languages + Sanskrit-only Hindi verses
   const [liveTranslatedMap, setLiveTranslatedMap] = useState<Record<string, string>>({});
+  const [translationBatchLimit, setTranslationBatchLimit] = useState<number>(24);
+
+  useEffect(() => {
+    setTranslationBatchLimit(24);
+  }, [currentBook.id, safeChapterIndex, langMode]);
 
   useEffect(() => {
     if (!isOpen || !currentChapter) return;
-    if (langMode === 'sanskrit' || langMode === 'hindi' || langMode === 'marathi' || langMode === 'maithili' || langMode === 'konkani') {
+    if (langMode === 'sanskrit') {
+      return;
+    }
+    const targetLang = resolveTranslationTargetLang(langMode);
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
       return;
     }
     let cancelled = false;
     const allVerses = (currentChapter.sections || []).flatMap((s) => s.verses || []);
-    // Translate first 25 verses of active chapter on-demand & cache locally
-    const toTranslate = allVerses.slice(0, 25);
+    const toTranslate = allVerses.slice(0, translationBatchLimit).filter((v) => {
+      const hasRealHindi = Boolean(v.hindi && v.hindi.trim() && v.hindi.trim() !== (v.sanskrit || '').trim());
+      if (langMode === 'hindi') {
+        // Only translate genuinely Sanskrit-only verses into Hindi
+        return !hasRealHindi && Boolean(v.sanskrit && v.sanskrit.trim());
+      }
+      if (targetLang === 'hi') {
+        return !hasRealHindi && Boolean(v.sanskrit && v.sanskrit.trim());
+      }
+      const src = hasRealHindi ? v.hindi : v.sanskrit;
+      if (!src) return false;
+      if (langMode === 'english' && v.english && !/^(Rigveda Mandala|Atharvaveda Kanda|Yajurveda Adhyaya|Samaveda Mantra|Mahabharata \d+\.)/.test(v.english)) {
+        return false;
+      }
+      return true;
+    });
     (async () => {
-      for (const v of toTranslate) {
-        if (cancelled) break;
-        const src = v.hindi || v.sanskrit;
-        if (!src) continue;
-        // Skip if English already has a genuine non-metadata translation
-        if (langMode === 'english' && v.english && !/^(Rigveda Mandala|Atharvaveda Kanda|Yajurveda Adhyaya|Samaveda Mantra|Mahabharata \d+\.)/.test(v.english)) {
-          continue;
+      const CHUNK_SIZE = 4;
+      for (let i = 0; i < toTranslate.length; i += CHUNK_SIZE) {
+        if (cancelled || (typeof navigator !== 'undefined' && !navigator.onLine)) break;
+        const batch = toTranslate.slice(i, i + CHUNK_SIZE);
+        const batchUpdates: Record<string, string> = {};
+        const settled = await Promise.allSettled(
+          batch.map(async (v) => {
+            const hasRealHindi = Boolean(v.hindi && v.hindi.trim() && v.hindi.trim() !== (v.sanskrit || '').trim());
+            const sourceLang = hasRealHindi ? 'hi' : 'sa';
+            const src = hasRealHindi ? v.hindi : v.sanskrit;
+            const key = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, v.shlokaNum, sourceLang, targetLang, src);
+            const cached = getCachedTranslation(src, targetLang, sourceLang);
+            if (cached) return { key, val: cached };
+            const translated = await translateTextOnDemand(src, targetLang, undefined, sourceLang);
+            return translated ? { key, val: translated } : null;
+          })
+        );
+        for (const r of settled) {
+          if (r.status === 'fulfilled' && r.value) {
+            batchUpdates[r.value.key] = r.value.val;
+          }
         }
-        const key = `${currentBook.id}_${safeChapterIndex}_${v.shlokaNum}_${preferredLanguage}`;
-        const cached = getCachedTranslation(src, preferredLanguage);
-        if (cached) {
-          setLiveTranslatedMap((prev) => (prev[key] ? prev : { ...prev, [key]: cached }));
-          continue;
-        }
-        const translated = await translateTextOnDemand(src, preferredLanguage);
-        if (!cancelled && translated) {
-          setLiveTranslatedMap((prev) => ({ ...prev, [key]: translated }));
+        if (!cancelled && Object.keys(batchUpdates).length > 0) {
+          setLiveTranslatedMap((prev) => ({ ...prev, ...batchUpdates }));
         }
       }
     })();
     return () => {
       cancelled = true;
     };
-  }, [isOpen, currentBook.id, safeChapterIndex, currentChapter, langMode, preferredLanguage]);
+  }, [isOpen, currentBook.id, safeChapterIndex, currentChapter, langMode, preferredLanguage, translationBatchLimit]);
 
   // Trigger non-intrusive frequency-capped Interstitial when user switches chapters
   useEffect(() => {
@@ -543,7 +626,11 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     shlokaNum: number
   ) => {
     longPressTimerRef.current = setTimeout(() => {
-      handleSetBookmark(sectionIndex, `${verseRange} • श्लोक ${shlokaNum}`, shlokaNum);
+      handleSetBookmark(
+        sectionIndex,
+        `${verseRange} • ${isHi ? 'श्लोक' : 'Verse'} ${shlokaNum}`,
+        shlokaNum
+      );
     }, 550);
   };
 
@@ -594,6 +681,17 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           .flatMap((s) => s.verses.map((v) => getSingleLanguageVerseContent(v, 'tamil').primaryText))
           .join('\n\n');
         targetLang = 'ta';
+      } else {
+        // Fallback for all other 11 Indian languages so chanting is never silent
+        textToChant = currentChapter.sections
+          .flatMap((s) =>
+            s.verses.map((v) => {
+              const trKey = `${currentBook.id}_${safeChapterIndex}_${v.shlokaNum}_${preferredLanguage}`;
+              return liveTranslatedMap[trKey] || v.hindi || v.sanskrit;
+            })
+          )
+          .join('\n\n');
+        targetLang = preferredLanguage || 'hi';
       }
 
       ttsEngine.speakMantra(textToChant, {
@@ -611,7 +709,11 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col text-amber-950 select-none animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true"
+      className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col pb-[env(safe-area-inset-bottom,0px)] text-amber-950 select-none animate-fadeIn"
+    >
       
       {/* 1. TOP ROYAL BAR */}
       <header className="bg-gradient-to-r from-orange-900 via-amber-800 to-orange-950 text-white shadow-md sticky top-0 z-30 px-3 py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))] flex items-center justify-between">
@@ -631,13 +733,13 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-1.5">
               <span className="text-base">{currentBook.icon}</span>
-              <h1 className="text-sm sm:text-base font-black text-amber-100 leading-snug line-clamp-1 py-0.5">
-                {currentBook.titleHi}
-              </h1>
-            </div>
-            <p className="text-xs text-amber-200/90 leading-snug line-clamp-1 pb-0.5">
-              {currentChapter.chapterTitleHi}
-            </p>
+            <h1 className="text-sm sm:text-base font-black text-amber-100 leading-snug line-clamp-1 py-0.5">
+              {isHi ? localize(currentBook.titleHi, currentBook.titleEn) : (currentBook.titleEn || currentBook.titleHi)}
+            </h1>
+          </div>
+          <p className="text-xs text-amber-200/90 leading-snug line-clamp-1 pb-0.5">
+            {isHi ? localize(currentChapter.chapterTitleHi, currentChapter.chapterTitleEn) : (currentChapter.chapterTitleEn || currentChapter.chapterTitleHi)}
+          </p>
           </div>
         </div>
 
@@ -652,10 +754,10 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                 ? 'bg-amber-400 text-slate-950 border-amber-300 animate-pulse'
                 : 'bg-white/15 text-amber-100 border-white/20 hover:bg-white/25'
             }`}
-            title={isPlayingAudio ? 'ऑडियो रोकें' : 'पाठ सुनें'}
+            title={isPlayingAudio ? (isHi ? 'ऑडियो रोकें' : 'Stop audio') : (isHi ? 'पाठ सुनें' : 'Listen')}
           >
             {isPlayingAudio ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-            <span className="hidden sm:inline">{isPlayingAudio ? 'रोकें' : 'सुनें'}</span>
+            <span className="hidden sm:inline">{isPlayingAudio ? (isHi ? 'रोकें' : 'Stop') : (isHi ? 'सुनें' : 'Listen')}</span>
           </button>
 
           {/* Font Resize Buttons */}
@@ -686,10 +788,10 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             type="button"
             onClick={() => setShowEbookDakshinaModal(true)}
             className="p-1.5 sm:px-2.5 sm:py-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 text-slate-950 font-black text-xs shadow-md border border-amber-300 hover:brightness-105 active:scale-95 transition-all flex items-center gap-1"
-            title="सम्पूर्ण ई-बुक PDF डाउनलोड करें (₹11 दक्षिणा)"
+            title={isHi ? 'सम्पूर्ण ई-बुक PDF डाउनलोड करें (₹11 दक्षिणा)' : 'Download Complete E-Book PDF (₹11 Dakshina)'}
           >
             <Download className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">ई-बुक (₹11)</span>
+            <span className="hidden sm:inline">{isHi ? 'ई-बुक (₹11)' : 'E-Book (₹11)'}</span>
           </button>
 
           {/* Ad-Free Reading Toggle */}
@@ -701,7 +803,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                 ? 'bg-emerald-500 text-slate-950 border-emerald-300'
                 : 'bg-white/10 text-amber-200 border-white/20 hover:bg-white/20'
             }`}
-            title={isAdFreePassActive ? 'विज्ञापन मुक्त सक्रिय' : 'विज्ञापन मुक्त पठन सक्रिय करें'}
+            title={isAdFreePassActive ? (isHi ? 'विज्ञापन मुक्त सक्रिय' : 'Ad-free reading active') : (isHi ? 'विज्ञापन मुक्त पठन सक्रिय करें' : 'Enable ad-free reading')}
           >
             <Sparkles className="w-3.5 h-3.5" />
             <span className="hidden md:inline">{isAdFreePassActive ? 'Ad-Free' : 'Ad-Free'}</span>
@@ -709,57 +811,95 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         </div>
       </header>
 
-      {/* 2 & 3. CATEGORY & BOOK DROPDOWN SELECTORS (All Ved, Puran, Upanishad, Granth visible at once) */}
-      <div className="bg-[#24113D] border-b border-amber-500/25 px-3 py-2 grid grid-cols-1 sm:grid-cols-2 gap-2 shrink-0 shadow-inner">
-        <div>
-          <label className="text-[10px] font-black text-amber-300/90 uppercase tracking-wider block mb-1">
-            {isHi ? `श्रेणी चुनें (${SCRIPTURE_CANON_CATEGORIES.length}):` : `Select Category (${SCRIPTURE_CANON_CATEGORIES.length}):`}
-          </label>
-          <select
-            value={activeCategoryKey}
-            onChange={(e) => {
-              const cat = SCRIPTURE_CANON_CATEGORIES.find((c) => c.key === e.target.value);
-              if (cat) {
-                setActiveCategoryKey(cat.key);
-                if (cat.books.length > 0) {
-                  setSelectedBookId(cat.books[0].id);
-                  setSelectedChapterIndex(0);
-                }
-              }
-            }}
-            className="w-full px-3 py-1.5 rounded-xl bg-[#190B2C] border border-amber-400/50 text-amber-100 text-xs font-black focus:outline-none focus:ring-2 focus:ring-amber-400"
+      {/* 2 & 3. CATEGORY TABS & VERTICAL BOOK LIST SELECTOR */}
+      <div className="bg-[#24113D] border-b border-amber-500/25 px-3 py-2 space-y-2 shrink-0 shadow-inner">
+        <div className="flex items-center justify-between gap-2">
+          <button
+            type="button"
+            onClick={() => setIsBookListOpen((prev) => !prev)}
+            className="flex-1 min-w-0 flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-[#190B2C] border border-amber-400/60 text-amber-100 text-xs font-black hover:bg-[#2E164D] active:scale-[0.99] transition-all cursor-pointer"
+            aria-expanded={isBookListOpen}
           >
-            {SCRIPTURE_CANON_CATEGORIES.map((cat) => (
-              <option key={cat.key} value={cat.key} className="bg-[#190B2C] text-amber-100">
-                {cat.icon} {cat.nameHi}
-              </option>
-            ))}
-          </select>
+            <span className="flex items-center gap-1.5 min-w-0">
+              <BookOpen className="w-3.5 h-3.5 text-amber-300 shrink-0" />
+              <span className="truncate">
+                {currentBook.icon} {isHi ? currentBook.titleHi : (currentBook.titleEn || currentBook.titleHi)}
+              </span>
+            </span>
+            <span className="text-[10px] px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-200 border border-amber-400/40 shrink-0">
+              {isBookListOpen
+                ? (isHi ? 'बंद करें ▲' : 'Hide ▲')
+                : (isHi ? `सूची (${currentCategory.books.length}) ▼` : `Books (${currentCategory.books.length}) ▼`)}
+            </span>
+          </button>
         </div>
 
-        <div>
-          <label className="text-[10px] font-black text-amber-300/90 uppercase tracking-wider block mb-1 flex items-center gap-1">
-            <BookOpen className="w-3 h-3" />
-            <span>{isHi ? `ग्रन्थ चुनें (${currentCategory.books.length}):` : `Select Book (${currentCategory.books.length}):`}</span>
-          </label>
-          <select
-            value={selectedBookId}
-            onChange={(e) => {
-              setSelectedBookId(e.target.value);
-              setSelectedChapterIndex(0);
-            }}
-            className="w-full px-3 py-1.5 rounded-xl bg-[#190B2C] border border-amber-400/50 text-amber-100 text-xs font-black focus:outline-none focus:ring-2 focus:ring-amber-400"
-          >
-            {currentCategory.books.map((book) => {
-              const hasBm = scriptureBookmarkManager.getBookmark(book.id);
-              return (
-                <option key={book.id} value={book.id} className="bg-[#190B2C] text-amber-100">
-                  {book.icon} {book.titleHi} {hasBm ? '🔖' : ''}
-                </option>
-              );
-            })}
-          </select>
-        </div>
+        {isBookListOpen && (
+          <div className="bg-[#190B2C] border border-amber-400/40 rounded-2xl p-2 space-y-2 shadow-xl animate-fadeIn">
+            {/* Category Filter Grid */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+              {SCRIPTURE_CANON_CATEGORIES.map((cat) => {
+                const isCatActive = cat.key === activeCategoryKey;
+                return (
+                  <button
+                    key={cat.key}
+                    type="button"
+                    onClick={() => {
+                      setActiveCategoryKey(cat.key);
+                      if (cat.books.length > 0 && !cat.books.some((b) => b.id === selectedBookId)) {
+                        setSelectedBookId(cat.books[0].id);
+                        setSelectedChapterIndex(0);
+                      }
+                    }}
+                    className={`px-2 py-1.5 rounded-lg text-[11px] font-bold text-left flex items-center gap-1 border transition-all cursor-pointer ${
+                      isCatActive
+                        ? 'bg-amber-400 text-stone-950 border-amber-200 font-black'
+                        : 'bg-white/5 text-amber-100/90 border-white/10 hover:bg-white/10'
+                    }`}
+                  >
+                    <span className="shrink-0">{cat.icon}</span>
+                    <span className="leading-tight break-words">{isHi ? cat.nameHi : (cat.nameEn || cat.nameHi)}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Vertical Book List */}
+            <div className="max-h-56 overflow-y-auto space-y-1 pr-0.5 border-t border-amber-500/20 pt-2">
+              {currentCategory.books.map((book) => {
+                const isSelected = book.id === selectedBookId;
+                const hasBm = scriptureBookmarkManager.getBookmark(book.id);
+                return (
+                  <button
+                    key={book.id}
+                    type="button"
+                    onClick={() => {
+                      setSelectedBookId(book.id);
+                      setSelectedChapterIndex(0);
+                      setIsBookListOpen(false);
+                    }}
+                    className={`w-full px-3 py-2 rounded-xl text-left flex items-center justify-between gap-2 border transition-all cursor-pointer ${
+                      isSelected
+                        ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-stone-950 border-amber-200 font-black shadow-sm'
+                        : 'bg-white/5 text-amber-50 border-white/10 hover:bg-white/15 font-bold'
+                    }`}
+                  >
+                    <span className="flex items-center gap-2 min-w-0">
+                      <span className="text-base shrink-0">{book.icon}</span>
+                      <span className="text-xs leading-snug break-words">
+                        {isHi ? book.titleHi : (book.titleEn || book.titleHi)}
+                      </span>
+                    </span>
+                    <span className="flex items-center gap-1 shrink-0 text-[10px]">
+                      {hasBm && <span>🔖</span>}
+                      {isSelected && <span className="px-1.5 py-0.5 rounded bg-black/15">{isHi ? 'खुला है' : 'Active'}</span>}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
       </div>
 
       {/* 4. CHAPTER SELECTOR BAR & STRICT LANGUAGE SEPARATOR TOGGLE */}
@@ -767,7 +907,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         
         {/* Chapter / Adhyay Dropdown */}
         <div className="flex items-center gap-1.5">
-          <span className="text-xs font-bold text-orange-950">अध्याय/खण्ड:</span>
+          <span className="text-xs font-bold text-orange-950">{isHi ? 'अध्याय/खण्ड:' : 'Chapter:'}</span>
           <select
             value={safeChapterIndex}
             onChange={(e) => setSelectedChapterIndex(Number(e.target.value))}
@@ -788,7 +928,10 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         </div>
 
         {/* 5 STRICT SINGLE-LANGUAGE TABS (ZERO MIXING!): Sanskrit | Hindi | English | Bengali | Tamil */}
-        <div className="flex items-center bg-orange-200/90 rounded-xl p-0.5 border border-orange-300 text-[11px] font-bold overflow-x-auto max-w-full">
+        <div
+          data-no-translit="true"
+          className="flex items-center bg-orange-200/90 rounded-xl p-0.5 border border-orange-300 text-[11px] font-bold overflow-x-auto max-w-full"
+        >
           {SCRIPTURE_LANGUAGE_OPTIONS.map((opt) => (
             <button
               key={opt.key}
@@ -818,7 +961,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                 {isHi ? 'आपकी पिछली पढ़ाई यहाँ रुकी थी:' : 'Last Reading Checkpoint:'}
               </span>
               <span className="text-xs font-black truncate block">
-                {activeBookmark.chapterTitle} • {activeBookmark.verseRange} ({activeBookmark.percentage}% पूर्ण)
+                {activeBookmark.chapterTitle} • {formatVerseRange(activeBookmark.verseRange)} ({activeBookmark.percentage}% {isHi ? 'पूर्ण' : 'complete'})
               </span>
             </div>
           </div>
@@ -833,35 +976,49 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
       {/* 6. TOAST NOTIFICATION */}
       {toastMessage && (
-        <div className="fixed top-24 left-1/2 -translate-x-1/2 z-50 bg-slate-950 text-amber-300 px-4 py-2 rounded-2xl border border-amber-400/50 shadow-2xl text-xs font-bold flex items-center gap-2 animate-bounce">
+        <div className="fixed top-24 left-1/2 -translate-x-1/2 z-50 bg-slate-950 text-amber-300 px-4 py-2 rounded-2xl border border-amber-400/50 shadow-2xl text-xs font-bold flex items-center gap-2 animate-fadeIn">
           <span>✨</span>
           <span>{toastMessage}</span>
         </div>
       )}
 
       {/* 7. SCROLLABLE SCRIPTURE BODY (STRUCTURED IN 10-12 SHLOKA SECTIONS) */}
-      <main className="flex-1 overflow-y-auto p-3 sm:p-5 space-y-5 scrollbar-thin">
+      <main ref={mainRef} data-no-translit="true" className="flex-1 overflow-y-auto p-3 sm:p-5 space-y-5 scrollbar-thin">
         
         {/* Divine Deity Darshan Murti Banner */}
         <DivineDeityDarshanCard
           deityType={currentBook.id}
-          title={currentBook.titleHi}
-          subtitle={`${currentBook.categoryNameHi} • ${currentBook.badge}`}
+          title={isHi ? currentBook.titleHi : (currentBook.titleEn || currentBook.titleHi)}
+          subtitle={
+            isHi
+              ? `${currentBook.categoryNameHi} • ${currentBook.badge}`
+              : (currentCategory.nameEn || currentBook.categoryNameHi)
+          }
           size="banner"
         />
 
         {/* Book Header Intro Card */}
         <div className="p-4 rounded-3xl bg-gradient-to-r from-orange-100/90 to-amber-100/80 border-2 border-orange-300/80 shadow-sm space-y-1.5">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-black uppercase tracking-wider text-orange-900 bg-orange-200/90 px-2 py-0.5 rounded-full border border-orange-300">
-              🚩 {currentBook.badge}
+          <div className="flex items-center justify-between gap-2 flex-wrap">
+            <span className="text-xs font-black uppercase tracking-wider text-orange-900 bg-orange-200/90 px-2.5 py-0.5 rounded-full border border-orange-300">
+              🚩 {isHi ? currentBook.badge : (currentCategory.nameEn || currentBook.titleEn || currentBook.badge)}
             </span>
             <span className="text-xs font-bold text-orange-950 font-mono">
-              {currentChapter.totalVersesText}
+              {isHi
+                ? currentChapter.totalVersesText
+                : currentChapter.totalVersesText
+                    .replace(/श्लोक\s*सम्पूर्ण/g, 'Verses')
+                    .replace(/श्लोक/g, 'Verses')
+                    .replace(/मन्त्र/g, 'Mantras')
+                    .replace(/अध्याय/g, 'Chapters')}
             </span>
           </div>
-          <h2 className="text-lg font-black text-orange-950">{currentChapter.chapterTitleHi}</h2>
-          <p className="text-xs text-orange-900/90 leading-relaxed">{currentBook.descriptionHi}</p>
+          <h2 className="text-lg font-black text-orange-950">
+            {langMode === 'english' ? (currentChapter.chapterTitleEn || currentChapter.chapterTitleHi) : currentChapter.chapterTitleHi}
+          </h2>
+          <p className="text-xs text-orange-900/90 leading-relaxed">
+            {langMode === 'english' ? (currentBook.descriptionEn || currentBook.descriptionHi) : currentBook.descriptionHi}
+          </p>
           <div className="pt-1 text-[11px] text-amber-900/70 italic">
             💡 {isHi ? 'निर्देश: किसी भी श्लोक पर 0.5 सेकंड तक उंगली दबाकर रखने (Long Press) से वह श्लोक स्वतः मार्क हो जाता है।' : 'Tip: Long press any shloka card to bookmark it instantly.'}
           </div>
@@ -881,10 +1038,29 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
               </h3>
               <p className="text-xs text-amber-900/80 max-w-sm">
                 {isHi
-                  ? 'दिव्य शास्त्र श्लोक GitHub क्लाउड से डाउनलोड किए जा रहे हैं।'
-                  : 'Downloading sacred shlokas from GitHub cloud repository...'}
+                  ? 'पावन शास्त्र श्लोक आध्यात्मिक कोष से खुल रहे हैं...'
+                  : 'Loading sacred verses from scripture repository...'}
               </p>
             </div>
+          </div>
+        ) : cloudLoadError || !currentChapter || (currentChapter.sections || []).length === 0 ? (
+          <div className="py-12 px-5 rounded-3xl bg-rose-50 border-2 border-rose-200 flex flex-col items-center justify-center text-center space-y-3 my-6">
+            <h3 className="text-base font-black text-rose-950">
+              {isHi ? 'यह अध्याय अभी लोड नहीं हो सका' : 'Unable to load this chapter'}
+            </h3>
+            <p className="text-xs text-rose-900/80 max-w-sm">
+              {isHi
+                ? 'कृपया इंटरनेट कनेक्शन जांचें और पुनः प्रयास करें।'
+                : 'Please check your internet connection and try again.'}
+            </p>
+            <button
+              type="button"
+              onClick={() => setCloudRetryTick((n) => n + 1)}
+              className="min-h-[44px] px-5 py-2.5 rounded-2xl bg-orange-700 hover:bg-orange-800 text-white font-black text-xs shadow-sm flex items-center gap-2 cursor-pointer active:scale-95 transition-all"
+            >
+              <RefreshCw className="w-4 h-4" />
+              <span>{isHi ? 'पुनः प्रयास करें' : 'Retry'}</span>
+            </button>
           </div>
         ) : (
           currentChapter.sections.map((section) => {
@@ -923,7 +1099,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                         : section.sectionTitleHi}
                     </h3>
                     <span className="text-[11px] font-bold text-amber-700 font-mono">
-                      {section.verseRange}
+                      {formatVerseRange(section.verseRange)}
                     </span>
                   </div>
                 </div>
@@ -970,9 +1146,12 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                         {/* Clean Verse Number Header */}
                         <div className="flex items-center justify-between text-xs font-mono text-amber-800 font-bold border-b border-orange-100 pb-1">
                           <span className="flex items-center gap-1.5">
-                            <span>॥ श्लोक / पद {verse.shlokaNum} ॥</span>
+                            <span>{isHi ? `॥ श्लोक / पद ${verse.shlokaNum} ॥` : `Verse ${verse.shlokaNum}`}</span>
                           </span>
-                          <span className="text-[10px] text-amber-700/80 font-sans font-semibold">
+                          <span
+                            data-no-translit="true"
+                            className="text-[10px] text-amber-700/80 font-sans font-semibold"
+                          >
                             {SCRIPTURE_LANGUAGE_OPTIONS.find((o) => o.key === langMode)?.nativeName || 'हिन्दी'}
                           </span>
                         </div>
@@ -980,8 +1159,13 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                         {/* PURE SINGLE-LANGUAGE VERSE (ZERO MIXING!) */}
                         {(() => {
                           const { primaryText, scriptFontClass } = getSingleLanguageVerseContent(verse, langMode);
-                          const trKey = `${currentBook.id}_${safeChapterIndex}_${verse.shlokaNum}_${preferredLanguage}`;
-                          const displayText = liveTranslatedMap[trKey] || primaryText;
+                          const skipAutoTr = langMode === 'sanskrit';
+                          const trLang = resolveTranslationTargetLang(langMode);
+                          const hasRealHindi = Boolean(verse.hindi && verse.hindi.trim() && verse.hindi.trim() !== (verse.sanskrit || '').trim());
+                          const trSourceLang = hasRealHindi ? 'hi' : 'sa';
+                          const trSourceText = hasRealHindi ? verse.hindi : verse.sanskrit;
+                          const trKey = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, verse.shlokaNum, trSourceLang, trLang, trSourceText || '');
+                          const displayText = skipAutoTr ? primaryText : (liveTranslatedMap[trKey] || primaryText);
                           return (
                             <div className="pt-0.5">
                               <p
@@ -995,12 +1179,6 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                         })()}
                       </div>
 
-                    {/* STRATEGIC NON-INTRUSIVE INLINE AD: Every 6 shlokas in every section */}
-                    {!isAdFreePassActive && (vIdx + 1) % 6 === 0 && (
-                      <div className="py-1">
-                        <AdMobNativeCard variant="banner_native" slotName={`Scripture Sec ${section.sectionIndex} V${vIdx + 1}`} />
-                      </div>
-                    )}
                   </React.Fragment>
                 );
               })}
@@ -1020,50 +1198,67 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                   <Bookmark className="w-4 h-4" />
                   <span>
                     {isSectionBookmarked
-                      ? (isHi ? '✅ पठन विराम स्थापित (श्लोक 1-12)' : '✅ Bookmarked Here')
+                      ? (isHi ? `✅ पठन विराम स्थापित (${section.verseRange})` : `✅ Bookmarked (${formatVerseRange(section.verseRange)})`)
                       : (isHi
                           ? `⏸️ यहाँ विश्राम लें (${section.verseRange})`
-                          : `⏸️ Pause Reading Here (${section.verseRange})`)}
+                          : `⏸️ Pause Reading Here (${formatVerseRange(section.verseRange)})`)}
                   </span>
                 </button>
 
                 <button
                   type="button"
                   onClick={() => {
+                    setTranslationBatchLimit((prev) => prev + 24);
                     const nextKey = `section-${section.sectionIndex + 1}`;
                     const nextEl = sectionRefs.current[nextKey];
                     if (nextEl) {
                       nextEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
                     } else if (safeChapterIndex < availableChapters.length - 1) {
                       setSelectedChapterIndex(safeChapterIndex + 1);
-                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                      mainRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
                     }
                   }}
-                  className="flex-1 py-3 px-4 rounded-2xl bg-gradient-to-r from-orange-600 via-amber-600 to-orange-700 text-white font-black text-xs shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                  className="flex-1 min-h-[44px] py-3 px-4 rounded-2xl bg-orange-700 hover:bg-orange-800 text-white font-black text-xs shadow-md active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
                 >
                   <span>{isHi ? '📖 आगे पढ़ें ❯' : '📖 Continue Reading ❯'}</span>
                 </button>
               </div>
 
             </div>
-
-            {/* DYNAMIC AD AFTER SECTION: Accelerates monetization per user specification */}
-            {!isAdFreePassActive && (
-              <div className="my-3">
-                <AdMobNativeCard
-                  variant={section.sectionIndex === 1 ? 'compact' : 'native_advanced'}
-                  slotName={`Scripture Section ${section.sectionIndex}`}
-                />
-              </div>
-            )}
             </React.Fragment>
           );
         })
         )}
 
-        {/* Integrated Native Ad for monetization */}
-        <div className="pt-2">
-          <AdMobNativeCard variant="compact" slotName="Scripture Reader Bottom" />
+        {/* Single Respectful Inline Native Advanced Ad — strictly at Chapter Completion Footer */}
+        {!isAdFreePassActive && (
+          <div className="pt-2">
+            <AdMobNativeCard language={language} variant="native_advanced" slotName="Scripture Reader Footer" />
+          </div>
+        )}
+
+        {/* Voluntary Swachha Dakshina Card (Respectful, 100% Free Reading Guaranteed) */}
+        <div className="my-4 rounded-2xl bg-gradient-to-br from-amber-50 via-orange-50 to-amber-50 border border-amber-300 p-4 text-center space-y-2.5 shadow-xs">
+          <div className="text-sm font-black text-amber-950">
+            {isHi ? '🙏 स्वैच्छिक धर्मार्थ दक्षिणा (Voluntary Dakshina)' : '🙏 Voluntary Dharmic Support'}
+          </div>
+          <p className="text-xs text-stone-700 leading-relaxed max-w-md mx-auto">
+            {isHi
+              ? 'इस ग्रंथ का पाठ सदा 100% निःशुल्क है। यदि आपको यह ग्रंथ उपयोगी लगा और आप डिजिटल संरक्षण में सहयोग देना चाहें, तो अपनी श्रद्धा से ₹5 से ₹111 अर्पित कर सकते हैं।'
+              : 'Reading this scripture is always 100% free. If you wish to support digital preservation, you may offer ₹5 to ₹111 voluntarily.'}
+          </p>
+          <div className="flex items-center justify-center gap-1.5 flex-wrap">
+            {[5, 11, 21, 51, 111].map((amt) => (
+              <button
+                key={amt}
+                type="button"
+                onClick={() => setShowEbookDakshinaModal(true)}
+                className="min-h-[44px] min-w-[54px] px-3 rounded-xl bg-white hover:bg-orange-100 border border-amber-400 text-amber-950 font-black text-xs shadow-2xs active:scale-95 transition-all"
+              >
+                ₹{amt}
+              </button>
+            ))}
+          </div>
         </div>
 
         {/* Chapter Navigation Footer Controls */}
@@ -1073,7 +1268,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             onClick={() => {
               if (safeChapterIndex > 0) {
                 setSelectedChapterIndex(safeChapterIndex - 1);
-                window.scrollTo({ top: 0, behavior: 'smooth' });
+                mainRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
               }
             }}
             disabled={safeChapterIndex === 0}
@@ -1088,11 +1283,11 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             onClick={() => {
               if (safeChapterIndex < availableChapters.length - 1) {
                 setSelectedChapterIndex(safeChapterIndex + 1);
-                window.scrollTo({ top: 0, behavior: 'smooth' });
+                mainRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
               }
             }}
             disabled={safeChapterIndex >= availableChapters.length - 1}
-            className="flex-1 py-3 px-4 rounded-2xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs disabled:opacity-40 shadow-md hover:brightness-105 transition-all flex items-center justify-center gap-1.5"
+            className="flex-1 min-h-[44px] py-3 px-4 rounded-2xl bg-orange-700 hover:bg-orange-800 text-white font-black text-xs disabled:opacity-40 shadow-md transition-all flex items-center justify-center gap-1.5"
           >
             <span>{isHi ? 'अगला अध्याय लोड करें ❯' : 'Next Chapter ❯'}</span>
             <ChevronRight className="w-4 h-4" />
