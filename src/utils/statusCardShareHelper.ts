@@ -7,6 +7,10 @@
  * is embedded in the WhatsApp/share caption (`shareText`) alongside the image.
  */
 
+import { Capacitor } from '@capacitor/core';
+import { Filesystem, Directory } from '@capacitor/filesystem';
+import { Share } from '@capacitor/share';
+
 export const PLAY_STORE_APP_URL =
   'https://play.google.com/store/apps/details?id=com.aasthapujajaap.app';
 
@@ -261,11 +265,51 @@ export async function generateStatusCardPngBlob(
   return new Promise((resolve) => canvas.toBlob((blob) => resolve(blob), 'image/png'));
 }
 
+function blobToBase64(blob: Blob): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onloadend = () => {
+      const result = String(reader.result || '');
+      const commaIdx = result.indexOf(',');
+      resolve(commaIdx >= 0 ? result.slice(commaIdx + 1) : result);
+    };
+    reader.onerror = () => reject(reader.error || new Error('Failed to read image blob'));
+    reader.readAsDataURL(blob);
+  });
+}
+
 export async function shareDivineStatusCard(
   payload: StatusCardSharePayload
 ): Promise<'shared_with_image' | 'downloaded_and_whatsapp'> {
   const blob = await generateStatusCardPngBlob(payload);
 
+  // 1. NATIVE ANDROID / iOS: Write PNG to Cache & share via native FileProvider (ALWAYS attaches image!)
+  if (blob && Capacitor.isNativePlatform()) {
+    try {
+      const base64Data = await blobToBase64(blob);
+      const fileName = `aastha-daily-status-${Date.now()}.png`;
+      const saved = await Filesystem.writeFile({
+        path: fileName,
+        data: base64Data,
+        directory: Directory.Cache
+      });
+      await Share.share({
+        title: payload.deityName,
+        text: payload.shareText,
+        files: [saved.uri],
+        dialogTitle: payload.deityName
+      });
+      return 'shared_with_image';
+    } catch (err: any) {
+      const msg = String(err?.message || '').toLowerCase();
+      if (msg.includes('cancel') || msg.includes('abort')) {
+        return 'shared_with_image';
+      }
+      // Fall through to web share / download fallback only if native share truly fails
+    }
+  }
+
+  // 2. WEB / PWA: Share PNG file via Web Share API Level 2
   if (blob && typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
     try {
       const file = new File([blob], 'aastha-daily-status.png', { type: 'image/png' });
