@@ -674,6 +674,55 @@ const QUEUE = [
       const u = n - 322;
       return [`श्रीमद्भागवतपुराणम्/स्कन्धः १२/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः १२/अध्यायः ${toDevaPad2(u)}`];
     }
+  },
+  // Batch 34: Shrimad Bhagavata Skandha 10 Purvardha (1-49) & Uttarardha (50-90) + Padma Bhumi/Svarga Khandas
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध १० पूर्वार्ध)',
+    chapters: Array.from({ length: 49 }, (_, i) => 336 + i),
+    titlesFor: (n) => {
+      const u = n - 335;
+      return [
+        `श्रीमद्भागवतपुराणम्/स्कन्धः १०/पूर्वार्धः/अध्यायः ${toDeva(u)}`,
+        `श्रीमद्भागवतपुराणम्/स्कन्धः १०/पूर्वार्धः/अध्यायः ${toDevaPad2(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध १० उत्तरार्ध)',
+    chapters: Array.from({ length: 41 }, (_, i) => 385 + i),
+    titlesFor: (n) => {
+      const u = n - 335;
+      return [
+        `श्रीमद्भागवतपुराणम्/स्कन्धः १०/उत्तरार्धः/अध्यायः ${toDeva(u)}`,
+        `श्रीमद्भागवतपुराणम्/स्कन्धः १०/उत्तरार्धः/अध्यायः ${toDevaPad2(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'padma_purana',
+    titleHi: 'पद्म पुराण (भूमिखण्ड)',
+    chapters: Array.from({ length: 40 }, (_, i) => 101 + i),
+    titlesFor: (n) => {
+      const u = n - 100;
+      return [
+        `पद्मपुराणम्/खण्डः २ (भूमिखण्डः)/अध्यायः ${toDevaPad3(u)}`,
+        `पद्मपुराणम्/खण्डः २ (भूमिखण्डः)/अध्यायः ${toDeva(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'padma_purana',
+    titleHi: 'पद्म पुराण (स्वर्गखण्ड)',
+    chapters: Array.from({ length: 40 }, (_, i) => 201 + i),
+    titlesFor: (n) => {
+      const u = n - 200;
+      return [
+        `पद्मपुराणम्/खण्डः ३ (स्वर्गखण्ड)/अध्यायः ${toDevaPad2(u)}`,
+        `पद्मपुराणम्/खण्डः ३ (स्वर्गखण्ड)/अध्यायः ${toDeva(u)}`
+      ];
+    }
   }
 ];
 
