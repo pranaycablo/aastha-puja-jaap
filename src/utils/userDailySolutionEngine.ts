@@ -1118,7 +1118,8 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
 
   const rawScore = baseScore + navataraBonus + moolankScoreBonus + (isPersonalized ? ((moolank + bhagyank) % 3) : 0);
   const maxAllowedScore = navatara.natureHi === 'सतर्कता' ? 79 : 98;
-  const dayScorePercent = Math.max(66, Math.min(maxAllowedScore, rawScore));
+  // Never return a fabricated percentage score (e.g. 93%) when birth details are missing/invalid
+  const dayScorePercent = isPersonalized ? Math.max(66, Math.min(maxAllowedScore, rawScore)) : 0;
 
   let dayVerdictHi: string;
   if (navatara.natureHi === 'सतर्कता' || dayScorePercent < 80) {

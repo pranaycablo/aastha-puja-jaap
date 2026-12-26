@@ -1519,6 +1519,98 @@ try {
     }
   });
 
+  await test('Offline Brain: MIT astronomy-engine J2000, multi-city Panchang, birthTimeKnown, dailyScore 0 & honest palm limit', async () => {
+    const tmpAstro = path.resolve('scripts/.tmp_astro.mjs');
+    const tmpPanch = path.resolve('scripts/.tmp_panch.mjs');
+    const tmpH = path.resolve('scripts/.tmp_hast_ob.mjs');
+    const tmpK = path.resolve('scripts/.tmp_kund_ob.mjs');
+    const tmpD = path.resolve('scripts/.tmp_daily_ob.mjs');
+    await Promise.all([
+      build({ entryPoints: ['src/utils/offlineAstronomyEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpAstro }),
+      build({ entryPoints: ['src/utils/offlinePanchangEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpPanch }),
+      build({ entryPoints: ['src/utils/hastRekhaEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpH }),
+      build({ entryPoints: ['src/utils/kundaliEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpK }),
+      build({ entryPoints: ['src/utils/userDailySolutionEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpD })
+    ]);
+    try {
+      const astro = await import(`file:///${tmpAstro.replace(/\\/g, '/')}`);
+      const panch = await import(`file:///${tmpPanch.replace(/\\/g, '/')}`);
+      const h = await import(`file:///${tmpH.replace(/\\/g, '/')}`);
+      const k = await import(`file:///${tmpK.replace(/\\/g, '/')}`);
+      const d = await import(`file:///${tmpD.replace(/\\/g, '/')}`);
+
+      // 1. J2000.0 astronomical reference check
+      const sky = astro.computeOfflineSkySnapshot({
+        utcDate: new Date('2000-01-01T12:00:00Z'),
+        latitude: 28.6139,
+        longitude: 77.2090
+      });
+      assert.equal(sky.julianDay, 2451545.0, 'J2000.0 Julian Day must be exactly 2451545.0');
+      assert.ok(Math.abs(sky.lahiriAyanamsaDeg - 23.8531) < 0.01, `Unexpected Lahiri ayanamsa: ${sky.lahiriAyanamsaDeg}`);
+      assert.equal(sky.planets.length, 7, 'Must compute Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn');
+      for (const p of sky.planets) {
+        assert.ok(p.siderealLongitudeDeg >= 0 && p.siderealLongitudeDeg < 360, `Invalid sidereal longitude for ${p.body}`);
+        assert.ok(p.rashiNumber >= 1 && p.rashiNumber <= 12);
+        assert.ok(p.nakshatraNumber >= 1 && p.nakshatraNumber <= 27);
+        assert.ok(p.pada >= 1 && p.pada <= 4);
+      }
+      assert.ok(sky.sunriseUtc && sky.sunsetUtc, 'Sunrise and sunset UTC must be computed');
+
+      // 2. Multi-city Panchang longitude ordering (Kolkata < Varanasi < Delhi < Mumbai sunrise IST)
+      const cities = [
+        { name: 'Kolkata', lat: 22.5726, lon: 88.3639 },
+        { name: 'Varanasi', lat: 25.3176, lon: 82.9739 },
+        { name: 'Delhi', lat: 28.6139, lon: 77.2090 },
+        { name: 'Mumbai', lat: 19.0760, lon: 72.8777 }
+      ];
+      const results = cities.map((c) => ({
+        name: c.name,
+        p: panch.computeOfflinePanchang({ year: 2026, month: 12, day: 26, latitude: c.lat, longitude: c.lon, timezoneOffsetHours: 5.5 })
+      }));
+      const sunriseMins = results.map((r) => {
+        assert.ok(r.p.sunriseLocal && r.p.sunsetLocal && r.p.rahuKaal, `Missing Panchang windows for ${r.name}`);
+        const [hh, mm] = r.p.sunriseLocal.split(':').map(Number);
+        return hh * 60 + mm;
+      });
+      assert.ok(sunriseMins[0] < sunriseMins[1] && sunriseMins[1] < sunriseMins[2], `Expected Kolkata < Varanasi < Delhi sunrise IST, got: ${results.map(r => `${r.name}=${r.p.sunriseLocal}`).join(', ')}`);
+      assert.notEqual(results[0].p.rahuKaal.startLocal, results[3].p.rahuKaal.startLocal, 'Rahu Kaal must vary by city sunrise/sunset');
+
+      // 2b. Summer solstice early sunrise (< 05:30 IST / 00:00 UTC) must still compute all daytime windows
+      const kolSummer = panch.computeOfflinePanchang({ year: 2026, month: 6, day: 21, latitude: 22.5726, longitude: 88.3639, timezoneOffsetHours: 5.5 });
+      assert.ok(kolSummer.rahuKaal && kolSummer.gulikaKaal && kolSummer.yamaganda && kolSummer.abhijitMuhurta && kolSummer.brahmaMuhurta, 'Early summer sunrise in Kolkata must compute all muhurta windows');
+
+      // 3. Kundali birthTimeKnown integration
+      const kNoTime = k.generateOfflineKundali('TestUser', '1995-05-15', '', 'Delhi');
+      const kWithTime = k.generateOfflineKundali('TestUser', '1995-05-15', '06:00', 'Delhi');
+      assert.equal(kNoTime.birthTimeKnown, false, 'Empty birth time must set birthTimeKnown: false');
+      assert.equal(kWithTime.birthTimeKnown, true, 'Valid birth time must set birthTimeKnown: true');
+
+      // 4. DailySolution invalid/future DOB must return dayScorePercent === 0
+      const dailyFuture = d.getUserDailySolution({ name: 'Kiran', dob: '2099-01-01', isProfileSet: true, language: 'hi' });
+      assert.equal(dailyFuture.isPersonalized, false);
+      assert.equal(dailyFuture.dayScorePercent, 0, 'Unpersonalized/future DOB must never show fake dayScorePercent > 0');
+
+      // 5. Hast Rekha honest PALM_LANDMARK_MODEL_NOT_INSTALLED error
+      assert.throws(() => {
+        h.analyzeHands('data:image/png;base64,fake', null, undefined, {
+          signature: 123,
+          isValidPalm: false,
+          rejectionReason: 'PALM_LANDMARK_MODEL_NOT_INSTALLED',
+          edgeDensity: 0,
+          upperZoneEnergy: 0,
+          middleZoneEnergy: 0,
+          lowerZoneEnergy: 0,
+          warmthIndex: 0,
+          brightness: 100
+        }, null);
+      }, /मॉडल|लैंडमार्क|शैक्षिक/, 'PALM_LANDMARK_MODEL_NOT_INSTALLED must show honest model-limitation message');
+    } finally {
+      for (const f of [tmpAstro, tmpPanch, tmpH, tmpK, tmpD]) {
+        if (fs.existsSync(f)) fs.unlinkSync(f);
+      }
+    }
+  });
+
   console.log(`\nALL ${passed} TESTS PASSED`);
 } finally {
   if (fs.existsSync(outFile)) fs.unlinkSync(outFile);
