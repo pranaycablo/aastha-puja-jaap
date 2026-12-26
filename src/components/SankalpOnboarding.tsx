@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { UserProfile, LanguageCode, AppLanguageId } from '../types';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import { APP_LANGUAGES_META } from '../utils/indicScriptEngine';
 import {
   User,
@@ -106,9 +107,11 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
   const [ishtDevta, setIshtDevta] = useState<any>(initialProfile?.ishtDevta || 'shiva');
   const [fieldErrors, setFieldErrors] = useState<{ name?: boolean; phone?: boolean; dob?: boolean }>({});
 
+  const { onSelectLanguage: applyGlobalLanguage } = useAppLanguage();
   const handleSelectLanguage = (langOpt: (typeof LANGUAGES)[number]) => {
     setSelectedLangId(langOpt.id);
     setLanguage(langOpt.code);
+    applyGlobalLanguage(langOpt.id);
   };
 
   const handleSaveAndContinue = () => {
@@ -133,8 +136,8 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
     if (errors.name || errors.phone || errors.dob) {
       setErrorMessage(
         language === 'hi'
-          ? '⚠️ कृपया लाल रंग में हाइलाइट किए गए बॉक्स भरें।'
-          : '⚠️ Please fill highlighted fields in red.'
+          ? 'कृपया लाल रंग में हाइलाइट किए गए बॉक्स भरें।'
+          : 'Please fill highlighted fields in red.'
       );
       return;
     }
@@ -184,31 +187,59 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
     onSaveProfile(defaultProfile);
   };
 
+  // Lock background scroll and support Escape key when editing/closing is allowed
+  React.useEffect(() => {
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && isEditing && onClose) {
+        onClose();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [isEditing, onClose]);
+
   return (
-    <div className="fixed inset-0 z-[80] overflow-y-auto bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] select-none animate-fadeIn">
-      <div className="bg-white w-full max-w-md max-h-[88dvh] rounded-3xl shadow-2xl border border-orange-200 overflow-hidden flex flex-col p-4 sm:p-6">
+    <div
+      role="dialog"
+      aria-modal="true"
+      data-fullscreen-overlay="true"
+      aria-label={currentStep === 0 ? (language === 'hi' ? 'भाषा चुनें' : 'Choose Language') : (language === 'hi' ? 'साधक विवरण' : 'Profile Details')}
+      className="fixed inset-0 z-[10050] overflow-y-auto bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 pt-[max(0.75rem,env(safe-area-inset-top,0px))] pb-[max(1.25rem,env(safe-area-inset-bottom,0px))] select-none animate-fadeIn"
+    >
+      <div className="bg-white w-full max-w-md max-h-[92dvh] rounded-3xl shadow-2xl border border-orange-200 overflow-hidden flex flex-col p-4 sm:p-6">
         {/* ================= PAGE 1: LANGUAGE SELECTION ================= */}
         {currentStep === 0 && (
-          <div className="flex flex-col min-h-0 flex-1">
+          <div className="flex flex-col min-h-0 flex-1 overflow-hidden">
             {/* Top Satvik Logo & Header */}
-            <div className="text-center mb-3 flex flex-col items-center shrink-0">
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl p-0.5 bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-500 shadow-md ring-2 ring-yellow-200/90 mb-2">
-                <img
-                  src="/logo.png?v=5"
-                  alt="Aastha Logo"
-                  className="w-full h-full object-contain rounded-2xl drop-shadow-md"
+            <div className="text-center mb-2.5 flex flex-col items-center shrink-0">
+              <div className="relative mb-1.5">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -inset-3 rounded-full bg-[radial-gradient(circle,rgba(254,240,138,0.9)_0%,rgba(245,158,11,0.45)_45%,transparent_72%)] blur-sm"
                 />
+                <div className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl p-[1.5px] bg-gradient-to-tr from-yellow-100 via-amber-400 to-orange-500 shadow-[0_0_22px_rgba(251,191,36,0.8)]">
+                  <img
+                    src="/logo.png?v=6"
+                    alt="Aastha Logo"
+                    className="w-full h-full object-contain rounded-[14px]"
+                  />
+                </div>
               </div>
-              <h1 className="text-lg sm:text-2xl font-black text-gray-900 tracking-tight">
-                Language / भाषा चुनें
+              <h1 className="text-base sm:text-xl font-black text-gray-900 tracking-tight">
+                {language === 'hi' ? 'भाषा चुनें' : 'Choose Language'}
               </h1>
               <p className="text-xs text-amber-800 font-bold mt-0.5">
-                आस्था : पूजा जाप
+                {language === 'hi' ? 'आस्था : पूजा जाप' : 'Aastha : Puja Jaap'}
               </p>
             </div>
 
-            {/* Language Options Grid */}
-            <div className="grid grid-cols-2 gap-2 flex-1 min-h-0 max-h-[48dvh] overflow-y-auto pr-1 scrollbar-thin">
+            {/* Language Options Grid — freely scrollable on all mobile viewports */}
+            <div data-no-translit="true" className="grid grid-cols-2 gap-2 flex-1 min-h-0 overflow-y-auto overscroll-contain pr-1 pb-2 scrollbar-thin">
               {LANGUAGES.map((item) => {
                 const isSelected = selectedLangId === item.id;
                 return (
@@ -257,7 +288,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                 }}
                 className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-sm shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-1.5"
               >
-                <span>{language === 'hi' ? 'आगे बढ़ें (Next)' : 'Next'}</span>
+                <span>{language === 'hi' ? 'आगे बढ़ें' : 'Next'}</span>
                 <ChevronRight className="w-4 h-4 stroke-[3]" />
               </button>
             </div>
@@ -276,7 +307,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                   className="p-1 rounded-xl text-gray-600 hover:text-gray-900 hover:bg-gray-100 transition-all flex items-center gap-0.5 text-xs font-bold"
                 >
                   <ChevronLeft className="w-4 h-4" />
-                  <span>Language</span>
+                  <span>{language === 'hi' ? 'भाषा' : 'Language'}</span>
                 </button>
               ) : (
                 <div />
@@ -300,7 +331,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                   onClick={handleSkip}
                   className="text-xs font-black text-orange-600 hover:text-orange-700 bg-orange-50 px-3 py-1 rounded-xl active:scale-95 transition-all"
                 >
-                  {language === 'hi' ? 'छोड़ें (Skip)' : 'Skip'}
+                  {language === 'hi' ? 'छोड़ें' : 'Skip'}
                 </button>
               )}
             </div>
@@ -391,7 +422,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div className="min-w-0">
                   <label className="text-xs font-bold text-gray-700 mb-1 block">
-                    {language === 'hi' ? 'जन्म तिथि (DD/MM/YYYY)' : 'Birth Date (DD/MM/YYYY)'}
+                    {language === 'hi' ? 'जन्म तिथि (वैकल्पिक नहीं — कुण्डली हेतु)' : 'Date of Birth'}
                   </label>
                   <div className="relative">
                     <Calendar className={`w-4 h-4 stroke-[2.75] absolute left-3 top-3 pointer-events-none ${fieldErrors.dob ? 'text-red-500' : 'text-amber-500'}`} />
@@ -430,13 +461,13 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
               {/* 4. Gender (लिंग) */}
               <div>
                 <label className="text-xs font-bold text-gray-700 mb-1 block">
-                  {language === 'hi' ? 'लिंग (Gender):' : 'Gender:'}
+                  {language === 'hi' ? 'लिंग:' : 'Gender:'}
                 </label>
                 <div className="grid grid-cols-3 gap-2">
                   {[
-                    { id: 'male', labelHi: 'पुरुष', icon: '🚹' },
-                    { id: 'female', labelHi: 'स्त्री', icon: '🚺' },
-                    { id: 'other', labelHi: 'अन्य', icon: '🕉️' }
+                    { id: 'male', labelHi: 'पुरुष', labelEn: 'Male', icon: '🚹' },
+                    { id: 'female', labelHi: 'स्त्री', labelEn: 'Female', icon: '🚺' },
+                    { id: 'other', labelHi: 'अन्य', labelEn: 'Other', icon: '🕉️' }
                   ].map((g) => (
                     <button
                       key={g.id}
@@ -449,7 +480,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                       }`}
                     >
                       <span>{g.icon}</span>
-                      <span>{g.labelHi}</span>
+                      <span>{language === 'hi' ? g.labelHi : g.labelEn}</span>
                     </button>
                   ))}
                 </div>
@@ -458,7 +489,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
               {/* 5. Gotra (गोत्र) */}
               <div>
                 <label className="text-xs font-bold text-gray-700 mb-1 block">
-                  {language === 'hi' ? 'गोत्र (Gotra):' : 'Gotra:'}
+                  {language === 'hi' ? 'गोत्र:' : 'Gotra:'}
                 </label>
                 <input
                   type="text"
@@ -472,13 +503,13 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
               {/* 6. Kul Devta (कुलदेवता / कुलदेवी) */}
               <div>
                 <label className="text-xs font-bold text-gray-700 mb-1 block">
-                  {language === 'hi' ? 'कुलदेवता / कुलदेवी:' : 'Kul Devta / Devi:'}
+                  {language === 'hi' ? 'कुलदेवता / कुलदेवी:' : 'Family Deity:'}
                 </label>
                 <input
                   type="text"
                   value={kulDevta}
                   onChange={(e) => setKulDevta(e.target.value)}
-                  placeholder={language === 'hi' ? 'अपने कुलदेवता अथवा कुलदेवी का नाम' : 'Kuldevta or Kuldevi name'}
+                  placeholder={language === 'hi' ? 'अपने कुलदेवता अथवा कुलदेवी का नाम' : 'Enter family deity name'}
                   className="w-full px-3 py-2.5 rounded-xl border border-gray-200 text-sm font-semibold text-gray-900 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 bg-gray-50/50"
                 />
               </div>
@@ -486,21 +517,21 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
               {/* 7. Isht Devta (इष्ट देवता / देवी) */}
               <div>
                 <label className="text-xs font-bold text-gray-700 mb-1 block">
-                  {language === 'hi' ? 'इष्ट देवता / देवी:' : 'Isht Devta:'}
+                  {language === 'hi' ? 'इष्ट देवता / देवी:' : 'Chosen Deity:'}
                 </label>
-                <div className="grid grid-cols-3 gap-1.5 max-h-28 overflow-y-auto pr-1">
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
                   {[
-                    { id: 'shiva', nameHi: 'श्री शिव जी', icon: '🔱' },
-                    { id: 'hanuman', nameHi: 'श्री हनुमान जी', icon: '🚩' },
-                    { id: 'krishna', nameHi: 'श्री कृष्ण जी', icon: '🦚' },
-                    { id: 'ram', nameHi: 'श्री राम जी', icon: '🏹' },
-                    { id: 'durga_kali', nameHi: 'श्री दुर्गा जी', icon: '🌺' },
-                    { id: 'ganesha', nameHi: 'श्री गणेश जी', icon: '🐘' },
-                    { id: 'vishnu', nameHi: 'श्री विष्णु जी', icon: '🐚' },
-                    { id: 'lakshmi_kuber', nameHi: 'श्री महालक्ष्मी जी', icon: '🌸' },
-                    { id: 'saraswati', nameHi: 'श्री सरस्वती जी', icon: '🪕' },
-                    { id: 'baglamukhi', nameHi: 'श्री बगलामुखी माता जी', icon: '⚔️' },
-                    { id: 'bhairav', nameHi: 'श्री काल भैरव जी', icon: '🕉️' }
+                    { id: 'shiva', nameHi: 'श्री शिव जी', nameEn: 'Lord Shiva', icon: '🔱' },
+                    { id: 'hanuman', nameHi: 'श्री हनुमान जी', nameEn: 'Lord Hanuman', icon: '🚩' },
+                    { id: 'krishna', nameHi: 'श्री कृष्ण जी', nameEn: 'Lord Krishna', icon: '🦚' },
+                    { id: 'ram', nameHi: 'श्री राम जी', nameEn: 'Lord Rama', icon: '🏹' },
+                    { id: 'durga_kali', nameHi: 'श्री दुर्गा जी', nameEn: 'Goddess Durga', icon: '🌺' },
+                    { id: 'ganesha', nameHi: 'श्री गणेश जी', nameEn: 'Lord Ganesha', icon: '🐘' },
+                    { id: 'vishnu', nameHi: 'श्री विष्णु जी', nameEn: 'Lord Vishnu', icon: '🐚' },
+                    { id: 'lakshmi_kuber', nameHi: 'श्री महालक्ष्मी जी', nameEn: 'Goddess Mahalakshmi', icon: '🌸' },
+                    { id: 'saraswati', nameHi: 'श्री सरस्वती जी', nameEn: 'Goddess Saraswati', icon: '🪕' },
+                    { id: 'baglamukhi', nameHi: 'श्री बगलामुखी माता जी', nameEn: 'Goddess Baglamukhi', icon: '⚔️' },
+                    { id: 'bhairav', nameHi: 'श्री काल भैरव जी', nameEn: 'Lord Kaal Bhairav', icon: '🕉️' }
                   ].map((d) => (
                     <button
                       key={d.id}
@@ -513,7 +544,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                       }`}
                     >
                       <span>{d.icon}</span>
-                      <span className="truncate">{d.nameHi}</span>
+                      <span className="truncate">{language === 'hi' ? d.nameHi : d.nameEn}</span>
                     </button>
                   ))}
                 </div>
@@ -603,7 +634,7 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                   onClick={handleSkip}
                   className="w-full py-2 text-center text-xs font-bold text-gray-500 hover:text-gray-800 transition-all"
                 >
-                  {language === 'hi' ? 'बाद में भरें (Skip)' : 'Skip for now'}
+                  {language === 'hi' ? 'बाद में भरें' : 'Skip for now'}
                 </button>
               )}
             </div>

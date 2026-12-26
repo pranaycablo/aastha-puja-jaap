@@ -33,9 +33,9 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="fixed top-0 left-0 right-0 z-[10000] w-full aastha-chrome-top select-none pt-[env(safe-area-inset-top,0px)] pl-[env(safe-area-inset-left,0px)] pr-[env(safe-area-inset-right,0px)]">
-      <div className="max-w-lg mx-auto px-3.5 py-2 flex items-center justify-between gap-2">
+      <div className="max-w-lg mx-auto px-2.5 sm:px-3.5 py-2 flex items-center justify-between gap-1.5 sm:gap-2">
         {/* Regal Sacred Sanatan Logo & Brand */}
-        <div className="flex items-center gap-2.5 flex-1 min-w-0">
+        <div className="flex items-center gap-2 flex-1 min-w-0">
           <div className="shrink-0 w-9 h-9 rounded-[12px] overflow-hidden border border-amber-300/60 bg-gradient-to-tr from-amber-100 to-white shadow-sm">
             <img
               src="/logo.png?v=6"
@@ -47,7 +47,7 @@ export const Header: React.FC<HeaderProps> = ({
             />
           </div>
           <div className="flex flex-col justify-center min-w-0">
-            <h1 className="text-[19px] font-extrabold tracking-tight text-white leading-none truncate">
+            <h1 className="text-[16px] sm:text-[19px] font-extrabold tracking-tight text-white leading-tight truncate">
               {localize('आस्था', 'Aastha')}
             </h1>
             <span className="text-[11px] font-semibold text-amber-200 tracking-wide leading-tight mt-0.5 truncate">
@@ -57,7 +57,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* Clean 40x40 Touch-Target Action Icons (Ivory/Gold on Temple Maroon) */}
-        <div className="flex items-center gap-1 relative shrink-0">
+        <div className="flex items-center gap-0.5 sm:gap-1 relative shrink-0">
           {/* Primary Language Switcher */}
           <button
             type="button"

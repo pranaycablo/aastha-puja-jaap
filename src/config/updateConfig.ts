@@ -21,9 +21,9 @@ export interface AppVersionManifest {
 }
 
 export const APP_CURRENT_VERSION = {
-  version: '2.6.0',
-  versionCode: 6,
-  releaseDate: '2026-11-21'
+  version: '2.6.3',
+  versionCode: 9,
+  releaseDate: '2026-12-26'
 };
 
 // रिमोट सर्वर का लिंक जहाँ version.json फाइल रखी जाएगी:
@@ -31,11 +31,11 @@ export const UPDATE_MANIFEST_URL = 'https://raw.githubusercontent.com/pranaycabl
 
 // यदि सर्वर ऑफलाइन हो या नेटवर्क परीक्षण हेतु डिफॉल्ट रिमोट मैनिफेस्ट
 export const DEFAULT_ONLINE_MANIFEST: AppVersionManifest = {
-  latestVersion: '2.6.0',
-  versionCode: 6,
+  latestVersion: '2.6.3',
+  versionCode: 9,
   minSupportedVersion: '1.0.0',
   forceUpdate: false,
-  title: 'आस्था : पूजा जाप (Aastha : Puja Jaap) v2.6 Golden Release',
+  title: 'आस्था : पूजा जाप v2.6',
   releaseDate: '21 नवम्बर 2026',
   releaseNotesHi: [
     'श्रीमद्भगवद्गीता के सम्पूर्ण 18 अध्याय व श्रीरामचरितमानस के सातों काण्ड',
@@ -50,5 +50,5 @@ export const DEFAULT_ONLINE_MANIFEST: AppVersionManifest = {
     'Char Dham 24x7 Live Darshan, Mantra Mahakosh and Vedic Kundali'
   ],
   apkDownloadUrl: 'https://github.com/pranaycablo/aastha-puja-jaap/releases/download/v2.6.0/Aastha-Puja-Jaap-v2.6-FINAL-GOLDEN.apk',
-  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.divyajaap.app'
+  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.aasthapujajaap.app'
 };
