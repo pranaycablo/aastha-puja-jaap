@@ -84,7 +84,8 @@ try {
       signature: 42, brightness: 120, contrast: 30, edgeDensity: 60, warmthIndex: 65, upperZoneEnergy: 50, middleZoneEnergy: 55, lowerZoneEnergy: 45
     }, null);
     assert.ok(res.elementNameHi.length > 0);
-    assert.ok(res.lifeLine.vitalityScore > 0);
+    // Honest truthfulness rule: zero fabricated vitality scores without validated landmark ML
+    assert.equal(res.lifeLine.vitalityScore, 0);
     assert.equal(res.mounts.length, 7);
   });
 
@@ -1488,9 +1489,15 @@ try {
       assert.equal(n2.cleanName, '');
       assert.equal(n2.compoundTotal, 0);
 
-      // 5. Invalid DOB in DailySolution MUST NOT return isPersonalized: true
+      // 5. Invalid AND future DOB in DailySolution MUST NOT return isPersonalized: true
       const dailyInvalid = d.getUserDailySolution({ name: 'Kiran', dob: 'invalid', isProfileSet: true, language: 'hi' });
       assert.equal(dailyInvalid.isPersonalized, false, 'Invalid DOB must never produce isPersonalized: true');
+      const dailyFuture = d.getUserDailySolution({ name: 'Kiran', dob: '2099-01-01', isProfileSet: true, language: 'hi' });
+      assert.equal(dailyFuture.isPersonalized, false, 'Future DOB 2099-01-01 must never produce isPersonalized: true');
+
+      // 5b. Future DOB in Numerology MUST return 0
+      assert.equal(a.calculateMoolank('2099-01-01'), 0);
+      assert.equal(a.calculateBhagyank('2099-01-01'), 0);
 
       // 6. 100 synthetic valid profiles determinism & distinctness check
       const cities = ['Delhi', 'Mumbai', 'Varanasi', 'Kolkata', 'Chennai'];

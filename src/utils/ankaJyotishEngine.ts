@@ -193,22 +193,12 @@ export function reduceToSingleDigit(num: number): number {
   return sum;
 }
 
+import { parseValidatedBirthDate } from './birthInputValidator';
+
 function parseValidDobParts(dobString?: string): { year: number; month: number; day: number } | null {
-  if (!dobString) return null;
-  const clean = dobString.trim();
-  const sep = clean.includes('/') ? '/' : '-';
-  const parts = clean.split(sep).map((p) => Number(p));
-  if (parts.length !== 3 || parts.some((n) => !Number.isInteger(n))) return null;
-  const isIso = parts[0] > 1000;
-  const year = isIso ? parts[0] : parts[2];
-  const month = parts[1];
-  const day = isIso ? parts[2] : parts[0];
-  if (year < 1800 || year > 2200 || month < 1 || month > 12 || day < 1 || day > 31) return null;
-  const check = new Date(Date.UTC(year, month - 1, day));
-  if (check.getUTCFullYear() !== year || check.getUTCMonth() !== month - 1 || check.getUTCDate() !== day) {
-    return null;
-  }
-  return { year, month, day };
+  const parsed = parseValidatedBirthDate(dobString);
+  if (!parsed) return null;
+  return { year: parsed.year, month: parsed.month, day: parsed.day };
 }
 
 // Calculate Moolank (Root) from Date of Birth day (returns 0 for missing/invalid DOB — never fakes 1)

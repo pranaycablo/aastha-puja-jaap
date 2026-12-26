@@ -252,17 +252,19 @@ export function extractPalmImageMetrics(dataUrl: string | null): Promise<PalmIma
         }
 
         const edgeRatio = edgePixelCount / ((size - 2) * (size - 2));
+        // Honest computer-vision gate: skin-color + edge density CANNOT prove a human hand exists
+        // (e.g. brown stripes/checkerboards mimic skin + edges). Until a validated offline hand-landmark
+        // ML model is bundled, mark every image unverified so zero fabricated palm scores are generated.
         let rejectionReason: string | undefined;
-        let isValidPalm = true;
+        const isValidPalm = false;
         if (lumStdDev < 12 || edgeRatio < 0.025) {
-          isValidPalm = false;
           rejectionReason = 'SOLID_OR_BLANK_IMAGE';
         } else if (skinRatio < 0.15) {
-          isValidPalm = false;
           rejectionReason = 'NO_HUMAN_PALM_DETECTED';
         } else if (meanLum < 25 || meanLum > 240) {
-          isValidPalm = false;
           rejectionReason = 'POOR_LIGHTING';
+        } else {
+          rejectionReason = 'PALM_LANDMARK_MODEL_NOT_INSTALLED';
         }
 
         const norm = (val: number) => (isValidPalm ? Math.min(99, Math.max(15, Math.round(val / 320))) : 0);
@@ -519,16 +521,16 @@ export function analyzeHands(
   const mEnergy = rightMetrics?.middleZoneEnergy ?? leftMetrics?.middleZoneEnergy ?? 60;
   const lEnergy = rightMetrics?.lowerZoneEnergy ?? leftMetrics?.lowerZoneEnergy ?? 60;
 
-  const karmaVsDestinyScore = Math.min(96, Math.max(62, Math.round(68 + (rEdge + lEdge) * 0.14 + (rightImgSig % 7))));
-  const vitalityScore = Math.min(96, Math.max(58, Math.round(58 + lEnergy * 0.32 + (rightImgSig % 6))));
-  // Non-predictive internal placeholder (never displayed as lifespan years in UI/PDF)
+  // Zero out arbitrary fabricated palm/destiny/health/fame scores until real landmark ML detection exists
+  const karmaVsDestinyScore = 0;
+  const vitalityScore = 0;
   const estimatedLongevityYears = 0;
-  const focusScore = Math.min(96, Math.max(58, Math.round(58 + mEnergy * 0.32 + (leftImgSig % 6))));
-  const emotionalScore = Math.min(96, Math.max(58, Math.round(58 + uEnergy * 0.32 + (leftImgSig % 6))));
-  const fortuneScore = Math.min(96, Math.max(60, 66 + ((moolank * 4 + bhagyank * 3 + (combinedImgSig % 7)) % 28)));
-  const fameScore = Math.min(96, Math.max(60, 64 + ((bDay + kundali.lagnaNumber * 2 + (rightImgSig % 9)) % 30)));
-  const businessScore = Math.min(96, Math.max(60, 65 + ((moolank * 3 + bMonth * 4 + (leftImgSig % 7)) % 28)));
-  const compatibilityScore = Math.min(96, Math.max(62, 66 + ((bDay * 2 + bhagyank * 5 + (combinedImgSig % 9)) % 28)));
+  const focusScore = 0;
+  const emotionalScore = 0;
+  const fortuneScore = 0;
+  const fameScore = 0;
+  const businessScore = 0;
+  const compatibilityScore = 0;
 
   const lineTier = (score: number): 'strong' | 'balanced' | 'growing' =>
     score >= 82 ? 'strong' : score >= 70 ? 'balanced' : 'growing';
