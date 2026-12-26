@@ -416,6 +416,11 @@ export function analyzeHands(
   const leftValid = hasLeftMetrics ? leftMetrics!.isValidPalm !== false : false;
   if ((hasRightMetrics || hasLeftMetrics) && !rightValid && !leftValid) {
     const reason = rightMetrics?.rejectionReason || leftMetrics?.rejectionReason || 'INVALID_PALM_IMAGE';
+    if (reason === 'PALM_LANDMARK_MODEL_NOT_INSTALLED') {
+      throw new Error(
+        'हस्तरेखा पहचान मॉडल अभी इस संस्करण में उपलब्ध नहीं है (PALM_LANDMARK_MODEL_NOT_INSTALLED) — कृपया शैक्षणिक मार्गदर्शिका देखें।'
+      );
+    }
     throw new Error(
       `अमान्य हथेली चित्र (${reason}): कृपया अच्छी रोशनी में स्पष्ट खुली हथेली की फोटो अपलोड करें।`
     );

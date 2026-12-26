@@ -25,7 +25,10 @@ export interface VedicYogaItem {
   effectsHi: string;
 }
 
+import { parseValidatedBirthTime } from './birthInputValidator';
+
 export interface KundaliAnalysis {
+  birthTimeKnown?: boolean;
   name: string;
   dob: string;
   birthTime: string;
@@ -576,7 +579,9 @@ export function generateOfflineKundali(
   if (!placeString || !placeString.trim()) {
     throw new Error('जन्म स्थान (Birth Place) आवश्यक है — कृपया सही जन्म स्थान दर्ज करें।');
   }
-  const safeTime = timeString && timeString.trim() ? timeString.trim() : '12:00';
+  const parsedTime = parseValidatedBirthTime(timeString);
+  const birthTimeKnown = parsedTime.known;
+  const safeTime = parsedTime.known ? parsedTime.raw : '12:00';
   const { year, month, day } = parseDobYMD(dobString);
 
   const timeParts = safeTime.split(':');
@@ -1011,6 +1016,7 @@ export function generateOfflineKundali(
     birthTime: timeString,
     birthPlace: placeString,
     coordinates: coords,
+    birthTimeKnown,
     isBirthPlaceFallback,
     lagnaSign: lagnaSign.nameHi,
     lagnaLord: lagnaSign.lordHi,
