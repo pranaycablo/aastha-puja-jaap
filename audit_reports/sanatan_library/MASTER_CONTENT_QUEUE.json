@@ -1,0 +1,136 @@
+{
+  "generatedAt": "2026-12-25T13:37:05.817Z",
+  "totalPendingTranslationChapters": 7,
+  "totalPendingMissingHi": 10848,
+  "totalPendingMissingEn": 10840,
+  "nextBatchPreview": [
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_3.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_3.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 1,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/padma_purana/chapter_3.json",
+      "bookId": "padma_purana",
+      "chapter": "chapter_3.json",
+      "totalVerses": 414,
+      "missingHi": 13,
+      "missingEn": 3,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/manusmriti_complete/chapter_8.json",
+      "bookId": "manusmriti_complete",
+      "chapter": "chapter_8.json",
+      "totalVerses": 418,
+      "missingHi": 333,
+      "missingEn": 334,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/patanjali_yoga_sutras/chapter_1.json",
+      "bookId": "patanjali_yoga_sutras",
+      "chapter": "chapter_1.json",
+      "totalVerses": 501,
+      "missingHi": 499,
+      "missingEn": 500,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/vidura_niti/chapter_1.json",
+      "bookId": "vidura_niti",
+      "chapter": "chapter_1.json",
+      "totalVerses": 1128,
+      "missingHi": 1128,
+      "missingEn": 1128,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/purva_mimamsa/chapter_1.json",
+      "bookId": "purva_mimamsa",
+      "chapter": "chapter_1.json",
+      "totalVerses": 2712,
+      "missingHi": 2712,
+      "missingEn": 2712,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_6.json",
+      "bookId": "valmiki_ramayana",
+      "chapter": "chapter_6.json",
+      "totalVerses": 6162,
+      "missingHi": 6162,
+      "missingEn": 6162,
+      "priority": 3
+    }
+  ],
+  "queue": [
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_3.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_3.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 1,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/padma_purana/chapter_3.json",
+      "bookId": "padma_purana",
+      "chapter": "chapter_3.json",
+      "totalVerses": 414,
+      "missingHi": 13,
+      "missingEn": 3,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/manusmriti_complete/chapter_8.json",
+      "bookId": "manusmriti_complete",
+      "chapter": "chapter_8.json",
+      "totalVerses": 418,
+      "missingHi": 333,
+      "missingEn": 334,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/patanjali_yoga_sutras/chapter_1.json",
+      "bookId": "patanjali_yoga_sutras",
+      "chapter": "chapter_1.json",
+      "totalVerses": 501,
+      "missingHi": 499,
+      "missingEn": 500,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/vidura_niti/chapter_1.json",
+      "bookId": "vidura_niti",
+      "chapter": "chapter_1.json",
+      "totalVerses": 1128,
+      "missingHi": 1128,
+      "missingEn": 1128,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/purva_mimamsa/chapter_1.json",
+      "bookId": "purva_mimamsa",
+      "chapter": "chapter_1.json",
+      "totalVerses": 2712,
+      "missingHi": 2712,
+      "missingEn": 2712,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_6.json",
+      "bookId": "valmiki_ramayana",
+      "chapter": "chapter_6.json",
+      "totalVerses": 6162,
+      "missingHi": 6162,
+      "missingEn": 6162,
+      "priority": 3
+    }
+  ]
+}
