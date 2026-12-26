@@ -135,11 +135,11 @@ export const NUMBER_RELATIONS: Record<number, { friends: number[]; neutrals: num
   1: { friends: [1, 2, 3, 5, 9], neutrals: [4, 7], enemies: [8, 6] },
   2: { friends: [1, 2, 3, 5], neutrals: [7], enemies: [4, 8, 9] },
   3: { friends: [1, 2, 3, 5, 9], neutrals: [7, 8], enemies: [6] },
-  4: { friends: [1, 5, 6, 7], neutrals: [3], enemies: [2, 4, 8, 9] },
+  4: { friends: [1, 5, 6, 7], neutrals: [3, 4], enemies: [2, 8, 9] },
   5: { friends: [1, 5, 6], neutrals: [2, 3, 4, 7, 8, 9], enemies: [] }, // Mercury is friend to most
   6: { friends: [1, 5, 6, 7, 8], neutrals: [9], enemies: [3] },
   7: { friends: [1, 4, 5, 6], neutrals: [3, 8], enemies: [2, 9] },
-  8: { friends: [3, 5, 6], neutrals: [7], enemies: [1, 2, 4, 8, 9] },
+  8: { friends: [3, 5, 6], neutrals: [7, 8], enemies: [1, 2, 4, 9] },
   9: { friends: [1, 3, 5, 9], neutrals: [6, 7], enemies: [2, 4, 8] }
 };
 
@@ -190,37 +190,41 @@ export function reduceToSingleDigit(num: number): number {
   while (sum > 9) {
     sum = sum.toString().split('').reduce((acc, digit) => acc + parseInt(digit, 10), 0);
   }
-  return sum === 0 ? 9 : sum;
+  return sum;
 }
 
-// Calculate Moolank (Root) from Date of Birth day (supports YYYY-MM-DD, DD-MM-YYYY, DD/MM/YYYY)
+function parseValidDobParts(dobString?: string): { year: number; month: number; day: number } | null {
+  if (!dobString) return null;
+  const clean = dobString.trim();
+  const sep = clean.includes('/') ? '/' : '-';
+  const parts = clean.split(sep).map((p) => Number(p));
+  if (parts.length !== 3 || parts.some((n) => !Number.isInteger(n))) return null;
+  const isIso = parts[0] > 1000;
+  const year = isIso ? parts[0] : parts[2];
+  const month = parts[1];
+  const day = isIso ? parts[2] : parts[0];
+  if (year < 1800 || year > 2200 || month < 1 || month > 12 || day < 1 || day > 31) return null;
+  const check = new Date(Date.UTC(year, month - 1, day));
+  if (check.getUTCFullYear() !== year || check.getUTCMonth() !== month - 1 || check.getUTCDate() !== day) {
+    return null;
+  }
+  return { year, month, day };
+}
+
+// Calculate Moolank (Root) from Date of Birth day (returns 0 for missing/invalid DOB — never fakes 1)
 export function calculateMoolank(dobString?: string): number {
-  if (!dobString) return 1;
-  try {
-    const clean = dobString.trim();
-    const sep = clean.includes('/') ? '/' : '-';
-    const parts = clean.split(sep).map((p) => parseInt(p, 10));
-    if (parts.length >= 3 && !parts.some((n) => Number.isNaN(n))) {
-      const day = parts[0] > 1000 ? parts[2] : parts[0];
-      return reduceToSingleDigit(day);
-    }
-  } catch (e) {
-    console.warn('Invalid DOB:', e);
-  }
-  return 1;
+  const parsed = parseValidDobParts(dobString);
+  if (!parsed) return 0;
+  return reduceToSingleDigit(parsed.day);
 }
 
-// Calculate Bhagyank (Destiny Number) from full Date of Birth
+// Calculate Bhagyank (Destiny Number) from full Date of Birth (returns 0 for missing/invalid DOB — never fakes 1)
 export function calculateBhagyank(dobString?: string): number {
-  if (!dobString) return 1;
-  try {
-    const digitsOnly = dobString.replace(/\D/g, '');
-    const total = digitsOnly.split('').reduce((acc, d) => acc + parseInt(d, 10), 0);
-    return reduceToSingleDigit(total);
-  } catch (e) {
-    console.warn('Invalid DOB for Bhagyank:', e);
-  }
-  return 1;
+  const parsed = parseValidDobParts(dobString);
+  if (!parsed) return 0;
+  const digitsOnly = `${parsed.year}${String(parsed.month).padStart(2, '0')}${String(parsed.day).padStart(2, '0')}`;
+  const total = digitsOnly.split('').reduce((acc, d) => acc + parseInt(d, 10), 0);
+  return reduceToSingleDigit(total);
 }
 
 // ==========================================
@@ -526,7 +530,19 @@ export function analyzeLast4Digits(mobileInput: string): Last4DigitsAnalysis {
     const posNum = 7 + idx; // 7, 8, 9, 10
     const digit = parseInt(dStr, 10);
     const meta = DIGIT_POSITION_META[posNum];
-    const planet = PLANET_RULERS[digit] || PLANET_RULERS[1];
+    const planet = digit === 0
+      ? {
+          planetHi: 'शून्य (अनंत ऊर्जा)',
+          planetEn: 'Zero (Infinite Potential)',
+          deityHi: 'परम ब्रह्म / आकाश तत्व',
+          natureHi: 'सम (सहायक ऊर्जा)',
+          elementHi: 'आकाश',
+          luckyColorHi: 'सफेद / तटस्थ',
+          luckyDayHi: 'सभी दिन सम',
+          luckyStoneHi: 'कोई विशेष रत्न आवश्यक नहीं',
+          mantraHi: 'ॐ शून्यमये नमः'
+        }
+      : (PLANET_RULERS[digit] || PLANET_RULERS[1]);
     const { impactHi, isAuspicious } = getDigitPositionImpact(posNum, digit);
 
     return {
@@ -575,9 +591,10 @@ export function analyzeMobileNumber(mobileInput: string, userDob?: string): Mobi
   // Use last 10 digits if country code is attached
   const target10 = cleanDigits.slice(-10);
 
-  // Compound total of 10 digits
-  const compoundTotal = target10.split('').reduce((sum, d) => sum + parseInt(d, 10), 0) || 50;
-  const singleRoot = reduceToSingleDigit(compoundTotal);
+  // Compound total of 10 digits (never fabricate 50 when empty/all-zero)
+  const rawTotal = target10.split('').reduce((sum, d) => sum + parseInt(d, 10), 0);
+  const compoundTotal = isValid && rawTotal > 0 ? rawTotal : 0;
+  const singleRoot = compoundTotal > 0 ? reduceToSingleDigit(compoundTotal) : 0;
   const planetInfo = PLANET_RULERS[singleRoot] || PLANET_RULERS[1];
 
   const userMoolank = calculateMoolank(userDob);
@@ -676,7 +693,19 @@ export function analyzeMobileNumber(mobileInput: string, userDob?: string): Mobi
     const posNum = idx + 1; // 1 to 10 (D1 to D10)
     const digit = parseInt(dStr, 10);
     const meta = DIGIT_POSITION_META[posNum];
-    const planet = PLANET_RULERS[digit] || PLANET_RULERS[1];
+    const planet = digit === 0
+      ? {
+          planetHi: 'शून्य (अनंत ऊर्जा)',
+          planetEn: 'Zero (Infinite Potential)',
+          deityHi: 'परम ब्रह्म / आकाश तत्व',
+          natureHi: 'सम (सहायक ऊर्जा)',
+          elementHi: 'आकाश',
+          luckyColorHi: 'सफेद / तटस्थ',
+          luckyDayHi: 'सभी दिन सम',
+          luckyStoneHi: 'कोई विशेष रत्न आवश्यक नहीं',
+          mantraHi: 'ॐ शून्यमये नमः'
+        }
+      : (PLANET_RULERS[digit] || PLANET_RULERS[1]);
     const { impactHi, isAuspicious } = getDigitPositionImpact(posNum, digit);
 
     return {
@@ -728,7 +757,11 @@ export function analyzeMobileNumber(mobileInput: string, userDob?: string): Mobi
   let verdictLevel: 'excellent' | 'good' | 'average' | 'challenging' = 'good';
   let verdictTitleHi = 'शुभ एवं अनुकूल मोबाइल नंबर';
 
-  if (score >= 85) {
+  if (!isValid) {
+    score = 0;
+    verdictLevel = 'average';
+    verdictTitleHi = 'कृपया 10 अंकों का सही मोबाइल नंबर दर्ज करें';
+  } else if (score >= 85) {
     verdictLevel = 'excellent';
     verdictTitleHi = 'अत्यंत प्रभावशाली व भाग्यशाली नंबर (राजयोग कारक)';
   } else if (score >= 68) {
@@ -767,8 +800,10 @@ export function analyzeMobileNumber(mobileInput: string, userDob?: string): Mobi
     goldenInkNumber: `एक छोटे चौकोर हरे कागज पर सुनहरी (Golden) स्याही से अंक "${moolankRelations.friends[0] || 5}" लिखकर फोन कवर के पीछे रखें।`,
     bestRechargeDay: planetInfo.luckyDayHi,
     mantraToChant: planetInfo.mantraHi,
-    actionableAdvice: compatibilityWithMoolank === 'anti'
+    actionableAdvice: compatibilityWithMoolank === 'anti' || score < 55
       ? `यह नंबर आपके जन्म मूलांक (${userMoolank}) से विरोधी ऊर्जा साझा करता है। यदि नंबर बदलना संभव न हो, तो कवर में मित्र अंक (${moolankRelations.friends[0]}) का कार्ड रखें और मंगलवार/शनिवार को हनुमान चालीसा का पाठ करें।`
+      : compatibilityWithMoolank === 'neutral' || doshasFound.length > 0 || score < 75
+      ? `यह नंबर आपके मूलांक (${userMoolank}) के साथ मध्यम/मिश्रित प्रभाव देता है (कुछ अंक-युग्मों में संघर्ष संकेत हैं)। बड़े वित्तीय या बैंकिंग निर्णय के लिए मित्र अंक (${moolankRelations.friends[0]}) का संतुलन रखें।`
       : `यह नंबर आपके मूलांक के साथ अनुकूल तालमेल रखता है। इसे अपने मुख्य व्यावसायिक और बैंकिंग संपर्कों में प्राथमिकता दें।`
   };
 
@@ -844,27 +879,46 @@ export function transliterateDevanagariToLatin(input: string): string {
   const map: Record<string, string> = {
     'अ': 'A', 'आ': 'AA', 'इ': 'I', 'ई': 'EE', 'उ': 'U', 'ऊ': 'OO', 'ऋ': 'RI', 'ए': 'E', 'ऐ': 'AI', 'ओ': 'O', 'औ': 'AU',
     'क': 'K', 'ख': 'KH', 'ग': 'G', 'घ': 'GH', 'ङ': 'N',
-    'च': 'CH', 'छ': 'CH', 'ज': 'J', 'झ': 'JH', 'ञ': 'N',
+    'च': 'CH', 'छ': 'CHH', 'ज': 'J', 'झ': 'JH', 'ञ': 'N',
     'ट': 'T', 'ठ': 'TH', 'ड': 'D', 'ढ': 'DH', 'ण': 'N',
     'त': 'T', 'थ': 'TH', 'द': 'D', 'ध': 'DH', 'न': 'N',
     'प': 'P', 'फ': 'PH', 'ब': 'B', 'भ': 'BH', 'म': 'M',
     'य': 'Y', 'र': 'R', 'ल': 'L', 'व': 'V', 'श': 'SH', 'ष': 'SH', 'स': 'S', 'ह': 'H',
     'क्ष': 'KSH', 'त्र': 'TR', 'ज्ञ': 'GY',
     'ा': 'A', 'ि': 'I', 'ी': 'EE', 'ु': 'U', 'ू': 'OO', 'ृ': 'RI', 'े': 'E', 'ै': 'AI', 'ो': 'O', 'ौ': 'AU',
-    'ं': 'M', 'ँ': 'N', 'ः': 'H'
+    'ॉ': 'O', 'ॅ': 'E',
+    'ं': 'N', 'ँ': 'N', 'ः': 'H'
   };
 
   let result = '';
-  for (let i = 0; i < input.length; i++) {
-    // Check two-char conjuncts
-    const twoChar = input.slice(i, i + 2);
+  const cleaned = (input || '').replace(/\u093C/g, ''); // strip nukta
+  const matrasAndHalant = new Set(['ा', 'ि', 'ी', 'ु', 'ू', 'ृ', 'े', 'ै', 'ो', 'ौ', 'ॉ', 'ॅ', '्', 'ं', 'ँ', 'ः']);
+  for (let i = 0; i < cleaned.length; i++) {
+    // Check 3-code-unit conjuncts first (e.g. क्ष, त्र, ज्ञ)
+    const threeChar = cleaned.slice(i, i + 3);
+    if (map[threeChar]) {
+      result += map[threeChar];
+      i += 2;
+      continue;
+    }
+    const twoChar = cleaned.slice(i, i + 2);
     if (map[twoChar]) {
       result += map[twoChar];
       i++;
       continue;
     }
-    const char = input[i];
-    result += map[char] || char;
+    const char = cleaned[i];
+    const next = cleaned[i + 1] || '';
+    const mapped = map[char] ?? char;
+    result += mapped;
+    const isConsonant = char >= 'क' && char <= 'ह';
+    const isNextDevanagariLetterOrAnusvara =
+      (next >= 'क' && next <= 'ह') || next === 'ं' || next === 'ँ';
+    if (isConsonant && isNextDevanagariLetterOrAnusvara && !matrasAndHalant.has(next)) {
+      result += 'A';
+    } else if (isConsonant && (next === 'ं' || next === 'ँ')) {
+      result += 'A';
+    }
   }
   return result;
 }
@@ -874,9 +928,26 @@ export function analyzeNameNumerology(nameInput: string, userDob?: string): Name
   const transliterated = transliterateDevanagariToLatin(nameInput);
   let cleanName = transliterated.trim().toUpperCase().replace(/[^A-Z]/g, '');
 
-  // Fallback if empty
+  // Never substitute a fabricated name like 'SADHAK' when input has no alphabetic letters
   if (!cleanName) {
-    cleanName = 'SADHAK';
+    return {
+      originalName: nameInput,
+      cleanName: '',
+      letterBreakdowns: [],
+      compoundTotal: 0,
+      singleRoot: 0,
+      planetInfo: PLANET_RULERS[0],
+      compoundMeaning: null,
+      userMoolank: calculateMoolank(userDob),
+      userBhagyank: calculateBhagyank(userDob),
+      compatibilityWithMoolank: 'neutral',
+      compatibilityWithBhagyank: 'neutral',
+      isCorrectionRecommended: false,
+      correctionReasonHi: 'कृपया अक्षरों वाला सही नाम दर्ज करें (केवल अंक या चिह्न मान्य नहीं हैं)।',
+      spellingCorrectionSuggestions: [],
+      signatureGuidanceHi: [],
+      luckyAttributes: { luckyDayHi: '', luckyColorHi: '', luckyStoneHi: '', deityHi: '', mantraHi: '' }
+    };
   }
   
   // Calculate letter-by-letter value
@@ -964,7 +1035,15 @@ export function analyzeNameNumerology(nameInput: string, userDob?: string): Name
   // If simple addition didn't find enough, test adding 2 letters or modifying
   if (spellingCorrectionSuggestions.length === 0) {
     // Provide general target recommendations
-    const idealCompound = userMoolank === 1 || userMoolank === 9 ? 19 : userMoolank === 5 ? 23 : 24;
+    // Pick a target compound friendly to userMoolank (never suggest enemy 24/6 for moolank 3)
+    const idealCompound =
+      userMoolank === 1 || userMoolank === 9
+        ? 19
+        : userMoolank === 3
+        ? 21
+        : userMoolank === 5
+        ? 23
+        : 24;
     spellingCorrectionSuggestions.push({
       suggestedSpelling: `${nameInput} (अनुशंसित संयुक्त योग: ${idealCompound})`,
       newCompoundTotal: idealCompound,
