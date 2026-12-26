@@ -27,6 +27,8 @@ import {
 } from './ankaJyotishEngine';
 import { generateOfflineKundali, NAKSHATRAS, computeRealPanchang } from './kundaliEngine';
 import { getNaamRashiFromName } from './naamRashiEngine';
+import { computeOfflinePanchang } from './offlinePanchangEngine';
+import { resolveOfflineCity } from '../data/offlineCityDatabase';
 
 export interface UserDailySolution {
   dateStr: string;
@@ -1017,19 +1019,21 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   const parsedDobMoolank = trimmedDob ? calculateMoolank(trimmedDob) : 0;
   const parsedDobBhagyank = trimmedDob ? calculateBhagyank(trimmedDob) : 0;
   const hasDob = Boolean(parsedDobMoolank > 0 && parsedDobBhagyank > 0);
-  const isPersonalized = Boolean(userProfile.isProfileSet && hasName && hasDob);
+  const confirmedBirthPlace = (userProfile.birthPlace || '').trim();
+  const hasConfirmedBirthPlace = confirmedBirthPlace.length > 0;
+  const isPersonalized = Boolean(userProfile.isProfileSet && hasName && hasDob && hasConfirmedBirthPlace);
 
   const cleanName = hasName ? userProfile.name.trim() : 'साधक';
 
   // 1. Calculate or Default Astrological Details
   let rashiNum = 1; // Default Aries
-  let lagnaNum = 1; // Lagna Number for Ratna alignment with Kundali engine
-  let lagnaSignName = 'मेष लग्न';
-  let nakshatraName = 'अश्विनी नक्षत्र';
-  let nakshatraLordHi = 'केतु देव';
-  let charanNum = 1;
-  let currentMahadashaHi = 'सूर्य महादशा';
-  let currentAntardashaHi = 'गुरु अंतर्दशा';
+  let lagnaNum = 0;
+  let lagnaSignName = 'जन्म समय अज्ञात — लग्न अनिश्चित';
+  let nakshatraName = 'जन्म विवरण आवश्यक';
+  let nakshatraLordHi = '—';
+  let charanNum = 0;
+  let currentMahadashaHi = 'जन्म विवरण आवश्यक';
+  let currentAntardashaHi = '—';
   let moolank = todayBase.baseNum;
   let bhagyank = todayBase.baseNum;
 
@@ -1041,8 +1045,8 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
       const offlineKundali = generateOfflineKundali(
         cleanName,
         userProfile.dob,
-        userProfile.birthTime || '12:00',
-        userProfile.birthPlace || userProfile.address || 'वाराणसी'
+        userProfile.birthTime || '',
+        confirmedBirthPlace
       );
 
       // Parse Rashi Number from Kundali Moon Sign (e.g. 'वृषभ (Taurus)')
@@ -1057,8 +1061,10 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
         rashiNum = (((moolank + bhagyank - 1) % 12) + 1);
       }
 
-      lagnaNum = offlineKundali.lagnaNumber || rashiNum;
-      lagnaSignName = offlineKundali.lagnaSign ? `${offlineKundali.lagnaSign.split('(')[0].trim()} लग्न` : `${cleanName} लग्न`;
+      lagnaNum = offlineKundali.birthTimeKnown ? (offlineKundali.lagnaNumber || 0) : 0;
+      lagnaSignName = offlineKundali.birthTimeKnown && offlineKundali.lagnaSign
+        ? `${offlineKundali.lagnaSign.split('(')[0].trim()} लग्न`
+        : 'जन्म समय अज्ञात — लग्न अनिश्चित';
       nakshatraName = offlineKundali.nakshatra ? `${offlineKundali.nakshatra} नक्षत्र` : 'शुभ नक्षत्र';
       nakshatraLordHi = offlineKundali.nakshatraLordHi || 'शुभ ग्रह';
       charanNum = offlineKundali.charan || 1;
@@ -1110,21 +1116,13 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     baseScore = 80;
   }
 
-  // Adjust score using Navatara and Moolank (classic caution taras MUST NOT produce peak "93% Golden" verdicts)
-  let navataraBonus = 0;
-  if (navatara.natureHi === 'अति शुभ') navataraBonus = 4;
-  else if (navatara.natureHi === 'शुभ') navataraBonus = 2;
-  else if (navatara.natureHi === 'सतर्कता') navataraBonus = -12;
-
-  const rawScore = baseScore + navataraBonus + moolankScoreBonus + (isPersonalized ? ((moolank + bhagyank) % 3) : 0);
-  const maxAllowedScore = navatara.natureHi === 'सतर्कता' ? 79 : 98;
-  // Never return a fabricated percentage score (e.g. 93%) when birth details are missing/invalid
-  const dayScorePercent = isPersonalized ? Math.max(66, Math.min(maxAllowedScore, rawScore)) : 0;
+  // Artificial prediction percentage scores removed per Religious Truthfulness Audit
+  const dayScorePercent = 0;
 
   let dayVerdictHi: string;
-  if (navatara.natureHi === 'सतर्कता' || dayScorePercent < 80) {
+  if (navatara.natureHi === 'सतर्कता') {
     dayVerdictHi = `${navatara.taraNameHi}: सतर्कता, धैर्य व शांतिपूर्वक साधना का दिन (सुरक्षा उपाय सहित)`;
-  } else if (dayScorePercent >= 92) {
+  } else if (synergy === 'friend' && navatara.natureHi === 'अति शुभ') {
     dayVerdictHi = `${navatara.taraNameHi}: अत्यंत शुभ, सिद्ध व भाग्योदयकारी दिन`;
   } else {
     dayVerdictHi = `${navatara.taraNameHi}: अनुकूल, प्रगतिशील व शांतिदायक दिन`;
@@ -1351,25 +1349,43 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   const palmCodeCombined = isPersonalized ? `${moolank} • ${rashiCfg.palmCode}` : rashiCfg.palmCode;
 
   const naamRashi = getNaamRashiFromName(userProfile.name);
-  const realPanchang = computeRealPanchang(new Date());
+  const realPanchang = computeRealPanchang(now);
+  const locationCity = resolveOfflineCity(userProfile.address || userProfile.birthPlace || '') || resolveOfflineCity('Delhi')!;
+  const offlinePanchang = computeOfflinePanchang({
+    year: now.getFullYear(),
+    month: now.getMonth() + 1,
+    day: now.getDate(),
+    latitude: locationCity.latitude,
+    longitude: locationCity.longitude,
+    timezoneOffsetHours: locationCity.standardOffsetHours,
+    atUtcDate: now,
+    includeContinuity: false,
+    includeWindows: false
+  });
+  const liveRahuDisplay = offlinePanchang.rahuKaal
+    ? `${offlinePanchang.rahuKaal.startLocal} - ${offlinePanchang.rahuKaal.endLocal}`
+    : computedRahuKaal;
+  const liveAbhijitDisplay = offlinePanchang.abhijitMuhurta
+    ? `${offlinePanchang.abhijitMuhurta.startLocal} - ${offlinePanchang.abhijitMuhurta.endLocal}`
+    : computedShubhSamay;
 
   return {
     dateStr,
     weekdayNameHi: todayBase.nameHi,
     weekdayNameEn: todayBase.nameEn,
     rulingPlanetHi: todayBase.planetHi,
-    tithiHi: `${realPanchang.tithiFullHi} (${realPanchang.nakshatraHi} नक्षत्र)`,
+    tithiHi: `${offlinePanchang.paksha} ${offlinePanchang.tithiName} (${offlinePanchang.nakshatraName} नक्षत्र)`,
     tithiFullEn: realPanchang.tithiFullEn,
     vikramSamvat: realPanchang.vikramSamvat,
     masaHi: realPanchang.masaHi,
     masaEn: realPanchang.masaEn,
-    pakshaHi: realPanchang.pakshaHi,
+    pakshaHi: offlinePanchang.paksha,
     pakshaEn: realPanchang.pakshaEn,
-    tithiNameHi: realPanchang.tithiNameHi,
+    tithiNameHi: offlinePanchang.tithiName,
     tithiNameEn: realPanchang.tithiNameEn,
-    sanatanDateHi: realPanchang.sanatanDateHi,
+    sanatanDateHi: `विक्रम संवत् ${realPanchang.vikramSamvat} • ${realPanchang.masaHi} मास • ${offlinePanchang.paksha} ${offlinePanchang.tithiName} • दिन ${todayBase.nameHi}`,
     sanatanDateEn: realPanchang.sanatanDateEn,
-    todayNakshatraHi: `${realPanchang.nakshatraHi} नक्षत्र`,
+    todayNakshatraHi: `${offlinePanchang.nakshatraName} नक्षत्र`,
     isPersonalized,
 
     userRashiHi: rashiCfg.nameHi,
@@ -1447,8 +1463,8 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     shortColorName: computedShortColor,
     luckyNumber,
     secondaryLuckyNumber,
-    luckyTimeHi: computedShubhSamay,
-    rahuKaalHi: computedRahuKaal,
+    luckyTimeHi: liveAbhijitDisplay,
+    rahuKaalHi: liveRahuDisplay,
     dishaShoolHi: todayBase.dishaShool,
     dishaShoolRemedyHi: todayBase.dishaRemedy,
     dailyDaanSevaHi: rashiCfg.daan,
@@ -1619,14 +1635,14 @@ export function getAll12DailyRashifal(
   // If user profile is available, compute user's personal Rashi
   let userRashiNum = 0;
   let userMoolank = 0;
-  if (userProfile?.isProfileSet && userProfile.dob) {
+  if (userProfile?.isProfileSet && userProfile.dob && userProfile.birthPlace?.trim()) {
     userMoolank = calculateMoolank(userProfile.dob);
     try {
       const offlineKundali = generateOfflineKundali(
         userProfile.name || 'साधक',
         userProfile.dob,
-        userProfile.birthTime || '12:00',
-        userProfile.birthPlace || userProfile.address || 'वाराणसी'
+        userProfile.birthTime || '',
+        userProfile.birthPlace.trim()
       );
       const found = Object.values(RASHI_CONFIGS).find((cfg) =>
         offlineKundali.moonSign.toLowerCase().includes(cfg.nameEn.toLowerCase()) ||
@@ -1644,17 +1660,15 @@ export function getAll12DailyRashifal(
     const rashiCfg = RASHI_CONFIGS[num] || RASHI_CONFIGS[1];
     const synergy = getGrahaSynergy(rashiCfg.lordGrahaKey, todayBase.grahaKey);
 
-    let scorePercent = 88;
+    // Artificial prediction percentage scores removed per Religious Truthfulness Audit
+    const scorePercent = 0;
     let verdictHi = 'अनुकूल व शुभ दिन';
 
     if (synergy === 'friend') {
-      scorePercent = 94 + (num % 5);
       verdictHi = 'अत्यंत शुभ व भाग्योदयकारी (Golden Day)';
     } else if (synergy === 'neutral') {
-      scorePercent = 86 + (num % 5);
       verdictHi = 'संतुलित व प्रगतिशील दिन (Balanced)';
     } else {
-      scorePercent = 80 + (num % 5);
       verdictHi = 'सावधानी व साधना का दिन (Patience)';
     }
 
@@ -1662,8 +1676,7 @@ export function getAll12DailyRashifal(
     let prediction = data.prediction;
 
     // If this is the user's own Rashi, personalize the prediction!
-    if (userRashiNum === num && userProfile) {
-      scorePercent = Math.min(98, scorePercent + 2);
+    if (userRashiNum === num && userProfile && userMoolank > 0) {
       prediction = `${prediction} (आपकी जन्म कुण्डली अनुसार आज मूलांक ${userMoolank} व राशि स्वामी ${rashiCfg.lordHi} का शुभ प्रभाव सक्रिय है।)`;
     }
 

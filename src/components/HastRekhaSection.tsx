@@ -193,8 +193,11 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
       const result = analyzeHands(rightHandImage, leftHandImage, userProfile, rightMetrics, leftMetrics);
       setAnalysisResult(result);
       audioEngine.playShankh('panchjanya', 0.7);
-    } catch {
-      setScanError(isHi ? 'हथेली फोटो पढ़ने में त्रुटि आई। कृपया साफ़ फोटो पुनः चुनें।' : 'Failed to analyze palm photo. Please try a clearer image.');
+    } catch (err) {
+      const msg = err instanceof Error && err.message ? err.message : '';
+      setScanError(
+        msg || (isHi ? 'हथेली फोटो पढ़ने में त्रुटि आई। कृपया पुनः प्रयास करें।' : 'Unable to analyze palm image at this time.')
+      );
     } finally {
       setIsScanning(false);
     }
