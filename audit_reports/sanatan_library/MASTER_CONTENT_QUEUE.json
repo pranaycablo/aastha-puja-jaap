@@ -1,100 +1,793 @@
 {
-  "generatedAt": "2026-12-25T13:37:05.817Z",
-  "totalPendingTranslationChapters": 7,
-  "totalPendingMissingHi": 10848,
-  "totalPendingMissingEn": 10840,
+  "generatedAt": "2026-12-26T07:09:30.630Z",
+  "totalPendingTranslationChapters": 102,
+  "totalPendingMissingHi": 105706,
+  "totalPendingMissingEn": 84323,
   "nextBatchPreview": [
     {
-      "relPath": "public/data/scriptures/agni_purana/chapter_3.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_3.json",
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_5.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_5.json",
       "totalVerses": 1,
       "missingHi": 1,
-      "missingEn": 1,
+      "missingEn": 0,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/padma_purana/chapter_3.json",
-      "bookId": "padma_purana",
-      "chapter": "chapter_3.json",
-      "totalVerses": 414,
-      "missingHi": 13,
-      "missingEn": 3,
-      "priority": 3
-    },
-    {
-      "relPath": "public/data/scriptures/manusmriti_complete/chapter_8.json",
-      "bookId": "manusmriti_complete",
-      "chapter": "chapter_8.json",
-      "totalVerses": 418,
-      "missingHi": 333,
-      "missingEn": 334,
-      "priority": 3
-    },
-    {
-      "relPath": "public/data/scriptures/patanjali_yoga_sutras/chapter_1.json",
-      "bookId": "patanjali_yoga_sutras",
-      "chapter": "chapter_1.json",
-      "totalVerses": 501,
-      "missingHi": 499,
-      "missingEn": 500,
-      "priority": 3
-    },
-    {
-      "relPath": "public/data/scriptures/vidura_niti/chapter_1.json",
-      "bookId": "vidura_niti",
-      "chapter": "chapter_1.json",
-      "totalVerses": 1128,
-      "missingHi": 1128,
-      "missingEn": 1128,
-      "priority": 3
-    },
-    {
-      "relPath": "public/data/scriptures/purva_mimamsa/chapter_1.json",
-      "bookId": "purva_mimamsa",
-      "chapter": "chapter_1.json",
-      "totalVerses": 2712,
-      "missingHi": 2712,
-      "missingEn": 2712,
-      "priority": 3
-    },
-    {
-      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_6.json",
-      "bookId": "valmiki_ramayana",
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_6.json",
+      "bookId": "yajurveda_complete",
       "chapter": "chapter_6.json",
-      "totalVerses": 6162,
-      "missingHi": 6162,
-      "missingEn": 6162,
-      "priority": 3
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_7.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_7.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_8.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_8.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_9.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_9.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_10.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_10.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_11.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_11.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_12.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_12.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_13.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_13.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_14.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_14.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
     }
   ],
   "queue": [
     {
-      "relPath": "public/data/scriptures/agni_purana/chapter_3.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_3.json",
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_5.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_5.json",
       "totalVerses": 1,
       "missingHi": 1,
-      "missingEn": 1,
+      "missingEn": 0,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/padma_purana/chapter_3.json",
-      "bookId": "padma_purana",
-      "chapter": "chapter_3.json",
-      "totalVerses": 414,
-      "missingHi": 13,
-      "missingEn": 3,
-      "priority": 3
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_6.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_6.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/manusmriti_complete/chapter_8.json",
-      "bookId": "manusmriti_complete",
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_7.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_7.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_8.json",
+      "bookId": "yajurveda_complete",
       "chapter": "chapter_8.json",
-      "totalVerses": 418,
-      "missingHi": 333,
-      "missingEn": 334,
-      "priority": 3
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_9.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_9.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_10.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_10.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_11.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_11.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_12.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_12.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_13.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_13.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_14.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_14.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_15.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_15.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_16.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_16.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_17.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_17.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_18.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_18.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_19.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_19.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_20.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_20.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_21.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_21.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_22.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_22.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_23.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_23.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_24.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_24.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_25.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_25.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_26.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_26.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_27.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_27.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_28.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_28.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_30.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_30.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_31.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_31.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_32.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_32.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_33.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_33.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_34.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_34.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_35.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_35.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_36.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_36.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_37.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_37.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_38.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_38.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_39.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_39.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_40.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_40.json",
+      "totalVerses": 1,
+      "missingHi": 1,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_14.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_14.json",
+      "totalVerses": 2,
+      "missingHi": 2,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_18.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_18.json",
+      "totalVerses": 4,
+      "missingHi": 4,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_12.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_12.json",
+      "totalVerses": 5,
+      "missingHi": 5,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_13.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_13.json",
+      "totalVerses": 9,
+      "missingHi": 9,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_16.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_16.json",
+      "totalVerses": 9,
+      "missingHi": 9,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_8.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_8.json",
+      "totalVerses": 10,
+      "missingHi": 10,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_9.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_9.json",
+      "totalVerses": 10,
+      "missingHi": 10,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_10.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_10.json",
+      "totalVerses": 10,
+      "missingHi": 10,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_11.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_11.json",
+      "totalVerses": 10,
+      "missingHi": 10,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_15.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_15.json",
+      "totalVerses": 18,
+      "missingHi": 18,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_3.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_3.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_5.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_5.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_1.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_1.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_2.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_2.json",
+      "totalVerses": 36,
+      "missingHi": 36,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_4.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_4.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/yajurveda_complete/chapter_1.json",
+      "bookId": "yajurveda_complete",
+      "chapter": "chapter_1.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_2.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_2.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_4.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_4.json",
+      "totalVerses": 58,
+      "missingHi": 58,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_3.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_3.json",
+      "totalVerses": 62,
+      "missingHi": 62,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_19.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_19.json",
+      "totalVerses": 72,
+      "missingHi": 72,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_6.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_6.json",
+      "totalVerses": 75,
+      "missingHi": 75,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_5.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_5.json",
+      "totalVerses": 87,
+      "missingHi": 87,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_8.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_8.json",
+      "totalVerses": 102,
+      "missingHi": 102,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_7.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_7.json",
+      "totalVerses": 104,
+      "missingHi": 104,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_17.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_17.json",
+      "totalVerses": 106,
+      "missingHi": 106,
+      "missingEn": 106,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_9.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_9.json",
+      "totalVerses": 114,
+      "missingHi": 114,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_7.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_7.json",
+      "totalVerses": 118,
+      "missingHi": 118,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_6.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_6.json",
+      "totalVerses": 142,
+      "missingHi": 142,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/atharvaveda_complete/chapter_20.json",
+      "bookId": "atharvaveda_complete",
+      "chapter": "chapter_20.json",
+      "totalVerses": 143,
+      "missingHi": 143,
+      "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_1.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_1.json",
+      "totalVerses": 191,
+      "missingHi": 191,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/rigveda_complete/chapter_10.json",
+      "bookId": "rigveda_complete",
+      "chapter": "chapter_10.json",
+      "totalVerses": 191,
+      "missingHi": 191,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_18.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_18.json",
+      "totalVerses": 194,
+      "missingHi": 194,
+      "missingEn": 194,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_9.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_9.json",
+      "totalVerses": 194,
+      "missingHi": 194,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_1.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_1.json",
+      "totalVerses": 200,
+      "missingHi": 200,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_2.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_2.json",
+      "totalVerses": 200,
+      "missingHi": 200,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_3.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_3.json",
+      "totalVerses": 200,
+      "missingHi": 200,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_4.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_4.json",
+      "totalVerses": 200,
+      "missingHi": 200,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_5.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_5.json",
+      "totalVerses": 200,
+      "missingHi": 200,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_6.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_6.json",
+      "totalVerses": 200,
+      "missingHi": 200,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_7.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_7.json",
+      "totalVerses": 200,
+      "missingHi": 200,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/samaveda_complete/chapter_8.json",
+      "bookId": "samaveda_complete",
+      "chapter": "chapter_8.json",
+      "totalVerses": 200,
+      "missingHi": 200,
+      "missingEn": 0,
+      "priority": 2
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_16.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_16.json",
+      "totalVerses": 273,
+      "missingHi": 273,
+      "missingEn": 273,
+      "priority": 2
     },
     {
       "relPath": "public/data/scriptures/patanjali_yoga_sutras/chapter_1.json",
@@ -103,6 +796,33 @@
       "totalVerses": 501,
       "missingHi": 499,
       "missingEn": 500,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_11.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_11.json",
+      "totalVerses": 730,
+      "missingHi": 730,
+      "missingEn": 730,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_10.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_10.json",
+      "totalVerses": 772,
+      "missingHi": 772,
+      "missingEn": 772,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_15.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_15.json",
+      "totalVerses": 1062,
+      "missingHi": 1062,
+      "missingEn": 1062,
       "priority": 3
     },
     {
@@ -115,6 +835,51 @@
       "priority": 3
     },
     {
+      "relPath": "public/data/scriptures/mahabharata/chapter_4.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_4.json",
+      "totalVerses": 1824,
+      "missingHi": 1824,
+      "missingEn": 1824,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_1.json",
+      "bookId": "valmiki_ramayana",
+      "chapter": "chapter_1.json",
+      "totalVerses": 2265,
+      "missingHi": 2265,
+      "missingEn": 0,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_2.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_2.json",
+      "totalVerses": 2390,
+      "missingHi": 2390,
+      "missingEn": 2390,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_3.json",
+      "bookId": "valmiki_ramayana",
+      "chapter": "chapter_3.json",
+      "totalVerses": 2447,
+      "missingHi": 2447,
+      "missingEn": 0,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_4.json",
+      "bookId": "valmiki_ramayana",
+      "chapter": "chapter_4.json",
+      "totalVerses": 2461,
+      "missingHi": 2461,
+      "missingEn": 0,
+      "priority": 3
+    },
+    {
       "relPath": "public/data/scriptures/purva_mimamsa/chapter_1.json",
       "bookId": "purva_mimamsa",
       "chapter": "chapter_1.json",
@@ -124,12 +889,129 @@
       "priority": 3
     },
     {
+      "relPath": "public/data/scriptures/mahabharata/chapter_14.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_14.json",
+      "totalVerses": 2743,
+      "missingHi": 2743,
+      "missingEn": 2743,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_5.json",
+      "bookId": "valmiki_ramayana",
+      "chapter": "chapter_5.json",
+      "totalVerses": 2810,
+      "missingHi": 2810,
+      "missingEn": 0,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_9.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_9.json",
+      "totalVerses": 3315,
+      "missingHi": 3315,
+      "missingEn": 3315,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_7.json",
+      "bookId": "valmiki_ramayana",
+      "chapter": "chapter_7.json",
+      "totalVerses": 3463,
+      "missingHi": 3463,
+      "missingEn": 0,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_8.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_8.json",
+      "totalVerses": 3871,
+      "missingHi": 3871,
+      "missingEn": 3871,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/valmiki_ramayana/chapter_2.json",
+      "bookId": "valmiki_ramayana",
+      "chapter": "chapter_2.json",
+      "totalVerses": 4307,
+      "missingHi": 4307,
+      "missingEn": 0,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_6.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_6.json",
+      "totalVerses": 5407,
+      "missingHi": 5407,
+      "missingEn": 5407,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_5.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_5.json",
+      "totalVerses": 6063,
+      "missingHi": 6063,
+      "missingEn": 6063,
+      "priority": 3
+    },
+    {
       "relPath": "public/data/scriptures/valmiki_ramayana/chapter_6.json",
       "bookId": "valmiki_ramayana",
       "chapter": "chapter_6.json",
       "totalVerses": 6162,
       "missingHi": 6162,
       "missingEn": 6162,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_13.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_13.json",
+      "totalVerses": 6538,
+      "missingHi": 6538,
+      "missingEn": 6538,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_1.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_1.json",
+      "totalVerses": 7197,
+      "missingHi": 7197,
+      "missingEn": 7197,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_7.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_7.json",
+      "totalVerses": 8152,
+      "missingHi": 8152,
+      "missingEn": 8152,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_3.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_3.json",
+      "totalVerses": 10318,
+      "missingHi": 10318,
+      "missingEn": 10318,
+      "priority": 3
+    },
+    {
+      "relPath": "public/data/scriptures/mahabharata/chapter_12.json",
+      "bookId": "mahabharata",
+      "chapter": "chapter_12.json",
+      "totalVerses": 12866,
+      "missingHi": 12866,
+      "missingEn": 12866,
       "priority": 3
     }
   ]

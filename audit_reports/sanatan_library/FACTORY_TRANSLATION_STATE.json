@@ -833,8 +833,147 @@
           "enAdded": 334
         }
       ]
+    },
+    {
+      "at": "2026-12-26T07:08:51.191Z",
+      "totalHi": 5,
+      "totalEn": 1,
+      "details": [
+        {
+          "relPath": "public/data/scriptures/agni_purana/chapter_3.json",
+          "hiAdded": 1,
+          "enAdded": 1
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_17.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_2.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_3.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_4.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T07:10:27.173Z",
+      "totalHi": 20,
+      "totalEn": 0,
+      "details": [
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_5.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_6.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_7.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_8.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_9.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_10.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_11.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_12.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_13.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_14.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_15.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_16.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_17.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_18.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_19.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_20.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_21.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_22.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_23.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_24.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        }
+      ]
     }
   ],
-  "totalHiAdded": 7806,
-  "totalEnAdded": 7815
+  "totalHiAdded": 7831,
+  "totalEnAdded": 7816
 }
