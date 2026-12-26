@@ -7,7 +7,7 @@
   "sourceTitle": "अग्निपुराणम्/अध्यायः १६",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-26T07:38:07.240Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 14,
   "shlokas": [
     {
@@ -21,8 +21,10 @@
       "shlokaNum": 2,
       "sanskrit": "रक्ष रक्षेति शरणं वदन्तो जग्मुरीश्वरम्। मायामोहस्वरूपोसौ शुद्धोदनसुतोऽभवत् ।। २ ।।",
       "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "english": "They went to the Lord, crying out, \"Protect us, protect us!\" He became the son of Shuddhodana in the form of illusion and delusion. 2 ।।",
+      "translationStatus": "sanskrit_only_pending_authentic_translation",
+      "englishTranslationStatus": "machine_translated_unverified",
+      "sourceContentHash": "aed00f402a8f"
     },
     {
       "shlokaNum": 3,
@@ -108,5 +110,6 @@
       "english": "",
       "translationStatus": "sanskrit_only_pending_authentic_translation"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-26T08:14:11.971Z"
 }
