@@ -7,7 +7,7 @@
   "sourceTitle": "अग्निपुराणम्/अध्यायः ८८",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-26T08:22:24.720Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 10,
   "shlokas": [
     {
@@ -35,50 +35,84 @@
       "shlokaNum": 4,
       "sanskrit": "इत्यादिमहापुराणे आग्नेये निर्वाणदीक्षासमापनं नाम अष्टाशीतितमोऽध्यायः ॥",
       "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "english": "Thus ends the eighty-eighth chapter, called the Conclusion of the Initiation into the Fire of Nirvana, in the Maha-Purana.",
+      "translationStatus": "sanskrit_only_pending_authentic_translation",
+      "englishTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "d15e3d4d7e74"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "ओं हां आत्मने सर्वज्ञो भव स्वाहा।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "हाँ, आत्मा सर्वज्ञ है।",
+      "english": "Om, yes, may the Self be all-knowing. Swaha.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "086157448dec",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "ओं हीं आत्मने परितृप्तो भव स्वाहा।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अपनी आत्मा को संतुष्ट करो।",
+      "english": "May you be satisfied in your soul.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "a47fdc81f325",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "ओं हूं आत्मने अनादिबोधो भव स्वाहा।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मैं आत्मा हूँ, मैं आत्मा हूँ।",
+      "english": "Om, I am the eternal soul, may you be satisfied.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "7db7c4fa8f70",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "ओं हैं आत्मने स्वतन्त्रो भव स्वाहा।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "तुम आत्मा हो, तुम स्वतंत्र हो।",
+      "english": "Om, may the soul be free. Swaha.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "c84fe8b80dd1",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "ओं हौं आत्मन् अलुप्तशक्तिर्भव स्वाहा।",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ओम् हौं आत्मन् अलुप्तशक्तिर्भव स्वाहा।",
+      "english": "Om, O Soul, become the invincible power. Swaha.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "c41c996f3638",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "ओं हः आत्मने अनन्तशक्तिर्भव स्वाहा।४७ - अग्निपुराण(हिन्दी), गीताप्रेस, गोरखपुर॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ॐ हः आत्मा में अनंत शक्ति बनो स्वाहा।47 - अग्निपुराण (हिन्दी), गीताप्रेस, गोरखपुर॥",
+      "english": "Om Ha: May the soul attain infinite power. Swaha.47 - Agni Purana (Hindi), Gita Press, Gorakhpur.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "476d8d9e9e5a",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-26T09:35:23.442Z"
 }

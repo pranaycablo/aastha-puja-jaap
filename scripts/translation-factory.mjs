@@ -15,10 +15,25 @@ const DEFAULT_TARGETS = [
   'public/data/scriptures/brahma_purana/chapter_1.json'
 ];
 const CONCURRENCY = Math.max(1, Math.min(8, parseInt(process.env.TRANSLATION_CONCURRENCY || '3', 10) || 3));
+const EXTRA_LANGS = (process.env.TRANSLATION_LANGS || '')
+  .split(',')
+  .map((s) => s.trim().toLowerCase())
+  .filter((s) => s && s !== 'hi' && s !== 'en' && s !== 'sa');
+const MYMEMORY_EMAIL = (process.env.MYMEMORY_EMAIL || '').trim();
 
 const sha1Short = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
 
 const memCache = new Map();
+let gtCooldownUntil = 0;
+let mmQuotaExhausted = false;
+
+function isGarbageTranslation(out, src) {
+  if (!out) return true;
+  const t = String(out).trim();
+  if (!t || t === String(src || '').trim()) return true;
+  if (/MYMEMORY WARNING|QUERY LENGTH LIMIT EXCEEDED|PLEASE SELECT TWO DISTINCT/i.test(t)) return true;
+  return false;
+}
 
 function writeJsonAtomic(absPath, obj) {
   const tmpPath = `${absPath}.tmp`;
@@ -46,37 +61,71 @@ function isPlaceholderEnglish(en, sk) {
   return /^(Mahabharata|Valmiki Ramayana|Ramayana|Rigveda|Yajurveda|Samaveda|Atharvaveda)\b.*\b(Shloka|Verse)\s+[\d.-]+/i.test(t);
 }
 
-async function translateText(text, tl) {
-  const cacheKey = `${tl}:${sha1Short(text)}`;
+async function translateViaGoogle(text, sl, tl) {
+  if (Date.now() < gtCooldownUntil) return null;
+  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${sl}&tl=${tl}&dt=t`;
+  const body = `q=${encodeURIComponent(text)}`;
+  try {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body,
+      signal: AbortSignal.timeout(12000)
+    });
+    if (res.status === 429 || res.status === 503) {
+      gtCooldownUntil = Date.now() + 5 * 60 * 1000;
+      console.log(`[GT] HTTP ${res.status} — cooling down 5m, switching to MyMemory fallback`);
+      return null;
+    }
+    if (!res.ok) return null;
+    const data = await res.json();
+    if (Array.isArray(data) && Array.isArray(data[0])) {
+      const out = data[0].map((seg) => (Array.isArray(seg) ? String(seg[0] || '') : '')).join('').trim();
+      if (!isGarbageTranslation(out, text)) return { text: out, provider: 'google_gtx_free' };
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+async function translateViaMyMemory(text, sl, tl) {
+  if (mmQuotaExhausted) return null;
+  const chunk = text.length > 480 ? text.slice(0, 480) : text;
+  if (text.length > 480) return null; // Never silently truncate sacred verses
+  const emailParam = MYMEMORY_EMAIL ? `&de=${encodeURIComponent(MYMEMORY_EMAIL)}` : '';
+  const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=${sl}|${tl}${emailParam}`;
+  try {
+    const res = await fetch(url, { signal: AbortSignal.timeout(12000) });
+    if (res.status === 429) {
+      mmQuotaExhausted = true;
+      console.log('[MM] HTTP 429 — MyMemory daily quota reached for this run');
+      return null;
+    }
+    if (!res.ok) return null;
+    const data = await res.json();
+    if (data?.quotaFinished) {
+      mmQuotaExhausted = true;
+      console.log('[MM] quotaFinished=true — stopping MyMemory for this run');
+      return null;
+    }
+    const out = String(data?.responseData?.translatedText || '').trim();
+    if (!isGarbageTranslation(out, text)) return { text: out, provider: 'mymemory_free' };
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+async function translateText(text, tl, sl = 'sa') {
+  const cacheKey = `${sl}:${tl}:${sha1Short(text)}`;
   if (memCache.has(cacheKey)) return memCache.get(cacheKey);
 
-  // Use POST body to eliminate HTTP 414 URI Too Long on long Sanskrit verses
-  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=sa&tl=${tl}&dt=t`;
-  const body = `q=${encodeURIComponent(text)}`;
-  const backoffs = [0, 700, 1800, 3500];
-  for (let attempt = 0; attempt < backoffs.length; attempt++) {
-    if (backoffs[attempt] > 0) await new Promise((r) => setTimeout(r, backoffs[attempt]));
-    try {
-      const res = await fetch(url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-        body,
-        signal: AbortSignal.timeout(15000)
-      });
-      if (res.status === 429 || res.status === 503) continue;
-      if (!res.ok) return null;
-      const data = await res.json();
-      if (Array.isArray(data) && Array.isArray(data[0])) {
-        const out = data[0].map((seg) => (Array.isArray(seg) ? String(seg[0] || '') : '')).join('').trim();
-        if (out && out !== text) {
-          memCache.set(cacheKey, out);
-          return out;
-        }
-      }
-      return null;
-    } catch {
-      if (attempt === backoffs.length - 1) return null;
-    }
+  let result = await translateViaGoogle(text, sl, tl);
+  if (!result) result = await translateViaMyMemory(text, sl, tl);
+  if (result && !isGarbageTranslation(result.text, text)) {
+    memCache.set(cacheKey, result);
+    return result;
   }
   return null;
 }
@@ -91,6 +140,7 @@ async function processFile(relPath) {
   const list = collectVerses(j);
   let hiAdded = 0;
   let enAdded = 0;
+  let extraAdded = 0;
 
   const jobs = [];
   for (let i = 0; i < list.length; i++) {
@@ -99,7 +149,12 @@ async function processFile(relPath) {
     if (!sk) continue;
     const needsHi = !v.hindi || !v.hindi.trim() || v.hindi.trim() === sk;
     const needsEn = isPlaceholderEnglish(v.english, sk);
-    if (needsHi || needsEn) jobs.push({ v, sk, needsHi, needsEn });
+    const missingExtra = EXTRA_LANGS.filter(
+      (l) => !v.translations || !v.translations[l] || !String(v.translations[l]).trim()
+    );
+    if (needsHi || needsEn || missingExtra.length > 0) {
+      jobs.push({ v, sk, needsHi, needsEn, missingExtra });
+    }
   }
 
   let nextIdx = 0;
@@ -108,34 +163,50 @@ async function processFile(relPath) {
 
   async function worker() {
     while (true) {
+      if (Date.now() < gtCooldownUntil && mmQuotaExhausted) break;
       const idx = nextIdx++;
       if (idx >= jobs.length) break;
-      const { v, sk, needsHi, needsEn } = jobs[idx];
+      const { v, sk, needsHi, needsEn, missingExtra } = jobs[idx];
 
       // Run HI and EN in parallel for each verse, writing strictly back to its own object `v`
-      const [hi, en] = await Promise.all([
-        needsHi ? translateText(sk, 'hi') : Promise.resolve(null),
-        needsEn ? translateText(sk, 'en') : Promise.resolve(null)
+      const [hiRes, enRes] = await Promise.all([
+        needsHi ? translateText(sk, 'hi', 'sa') : Promise.resolve(null),
+        needsEn ? translateText(sk, 'en', 'sa') : Promise.resolve(null)
       ]);
 
-      if (hi && hi !== sk) {
-        v.hindi = hi;
+      if (hiRes && hiRes.text && hiRes.text !== sk) {
+        v.hindi = hiRes.text;
         v.hindiTranslationStatus = 'machine_translated_unverified';
         v.translationStatus = 'machine_translated_unverified';
+        v.translationProvider = hiRes.provider;
         v.sourceContentHash = sha1Short(sk);
-        v.translationVersion = 'mt-gtx-v1';
+        v.translationVersion = hiRes.provider === 'google_gtx_free' ? 'mt-gtx-v1' : 'mt-mm-v1';
         hiAdded++;
       }
-      if (en && en !== sk) {
-        v.english = en;
+      if (enRes && enRes.text && enRes.text !== sk) {
+        v.english = enRes.text;
         v.englishTranslationStatus = 'machine_translated_unverified';
+        if (!v.translationProvider) v.translationProvider = enRes.provider;
         if (!v.sourceContentHash) v.sourceContentHash = sha1Short(sk);
         enAdded++;
       }
 
+      // Optional regional-language translations pivoted from verified/available Hindi meaning
+      if (missingExtra.length > 0 && v.hindi && v.hindi.trim() && v.hindi.trim() !== sk) {
+        if (!v.translations) v.translations = {};
+        for (const lang of missingExtra) {
+          if (Date.now() < gtCooldownUntil && mmQuotaExhausted) break;
+          const r = await translateText(v.hindi.trim(), lang, 'hi');
+          if (r && r.text && r.text !== v.hindi.trim()) {
+            v.translations[lang] = r.text;
+            extraAdded++;
+          }
+        }
+      }
+
       completed++;
-      // Periodic crash-safe checkpoint every 100 verses
-      if (completed % 100 === 0 && (hiAdded > 0 || enAdded > 0)) {
+      // Periodic crash-safe checkpoint every 50 verses
+      if (completed % 50 === 0 && (hiAdded > 0 || enAdded > 0 || extraAdded > 0)) {
         j.translationStatus = 'machine_translated_unverified_partial_or_full';
         j.lastTranslatedAt = new Date().toISOString();
         writeJsonAtomic(abs, j);
@@ -146,14 +217,14 @@ async function processFile(relPath) {
   const workerCount = Math.min(CONCURRENCY, jobs.length);
   await Promise.all(Array.from({ length: workerCount }, () => worker()));
 
-  if (hiAdded > 0 || enAdded > 0) {
+  if (hiAdded > 0 || enAdded > 0 || extraAdded > 0) {
     j.translationStatus = 'machine_translated_unverified_partial_or_full';
     j.lastTranslatedAt = new Date().toISOString();
     writeJsonAtomic(abs, j);
   }
   const sec = ((Date.now() - startedAt) / 1000).toFixed(1);
-  console.log(`TRANSLATED: ${relPath} -> +${hiAdded} HI, +${enAdded} EN (total verses: ${list.length}, concurrency: ${workerCount}, ${sec}s)`);
-  return { relPath, hiAdded, enAdded };
+  console.log(`TRANSLATED: ${relPath} -> +${hiAdded} HI, +${enAdded} EN${EXTRA_LANGS.length ? `, +${extraAdded} EXTRA` : ''} (total verses: ${list.length}, concurrency: ${workerCount}, ${sec}s)`);
+  return { relPath, hiAdded, enAdded, extraAdded };
 }
 
 async function main() {

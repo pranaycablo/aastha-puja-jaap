@@ -7,78 +7,127 @@
   "sourceTitle": "गरुडपुराणम्/आचारकाण्डः/अध्यायः १०४",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-26T08:27:57.452Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 10,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "नरकात्पताकोद्भूतात्क्षयात्पापस्य कर्मणः ॥ ब्रह्महा श्वा खरोष्ट्रः स्याद्भेको यकः सुराप्यपि॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "नरक में जाने वाले पाप कर्म।",
+      "english": "From hell, from the origin of evil, from the destruction of sin, from actions. A slayer of a Brahmana may be a dog, a donkey, a camel, a frog, a jackal, or even a deity.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "9e92669b1952",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "स्वर्णचोरः कृमिः कीटः तृणादिर्गुरुतल्पगः ॥ क्षयरोगी श्यावदन्तः कुनखी शिपिविष्टकः॥",
       "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "english": "Gold thief: Worm: Insect: Grass, etc., heavy-bodied: Tuberculosis patient, black teeth, with a bad smell, with a skin disease.",
+      "translationStatus": "sanskrit_only_pending_authentic_translation",
+      "englishTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "7358e80817c9"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "ब्रह्महत्याक्रमात्स्युश्च तत्सर्वं वा शिशोर्भवेत् ॥ अन्नहर्त्ता मयावी स्यान्मूको रागापहारकः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्महत्याकर्मात्स्युश्च तत्सर्वं वा शिशोर्भवेत् ॥ अन्नहर्त्ता मयावी स्यान्मूको रागापहारकः॥",
+      "english": "One who commits the sin of killing a Brahmin, or is born as a child, or is a non-eater, or is deceitful, or is mute, or is a destroyer of passion, is considered a sinner.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "10169d86ade4",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "धान्यहार्य्यतिरिक्ताङ्गः पिशुनः पूतिनासिकः ॥ तैलाहारी तैलपायी पूतिवक्त्रस्तु सूचकः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अनाज खाने वाले अतिरिक्त अंग: पिशुन: पूतिनासिकः ॥ तैलाहारी तेल पीने वाले पूतिवक्त्रस्तु सूचकः॥",
+      "english": "In addition to a grain-based diet: a person with a foul smell from the mouth and nose. A person with an oily diet, who consumes oil, and has a foul-smelling mouth is an indicator.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "306b43bb1844",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "ब्रह्मस्वं कन्यकां क्रीत्वा वने रक्षो भवेद्वृषः ॥ रत्नहृद्धीनजातः स्यात्पत्रशाकहरः शिखी॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्रह्मस्वं कन्यां क्रीत्वा वनं रक्षो भवेद्वृषः ॥ रत्नहृद्धीनजातः स्यात्पत्रशाकहरः शिखी॥",
+      "english": "Having taken the Brahman's daughter, the bull should protect the forest. He should be born from the heart of a jewel, and he should be a devourer of leaves and herbs, with a crest.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "828e8e532090",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "गुच्छं चुचुन्दरी हृत्वा धान्यहृन्मूषको भवेत् ॥ फलं कपिः पशून्हृत्वा त्वजा काकः पयस्तथा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "गुच्छं चुचुन्दरी हृत्वा धान्यहृन्मूषको भवेत् ॥ फलम् कपिः पशुन्हृत्वा त्वजा काकः पयस्तथा॥",
+      "english": "A mouse that steals a bundle of grain should be considered a rat. A monkey that steals fruit is considered an animal, and a crow that steals milk is considered a bird.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "e7204fe27aa5",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "मांसं गृध्रः पटं श्वित्री चीरीलवणहारकः ॥ यथाकर्म फलं प्राप्य तिर्यक्त्वं कालपर्ययात्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "मांस गृध्रः पटं श्वित्री चीरीलवणहारकः ॥ यथाकर्म फल प्राप्य तिर्यक्त्वं कालपर्ययात्॥",
+      "english": "The vulture feeds on flesh, the white heron on fish, and the heron on frogs. Each receives the consequences of its actions in due course.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "18b82cdd45eb",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "जायन्ते लक्षणभ्रष्टा दरिद्राः पुरुषाधमाः ॥ ततो निष्कलुषीभूता कुले महति योगिनः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जन्म लेते हैं लक्षणहीन दरिद्रः पुरुषोत्तमः ॥ ततो निष्कलुषीभूता कुले महति योगिनः॥",
+      "english": "The poor, who are afflicted with bad omens, are the lowest of men. Therefore, yogis are pure and belong to great lineages.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "c64eb36d1c14",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "जायन्ते लक्षणोपेता धनधान्यसमन्विताः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "जयन्ते लक्षणोपेता धनधान्यसमन्विताः॥",
+      "english": "Endowed with auspicious signs and abundant wealth.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "85d8b015e38e",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "इति श्रागारुडे महापुराणे पूर्वखण्डे प्रथमांशाख्ये आचारकाण्डे याज्ञवल्क्योक्तकर्मविपाकनिरूपणं नाम चतुरुत्तरशततमोऽध्यायः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह श्रागारुडे महापुराण के पूर्वखंड के प्रथम अध्याय के आचारकांड में याज्ञवल्क्य द्वारा वर्णित कर्मों के फल का वर्णन करने वाला चतुर्वंशशततम अध्याय है।",
+      "english": "This is the four hundred and fortieth chapter of the Shragaruda Mahapurana, in the first section of the Eastern Part, in the Conduct Section, called the Description of the Results of Actions as Stated by Yajnavalkya.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "mymemory_free",
+      "sourceContentHash": "9e42743e60ad",
+      "translationVersion": "mt-mm-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-26T09:35:41.768Z"
 }
