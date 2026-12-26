@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "gita_complete",
+  "chapterId": "chapter_10",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "4368445cb405d19e9a8d0a452a1bd19c037300258f9211548f759e2d0955ab95",
+  "verseCount": 42,
+  "missingCount": 0,
+  "generatedAt": "2026-12-26",
+  "provenance": "exported_from_local_public_domain_corpus_zero_paid_api",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "acce39c0f42fe15b3eb02aab7209be2d10912c8ab8a09f22ee843d1e756a4f9c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Blessed Lord said  Again, O mighty-armed Arjuna, listen to my supreme word which I will declare to thee who who art beloved, for thy welfare.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "1094a976fb8a5938261f76cee4bf3bcbbe82eb3b0562295967680d16d6033bbe",
+      "targetLanguage": "en",
+      "translatedMeaning": "Neither the hosts of the gods nor the great sages know My origin; for in every way I am the source of all the gods and the great sages.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "478a8fba141a265944bfa381f6e053afe8d155d4c2b193b67db5f389737d6196",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who knows Me as unborn and beginningless, as the great Lord of the worlds, he, among mortals, is undeluded and he is liberated from all sins.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "d0d73a3d11c2a4e4c420621dda336ccf43675b0a5bd4b21dce9a63449c581ee9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Intellect, wisdom, non-delusion, forgiveness, truth, self-restraint, calmness, happiness, pain, existence or birth, non-existence or death, fear and also fearlessness.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "c5805fb78196ee103ac6f6bb7d478358a103ae3b1e55d31724ebab5a3a9adacd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Non-injury, eanimity, contentment, austerity, beneficence, fame, ill-fame  (these) different kinds of alities of beings arise from Me alone.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "ee93f8564c5332df211a6a94e3a96e13d58860ad1457fc3ffff9ed90dcea4f2a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seven great sages, the ancient four and also the Manus, possessed of powers like Me (on account of their minds being fixed on Me), were born of (My) mind; from them are these creatures born in this world.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "fc416f816cb26461fc0fa03553f7efc1da12bd56ee18c4906fc951720ead73a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who in truth knows these manifold manifestations of My Being and (this) Yoga-power of Mine becomes established in the unshakable Yoga; there is no doubt about it.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "1ccf75f3bb872a67df65cd3fb6fe40d019ef34dd5d86267c211edb5248827ef2",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am the source of all; from Me everything evolves; understanding thus, the wise, endowed with meditation, worship Me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "e0c998bc9482ab1f203f986516e9a008d3e8250f5c0c76ca6e8d36ed9588fb8c",
+      "targetLanguage": "en",
+      "translatedMeaning": "With their mind and their life wholly absorbed in Me, enlightening each other and ever speaking of Me, they are satisfied and delighted.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "1b8a1da1b99fe528d79b8ee0afc9529ae441171e8f262d2b85a57badda26a5a6",
+      "targetLanguage": "en",
+      "translatedMeaning": "To them who are ever steadfast, worshipping Me with love, I give the Yoga of discrimination by which they come to Me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "55c6df2c4ce1efc03b601d558ef0810fa17fcf28964bbf8b10b04961f49cfcf2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Out of mere compassion for them, I, dwelling within their Self, destroy the darkness born of ignorance by the luminous lamp of knowledge.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "36d2a97ca5b5379ad826c5bc2a56893ca95aaa7898b05ea145486b801c445834",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arjuna said  Thou art the Supreme Brahman, the supreme abode (or the supreme light), the supreme purifier, eternal, divine Person, the primeval God, unborn andn omnipresent.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "edb73627f8a9aa670dac03de243acbd7b9f9621b037d00c6e4ee83dae38d1fea",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the sages have thus declared Thee, as also the divine sage Narada; so also Asita, Devala and Vyasa; and now Thou Thyself sayest so to me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "51238e08c3c290ea3a9c46207fd3a895bda8803313156e4257b33c59d51eaf34",
+      "targetLanguage": "en",
+      "translatedMeaning": "I believe all this that Thou sayest to me to be true, O Krishna; verily, O blessed Lord! neither the gods nor the demons know Thy manifestation (origin).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "99a00e4aed63580fbc295229edc13f7910352c0046d294d622e385671eb270a4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Verily, Thou Thyself knowest Thyself by Thyself, O Supreme Person, O source and Lord of beings, O God of gods, O ruler of the world!",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "363629c3cdba97955c231563102c02543e73e206a4cda772c4b48060a25f08ba",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thou shouldst indeed tell, without reserve, of Thy divine glories by which Thou existest, pervading all these worlds. (None else can do so.)",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "0cbaad5bd430ae15bb22c850b49699865ac3c5a39a68b3c1378edafdf80f0bd2",
+      "targetLanguage": "en",
+      "translatedMeaning": "How shall I, ever meditating, know Thee, O Yogin? In what aspects or things, O blessed \nLord, art Thou to be thought of by me?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "d5ab7492d5bb94b607becb6409f566d451e12f23d56ec827bf88bf1e5315496f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Tell me again in detail, O Krishna, of Thy Yogic power and glory; for I am not satiated with what I have heard of Thy life-giving and nectar-like speech.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "eea75c57dcafbff90986a4f0a525f791b911eb2c86962096189d048dd8abd0a9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Blessed Lord said  Very well! Now I will declare to thee My divine glories in their prominence, O Arjuna; there is no end to their detailed description.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "5fc2220bb985d14689a062c10b576c911e8f420fe5a5c55174f91f9a9b91fe4b",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am the Self, O Gudakesa, seated in the hearts of all beings; I am the beginning, the middle and also the end of all beings.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "206675a70b975b854eb4af6f526bf8964b069e02b9a802e041a80f58ddbf2e16",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among the (twelve) Adityas, I am Vishnu; among luminaries, the radiant sun; I am Marichi among the (seven or forty-nine) Maruts; among stars the moon am I.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "44b70f1bf865941cdc18e6fcc8a658f9e16813f82d4c0bfa868ea728eb06aa15",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among the Vedas I am the Sama-Veda; I am Vasava among the gods; among the senses I am the mind; and I am intelligence among living beings.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "0fd5c19582116030c3882afdf867da096b88f72c7c603a2dfe90de2a30c14616",
+      "targetLanguage": "en",
+      "translatedMeaning": "And, among the Rudras I am Sankara; among the Yakshas and Rakshasas, the Lord of wealth (Kubera); among the Vasus I am Pavaka (fire); and among the (seven) mountains I am the Meru.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "432b5df0111170c5a9b293f29a9e2182e485ff84ebdf7336e19233ff6e1c6d28",
+      "targetLanguage": "en",
+      "translatedMeaning": "And, among the household priests (of kings), O Arjuna, know Me to be the chief, Brihaspati; among the army generals I am Skana; among lakes I am the ocean.\n'",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "a188af536567a41050cbbdf6bac4fb7577066f4df36bbbac6c9c9443de8abc91",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among the great sages I am Bhrigu; among words I am the one syllable (Om); among sacrifices I am the sacrifice of silent repetition; among the immovable things I am the Himalayas.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "e8888d2fb5eb250d0938f27c2e78d088f5dbade02b1214fbec7072c4c6fc81cd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among all the trees ( I am) the Peepul; among the divine sages, I am Narada; among Gandharvas, Chitraratha; among the perfected, the sage Kapila.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "5d15c40bc66e4855c565e99531adfee7ca774e50d7d7ce07ae90514d7257ea8c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Know Me as Ucchaisravas born of nectar, among horses; among lordly elephants (I am) the Airavata; and, among men, the king.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "afa7ea49947efa9329a21bc29d7be4f122dc31f2098c82e97e4b2fcaae53d9c8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among weapons I am the thunderbolt; among cows I am the wish-fulfilling cow called Kamadhenu; I am the progenitor, the god of love; among serpents I am Vasuki.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "7c3766b29749f373cf5d0a1be7bf1a4abdde8a51787459b78f3b10d1fc39dcb8",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am Ananta among the Nagas; I am Varuna among water-deities; Aryaman among the Manes I am; I am Yama among the governors.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "bc0f6faa5bead8a0549891ceea07b9a07c7d5d86815ab84e6d839b530570e7a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "And, I am Prahlada among the demons, among the reckoners I am time; among beasts I am the lion, and Vainateya (Garuda) among birds.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "8c7f024babd20d32035a619598cc6d643c62d1dd321c14c97b3e3b7b895a140f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among the purifiers (or the speeders) I am the wind; Rama among the warriors am I; among the fishes I am the shark; among the streams I am the Ganga.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "b800419f976e207fd12545f97b76967fe4671239be6c532f97ea9214c58d6123",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among creations I am the beginning, the middle and also the end, O Arjuna; among the sciences I am the science of the Self; and I am the logic among controversialists.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "81f611c71aea87f720165a2d6335cd36523fd7c39b53bb48b3c036434569eb31",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among the letters of the alphabets, the letter 'A' I am and the dual among the compounds. I am verily the inexhaustible or everlasting time; I am the dispenser (of the fruits of actions) having \nfaces in all directions.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "a466606ac4f5dc7466810857f87d4906f574caffcb92353804a557a09787d163",
+      "targetLanguage": "en",
+      "translatedMeaning": "And I am the all-devouring Death, and the prosperity of those who are to be prosperous; among the feminine alities (I am) fame, prosperity, speech, memory, intelligence, firmness and forgiveness.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "eb2eb5de11626dc4eebefd20ec403e54caf1671170e4f73193ea4a4928bc3472",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among the hymns also I am the Brihatsaman; among metres Gayatri am I; among the montsh I am the Margasirsha; among the seasons (I am) the flowery season.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "5d55c633c5fd1ad86ad82c7a79ccba3e08524af25132650e7eeb853562bf28a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am the gambling of the fraudulent; I am the splendour of the splendid; I am victory; I am determination (of those who are determined); I am the goodness of the good.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "72137e25074c1d05e6d9a10f89025285c1514613ef57ae9d90137ec4ff77b32e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among the Vrishnis I am Vaasudeva; among the Pandavas I am Arjuna; among the sages I am Vyasa; among the Poets I am Usanas, the poet.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "da3b1b5a8332c88ae0f5aca92ba765fb0d5be8049ef5e26e6206b6810f4176a1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Of those who punish, I am the sceptre; among those who seek victory, I am statesmanship; and also among secrets, I am silence; knowledge among knowers I am.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "e88421f197e12b59ff2a0c897eca467afd784a13c41154f19d79a7cda9b02630",
+      "targetLanguage": "en",
+      "translatedMeaning": "And whatever is the seed of all beings, that also am I, O Arjuna; there is no being, whether moving or unmoving, that can exist without Me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "3f75216e0b880a368943f663999c102d56866282018296062667ea4f5746dc22",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no end to My divine gloreis, O Arjuna, but this is a brief statement by Me of the particulars of My divine glories.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "b17aab85d7a01eaf3da134d480a557ca561738cf693794360845d80ab4ed15dd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whatever being there is glorious, prosperous or powerful, that know thou to be a manifestation of a part of My splendour.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "55962ebda9de3a62f23a1ddbd9e6c9df659ed7e199f1a5b29cc8a70f2e6592f9",
+      "targetLanguage": "en",
+      "translatedMeaning": "But, of what avail to thee is the knowledge of all these details, O Arjuna? I exist, supporting this whole world by one part of Myself.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    }
+  ]
+}

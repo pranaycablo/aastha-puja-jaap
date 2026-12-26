@@ -988,8 +988,8 @@ export const JaapPage: React.FC<JaapPageProps> = ({
           </>
         )}
 
-        {/* Easy Pronunciation & Readable Sanskrit Mantra Text */}
-        <div className="max-h-36 sm:max-h-44 overflow-y-auto bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF3DC] p-3 rounded-2xl border-2 border-amber-300 shadow-inner scrollbar-thin space-y-2">
+        {/* Easy Pronunciation & Readable Sanskrit Mantra Text (compact for complete first-viewport Mala) */}
+        <div className="max-h-24 sm:max-h-36 overflow-y-auto bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF3DC] p-2 rounded-2xl border border-amber-300 shadow-inner scrollbar-thin space-y-1 mt-1.5">
           <div className="flex items-center justify-between pb-1.5 border-b border-amber-200/80">
             <span className="text-xs font-black text-amber-900 uppercase flex items-center gap-1">
               <span>📖</span>

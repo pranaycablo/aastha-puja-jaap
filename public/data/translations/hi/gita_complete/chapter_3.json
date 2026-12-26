@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "gita_complete",
+  "chapterId": "chapter_3",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "528db68403dfd48af44452ef07cf1834ae0c4fc03705a6ec53ef99dbfc1353bd",
+  "verseCount": 43,
+  "missingCount": 0,
+  "generatedAt": "2026-12-26",
+  "provenance": "exported_from_local_public_domain_corpus_zero_paid_api",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "9e93e2f5ac8c9b4fba8d1194f20a5fa335690dda34a636716168cd9b4ba2a456",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे जनार्दन  यदि आपको यह मान्य है कि कर्म से ज्ञान श्रेष्ठ है तो फिर हे केशव  आप मुझे इस भयंकर कर्म में क्यों प्रवृत्त करते हैं",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "e5fb7bf5a936d6646c4242553e3f23939e06a8f26bc43b0e47cbfe5df43c8d34",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप इस मिश्रित वाक्य से मेरी बुद्धि को मोहितसा करते हैं अत आप उस एक (मार्ग) को निश्चित रूप से कहिये जिससे मैं परम श्रेय को प्राप्त कर सकूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "0dd566517a750388213c9952cba0e7aac82647441d4b5454234ecff0fff9d4e6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्री भगवान् ने कहा  हे निष्पाप (अनघ) अर्जुन  इस श्लोक में दो प्रकार की निष्ठा मेरे द्वारा पहले कही गयी है ज्ञानियों की (सांख्यानां) ज्ञानयोग से और योगियों की कर्मयोग से।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "12a7a812148e7fefafaaee641793e6bcae4589a373c5e6e7cc8fd2dfb37bbd74",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कर्मों के न करने से मनुष्य नैर्ष्कम्य को प्राप्त नहीं होता और न कर्मों के संन्यास से ही वह सिद्धि (पूर्णत्व) प्राप्त करता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "f8d891cee4c8698272cf2fc8321c0d78eeb0763d401aaeda3383a523e89173c6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कोई भी पुरुष कभी क्षणमात्र भी बिना कर्म किए नहीं रह सकता क्योंकि प्रकृति से उत्पन्न गुणों के द्वारा अवश हुए सब (पुरुषों) से कर्म करवा लिया जाता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "a12002b02260e3cabe7848d9b39d63e96181153730ec09a7e3586fba837e0dbe",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जो मूढ बुद्धि पुरुष कर्मेन्द्रियों का निग्रह कर इन्द्रियों के भोगों का मन से स्मरण (चिन्तन) करता रहता है वह मिथ्याचारी (दम्भी) कहा जाता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "0bd03d7f5caab8f3a126dbdbee02796e2db5704e89d92f7cbe34878a1e2bc628",
+      "targetLanguage": "hi",
+      "translatedMeaning": "परन्तु हे अर्जुन  जो पुरुष मन से इन्द्रियों को वश में करके अनासक्त हुआ कर्मेंन्द्रियों से कर्मयोग का आचरण करता है वह श्रेष्ठ है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "1956c709dc61525cdc25643597cfdbeb9d2a606afaa1a456706b887f5aa2a9b7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तुम (अपने) नियत (कर्तव्य) कर्म करो क्योंकि अकर्म से श्रेष्ठ कर्म है। तुम्हारे अकर्म होने से (तुम्हारा) शरीर निर्वाह भी नहीं सिद्ध होगा।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "6d7719c0b11f341fe0cd261669b5adfaad96d1d81003fb614a47b2b78be11588",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यज्ञ के लिये किये हुए कर्म के अतिरिक्त अन्य कर्म में प्रवृत्त हुआ यह पुरुष कर्मों द्वारा बंधता है इसलिए हे कौन्तेय आसक्ति को त्यागकर यज्ञ के निमित्त ही कर्म का सम्यक् आचरण करो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "b99680e2529d20a55e45088bbba958afcab77a2ad98fc4b0390a0001bfbf56d8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रजापति (सृष्टिकर्त्ता) ने (सृष्टि के) आदि में यज्ञ सहित प्रजा का निर्माण कर कहा इस यज्ञ द्वारा तुम वृद्धि को प्राप्त हो और यह यज्ञ तुम्हारे लिये इच्छित कामनाओं को पूर्ण करने वाला (इष्टकामधुक्) होवे।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "02e8215a68339c696217afd201f744a4312aaed4e5cd99bd41f659a53a43eba1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तुम लोग इस यज्ञ द्वारा देवताओं की उन्नति करो और वे देवतागण तुम्हारी उन्नति करें। इस प्रकार परस्पर उन्नति करते हुये परम श्रेय को तुम प्राप्त होगे।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "b529c5b97fac674ba3af229bc00dcbafe4469dc5c11a030b0e3ba35a29cce000",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यज्ञ द्वारा पोषित देवतागण तुम्हें इष्ट भोग प्रदान करेंगे। उनके द्वारा दिये हुये भोगों को जो पुरुष उनको दिये बिना ही भोगता है वह निश्चय ही चोर है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "684e07f281587acc58bfc0a5850b9c779b72528ad0d89e6b2e080779ac8af131",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यज्ञ के अवशिष्ट अन्न को खाने वाले श्रेष्ठ पुरुष सब पापों से मुक्त हो जाते हैं किन्तु जो लोग केवल स्वयं के लिये ही पकाते हैं वे तो पापों को ही खाते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "6304ec98d82df5695c0710492ef64c2c8a2473e8329e8bf7c9d3b881b9d33b90",
+      "targetLanguage": "hi",
+      "translatedMeaning": "समस्त प्राणी अन्न से उत्पन्न होते हैं अन्न की उत्पत्ति पर्जन्य से। पर्जन्य की उत्पत्ति यज्ञ से और यज्ञ कर्मों से उत्पन्न होता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "8c290ad54d3bd154347e7fb7ceb1dcab710f8f44deb0c2e24e965f4041bb6de6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कर्म की उत्पत्ति ब्रह्माजी से होती है और ब्रह्माजी अक्षर तत्त्व से व्यक्त होते हैं। इसलिये सर्व व्यापी ब्रह्म सदा ही यज्ञ में प्रतिष्ठित है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "03c3f4bebd014d0df3a0f109de3825a3e5aecea0e85612eaee28e63cb82a6f39",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जो पुरुष यहाँ इस प्रकार प्रवर्तित हुए चक्र का अनुवर्तन नहीं करता हे पार्थ इंन्द्रियों में रमने वाला वह पाप आयु पुरुष व्यर्थ ही जीता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "78d9a3c169f9f2c04089a33aed836a7164961dd2686e4cf827f60122d105d6ee",
+      "targetLanguage": "hi",
+      "translatedMeaning": "परन्तु जो मनुष्य आत्मा में ही रमने वाला आत्मा में ही तृप्त तथा आत्मा में ही सन्तुष्ट हो उसके लिये कोई कर्तव्य नहीं रहता।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "c2ddf20c95313061f3960ca247ac601d33bced9716f04ef4217d4d3b610e6d1d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस जगत् में उस पुरुष का कृत और अकृत से कोई प्रयोजन नहीं है और न वह किसी वस्तु के लिये भूतमात्र पर आश्रित होता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "b52069fb8136e508a39ad5d7eee0d4bb29df21bf200c8940299d23d0f092dc4e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसलिए,  तुम अनासक्त होकर सदैव कर्तव्य कर्म का सम्यक् आचरण करो;  क्योकि,  अनासक्त पुरुष कर्म करता हुआ परमात्मा को प्राप्त होता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "7b8ae3ff0ad6228d2a5d307d0d2332c9b500d34c43493c320228b99e444c97b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जनकादि (ज्ञानी जन) भी कर्म द्वारा ही संसिद्धि को प्राप्त हुये लोक संग्रह (लोक रक्षण) को भी देखते हुये;  तुम कर्म करने योग्य हो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "9d1c6cb736df5cc0d390a9d020b65e01ca61eae7b33152ac13dd46ba588b125b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रेष्ठ पुरुष जैसा आचरण करता है, अन्य लोग भी वैसा ही अनुकरण करते हैं; वह पुरुष जो कुछ प्रमाण कर देता है, लोग भी उसका अनुसरण करते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "4191ca65e87781bf5b8e26eeeb6bb913073dac3a6b40590f8d9773bbcc816666",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यद्यपि मुझे त्रैलोक्य में कुछ भी कर्तव्य नहीं हैं तथा किंचित भी प्राप्त होने योग्य (अवाप्तव्यम्) वस्तु अप्राप्त नहीं है, तो भी मैं कर्म में ही बर्तता हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "ab2e8aef16ca801444f8dcbb05e3cf549b1f84d43f5dd12888a32fe3e1d98090",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यदि मैं सावधान हुआ (अतन्द्रित:) कदाचित कर्म में न लगा रहूँ तो, हे पार्थ ! सब प्रकार से मनुष्य मेरे मार्ग (र्वत्म) का अनुसरण करेंगे।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "450f18d7c093c092d9248244f8937b003597b94c8e8be03d6d21982ab0371a93",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यदि मैं कर्म न करूँ, तो ये समस्त लोक नष्ट हो जायेंगे; और मैं वर्णसंकर का कर्ता तथा इस प्रजा का हनन करने वाला होऊँगा।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "e6c75a095d672101ab6d35949d11ca71c46fa7bd5afd3f837b2c65342512d3e2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे भारत ! कर्म में आसक्त हुए अज्ञानीजन जैसे कर्म करते हैं वैसे ही विद्वान् पुरुष अनासक्त होकर, लोकसंग्रह (लोक कल्याण) की इच्छा से कर्म करे।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "9fe657fae9bb5fa4c5cfc60caf40b5c8ca83617d80740a8b6730fa4ec5a20526",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ज्ञानी पुरुष, कर्मों में आसक्त अज्ञानियों की बुद्धि में भ्रम उत्पन्न न करे, स्वयं (भक्ति से) युक्त होकर कर्मों का सम्यक् आचरण कर, उनसे भी वैसा ही कराये।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "0333d1537290a7b006cc5334f00d62bf403a9485ec6a1478d90f39a93ea7b261",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सम्पूर्ण कर्म प्रकृति के गुणों द्वारा किये जाते हैं, अहंकार से मोहित हुआ पुरुष,  \"मैं कर्ता हूँ\"  ऐसा मान लेता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "15198685f8a61b96bbe38d4b9971a6a1867cc700406815014df06eb4cdc9ba06",
+      "targetLanguage": "hi",
+      "translatedMeaning": "परन्तु हे महाबाहो ! गुण और कर्म के विभाग के सत्य (तत्त्व)को जानने वाला ज्ञानी पुरुष यह जानकर कि \"गुण गुणों में बर्तते हैं\" (कर्म में) आसक्त नहीं होता।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "a06ef99cf70c454778c46a09a8bbeb65243e2e5bfba1c7ac8483291fc40f48fc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रकृति के गुणों से मोहित हुए पुरुष गुण और कर्म में आसक्त होते हैं, उन अपूर्ण ज्ञान वाले (अकृत्स्नविद:) मंदबुद्धि पुरुषों को पूर्ण ज्ञान प्राप्त पुरुष विचलित न करे।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "76fa44801f66507ebe1c04c89a0d2ab271e8f78d8b34c6b21ff4b0315045c7e1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सम्पूर्ण कर्मों का मुझ में संन्यास करके,  आशा और ममता से रहित होकर,  संतापरहित हुए तुम युद्ध करो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "792d5b6c46088d27163ed6b203b297b605294fb26db2dffeb01c192f07abaa1b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जो मनुष्य दोष बुद्धि से रहित (अनसूयन्त:) और श्रद्धा से युक्त हुए सदा मेरे इस मत (उपदेश) का अनुष्ठानपूर्वक पालन करते हैं, वे कर्मों से (बन्धन से) मुक्त हो जाते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "11b52181bd427a8cc1522096f94662c5db6b2e904d674776392258905bfb6089",
+      "targetLanguage": "hi",
+      "translatedMeaning": "परन्तु जो दोष दृष्टि वाले मूढ़ लोग इस मेरे मत का पालन नहीं करते, उन सब ज्ञानों में मोहित चित्तवालों को नष्ट हुये ही तुम समझो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "e2f78751c75a6c030cac9aa792b47c8310e992805e3cc7ab8799b1003616699e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ज्ञानवान् पुरुष भी अपनी प्रकृति के अनुसार चेष्टा करता है। सभी प्राणी अपनी प्रकृति पर ही जाते हैं, फिर इनमें (किसी का) निग्रह क्या करेगा।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "ec85c57974ed49a2da146fd1c988f5e549f75c12283f0c25fef9154da95c5a1a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन्द्रियइन्द्रिय (अर्थात् प्रत्येक इन्द्रिय) के विषय के प्रति (मन में) रागद्वेष रहते हैं;  मनुष्य को चाहिये कि वह उन दोनों के वश में न हो;  क्योंकि वे इसके (मनुष्य के) शत्रु हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "5ebaf94e13a328ea30f0f59a05f99900b4121b0c3fc7716a58e7e9c35b8a38ed",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सम्यक् प्रकार से अनुष्ठित परधर्म की अपेक्षा गुणरहित स्वधर्म का पालन श्रेयष्कर है;  स्वधर्म में मरण कल्याणकारक है (किन्तु) परधर्म भय को देने वाला है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "2eeafd80fdc93e34d42c1a1882432679da9d77777f98118e96ed334487d692d3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अर्जुन ने कहा -- हे वार्ष्णेय ! फिर यह पुरुष बलपूर्वक बाध्य किये हुये के समान अनिच्छा होते हुये भी किसके द्वारा प्रेरित होकर पाप का आचरण करता है?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "dfaf21cf80c47fa6f91db9e47fb6b02a15fa802b03973a01dd0680eeb53ae625",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रीभगवान् ने कहा -- रजोगुण में उत्पन्न हुई यह 'कामना' है,  यही क्रोध है; यह महाशना (जिसकी भूख बड़ी हो) और महापापी है, इसे ही तुम यहाँ (इस जगत् में) शत्रु जानो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "48a26d8a2f4076777d3110469d46f9f2ca66f2b53172dec74dc828e8e156c8fc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जैसे धुयें से अग्नि और धूलि से दर्पण ढक जाता है तथा जैसे भ्रूण गर्भाशय से ढका रहता है, वैसे उस (काम) के द्वारा यह (ज्ञान) आवृत होता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "f34db12365c2359b92728f06d1677d7180f05904507e0cc033dea5381e4ad852",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे कौन्तेय ! अग्नि के समान जिसको तृप्त करना कठिन है ऐसे कामरूप,  ज्ञानी के इस नित्य शत्रु द्वारा ज्ञान आवृत है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "b2d0a5b718b557b887c29ad84856461725198ad196dd3ee5cf325b10d30a1863",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन्द्रियाँ,  मन और बुद्धि इसके निवास स्थान कहे जाते हैं;  यह काम इनके द्वारा ही ज्ञान को आच्छादित करके देही पुरुष को मोहित करता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "577a95dc91dad29dce27a9eb6f8fbe7f01f2dbcaecad1bfda6e7a964f3bf866e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसलिये, हे अर्जुन ! तुम पहले इन्द्रियों को वश में करके, ज्ञान और विज्ञान के नाशक इस कामरूप पापी को नष्ट करो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "46b5e78deb751ddf88d69e2bbb1a541795a99cae14b699e113b4114d3e19cbb7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(शरीर से) परे (श्रेष्ठ) इन्द्रियाँ कही जाती हैं;  इन्द्रियों से परे मन है और मन से परे बुद्धि है, और जो बुद्धि से भी परे है, वह है आत्मा।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "bf398fb964bf8a1b76f79e8f7de393cbe33129cc3e22e617c3d41390fb671498",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार बुद्धि से परे (शुद्ध) आत्मा को जानकर आत्मा (बुद्धि) के द्वारा आत्मा (मन) को वश में करके, हे महाबाहो ! तुम इस दुर्जेय (दुरासदम्) कामरूप शत्रु को मारो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    }
+  ]
+}
