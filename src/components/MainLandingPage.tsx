@@ -435,7 +435,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
 
   return (
     <div
-      className="w-full max-w-lg mx-auto flex flex-col px-3.5 pt-3 select-none animate-fadeIn space-y-3.5 overflow-x-hidden"
+      className="w-full max-w-lg mx-auto flex flex-col px-3.5 pt-3 select-none space-y-3.5 overflow-x-hidden"
       style={{ paddingBottom: 'calc(1.25rem + var(--admob-banner-height, 0px))' }}
     >
       {/* 0. SACRED GRADIENT HERO GREETING & 1-TAP DAILY 108 JAAP BAR */}

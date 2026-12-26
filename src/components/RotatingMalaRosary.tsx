@@ -19,7 +19,7 @@ const TOTAL_BEADS = 108;
 const RADIUS = 145; // Radius of mala circle in SVG units
 const CENTER = 175; // Center of SVG viewport (350x350)
 
-export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
+export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = React.memo(({
   currentBead,
   completedMalas,
   targetMalas,
@@ -94,7 +94,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
   }, [beadType]);
 
   return (
-    <div className="relative w-full max-w-[340px] sm:max-w-[370px] aspect-square mx-auto flex items-center justify-center select-none my-1">
+    <div className="relative w-full max-w-[248px] sm:max-w-[285px] aspect-square mx-auto flex items-center justify-center select-none my-0.5">
       {/* Interactive touch/click surface covering entire rosary */}
       <div
         onTouchStart={onBeadTap}
@@ -103,7 +103,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
         title="स्पर्श करें या जाप आगे बढ़ाएं"
       >
         {/* Center Sacred Sanctum Dial */}
-        <div className="w-48 h-48 sm:w-52 sm:h-52 rounded-full bg-gradient-to-b from-[#FFFDF9] via-amber-50 to-orange-100 border-3 border-amber-300 shadow-lg flex flex-col items-center justify-center p-2.5 text-center relative overflow-hidden ring-4 ring-orange-500/20">
+        <div className="w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-gradient-to-b from-[#FFFDF9] via-amber-50 to-orange-100 border-2 border-amber-300 shadow-md flex flex-col items-center justify-center p-2 text-center relative overflow-hidden ring-2 ring-orange-500/20">
           {/* Circular Countdown Progress Stroke around the Dial */}
           {isAutoRunning && (
             <svg className="absolute inset-0 w-full h-full pointer-events-none -rotate-90">
@@ -238,32 +238,31 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
           opacity="0.85"
         />
 
-        {/* 2. THE ROTATING ROSARY GROUP (Rotates smoothly in sync with mantra time!) */}
+        {/* 2. THE ROTATING ROSARY GROUP (GPU-composited transform, zero SVG filter repaints) */}
         <g
           style={{
             transform: `rotate(${rotationDegrees}deg)`,
             transformOrigin: `${CENTER}px ${CENTER}px`,
-            transition: isAutoRunning ? 'transform 0.12s linear' : 'transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1)'
+            willChange: 'transform',
+            transition: isAutoRunning ? 'transform 0.12s linear' : 'transform 0.22s ease-out'
           }}
         >
           {beads.map((bead) => {
             const isActive = bead.index === currentBead;
-            const isJustPassed = bead.index === (currentBead - 1 + TOTAL_BEADS) % TOTAL_BEADS;
 
             return (
               <g key={bead.index}>
-                {/* Active Bead Glorious Glow Aura */}
+                {/* Active Bead Static Glow Aura (no continuous CSS pulse repaints) */}
                 {isActive && (
                   <circle
                     cx={bead.cx}
                     cy={bead.cy}
-                    r="12"
+                    r="11"
                     fill="url(#activeGlowGradient)"
-                    className="animate-pulse"
                   />
                 )}
 
-                {/* Individual 3D Sacred Bead */}
+                {/* Individual 3D Sacred Bead (drop-shadow filter removed for 60fps WebView) */}
                 <circle
                   cx={bead.cx}
                   cy={bead.cy}
@@ -271,7 +270,6 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
                   fill={isActive ? beadColors.activeFill : beadColors.fill}
                   stroke={isActive ? '#d97706' : beadColors.stroke}
                   strokeWidth={isActive ? '1.8' : '0.8'}
-                  filter={isActive ? 'drop-shadow(0 0 4px #f59e0b)' : undefined}
                 />
 
                 {/* Tiny Bead Highlight Specular Dot */}
@@ -321,7 +319,6 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
               fill="url(#sumeruGradient)"
               stroke="#713f12"
               strokeWidth="1.5"
-              filter="drop-shadow(0 2px 4px rgba(0,0,0,0.4))"
             />
             {/* Sumeru Crown Crest */}
             <text
@@ -345,10 +342,9 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = ({
             fill="#ea580c"
             stroke="#fef08a"
             strokeWidth="1"
-            filter="drop-shadow(0 2px 3px rgba(0,0,0,0.3))"
           />
         </g>
       </svg>
     </div>
   );
-};
+});

@@ -772,7 +772,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   // =========================================================================
   return (
     <div
-      className="w-full max-w-md mx-auto flex flex-col items-center select-none animate-fadeIn px-3"
+      className="w-full max-w-md mx-auto flex flex-col items-center select-none px-3"
       style={{ paddingBottom: 'calc(7rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
     >
       {/* 1. TOP BAR CONTROLS (Quick Bell, Voice & Ambience Controls) */}
