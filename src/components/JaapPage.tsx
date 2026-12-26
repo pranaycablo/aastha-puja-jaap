@@ -188,6 +188,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
     } catch {}
   }, [currentBead]);
   const [showVoiceModal, setShowVoiceModal] = useState<boolean>(false);
+  const [showExtraGuidance, setShowExtraGuidance] = useState<boolean>(false);
   const [showCustomIntervalModal, setShowCustomIntervalModal] = useState<boolean>(false);
   const [customSecondsInput, setCustomSecondsInput] = useState<string>(timerInterval.toString());
   const [malaCompletionBanner, setMalaCompletionBanner] = useState<string | null>(null);
@@ -939,36 +940,53 @@ export const JaapPage: React.FC<JaapPageProps> = ({
           </div>
         </div>
 
-        {/* Divine Deity Darshan Badge in Chanting Card */}
-        {(() => {
-          const deityInfo = getDeityVisualInfo(mantra.deity || mantra.name);
-          return (
-            <div className="flex items-center gap-2.5 p-2 rounded-xl bg-white/95 border border-amber-300/80 mb-2 shadow-2xs">
-              <div className="w-12 h-12 rounded-xl overflow-hidden bg-black/30 border border-amber-400 shadow-sm shrink-0 p-0.5">
-                <img
-                  src={deityInfo.imageSrc}
-                  alt={deityInfo.nameHi}
-                  className="w-full h-full object-contain rounded-lg drop-shadow-sm"
-                  loading="lazy"
-                />
-              </div>
-              <div className="min-w-0 text-left flex-1">
-                <span className="text-xs font-black uppercase text-orange-800 block truncate">
-                  {localize(deityInfo.titleHi, deityInfo.titleEn)}
-                </span>
-                <h4 className="text-xs font-black text-amber-950 truncate">
-                  {localize(mantra.name)}
-                </h4>
-                <p className="text-xs text-gray-500 line-clamp-1 italic font-sanskrit">
-                  "{(deityInfo.shlokaHi || '').split('।')[0] || (deityInfo.shlokaHi || '').slice(0, 30)}..."
-                </p>
-              </div>
-              <span className="text-xl shrink-0 p-1 rounded-xl bg-amber-100 border border-amber-300">
-                {deityInfo.icon}
-              </span>
-            </div>
-          );
-        })()}
+        {/* Compact toggle for optional Deity card & Benefits/Duration guidance so the 108-bead Mala sits in the first viewport */}
+        <button
+          type="button"
+          onClick={() => setShowExtraGuidance((prev) => !prev)}
+          aria-expanded={showExtraGuidance}
+          className="w-full mt-1.5 py-1.5 px-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-950 text-[11px] font-black flex items-center justify-between transition-colors cursor-pointer"
+        >
+          <span>
+            {isHindi ? 'लाभ, जप सीमा व विधि विवरण' : 'Benefits, Count Limit & Guidance'}
+          </span>
+          <ChevronDown className={`w-3.5 h-3.5 transition-transform ${showExtraGuidance ? 'rotate-180' : ''}`} />
+        </button>
+
+        {showExtraGuidance && (
+          <>
+            {/* Divine Deity Darshan Badge in Chanting Card */}
+            {(() => {
+              const deityInfo = getDeityVisualInfo(mantra.deity || mantra.name);
+              return (
+                <div className="flex items-center gap-2.5 p-2 rounded-xl bg-white/95 border border-amber-300/80 mt-2 shadow-2xs">
+                  <div className="w-12 h-12 rounded-xl overflow-hidden bg-black/30 border border-amber-400 shadow-sm shrink-0 p-0.5">
+                    <img
+                      src={deityInfo.imageSrc}
+                      alt={deityInfo.nameHi}
+                      className="w-full h-full object-contain rounded-lg drop-shadow-sm"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="min-w-0 text-left flex-1">
+                    <span className="text-xs font-black uppercase text-orange-800 block truncate">
+                      {localize(deityInfo.titleHi, deityInfo.titleEn)}
+                    </span>
+                    <h4 className="text-xs font-black text-amber-950 truncate">
+                      {localize(mantra.name)}
+                    </h4>
+                    <p className="text-xs text-gray-500 line-clamp-1 italic font-sanskrit">
+                      "{(deityInfo.shlokaHi || '').split('।')[0] || (deityInfo.shlokaHi || '').slice(0, 30)}..."
+                    </p>
+                  </div>
+                  <span className="text-xl shrink-0 p-1 rounded-xl bg-amber-100 border border-amber-300">
+                    {deityInfo.icon}
+                  </span>
+                </div>
+              );
+            })()}
+          </>
+        )}
 
         {/* Easy Pronunciation & Readable Sanskrit Mantra Text */}
         <div className="max-h-36 sm:max-h-44 overflow-y-auto bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF3DC] p-3 rounded-2xl border-2 border-amber-300 shadow-inner scrollbar-thin space-y-2">
@@ -1035,8 +1053,8 @@ export const JaapPage: React.FC<JaapPageProps> = ({
           )}
         </div>
 
-        {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din */}
-        {(() => {
+        {/* Sacred Spiritual Details: Labh, Jap Sima, Kitne Din (collapsible for immediate first-viewport Mala) */}
+        {showExtraGuidance && (() => {
           const spiritual = getMantraSpiritualDetails(mantra, language);
           return (
             <div className="mt-2 p-2.5 rounded-xl bg-amber-50/90 border border-amber-300 text-left space-y-1.5 shadow-2xs">

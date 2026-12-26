@@ -234,7 +234,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     return currentCategory.books[0] || SCRIPTURE_CANON_CATEGORIES[4].books[0];
   }, [currentCategory, selectedBookId]);
 
-  // Close the opened book list first on Escape or Android hardware Back before closing the whole reader
+  // Register into App.tsx's single ordered hardware Back dispatcher so first Back closes ONLY the book list
   useEffect(() => {
     if (!isBookListOpen) return;
     const onKeyDown = (e: KeyboardEvent) => {
@@ -244,18 +244,16 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       }
     };
     window.addEventListener('keydown', onKeyDown, true);
-    let removeBack: (() => void) | null = null;
-    import('@capacitor/app')
-      .then(({ App }) => App.addListener('backButton', () => setIsBookListOpen(false)))
-      .then((handle) => {
-        removeBack = () => {
-          handle.remove().catch(() => {});
-        };
-      })
-      .catch(() => {});
+    const win = window as unknown as { __aasthaGranthCloseBookList?: (() => boolean) | null };
+    win.__aasthaGranthCloseBookList = () => {
+      setIsBookListOpen(false);
+      return true;
+    };
     return () => {
       window.removeEventListener('keydown', onKeyDown, true);
-      if (removeBack) removeBack();
+      if (win.__aasthaGranthCloseBookList) {
+        win.__aasthaGranthCloseBookList = null;
+      }
     };
   }, [isBookListOpen]);
 

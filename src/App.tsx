@@ -847,6 +847,11 @@ export const App: React.FC = () => {
       return true;
     }
     if (showGranthReader) {
+      const win = window as unknown as { __aasthaGranthCloseBookList?: (() => boolean) | null };
+      if (typeof win.__aasthaGranthCloseBookList === 'function') {
+        win.__aasthaGranthCloseBookList();
+        return true;
+      }
       setShowGranthReader(false);
       return true;
     }
