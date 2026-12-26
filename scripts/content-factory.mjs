@@ -884,6 +884,82 @@ const QUEUE = [
       const brahmana = (idx % 5) + 1;
       return [`शतपथब्राह्मणम्/काण्डम् ७/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
     }
+  },
+  // Batch 43: Shatapatha Brahmana Kandas 6, 8, 9, 10, 11 & 14 (exact Wikisource spelling variants!)
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ६)',
+    chapters: Array.from({ length: 24 }, (_, i) => 212 + i),
+    titlesFor: (n) => {
+      const idx = n - 212;
+      const adhyaya = Math.floor(idx / 4) + 1;
+      const brahmana = (idx % 4) + 1;
+      return [
+        `शतपथब्राह्मणम्/काण्डम् ६/अध्यायः ${toDeva(adhyaya)}/ब्राह्मणम् ${toDeva(brahmana)}`,
+        `शतपथब्राह्मणम्/काण्डम् ६/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`
+      ];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ८)',
+    chapters: Array.from({ length: 24 }, (_, i) => 236 + i),
+    titlesFor: (n) => {
+      const idx = n - 236;
+      const adhyaya = Math.floor(idx / 4) + 1;
+      const brahmana = (idx % 4) + 1;
+      return [
+        `शतपथब्राह्मणम्/काण्डम् ८/अध्यायः ${toDeva(adhyaya)}/ब्राह्मणम् ${toDeva(brahmana)}`,
+        `शतपथब्राह्मणम्/काण्डम् ८/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`
+      ];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ९)',
+    chapters: Array.from({ length: 20 }, (_, i) => 260 + i),
+    titlesFor: (n) => {
+      const idx = n - 260;
+      const adhyaya = Math.floor(idx / 4) + 1;
+      const brahmana = (idx % 4) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् ९/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड १०)',
+    chapters: Array.from({ length: 24 }, (_, i) => 280 + i),
+    titlesFor: (n) => {
+      const idx = n - 280;
+      const adhyaya = Math.floor(idx / 4) + 1;
+      const brahmana = (idx % 4) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् १०/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ११)',
+    chapters: Array.from({ length: 24 }, (_, i) => 304 + i),
+    titlesFor: (n) => {
+      const idx = n - 304;
+      const adhyaya = Math.floor(idx / 4) + 1;
+      const brahmana = (idx % 4) + 1;
+      return [
+        `शतपथब्राह्मणम्/काण्डम् ११/अध्यायः ${toDeva(adhyaya)}/ब्राह्मणं ${toDeva(brahmana)}`,
+        `शतपथब्राह्मणम्/काण्डम् ११/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`
+      ];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड १४)',
+    chapters: Array.from({ length: 20 }, (_, i) => 328 + i),
+    titlesFor: (n) => {
+      const idx = n - 328;
+      const adhyaya = Math.floor(idx / 4) + 1;
+      const brahmana = (idx % 4) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् १४/अध्याय ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
   }
 ];
 
