@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-26T09:36:15.490Z",
-  "totalPendingTranslationChapters": 1266,
-  "totalPendingMissingHi": 173171,
-  "totalPendingMissingEn": 151909,
+  "generatedAt": "2026-12-26T11:39:20.802Z",
+  "totalPendingTranslationChapters": 1646,
+  "totalPendingMissingHi": 188353,
+  "totalPendingMissingEn": 167091,
   "nextBatchPreview": [
     {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_121.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_121.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_228.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_228.json",
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_200.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_200.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_290.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_290.json",
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_229.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_229.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_297.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_297.json",
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_89.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_89.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_353.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_353.json",
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
@@ -47,6 +47,33 @@
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_116.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_116.json",
+      "totalVerses": 10,
+      "missingHi": 10,
+      "missingEn": 10,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_319.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_319.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_332.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_332.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
       "priority": 1
     },
     {
@@ -66,67 +93,40 @@
       "missingHi": 11,
       "missingEn": 11,
       "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_153.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_153.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_198.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_198.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_211.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_211.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
     }
   ],
   "queue": [
     {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_121.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_121.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_228.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_228.json",
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_200.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_200.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_290.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_290.json",
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_229.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_229.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_297.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_297.json",
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_89.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_89.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_353.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_353.json",
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
@@ -139,6 +139,33 @@
       "totalVerses": 10,
       "missingHi": 10,
       "missingEn": 10,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_116.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_116.json",
+      "totalVerses": 10,
+      "missingHi": 10,
+      "missingEn": 10,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_319.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_319.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_332.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_332.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
       "priority": 1
     },
     {
@@ -250,6 +277,24 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/agni_purana/chapter_340.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_340.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_365.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_365.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/garuda_purana/chapter_35.json",
       "bookId": "garuda_purana",
       "chapter": "chapter_35.json",
@@ -352,6 +397,15 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_11.json",
       "bookId": "agni_purana",
       "chapter": "chapter_11.json",
+      "totalVerses": 13,
+      "missingHi": 13,
+      "missingEn": 13,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_357.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_357.json",
       "totalVerses": 13,
       "missingHi": 13,
       "missingEn": 13,
@@ -502,6 +556,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_167.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_167.json",
+      "totalVerses": 13,
+      "missingHi": 13,
+      "missingEn": 13,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_132.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_132.json",
@@ -532,6 +595,42 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_62.json",
       "bookId": "agni_purana",
       "chapter": "chapter_62.json",
+      "totalVerses": 14,
+      "missingHi": 14,
+      "missingEn": 14,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_230.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_230.json",
+      "totalVerses": 14,
+      "missingHi": 14,
+      "missingEn": 14,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_251.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_251.json",
+      "totalVerses": 14,
+      "missingHi": 14,
+      "missingEn": 14,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_350.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_350.json",
+      "totalVerses": 14,
+      "missingHi": 14,
+      "missingEn": 14,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_352.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_352.json",
       "totalVerses": 14,
       "missingHi": 14,
       "missingEn": 14,
@@ -682,6 +781,24 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/agni_purana/chapter_284.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_284.json",
+      "totalVerses": 15,
+      "missingHi": 15,
+      "missingEn": 15,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_315.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_315.json",
+      "totalVerses": 15,
+      "missingHi": 15,
+      "missingEn": 15,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/garuda_purana/chapter_13.json",
       "bookId": "garuda_purana",
       "chapter": "chapter_13.json",
@@ -745,6 +862,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_327.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_327.json",
+      "totalVerses": 15,
+      "missingHi": 15,
+      "missingEn": 15,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_150.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_150.json",
@@ -766,6 +892,24 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_45.json",
       "bookId": "agni_purana",
       "chapter": "chapter_45.json",
+      "totalVerses": 16,
+      "missingHi": 16,
+      "missingEn": 16,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_221.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_221.json",
+      "totalVerses": 16,
+      "missingHi": 16,
+      "missingEn": 16,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_246.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_246.json",
       "totalVerses": 16,
       "missingHi": 16,
       "missingEn": 16,
@@ -889,6 +1033,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_380.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_380.json",
+      "totalVerses": 16,
+      "missingHi": 16,
+      "missingEn": 16,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_16.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_16.json",
@@ -910,6 +1063,24 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_37.json",
       "bookId": "agni_purana",
       "chapter": "chapter_37.json",
+      "totalVerses": 17,
+      "missingHi": 17,
+      "missingEn": 17,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_277.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_277.json",
+      "totalVerses": 17,
+      "missingHi": 17,
+      "missingEn": 17,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_321.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_321.json",
       "totalVerses": 17,
       "missingHi": 17,
       "missingEn": 17,
@@ -1060,6 +1231,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_118.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_118.json",
+      "totalVerses": 17,
+      "missingHi": 17,
+      "missingEn": 17,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_128.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_128.json",
@@ -1081,6 +1261,51 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_91.json",
       "bookId": "agni_purana",
       "chapter": "chapter_91.json",
+      "totalVerses": 18,
+      "missingHi": 18,
+      "missingEn": 18,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_185.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_185.json",
+      "totalVerses": 18,
+      "missingHi": 18,
+      "missingEn": 18,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_235.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_235.json",
+      "totalVerses": 18,
+      "missingHi": 18,
+      "missingEn": 18,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_303.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_303.json",
+      "totalVerses": 18,
+      "missingHi": 18,
+      "missingEn": 18,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_305.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_305.json",
+      "totalVerses": 18,
+      "missingHi": 18,
+      "missingEn": 18,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_309.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_309.json",
       "totalVerses": 18,
       "missingHi": 18,
       "missingEn": 18,
@@ -1231,6 +1456,24 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_189.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_189.json",
+      "totalVerses": 18,
+      "missingHi": 18,
+      "missingEn": 18,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_354.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_354.json",
+      "totalVerses": 18,
+      "missingHi": 18,
+      "missingEn": 18,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_146.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_146.json",
@@ -1270,6 +1513,24 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_90.json",
       "bookId": "agni_purana",
       "chapter": "chapter_90.json",
+      "totalVerses": 19,
+      "missingHi": 19,
+      "missingEn": 19,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_265.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_265.json",
+      "totalVerses": 19,
+      "missingHi": 19,
+      "missingEn": 19,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_306.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_306.json",
       "totalVerses": 19,
       "missingHi": 19,
       "missingEn": 19,
@@ -1393,6 +1654,24 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_115.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_115.json",
+      "totalVerses": 19,
+      "missingHi": 19,
+      "missingEn": 19,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_363.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_363.json",
+      "totalVerses": 19,
+      "missingHi": 19,
+      "missingEn": 19,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_149.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_149.json",
@@ -1405,6 +1684,69 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_94.json",
       "bookId": "agni_purana",
       "chapter": "chapter_94.json",
+      "totalVerses": 20,
+      "missingHi": 20,
+      "missingEn": 20,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_237.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_237.json",
+      "totalVerses": 20,
+      "missingHi": 20,
+      "missingEn": 20,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_250.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_250.json",
+      "totalVerses": 20,
+      "missingHi": 20,
+      "missingEn": 20,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_301.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_301.json",
+      "totalVerses": 20,
+      "missingHi": 20,
+      "missingEn": 20,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_327.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_327.json",
+      "totalVerses": 20,
+      "missingHi": 20,
+      "missingEn": 20,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_331.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_331.json",
+      "totalVerses": 20,
+      "missingHi": 20,
+      "missingEn": 20,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_345.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_345.json",
+      "totalVerses": 20,
+      "missingHi": 20,
+      "missingEn": 20,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_355.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_355.json",
       "totalVerses": 20,
       "missingHi": 20,
       "missingEn": 20,
@@ -1591,6 +1933,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_194.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_194.json",
+      "totalVerses": 20,
+      "missingHi": 20,
+      "missingEn": 20,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_10.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_10.json",
@@ -1621,6 +1972,42 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_73.json",
       "bookId": "agni_purana",
       "chapter": "chapter_73.json",
+      "totalVerses": 21,
+      "missingHi": 21,
+      "missingEn": 21,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_266.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_266.json",
+      "totalVerses": 21,
+      "missingHi": 21,
+      "missingEn": 21,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_308.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_308.json",
+      "totalVerses": 21,
+      "missingHi": 21,
+      "missingEn": 21,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_330.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_330.json",
+      "totalVerses": 21,
+      "missingHi": 21,
+      "missingEn": 21,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_336.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_336.json",
       "totalVerses": 21,
       "missingHi": 21,
       "missingEn": 21,
@@ -1789,6 +2176,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_366.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_366.json",
+      "totalVerses": 21,
+      "missingHi": 21,
+      "missingEn": 21,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_108.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_108.json",
@@ -1810,6 +2206,51 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_86.json",
       "bookId": "agni_purana",
       "chapter": "chapter_86.json",
+      "totalVerses": 22,
+      "missingHi": 22,
+      "missingEn": 22,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_226.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_226.json",
+      "totalVerses": 22,
+      "missingHi": 22,
+      "missingEn": 22,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_323.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_323.json",
+      "totalVerses": 22,
+      "missingHi": 22,
+      "missingEn": 22,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_341.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_341.json",
+      "totalVerses": 22,
+      "missingHi": 22,
+      "missingEn": 22,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_373.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_373.json",
+      "totalVerses": 22,
+      "missingHi": 22,
+      "missingEn": 22,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_377.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_377.json",
       "totalVerses": 22,
       "missingHi": 22,
       "missingEn": 22,
@@ -1996,6 +2437,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_356.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_356.json",
+      "totalVerses": 22,
+      "missingHi": 22,
+      "missingEn": 22,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_148.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_148.json",
@@ -2008,6 +2458,15 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_7.json",
       "bookId": "agni_purana",
       "chapter": "chapter_7.json",
+      "totalVerses": 23,
+      "missingHi": 23,
+      "missingEn": 23,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_298.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_298.json",
       "totalVerses": 23,
       "missingHi": 23,
       "missingEn": 23,
@@ -2077,6 +2536,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_132.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_132.json",
+      "totalVerses": 23,
+      "missingHi": 23,
+      "missingEn": 23,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_129.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_129.json",
@@ -2098,6 +2566,60 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_23.json",
       "bookId": "agni_purana",
       "chapter": "chapter_23.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_238.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_238.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_271.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_271.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_274.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_274.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_314.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_314.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_375.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_375.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_378.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_378.json",
       "totalVerses": 24,
       "missingHi": 24,
       "missingEn": 24,
@@ -2239,6 +2761,33 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/padma_purana/chapter_322.json",
+      "bookId": "padma_purana",
+      "chapter": "chapter_322.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_292.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_292.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_367.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_367.json",
+      "totalVerses": 24,
+      "missingHi": 24,
+      "missingEn": 24,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_156.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_156.json",
@@ -2254,6 +2803,24 @@
       "totalVerses": 24,
       "missingHi": 24,
       "missingEn": 24,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_220.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_220.json",
+      "totalVerses": 25,
+      "missingHi": 25,
+      "missingEn": 25,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_325.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_325.json",
+      "totalVerses": 25,
+      "missingHi": 25,
+      "missingEn": 25,
       "priority": 1
     },
     {
@@ -2455,6 +3022,33 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_295.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_295.json",
+      "totalVerses": 25,
+      "missingHi": 25,
+      "missingEn": 25,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_335.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_335.json",
+      "totalVerses": 25,
+      "missingHi": 25,
+      "missingEn": 25,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_344.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_344.json",
+      "totalVerses": 25,
+      "missingHi": 25,
+      "missingEn": 25,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_31.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_31.json",
@@ -2467,6 +3061,96 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_42.json",
       "bookId": "agni_purana",
       "chapter": "chapter_42.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_234.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_234.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_261.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_261.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_262.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_262.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_267.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_267.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_286.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_286.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_293.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_293.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_302.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_302.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_312.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_312.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_326.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_326.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_346.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_346.json",
       "totalVerses": 26,
       "missingHi": 26,
       "missingEn": 26,
@@ -2554,6 +3238,33 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_22.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_22.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_23.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_23.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_65.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_65.json",
+      "totalVerses": 26,
+      "missingHi": 26,
+      "missingEn": 26,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_38.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_38.json",
@@ -2593,6 +3304,51 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_82.json",
       "bookId": "agni_purana",
       "chapter": "chapter_82.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_222.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_222.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_233.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_233.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_243.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_243.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_276.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_276.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_354.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_354.json",
       "totalVerses": 27,
       "missingHi": 27,
       "missingEn": 27,
@@ -2707,6 +3463,60 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_67.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_67.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_77.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_77.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_88.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_88.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_329.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_329.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_352.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_352.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_361.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_361.json",
+      "totalVerses": 27,
+      "missingHi": 27,
+      "missingEn": 27,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_42.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_42.json",
@@ -2755,6 +3565,51 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_21.json",
       "bookId": "agni_purana",
       "chapter": "chapter_21.json",
+      "totalVerses": 28,
+      "missingHi": 28,
+      "missingEn": 28,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_245.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_245.json",
+      "totalVerses": 28,
+      "missingHi": 28,
+      "missingEn": 28,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_254.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_254.json",
+      "totalVerses": 28,
+      "missingHi": 28,
+      "missingEn": 28,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_348.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_348.json",
+      "totalVerses": 28,
+      "missingHi": 28,
+      "missingEn": 28,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_368.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_368.json",
+      "totalVerses": 28,
+      "missingHi": 28,
+      "missingEn": 28,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_369.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_369.json",
       "totalVerses": 28,
       "missingHi": 28,
       "missingEn": 28,
@@ -2932,6 +3787,24 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_78.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_78.json",
+      "totalVerses": 28,
+      "missingHi": 28,
+      "missingEn": 28,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_370.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_370.json",
+      "totalVerses": 28,
+      "missingHi": 28,
+      "missingEn": 28,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_111.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_111.json",
@@ -2953,6 +3826,33 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_43.json",
       "bookId": "agni_purana",
       "chapter": "chapter_43.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_307.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_307.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_338.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_338.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_367.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_367.json",
       "totalVerses": 29,
       "missingHi": 29,
       "missingEn": 29,
@@ -3157,6 +4057,60 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_32.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_32.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_47.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_47.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_130.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_130.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_182.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_182.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_184.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_184.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_190.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_190.json",
+      "totalVerses": 29,
+      "missingHi": 29,
+      "missingEn": 29,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_25.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_25.json",
@@ -3196,6 +4150,33 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_14.json",
       "bookId": "agni_purana",
       "chapter": "chapter_14.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_272.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_272.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_334.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_334.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_364.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_364.json",
       "totalVerses": 30,
       "missingHi": 30,
       "missingEn": 30,
@@ -3382,6 +4363,78 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_27.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_27.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_39.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_39.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_134.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_134.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_138.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_138.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_170.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_170.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_322.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_322.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_362.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_362.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_402.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_402.json",
+      "totalVerses": 30,
+      "missingHi": 30,
+      "missingEn": 30,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_43.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_43.json",
@@ -3397,6 +4450,33 @@
       "totalVerses": 30,
       "missingHi": 30,
       "missingEn": 30,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_295.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_295.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_313.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_313.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_358.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_358.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
       "priority": 1
     },
     {
@@ -3526,6 +4606,69 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_56.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_56.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_72.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_72.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_89.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_89.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_117.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_117.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_162.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_162.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_196.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_196.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_315.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_315.json",
+      "totalVerses": 31,
+      "missingHi": 31,
+      "missingEn": 31,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_52.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_52.json",
@@ -3565,6 +4708,24 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_40.json",
       "bookId": "agni_purana",
       "chapter": "chapter_40.json",
+      "totalVerses": 32,
+      "missingHi": 32,
+      "missingEn": 32,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_247.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_247.json",
+      "totalVerses": 32,
+      "missingHi": 32,
+      "missingEn": 32,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_356.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_356.json",
       "totalVerses": 32,
       "missingHi": 32,
       "missingEn": 32,
@@ -3649,6 +4810,78 @@
       "totalVerses": 32,
       "missingHi": 32,
       "missingEn": 32,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_6.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_6.json",
+      "totalVerses": 32,
+      "missingHi": 32,
+      "missingEn": 32,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_46.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_46.json",
+      "totalVerses": 32,
+      "missingHi": 32,
+      "missingEn": 32,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_93.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_93.json",
+      "totalVerses": 32,
+      "missingHi": 32,
+      "missingEn": 32,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_144.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_144.json",
+      "totalVerses": 32,
+      "missingHi": 32,
+      "missingEn": 32,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_375.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_375.json",
+      "totalVerses": 32,
+      "missingHi": 32,
+      "missingEn": 32,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_229.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_229.json",
+      "totalVerses": 33,
+      "missingHi": 33,
+      "missingEn": 33,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_344.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_344.json",
+      "totalVerses": 33,
+      "missingHi": 33,
+      "missingEn": 33,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_379.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_379.json",
+      "totalVerses": 33,
+      "missingHi": 33,
+      "missingEn": 33,
       "priority": 1
     },
     {
@@ -3751,6 +4984,51 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_80.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_80.json",
+      "totalVerses": 33,
+      "missingHi": 33,
+      "missingEn": 33,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_150.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_150.json",
+      "totalVerses": 33,
+      "missingHi": 33,
+      "missingEn": 33,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_176.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_176.json",
+      "totalVerses": 33,
+      "missingHi": 33,
+      "missingEn": 33,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_185.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_185.json",
+      "totalVerses": 33,
+      "missingHi": 33,
+      "missingEn": 33,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_384.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_384.json",
+      "totalVerses": 33,
+      "missingHi": 33,
+      "missingEn": 33,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vayu_purana/chapter_73.json",
       "bookId": "vayu_purana",
       "chapter": "chapter_73.json",
@@ -3781,6 +5059,42 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_56.json",
       "bookId": "agni_purana",
       "chapter": "chapter_56.json",
+      "totalVerses": 34,
+      "missingHi": 34,
+      "missingEn": 34,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_263.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_263.json",
+      "totalVerses": 34,
+      "missingHi": 34,
+      "missingEn": 34,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_281.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_281.json",
+      "totalVerses": 34,
+      "missingHi": 34,
+      "missingEn": 34,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_287.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_287.json",
+      "totalVerses": 34,
+      "missingHi": 34,
+      "missingEn": 34,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_342.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_342.json",
       "totalVerses": 34,
       "missingHi": 34,
       "missingEn": 34,
@@ -3922,6 +5236,33 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_37.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_37.json",
+      "totalVerses": 34,
+      "missingHi": 34,
+      "missingEn": 34,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_340.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_340.json",
+      "totalVerses": 34,
+      "missingHi": 34,
+      "missingEn": 34,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_400.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_400.json",
+      "totalVerses": 34,
+      "missingHi": 34,
+      "missingEn": 34,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_36.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_36.json",
@@ -3952,6 +5293,51 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_58.json",
       "bookId": "agni_purana",
       "chapter": "chapter_58.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_223.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_223.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_225.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_225.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_252.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_252.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_264.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_264.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_317.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_317.json",
       "totalVerses": 35,
       "missingHi": 35,
       "missingEn": 35,
@@ -4156,6 +5542,78 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_31.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_31.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_59.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_59.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_66.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_66.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_129.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_129.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_155.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_155.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_300.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_300.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_360.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_360.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_411.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_411.json",
+      "totalVerses": 35,
+      "missingHi": 35,
+      "missingEn": 35,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_37.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_37.json",
@@ -4168,6 +5626,24 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_60.json",
       "bookId": "agni_purana",
       "chapter": "chapter_60.json",
+      "totalVerses": 36,
+      "missingHi": 36,
+      "missingEn": 36,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_218.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_218.json",
+      "totalVerses": 36,
+      "missingHi": 36,
+      "missingEn": 36,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_374.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_374.json",
       "totalVerses": 36,
       "missingHi": 36,
       "missingEn": 36,
@@ -4264,6 +5740,51 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_64.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_64.json",
+      "totalVerses": 36,
+      "missingHi": 36,
+      "missingEn": 36,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_73.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_73.json",
+      "totalVerses": 36,
+      "missingHi": 36,
+      "missingEn": 36,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_173.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_173.json",
+      "totalVerses": 36,
+      "missingHi": 36,
+      "missingEn": 36,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_331.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_331.json",
+      "totalVerses": 36,
+      "missingHi": 36,
+      "missingEn": 36,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_372.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_372.json",
+      "totalVerses": 36,
+      "missingHi": 36,
+      "missingEn": 36,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/skanda_purana/chapter_14.json",
       "bookId": "skanda_purana",
       "chapter": "chapter_14.json",
@@ -4294,6 +5815,33 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_30.json",
       "bookId": "agni_purana",
       "chapter": "chapter_30.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_231.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_231.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_311.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_311.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_372.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_372.json",
       "totalVerses": 37,
       "missingHi": 37,
       "missingEn": 37,
@@ -4402,6 +5950,69 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_202.json",
       "bookId": "narada_purana",
       "chapter": "chapter_202.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_33.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_33.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_79.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_79.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_131.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_131.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_149.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_149.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_317.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_317.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_397.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_397.json",
+      "totalVerses": 37,
+      "missingHi": 37,
+      "missingEn": 37,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_408.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_408.json",
       "totalVerses": 37,
       "missingHi": 37,
       "missingEn": 37,
@@ -4570,6 +6181,132 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_10.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_10.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_12.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_12.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_16.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_16.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_21.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_21.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_45.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_45.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_62.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_62.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_175.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_175.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_179.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_179.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_180.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_180.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_188.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_188.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_198.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_198.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_383.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_383.json",
+      "totalVerses": 38,
+      "missingHi": 38,
+      "missingEn": 38,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_249.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_249.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_361.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_361.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/brahma_purana/chapter_72.json",
       "bookId": "brahma_purana",
       "chapter": "chapter_72.json",
@@ -4651,6 +6388,69 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_20.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_20.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_48.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_48.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_82.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_82.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_119.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_119.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_193.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_193.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_311.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_311.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_412.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_412.json",
+      "totalVerses": 39,
+      "missingHi": 39,
+      "missingEn": 39,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_20.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_20.json",
@@ -4675,6 +6475,42 @@
       "totalVerses": 39,
       "missingHi": 39,
       "missingEn": 39,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_269.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_269.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 40,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_337.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_337.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 40,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_371.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_371.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 40,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_382.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_382.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 40,
       "priority": 1
     },
     {
@@ -4741,12 +6577,66 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_51.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_51.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 40,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_357.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_357.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 40,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_359.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_359.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 40,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_377.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_377.json",
+      "totalVerses": 40,
+      "missingHi": 40,
+      "missingEn": 40,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/yajurveda_complete/chapter_1.json",
       "bookId": "yajurveda_complete",
       "chapter": "chapter_1.json",
       "totalVerses": 40,
       "missingHi": 40,
       "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_304.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_304.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_310.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_310.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
       "priority": 1
     },
     {
@@ -4858,6 +6748,69 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_11.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_11.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_19.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_19.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_35.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_35.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_85.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_85.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_159.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_159.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_197.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_197.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_200.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_200.json",
+      "totalVerses": 41,
+      "missingHi": 41,
+      "missingEn": 41,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_21.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_21.json",
@@ -4879,6 +6832,33 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_93.json",
       "bookId": "agni_purana",
       "chapter": "chapter_93.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_273.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_273.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_347.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_347.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_362.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_362.json",
       "totalVerses": 42,
       "missingHi": 42,
       "missingEn": 42,
@@ -4984,6 +6964,60 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_40.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_40.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_368.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_368.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_371.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_371.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_378.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_378.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_390.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_390.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_410.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_410.json",
+      "totalVerses": 42,
+      "missingHi": 42,
+      "missingEn": 42,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_46.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_46.json",
@@ -4996,6 +7030,42 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_50.json",
       "bookId": "agni_purana",
       "chapter": "chapter_50.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_278.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_278.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_292.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_292.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_294.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_294.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_370.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_370.json",
       "totalVerses": 43,
       "missingHi": 43,
       "missingEn": 43,
@@ -5083,6 +7153,69 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_9.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_9.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_24.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_24.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_36.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_36.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_81.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_81.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_136.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_136.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_192.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_192.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_416.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_416.json",
+      "totalVerses": 43,
+      "missingHi": 43,
+      "missingEn": 43,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_6.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_6.json",
@@ -5107,6 +7240,15 @@
       "totalVerses": 43,
       "missingHi": 43,
       "missingEn": 43,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_224.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_224.json",
+      "totalVerses": 44,
+      "missingHi": 44,
+      "missingEn": 44,
       "priority": 1
     },
     {
@@ -5245,6 +7387,60 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_61.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_61.json",
+      "totalVerses": 44,
+      "missingHi": 44,
+      "missingEn": 44,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_152.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_152.json",
+      "totalVerses": 44,
+      "missingHi": 44,
+      "missingEn": 44,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_178.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_178.json",
+      "totalVerses": 44,
+      "missingHi": 44,
+      "missingEn": 44,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_304.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_304.json",
+      "totalVerses": 44,
+      "missingHi": 44,
+      "missingEn": 44,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_332.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_332.json",
+      "totalVerses": 44,
+      "missingHi": 44,
+      "missingEn": 44,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_365.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_365.json",
+      "totalVerses": 44,
+      "missingHi": 44,
+      "missingEn": 44,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_112.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_112.json",
@@ -5260,6 +7456,15 @@
       "totalVerses": 44,
       "missingHi": 44,
       "missingEn": 44,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_376.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_376.json",
+      "totalVerses": 45,
+      "missingHi": 45,
+      "missingEn": 45,
       "priority": 1
     },
     {
@@ -5338,6 +7543,69 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_167.json",
       "bookId": "narada_purana",
       "chapter": "chapter_167.json",
+      "totalVerses": 45,
+      "missingHi": 45,
+      "missingEn": 45,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_38.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_38.json",
+      "totalVerses": 45,
+      "missingHi": 45,
+      "missingEn": 45,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_54.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_54.json",
+      "totalVerses": 45,
+      "missingHi": 45,
+      "missingEn": 45,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_57.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_57.json",
+      "totalVerses": 45,
+      "missingHi": 45,
+      "missingEn": 45,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_172.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_172.json",
+      "totalVerses": 45,
+      "missingHi": 45,
+      "missingEn": 45,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_326.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_326.json",
+      "totalVerses": 45,
+      "missingHi": 45,
+      "missingEn": 45,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_345.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_345.json",
+      "totalVerses": 45,
+      "missingHi": 45,
+      "missingEn": 45,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_373.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_373.json",
       "totalVerses": 45,
       "missingHi": 45,
       "missingEn": 45,
@@ -5443,6 +7711,114 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_8.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_8.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_14.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_14.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_17.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_17.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_25.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_25.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_28.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_28.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_30.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_30.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_58.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_58.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_299.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_299.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_319.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_319.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_324.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_324.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_341.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_341.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_347.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_347.json",
+      "totalVerses": 46,
+      "missingHi": 46,
+      "missingEn": 46,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_37.json",
       "bookId": "devi_bhagavata_purana",
       "chapter": "chapter_37.json",
@@ -5506,12 +7882,57 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_142.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_142.json",
+      "totalVerses": 47,
+      "missingHi": 47,
+      "missingEn": 47,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_394.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_394.json",
+      "totalVerses": 47,
+      "missingHi": 47,
+      "missingEn": 47,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_404.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_404.json",
+      "totalVerses": 47,
+      "missingHi": 47,
+      "missingEn": 47,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_415.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_415.json",
+      "totalVerses": 47,
+      "missingHi": 47,
+      "missingEn": 47,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_39.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_39.json",
       "totalVerses": 47,
       "missingHi": 47,
       "missingEn": 47,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_239.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_239.json",
+      "totalVerses": 48,
+      "missingHi": 48,
+      "missingEn": 48,
       "priority": 1
     },
     {
@@ -5605,6 +8026,51 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_53.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_53.json",
+      "totalVerses": 48,
+      "missingHi": 48,
+      "missingEn": 48,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_76.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_76.json",
+      "totalVerses": 48,
+      "missingHi": 48,
+      "missingEn": 48,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_305.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_305.json",
+      "totalVerses": 48,
+      "missingHi": 48,
+      "missingEn": 48,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_339.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_339.json",
+      "totalVerses": 48,
+      "missingHi": 48,
+      "missingEn": 48,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_406.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_406.json",
+      "totalVerses": 48,
+      "missingHi": 48,
+      "missingEn": 48,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_14.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_14.json",
@@ -5626,6 +8092,24 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_44.json",
       "bookId": "agni_purana",
       "chapter": "chapter_44.json",
+      "totalVerses": 49,
+      "missingHi": 49,
+      "missingEn": 49,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_280.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_280.json",
+      "totalVerses": 49,
+      "missingHi": 49,
+      "missingEn": 49,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_366.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_366.json",
       "totalVerses": 49,
       "missingHi": 49,
       "missingEn": 49,
@@ -5803,6 +8287,33 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_60.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_60.json",
+      "totalVerses": 49,
+      "missingHi": 49,
+      "missingEn": 49,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_165.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_165.json",
+      "totalVerses": 49,
+      "missingHi": 49,
+      "missingEn": 49,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_405.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_405.json",
+      "totalVerses": 49,
+      "missingHi": 49,
+      "missingEn": 49,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_7.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_7.json",
@@ -5818,6 +8329,15 @@
       "totalVerses": 49,
       "missingHi": 49,
       "missingEn": 49,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_320.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_320.json",
+      "totalVerses": 50,
+      "missingHi": 50,
+      "missingEn": 50,
       "priority": 1
     },
     {
@@ -5911,12 +8431,66 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_75.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_75.json",
+      "totalVerses": 50,
+      "missingHi": 50,
+      "missingEn": 50,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_121.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_121.json",
+      "totalVerses": 50,
+      "missingHi": 50,
+      "missingEn": 50,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_309.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_309.json",
+      "totalVerses": 50,
+      "missingHi": 50,
+      "missingEn": 50,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_364.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_364.json",
+      "totalVerses": 50,
+      "missingHi": 50,
+      "missingEn": 50,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_407.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_407.json",
+      "totalVerses": 50,
+      "missingHi": 50,
+      "missingEn": 50,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_24.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_24.json",
       "totalVerses": 50,
       "missingHi": 50,
       "missingEn": 50,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_255.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_255.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
       "priority": 1
     },
     {
@@ -6073,6 +8647,123 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_7.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_7.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_15.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_15.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_18.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_18.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_34.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_34.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_43.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_43.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_44.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_44.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_186.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_186.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_191.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_191.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_199.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_199.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_320.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_320.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_330.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_330.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_355.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_355.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_417.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_417.json",
+      "totalVerses": 51,
+      "missingHi": 51,
+      "missingEn": 51,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_114.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_114.json",
@@ -6103,6 +8794,24 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_38.json",
       "bookId": "agni_purana",
       "chapter": "chapter_38.json",
+      "totalVerses": 52,
+      "missingHi": 52,
+      "missingEn": 52,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_275.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_275.json",
+      "totalVerses": 52,
+      "missingHi": 52,
+      "missingEn": 52,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_283.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_283.json",
       "totalVerses": 52,
       "missingHi": 52,
       "missingEn": 52,
@@ -6208,6 +8917,60 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_29.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_29.json",
+      "totalVerses": 52,
+      "missingHi": 52,
+      "missingEn": 52,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_42.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_42.json",
+      "totalVerses": 52,
+      "missingHi": 52,
+      "missingEn": 52,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_92.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_92.json",
+      "totalVerses": 52,
+      "missingHi": 52,
+      "missingEn": 52,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_158.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_158.json",
+      "totalVerses": 52,
+      "missingHi": 52,
+      "missingEn": 52,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_422.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_422.json",
+      "totalVerses": 52,
+      "missingHi": 52,
+      "missingEn": 52,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_425.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_425.json",
+      "totalVerses": 52,
+      "missingHi": 52,
+      "missingEn": 52,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_28.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_28.json",
@@ -6229,6 +8992,15 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_33.json",
       "bookId": "agni_purana",
       "chapter": "chapter_33.json",
+      "totalVerses": 53,
+      "missingHi": 53,
+      "missingEn": 53,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_299.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_299.json",
       "totalVerses": 53,
       "missingHi": 53,
       "missingEn": 53,
@@ -6334,12 +9106,66 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_26.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_26.json",
+      "totalVerses": 53,
+      "missingHi": 53,
+      "missingEn": 53,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_74.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_74.json",
+      "totalVerses": 53,
+      "missingHi": 53,
+      "missingEn": 53,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_83.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_83.json",
+      "totalVerses": 53,
+      "missingHi": 53,
+      "missingEn": 53,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_195.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_195.json",
+      "totalVerses": 53,
+      "missingHi": 53,
+      "missingEn": 53,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_379.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_379.json",
+      "totalVerses": 53,
+      "missingHi": 53,
+      "missingEn": 53,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/skanda_purana/chapter_30.json",
       "bookId": "skanda_purana",
       "chapter": "chapter_30.json",
       "totalVerses": 53,
       "missingHi": 53,
       "missingEn": 53,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_257.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_257.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
       "priority": 1
     },
     {
@@ -6418,6 +9244,78 @@
       "relPath": "public/data/scriptures/matsya_purana/chapter_244.json",
       "bookId": "matsya_purana",
       "chapter": "chapter_244.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_49.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_49.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_68.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_68.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_128.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_128.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_296.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_296.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_325.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_325.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_343.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_343.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_358.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_358.json",
+      "totalVerses": 54,
+      "missingHi": 54,
+      "missingEn": 54,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_376.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_376.json",
       "totalVerses": 54,
       "missingHi": 54,
       "missingEn": 54,
@@ -6562,6 +9460,33 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_115.json",
       "bookId": "narada_purana",
       "chapter": "chapter_115.json",
+      "totalVerses": 55,
+      "missingHi": 55,
+      "missingEn": 55,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_95.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_95.json",
+      "totalVerses": 55,
+      "missingHi": 55,
+      "missingEn": 55,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_338.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_338.json",
+      "totalVerses": 55,
+      "missingHi": 55,
+      "missingEn": 55,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_398.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_398.json",
       "totalVerses": 55,
       "missingHi": 55,
       "missingEn": 55,
@@ -6730,6 +9655,60 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_41.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_41.json",
+      "totalVerses": 56,
+      "missingHi": 56,
+      "missingEn": 56,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_293.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_293.json",
+      "totalVerses": 56,
+      "missingHi": 56,
+      "missingEn": 56,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_403.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_403.json",
+      "totalVerses": 56,
+      "missingHi": 56,
+      "missingEn": 56,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_409.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_409.json",
+      "totalVerses": 56,
+      "missingHi": 56,
+      "missingEn": 56,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_289.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_289.json",
+      "totalVerses": 57,
+      "missingHi": 57,
+      "missingEn": 57,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_339.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_339.json",
+      "totalVerses": 57,
+      "missingHi": 57,
+      "missingEn": 57,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_65.json",
       "bookId": "devi_bhagavata_purana",
       "chapter": "chapter_65.json",
@@ -6805,6 +9784,42 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_143.json",
       "bookId": "narada_purana",
       "chapter": "chapter_143.json",
+      "totalVerses": 57,
+      "missingHi": 57,
+      "missingEn": 57,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_50.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_50.json",
+      "totalVerses": 57,
+      "missingHi": 57,
+      "missingEn": 57,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_183.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_183.json",
+      "totalVerses": 57,
+      "missingHi": 57,
+      "missingEn": 57,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_294.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_294.json",
+      "totalVerses": 57,
+      "missingHi": 57,
+      "missingEn": 57,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_318.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_318.json",
       "totalVerses": 57,
       "missingHi": 57,
       "missingEn": 57,
@@ -6982,12 +9997,39 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_52.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_52.json",
+      "totalVerses": 58,
+      "missingHi": 58,
+      "missingEn": 58,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_187.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_187.json",
+      "totalVerses": 58,
+      "missingHi": 58,
+      "missingEn": 58,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_11.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_11.json",
       "totalVerses": 58,
       "missingHi": 58,
       "missingEn": 58,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_381.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_381.json",
+      "totalVerses": 59,
+      "missingHi": 59,
+      "missingEn": 59,
       "priority": 1
     },
     {
@@ -7093,6 +10135,15 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_204.json",
       "bookId": "narada_purana",
       "chapter": "chapter_204.json",
+      "totalVerses": 59,
+      "missingHi": 59,
+      "missingEn": 59,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_374.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_374.json",
       "totalVerses": 59,
       "missingHi": 59,
       "missingEn": 59,
@@ -7243,6 +10294,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_308.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_308.json",
+      "totalVerses": 60,
+      "missingHi": 60,
+      "missingEn": 60,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/agni_purana/chapter_95.json",
       "bookId": "agni_purana",
       "chapter": "chapter_95.json",
@@ -7372,6 +10432,33 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_161.json",
       "bookId": "narada_purana",
       "chapter": "chapter_161.json",
+      "totalVerses": 61,
+      "missingHi": 61,
+      "missingEn": 61,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_13.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_13.json",
+      "totalVerses": 61,
+      "missingHi": 61,
+      "missingEn": 61,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_346.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_346.json",
+      "totalVerses": 61,
+      "missingHi": 61,
+      "missingEn": 61,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_421.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_421.json",
       "totalVerses": 61,
       "missingHi": 61,
       "missingEn": 61,
@@ -7510,6 +10597,24 @@
       "totalVerses": 62,
       "missingHi": 62,
       "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_69.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_69.json",
+      "totalVerses": 62,
+      "missingHi": 62,
+      "missingEn": 62,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_140.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_140.json",
+      "totalVerses": 62,
+      "missingHi": 62,
+      "missingEn": 62,
       "priority": 1
     },
     {
@@ -7669,6 +10774,51 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_163.json",
       "bookId": "narada_purana",
       "chapter": "chapter_163.json",
+      "totalVerses": 63,
+      "missingHi": 63,
+      "missingEn": 63,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_87.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_87.json",
+      "totalVerses": 63,
+      "missingHi": 63,
+      "missingEn": 63,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_133.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_133.json",
+      "totalVerses": 63,
+      "missingHi": 63,
+      "missingEn": 63,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_169.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_169.json",
+      "totalVerses": 63,
+      "missingHi": 63,
+      "missingEn": 63,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_177.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_177.json",
+      "totalVerses": 63,
+      "missingHi": 63,
+      "missingEn": 63,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_349.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_349.json",
       "totalVerses": 63,
       "missingHi": 63,
       "missingEn": 63,
@@ -7837,6 +10987,24 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/agni_purana/chapter_236.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_236.json",
+      "totalVerses": 65,
+      "missingHi": 65,
+      "missingEn": 65,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_279.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_279.json",
+      "totalVerses": 65,
+      "missingHi": 65,
+      "missingEn": 65,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/brahma_purana/chapter_35.json",
       "bookId": "brahma_purana",
       "chapter": "chapter_35.json",
@@ -7936,6 +11104,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_84.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_84.json",
+      "totalVerses": 65,
+      "missingHi": 65,
+      "missingEn": 65,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/skanda_purana/chapter_35.json",
       "bookId": "skanda_purana",
       "chapter": "chapter_35.json",
@@ -7948,6 +11125,15 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_76.json",
       "bookId": "agni_purana",
       "chapter": "chapter_76.json",
+      "totalVerses": 66,
+      "missingHi": 66,
+      "missingEn": 66,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_343.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_343.json",
       "totalVerses": 66,
       "missingHi": 66,
       "missingEn": 66,
@@ -8062,9 +11248,54 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_63.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_63.json",
+      "totalVerses": 66,
+      "missingHi": 66,
+      "missingEn": 66,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_90.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_90.json",
+      "totalVerses": 66,
+      "missingHi": 66,
+      "missingEn": 66,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_348.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_348.json",
+      "totalVerses": 66,
+      "missingHi": 66,
+      "missingEn": 66,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/agni_purana/chapter_75.json",
       "bookId": "agni_purana",
       "chapter": "chapter_75.json",
+      "totalVerses": 67,
+      "missingHi": 67,
+      "missingEn": 67,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_253.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_253.json",
+      "totalVerses": 67,
+      "missingHi": 67,
+      "missingEn": 67,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_288.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_288.json",
       "totalVerses": 67,
       "missingHi": 67,
       "missingEn": 67,
@@ -8152,6 +11383,24 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_135.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_135.json",
+      "totalVerses": 67,
+      "missingHi": 67,
+      "missingEn": 67,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_227.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_227.json",
+      "totalVerses": 68,
+      "missingHi": 68,
+      "missingEn": 68,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_15.json",
       "bookId": "devi_bhagavata_purana",
       "chapter": "chapter_15.json",
@@ -8218,6 +11467,24 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_183.json",
       "bookId": "narada_purana",
       "chapter": "chapter_183.json",
+      "totalVerses": 68,
+      "missingHi": 68,
+      "missingEn": 68,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_71.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_71.json",
+      "totalVerses": 68,
+      "missingHi": 68,
+      "missingEn": 68,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_120.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_120.json",
       "totalVerses": 68,
       "missingHi": 68,
       "missingEn": 68,
@@ -8341,6 +11608,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_351.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_351.json",
+      "totalVerses": 69,
+      "missingHi": 69,
+      "missingEn": 69,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/skanda_purana/chapter_6.json",
       "bookId": "skanda_purana",
       "chapter": "chapter_6.json",
@@ -8353,6 +11629,15 @@
       "relPath": "public/data/scriptures/agni_purana/chapter_78.json",
       "bookId": "agni_purana",
       "chapter": "chapter_78.json",
+      "totalVerses": 70,
+      "missingHi": 70,
+      "missingEn": 70,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_241.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_241.json",
       "totalVerses": 70,
       "missingHi": 70,
       "missingEn": 70,
@@ -8398,6 +11683,15 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_175.json",
       "bookId": "narada_purana",
       "chapter": "chapter_175.json",
+      "totalVerses": 70,
+      "missingHi": 70,
+      "missingEn": 70,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_334.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_334.json",
       "totalVerses": 70,
       "missingHi": 70,
       "missingEn": 70,
@@ -8488,6 +11782,15 @@
       "relPath": "public/data/scriptures/narada_purana/chapter_158.json",
       "bookId": "narada_purana",
       "chapter": "chapter_158.json",
+      "totalVerses": 71,
+      "missingHi": 71,
+      "missingEn": 71,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_336.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_336.json",
       "totalVerses": 71,
       "missingHi": 71,
       "missingEn": 71,
@@ -8665,12 +11968,48 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_55.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_55.json",
+      "totalVerses": 73,
+      "missingHi": 73,
+      "missingEn": 73,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_181.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_181.json",
+      "totalVerses": 73,
+      "missingHi": 73,
+      "missingEn": 73,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_419.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_419.json",
+      "totalVerses": 73,
+      "missingHi": 73,
+      "missingEn": 73,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/skanda_purana/chapter_19.json",
       "bookId": "skanda_purana",
       "chapter": "chapter_19.json",
       "totalVerses": 73,
       "missingHi": 73,
       "missingEn": 73,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_351.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_351.json",
+      "totalVerses": 74,
+      "missingHi": 74,
+      "missingEn": 74,
       "priority": 1
     },
     {
@@ -8815,6 +12154,15 @@
       "totalVerses": 75,
       "missingHi": 75,
       "missingEn": 75,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_285.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_285.json",
+      "totalVerses": 76,
+      "missingHi": 76,
+      "missingEn": 76,
       "priority": 1
     },
     {
@@ -9007,6 +12355,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/agni_purana/chapter_363.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_363.json",
+      "totalVerses": 80,
+      "missingHi": 80,
+      "missingEn": 80,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/matsya_purana/chapter_146.json",
       "bookId": "matsya_purana",
       "chapter": "chapter_146.json",
@@ -9106,6 +12463,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_86.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_86.json",
+      "totalVerses": 81,
+      "missingHi": 81,
+      "missingEn": 81,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/vishnu_purana/chapter_154.json",
       "bookId": "vishnu_purana",
       "chapter": "chapter_154.json",
@@ -9169,6 +12535,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_70.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_70.json",
+      "totalVerses": 83,
+      "missingHi": 83,
+      "missingEn": 83,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/skanda_purana/chapter_29.json",
       "bookId": "skanda_purana",
       "chapter": "chapter_29.json",
@@ -9223,6 +12598,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/agni_purana/chapter_258.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_258.json",
+      "totalVerses": 85,
+      "missingHi": 85,
+      "missingEn": 85,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_237.json",
       "bookId": "devi_bhagavata_purana",
       "chapter": "chapter_237.json",
@@ -9256,6 +12640,15 @@
       "totalVerses": 85,
       "missingHi": 85,
       "missingEn": 85,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_260.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_260.json",
+      "totalVerses": 86,
+      "missingHi": 86,
+      "missingEn": 86,
       "priority": 1
     },
     {
@@ -9409,6 +12802,15 @@
       "totalVerses": 87,
       "missingHi": 87,
       "missingEn": 0,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_91.json",
+      "bookId": "shrimad_bhagavata_purana",
+      "chapter": "chapter_91.json",
+      "totalVerses": 87,
+      "missingHi": 87,
+      "missingEn": 87,
       "priority": 1
     },
     {
@@ -9862,6 +13264,15 @@
       "priority": 1
     },
     {
+      "relPath": "public/data/scriptures/agni_purana/chapter_360.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_360.json",
+      "totalVerses": 96,
+      "missingHi": 96,
+      "missingEn": 96,
+      "priority": 1
+    },
+    {
       "relPath": "public/data/scriptures/brahma_purana/chapter_39.json",
       "bookId": "brahma_purana",
       "chapter": "chapter_39.json",
@@ -9958,6 +13369,15 @@
       "totalVerses": 98,
       "missingHi": 98,
       "missingEn": 98,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/agni_purana/chapter_259.json",
+      "bookId": "agni_purana",
+      "chapter": "chapter_259.json",
+      "totalVerses": 99,
+      "missingHi": 99,
+      "missingEn": 99,
       "priority": 1
     },
     {
