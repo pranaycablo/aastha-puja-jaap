@@ -1,54 +1,9 @@
 {
-  "generatedAt": "2026-12-26T09:35:19.271Z",
-  "totalPendingTranslationChapters": 1271,
-  "totalPendingMissingHi": 173221,
-  "totalPendingMissingEn": 151959,
+  "generatedAt": "2026-12-26T09:36:15.490Z",
+  "totalPendingTranslationChapters": 1266,
+  "totalPendingMissingHi": 173171,
+  "totalPendingMissingEn": 151909,
   "nextBatchPreview": [
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_88.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_88.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_196.json",
-      "bookId": "devi_bhagavata_purana",
-      "chapter": "chapter_196.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_308.json",
-      "bookId": "devi_bhagavata_purana",
-      "chapter": "chapter_308.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_57.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_57.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_104.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_104.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
     {
       "relPath": "public/data/scriptures/garuda_purana/chapter_121.json",
       "bookId": "garuda_purana",
@@ -93,54 +48,54 @@
       "missingHi": 10,
       "missingEn": 10,
       "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_301.json",
+      "bookId": "devi_bhagavata_purana",
+      "chapter": "chapter_301.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_97.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_97.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_153.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_153.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_198.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_198.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_211.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_211.json",
+      "totalVerses": 11,
+      "missingHi": 11,
+      "missingEn": 11,
+      "priority": 1
     }
   ],
   "queue": [
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_88.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_88.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_196.json",
-      "bookId": "devi_bhagavata_purana",
-      "chapter": "chapter_196.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_308.json",
-      "bookId": "devi_bhagavata_purana",
-      "chapter": "chapter_308.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_57.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_57.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_104.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_104.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
     {
       "relPath": "public/data/scriptures/garuda_purana/chapter_121.json",
       "bookId": "garuda_purana",
