@@ -1013,7 +1013,10 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
       trimmedName !== 'भक्त' &&
       trimmedName.toLowerCase() !== 'devotee'
   );
-  const hasDob = Boolean(userProfile.dob && userProfile.dob.trim().length > 0);
+  const trimmedDob = (userProfile.dob || '').trim();
+  const parsedDobMoolank = trimmedDob ? calculateMoolank(trimmedDob) : 0;
+  const parsedDobBhagyank = trimmedDob ? calculateBhagyank(trimmedDob) : 0;
+  const hasDob = Boolean(parsedDobMoolank > 0 && parsedDobBhagyank > 0);
   const isPersonalized = Boolean(userProfile.isProfileSet && hasName && hasDob);
 
   const cleanName = hasName ? userProfile.name.trim() : 'साधक';

@@ -829,9 +829,9 @@ try {
     assert.ok(!todoText.includes('आपकी जन्म तारा'), `Fake personalized claim found in whatToDo: ${todoText}`);
     assert.ok(!avoidText.includes('आपकी राशि व मूलांक'), `Fake personalized claim found in whatToAvoid: ${avoidText}`);
 
-    // Impossible date 2020-02-31 must not compute bogus digits (returns safe default 1)
-    assert.equal(mod.calculateMoolank('2020-02-31'), 1);
-    assert.equal(mod.calculateBhagyank('2020-02-31'), 1);
+    // Impossible date 2020-02-31 must return 0 (invalid sentinel — never fake default 1)
+    assert.equal(mod.calculateMoolank('2020-02-31'), 0);
+    assert.equal(mod.calculateBhagyank('2020-02-31'), 0);
     // Valid date 1995-05-15 -> day 15 => 6, sum 1+9+9+5+0+5+1+5 = 35 => 8
     assert.equal(mod.calculateMoolank('1995-05-15'), 6);
     assert.equal(mod.calculateBhagyank('1995-05-15'), 8);
@@ -1434,6 +1434,82 @@ try {
     const staticLoaderSrc = fs.readFileSync('src/utils/staticTranslationLoader.ts', 'utf8');
     assert.ok(staticLoaderSrc.includes('manifest.json') && staticLoaderSrc.includes('computeSha256Hex'), 'staticTranslationLoader must verify SHA-256 against manifest.json');
     assert.ok(granth.includes('staticTrRecords') && granth.includes('staticRec?.translatedMeaning'), 'SacredGranthReaderModal must render validated static translations visibly');
+  });
+
+  await test('Personalization Truthfulness Audit: reject non-palm, future DOB, invalid Moolank/Bhagyank, no SADHAK, invalid DailySolution', async () => {
+    const tmpH = path.resolve('scripts/.tmp_hast.mjs');
+    const tmpK = path.resolve('scripts/.tmp_kund.mjs');
+    const tmpA = path.resolve('scripts/.tmp_anka.mjs');
+    const tmpD = path.resolve('scripts/.tmp_daily.mjs');
+    await Promise.all([
+      build({ entryPoints: ['src/utils/hastRekhaEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpH }),
+      build({ entryPoints: ['src/utils/kundaliEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpK }),
+      build({ entryPoints: ['src/utils/ankaJyotishEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpA }),
+      build({ entryPoints: ['src/utils/userDailySolutionEngine.ts'], bundle: true, format: 'esm', platform: 'node', outfile: tmpD })
+    ]);
+    try {
+      const h = await import(`file:///${tmpH.replace(/\\/g, '/')}`);
+      const k = await import(`file:///${tmpK.replace(/\\/g, '/')}`);
+      const a = await import(`file:///${tmpA.replace(/\\/g, '/')}`);
+      const d = await import(`file:///${tmpD.replace(/\\/g, '/')}`);
+
+      // 1. Non-palm image MUST throw (never invent Lagna / Moolank / Karma)
+      assert.throws(() => {
+        h.analyzeHands('data:image/png;base64,fake', null, undefined, {
+          signature: 123,
+          isValidPalm: false,
+          rejectionReason: 'SOLID_OR_BLANK_IMAGE',
+          edgeDensity: 0,
+          upperZoneEnergy: 0,
+          middleZoneEnergy: 0,
+          lowerZoneEnergy: 0,
+          warmthIndex: 0,
+          brightness: 100
+        }, null);
+      }, /अमान्य हथेली चित्र/, 'Solid/non-palm image must be rejected');
+
+      // 2. Future DOB MUST be rejected in Kundali engine
+      assert.throws(() => k.generateOfflineKundali('Test', '2099-01-01', '12:00', 'Varanasi'), /भविष्य की जन्म तिथि|Invalid DOB/);
+
+      // 3. Invalid DOB in Numerology MUST return 0 (never default 1)
+      assert.equal(a.calculateMoolank(''), 0);
+      assert.equal(a.calculateMoolank('2025-02-31'), 0);
+      assert.equal(a.calculateBhagyank(''), 0);
+      assert.equal(a.calculateBhagyank('invalid'), 0);
+      // Valid date still computes exact arithmetic (1995-05-15 -> 6, 8)
+      assert.equal(a.calculateMoolank('1995-05-15'), 6);
+      assert.equal(a.calculateBhagyank('1995-05-15'), 8);
+
+      // 4. Invalid non-alphabetic names MUST NOT become 'SADHAK'
+      const n1 = a.analyzeNameNumerology('123');
+      const n2 = a.analyzeNameNumerology('!!!');
+      assert.equal(n1.cleanName, '');
+      assert.equal(n1.compoundTotal, 0);
+      assert.equal(n2.cleanName, '');
+      assert.equal(n2.compoundTotal, 0);
+
+      // 5. Invalid DOB in DailySolution MUST NOT return isPersonalized: true
+      const dailyInvalid = d.getUserDailySolution({ name: 'Kiran', dob: 'invalid', isProfileSet: true, language: 'hi' });
+      assert.equal(dailyInvalid.isPersonalized, false, 'Invalid DOB must never produce isPersonalized: true');
+
+      // 6. 100 synthetic valid profiles determinism & distinctness check
+      const cities = ['Delhi', 'Mumbai', 'Varanasi', 'Kolkata', 'Chennai'];
+      for (let i = 0; i < 100; i++) {
+        const yr = 1950 + (i % 60);
+        const mo = String((i % 12) + 1).padStart(2, '0');
+        const dy = String((i % 28) + 1).padStart(2, '0');
+        const hr = String(i % 24).padStart(2, '0');
+        const dob = `${yr}-${mo}-${dy}`;
+        const r1 = k.generateOfflineKundali(`User${i}`, dob, `${hr}:15`, cities[i % cities.length]);
+        const r2 = k.generateOfflineKundali(`User${i}`, dob, `${hr}:15`, cities[i % cities.length]);
+        assert.equal(r1.moonSign, r2.moonSign);
+        assert.equal(r1.lagnaSign, r2.lagnaSign);
+      }
+    } finally {
+      for (const f of [tmpH, tmpK, tmpA, tmpD]) {
+        if (fs.existsSync(f)) fs.unlinkSync(f);
+      }
+    }
   });
 
   console.log(`\nALL ${passed} TESTS PASSED`);

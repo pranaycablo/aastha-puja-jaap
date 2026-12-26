@@ -31,6 +31,7 @@ export interface KundaliAnalysis {
   birthTime: string;
   birthPlace: string;
   coordinates: { lat: number; lng: number };
+  isBirthPlaceFallback?: boolean;
   lagnaSign: string;
   lagnaLord: string;
   lagnaNumber: number; // 1 to 12
@@ -212,18 +213,104 @@ export const KNOWN_CITIES: Record<string, { lat: number; lng: number }> = {
   'लुधियाना': { lat: 30.9010, lng: 75.8573 },
   'ludhiana': { lat: 30.9010, lng: 75.8573 },
   'अमृतसर': { lat: 31.6340, lng: 74.8723 },
-  'amritsar': { lat: 31.6340, lng: 74.8723 }
+  'amritsar': { lat: 31.6340, lng: 74.8723 },
+  'नॉएडा': { lat: 28.5355, lng: 77.3910 },
+  'नोएडा': { lat: 28.5355, lng: 77.3910 },
+  'noida': { lat: 28.5355, lng: 77.3910 },
+  'गुरुग्राम': { lat: 28.4595, lng: 77.0266 },
+  'गुड़गांव': { lat: 28.4595, lng: 77.0266 },
+  'gurgaon': { lat: 28.4595, lng: 77.0266 },
+  'gurugram': { lat: 28.4595, lng: 77.0266 },
+  'गाजियाबाद': { lat: 28.6692, lng: 77.4538 },
+  'ghaziabad': { lat: 28.6692, lng: 77.4538 },
+  'फरीदाबाद': { lat: 28.4089, lng: 77.3178 },
+  'faridabad': { lat: 28.4089, lng: 77.3178 },
+  'मेरठ': { lat: 28.9845, lng: 77.7064 },
+  'meerut': { lat: 28.9845, lng: 77.7064 },
+  'गोरखपुर': { lat: 26.7606, lng: 83.3732 },
+  'gorakhpur': { lat: 26.7606, lng: 83.3732 },
+  'बरेली': { lat: 28.3670, lng: 79.4304 },
+  'bareilly': { lat: 28.3670, lng: 79.4304 },
+  'अलीगढ़': { lat: 27.8974, lng: 78.0880 },
+  'aligarh': { lat: 27.8974, lng: 78.0880 },
+  'झांसी': { lat: 25.4484, lng: 78.5685 },
+  'jhansi': { lat: 25.4484, lng: 78.5685 },
+  'ग्वालियर': { lat: 26.2183, lng: 78.1828 },
+  'gwalior': { lat: 26.2183, lng: 78.1828 },
+  'जबलपुर': { lat: 23.1815, lng: 79.9864 },
+  'jabalpur': { lat: 23.1815, lng: 79.9864 },
+  'कोटा': { lat: 25.2138, lng: 75.8648 },
+  'kota': { lat: 25.2138, lng: 75.8648 },
+  'अजमेर': { lat: 26.4499, lng: 74.6399 },
+  'ajmer': { lat: 26.4499, lng: 74.6399 },
+  'बीकानेर': { lat: 28.0229, lng: 73.3119 },
+  'bikaner': { lat: 28.0229, lng: 73.3119 },
+  'जमशेदपुर': { lat: 22.8046, lng: 86.2029 },
+  'jamshedpur': { lat: 22.8046, lng: 86.2029 },
+  'धनबाद': { lat: 23.7957, lng: 86.4304 },
+  'dhanbad': { lat: 23.7957, lng: 86.4304 },
+  'मुजफ्फरपुर': { lat: 26.1197, lng: 85.3910 },
+  'muzaffarpur': { lat: 26.1197, lng: 85.3910 },
+  'राजकोट': { lat: 22.3039, lng: 70.8022 },
+  'rajkot': { lat: 22.3039, lng: 70.8022 },
+  'थाणे': { lat: 19.2183, lng: 72.9781 },
+  'thane': { lat: 19.2183, lng: 72.9781 },
+  'तिरुपति': { lat: 13.6288, lng: 79.4192 },
+  'tirupati': { lat: 13.6288, lng: 79.4192 },
+  'विशाखापट्टनम': { lat: 17.6868, lng: 83.2185 },
+  'visakhapatnam': { lat: 17.6868, lng: 83.2185 },
+  'vizag': { lat: 17.6868, lng: 83.2185 },
+  'विजयवाड़ा': { lat: 16.5062, lng: 80.6480 },
+  'vijayawada': { lat: 16.5062, lng: 80.6480 },
+  'कोयंबटूर': { lat: 11.0168, lng: 76.9558 },
+  'coimbatore': { lat: 11.0168, lng: 76.9558 },
+  'मदुरै': { lat: 9.9252, lng: 78.1198 },
+  'madurai': { lat: 9.9252, lng: 78.1198 },
+  'मैसूर': { lat: 12.2958, lng: 76.6394 },
+  'mysuru': { lat: 12.2958, lng: 76.6394 },
+  'mysore': { lat: 12.2958, lng: 76.6394 },
+  'तिरुवनंतपुरम': { lat: 8.5241, lng: 76.9366 },
+  'trivandrum': { lat: 8.5241, lng: 76.9366 },
+  'शिमला': { lat: 31.1048, lng: 77.1734 },
+  'shimla': { lat: 31.1048, lng: 77.1734 },
+  'जम्मू': { lat: 32.7266, lng: 74.8570 },
+  'jammu': { lat: 32.7266, lng: 74.8570 },
+  'श्रीनगर': { lat: 34.0837, lng: 74.7973 },
+  'srinagar': { lat: 34.0837, lng: 74.7973 },
+  'लंदन': { lat: 51.5074, lng: -0.1278 },
+  'london': { lat: 51.5074, lng: -0.1278 },
+  'dubai': { lat: 25.2048, lng: 55.2708 },
+  'दुबई': { lat: 25.2048, lng: 55.2708 },
+  'singapore': { lat: 1.3521, lng: 103.8198 },
+  'new york': { lat: 40.7128, lng: -74.0060 },
+  'kathmandu': { lat: 27.7172, lng: 85.3240 },
+  'काठमांडू': { lat: 27.7172, lng: 85.3240 }
 };
 
-export function lookupCityCoordinates(placeName: string): { lat: number; lng: number } {
-  if (!placeName) return { lat: 25.3176, lng: 82.9739 }; // Default: Varanasi Kashi (Meridian of India)
+function matchCityKey(placeName: string): string | null {
+  if (!placeName) return null;
   const norm = placeName.toLowerCase().trim();
-  for (const [key, coords] of Object.entries(KNOWN_CITIES)) {
-    if (norm.includes(key)) {
-      return coords;
-    }
+  const keys = Object.keys(KNOWN_CITIES).sort((a, b) => b.length - a.length);
+  for (const key of keys) {
+    // Match exact string or full word boundary so 'patna' never matches inside 'visakhapatnam'
+    if (norm === key) return key;
+    const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(`(?:^|[\\s,./()\\-])${escaped}(?:$|[\\s,./()\\-])`, 'i');
+    if (re.test(norm)) return key;
   }
-  return { lat: 25.3176, lng: 82.9739 };
+  return null;
+}
+
+export function isCityInDatabase(placeName: string): boolean {
+  return matchCityKey(placeName) !== null;
+}
+
+export function lookupCityCoordinates(placeName: string): { lat: number; lng: number } {
+  const key = matchCityKey(placeName);
+  if (key && KNOWN_CITIES[key]) {
+    return KNOWN_CITIES[key];
+  }
+  return { lat: 25.3176, lng: 82.9739 }; // Default: Varanasi Kashi (Meridian of India)
 }
 
 const RAD = Math.PI / 180;
@@ -338,12 +425,45 @@ const TITHI_NAMES_HI = [
   'एकादशी', 'द्वादशी', 'त्रयोदशी', 'चतुर्दशी', 'अमावस्या'
 ];
 
+const TITHI_NAMES_EN = [
+  'Pratipada', 'Dwitiya', 'Tritiya', 'Chaturthi', 'Panchami',
+  'Shashthi', 'Saptami', 'Ashtami', 'Navami', 'Dashami',
+  'Ekadashi', 'Dwadashi', 'Trayodashi', 'Chaturdashi', 'Purnima',
+  'Pratipada', 'Dwitiya', 'Tritiya', 'Chaturthi', 'Panchami',
+  'Shashthi', 'Saptami', 'Ashtami', 'Navami', 'Dashami',
+  'Ekadashi', 'Dwadashi', 'Trayodashi', 'Chaturdashi', 'Amavasya'
+];
+
+const MASA_NAMES_HI = [
+  'चैत्र', 'वैशाख', 'ज्येष्ठ', 'आषाढ़', 'श्रावण', 'भाद्रपद',
+  'आश्विन', 'कार्तिक', 'मार्गशीर्ष', 'पौष', 'माघ', 'फाल्गुन'
+];
+
+const MASA_NAMES_EN = [
+  'Chaitra', 'Vaishakha', 'Jyeshtha', 'Ashadha', 'Shravana', 'Bhadrapada',
+  'Ashwin', 'Kartika', 'Margashirsha', 'Pausha', 'Magha', 'Phalguna'
+];
+
+const WEEKDAY_NAMES_HI = ['रविवार', 'सोमवार', 'मंगलवार', 'बुधवार', 'गुरुवार', 'शुक्रवार', 'शनिवार'];
+const WEEKDAY_NAMES_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
 export function computeRealPanchang(date: Date = new Date()): {
-  tithiFullHi: string;
+  vikramSamvat: number;
+  masaHi: string;
+  masaEn: string;
   pakshaHi: string;
+  pakshaEn: string;
+  tithiNameHi: string;
+  tithiNameEn: string;
+  tithiFullHi: string;
+  tithiFullEn: string;
+  weekdayHi: string;
+  weekdayEn: string;
   nakshatraHi: string;
   sunRashiHi: string;
   moonRashiHi: string;
+  sanatanDateHi: string;
+  sanatanDateEn: string;
 } {
   const utHours = date.getUTCHours() + date.getUTCMinutes() / 60 + date.getUTCSeconds() / 3600;
   const jd = toJulianDay(date.getUTCFullYear(), date.getUTCMonth() + 1, date.getUTCDate(), utHours);
@@ -356,16 +476,55 @@ export function computeRealPanchang(date: Date = new Date()): {
 
   const elongation = posMod(moonTrop - sunTrop, 360);
   const tithiIdx = Math.floor(elongation / 12);
-  const pakshaHi = tithiIdx < 15 ? 'शुक्ल पक्ष' : 'कृष्ण पक्ष';
-  const tithiName = TITHI_NAMES_HI[tithiIdx] || 'शुभ तिथि';
+  const isShukla = tithiIdx < 15;
+  const pakshaHi = isShukla ? 'शुक्ल पक्ष' : 'कृष्ण पक्ष';
+  const pakshaEn = isShukla ? 'Shukla Paksha' : 'Krishna Paksha';
+  const tithiNameHi = TITHI_NAMES_HI[tithiIdx] || 'प्रतिपदा';
+  const tithiNameEn = TITHI_NAMES_EN[tithiIdx] || 'Pratipada';
   const nakIdx = Math.floor((moonNir / 360) * 27);
 
+  // Estimate preceding Amavasya JD (synodic month ≈ 29.530588853 days)
+  const daysSinceAmavasya = (elongation / 360) * 29.530588853;
+  const T_amavasya = (jd - daysSinceAmavasya - 2451545.0) / 36525.0;
+  const sunNirAmavasya = posMod(getSunTropicalLong(T_amavasya) - getLahiriAyanamsa(T_amavasya), 360);
+  // Amanta month index: Meena (11) Amavasya starts Chaitra (0)
+  const amantaIdx = (Math.floor(sunNirAmavasya / 30) + 1) % 12;
+  // Purnimanta (North Indian) advances by +1 month during Krishna Paksha
+  const masaIdx = isShukla ? amantaIdx : (amantaIdx + 1) % 12;
+  const masaHi = MASA_NAMES_HI[masaIdx] || 'पौष';
+  const masaEn = MASA_NAMES_EN[masaIdx] || 'Pausha';
+
+  // Vikram Samvat transitions on Chaitra Shukla Pratipada (approx late March / early April)
+  const gYear = date.getFullYear();
+  const gMonth = date.getMonth() + 1;
+  const vikramSamvat = gMonth <= 3 && masaIdx >= 9 ? gYear + 56 : gYear + 57;
+
+  // IST weekday for authentic Indian civil day
+  const istDate = new Date(date.getTime() + 5.5 * 3600 * 1000);
+  const dow = istDate.getUTCDay();
+  const weekdayHi = WEEKDAY_NAMES_HI[dow] || 'रविवार';
+  const weekdayEn = WEEKDAY_NAMES_EN[dow] || 'Sunday';
+
+  const tithiFullHi = `${pakshaHi} ${tithiNameHi}`;
+  const tithiFullEn = `${pakshaEn} ${tithiNameEn}`;
+
   return {
-    tithiFullHi: `${pakshaHi} ${tithiName}`,
+    vikramSamvat,
+    masaHi,
+    masaEn,
     pakshaHi,
+    pakshaEn,
+    tithiNameHi,
+    tithiNameEn,
+    tithiFullHi,
+    tithiFullEn,
+    weekdayHi,
+    weekdayEn,
     nakshatraHi: NAKSHATRAS[nakIdx]?.name || NAKSHATRAS[0].name,
     sunRashiHi: ZODIAC_SIGNS[Math.floor(sunNir / 30)]?.nameHi || ZODIAC_SIGNS[0].nameHi,
-    moonRashiHi: ZODIAC_SIGNS[Math.floor(moonNir / 30)]?.nameHi || ZODIAC_SIGNS[0].nameHi
+    moonRashiHi: ZODIAC_SIGNS[Math.floor(moonNir / 30)]?.nameHi || ZODIAC_SIGNS[0].nameHi,
+    sanatanDateHi: `विक्रम संवत् ${vikramSamvat} • ${masaHi} मास • ${tithiFullHi} • दिन ${weekdayHi}`,
+    sanatanDateEn: `Vikram Samvat ${vikramSamvat} • ${masaEn} Masa • ${tithiFullEn} • ${weekdayEn}`
   };
 }
 
@@ -374,29 +533,75 @@ function parseDobYMD(dobString: string): { year: number; month: number; day: num
   const sep = clean.includes('/') ? '/' : '-';
   const parts = clean.split(sep).map((p) => parseInt(p, 10));
   if (parts.length === 3 && !parts.some((n) => Number.isNaN(n))) {
-    if (parts[0] > 1000) {
-      return { year: parts[0], month: parts[1], day: parts[2] };
+    const parsed =
+      parts[0] > 1000
+        ? { year: parts[0], month: parts[1], day: parts[2] }
+        : { year: parts[2], month: parts[1], day: parts[0] };
+    if (
+      parsed.year >= 1900 &&
+      parsed.year <= 2100 &&
+      parsed.month >= 1 &&
+      parsed.month <= 12 &&
+      parsed.day >= 1 &&
+      parsed.day <= 31
+    ) {
+      // Calendar-exact date check + reject future birth dates (e.g. 2099-01-01)
+      const checkDate = new Date(Date.UTC(parsed.year, parsed.month - 1, parsed.day));
+      const nowUtc = new Date();
+      const todayUtc = Date.UTC(nowUtc.getUTCFullYear(), nowUtc.getUTCMonth(), nowUtc.getUTCDate());
+      if (
+        checkDate.getUTCFullYear() === parsed.year &&
+        checkDate.getUTCMonth() === parsed.month - 1 &&
+        checkDate.getUTCDate() === parsed.day
+      ) {
+        if (checkDate.getTime() > todayUtc) {
+          throw new Error('भविष्य की जन्म तिथि मान्य नहीं है (Future DOB is invalid).');
+        }
+        return parsed;
+      }
     }
-    return { year: parts[2], month: parts[1], day: parts[0] };
   }
-  return { year: 2000, month: 1, day: 1 };
+  throw new Error('अमान्य जन्म तिथि (Invalid DOB format) — कृपया सही YYYY-MM-DD दर्ज करें।');
 }
 
 export function generateOfflineKundali(
   name: string,
-  dobString: string = new Date().toISOString().split('T')[0],
-  timeString: string = '06:00',
-  placeString: string = 'वाराणसी (काशी)'
+  dobString: string,
+  timeString: string,
+  placeString: string
 ): KundaliAnalysis {
+  if (!dobString || !dobString.trim()) {
+    throw new Error('जन्म तिथि (DOB) आवश्यक है — कृपया सही जन्म तिथि दर्ज करें।');
+  }
+  if (!placeString || !placeString.trim()) {
+    throw new Error('जन्म स्थान (Birth Place) आवश्यक है — कृपया सही जन्म स्थान दर्ज करें।');
+  }
+  const safeTime = timeString && timeString.trim() ? timeString.trim() : '12:00';
   const { year, month, day } = parseDobYMD(dobString);
 
-  const timeParts = timeString.split(':');
-  const hour = parseInt(timeParts[0] || '6', 10);
-  const minute = parseInt(timeParts[1] || '0', 10);
+  const timeParts = safeTime.split(':');
+  const rawHour = parseInt(timeParts[0] ?? '12', 10);
+  const rawMinute = parseInt(timeParts[1] ?? '0', 10);
+  const hour = Number.isNaN(rawHour) || rawHour < 0 || rawHour > 23 ? 12 : rawHour;
+  const minute = Number.isNaN(rawMinute) || rawMinute < 0 || rawMinute > 59 ? 0 : rawMinute;
 
-  // Geographic coordinates & IST -> UT conversion (IST = UTC + 5:30)
+  // Geographic coordinates & dynamic timezone offset (5.5h for India, 5.75h for Nepal, accurate common zones)
   const coords = lookupCityCoordinates(placeString);
-  const utHours = hour + minute / 60 - 5.5;
+  const isBirthPlaceFallback = !isCityInDatabase(placeString);
+  const normPlace = placeString.toLowerCase();
+  let tzOffsetHours: number;
+  if (normPlace.includes('kathmandu') || normPlace.includes('nepal') || normPlace.includes('pokhara')) {
+    tzOffsetHours = 5.75;
+  } else if (normPlace.includes('singapore')) {
+    tzOffsetHours = 8.0;
+  } else if (normPlace.includes('dubai') || normPlace.includes('uae') || normPlace.includes('abu dhabi')) {
+    tzOffsetHours = 4.0;
+  } else if (coords.lng >= 68.0 && coords.lng <= 97.5 && coords.lat >= 6.0 && coords.lat <= 37.5) {
+    tzOffsetHours = 5.5;
+  } else {
+    tzOffsetHours = Math.round((coords.lng / 15) * 2) / 2;
+  }
+  const utHours = hour + minute / 60 - tzOffsetHours;
   const jd = toJulianDay(year, month, day, utHours);
   const T = (jd - 2451545.0) / 36525.0;
 
@@ -617,8 +822,10 @@ export function generateOfflineKundali(
       ? 'शनि साढ़ेसाती द्वितीय चरण (शिखर — हनुमान व शनि साधना आवश्यक)'
       : diffTransitSatMoon === 1
       ? 'शनि साढ़ेसाती तृतीय चरण (अस्त — क्रमिक राहत)'
-      : diffTransitSatMoon === 3 || diffTransitSatMoon === 9
-      ? 'शनि ढैय्या का प्रभाव (मंगलवार/शनिवार उपाय करें)'
+      : diffTransitSatMoon === 3
+      ? 'शनि ढैय्या (कंटक शनि — चतुर्थ भाव गोचर, उपाय आवश्यक)'
+      : diffTransitSatMoon === 7
+      ? 'शनि ढैय्या (अष्टम शनि — अष्टम भाव गोचर, सतर्कता व उपाय आवश्यक)'
       : 'शनि गोचर अनुकूल (साढ़ेसाती मुक्त)';
 
   const hasGuruChandal = jupHouse === rahuH;
@@ -631,12 +838,16 @@ export function generateOfflineKundali(
     });
   }
 
-  const hasPitraDosh = sunHouse === rahuH || sunHouse === saturnH;
+  const hasSunRahu = sunHouse === rahuH;
+  const hasSunSaturn = sunHouse === saturnH;
+  const hasPitraDosh = hasSunRahu || hasSunSaturn;
   if (hasPitraDosh) {
     yogas.push({
-      nameHi: 'सूर्य-राहु पितृ प्रभाव',
+      nameHi: hasSunRahu ? 'सूर्य-राहु पितृ प्रभाव' : 'सूर्य-शनि संघर्ष योग (पितृ प्रभाव)',
       type: 'in-auspicious',
-      descriptionHi: 'सूर्य पर राहु अथवा शनि की छाया।',
+      descriptionHi: hasSunRahu
+        ? 'सूर्य व राहु की एक ही भाव में युति।'
+        : 'सूर्य व शनि की एक ही भाव में युति।',
       effectsHi: 'पिता से वैचारिक दूरी व सरकारी कार्यों में विलंब। सूर्य अर्घ्य व पीपल सेवा से निवृत्ति।'
     });
   }
@@ -646,7 +857,12 @@ export function generateOfflineKundali(
     .filter((p) => [6, 8, 12].includes(p.house) || p.isRetrograde)
     .map((p) => p.hindiName);
 
-  const favorablePlanetText = `${lagnaSign.lordHi} (लग्नेश) व ${moonSign.lordHi} (राशि स्वामी)`;
+  const cleanLagnaLord = lagnaSign.lordHi.replace('बृहस्पति', 'गुरु').replace('चन्द्रमा', 'चन्द्र');
+  const cleanMoonLord = moonSign.lordHi.replace('बृहस्पति', 'गुरु').replace('चन्द्रमा', 'चन्द्र');
+  const favorablePlanetText =
+    cleanLagnaLord === cleanMoonLord
+      ? `${lagnaSign.lordHi} (लग्नेश एवं राशि स्वामी)`
+      : `${lagnaSign.lordHi} (लग्नेश) व ${moonSign.lordHi} (राशि स्वामी)`;
   const challengingPlanetText = isManglik
     ? `मंगल (मांगलिक भाव ${marsH})`
     : hasKaalSarp
@@ -679,14 +895,16 @@ export function generateOfflineKundali(
       benefits: 'मानसिक शांति, निर्णय क्षमता, माता का सुख व अनिद्रा/तनाव निवारण।'
     },
     'मंगल': {
-      title: isManglik ? `मांगलिक दोष (भाव ${marsH}) शांति व हनुमान साधना` : 'मंगल बल व ऋण मुक्ति हेतु हनुमान साधना',
+      title: isManglik ? `मांगलिक ऊर्जा संतुलन (भाव ${marsH}) व हनुमान साधना` : 'साहस, उत्साह व मंगल बल हेतु हनुमान साधना',
       deity: 'संकटमोचन श्री हनुमान जी',
       timing: 'मंगलवार सायं काल',
       vessel: 'मिट्टी अथवा तांबे का दीपक',
       ingredients: 'चमेली का तेल, सिंदूर, गुड़-चना व लाल पुष्प',
       procedure: 'हनुमान चालीसा का पाठ व "ॐ क्रां क्रीं क्रौं सः भौमाय नमः" की 1 माला जपें।',
       timeframe: '21 मंगलवार',
-      benefits: 'मांगलिक दोष शांति, दांपत्य सामंजस्य, भूमि-भवन लाभ व शत्रु विजय।'
+      benefits: isManglik
+        ? 'मांगलिक ऊर्जा का सकारात्मक संतुलन, दांपत्य सामंजस्य, आत्मबल व भूमि-भवन उन्नति।'
+        : 'उत्साह, साहस, आत्मविश्वास, नेतृत्व क्षमता व भूमि-भवन उन्नति।'
     },
     'बुध': {
       title: 'बुध व वाणी-व्यापार वृद्धि हेतु गणपति दूर्वा साधना',
@@ -726,7 +944,9 @@ export function generateOfflineKundali(
       ingredients: 'सरसों का तेल, काले तिल, काली उड़द व नीले पुष्प',
       procedure: 'पीपल के नीचे सरसों तेल का दीपक जलाएं और "ॐ शं शनैश्चराय नमः" की 1 माला जपें।',
       timeframe: '11 या 21 शनिवार',
-      benefits: 'साढ़ेसाती/ढैय्या से रक्षा, कार्यक्षेत्र में स्थिरता व आकस्मिक बाधाओं से बचाव।'
+      benefits: sadeSatiStatus.includes('मुक्त')
+        ? 'कर्मक्षेत्र में धैर्य, अनुशासन, न्यायप्रियता व दीर्घकालिक स्थिरता।'
+        : 'साढ़ेसाती/ढैय्या अवधि में मानसिक धैर्य, सुरक्षा, कर्मबल व स्थिर प्रगति।'
     },
     'राहु': {
       title: hasKaalSarp ? `${kaalSarpType} निवारण हेतु राहु-शिव साधना` : 'राहु छाया व भ्रम निवारण हेतु भैरव/शिव आराधना',
@@ -736,7 +956,9 @@ export function generateOfflineKundali(
       ingredients: 'बिल्वपत्र, काले तिल, जौ व चन्दन',
       procedure: 'शिवलिंग पर जल में काले तिल डालकर चढ़ाएं व "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः" जपें।',
       timeframe: '18 शनिवार',
-      benefits: 'कालसर्प/राहु दोष शांति, भ्रम-चिंता से मुक्ति व आकस्मिक रुकावटों का नाश।'
+      benefits: hasKaalSarp
+        ? 'कालसर्प ऊर्जा का संतुलन, मानसिक स्पष्टता, एकाग्रता व प्रगति के नए अवसर।'
+        : 'मानसिक स्पष्टता, शांत निर्णय क्षमता, एकाग्रता व सकारात्मक प्रगति।'
     },
     'केतु': {
       title: 'केतु संतुलन व आध्यात्मिक रक्षा हेतु गणपति-भैरव उपासना',
@@ -746,14 +968,21 @@ export function generateOfflineKundali(
       ingredients: 'सफेद-काला तिल, गुड़ व कुशा',
       procedure: '"ॐ स्रां स्रीं स्रौं सः केतवे नमः" का जप करें व श्वान को रोटी दें।',
       timeframe: '11 मंगलवार',
-      benefits: 'गुप्त शत्रु रक्षा, मानसिक स्पष्टता व मोक्षकारी आध्यात्मिक उन्नति।'
+      benefits: 'आंतरिक संतुलन, मानसिक स्पष्टता, सहज ज्ञान व आध्यात्मिक उन्नति।'
     }
   };
 
   const remedies: KundaliAnalysis['remedies'] = [];
   const addedKeys = new Set<string>();
+  const PLANET_KEY_ALIASES: Record<string, string> = {
+    'बृहस्पति': 'गुरु',
+    'चन्द्र': 'चन्द्रमा',
+    'चंद्र': 'चन्द्रमा',
+    'चंद्रमा': 'चन्द्रमा',
+  };
   const pushPlanetRemedy = (planetHi: string) => {
-    const clean = planetHi.trim();
+    const raw = (planetHi || '').trim();
+    const clean = PLANET_KEY_ALIASES[raw] || raw;
     if (!addedKeys.has(clean) && PLANET_REMEDY_MAP[clean]) {
       addedKeys.add(clean);
       remedies.push(PLANET_REMEDY_MAP[clean]);
@@ -782,6 +1011,7 @@ export function generateOfflineKundali(
     birthTime: timeString,
     birthPlace: placeString,
     coordinates: coords,
+    isBirthPlaceFallback,
     lagnaSign: lagnaSign.nameHi,
     lagnaLord: lagnaSign.lordHi,
     lagnaNumber,
