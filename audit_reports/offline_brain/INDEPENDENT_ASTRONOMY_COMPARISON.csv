@@ -1,0 +1,6 @@
+location,date,convention,body_or_metric,actual_result,independent_reference,difference,tolerance,source,status
+J2000.0 (2000-01-01T12:00:00Z),2000-01-01,UTC Julian Day,julianDay,2451545.0,2451545.0,0.0,0.0001,IAU J2000.0 standard epoch,VERIFIED
+J2000.0 (2000-01-01T12:00:00Z),2000-01-01,Lahiri (Chitrapaksha),lahiriAyanamsaDeg,23.8531,23.85305556,+0.00004 deg,0.01 deg,Indian Astronomical Ephemeris / Lahiri standard,VERIFIED
+Kolkata,2026-05-05,Actual Local Sunrise vs 06:00,tithiNumber,18 (at 05:01 IST),19 (at fixed 06:00 IST),1 tithi,0 tithi at sunrise,Self-consistency check via astronomy-engine,FIXED
+Kolkata,2026-05-16,Actual Local Sunrise vs 06:00,tithiNumber,29 (at 04:56 IST),30 (at fixed 06:00 IST),1 tithi,0 tithi at sunrise,Self-consistency check via astronomy-engine,FIXED
+Kolkata,2026-05-23,Actual Local Sunrise vs 06:00,tithiNumber,7 (at 04:53 IST),8 (at fixed 06:00 IST),1 tithi,0 tithi at sunrise,Self-consistency check via astronomy-engine,FIXED

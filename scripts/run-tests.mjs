@@ -1243,7 +1243,7 @@ try {
 
     // Sanatan date fields calculated & rendered
     assert.ok(kundaliSrc.includes('vikramSamvat') && kundaliSrc.includes('MASA_NAMES_HI') && kundaliSrc.includes('sanatanDateHi'), 'computeRealPanchang must compute Vikram Samvat & Masa');
-    assert.ok(dailySrc.includes('sanatanDateHi: realPanchang.sanatanDateHi'), 'Daily solution must expose sanatanDateHi');
+    assert.ok(dailySrc.includes('sanatanDateHi:') && dailySrc.includes('offlinePanchang.tithiName'), 'Daily solution must expose sanatanDateHi from offlinePanchangEngine');
     assert.ok(dailySrc.includes('dailyColorEn') && dailySrc.includes('watchBeltEn'), 'Wearing guide must expose English fields');
     assert.ok(aajUi.includes('guidance.sanatanDateHi') && aajUi.includes('data-no-translit="true"'), 'AajKaDinModal must render Sanatan date & protect mantra');
     assert.ok(!aajUi.includes('unlock personalized astrology & moolank'), 'AajKaDinModal must not use moolank in EN');
@@ -1578,17 +1578,39 @@ try {
       // 2b. Summer solstice early sunrise (< 05:30 IST / 00:00 UTC) must still compute all daytime windows
       const kolSummer = panch.computeOfflinePanchang({ year: 2026, month: 6, day: 21, latitude: 22.5726, longitude: 88.3639, timezoneOffsetHours: 5.5 });
       assert.ok(kolSummer.rahuKaal && kolSummer.gulikaKaal && kolSummer.yamaganda && kolSummer.abhijitMuhurta && kolSummer.brahmaMuhurta, 'Early summer sunrise in Kolkata must compute all muhurta windows');
+      assert.ok(kolSummer.sampledAtActualSunrise && kolSummer.tithiWindow && kolSummer.nakshatraWindow && kolSummer.yogaWindow && kolSummer.karanaWindow, 'Sunrise Panchang must include exact limb start/end windows');
+      assert.ok(kolSummer.sunriseTithiContinuity && kolSummer.atSunrise && kolSummer.atCurrentTime, 'Must separate sunrise vs current-time Panchang and report continuity');
 
-      // 3. Kundali birthTimeKnown integration
+      // 2c. Fixed 06:00 vs Actual Sunrise bug regression check (Kolkata 2026-05-05 / 2026-05-16 / 2026-05-23)
+      for (const [m, dDay, expectedSrTithi, expected06Tithi] of [[5, 5, 18, 19], [5, 16, 29, 30], [5, 23, 7, 8]]) {
+        const fixed06 = new Date(Date.UTC(2026, m - 1, dDay, 6, 0, 0) - 5.5 * 3600000);
+        const res = panch.computeOfflinePanchang({ year: 2026, month: m, day: dDay, latitude: 22.5726, longitude: 88.3639, timezoneOffsetHours: 5.5, atUtcDate: fixed06 });
+        assert.equal(res.atSunrise.tithiNumber, expectedSrTithi, `Kolkata 2026-05-${dDay} sunrise Tithi must be ${expectedSrTithi}`);
+        assert.equal(res.atCurrentTime.tithiNumber, expected06Tithi, `Kolkata 2026-05-${dDay} 06:00 Tithi must be ${expected06Tithi}`);
+      }
+
+      // 3. Kundali birthTimeKnown & honesty integration
       const kNoTime = k.generateOfflineKundali('TestUser', '1995-05-15', '', 'Delhi');
       const kWithTime = k.generateOfflineKundali('TestUser', '1995-05-15', '06:00', 'Delhi');
       assert.equal(kNoTime.birthTimeKnown, false, 'Empty birth time must set birthTimeKnown: false');
+      assert.equal(kNoTime.lagnaNumber, 0, 'Unknown birth time must NOT return confirmed Lagna number');
+      assert.equal(kNoTime.houses.length, 0, 'Unknown birth time must NOT return confirmed houses');
+      assert.ok(kNoTime.lagnaSign.includes('अज्ञात'), 'Unknown birth time lagnaSign must clearly indicate uncertainty');
       assert.equal(kWithTime.birthTimeKnown, true, 'Valid birth time must set birthTimeKnown: true');
+      assert.ok(kWithTime.lagnaNumber >= 1 && kWithTime.lagnaNumber <= 12, 'Known birth time must return valid Lagna');
+      assert.equal(kWithTime.houses.length, 12, 'Known birth time must return 12 houses');
 
-      // 4. DailySolution invalid/future DOB must return dayScorePercent === 0
-      const dailyFuture = d.getUserDailySolution({ name: 'Kiran', dob: '2099-01-01', isProfileSet: true, language: 'hi' });
+      // 4. DailySolution missing birthPlace & future DOB honesty + zero fake percentages
+      const dailyNoPlace = d.getUserDailySolution({ name: 'Kiran', dob: '1995-05-15', isProfileSet: true, language: 'hi' });
+      assert.equal(dailyNoPlace.isPersonalized, false, 'Missing birthPlace must NOT produce isPersonalized: true');
+      assert.equal(dailyNoPlace.dayScorePercent, 0, 'Must never show artificial dayScorePercent');
+      const dailyFuture = d.getUserDailySolution({ name: 'Kiran', dob: '2099-01-01', birthPlace: 'Delhi', isProfileSet: true, language: 'hi' });
       assert.equal(dailyFuture.isPersonalized, false);
       assert.equal(dailyFuture.dayScorePercent, 0, 'Unpersonalized/future DOB must never show fake dayScorePercent > 0');
+
+      // 4b. HastRekhaSection error propagation check
+      const hrUi = fs.readFileSync(path.resolve('src/components/HastRekhaSection.tsx'), 'utf8');
+      assert.ok(hrUi.includes('catch (err)') && hrUi.includes('err.message'), 'HastRekhaSection must propagate actual analyzeHands error message');
 
       // 5. Hast Rekha honest PALM_LANDMARK_MODEL_NOT_INSTALLED error
       assert.throws(() => {

@@ -1,0 +1,7 @@
+scenario,name,dob,birthTime,birthPlace,expectedPersonalized,expectedBirthTimeKnown,expectedLagnaState,actualResult
+Valid complete profile,TestUser,1995-05-15,06:00,Delhi,true,true,CONFIRMED (1..12),PASS
+Valid DOB + missing time,TestUser,1995-05-15,,Delhi,true (moon/date level only),false,UNCERTAIN (lagnaNumber=0; houses=[]),PASS
+Valid DOB + missing birthplace,Kiran,1995-05-15,,,false,false,UNCONFIRMED (birthPlace required),PASS
+Future DOB (2099-01-01),Kiran,2099-01-01,12:00,Delhi,false,N/A,REJECTED (throws / dayScorePercent=0),PASS
+Invalid DOB (2025-02-31),Kiran,2025-02-31,12:00,Delhi,false,N/A,REJECTED (Moolank/Bhagyank=0),PASS
+Invalid name (123 / !!!),123,1995-05-15,,Delhi,false,N/A,NO SADHAK FALLBACK (cleanName=''),PASS

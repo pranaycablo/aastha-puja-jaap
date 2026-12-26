@@ -26,6 +26,7 @@ export interface VedicYogaItem {
 }
 
 import { parseValidatedBirthTime } from './birthInputValidator';
+import { resolveOfflineCity } from '../data/offlineCityDatabase';
 
 export interface KundaliAnalysis {
   birthTimeKnown?: boolean;
@@ -590,12 +591,17 @@ export function generateOfflineKundali(
   const hour = Number.isNaN(rawHour) || rawHour < 0 || rawHour > 23 ? 12 : rawHour;
   const minute = Number.isNaN(rawMinute) || rawMinute < 0 || rawMinute > 59 ? 0 : rawMinute;
 
-  // Geographic coordinates & dynamic timezone offset (5.5h for India, 5.75h for Nepal, accurate common zones)
-  const coords = lookupCityCoordinates(placeString);
-  const isBirthPlaceFallback = !isCityInDatabase(placeString);
+  // Geographic coordinates & dynamic timezone offset via offlineCityDatabase
+  const resolvedCity = resolveOfflineCity(placeString);
+  const coords = resolvedCity
+    ? { lat: resolvedCity.latitude, lng: resolvedCity.longitude }
+    : lookupCityCoordinates(placeString);
+  const isBirthPlaceFallback = !resolvedCity && !isCityInDatabase(placeString);
   const normPlace = placeString.toLowerCase();
   let tzOffsetHours: number;
-  if (normPlace.includes('kathmandu') || normPlace.includes('nepal') || normPlace.includes('pokhara')) {
+  if (resolvedCity) {
+    tzOffsetHours = resolvedCity.standardOffsetHours;
+  } else if (normPlace.includes('kathmandu') || normPlace.includes('nepal') || normPlace.includes('pokhara')) {
     tzOffsetHours = 5.75;
   } else if (normPlace.includes('singapore')) {
     tzOffsetHours = 8.0;
@@ -1018,10 +1024,10 @@ export function generateOfflineKundali(
     coordinates: coords,
     birthTimeKnown,
     isBirthPlaceFallback,
-    lagnaSign: lagnaSign.nameHi,
-    lagnaLord: lagnaSign.lordHi,
-    lagnaNumber,
-    lagnaDegree,
+    lagnaSign: birthTimeKnown ? lagnaSign.nameHi : 'जन्म समय अज्ञात — लग्न अनिश्चित',
+    lagnaLord: birthTimeKnown ? lagnaSign.lordHi : '—',
+    lagnaNumber: birthTimeKnown ? lagnaNumber : 0,
+    lagnaDegree: birthTimeKnown ? lagnaDegree : 0,
     moonSign: moonSign.nameHi,
     moonSignLord: moonSign.lordHi,
     sunSign: sunSign.nameHi,
@@ -1029,7 +1035,7 @@ export function generateOfflineKundali(
     charan,
     nakshatraLordHi,
     ayanamsaDegree: Number(ayanamsaDegree.toFixed(2)),
-    houses,
+    houses: birthTimeKnown ? houses : [],
     planets,
     vimshottariDasha: {
       birthOpeningDasha: `${nakshatraLordHi} महादशा`,
