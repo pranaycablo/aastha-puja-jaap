@@ -1,0 +1,26 @@
+{
+  "updatedAt": "2026-12-25T13:41:10.921Z",
+  "repository": "pranaycablo/aastha-puja-jaap",
+  "manifestSha256": "91a21614a9daee5f3f3e5812d6dcd60bb2def83f0621db75b57cf66a46567f9d",
+  "totalBooks": 76,
+  "totalChapters": 475,
+  "totalVerses": 118978,
+  "completeVerifiedBooks": 6,
+  "partialBooks": 42,
+  "sampleBooks": 28,
+  "emptyBooks": 0,
+  "realHindiTranslations": 13227,
+  "realEnglishTranslations": 30991,
+  "bothTranslated": 13226,
+  "neitherTranslated": 87986,
+  "factoryCompletedChapters": 18,
+  "factoryTotalGrossVerses": 1614,
+  "translationFactoryGrossHi": 7806,
+  "translationFactoryGrossEn": 7815,
+  "pendingQueueChapters": 5,
+  "processedThisRun": [
+    "public/data/scriptures/agni_purana/chapter_3.json",
+    "public/data/scriptures/padma_purana/chapter_3.json",
+    "public/data/scriptures/manusmriti_complete/chapter_8.json"
+  ]
+}

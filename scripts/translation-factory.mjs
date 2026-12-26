@@ -26,16 +26,43 @@ function writeJsonAtomic(absPath, obj) {
   fs.renameSync(tmpPath, absPath);
 }
 
+function collectVerses(j) {
+  if (Array.isArray(j.shlokas) && j.shlokas.length > 0) return j.shlokas;
+  if (Array.isArray(j.sections) && j.sections.length > 0) {
+    const out = [];
+    for (const s of j.sections) {
+      if (Array.isArray(s?.verses)) {
+        for (const v of s.verses) out.push(v);
+      }
+    }
+    return out;
+  }
+  return [];
+}
+
+function isPlaceholderEnglish(en, sk) {
+  const t = String(en || '').trim();
+  if (!t || t === sk) return true;
+  return /^(Mahabharata|Valmiki Ramayana|Ramayana|Rigveda|Yajurveda|Samaveda|Atharvaveda)\b.*\b(Shloka|Verse)\s+[\d.-]+/i.test(t);
+}
+
 async function translateText(text, tl) {
   const cacheKey = `${tl}:${sha1Short(text)}`;
   if (memCache.has(cacheKey)) return memCache.get(cacheKey);
 
-  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=sa&tl=${tl}&dt=t&q=${encodeURIComponent(text)}`;
+  // Use POST body to eliminate HTTP 414 URI Too Long on long Sanskrit verses
+  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=sa&tl=${tl}&dt=t`;
+  const body = `q=${encodeURIComponent(text)}`;
   const backoffs = [0, 700, 1800, 3500];
   for (let attempt = 0; attempt < backoffs.length; attempt++) {
     if (backoffs[attempt] > 0) await new Promise((r) => setTimeout(r, backoffs[attempt]));
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+        body,
+        signal: AbortSignal.timeout(15000)
+      });
       if (res.status === 429 || res.status === 503) continue;
       if (!res.ok) return null;
       const data = await res.json();
@@ -61,7 +88,7 @@ async function processFile(relPath) {
     return { relPath, hiAdded: 0, enAdded: 0 };
   }
   const j = JSON.parse(fs.readFileSync(abs, 'utf8'));
-  const list = Array.isArray(j.shlokas) ? j.shlokas : [];
+  const list = collectVerses(j);
   let hiAdded = 0;
   let enAdded = 0;
 
@@ -71,7 +98,7 @@ async function processFile(relPath) {
     const sk = String(v.sanskrit || '').trim();
     if (!sk) continue;
     const needsHi = !v.hindi || !v.hindi.trim() || v.hindi.trim() === sk;
-    const needsEn = !v.english || !v.english.trim();
+    const needsEn = isPlaceholderEnglish(v.english, sk);
     if (needsHi || needsEn) jobs.push({ v, sk, needsHi, needsEn });
   }
 

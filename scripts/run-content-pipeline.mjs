@@ -46,7 +46,11 @@ function discoverTranslationQueue() {
       } catch {
         continue;
       }
-      const list = Array.isArray(j.shlokas) ? j.shlokas : [];
+      const list = Array.isArray(j.shlokas) && j.shlokas.length > 0
+        ? j.shlokas
+        : Array.isArray(j.sections)
+          ? j.sections.flatMap((s) => (Array.isArray(s?.verses) ? s.verses : []))
+          : [];
       if (list.length === 0) continue;
 
       let missingHi = 0;
@@ -55,7 +59,14 @@ function discoverTranslationQueue() {
         const sk = String(v.sanskrit || '').trim();
         if (!sk) continue;
         if (!v.hindi || !v.hindi.trim() || v.hindi.trim() === sk) missingHi++;
-        if (!v.english || !v.english.trim()) missingEn++;
+        const en = String(v.english || '').trim();
+        if (
+          !en ||
+          en === sk ||
+          /^(Mahabharata|Valmiki Ramayana|Ramayana|Rigveda|Yajurveda|Samaveda|Atharvaveda)\b.*\b(Shloka|Verse)\s+[\d.-]+/i.test(en)
+        ) {
+          missingEn++;
+        }
       }
 
       // Skip already-attempted stub chapters or chapters already >=95% processed with <=5 stubborn verses
