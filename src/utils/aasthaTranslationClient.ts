@@ -33,7 +33,7 @@ const TRANSLATOR_BASE_URL = (
   ''
 ).replace(/\/$/, '');
 
-const IN_FLIGHT_PAGE_REQUESTS = new Map<string, Promise<PageVerseTranslation[]>>();
+const IN_FLIGHT_PAGE_REQUESTS = new Map<string, Promise<PageVerseTranslation[] | null>>();
 const MEMORY_PAGE_CACHE = new Map<string, PageVerseTranslation[]>();
 
 export function isIndependentTranslatorConfigured(): boolean {
