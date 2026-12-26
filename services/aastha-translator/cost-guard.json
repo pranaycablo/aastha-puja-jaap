@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-26",
+  "FREE_ONLY_MODE": true,
+  "ALLOW_PAID_API": false,
+  "ALLOW_PAID_INFERENCE": false,
+  "ALLOW_AUTO_UPGRADE": false,
+  "ALLOW_AUTO_BILLING": false,
+  "authorizedIncrementalBudgetUSD": 0,
+  "dailyFreeQuotaLimit": 5000,
+  "enforcement": "Hard application-level guard. Paid external providers and paid inference cannot activate unless explicit owner approval flips FREE_ONLY_MODE=false AND ALLOW_PAID_API=true."
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-26",
+  "description": "Canonical mapping of all 16 Aastha : Puja Jaap supported languages to AI4Bharat IndicTrans2 (FLORES-200), Meta NLLB-200, ISO-639-1, and script Unicode ranges.",
+  "languages": {
+    "sa": {
+      "name": "Sanskrit",
+      "nativeName": "संस्कृतम्",
+      "iso639_1": "sa",
+      "flores200": "san_Deva",
+      "nllb200": "san_Deva",
+      "script": "Devanagari",
+      "scriptRegex": "[\\u0900-\\u097F]",
+      "indicTrans2Supported": true,
+      "isSourceDefault": true
+    },
+    "hi": {
+      "name": "Hindi",
+      "nativeName": "हिन्दी",
+      "iso639_1": "hi",
+      "flores200": "hin_Deva",
+      "nllb200": "hin_Deva",
+      "script": "Devanagari",
+      "scriptRegex": "[\\u0900-\\u097F]",
+      "indicTrans2Supported": true
+    },
+    "en": {
+      "name": "English",
+      "nativeName": "English",
+      "iso639_1": "en",
+      "flores200": "eng_Latn",
+      "nllb200": "eng_Latn",
+      "script": "Latin",
+      "scriptRegex": "[A-Za-z]",
+      "indicTrans2Supported": true,
+      "modelNote": "Uses indictrans2-indic-en-1B (or dist-200M) for direct sa->en"
+    },
+    "bn": {
+      "name": "Bengali",
+      "nativeName": "বাংলা",
+      "iso639_1": "bn",
+      "flores200": "ben_Beng",
+      "nllb200": "ben_Beng",
+      "script": "Bengali",
+      "scriptRegex": "[\\u0980-\\u09FF]",
+      "indicTrans2Supported": true
+    },
+    "as": {
+      "name": "Assamese",
+      "nativeName": "অসমীয়া",
+      "iso639_1": "as",
+      "flores200": "asm_Beng",
+      "nllb200": "asm_Beng",
+      "script": "Bengali-Assamese",
+      "scriptRegex": "[\\u0980-\\u09FF]",
+      "indicTrans2Supported": true
+    },
+    "ne": {
+      "name": "Nepali",
+      "nativeName": "नेपाली",
+      "iso639_1": "ne",
+      "flores200": "npi_Deva",
+      "nllb200": "npi_Deva",
+      "script": "Devanagari",
+      "scriptRegex": "[\\u0900-\\u097F]",
+      "indicTrans2Supported": true
+    },
+    "mai": {
+      "name": "Maithili",
+      "nativeName": "मैथिली",
+      "iso639_1": "mai",
+      "flores200": "mai_Deva",
+      "nllb200": "mai_Deva",
+      "script": "Devanagari",
+      "scriptRegex": "[\\u0900-\\u097F]",
+      "indicTrans2Supported": true
+    },
+    "kok": {
+      "name": "Konkani",
+      "nativeName": "कोंकणी",
+      "iso639_1": "kok",
+      "flores200": "gom_Deva",
+      "nllb200": "gom_Deva",
+      "script": "Devanagari",
+      "scriptRegex": "[\\u0900-\\u097F]",
+      "indicTrans2Supported": true
+    },
+    "mr": {
+      "name": "Marathi",
+      "nativeName": "मराठी",
+      "iso639_1": "mr",
+      "flores200": "mar_Deva",
+      "nllb200": "mar_Deva",
+      "script": "Devanagari",
+      "scriptRegex": "[\\u0900-\\u097F]",
+      "indicTrans2Supported": true
+    },
+    "gu": {
+      "name": "Gujarati",
+      "nativeName": "ગુજરાતી",
+      "iso639_1": "gu",
+      "flores200": "guj_Gujr",
+      "nllb200": "guj_Gujr",
+      "script": "Gujarati",
+      "scriptRegex": "[\\u0A80-\\u0AFF]",
+      "indicTrans2Supported": true
+    },
+    "pa": {
+      "name": "Punjabi",
+      "nativeName": "ਪੰਜਾਬੀ",
+      "iso639_1": "pa",
+      "flores200": "pan_Guru",
+      "nllb200": "pan_Guru",
+      "script": "Gurmukhi",
+      "scriptRegex": "[\\u0A00-\\u0A7F]",
+      "indicTrans2Supported": true
+    },
+    "ta": {
+      "name": "Tamil",
+      "nativeName": "தமிழ்",
+      "iso639_1": "ta",
+      "flores200": "tam_Taml",
+      "nllb200": "tam_Taml",
+      "script": "Tamil",
+      "scriptRegex": "[\\u0B80-\\u0BFF]",
+      "indicTrans2Supported": true
+    },
+    "te": {
+      "name": "Telugu",
+      "nativeName": "తెలుగు",
+      "iso639_1": "te",
+      "flores200": "tel_Telu",
+      "nllb200": "tel_Telu",
+      "script": "Telugu",
+      "scriptRegex": "[\\u0C00-\\u0C7F]",
+      "indicTrans2Supported": true
+    },
+    "kn": {
+      "name": "Kannada",
+      "nativeName": "ಕನ್ನಡ",
+      "iso639_1": "kn",
+      "flores200": "kan_Knda",
+      "nllb200": "kan_Knda",
+      "script": "Kannada",
+      "scriptRegex": "[\\u0C80-\\u0CFF]",
+      "indicTrans2Supported": true
+    },
+    "ml": {
+      "name": "Malayalam",
+      "nativeName": "മലയാളം",
+      "iso639_1": "ml",
+      "flores200": "mal_Mlym",
+      "nllb200": "mal_Mlym",
+      "script": "Malayalam",
+      "scriptRegex": "[\\u0D00-\\u0D7F]",
+      "indicTrans2Supported": true
+    },
+    "or": {
+      "name": "Odia",
+      "nativeName": "ଓଡ଼ିଆ",
+      "iso639_1": "or",
+      "flores200": "ory_Orya",
+      "nllb200": "ory_Orya",
+      "script": "Odia",
+      "scriptRegex": "[\\u0B00-\\u0B7F]",
+      "indicTrans2Supported": true
+    }
+  }
+}
