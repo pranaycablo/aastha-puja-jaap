@@ -9,7 +9,8 @@ FREE_ONLY_MODE = "true"
 ALLOW_PAID_API = "false"
 ALLOW_PAID_INFERENCE = "false"
 ALLOW_AUTOMATIC_UPGRADE = "false"
-AI_DAILY_MAX_REQUESTS = "250"
+ENABLE_WORKERS_AI_INFERENCE = "false"
+AI_DAILY_MAX_REQUESTS = "0"
 
 # Free-tier Cloudflare Workers AI (10,000 neurons/day free — runs 24/7 without owner PC)
 [ai]
