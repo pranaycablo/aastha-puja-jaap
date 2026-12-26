@@ -44,7 +44,14 @@ interface NativePlayBillingPlugin {
     products?: PlayProductPriceInfo[];
   }>;
   queryPurchases?(options: { type: 'inapp' | 'subs' }): Promise<{
-    purchases?: Array<{ productId: string; purchaseToken: string; purchaseState?: number }>;
+    ok?: boolean;
+    error?: string;
+    purchases?: Array<{
+      productId: string;
+      purchaseToken: string;
+      purchaseState?: number;
+      isAcknowledged?: boolean;
+    }>;
   }>;
 }
 
@@ -176,17 +183,55 @@ export async function queryPlayLocalizedPrices(
   return map;
 }
 
-export async function restorePlayPurchases(): Promise<
-  Array<{ productId: string; purchaseToken: string }>
-> {
+export interface RestorePurchasesResult {
+  ok: boolean;
+  purchases: Array<{ productId: string; purchaseToken: string; isAcknowledged?: boolean }>;
+  errorCode?: string;
+  error?: string;
+}
+
+export async function restorePlayPurchases(): Promise<RestorePurchasesResult> {
+  if (!Capacitor.isNativePlatform()) {
+    return {
+      ok: false,
+      purchases: [],
+      errorCode: 'NOT_ANDROID_NATIVE',
+      error: 'Google Play purchase restore is available only inside the Android app.'
+    };
+  }
   const plugin = getNativePlayBillingPlugin();
-  if (!plugin || !plugin.queryPurchases) return [];
+  if (!plugin || !plugin.queryPurchases) {
+    return {
+      ok: false,
+      purchases: [],
+      errorCode: 'PLUGIN_METHOD_UNAVAILABLE',
+      error: 'Google Play Billing restore method is unavailable on this build.'
+    };
+  }
   try {
     const res = await plugin.queryPurchases({ type: 'inapp' });
-    return (res?.purchases || [])
+    if (res?.ok === false) {
+      return {
+        ok: false,
+        purchases: [],
+        errorCode: 'QUERY_FAILED',
+        error: res.error || 'Could not query Google Play purchases.'
+      };
+    }
+    const list = (res?.purchases || [])
       .filter((p) => Boolean(p.productId && p.purchaseToken))
-      .map((p) => ({ productId: p.productId, purchaseToken: p.purchaseToken }));
-  } catch {
-    return [];
+      .map((p) => ({
+        productId: p.productId,
+        purchaseToken: p.purchaseToken,
+        isAcknowledged: Boolean(p.isAcknowledged)
+      }));
+    return { ok: true, purchases: list };
+  } catch (err) {
+    return {
+      ok: false,
+      purchases: [],
+      errorCode: 'RESTORE_EXCEPTION',
+      error: err instanceof Error ? err.message : 'Google Play Billing restore error.'
+    };
   }
 }

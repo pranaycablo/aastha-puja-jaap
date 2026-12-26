@@ -234,6 +234,31 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     return currentCategory.books[0] || SCRIPTURE_CANON_CATEGORIES[4].books[0];
   }, [currentCategory, selectedBookId]);
 
+  // Close the opened book list first on Escape or Android hardware Back before closing the whole reader
+  useEffect(() => {
+    if (!isBookListOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.stopPropagation();
+        setIsBookListOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown, true);
+    let removeBack: (() => void) | null = null;
+    import('@capacitor/app')
+      .then(({ App }) => App.addListener('backButton', () => setIsBookListOpen(false)))
+      .then((handle) => {
+        removeBack = () => {
+          handle.remove().catch(() => {});
+        };
+      })
+      .catch(() => {});
+    return () => {
+      window.removeEventListener('keydown', onKeyDown, true);
+      if (removeBack) removeBack();
+    };
+  }, [isBookListOpen]);
+
   // Cloud index.json chapter numbers for books with additional chapters on GitHub
   const [cloudChapterNums, setCloudChapterNums] = useState<number[] | null>(null);
 
@@ -720,6 +745,10 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           <button
             type="button"
             onClick={() => {
+              if (isBookListOpen) {
+                setIsBookListOpen(false);
+                return;
+              }
               ttsEngine.stop();
               setIsPlayingAudio(false);
               onClose();
@@ -850,10 +879,10 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                         setSelectedChapterIndex(0);
                       }
                     }}
-                    className={`px-2 py-1.5 rounded-lg text-[11px] font-bold text-left flex items-center gap-1 border transition-all cursor-pointer ${
+                    className={`px-2 py-1.5 rounded-lg text-[11px] font-bold text-left flex items-center gap-1 border transition-all cursor-pointer min-h-[40px] ${
                       isCatActive
-                        ? 'bg-amber-400 text-stone-950 border-amber-200 font-black'
-                        : 'bg-white/5 text-amber-100/90 border-white/10 hover:bg-white/10'
+                        ? 'bg-[#C8460C] text-white border-[#9A3412] font-black shadow-sm'
+                        : 'bg-orange-50 text-[#431407] border-orange-200 hover:bg-orange-100'
                     }`}
                   >
                     <span className="shrink-0">{cat.icon}</span>
@@ -864,7 +893,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             </div>
 
             {/* Vertical Book List */}
-            <div className="max-h-56 overflow-y-auto space-y-1 pr-0.5 border-t border-amber-500/20 pt-2">
+            <div className="max-h-56 overflow-y-auto space-y-1.5 pr-0.5 border-t border-orange-200 pt-2">
               {currentCategory.books.map((book) => {
                 const isSelected = book.id === selectedBookId;
                 const hasBm = scriptureBookmarkManager.getBookmark(book.id);
@@ -877,10 +906,10 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                       setSelectedChapterIndex(0);
                       setIsBookListOpen(false);
                     }}
-                    className={`w-full px-3 py-2 rounded-xl text-left flex items-center justify-between gap-2 border transition-all cursor-pointer ${
+                    className={`w-full px-3 py-2.5 rounded-xl text-left flex items-center justify-between gap-2 border transition-all cursor-pointer min-h-[44px] ${
                       isSelected
-                        ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-stone-950 border-amber-200 font-black shadow-sm'
-                        : 'bg-white/5 text-amber-50 border-white/10 hover:bg-white/15 font-bold'
+                        ? 'bg-gradient-to-r from-[#EA580C] to-[#C2410C] text-white border-[#9A3412] font-black shadow-sm'
+                        : 'bg-[#FFFBF5] text-[#2A120A] border-orange-200 hover:bg-orange-50 font-bold'
                     }`}
                   >
                     <span className="flex items-center gap-2 min-w-0">
@@ -891,7 +920,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                     </span>
                     <span className="flex items-center gap-1 shrink-0 text-[10px]">
                       {hasBm && <span>🔖</span>}
-                      {isSelected && <span className="px-1.5 py-0.5 rounded bg-black/15">{isHi ? 'खुला है' : 'Active'}</span>}
+                      {isSelected && <span className="px-1.5 py-0.5 rounded bg-black/20 text-white">{isHi ? 'खुला है' : 'Active'}</span>}
                     </span>
                   </button>
                 );

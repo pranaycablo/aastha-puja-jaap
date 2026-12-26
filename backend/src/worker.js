@@ -14,14 +14,25 @@ const __aasthaTranslateCache = new Map();
 let __aasthaDailyAiDay = "";
 let __aasthaDailyAiCount = 0;
 
+function parseSafeDailyAiLimit(raw) {
+  if (raw === undefined || raw === null || String(raw).trim() === "") return 0;
+  const parsed = Number.parseInt(String(raw).trim(), 10);
+  if (!Number.isFinite(parsed) || parsed <= 0) return 0;
+  return Math.min(500, parsed);
+}
+
 function checkAndIncrementDailyAiQuota(env) {
-  // Fail-closed: if cost guard is explicitly turned off or unknown paid mode requested, block AI.
+  // Fail-closed: if cost guard is off, paid mode requested, or Workers AI disabled, block inference.
   const freeOnly = String(env?.FREE_ONLY_MODE ?? "true").toLowerCase() === "true";
   const allowPaidInference = String(env?.ALLOW_PAID_INFERENCE ?? "false").toLowerCase() === "true";
-  if (!freeOnly || allowPaidInference) {
-    return { allowed: false, reason: "PAID_INFERENCE_DISABLED" };
+  const aiEnabled = String(env?.ENABLE_WORKERS_AI_INFERENCE ?? "false").toLowerCase() === "true";
+  if (!freeOnly || allowPaidInference || !aiEnabled) {
+    return { allowed: false, reason: "WORKERS_AI_DISABLED_FOR_ZERO_COST" };
   }
-  const maxDaily = Math.max(0, Math.min(500, parseInt(String(env?.AI_DAILY_MAX_REQUESTS || "250"), 10) || 250));
+  const maxDaily = parseSafeDailyAiLimit(env?.AI_DAILY_MAX_REQUESTS);
+  if (maxDaily <= 0) {
+    return { allowed: false, reason: "AI_DAILY_MAX_REQUESTS_ZERO" };
+  }
   const todayUtc = new Date().toISOString().slice(0, 10);
   if (__aasthaDailyAiDay !== todayUtc) {
     __aasthaDailyAiDay = todayUtc;
@@ -177,7 +188,9 @@ export default {
           allowPaidApi: false,
           allowPaidInference: false,
           allowAutomaticUpgrade: false,
-          aiDailyLimit: Math.max(0, Math.min(500, parseInt(String(env.AI_DAILY_MAX_REQUESTS || "250"), 10) || 250)),
+          workersAiInferenceEnabled: String(env.ENABLE_WORKERS_AI_INFERENCE ?? "false").toLowerCase() === "true",
+          globalQuotaEnforced: false,
+          aiDailyLimit: parseSafeDailyAiLimit(env.AI_DAILY_MAX_REQUESTS),
         },
         timestamp: Date.now(),
       }, 200, request, env);

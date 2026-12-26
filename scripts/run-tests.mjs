@@ -1395,6 +1395,22 @@ try {
 
     const pbCfg = fs.readFileSync('src/config/playBillingConfig.ts', 'utf8');
     assert.ok(pbCfg.includes('PLAY_DAKSHINA_POLICY_ENABLED = false'), 'Dakshina must stay policy-gated OFF in Play Store builds');
+
+    const granth = fs.readFileSync('src/components/SacredGranthReaderModal.tsx', 'utf8');
+    assert.ok(!granth.includes("bg-white/5 text-amber-100/90"), 'Book category pills must have high-contrast dark text on white');
+    assert.ok(!granth.includes("bg-white/5 text-amber-50"), 'Book list rows must have high-contrast dark text on white');
+    assert.ok(granth.includes("backButton") && granth.includes("setIsBookListOpen(false)"), 'Granth reader must close book list before exiting reader on Back');
+
+    const wranglerToml = fs.readFileSync('backend/wrangler.toml', 'utf8');
+    assert.ok(wranglerToml.includes('ENABLE_WORKERS_AI_INFERENCE = "false"'), 'Workers AI must stay disabled for strict zero-cost protection');
+    assert.ok(wranglerToml.includes('AI_DAILY_MAX_REQUESTS = "0"'), 'AI_DAILY_MAX_REQUESTS must default to 0');
+    const workerSrc = fs.readFileSync('backend/src/worker.js', 'utf8');
+    assert.ok(workerSrc.includes('function parseSafeDailyAiLimit'), 'worker.js must parse daily limit safely without || 250 bug');
+
+    const pbJava = fs.readFileSync('android/app/src/main/java/com/divyajaap/app/PlayBillingPlugin.java', 'utf8');
+    assert.ok(pbJava.includes('public void queryPurchases(PluginCall call)'), 'PlayBillingPlugin.java must implement native queryPurchases');
+    const sadhanaSetup = fs.readFileSync('src/components/SadhanaSetupPage.tsx', 'utf8');
+    assert.ok(!sadhanaSetup.includes('खरीद सत्यापित होकर मिलीं'), 'UI must not claim restored purchases are server-verified without backend verification');
   });
 
   console.log(`\nALL ${passed} TESTS PASSED`);

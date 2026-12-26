@@ -129,8 +129,15 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
     setRestoreStatus('');
     try {
       const { restorePlayPurchases } = await import('../services/payment/playBillingService');
-      const restored = await restorePlayPurchases();
-      if (restored.length === 0) {
+      const result = await restorePlayPurchases();
+      if (!result.ok) {
+        setRestoreStatus(
+          result.error ||
+            (language === 'hi'
+              ? 'Google Play Billing से अभी संपर्क नहीं हो सका।'
+              : 'Could not reach Google Play Billing right now.')
+        );
+      } else if (result.purchases.length === 0) {
         setRestoreStatus(
           language === 'hi'
             ? 'Google Play पर पुनर्स्थापित करने योग्य कोई खरीद नहीं मिली।'
@@ -139,8 +146,8 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       } else {
         setRestoreStatus(
           language === 'hi'
-            ? `${restored.length} खरीद सत्यापित होकर मिलीं।`
-            : `Found ${restored.length} purchase(s) on Google Play.`
+            ? `Google Play से ${result.purchases.length} खरीद मिलीं (सर्वर सत्यापन आवश्यक है)।`
+            : `Found ${result.purchases.length} purchase(s) on Google Play (server verification required).`
         );
       }
     } catch {
