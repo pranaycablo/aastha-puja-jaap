@@ -19,6 +19,7 @@ import { cloudScriptureLoader } from '../utils/cloudScriptureLoader';
 import { GITHUB_CONTENT_REPO_BASE } from '../utils/contentManifestService';
 import { admobService, hasActiveAdFreePass, grantTemporaryAdFreePass, revokeAdFreePass } from '../utils/admobService';
 import { translateTextOnDemand, getCachedTranslation } from '../utils/liveTranslator';
+import { loadStaticChapterTranslation } from '../utils/staticTranslationLoader';
 import {
   APP_LANGUAGES_META,
   ScriptureDisplayLanguage,
@@ -233,6 +234,13 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     if (globalBook) return globalBook;
     return currentCategory.books[0] || SCRIPTURE_CANON_CATEGORIES[4].books[0];
   }, [currentCategory, selectedBookId]);
+
+  // Warm static zero-cost GitHub translation cache for the active book/chapter/language (never invokes paid AI)
+  useEffect(() => {
+    const chNum = selectedChapterIndex + 1;
+    const targetLang = preferredLanguage === 'en' ? 'en' : 'hi';
+    void loadStaticChapterTranslation(currentBook.id, `chapter_${chNum}`, targetLang);
+  }, [currentBook.id, selectedChapterIndex, preferredLanguage]);
 
   // Register into App.tsx's single ordered hardware Back dispatcher so first Back closes ONLY the book list
   useEffect(() => {

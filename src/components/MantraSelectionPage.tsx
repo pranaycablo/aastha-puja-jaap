@@ -370,7 +370,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
 
   return (
     <div
-      className="w-full max-w-lg mx-auto flex flex-col select-none animate-fadeIn px-2 sm:px-0"
+      className="w-full max-w-lg mx-auto flex flex-col select-none px-2 sm:px-0"
       style={{ paddingBottom: 'calc(6rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
     >
       {/* 1. TOP SEARCH BAR */}

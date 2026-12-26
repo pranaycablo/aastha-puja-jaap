@@ -41,7 +41,7 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
 
   return (
     <div
-      className="w-full max-w-lg mx-auto flex flex-col p-4 select-none animate-fadeIn"
+      className="w-full max-w-lg mx-auto flex flex-col p-4 select-none"
       style={{ paddingBottom: 'calc(7rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
     >
       {/* Royal Header */}

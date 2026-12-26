@@ -1425,6 +1425,14 @@ try {
     assert.equal(trManifest.entries.length, 2, 'GitHub translation pilot manifest must index hi and en Gita Ch1');
     assert.equal(trManifest.entries[0].verseCount, 47, 'Gita Ch1 hi pilot must have 47 verses');
     assert.equal(trManifest.entries[1].verseCount, 47, 'Gita Ch1 en pilot must have 47 verses');
+
+    // Performance & Mala SVG engineering regressions
+    const malaSrc = fs.readFileSync('src/components/RotatingMalaRosary.tsx', 'utf8');
+    assert.ok(malaSrc.includes('React.memo'), 'RotatingMalaRosary must be memoized');
+    assert.ok(!malaSrc.includes('drop-shadow('), 'RotatingMalaRosary must not use expensive SVG drop-shadow filters');
+    assert.ok(malaSrc.includes("willChange: 'transform'"), 'RotatingMalaRosary must hint GPU transform compositing');
+    const staticLoaderSrc = fs.readFileSync('src/utils/staticTranslationLoader.ts', 'utf8');
+    assert.ok(staticLoaderSrc.includes('manifest.json'), 'staticTranslationLoader must read versioned manifest.json');
   });
 
   console.log(`\nALL ${passed} TESTS PASSED`);

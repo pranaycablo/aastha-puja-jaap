@@ -218,7 +218,12 @@ html.brahma-dark {
   to { opacity: 1; }
 }
 .animate-fadeIn {
-  animation: aasthaFadeIn 0.18s ease-out;
+  animation: aasthaFadeIn 0.14s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-fadeIn, .animate-pulse, .animate-bounce {
+    animation: none !important;
+  }
 }
 .scrollbar-none {
   -ms-overflow-style: none;
