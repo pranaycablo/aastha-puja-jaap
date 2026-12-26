@@ -22,6 +22,7 @@ import type { JyotishTabType } from './components/KundaliSamadhanModal';
 import type { ScriptureCategory } from './components/SacredGranthReaderModal';
 import type { SevaTab } from './components/SevaCommunityModal';
 import { IS_RAZORPAY_DEMO_MODE } from './utils/razorpayService';
+import { isPlayStoreChannel } from './config/buildChannel';
 
 import { MainLandingPage } from './components/MainLandingPage';
 const RazorpayDemoModal = lazy(() =>
@@ -1776,7 +1777,7 @@ export const App: React.FC = () => {
             redirectReason={postProfileRedirect}
           />
         )}
-        {IS_RAZORPAY_DEMO_MODE && <RazorpayDemoModal />}
+        {!isPlayStoreChannel() && IS_RAZORPAY_DEMO_MODE && <RazorpayDemoModal />}
         </Suspense>
       </div>
       </NetworkGuard>

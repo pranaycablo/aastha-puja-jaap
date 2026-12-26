@@ -11,7 +11,17 @@ import {
 import { PRELOADED_MANTRAS } from '../data/mantraDatabase';
 import { HastRekhaSection } from './HastRekhaSection';
 import { AnkaJyotishSection } from './AnkaJyotishSection';
+import { VastuCompassModal } from './VastuCompassModal';
 import { generateAndDownloadVedicReport } from '../utils/vedicReportPdfEngine';
+import { isPlayStoreChannel } from '../config/buildChannel';
+import { LocalQrCode } from './LocalQrCode';
+import {
+  initiateRazorpayPayment,
+  hasVerifiedEntitlementToken,
+  verifyEntitlementWithServer,
+  RazorpayProductId
+} from '../utils/razorpayService';
+import { getSecureJson, setSecureJson } from '../utils/secureStorage';
 import {
   getYantrasForKundali,
   SacredYantraItem
@@ -197,22 +207,19 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
     };
     try {
       localStorage.setItem('divya_jaap_profile', JSON.stringify(updated));
-    } catch (e) {}
+    } catch (e) {
+      console.warn('[KundaliSamadhanModal] Failed to persist profile to localStorage:', e);
+    }
     onUpdateProfile?.(updated);
   };
 
-  // Unlocked Tiers State (persisted in LocalStorage, Tier 1 Free always unlocked)
+  // Unlocked Tiers State (persisted in SecureStorage, Tier 1 Free always unlocked)
   const [unlockedTiers, setUnlockedTiers] = useState<Record<string, boolean>>(() => {
-    try {
-      const saved = localStorage.getItem('divya_jaap_unlocked_tiers');
-      if (saved) {
-        return { tier1_free: true, ...JSON.parse(saved) };
-      }
-    } catch (e) {
-      console.warn('LocalStorage error:', e);
-    }
-    return { tier1_free: true };
+    const saved = getSecureJson<Record<string, boolean>>('divya_jaap_unlocked_tiers');
+    return saved ? { tier1_free: true, ...saved } : { tier1_free: true };
   });
+  const [isPayingRazorpay, setIsPayingRazorpay] = useState(false);
+  const [razorpayError, setRazorpayError] = useState<string | null>(null);
 
   // Phone input for report
   const [phoneForReport, setPhoneForReport] = useState<string>(userProfile.phone || '');
@@ -249,48 +256,65 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       return null;
     }
 
-    return generateOfflineKundali(
-      userProfile.name.trim(),
-      (userProfile.dob || '').trim(),
-      userProfile.birthTime || '12:00',
-      (userProfile.birthPlace || userProfile.address || '').trim()
-    );
+    try {
+      return generateOfflineKundali(
+        userProfile.name.trim(),
+        (userProfile.dob || '').trim(),
+        userProfile.birthTime || '12:00',
+        (userProfile.birthPlace || userProfile.address || '').trim()
+      );
+    } catch {
+      return null;
+    }
   }, [userProfile.name, userProfile.dob, userProfile.birthTime, userProfile.birthPlace, userProfile.address]);
 
   // Specific tailored Yantras matching Kundali Lagna, Moon Sign & Doshas
   const recommendedYantras = useMemo<SacredYantraItem[]>(() => {
     if (!kundali || !kundali.doshAnalysis) return [];
     const doshas: string[] = [];
-    if (kundali.doshAnalysis.isManglik || (kundali.doshAnalysis.manglikSeverity && kundali.doshAnalysis.manglikSeverity.includes('मांगलिक') && !kundali.doshAnalysis.manglikSeverity.includes('नहीं'))) {
+    // Strictly push doshas ONLY when actually present (never match "मांगलिक दोष मुक्त" or "साढ़ेसाती मुक्त")
+    if (kundali.doshAnalysis.isManglik) {
       doshas.push('मांगलिक दोष');
     }
-    if (kundali.doshAnalysis.hasKaalSarp || (kundali.doshAnalysis.kaalSarpType && !kundali.doshAnalysis.kaalSarpType.includes('नहीं'))) {
+    if (kundali.doshAnalysis.hasKaalSarp) {
       doshas.push('कालसर्प योग');
     }
-    if (kundali.doshAnalysis.sadeSatiStatus && (kundali.doshAnalysis.sadeSatiStatus.includes('साढ़ेसाती') || kundali.doshAnalysis.sadeSatiStatus.includes('ढैय्या'))) {
+    if (
+      kundali.doshAnalysis.sadeSatiStatus &&
+      !kundali.doshAnalysis.sadeSatiStatus.includes('मुक्त') &&
+      (kundali.doshAnalysis.sadeSatiStatus.includes('साढ़ेसाती') || kundali.doshAnalysis.sadeSatiStatus.includes('ढैय्या'))
+    ) {
       doshas.push('शनि साढ़ेसाती');
     }
     if (kundali.doshAnalysis.hasGuruChandal) doshas.push('गुरु चांडाल');
     if (kundali.doshAnalysis.hasPitraDosh) doshas.push('पितृ दोष');
-    const naamRashiObj = getNaamRashiFromName(userProfile.name);
     return getYantrasForKundali(
       kundali.lagnaSign,
       kundali.moonSign,
       doshas,
-      kundali.vimshottariDasha.currentMahadasha,
-      naamRashiObj?.rashiShortHi
+      kundali.vimshottariDasha.currentMahadasha
     );
-  }, [kundali, userProfile.name]);
+  }, [kundali]);
 
   // Specific tailored Gemstone (Bhagya Ratna) recommendation
   const gemstoneRecommendation = useMemo<any | null>(() => {
     if (!kundali || !kundali.doshAnalysis) return null;
     const doshas: string[] = [];
-    if (kundali.doshAnalysis.isManglik || (kundali.doshAnalysis.manglikSeverity && kundali.doshAnalysis.manglikSeverity.includes('मांगलिक') && !kundali.doshAnalysis.manglikSeverity.includes('नहीं'))) {
+    if (kundali.doshAnalysis.isManglik) {
       doshas.push('मांगलिक');
     }
     return getRecommendedGemstoneForKundali(kundali.lagnaSign, kundali.moonSign, doshas);
   }, [kundali]);
+
+  // Escape key closes modal cleanly for accessibility
+  React.useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
 
   // Avakahada Chakra details (Paya, Varna, Yoni, Gana, Nadi, etc.)
   const avakahada = useMemo<AvakahadaChakraResult | null>(() => {
@@ -327,6 +351,13 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
     });
   }, [selectedCategory, searchQuery]);
 
+  const [showVastuModal, setShowVastuModal] = useState(false);
+  const [uiNotice, setUiNotice] = useState<string>('');
+  const notifyUser = (msg: string) => {
+    setUiNotice(msg);
+    setTimeout(() => setUiNotice(''), 4000);
+  };
+
   if (!isOpen) return null;
 
   const handleStartJaapFromSamadhan = (mantraId: string) => {
@@ -342,17 +373,52 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
     }
   };
 
-  const handleSelectReportTier = (tier: KundaliReportTier) => {
-    const hasName = Boolean(userProfile.name && userProfile.name.trim().length > 0 && userProfile.name !== 'साधक' && userProfile.name !== 'भक्त' && userProfile.name !== 'Devotee');
+  const validateKundaliInputsForPdf = (): boolean => {
+    const trimmedName = (userProfile.name || '').trim();
+    const hasName =
+      trimmedName.length > 0 &&
+      trimmedName !== 'साधक' &&
+      trimmedName !== 'भक्त' &&
+      trimmedName !== 'Devotee';
     const hasDob = Boolean(userProfile.dob && userProfile.dob.trim().length > 0);
-    const hasLocation = Boolean((userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) || (userProfile.address && userProfile.address.trim().length > 0));
+    const hasLocation = Boolean(
+      (userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) ||
+      (userProfile.address && userProfile.address.trim().length > 0)
+    );
+    const hasTime = Boolean(userProfile.birthTime && userProfile.birthTime.trim().length > 0);
 
-    if (!hasName || !hasDob || !hasLocation) {
-      alert(isHi ? '⚠️ कुण्डली गणना के लिए कृपया पहले नाम, जन्म तिथि एवं जन्म स्थान दर्ज करें।' : 'Please enter Name, Date of Birth, and Birth Place first.');
+    if (!hasName || !hasDob || !hasLocation || !hasTime) {
+      const missingHi: string[] = [];
+      const missingEn: string[] = [];
+      if (!hasName) { missingHi.push('नाम'); missingEn.push('Name'); }
+      if (!hasDob) { missingHi.push('जन्म तिथि'); missingEn.push('Date of Birth'); }
+      if (!hasTime) { missingHi.push('जन्म समय'); missingEn.push('Birth Time'); }
+      if (!hasLocation) { missingHi.push('जन्म स्थान'); missingEn.push('Birth Place'); }
+
+      notifyUser(
+        isHi
+          ? `⚠️ वास्तविक कुण्डली रिपोर्ट के लिए कृपया पहले ये विवरण भरें: ${missingHi.join(', ')}।`
+          : `⚠️ Please complete these details first for an accurate Kundali report: ${missingEn.join(', ')}.`
+      );
+      setActiveTab('kundali');
+      setTimeout(() => {
+        onEditProfile?.();
+      }, 250);
+      return false;
+    }
+    return true;
+  };
+
+  const handleSelectReportTier = async (tier: KundaliReportTier) => {
+    if (!validateKundaliInputsForPdf()) return;
+
+    if (tier.price === 0) {
+      startPdfGeneration(tier);
       return;
     }
 
-    if (tier.price === 0 || unlockedTiers[tier.id]) {
+    const productId = `kundali_${tier.price}` as RazorpayProductId;
+    if (unlockedTiers[tier.id] && (isPlayStoreChannel() || (await verifyEntitlementWithServer(productId)))) {
       startPdfGeneration(tier);
       return;
     }
@@ -361,19 +427,51 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
     setShowPaymentModal(true);
   };
 
+  const handleRazorpayUnlock = async (tier: KundaliReportTier) => {
+    if (isPayingRazorpay) return;
+    setRazorpayError(null);
+    setIsPayingRazorpay(true);
+    if (isPlayStoreChannel()) {
+      const { resolvePdfPlaySkuByPrice } = await import('../config/playBillingConfig');
+      const playSku = resolvePdfPlaySkuByPrice(tier.price);
+      const { initiatePlayBillingPurchase } = await import('../services/payment/playBillingService');
+      const pbRes = await initiatePlayBillingPurchase(playSku, isHi);
+      setIsPayingRazorpay(false);
+      if (!pbRes.success) {
+        if (!pbRes.cancelled) setRazorpayError(pbRes.error || (isHi ? 'भुगतान पूरा नहीं हो सका।' : 'Payment failed'));
+        return;
+      }
+      handleConfirmUnlock(tier);
+      return;
+    }
+    const productId = `kundali_${tier.price}` as RazorpayProductId;
+    const res = await initiateRazorpayPayment({
+      productId,
+      description: `${tier.labelHi} (₹${tier.price})`,
+      prefill: {
+        name: userProfile.name,
+        contact: userProfile.phone
+      },
+      isHi
+    });
+    setIsPayingRazorpay(false);
+    if (!res.success) {
+      if (!res.cancelled) setRazorpayError(res.error || 'Payment failed');
+      return;
+    }
+    handleConfirmUnlock(tier);
+  };
+
   const handleConfirmUnlock = (tier: KundaliReportTier) => {
     const nextState = { ...unlockedTiers, [tier.id]: true };
     setUnlockedTiers(nextState);
-    try {
-      localStorage.setItem('divya_jaap_unlocked_tiers', JSON.stringify(nextState));
-    } catch (e) {
-      console.warn('LocalStorage error:', e);
-    }
+    setSecureJson('divya_jaap_unlocked_tiers', nextState);
     setShowPaymentModal(false);
     startPdfGeneration(tier);
   };
 
   const startPdfGeneration = async (tier: KundaliReportTier) => {
+    if (!validateKundaliInputsForPdf()) return;
     setActiveGeneratingTier(tier);
     setIsGeneratingPdf(true);
     setPdfProgressPercent(5);
@@ -403,7 +501,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
     } catch (err) {
       console.error('PDF generation error:', err);
       setIsGeneratingPdf(false);
-      alert(isHi ? 'पीडीएफ बनाने में त्रुटि हुई, कृपया पुनः प्रयास करें।' : 'Error generating PDF, please retry.');
+      notifyUser(isHi ? 'पीडीएफ बनाने में त्रुटि हुई, कृपया पुनः प्रयास करें।' : 'Error generating PDF, please retry.');
     }
   };
 
@@ -418,77 +516,96 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-[env(safe-area-inset-bottom,0px)] overflow-hidden animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
         {/* HEADER */}
-        <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-700 text-white flex items-center justify-between shadow-md">
-          <div className="flex items-center gap-2">
-            <span className="text-2xl">🪐</span>
-            <div>
-              <h2 className="text-sm sm:text-base font-black tracking-wide">
-                {isHi ? 'कुण्डली दर्शन व समस्या समाधान' : 'Kundali & Problem Solutions'}
+        <div className="p-3 sm:p-4 pt-[max(0.75rem,env(safe-area-inset-top,0px))] bg-gradient-to-r from-orange-700 via-amber-600 to-orange-700 text-white flex items-center justify-between gap-2 shadow-md shrink-0">
+          <div className="flex items-center gap-2 min-w-0 flex-1">
+            <span className="text-xl sm:text-2xl shrink-0">🪐</span>
+            <div className="min-w-0 flex-1">
+              <h2 className="text-sm sm:text-base font-black tracking-wide truncate">
+                {isHi ? 'कुण्डली व समाधान' : 'Kundali & Remedies'}
               </h2>
-              <span className="text-xs text-amber-100 font-semibold">
-                {isHi ? '100% वास्तविक शास्त्र सम्मत कुण्डली व वैदिक उपाय' : 'Authentic Vedic Astrological Solutions'}
+              <span className="block text-[11px] sm:text-xs text-amber-100 font-semibold truncate">
+                {isHi ? 'कुण्डली • हस्त ज्ञान • अंकशास्त्र' : 'Chart • Palmistry • Numerology'}
               </span>
             </div>
           </div>
-          <button
-            onClick={onClose}
-            className="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition-all active:scale-90"
-          >
-            <X className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => setShowVastuModal(true)}
+              className="px-2.5 py-1.5 rounded-xl bg-amber-400 text-orange-950 font-black text-xs shadow-xs hover:bg-amber-300 active:scale-95 transition-all flex items-center gap-1"
+            >
+              <span>🧭</span>
+              <span>{isHi ? 'वास्तु' : 'Vastu'}</span>
+            </button>
+            <button
+              onClick={onClose}
+              className="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition-all active:scale-90"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          </div>
         </div>
 
+        {uiNotice && (
+          <div className="mx-3 mt-2 p-2.5 rounded-xl bg-amber-100 border border-amber-300 text-amber-950 text-xs font-bold flex items-center justify-between gap-2 shrink-0">
+            <span>{uiNotice}</span>
+            <button type="button" onClick={() => setUiNotice('')} className="font-black px-1">✕</button>
+          </div>
+        )}
+
         {/* 4 MAIN TABS: KUNDALI, HAST REKHA, ANKA JYOTISH, SAMADHAN */}
-        <div className="grid grid-cols-4 bg-orange-100/80 p-1 border-b border-orange-200 text-xs font-black text-center gap-1">
+        <div className="grid grid-cols-4 bg-orange-100/80 p-1 border-b border-orange-200 text-[11px] sm:text-xs font-black text-center gap-1 shrink-0">
           <button
             onClick={() => setActiveTab('kundali')}
-            className={`py-2 px-1 rounded-xl flex items-center justify-center gap-1 transition-all ${
+            className={`py-1.5 sm:py-2 px-1 rounded-xl flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 transition-all ${
               activeTab === 'kundali'
                 ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white shadow-md'
                 : 'text-orange-950 hover:bg-white/50'
             }`}
           >
-            <span className="text-sm">🪐</span>
-            <span className="truncate">{isHi ? 'कुण्डली' : 'Kundali'}</span>
+            <span className="text-sm leading-none">🪐</span>
+            <span className="leading-tight whitespace-nowrap">{isHi ? 'कुण्डली' : 'Kundali'}</span>
           </button>
 
           <button
             onClick={() => setActiveTab('hastrekha')}
-            className={`py-2 px-1 rounded-xl flex items-center justify-center gap-1 transition-all ${
+            className={`py-1.5 sm:py-2 px-1 rounded-xl flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 transition-all ${
               activeTab === 'hastrekha'
                 ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white shadow-md'
                 : 'text-orange-950 hover:bg-white/50'
             }`}
           >
-            <span className="text-sm">✋</span>
-            <span className="truncate">{isHi ? 'हस्त ज्ञान' : 'Palmistry'}</span>
+            <span className="text-sm leading-none">✋</span>
+            <span className="leading-tight whitespace-nowrap">{isHi ? 'हस्त ज्ञान' : 'Palmistry'}</span>
           </button>
 
           <button
             onClick={() => setActiveTab('ankajyotish')}
-            className={`py-2 px-1 rounded-xl flex items-center justify-center gap-1 transition-all ${
+            className={`py-1.5 sm:py-2 px-1 rounded-xl flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 transition-all ${
               activeTab === 'ankajyotish'
                 ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white shadow-md'
                 : 'text-orange-950 hover:bg-white/50'
             }`}
           >
-            <span className="text-sm">🔢</span>
-            <span className="truncate">{isHi ? 'अंक ज्योतिष' : 'Numbers'}</span>
+            <span className="text-sm leading-none">🔢</span>
+            <span className="leading-tight whitespace-nowrap">{isHi ? 'अंक ज्योतिष' : 'Numbers'}</span>
           </button>
 
           <button
             onClick={() => setActiveTab('samadhan')}
-            className={`py-2 px-1 rounded-xl flex items-center justify-center gap-1 transition-all ${
+            className={`py-1.5 sm:py-2 px-1 rounded-xl flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 transition-all ${
               activeTab === 'samadhan'
                 ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white shadow-md'
                 : 'text-orange-950 hover:bg-white/50'
             }`}
           >
-            <span className="text-sm">❓</span>
-            <span className="truncate">{isHi ? 'समाधान' : 'Solutions'}</span>
+            <span className="text-sm leading-none">❓</span>
+            <span className="leading-tight whitespace-nowrap">{isHi ? 'समाधान' : 'Solutions'}</span>
           </button>
         </div>
 
@@ -638,7 +755,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                 <div>
                   <div className="flex items-center gap-1.5 mb-1">
                     <span className="text-base font-black text-orange-950">{kundali.name}</span>
-                    <span className="text-xs font-bold px-2 py-0.2 rounded-full bg-orange-600 text-white">
+                    <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-orange-600 text-white">
                       {kundali.lagnaSign}
                     </span>
                   </div>
@@ -773,14 +890,17 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     </div>
                   </div>
                   <span className="text-xs font-black px-2 py-0.5 rounded-full bg-emerald-600 text-white shadow-xs">
-                    शुद्ध हिंदी
+                    {(userProfile.preferredLanguage || (isHi ? 'HI' : 'EN')).toUpperCase()}
                   </span>
                 </div>
 
                 {/* 5 TIERS DISPLAY CARDS */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {KUNDALI_REPORT_TIERS.map((tier) => {
-                    const isUnlocked = unlockedTiers[tier.id] || tier.price === 0;
+                    const isUnlocked =
+                      tier.price === 0 ||
+                      (Boolean(unlockedTiers[tier.id]) &&
+                        hasVerifiedEntitlementToken(`kundali_${tier.price}`));
                     return (
                       <div
                         key={tier.id}
@@ -1201,24 +1321,24 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     </div>
                   )}
 
-                  {/* 2. CRITICAL MISTAKES TO AVOID */}
+                  {/* 2. CONSTRUCTIVE BALANCE & AWARENESS GUIDANCE */}
                   {(activeLifeSection === 'all' || activeLifeSection === 'mistakes') && (
-                    <div className="bg-red-50/70 border-2 border-red-300 rounded-2xl p-3 shadow-2xs space-y-2.5">
-                      <div className="flex items-center justify-between">
-                        <strong className="text-xs font-black text-red-950 flex items-center gap-1">
-                          <span>🚨</span>
-                          <span>जीवन में क्या गलती नहीं करनी है (Critical Mistakes to Avoid)</span>
+                    <div className="bg-amber-50/80 border-2 border-amber-300 rounded-2xl p-3 shadow-2xs space-y-2.5">
+                      <div className="flex items-center justify-between gap-2 flex-wrap">
+                        <strong className="text-xs font-black text-amber-950 flex items-center gap-1">
+                          <span>🛡️</span>
+                          <span>संतुलन व सजगता सूत्र (आपके ग्रहों अनुसार)</span>
                         </strong>
-                        <span className="text-xs font-black px-2 py-0.5 rounded-full bg-red-600 text-white">
-                          कठोर वर्जनाएं
+                        <span className="text-xs font-black px-2 py-0.5 rounded-full bg-amber-600 text-white">
+                          सकारात्मक दिशा
                         </span>
                       </div>
                       <div className="space-y-2">
                         {lifeNarrative.mistakesToAvoid.map((m, idx) => (
-                          <div key={idx} className="bg-white border border-red-200 rounded-xl p-2.5 text-xs space-y-1">
+                          <div key={idx} className="bg-white border border-amber-200 rounded-xl p-2.5 text-xs space-y-1">
                             <div className="flex items-start justify-between gap-1">
-                              <strong className="text-red-900 font-black text-[11.5px]">
-                                {idx + 1}. ❌ {m.title}
+                              <strong className="text-amber-950 font-black text-[11.5px]">
+                                {idx + 1}. 🌿 {m.title}
                               </strong>
                             </div>
                             <p className="text-[11px] text-stone-600">
@@ -1317,15 +1437,22 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                       {/* Year-by-Year Kundali Forecast (प्लान के अनुसार वार्षिक भविष्यफल व उपाय) */}
                       {(() => {
                         const currentYear = new Date().getFullYear();
-                        const birthYear = userProfile.dob ? parseInt(userProfile.dob.split('-')[0], 10) : NaN;
+                        const dobParts = userProfile.dob ? userProfile.dob.trim().split(/[-/]/) : [];
+                        const birthYear = dobParts.length === 3
+                          ? parseInt(dobParts[0].length === 4 ? dobParts[0] : dobParts[2], 10)
+                          : NaN;
                         const userAge = !isNaN(birthYear) && birthYear > 1900 && birthYear <= currentYear ? currentYear - birthYear : 25;
                         const lifeRemainingYears = Math.max(1, 80 - userAge);
 
-                        const has197Plus = Object.entries(unlockedTiers).some(
-                          ([k, v]) => v && (k.includes('197') || k.includes('tier4'))
-                        );
-                        const has97 = Boolean(unlockedTiers['tier3_54pages']);
-                        const has19 = Boolean(unlockedTiers['tier2_51pages']);
+                        const has197Plus =
+                          Boolean(unlockedTiers['tier4_61pages']) &&
+                          hasVerifiedEntitlementToken('kundali_197');
+                        const has97 =
+                          Boolean(unlockedTiers['tier3_54pages']) &&
+                          hasVerifiedEntitlementToken('kundali_97');
+                        const has19 =
+                          Boolean(unlockedTiers['tier2_51pages']) &&
+                          hasVerifiedEntitlementToken('kundali_19');
 
                         const forecastYearsCount = has197Plus
                           ? lifeRemainingYears
@@ -1369,9 +1496,11 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                                 const DASHA_YEAR_MAP: Record<string, { life: string; puja: string; mantra: string; savdhani: string; badge: string }> = {
                                   'सूर्य': { life: `${dashaLordForYr} महादशा के प्रभाव से पद-प्रतिष्ठा, प्रशासनिक कार्य व आत्मविश्वास में वृद्धि होगी।`, puja: 'प्रातः तांबे के लोटे से सूर्य को जल अर्पित करें।', mantra: 'ॐ घृणि सूर्याय नमः (108 बार)', savdhani: 'अहंकार और पिता/वरिष्ठों से मतभेद से बचें।', badge: 'तेज व उन्नति वर्ष' },
                                   'चन्द्रमा': { life: `${dashaLordForYr} महादशा में मानसिक शांति, रचनात्मक कार्य, यात्राएं और पारिवारिक सुख बढ़ेगा।`, puja: 'सोमवार को शिवलिंग पर कच्चा दूध व जल चढ़ाएं।', mantra: 'ॐ नमः शिवाय (108 बार)', savdhani: 'भावनाओं में बहकर जल्दबाजी में निर्णय न लें।', badge: 'शांति व सौम्य वर्ष' },
+                                  'चन्द्र': { life: `${dashaLordForYr} महादशा में मानसिक शांति, रचनात्मक कार्य, यात्राएं और पारिवारिक सुख बढ़ेगा।`, puja: 'सोमवार को शिवलिंग पर कच्चा दूध व जल चढ़ाएं।', mantra: 'ॐ नमः शिवाय (108 बार)', savdhani: 'भावनाओं में बहकर जल्दबाजी में निर्णय न लें।', badge: 'शांति व सौम्य वर्ष' },
                                   'मंगल': { life: `${dashaLordForYr} महादशा में पराक्रम, भूमि-भवन निर्माण व रुके हुए कार्यों में तीव्र गति आएगी।`, puja: 'मंगलवार को हनुमान चालीसा का पाठ करें।', mantra: 'ॐ हं हनुमते नमः (108 बार)', savdhani: 'क्रोध, उतावलेपन और वाहन चलाते समय लापरवाही से बचें।', badge: 'पराक्रम व भूमि योग' },
                                   'बुध': { life: `${dashaLordForYr} महादशा में व्यापार, शिक्षा, संवाद व आर्थिक निवेश से विशेष लाभ मिलेगा।`, puja: 'बुधवार को श्री गणेश जी को दूर्वा अर्पित करें।', mantra: 'ॐ गं गणपतये नमः (108 बार)', savdhani: 'बिना पढ़े किसी कानूनी कागज़ पर हस्ताक्षर न करें।', badge: 'व्यापार व बुद्धि वर्ष' },
                                   'गुरु': { life: `${dashaLordForYr} महादशा में भाग्य उदय, धर्म-कर्म, संतान सुख व दीर्घकालिक धन वृद्धि के प्रबल योग हैं।`, puja: 'गुरुवार को श्री हरि विष्णु व केले के वृक्ष का पूजन करें।', mantra: 'ॐ नमो भगवते वासुदेवाय (108 बार)', savdhani: 'गुरुजनों के प्रति आदर बनाए रखें व अपव्यय रोकें।', badge: 'परम सौभाग्य वर्ष' },
+                                  'बृहस्पति': { life: `${dashaLordForYr} महादशा में भाग्य उदय, धर्म-कर्म, संतान सुख व दीर्घकालिक धन वृद्धि के प्रबल योग हैं।`, puja: 'गुरुवार को श्री हरि विष्णु व केले के वृक्ष का पूजन करें।', mantra: 'ॐ नमो भगवते वासुदेवाय (108 बार)', savdhani: 'गुरुजनों के प्रति आदर बनाए रखें व अपव्यय रोकें।', badge: 'परम सौभाग्य वर्ष' },
                                   'शुक्र': { life: `${dashaLordForYr} महादशा में वैवाहिक सुख, वाहन-ऐश्वर्य, कला व लक्ष्मी कृपा प्राप्त होगी।`, puja: 'शुक्रवार को माँ महालक्ष्मी के सम्मुख घी का दीपक जलाएं।', mantra: 'ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद', savdhani: 'दिखावे के अनावश्यक खर्च और अनैतिक प्रलोभनों से बचें।', badge: 'ऐश्वर्य व समृद्धि वर्ष' },
                                   'शनि': { life: `${dashaLordForYr} महादशा में परिश्रम का स्थायी फल, कर्म-सिद्धि व दीर्घकालिक संपत्ति निर्माण होगा।`, puja: 'शनिवार को पीपल के नीचे सरसों तेल का दीपक जलाएं।', mantra: 'ॐ शं शनैश्चराय नमः (108 बार)', savdhani: 'आलस्य, शॉर्टकट व किसी निर्धन के अपमान से पूरी तरह बचें।', badge: 'कर्म व स्थिरता वर्ष' },
                                   'राहु': { life: `${dashaLordForYr} महादशा में आकस्मिक अवसर, विदेश/तकनीकी संपर्क व नए प्रयोगों से लाभ संभव है।`, puja: 'शनिवार को भगवान शिव व काल भैरव का स्मरण करें।', mantra: 'ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः', savdhani: 'भ्रम, सट्टेबाजी व अनजान लोगों की चिकनी बातों में न आएं।', badge: 'सतर्क परिवर्तन वर्ष' },
@@ -1554,7 +1683,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                             <div className="p-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950">
                               <strong className="block text-emerald-900 font-bold mb-0.5">🌟 अनुकूल तत्व:</strong>
                               <div>शुभ अंक: {avakahada.anukoolBindu.shubhAnk} • दिन: {avakahada.anukoolBindu.shubhDin}</div>
-                              <div>शुभ वर्ष: {avakahada.anukoolBindu.shubhVarsh} • धातु/रत्न: {avakahada.anukoolBindu.shubhRatna}</div>
+                              <div>शुभ वर्ष: {avakahada.anukoolBindu.shubhVarsh} • लग्न रत्न: {gemstoneRecommendation?.recommendedGemstone?.nameHi?.split('(')[0]?.trim() || avakahada.anukoolBindu.shubhRatna}</div>
                             </div>
                             <div className="p-2 rounded-xl bg-red-50 border border-red-200 text-red-950">
                               <strong className="block text-red-900 font-bold mb-0.5">⚠️ घातक (सावधानी) तत्व:</strong>
@@ -1669,7 +1798,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                               (e.target as HTMLElement).style.display = 'none';
                             }}
                           />
-                          <span className="absolute bottom-1 right-1 text-xs px-1.5 py-0.2 rounded-md bg-amber-500 text-stone-950 font-black">
+                          <span className="absolute bottom-1 right-1 text-xs px-1.5 py-0.5 rounded-md bg-amber-500 text-stone-950 font-black">
                             सिद्ध यन्त्र
                           </span>
                         </div>
@@ -1863,50 +1992,22 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                       </div>
                     )}
 
-                    {/* STRICT WARNING FOR PROHIBITED GEMSTONES */}
+                    {/* CALM ADVISORY FOR LESS-SUITED GEMSTONES */}
                     {gemstoneRecommendation.prohibitedGemstones.length > 0 && (
-                      <div className="p-2.5 rounded-xl bg-rose-50 border-2 border-rose-300 text-xs text-rose-950 space-y-1">
-                        <strong className="text-rose-900 font-black flex items-center gap-1.5">
-                          <ShieldAlert className="w-4 h-4 text-rose-700 shrink-0" />
-                          <span>कठोर चेतावनी: आपकी कुण्डली हेतु पूर्ण वर्जित रत्न!</span>
+                      <div className="p-2.5 rounded-xl bg-amber-50 border-2 border-amber-300 text-xs text-amber-950 space-y-1">
+                        <strong className="text-amber-900 font-black flex items-center gap-1.5">
+                          <ShieldAlert className="w-4 h-4 text-amber-700 shrink-0" />
+                          <span>रत्न धारण में सावधानी (बिना परामर्श बचें)</span>
                         </strong>
                         <p className="text-[11px] font-medium leading-relaxed">
-                          आपकी लग्न/राशि के अनुसार भूलकर भी{' '}
-                          <span className="font-black underline text-rose-950">
+                          आपकी लग्न/राशि के अनुसार{' '}
+                          <span className="font-black underline text-amber-950">
                             {gemstoneRecommendation.prohibitedGemstones.map((g: any) => g.nameHi.split('(')[0].trim()).join(', ')}
                           </span>
-                          {' '}धारण न करें। यह गंभीर आर्थिक व शारीरिक हानि दे सकते हैं।
+                          {' '}धारण करने से पूर्व योग्य ज्योतिषीय परामर्श लें। मंत्र-जाप, ध्यान व पूजन सर्वथा सुरक्षित एवं शुभ हैं।
                         </p>
                       </div>
                     )}
-                  </div>
-
-                  {/* 📢 CONTEXTUAL ADMOB AD CARD FOR THIS RECOMMENDED GEMSTONE */}
-                  <div className="p-3.5 bg-gradient-to-r from-amber-600 via-orange-600 to-amber-700 rounded-2xl text-white shadow-md space-y-2">
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs font-black uppercase px-2 py-0.5 rounded-full bg-white/20 border border-white/30 text-amber-100">
-                        AdMob Sponsored • आपकी कुण्डली अनुसार प्रमाणित
-                      </span>
-                      <span className="text-xs font-bold text-amber-200">100% प्राकृतिक व लैब सिद्ध</span>
-                    </div>
-                    <div className="flex items-center justify-between gap-2">
-                      <div>
-                        <h4 className="text-xs sm:text-sm font-black text-white">
-                          {gemstoneRecommendation.recommendedGemstone.adTitleHi}
-                        </h4>
-                        <p className="text-xs text-amber-100 font-medium">
-                          {gemstoneRecommendation.recommendedGemstone.adSubtitleHi}
-                        </p>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => alert(`लैब-प्रमाणित प्राकृतिक ${gemstoneRecommendation.recommendedGemstone.nameHi.split('(')[0]} रत्न परामर्श एवं प्रमाणन जल्द ही उपलब्ध होगा।`)}
-                        className="px-3 py-1.5 rounded-xl bg-white text-orange-950 font-black text-xs hover:bg-amber-50 active:scale-95 transition-all shadow-xs shrink-0 flex items-center gap-1 cursor-pointer"
-                      >
-                        <span>प्रमाणित रत्न</span>
-                        <ExternalLink className="w-3 h-3 text-orange-600" />
-                      </button>
-                    </div>
                   </div>
                 </div>
               )}
@@ -2110,23 +2211,22 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
               </div>
             </div>
           )}
-        </div>
-
-        {/* Shastric & Legal Disclaimer */}
-        <div className="mx-3.5 mb-2 p-3 bg-amber-50/90 border border-amber-300 rounded-2xl text-left select-none">
-          <div className="flex items-center gap-1.5 text-amber-950 font-bold text-xs mb-1">
-            <span>⚖️</span>
-            <span>{isHi ? 'शास्त्रोक्त एवं वैधानिक अस्वीकरण (Legal Disclaimer):' : 'Legal & Astrological Disclaimer:'}</span>
+          {/* Shastric & Legal Disclaimer (inside scrollable body so report gets full height) */}
+          <div className="p-3 bg-amber-50/90 border border-amber-300 rounded-2xl text-left select-none">
+            <div className="flex items-center gap-1.5 text-amber-950 font-bold text-xs mb-1">
+              <span>⚖️</span>
+              <span>{isHi ? 'शास्त्रोक्त एवं वैधानिक अस्वीकरण (Legal Disclaimer):' : 'Legal & Astrological Disclaimer:'}</span>
+            </div>
+            <p className="text-xs text-amber-900/80 leading-relaxed">
+              {isHi
+                ? 'यह कुण्डली व ज्योतिष समाधान महर्षि पराशर, भृगु संहिता एवं पारंपरिक वैदिक सिद्धांतों पर आधारित आस्था व शैक्षणिक मार्गदर्शन है। यह किसी भी चिकित्सीय, कानूनी या वित्तीय सलाह का विकल्प नहीं है। जीवन के अंतिम निर्णय जातक के अपने कर्म व पुरुषार्थ पर निर्भर हैं।'
+                : 'This astrological analysis is based on classical Vedic scriptures for spiritual and personal guidance only. It is not professional legal, medical, or financial advice.'}
+            </p>
           </div>
-          <p className="text-xs text-amber-900/80 leading-relaxed">
-            {isHi
-              ? 'यह कुण्डली व ज्योतिष समाधान महर्षि पराशर, भृगु संहिता एवं पारंपरिक वैदिक सिद्धांतों पर आधारित आस्था व शैक्षणिक मार्गदर्शन है। यह किसी भी चिकित्सीय, कानूनी या वित्तीय सलाह का विकल्प नहीं है। जीवन के अंतिम निर्णय जातक के अपने कर्म व पुरुषार्थ पर निर्भर हैं।'
-              : 'This astrological analysis is based on classical Vedic scriptures for spiritual and personal guidance only. It is not professional legal, medical, or financial advice.'}
-          </p>
         </div>
 
         {/* FOOTER */}
-        <div className="p-3 bg-white border-t border-orange-200 flex items-center justify-between">
+        <div className="px-3 py-2.5 bg-white border-t border-orange-200 flex items-center justify-between shrink-0">
           <span className="text-[11px] text-gray-500 font-medium">
             {isHi ? 'सनातन ज्योतिष व मंत्र समाधान' : 'Sanatan Astrological Solutions'}
           </span>
@@ -2164,46 +2264,57 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
               </div>
             </div>
 
-            {/* SANSTHA DYNAMIC QR CODE */}
-            <div className="p-2.5 bg-white border-2 border-orange-300 rounded-2xl shadow-sm inline-block mx-auto">
-              <img
-                src={`https://api.qrserver.com/v1/create-qr-code/?size=250x250&margin=8&data=${encodeURIComponent(`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Kundali%20${pendingTier.id}&cu=INR`)}`}
-                alt="Sanstha Donation UPI QR Code"
-                className="w-48 h-48 object-contain mx-auto rounded-xl"
-              />
-              <span className="text-xs font-bold text-gray-500 block mt-1">
-                {isHi ? 'किसी भी UPI ऐप से स्कैन करें (राशि स्वतः भरी रहेगी)' : 'Scan via Any UPI App (Pre-filled Amount)'}
-              </span>
-            </div>
+            {!isPlayStoreChannel() && (
+              <>
+                {/* SANSTHA DYNAMIC QR CODE */}
+                <div className="p-2.5 bg-white border-2 border-orange-300 rounded-2xl shadow-sm inline-block mx-auto">
+                  <LocalQrCode
+                    value={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Kundali%20${pendingTier.id}&cu=INR`}
+                    size={250}
+                    alt="Sanstha Donation UPI QR Code"
+                    className="w-48 h-48 object-contain mx-auto rounded-xl"
+                  />
+                  <span className="text-xs font-bold text-gray-500 block mt-1">
+                    {isHi ? 'स्वैच्छिक UPI QR (रिपोर्ट स्वतः अनलॉक नहीं होती)' : 'Manual UPI QR (does not auto-unlock)'}
+                  </span>
+                  <span className="text-[10px] font-semibold text-amber-800 block mt-0.5">
+                    {isHi ? 'तुरंत रिपोर्ट खोलने के लिए नीचे भुगतान करें।' : 'Pay below to unlock your report instantly.'}
+                  </span>
+                </div>
 
-            {/* UPI ID */}
-            <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
-              <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthapoojajap@naviaxis</span>
-              <button
-                onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
-                className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
-              >
-                {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
-                <span>{copiedUpi ? (isHi ? 'कॉपी हुआ' : 'Copied') : (isHi ? 'कॉपी' : 'Copy')}</span>
-              </button>
-            </div>
+                {/* UPI ID */}
+                <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
+                  <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthapoojajap@naviaxis</span>
+                  <button
+                    onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
+                    className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
+                  >
+                    {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
+                    <span>{copiedUpi ? (isHi ? 'कॉपी हुआ' : 'Copied') : (isHi ? 'कॉपी' : 'Copy')}</span>
+                  </button>
+                </div>
+              </>
+            )}
 
             {/* ACTIONS */}
             <div className="space-y-2 pt-1">
-              <a
-                href={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Kundali%20${pendingTier.id}&cu=INR`}
-                className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-sm hover:from-emerald-700 hover:to-green-700 active:scale-95 transition-all flex items-center justify-center gap-1.5"
-              >
-                <QrCode className="w-4 h-4" />
-                <span>{isHi ? `UPI ऐप से ₹${pendingTier.price} सहयोग करें` : `Pay ₹${pendingTier.price} via UPI App`}</span>
-              </a>
-
+              {razorpayError && (
+                <div className="p-2 rounded-xl bg-red-50 border border-red-200 text-red-700 text-[11px] font-bold">
+                  {razorpayError}
+                </div>
+              )}
               <button
-                onClick={() => handleConfirmUnlock(pendingTier)}
-                className="w-full py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-md hover:from-orange-700 hover:to-amber-700 active:scale-95 transition-all flex items-center justify-center gap-1.5"
+                type="button"
+                disabled={isPayingRazorpay}
+                onClick={() => handleRazorpayUnlock(pendingTier)}
+                className="w-full py-3 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-md hover:from-orange-700 hover:to-amber-700 active:scale-95 transition-all flex items-center justify-center gap-1.5 disabled:opacity-60"
               >
                 <Unlock className="w-4 h-4" />
-                <span>{isHi ? 'सहयोग पूर्ण • रिपोर्ट तुरंत अनलॉक करें' : 'Unlock Report Immediately'}</span>
+                <span>
+                  {isPayingRazorpay
+                    ? (isHi ? 'भुगतान पृष्ठ खुल रहा है...' : 'Opening payment...')
+                    : (isHi ? `₹${pendingTier.price} का सुरक्षित भुगतान करें` : `Pay ₹${pendingTier.price} securely`)}
+                </span>
               </button>
             </div>
 
@@ -2301,6 +2412,12 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
           </div>
         </div>
       )}
+
+      <VastuCompassModal
+        isOpen={showVastuModal}
+        onClose={() => setShowVastuModal(false)}
+        language={language}
+      />
     </div>
   );
 };

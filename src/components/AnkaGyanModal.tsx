@@ -1,4 +1,4 @@
-﻿import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { UserProfile, LanguageCode } from '../types';
 import {
   analyzeLast4Digits,
@@ -10,6 +10,14 @@ import {
   MobileAnalysisResult
 } from '../utils/ankaJyotishEngine';
 import { generateAndDownloadVedicReport } from '../utils/vedicReportPdfEngine';
+import { isPlayStoreChannel } from '../config/buildChannel';
+import { LocalQrCode } from './LocalQrCode';
+import {
+  initiateRazorpayPayment,
+  hasVerifiedEntitlementToken,
+  RazorpayProductId
+} from '../utils/razorpayService';
+import { getSecureJson, setSecureJson } from '../utils/secureStorage';
 import {
   X,
   Search,
@@ -149,24 +157,19 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
     return Boolean(userProfile.phone && userProfile.phone.replace(/\D/g, '').length >= 4);
   });
 
-  // Unlocked Tiers State (persisted in LocalStorage)
+  // Unlocked Tiers State (persisted in SecureStorage)
   const [unlockedTiers, setUnlockedTiers] = useState<Record<AnkaTier, boolean>>(() => {
-    try {
-      const saved = localStorage.getItem('divya_jaap_unlocked_tiers');
-      if (saved) {
-        return { tier1_free: true, ...JSON.parse(saved) };
-      }
-    } catch (e) {
-      console.warn('LocalStorage error:', e);
-    }
+    const saved = getSecureJson<Record<string, boolean>>('divya_jaap_unlocked_tiers');
     return {
       tier1_free: true,
-      tier2_mobile: false,
-      tier3_life: false,
-      tier4_wealth: false,
-      tier5_vip: false
+      tier2_mobile: Boolean(saved?.tier2_mobile),
+      tier3_life: Boolean(saved?.tier3_life),
+      tier4_wealth: Boolean(saved?.tier4_wealth),
+      tier5_vip: Boolean(saved?.tier5_vip)
     };
   });
+  const [isPayingRazorpay, setIsPayingRazorpay] = useState(false);
+  const [razorpayError, setRazorpayError] = useState<string | null>(null);
 
   // Payment Modal State
   const [showPaymentModal, setShowPaymentModal] = useState<boolean>(false);
@@ -226,26 +229,105 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
     }, 2400);
   };
 
-  // Open Payment Modal for a Tier
+  const [uiNotice, setUiNotice] = useState<string>('');
+  const notifyUser = (msg: string) => {
+    setUiNotice(msg);
+    setTimeout(() => setUiNotice(''), 4000);
+  };
+
+  const validateAnkaInputsBeforePdf = (): boolean => {
+    const trimmedName = (userNameInput || userProfile.name || '').trim();
+    const hasRealName =
+      trimmedName.length > 0 &&
+      trimmedName !== 'साधक' &&
+      trimmedName !== 'भक्त' &&
+      trimmedName !== 'Devotee';
+    const hasRealDob = Boolean((customDob || userProfile.dob || '').trim());
+    const hasRealPlace = Boolean(((userProfile.birthPlace || userProfile.address) || '').trim());
+    const digitsOnly = (mobileInput || userProfile.phone || '').replace(/\D/g, '');
+
+    if (!hasRealName || !hasRealDob || !hasRealPlace) {
+      notifyUser(
+        isHi
+          ? '⚠️ सटीक अंक ज्ञान व कुण्डली रिपोर्ट बनाने के लिए कृपया पहले अपना वास्तविक नाम, जन्म तिथि एवं जन्म स्थान दर्ज करें।'
+          : '⚠️ Please enter your real Name, Date of Birth, and Birth Place first for an accurate report.'
+      );
+      if (onOpenProfileSetup) {
+        onOpenProfileSetup();
+      }
+      return false;
+    }
+
+    if (digitsOnly.length < 10) {
+      notifyUser(
+        isHi
+          ? '⚠️ कृपया रिपोर्ट बनाने के लिए पहले अपना 10 अंकों का मोबाइल नंबर दर्ज करें।'
+          : '⚠️ Please enter your 10-digit mobile number first to generate your Numerology report.'
+      );
+      setActiveTab('tier1_free');
+      setTimeout(() => {
+        const input = document.getElementById('anka-mobile-input') as HTMLInputElement | null;
+        input?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        input?.focus();
+      }, 120);
+      return false;
+    }
+
+    return true;
+  };
+
+  // Open Payment Modal for a Tier (skip payment if already unlocked)
   const handleInitiateUnlock = (tier: TierPricing) => {
-    if (!hasUserDetails && onOpenProfileSetup) {
-      alert(isHi ? 'कृपया पहले अपना वास्तविक जन्म विवरण भरें ताकि आपकी रिपोर्ट सटीक बन सके।' : 'Please enter your birth details first.');
-      onOpenProfileSetup();
+    if (!validateAnkaInputsBeforePdf()) return;
+    if (unlockedTiers[tier.id]) {
+      startPdfGeneration(tier);
       return;
     }
     setPendingTier(tier);
     setShowPaymentModal(true);
   };
 
+  // Server-verified Payment (Google Play Billing on Play Store, Razorpay on Direct) -> Unlock & Launch Generation Flow
+  const handleRazorpayUnlock = async (tierMetaObj: typeof TIER_PRICING[number]) => {
+    if (isPayingRazorpay) return;
+    setRazorpayError(null);
+    setIsPayingRazorpay(true);
+    if (isPlayStoreChannel()) {
+      const { resolvePdfPlaySkuByPrice } = await import('../config/playBillingConfig');
+      const playSku = resolvePdfPlaySkuByPrice(tierMetaObj.price);
+      const { initiatePlayBillingPurchase } = await import('../services/payment/playBillingService');
+      const pbRes = await initiatePlayBillingPurchase(playSku, isHi);
+      setIsPayingRazorpay(false);
+      if (!pbRes.success) {
+        if (!pbRes.cancelled) setRazorpayError(pbRes.error || (isHi ? 'भुगतान पूरा नहीं हो सका।' : 'Payment failed'));
+        return;
+      }
+      handleConfirmUnlock(tierMetaObj.id);
+      return;
+    }
+    const productId = `anka_${tierMetaObj.price}` as RazorpayProductId;
+    const res = await initiateRazorpayPayment({
+      productId,
+      description: `${tierMetaObj.labelHi} (₹${tierMetaObj.price})`,
+      prefill: {
+        name: userProfile.name,
+        contact: userProfile.phone
+      },
+      isHi
+    });
+    setIsPayingRazorpay(false);
+    if (!res.success) {
+      if (!res.cancelled) setRazorpayError(res.error || 'Payment failed');
+      return;
+    }
+    handleConfirmUnlock(tierMetaObj.id);
+  };
+
   // Confirm Unlock & Launch Real Generation Flow
   const handleConfirmUnlock = (tierId: AnkaTier) => {
     const nextState = { ...unlockedTiers, [tierId]: true };
     setUnlockedTiers(nextState);
-    try {
-      localStorage.setItem('divya_jaap_unlocked_tiers', JSON.stringify(nextState));
-    } catch (e) {
-      console.warn('LocalStorage error:', e);
-    }
+    setSecureJson('divya_jaap_unlocked_tiers', nextState);
     setShowPaymentModal(false);
     setActiveTab(tierId);
 
@@ -257,18 +339,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
 
   // Launch the Apple-grade live generation & automatic PDF download
   const startPdfGeneration = async (tierMeta: TierPricing) => {
-    if (!mobileInput || mobileInput.replace(/\D/g, '').length < 10) {
-      alert(isHi ? 'कृपया रिपोर्ट बनाने के लिए अपना 10 अंकों का मोबाइल नंबर दर्ज करें।' : 'Please enter your 10-digit mobile number to generate report.');
-      return;
-    }
-    if (!customDob || !customDob.trim()) {
-      if (onOpenProfileSetup) {
-        onOpenProfileSetup();
-      } else {
-        alert(isHi ? 'कृपया अपनी जन्म तिथि दर्ज करें।' : 'Please enter your date of birth.');
-      }
-      return;
-    }
+    if (!validateAnkaInputsBeforePdf()) return;
 
     setActiveGeneratingTier(tierMeta);
     setIsGeneratingPdf(true);
@@ -302,7 +373,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
     } catch (err) {
       console.error('PDF generation error:', err);
       setIsGeneratingPdf(false);
-      alert(isHi ? 'पीडीएफ बनाने में त्रुटि हुई, कृपया पुनः प्रयास करें।' : 'Error generating PDF, please retry.');
+      notifyUser(isHi ? 'पीडीएफ बनाने में त्रुटि हुई, कृपया पुनः प्रयास करें।' : 'Error generating PDF, please retry.');
     }
   };
 
@@ -317,11 +388,13 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-[env(safe-area-inset-bottom,0px)] overflow-hidden animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full h-full flex flex-col shadow-2xl overflow-hidden select-none">
         
         {/* MODAL HEADER */}
-        <div className="p-3 sm:p-4 bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white flex items-center justify-between shadow-md shrink-0">
+        <div className="p-3 sm:p-4 pt-[max(0.75rem,env(safe-area-inset-top,0px))] bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white flex items-center justify-between shadow-md shrink-0">
           <div className="flex items-center gap-2 sm:gap-3">
             <span className="text-2xl p-2 rounded-2xl bg-white/20 shadow-xs">🔢</span>
             <div>
@@ -343,6 +416,13 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
             <X className="w-5 h-5" />
           </button>
         </div>
+
+        {uiNotice && (
+          <div className="mx-3 mt-2 p-2.5 rounded-xl bg-amber-100 border border-amber-300 text-amber-950 text-xs font-bold flex items-center justify-between gap-2 shrink-0">
+            <span>{uiNotice}</span>
+            <button type="button" onClick={() => setUiNotice('')} className="font-black px-1">✕</button>
+          </div>
+        )}
 
         {/* PROFILE COMPLETION BANNER IF DETAILS ARE MISSING */}
         {!hasUserDetails && (
@@ -374,7 +454,9 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
         <div className="flex items-center gap-1 p-1.5 bg-orange-100/90 border-b border-orange-200 overflow-x-auto scrollbar-none text-xs font-bold shrink-0">
           {TIER_PRICING.map((tier) => {
             const isActive = activeTab === tier.id;
-            const isUnlocked = unlockedTiers[tier.id];
+            const isUnlocked =
+              tier.price === 0 ||
+              (Boolean(unlockedTiers[tier.id]) && hasVerifiedEntitlementToken(`anka_${tier.price}`));
             return (
               <button
                 key={tier.id}
@@ -415,6 +497,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                     <span>🇮🇳 +91</span>
                   </div>
                   <input
+                    id="anka-mobile-input"
                     type="tel"
                     maxLength={10}
                     value={mobileInput}
@@ -520,7 +603,10 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
             <div className="space-y-3.5 animate-fadeIn text-xs">
               {(() => {
                 const currentTier = TIER_PRICING.find((t) => t.id === activeTab) || TIER_PRICING[1];
-                const isUnlocked = unlockedTiers[activeTab];
+                const isUnlocked =
+                  currentTier.price === 0 ||
+                  (Boolean(unlockedTiers[activeTab]) &&
+                    hasVerifiedEntitlementToken(`anka_${currentTier.price}`));
 
                 if (!isUnlocked) {
                   return (
@@ -701,53 +787,64 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
               </div>
             </div>
 
-            {/* SANSTHA DYNAMIC QR CODE */}
-            <div className="p-2.5 bg-white border-2 border-orange-300 rounded-2xl shadow-sm inline-block mx-auto">
-              <img
-                src={`https://api.qrserver.com/v1/create-qr-code/?size=250x250&margin=8&data=${encodeURIComponent(`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Anka%20Gyan%20${pendingTier.id}&cu=INR`)}`}
-                alt="Sanstha Donation UPI QR Code"
-                className="w-48 h-48 object-contain mx-auto rounded-xl"
-              />
-              <span className="text-xs font-bold text-gray-500 block mt-1">
-                {isHi ? 'किसी भी UPI ऐप से स्कैन करें (राशि स्वतः भरी रहेगी)' : 'Scan via Any UPI App (Pre-filled Amount)'}
-              </span>
-            </div>
+            {!isPlayStoreChannel() && (
+              <>
+                {/* SANSTHA DYNAMIC QR CODE */}
+                <div className="p-2.5 bg-white border-2 border-orange-300 rounded-2xl shadow-sm inline-block mx-auto">
+                  <LocalQrCode
+                    value={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Anka%20Gyan%20${pendingTier.id}&cu=INR`}
+                    size={250}
+                    alt="Sanstha Donation UPI QR Code"
+                    className="w-48 h-48 object-contain mx-auto rounded-xl"
+                  />
+                  <span className="text-xs font-bold text-gray-500 block mt-1">
+                    {isHi ? 'स्वैच्छिक UPI QR (रिपोर्ट स्वतः अनलॉक नहीं होती)' : 'Manual UPI QR (does not auto-unlock)'}
+                  </span>
+                  <span className="text-[10px] font-semibold text-amber-800 block mt-0.5">
+                    {isHi ? 'तुरंत रिपोर्ट खोलने के लिए नीचे भुगतान करें।' : 'Pay below to unlock your report instantly.'}
+                  </span>
+                </div>
 
-            {/* UPI ID */}
-            <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
-              <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthapoojajap@naviaxis</span>
-              <button
-                onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
-                className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
-              >
-                {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
-                <span>{copiedUpi ? (isHi ? 'कॉपी हुआ' : 'Copied') : (isHi ? 'कॉपी' : 'Copy')}</span>
-              </button>
-            </div>
+                {/* UPI ID */}
+                <div className="flex items-center justify-between p-2 bg-orange-100/70 border border-orange-300 rounded-xl text-xs font-mono">
+                  <span className="font-bold text-orange-950 truncate max-w-[200px]">aasthapoojajap@naviaxis</span>
+                  <button
+                    onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
+                    className="px-2 py-1 bg-white rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-50 active:scale-95 flex items-center gap-1 shadow-2xs"
+                  >
+                    {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
+                    <span>{copiedUpi ? (isHi ? 'कॉपी हुआ' : 'Copied') : (isHi ? 'कॉपी' : 'Copy')}</span>
+                  </button>
+                </div>
+              </>
+            )}
 
             {/* ACTIONS */}
             <div className="space-y-2 pt-1">
-              <a
-                href={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${pendingTier.price}&tn=Anka%20Gyan%20${pendingTier.id}&cu=INR`}
-                className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-sm hover:from-emerald-700 hover:to-green-700 active:scale-95 transition-all flex items-center justify-center gap-1.5"
-              >
-                <QrCode className="w-4 h-4" />
-                <span>{isHi ? `UPI ऐप से ₹${pendingTier.price} सहयोग करें` : `Pay ₹${pendingTier.price} via UPI App`}</span>
-              </a>
-
+              {razorpayError && (
+                <div className="p-2 rounded-xl bg-red-50 border border-red-200 text-red-700 text-[11px] font-bold">
+                  {razorpayError}
+                </div>
+              )}
               <button
-                onClick={() => handleConfirmUnlock(pendingTier.id)}
-                className="w-full py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-md hover:from-orange-700 hover:to-amber-700 active:scale-95 transition-all flex items-center justify-center gap-1.5"
+                type="button"
+                disabled={isPayingRazorpay}
+                onClick={() => handleRazorpayUnlock(pendingTier)}
+                className="w-full py-3 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs shadow-md hover:from-orange-700 hover:to-amber-700 active:scale-95 transition-all flex items-center justify-center gap-1.5 disabled:opacity-60"
               >
                 <Unlock className="w-4 h-4" />
-                <span>{isHi ? 'सहयोग पूर्ण • रिपोर्ट तुरंत अनलॉक करें' : 'Unlock Report Immediately'}</span>
+                <span>
+                  {isPayingRazorpay
+                    ? (isHi ? 'भुगतान पृष्ठ खुल रहा है...' : 'Opening payment...')
+                    : (isHi ? `₹${pendingTier.price} का सुरक्षित भुगतान करें` : `Pay ₹${pendingTier.price} securely`)}
+                </span>
               </button>
             </div>
 
             <p className="text-xs text-gray-500 leading-tight">
               {isHi
                 ? 'यह राशि संस्था के आध्यात्मिक प्रकल्प, वेद पाठशाला एवं गौ सेवा में प्रयुक्त होती है।'
-                : '100% offline access. Donation supports Sanatan spiritual mission.'}
+                : 'Instant local access. Donation supports Sanatan spiritual mission.'}
             </p>
           </div>
         </div>

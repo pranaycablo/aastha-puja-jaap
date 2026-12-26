@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:playstore": "node -e \"process.env.VITE_BUILD_CHANNEL='playstore'; require('child_process').execSync('npm run build', {stdio:'inherit'})\"",
+    "ads:check": "node scripts/check-admob-config.mjs",
+    "build:test": "node -e \"const cp=require('child_process'); const env={...process.env, VITE_ADMOB_MODE:'TEST', VITE_BUILD_CHANNEL:'playstore'}; cp.execSync('node scripts/check-admob-config.mjs --mode=TEST', {stdio:'inherit', env}); cp.execSync('npm run build', {stdio:'inherit', env});\"",
+    "build:live": "node -e \"const cp=require('child_process'); const env={...process.env, VITE_ADMOB_MODE:'LIVE', VITE_BUILD_CHANNEL:'playstore'}; cp.execSync('node scripts/check-admob-config.mjs --mode=LIVE', {stdio:'inherit', env}); cp.execSync('npm run build', {stdio:'inherit', env});\"",
+    "build:playstore": "node -e \"const cp=require('child_process'); const env={...process.env, VITE_ADMOB_MODE:process.env.VITE_ADMOB_MODE||'TEST', VITE_BUILD_CHANNEL:'playstore'}; cp.execSync('node scripts/check-admob-config.mjs', {stdio:'inherit', env}); cp.execSync('npm run build', {stdio:'inherit', env});\"",
     "preview": "vite preview",
     "test": "node scripts/run-tests.mjs"
   },
