@@ -850,6 +850,40 @@ const QUEUE = [
       const brahmana = (idx % 5) + 1;
       return [`शतपथब्राह्मणम्/काण्डम् ४/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
     }
+  },
+  // Batch 42: Shatapatha Brahmana Kanda 5 (122-151), Kanda 6 (152-181), Kanda 7 (182-211)
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ५)',
+    chapters: Array.from({ length: 30 }, (_, i) => 122 + i),
+    titlesFor: (n) => {
+      const idx = n - 122;
+      const adhyaya = Math.floor(idx / 5) + 1;
+      const brahmana = (idx % 5) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् ५/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ६)',
+    chapters: Array.from({ length: 30 }, (_, i) => 152 + i),
+    titlesFor: (n) => {
+      const idx = n - 152;
+      const adhyaya = Math.floor(idx / 5) + 1;
+      const brahmana = (idx % 5) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् ६/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ७)',
+    chapters: Array.from({ length: 30 }, (_, i) => 182 + i),
+    titlesFor: (n) => {
+      const idx = n - 182;
+      const adhyaya = Math.floor(idx / 5) + 1;
+      const brahmana = (idx % 5) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् ७/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
   }
 ];
 

@@ -3,5 +3,29 @@ main = "src/worker.js"
 compatibility_date = "2026-12-01"
 
 [vars]
-ALLOWED_PACKAGE = "com.divyajaap.app"
-APP_VERSION = "2.3.0"
+ALLOWED_PACKAGE = "com.aasthapujajaap.app"
+APP_VERSION = "2.6.3"
+
+# Production PAYMENT_KV binding (REQUIRED before enabling live Razorpay payments).
+# Create the namespace via: npx wrangler kv namespace create PAYMENT_KV
+# Then replace the placeholder below with the REAL namespace ID returned by Cloudflare:
+# [[kv_namespaces]]
+# binding = "PAYMENT_KV"
+# id = "<ACTUAL_CLOUDFLARE_NAMESPACE_ID>"
+#
+# Production Durable Object binding for STRONGLY CONSISTENT atomic replay locking:
+# [[durable_objects.bindings]]
+# name = "PAYMENT_LOCK_DO"
+# class_name = "PaymentReplayLock"
+#
+# [[migrations]]
+# tag = "v1"
+# new_classes = ["PaymentReplayLock"]
+#
+# Required Worker secrets (set via `npx wrangler secret put <NAME>`, NEVER commit):
+# - RAZORPAY_KEY_ID
+# - RAZORPAY_KEY_SECRET
+# - RAZORPAY_WEBHOOK_SECRET
+# - APP_HMAC_SECRET
+# - ALLOWED_ORIGINS (comma-separated exact allowlist)
+# - GOOGLE_PLAY_INTEGRITY_ACCESS_TOKEN (optional; enables live Play Integrity decode)
