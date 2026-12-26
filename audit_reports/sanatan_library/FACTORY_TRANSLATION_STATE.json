@@ -972,8 +972,140 @@
           "enAdded": 0
         }
       ]
+    },
+    {
+      "at": "2026-12-26T07:13:08.542Z",
+      "totalHi": 102,
+      "totalEn": 0,
+      "details": [
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_25.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_26.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_27.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_28.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_30.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_31.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_32.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_33.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_34.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_35.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_36.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_37.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_38.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_39.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/yajurveda_complete/chapter_40.json",
+          "hiAdded": 1,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_14.json",
+          "hiAdded": 2,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_18.json",
+          "hiAdded": 4,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_12.json",
+          "hiAdded": 5,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_13.json",
+          "hiAdded": 9,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_16.json",
+          "hiAdded": 9,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_8.json",
+          "hiAdded": 10,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_9.json",
+          "hiAdded": 10,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_10.json",
+          "hiAdded": 10,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_11.json",
+          "hiAdded": 10,
+          "enAdded": 0
+        },
+        {
+          "relPath": "public/data/scriptures/atharvaveda_complete/chapter_15.json",
+          "hiAdded": 18,
+          "enAdded": 0
+        }
+      ]
     }
   ],
-  "totalHiAdded": 7831,
+  "totalHiAdded": 7933,
   "totalEnAdded": 7816
 }
