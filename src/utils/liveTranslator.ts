@@ -8,6 +8,7 @@
 
 import { AppLanguageId } from '../types';
 import { localizeText } from './indicScriptEngine';
+import { isIndependentTranslatorConfigured, translatePageOnDemand } from './aasthaTranslationClient';
 
 const CACHE_PREFIX = 'aastha_tr_v2_';
 const MAX_CACHE_ENTRIES = 600;
@@ -162,6 +163,21 @@ export async function translateTextOnDemand(
 
   const promise = (async () => {
     try {
+      // Priority 1: Aastha Independent On-Demand Translation Service (when configured)
+      if (isIndependentTranslatorConfigured() && text.length <= 2000) {
+        const res = await translatePageOnDemand({
+          bookId: 'ui_or_verse',
+          chapterId: 'live',
+          sourceLanguage: sourceLang === 'auto' ? 'sa' : (sourceLang as AppLanguageId),
+          targetLanguage: targetLang,
+          verses: [{ verseId: `v_${simpleHash(text)}`, sourceText: text }]
+        });
+        const first = res?.[0];
+        if (first && first.translatedMeaning && first.verificationStatus !== 'TRANSLATION_PENDING') {
+          saveTranslationCache(text, targetLang, first.translatedMeaning, sourceLang);
+          return first.translatedMeaning;
+        }
+      }
       // Do not tie shared deduped request to a single caller's AbortSignal
       if (text.length <= 1200) {
         const translated = await fetchSingleTranslation(text, tl, undefined, sourceLang);
