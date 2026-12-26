@@ -816,6 +816,40 @@ const QUEUE = [
     titleHi: 'छान्दोग्य उपनिषद् (सम्पूर्ण मूल)',
     chapters: [6],
     titlesFor: () => ['छान्दोग्योपनिषत्']
+  },
+  // Batch 41: Shatapatha Brahmana Kanda 2 (ch 32-61), Kanda 3 (ch 62-91), Kanda 4 (ch 92-121)
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड २)',
+    chapters: Array.from({ length: 30 }, (_, i) => 32 + i),
+    titlesFor: (n) => {
+      const idx = n - 32;
+      const adhyaya = Math.floor(idx / 5) + 1;
+      const brahmana = (idx % 5) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् २/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ३)',
+    chapters: Array.from({ length: 30 }, (_, i) => 62 + i),
+    titlesFor: (n) => {
+      const idx = n - 62;
+      const adhyaya = Math.floor(idx / 5) + 1;
+      const brahmana = (idx % 5) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् ३/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
+  },
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड ४)',
+    chapters: Array.from({ length: 30 }, (_, i) => 92 + i),
+    titlesFor: (n) => {
+      const idx = n - 92;
+      const adhyaya = Math.floor(idx / 5) + 1;
+      const brahmana = (idx % 5) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् ४/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
   }
 ];
 
