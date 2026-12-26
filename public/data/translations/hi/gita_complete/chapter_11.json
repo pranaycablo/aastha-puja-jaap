@@ -1,0 +1,509 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "gita_complete",
+  "chapterId": "chapter_11",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "dd4ecb962615850833c90777c96bc3df4133ab81ba51f4ccbb41bbd70840fd48",
+  "verseCount": 55,
+  "missingCount": 0,
+  "generatedAt": "2026-12-26",
+  "provenance": "exported_from_local_public_domain_corpus_zero_paid_api",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "07f6e1139362f859756d3cc6200260a4bdd23f6ef9d674c8267eef4b7ba38dbf",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अर्जुन ने कहा -- मुझ पर अनुग्रह करने के लिए जो परम गोपनीय, अध्यात्मविषयक वचन (उपदेश) आपके द्वारा कहा गया, उससे मेरा मोह दूर हो गया है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "cd8c786a715a3a07a13f89487f97ac09e43107a1d75912b2c5333d05334eb237",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे कमलनयन ! मैंने भूतों की उत्पत्ति और प्रलय आपसे विस्तारपूर्वक सुने हैं तथा आपका अव्यय माहात्म्य (प्रभाव) भी सुना है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "00af30003ff64fb43357d90a92feec7a904f9b921963dc77ab47153dc79c8e0f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे परमेश्वर ! आप अपने को जैसा कहते हो, यह ठीक ऐसा ही है। (परन्तु) हे पुरुषोत्तम ! मैं आपके ईश्वरीय रूप को प्रत्यक्ष देखना चाहता हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fd166afa0ddbeee754dd681bf01aadf0780a7e2f946d4ac59a15919839fcf2e6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे प्रभो ! यदि आप मानते हैं कि मेरे द्वारा वह आपका रूप देखा जाना संभव है, तो हे योगेश्वर ! आप अपने अव्यय रूप का दर्शन कराइये।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "0c16d7b471920b12df659e77fb6f51f3d8a3a9eb1b7e906fd3193becdf46d931",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रीभगवान् ने कहा -- हे पार्थ ! मेरे सैकड़ों तथा सहस्रों नाना प्रकार के और नाना वर्ण तथा आकृति वाले दिव्य रूपों को देखो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "d365a7ba23af7dd65aa112060e6d8d691b51a17189c9f8d44f1d8f6882ae603a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे भारत ! (मुझमें) आदित्यों, वसुओं, रुद्रों तथा अश्विनीकुमारों और मरुद्गणों को देखो, तथा और भी अनेक इसके पूर्व कभी न देखे हुए आश्चर्यों को देखो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "81f040b160018d91161ce7332723b167996bec8f37d42b9e76ff07e936626eb5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे गुडाकेश ! आज (अब) इस मेरे शरीर में एक स्थान पर स्थित हुए चराचर सहित सम्पूर्ण जगत् को देखो तथा और भी जो कुछ तुम देखना चाहते हो, उसे भी देखो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "cb216e69d0e65a1f6ff1ee615f80e25d17b0b2428e3a16f473752e2f207ae617",
+      "targetLanguage": "hi",
+      "translatedMeaning": "परन्तु तुम अपने इन्हीं (प्राकृत) नेत्रों के द्वारा मुझे देखने में समर्थ नहीं हो; (इसलिए) मैं तुम्हें दिव्यचक्षु देता हूँ, जिससे तुम मेरे ईश्वरीय 'योग' को देखो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "5118449929abcafae5cf46a0cd8729148b0346a9bb90649ffda15fd97c8e1322",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संजय ने कहा -- हे राजन् ! महायोगेश्वर हरि ने इस प्रकार कहकर फिर अर्जुन के लिए परम ऐश्वर्ययुक्त रूप को दर्शाया।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "f99f4ff6def8942833e9d2866abe77081b368f66edc51eb5467127ec644d273c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उस अनेक मुख और नेत्रों से युक्त तथा अनेक अद्भुत दर्शनों वाले एवं बहुत से दिव्य भूषणों से युक्त और बहुत से दिव्य शस्त्रों को हाथों में उठाये हुये।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "a7dc0177488e1491691fc84b63ec2d974a08c77b792d9ce5090d25e57c08f7b5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दिव्य माला और वस्त्रों को धारण किये हुये और दिव्य गन्ध का लेपन किये हुये एवं समस्त प्रकार के आश्चर्यों से युक्त अनन्त, विश्वतोमुख (विराट् स्वरूप) परम देव (को अर्जुन ने देखा)।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "3afa6b5cf762e6698abfcc38c4bad978870b18a7a989c44bec76db473b1580b1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आकाश में सहस्र सूर्यों के एक साथ उदय होने से उत्पन्न जो प्रकाश होगा, वह उस (विश्वरूप) परमात्मा के प्रकाश के सदृश होगा।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "9e9a6cbb658f10c68b6ed4e4aa99c8a3099d3aa2842d4a09f5e1a73e87a6d960",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पाण्डुपुत्र अर्जुन ने उस समय अनेक प्रकार से विभक्त हुए सम्पूर्ण जगत् को देवों के देव श्रीकृष्ण के शरीर में एक स्थान पर स्थित देखा।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "d6ebd4d386d2446ec1698e68eeb6213002dcfce8c215b12c07350ff1d7bc8798",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसके उपरान्त वह आश्चर्यचकित हुआ हर्षित रोमों वाला (जिसे रोमांच का अनुभव हो रहा हो) धनंजय अर्जुन विश्वरूप देव को (श्रद्धा भक्ति सहित) शिर से प्रणाम करके हाथ जोड़कर बोला।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "8f89635fa689dbc0afc10762ddfc3964d1efa66be02a40b8b8b4ae606362216c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अर्जुन ने कहा -- हे देव! मैं आपके शरीर में समस्त देवों को तथा अनेक भूतविशेषों के समुदायों को और कमलासन पर स्थित सृष्टि के स्वामी ब्रह्माजी को, ऋषियों को और दिव्य सर्पों को देख रहा हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "07e149d76078c3e7b54d9d75495d36584d525208fe4f3a9da0dceddd583d849b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे विश्वेश्वर! मैं आपकी अनेक बाहु, उदर, मुख और नेत्रों से युक्त तथा सब ओर से अनन्त रूपों वाला देखता हूँ। हे विश्वरूप! मैं आपके न अन्त को देखता हूँ और न मध्य को और न आदि को।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "f4cacdb634604270713c4f832d762da930fb0f60323970ab06350e40d89add40",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं आपका मुकुटयुक्त, गदायुक्त और चक्रधारण किये हुये तथा सब ओर से प्रकाशमान् तेज का पुंज, दीप्त अग्नि और सूर्य के समान ज्योतिर्मय, देखने में अति कठिन और अप्रमेयस्वरूप सब ओर से देखता हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "31b89e14b47c2f72b2a3a6731018d08e091f6bccfb42e7f540e40b575710caaa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप ही जानने योग्य (वेदितव्यम्) परम अक्षर हैं; आप ही इस विश्व के परम आश्रय (निधान) हैं ! आप ही शाश्वत धर्म के रक्षक हैं और आप ही सनातन पुरुष हैं,ऐसा मेरा मत है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "1e2c5d6bb838a475c690636c639baa46be6a4423b109ca25f34746f5d1b732c0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं आपको आदि, अन्त और मध्य से रहित तथा अनंत सार्मथ्य से युक्त और अनंत बाहुओं वाला तथा चन्द्रसूर्यरूपी नेत्रों वाला और दीप्त अग्निरूपी मुख वाला तथा अपने तेज से इस विश्व को तपाते हुए देखता हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "10d1bcd8ab142477cbe5987847afb5652e376e82932bf1326aff6ffc036a9e83",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे महात्मन् ! स्वर्ग और पृथ्वी के मध्य का यह आकाश तथा समस्त दिशाएं अकेले आप से ही व्याप्त हैं; आपके इस अद्भुत और उग्र रूप को देखकर तीनों लोक अतिव्यथा (भय) को प्राप्त हो रहे हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "92a6e02d875f998e64a236d5261b2257ebf3daeb5a58129e3865c4ddc17b7353",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये समस्त देवताओं के समूह आप में ही प्रवेश कर रहे हैं और कई एक भयभीत होकर हाथ जोड़े हुए आप की स्तुति करते हैं; महर्षि और सिद्धों के समुदाय 'कल्याण होवे' (स्वस्तिवाचन करते हुए) ऐसा कहकर, उत्तम (या सम्पूर्ण) स्रोतों द्वारा आपकी स्तुति करते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "64d9cf4a1a79051bb5b8e04ee46f2d425c1d1538c862eeb65361dabc5db7c1fd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रुद्रगण, आदित्य, वसु और साध्यगण, विश्वेदेव तथा दो अश्विनीकुमार, मरुद्गण और उष्मपा, गन्धर्व, यक्ष, असुर और सिद्धगणों के समुदाय- ये सब ही विस्मित होते हुए आपको देखते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "771ca6ce8df5fd68c6e96c5e1aa6fb73683c895c7a04d7913a472e947e876745",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे महाबाहो! आपके बहुत मुख तथा नेत्र वाले, बहुत बाहु, उरु (जंघा) तथा पैरों वाले, बहुत-ंंसी उदरों वाले तथा बहुतसी विकराल दाढ़ों वाले महान् रूप को देखकर सब लोग व्यथित हो रहे हैं और उसी प्रकार मैं भी (व्याकुल हो रहा हूँ)।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6dcd006e978e9d72b171fef8c241ffed683c7f95cca5eff22d87326f144bdc1a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे विष्णो! आकाश के साथ स्पर्श किये हुए देदीप्यमान अनेक रूपों से युक्त तथा विस्तरित मुख और प्रकाशमान विशाल नेत्रों से युक्त आपको देखकर भयभीत हुआ मैं धैर्य और शान्ति को नहीं प्राप्त हो रहा हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "72abce7e80c0a2b119dd435f019510dda47d6ec6a4503b556ba35698772f6cf2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आपके विकराल दाढ़ों वाले और प्रलयाग्नि के समान प्रज्वलित मुखों को देखकर, मैं न दिशाओं को जान पा रहा हूँ और न शान्ति को प्राप्त हो रहा हूँ; इसलिए हे देवेश!  हे जगन्निवास! आप प्रसन्न हो जाइए।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "789ffc5f78ba33e00ad505ae0f8bae76c6238c270c0cad69efdae6ecc52236c4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और ये समस्त धृतराष्ट्र के पुत्र राजाओं के समुदाय सहित आप में प्रवेश करते हैं। भीष्म, द्रोण तथा कर्ण और हमारे पक्ष के भी प्रधान योद्धाओं के सहित.।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "b9501c3b521ce9046b40d2edb5132448181592d81355d7c79a372dd83cce15a8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीव्र वेग से आपके विकराल दाढ़ों वाले भयानक मुखों में प्रवेश करते हैं और कई एक चूर्णित शिरों सहित आपके दांतों के बीच में फँसे हुए दिख रहे हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "e9e0125f33e555f34d670c4b66d1dffe1c5069b065194444412c6d91c28b3b8a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जैसे नदियों के बहुत से जलप्रवाह समुद्र की ओर वेग से बहते हैं, वैसे ही मनुष्यलोक के ये वीर योद्धागण आपके प्रज्वलित मुखों में प्रवेश करते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "7371b94023193b4a06489668cbbe9afe78e7d37dd1c77f844f84be550d1b4c32",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जैसे पतंगे अपने नाश के लिए प्रज्वलित अग्नि में अतिवेग से प्रवेश करते हैं, वैसे ही ये लोग भी अपने नाश के लिए आपके मुखों में अतिवेग से प्रवेश करते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "f93ed7757c3cddc544db047f1dd896bfb179ff9e6159e8e03d85873a8835dcc2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे विष्णो! आप प्रज्वलित मुखों के द्वारा इन समस्त लोकों का ग्रसन करते हुए आस्वाद ले रहे हैं, आपका उग्र प्रकाश सम्पूर्ण जगत् को तेज के द्वारा परिपूर्ण करके तपा रहा है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "1870bd137fd0fe6e34a0df49ae033d1532132138bcd5ceec1726c94e904aaa2d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(कृपया) मेरे प्रति कहिये, कि उग्ररूप वाले आप कौन हैं? हे देवों में श्रेष्ठ! आपको नमस्कार है, आप प्रसन्न होइये। आदि स्वरूप आपको मैं (तत्त्व से) जानना चाहता हूँ, क्योंकि आपकी प्रवृत्ति (अर्थात् प्रयोजन को) को मैं नहीं समझ पा रहा हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "a68ff1c91053d8f6653d54789a06bbabc3e4ad823ffb7e257ea3d8e7d13946c3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रीभगवान् ने कहा -- मैं लोकों का नाश करने वाला प्रवृद्ध काल हूँ। इस समय, मैं इन लोकों का संहार करने में प्रवृत्त हूँ। जो प्रतिपक्षियों की सेना में स्थित योद्धा हैं, वे सब तुम्हारे बिना भी नहीं रहेंगे।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "a2eb430a27d0fd880f610e11550ca5acd6e00e5a6fcc18ddee664cbdd6c7d807",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसलिए तुम उठ खड़े हो जाओ और यश को प्राप्त करो; शत्रुओं को जीतकर समृद्ध राज्य को भोगो। ये सब पहले से ही मेरे द्वारा मारे जा चुके हैं। हे सव्यसाचिन्! तुम केवल निमित्त ही बनो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "9bff04b9d27ab6b2b2558fcc16fc08a14ff1a89effc095cf85c1a21dae5c249d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "द्रोण, भीष्म, जयद्रथ, कर्ण तथा और भी बहुत से मेरे द्वारा मारे गये वीर योद्धाओं को तुम मारो; भय मत करो; युद्ध करो; तुम युद्ध में शत्रुओं को जीतोगे।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "95bbcbff5502c2a820da1eba55ab95fc4995f43bc6c3c746b69821416a64c952",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संजय ने कहा -- केशव भगवान् के इस वचन को सुनकर मुकुटधारी अर्जुन हाथ जोड़े हुए, कांपता हुआ नमस्कार करके पुन: भयभीत हुआ श्रीकृष्ण के प्रति गद्गद् वाणी से बोला।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "e23aeaeea746821f003a4252440b92cb0f1f8751620600ce2cfeb085ab0294db",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अर्जुन ने कहा -- यह योग्य ही है कि आपके कीर्तन से जगत् अति हर्षित होता है और अनुराग को भी प्राप्त होता है। भयभीत राक्षस लोग समस्त दिशाओं में भागते हैं और समस्त सिद्धगणों के समुदाय आपको नमस्कार करते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "47da09ed316f6c60dc62dfd32477092bb01be05d5aaf24f691d4417e6cbc949e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे महात्मन् ! ब्रह्मा के भी आदि कर्ता और सबसे श्रेष्ठ आपके लिए वे कैसे नमस्कार नहीं करें? (क्योंकि) हे अनन्त! हे देवेश! हे जगन्निवास! जो सत् असत् और इन दोनों से परे अक्षरतत्त्व है, वह आप ही हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "d67d557f3eac67a007315731d55166facae4071f0d5831a4a006c12590f49391",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप आदिदेव और पुराण (सनातन) पुरुष हैं। आप इस जगत् के परम आश्रय, ज्ञाता, ज्ञेय, (जानने योग्य) और परम धाम हैं। हे अनन्तरूप आपसे ही यह विश्व व्याप्त है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "5eadac7c40af63e313dd02e610e749f9529d120ec74f9ccb05d6cc9809c63fcb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप वायु, यम, अग्नि, वरुण, चन्द्रमा, प्रजापति (ब्रह्मा) और प्रपितामह (ब्रह्मा के भी कारण) हैं; आपके लिए सहस्र बार नमस्कार, नमस्कार है, पुन: आपको बारम्बार नमस्कार, नमस्कार है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "d357149bc22399ec9102238f83e16479395c2aebf8c66630d8a0603b78963a45",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे अनन्तसार्मथ्य वाले भगवन्! आपके लिए अग्रत: और पृष्ठत: नमस्कार है, हे सर्वात्मन्! आपको सब ओर से नमस्कार है। आप अमित विक्रमशाली हैं और आप सबको व्याप्त किये हुए हैं, इससे आप सर्वरूप हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "00161a191b4d0033a7101af45e4651c91d324129b2ce72214ac1cf061d644066",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे भगवन्! आपको सखा मानकर आपकी इस महिमा को न जानते हुए मेरे द्वारा प्रमाद से अथवा प्रेम से भी \"हे कृष्ण हे! यादव हे सखे!\" इस प्रकार जो कुछ बलात् कहा गया है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "ec9ee48b8140f780cb30878a785dda74a4c547b767b4c956dd3cf9719195548d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और, हे अच्युत! जो आप मेरे द्वारा हँसी के लिये बिहार, शय्या, आसन और भोजन के समय अकेले में अथवा अन्यों के समक्ष भी अपमानित किये गये हैं, उन सब के लिए अप्रमेय स्वरूप आप से मैं क्षमायाचना करता हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "cc42dd9e685f170e07d2863e1ad74717514703a5ce8045276c18e396ce8a4d2d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप इस चराचर जगत् के पिता, पूजनीय और सर्वश्रेष्ठ गुरु हैं। हे अप्रितम प्रभाव वाले भगवन्! तीनों लोकों में आपके समान भी कोई नहीं हैं, तो फिर आपसे अधिक श्रेष्ठ कैसे होगा?।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "94aa4bc1b3670b17f8afa5448cae1ae6c29a2f5371eea61a54f8a52779a46c10",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसलिये हे भगवन्! मैं शरीर के द्वारा साष्टांग प्रणिपात करके स्तुति के योग्य आप ईश्वर को प्रसन्न होने के लिये प्रार्थना करता हूँ। हे देव! जैसे पिता पुत्र के, मित्र अपने मित्र के और प्रिय अपनी प्रिया के(अपराध को क्षमा करता है), वैसे ही आप भी मेरे अपराधों को क्षमा कीजिये।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "12b0f973937388b2e8c1bddbb55f78d6209a2423dc251fc5938effb3e4269c04",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं आपके इस अदृष्टपूर्व रूप को देखकर हर्षित हो रहा हूँ और मेरा मन भय से अतिव्याकुल भी हो रहा हैं। इसलिए हे देव! आप उस पूर्वकाल को ही मुझे दिखाइये। हे देवेश! हे जगन्निवास! आप प्रसन्न होइये।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "960f30df9f2db61d376f053f4d6a6ccb7e95498659fe466206572d1b24fa4429",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं आपको उसी प्रकार मुकुटधारी, गदा और चक्र हाथ में लिए हुए देखना चाहता हूँ। हे विश्वमूर्ते! हे सहस्रबाहो! आप उस चतुर्भुजरूप के ही बन जाइए।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "00c7da5c0d5d3b4c3627b866412401ae4b8ba7e7cb21dadd54971ef373fa0cbb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे अर्जुन! तुम पर प्रसन्न होकर मैंने अपनी योगशक्ति (आत्मयोगात्) के प्रभाव से यह अपना परम तेजोमय, सबका आदि और अनन्त विश्वरूप तुझे दर्शाया है, जिसे तुम्हारे पूर्व किसी ने नहीं देखा है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "59999d83e80f652ea0b6aca4c245f7e46fc46736bb5065cf144ada8329191b0e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे कुरुप्रवीर! तुम्हारे अतिरिक्त इस मनुष्य लोक में किसी अन्य के द्वारा मैं इस रूप में, न वेदाध्ययन और न यज्ञ, न दान और न (धार्मिक) क्रियायों के द्वारा और न उग्र तपों के द्वारा ही देखा जा सकता हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "2a0c143439fe780cb87e5589547675fbdc3d8ebc2468b266aed23660b56fbe4c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार मेरे इस घोर रूप को देखकर तुम व्यथा और मूढ़भाव को मत प्राप्त हो। निर्भय और प्रसन्नचित्त होकर तुम पुन: मेरे उसी (पूर्व के) रूप को देखो।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "b853faa1b3974c6f0c0106620b4d732814ba83ee05003d2a8e7f14b64e7e5c6e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संजय ने कहा -- भगवान् वासुदेव ने अर्जुन से इस प्रकार कहकर, पुन: अपने (पूर्व) रूप को दर्शाया, और फिर, सौम्यरूप महात्मा श्रीकृष्ण ने इस भयभीत अर्जुन को आश्वस्त किया।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "ca421f62af8193a64cada391cc8055c51701df7ec6819806bae77515ef786a90",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अर्जुन ने कहा -- हे जनार्दन! आपके इस सौम्य मनुष्य रूप को देखकर अब मैं शांतचित्त हुआ अपने स्वभाव को प्राप्त हो गया हूँ।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "ae83cfe3018dd1af2d48bdbd3a412e0deca8442da9567920de3d4aff09b151c5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रीभगवान् ने कहा -- मेरा यह रूप देखने को मिलना अति दुर्लभ है, जिसको कि तुमने देखा है। देवतागण भी सदा इस रूप के दर्शन के इच्छुक रहते हैं।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "9883ca2369a5d7275e1faa6b2f5aeeed4c6fd4fbc6484836a6e99def4b0d9530",
+      "targetLanguage": "hi",
+      "translatedMeaning": "न वेदों से, न तप से, न दान से और न यज्ञ से ही मैं इस प्रकार देखा जा सकता हूँ, जैसा कि तुमने मुझे देखा है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "46db8f98db0f7db11f591311af187466497736ffb268267f1d213260c61c59db",
+      "targetLanguage": "hi",
+      "translatedMeaning": "परन्तु हे परन्तप अर्जुन! अनन्य भक्ति के द्वारा मैं तत्त्वत: 'जानने', 'देखने' और 'प्रवेश' करने के लिए (एकी भाव से प्राप्त होने के लिए) भी, शक्य हूँ!।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "4bc68befb5b51b6a9ff7e992b6943e1d622352a579de8954521713467c25f2f8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे पाण्डव! जो पुरुष मेरे लिए ही कर्म करने वाला है, और मुझे ही परम लक्ष्य मानता है, जो मेरा भक्त है तथा संगरहित है, जो भूतमात्र के प्रति निर्वैर है, वह मुझे प्राप्त होता है।।",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    }
+  ]
+}

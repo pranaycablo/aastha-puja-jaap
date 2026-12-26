@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "gita_complete",
+  "chapterId": "chapter_14",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "4b560da146ec1f2cf810e7ab63483be9d7fd2cd8ede621974ebfd3218720a8ea",
+  "verseCount": 27,
+  "missingCount": 0,
+  "generatedAt": "2026-12-26",
+  "provenance": "exported_from_local_public_domain_corpus_zero_paid_api",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "962502d43dbe1c64932509ecbf5f4a02f83b60730c525777554affe0eda30f5e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Blessed Lord said  I will again declare (to thee) that supreme knowledge, the best of all knowledge, having known which all the sages have gone to the supreme perfection after this life.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "e9eaecddcf38ca61cd0a6af72066e6d1317eb3334fe60f396adc2391066fadc6",
+      "targetLanguage": "en",
+      "translatedMeaning": "They who, having taken refuge in this knowledge, have attained to unity with Me, are neither born at the time of creation nor are they disturbed at the time of dissolution.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "c58a4ef511dd0628977e60380f9c56b6517d3691a6e8f890c5bf2e2d17506b0a",
+      "targetLanguage": "en",
+      "translatedMeaning": "My womb is the great Brahma; in that I place the germ; thence, O Arjuna, is the birth of all beings.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "1b24f8a68ebd0e4a13f3fe1b70d25716125e0c3ed88ffc6ee0471a6d0b9db7e5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whatever forms are produced, O Arjuna, in any womb whatsoever, the great Brahma is their womb and I am the seed-giving father.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "270c698e459f63f8031691b5da3e63a422cb885aa8acd93b8c3c0a54e00fe2a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Purity, passion and inertia  these alities, O Arjuna, born of Nature, bind fast in the body, the embodied, the indestructible.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "cb1446dd970abc32105789294848ba5db373844f0852bedfbce3c75e84473c53",
+      "targetLanguage": "en",
+      "translatedMeaning": "Of these, Sattva, which from its stainlessness is luminous and healthy, binds by attachment to happiness and by attachment to knowledge, O sinless one.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "07aceff41c0931aa177448fc1c83d6917f49616cfe2c7735ad84baee2a174c4a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Know thou Rajas to be of the nature of passion, the source of thirst (for sensual enjoyment) and attachment; it binds fast, O Arjuna, the embodied one by attachment to action.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "5f03db8ddb457551f288c8df819600d7b3530fd7b0e22dfd94707c94b22210a9",
+      "targetLanguage": "en",
+      "translatedMeaning": "But know thou Tamas to be born of ignorance, deluding all embodied beings; it binds fast, O Arjuna, by heedlessness, indolence and sleep.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "093814fa0eec25c1d92e41a46cee5d2c287ec7175aee572a2312638cc19e7683",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sattva attaches to happiness, Rajas to action, O Arjuna, while Tamas verily shrouding knowledge attaches to heedlessness.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "f684e909bf3dfa891b346fa98c566a69e6a84fd3c750e9d8e941c4e093ddd0f5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Now Sattva arises (prevails), O Arjuna, having overpowered Rajas and Tamas; nor Rajas, having overpowered Sattva and Tamas; and now Tamas, having overpowered Sattva and Rajas.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "cb7401ced82b237305b5a04b21c7f1703a0833ccac785eec06ef546689fa7f26",
+      "targetLanguage": "en",
+      "translatedMeaning": "When through every gate (sense) in this body, the wisdom-light shines, then it may be known that Sattva is predominant.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "476ad65f3bf7865fbf21b885b9b056c7159e98ceaf5b833fc5a9c60af4f808a8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Greed, activity, the undertaking of actions, restlessness, longing  these arise when Rajas is predominant, O Arjuna.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "38fda8dd28bdefc941e3f06d18d3f57af209251a6266e63be99e617653668bdd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Darkness, inertness, heedlessness and delusion  these arise when Tamas is predominant, O Arjuna.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "cd87ce2e2e9790c59d596ac64252f1c484c5f9a0468966342477fbdec95790d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "If the embodied one meets with death when Sattva is predominant, then he attains to the spotless worlds of the knowers of the Highest.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "69cff3d96566f9d8fd9c1c24eabef50604e6887227697b908f17b02334250dff",
+      "targetLanguage": "en",
+      "translatedMeaning": "Meeting death in Rajas, he is born among those who are attached to action; and dying in Tamas, he is born in the womb of the senseless.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "a0138f02924c4bc5a0cce0edd53620279625f2b6943a3cb707306f643bca6aba",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fruit of good action, they say, is Sattvic and pure, verily the fruit of Rajas is pain, and ignorance is the fruit of Tamas.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "89f96601912c66ea8e37021a12a6cbfc1099ff393bd626168b51022ac1c8e398",
+      "targetLanguage": "en",
+      "translatedMeaning": "From Sattva arises knowledge, and greed from Rajas; heedlessness and delusion arise from Tamas, and also ignorance.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "e1ecde44520f15cb6ac3f6583a1fffea1e32f2a811155d9d480e1dcf9f517111",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who are seated in Sattva go upwards; the Rajasic dwell in the middle; and the Tamasic, abiding in the function of the lowest Guna, go downwards.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "537fc013c7c9ef2fb5a12ea37385f4ed24e131a6de17dacdb943b498d50832bc",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the seer beholds no agent other than the Gunas and knows That which is higher than they, he attains to My Being.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "f616636de088a0290d8f9eef983271cb72e3df5124460534605c7ea97f13cd29",
+      "targetLanguage": "en",
+      "translatedMeaning": "The embodied one having crossed beyond these three Gunas out of which the body is evolved, is freed from birth, death, decay and pain, and attains to immortality.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "e9ed80e3e3ac2687ee776d50dac16b3f61c84678297e235a7d8992fc5ab6f97b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arjuna said  What are the marks of him who has transcended the three alities, O Lord? What is his conduct and how does he go beyond these three alities?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "b28fad8315f6ad8ad92892c17bb97db2cc9ec9d98c50b52294f89caf8a1cca1f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Blessed Lord said  When light, activity and delusion are present, he hates them not, nor does he long for them when they are absent.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "1f47409b91026d25b1ebf729264b7f8c2491434cb36746afc0a10381be23b22c",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who, seated like one unconcerned, is not moved by the alities, and who, knowing that the alities are active, is self-centred and moves not.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "81d8df95ea01b65fb5cb7b9dba084feda5b3050402be56276cca1d8a68534d52",
+      "targetLanguage": "en",
+      "translatedMeaning": "Who is the same in pleasure and pain, who dwells in the Self, to whom a clod of earth, stone and gold are alike, who is the same to the dear and the unfriendly, who is firm, and to whom censure and praise are as one.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "5aaa4b12539e6badd4f266391ea4d13e12e65cc7d81e9181750dc42340c448af",
+      "targetLanguage": "en",
+      "translatedMeaning": "Who is the same in honour and dishonour, the same to friend and foe, abandoning all undertakings  he is said to have transcended the alities.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "f5577474f5a4e51c23324f6fdee0fe97f91ad5c99a94a3b2e741f8a7b09e5766",
+      "targetLanguage": "en",
+      "translatedMeaning": "And he who serves Me with unswerving devotion, he, crossing beyond the alities, is fit for becoming Brahman.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "3d1744f7d8a157df717afa46c5f6044ded8b316c0b09680f44b6d2e6216f1ae5",
+      "targetLanguage": "en",
+      "translatedMeaning": "For I am the abode of Brahman, the immortal and the immutable, of everlasting Dharma and of absolute bliss.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    }
+  ]
+}

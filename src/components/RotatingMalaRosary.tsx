@@ -94,7 +94,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = React.memo(
   }, [beadType]);
 
   return (
-    <div className="relative w-full max-w-[248px] sm:max-w-[285px] aspect-square mx-auto flex items-center justify-center select-none my-0.5">
+    <div className="relative w-full max-w-[232px] sm:max-w-[276px] aspect-square mx-auto flex items-center justify-center select-none my-0">
       {/* Interactive touch/click surface covering entire rosary */}
       <div
         onTouchStart={onBeadTap}
@@ -103,7 +103,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = React.memo(
         title="स्पर्श करें या जाप आगे बढ़ाएं"
       >
         {/* Center Sacred Sanctum Dial */}
-        <div className="w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-gradient-to-b from-[#FFFDF9] via-amber-50 to-orange-100 border-2 border-amber-300 shadow-md flex flex-col items-center justify-center p-2 text-center relative overflow-hidden ring-2 ring-orange-500/20">
+        <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-full bg-gradient-to-b from-[#FFFDF9] via-amber-50 to-orange-100 border-2 border-amber-300 shadow-md flex flex-col items-center justify-center p-1.5 text-center relative overflow-hidden ring-2 ring-orange-500/20">
           {/* Circular Countdown Progress Stroke around the Dial */}
           {isAutoRunning && (
             <svg className="absolute inset-0 w-full h-full pointer-events-none -rotate-90">

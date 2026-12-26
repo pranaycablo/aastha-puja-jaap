@@ -1,0 +1,716 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "gita_complete",
+  "chapterId": "chapter_18",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "b91e5ca9ba1c70dd47e38fe822e9efbfd754b9769e939d97782fef311581f007",
+  "verseCount": 78,
+  "missingCount": 0,
+  "generatedAt": "2026-12-26",
+  "provenance": "exported_from_local_public_domain_corpus_zero_paid_api",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "b8ab3d7615d0644dc5313deb17de8a812b94d07e04fe9fab1cda728597a7d558",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arjuna said  I desire to know severally, O mighty-armed, the essence or truth of renunciation, O Hrishikesa, as also of abandonment, O slayer of Kesi.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "fe19f261d406d4ddebe8c8db71c7151ba7169f2437737f3487fb30fe7ee251f2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Blessed Lord said  The sages understand Sannyasa to be the renunciation of action with desire; the wise declare the abandonment of the fruits of all actions as Tyaga.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "85607a6192a217f9d403ec56ec2f457cfde15e2a7237f3328b16540f7396c2d0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Some philosophers declare that actions should be abandoned as an evil; while others (declare) that acts of sacrifice, gift and austerity should not be relinished.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "585dffea8bbb08bfbe3369de2c3e90406b2d8e9eb2897e1eaa8bd8baa9774c00",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hear from Me the conclusion or the final truth about this abandonment, O best of the Bharatas; abandonment, verily, O best of men, has been declared to be of three kinds.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "8adebfdd1d78d59756682f8ef02798cbc3fab4119ae8805d2323066da07be03b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Acts of sacrifice, gift and austerity should not be abandoned, but should be performed; sacrifice, gift and also austerity are the purifiers of the wise.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "c01fd9e58736f808f6ee2c998d0ca92a3f4dd3c9f608d1fb619e039d386ac52d",
+      "targetLanguage": "en",
+      "translatedMeaning": "But even these actions should be performed leaving aside attachment and the desire for rewards, O Arjuna; this is My certain and best conviction.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "c55435f31af22f0ccb8da5e73d2fd4c9d5f3edf0bc93bf3158b4d332bac04291",
+      "targetLanguage": "en",
+      "translatedMeaning": "Verily the renunciation of obligatory action is not proper; the abandonment of the same from delusion is declared to be Tamasic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "84e1076bec70acaf1bd5fc7e1f40797d9e97d62f9ad0f8b9d2b17b69f51e1acd",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who abandons action on account of the fear of bodily trouble (because it is painful), does not obtain the merit of renunciation by doing such Rajasic renunciation.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "9135e6b09088d53b4401408172ff26de4e1a9b8c6e1f46b403220bc9bc24391b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whatever obligatory action is done, O Arjuna, merely because it ought to be done, abandoning attachment and also the desire for reward, that renunciation is regarded as Sattvic (pure).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "93dca5a93b1e551b4b6b6372a78ff4d8dabf2b2e42d97e2821c3ba8ba2e189ed",
+      "targetLanguage": "en",
+      "translatedMeaning": "The man of renunciation, pervaded by purity, intelligent, and with his doubts cut asunder, does not hate a disagreeable work nor is he attached to an agreeable one.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "543ec9886639402ad766931e5ef1891f0965389377a03e1a42c259c7e1470535",
+      "targetLanguage": "en",
+      "translatedMeaning": "Verily, it is not possible for an embodied being to abandon actions entirely; but he who relinishes the rewards of actions is verily called a man of renunciation.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "63369e95dc1a1769cf2bb75face3019c138ad555b185491a59ea5bd6f7ad4a0b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The threefold fruit of action (evil, good and mixed) accrues after death to the non-abandoners, but never to the abandoners.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "6ee302678f58562ae33a3e1643e64f7355b9c8276c4cca3fe5f4a88f5fa0b16d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Learn from Me, O mighty-armed Arjuna, these five causes as declared in the Sankhya system for the accomplishment of all actions.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "5f62385536fedb485d9202084bc0ab57369c64ec26ba84f96cde23fc32646e39",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seat (body), the doer, the various senses, the different functions of various sorts, and the presiding deity, also, the fifth.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "25476da5e51f817d483019963bb3d3b36d840d14742f64c904dbe17bcfafda06",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whatever action a man performs with his body, speech and mind  whether right or the reverse  these five are its causes.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "33cb08ae321d17375b5ec32da2cdd80e7785573af4ecc16ca28f0a8f43c42e60",
+      "targetLanguage": "en",
+      "translatedMeaning": "Now, such being the case, verily he who  owing to untrained understanding  looks upon his Self, which is isolated, as the agent, he of perverted intelligence, sees not.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "38f3c8cec6466066507896364b1912591236c17c3600bc5c9659664dc13c2711",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who is free from the egoistic notion, whose intelligence is not tainted (by good or evil), \nthough he slays these people, he slayeth not, nor is he bound (by the action).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "99f16ce9823e42fced91df14bb37b322732b7dada880d0cea62ae6efef9d518b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Knowledge, the knowable and the knower form the threefold impulse to action; the organ, the action and the agent form the threefold basis of action.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "524dcf5227cfe8f22ce3cb12949bc1b5991673aa34f839ac42eba1e96e34a2f1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Knowledge, action and actor are declared in the science of the Gunas (Sankhya philosophy) to be of three kinds only, according to the distinction of the Gunas. Of these also, hear duly.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "55db6bfb0e0b01aefe6cdb58bd7b1bb13596b79c54b2d97e43a0cb894b70ac9b",
+      "targetLanguage": "en",
+      "translatedMeaning": "That by which one sees the one indestructible Reality in all beings, not separate in all the separate beings  know thou that knowledge to be Sattvic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "45c434bab3d456cad6b19d43427156fa5debdf45b83e58971b75fe92ddb4ffed",
+      "targetLanguage": "en",
+      "translatedMeaning": "But that knowledge which sees in all beings various entities of distinct kinds as different from one another  know thou that knowledge to be Rajasic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "9b6a4982396d21aa200449bdf492d65e819e7e48a1ce66e1d22f907fda6b3575",
+      "targetLanguage": "en",
+      "translatedMeaning": "But that which clings to one single effect as if it were the whole, without reason, without foundation in Truth, and trivial  that is declared to be Tamasic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "6134845adface3b039eab35bf0fd6f7668aeac477feeca5d5941822e9df451b5",
+      "targetLanguage": "en",
+      "translatedMeaning": "An action which is ordained, which is free from attachment, and which is done without love or hatred by one who is not desirous of any reward  that action is declared to be Sattvic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "4105e37085d174b8132d45ebe799aca3f9cdc0d930c89b3a145e4594fb69d9f8",
+      "targetLanguage": "en",
+      "translatedMeaning": "But that action which is done by one longing for the fulfilment of desires or gain with egoism or with much effort  that is declared to be Rajasic (passionate).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "4967621239b29a97d389322516dbbe4fba91fb6532a7c37ad250ad6b5f84cfae",
+      "targetLanguage": "en",
+      "translatedMeaning": "That action which is undertaken from delusion, without a regard for the conseences, loss, injury and (one's own) ability  that is declared to be Tamasic (dark).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "a33dc48ce4af488c0f4e38a26251afd2f869180ff5ae689ea257a20dbb1af600",
+      "targetLanguage": "en",
+      "translatedMeaning": "An agent who is free from attachment, non-egoistic, endowed with firmness and enthusiasm, and unaffected by success or failure, is called Sattvic (pure).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "865fe006399f8013b0ab704f174bc652f7768332723c546e280b409d081a1321",
+      "targetLanguage": "en",
+      "translatedMeaning": "Passionate, desiring to obtain the reward of actions, greedy, cruel, impure, moved by joy and sorrow, such an agent is said to be Rajasic (passionate).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "733dacd4b578e47413e8afff960bf705e5bcbafbae28fededfacbef82e278936",
+      "targetLanguage": "en",
+      "translatedMeaning": "Unsteady, vulgar, unbending, cheating, malicious, lazy, desponding and procrastinating  such an agent is called Tamasic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e5501b0a59d16f6607343c7adfc133a120a6adc7ff712410dc56a4791e3e9871",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hear thou the threefold division of intellect and firmness according to the Gunas, as I declare them fully and distinctly, O Arjuna.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "b2bbb989fd5464eb93a19d8fd1da169a0335509f93fa91e5637f10c9d623e395",
+      "targetLanguage": "en",
+      "translatedMeaning": "The intellect which knows the path of work and renunciation, what ought to be done and what ought not to be done, fear and fearlessness, bondage and liberation  that intellect is Sattvic (pure), O Arjuna.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "716bba7664dab51bb86bece799bace35978b0e3a092989af2065aa5f151c4a11",
+      "targetLanguage": "en",
+      "translatedMeaning": "That, by which one wrongly understands Dharma and Adharma and also what ought to be done and what ought not to be done  that intellect, O Arjuna, is Rajasic (passionate).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "82777a418b66fa9a2befed278402ca71cfb8c3f62d12d50acf2fb4caabd8a063",
+      "targetLanguage": "en",
+      "translatedMeaning": "That, which, enveloped in darkness, sees Adharma as Dharma and all things perverted  that intellect, O Arjuna, is Tamasic (dark).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "753253f292ee62f59a84df12b2c6f251d7e89912271b2ce68c4c1bb88e2d4a5a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The unwavering firmness by which, through Yoga, the functions of the mind, the life-force and the senses are restrained  that firmness, O Arjuna, is Sattvic (pure).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "e96b33889e91af9d879a120ca890ef485142b98a34d32b334632dc1265422ff2",
+      "targetLanguage": "en",
+      "translatedMeaning": "But that, O Arjuna, by which, on account of attachment and desire for reward, one holds fast to Dharma (duty), enjoyment of pleasures and earning of wealth  that firmness, O Arjuna, is Rajasic (passionate).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "f4b530a57a2719d4c82c9601c37a08e1f78fccd40ad7a91dd919880119b73dea",
+      "targetLanguage": "en",
+      "translatedMeaning": "That, by which a stupid man does not abandon sleep, fear, grief, despair and also conceit  that firmness, O Arjuna, is Tamasic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "05aabfa58bb189ad925d1276edad303907d9a2e26bc58832c8859aa9de39c9c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "And now hear from Me, O Arjuna, of the threefold pleasure, in which one rejoices by practice and surely comes to the end of pain.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "46218642bbe225885c961aa9120644331a4f2c761c3c00fc73e28a4b72084920",
+      "targetLanguage": "en",
+      "translatedMeaning": "That which is like poison at first but in the end like nectar  that happiness is declared to be Sattvic, born of the purity of one's own mind due to Self-realisation.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "12d56f5b568b339740fafbd1855fbaa485fffefb7ebf7cc71544a15b389a513d",
+      "targetLanguage": "en",
+      "translatedMeaning": "That happiness which arises from the contact of the sense-organs with the objects, which is at first like nectar, and in the end like poison  that is declared to be Rajasic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "126b12bad80c68bd275a7e5b59621d6d2e22781dd74897c4eae35019aa996148",
+      "targetLanguage": "en",
+      "translatedMeaning": "That happiness which at first as well as in the seel deludes the self, and which arises from sleep, indolence and heedlessness  that is declared to be Tamasic.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "c8f3f811c549f9b21573203602e33fb7b0d53ed7306a4bfe59a14868b67a1712",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no being on earth or again in heaven among the gods, that is liberated from the three alities born of Nature.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "df57c97d2bbd2490158d3da7e5a5c31bce6e347a1f7b49127fac8231c1383821",
+      "targetLanguage": "en",
+      "translatedMeaning": "Of Brahmanas, Kshatriyas and Vaisyas, as also of Sudras, O Arjuna, the duties are distributed according to the alities born of their own nature.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "d5d7a9c58ec5f098b5d7191fc26149cd13077ffe63d11f6569bc60069735fc0b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Serenity, self-restraint, austerity, purity, forgiveness and also uprightness, knowledge, realisation and belief in God are the duties of the Brahmanas, born of (their own) nature.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "30ff55c1487baa79ee0a52f60f2900dcc008b9910f616f2b8f9ecb33dc388f66",
+      "targetLanguage": "en",
+      "translatedMeaning": "Prowess, splendour, firmness, dexterity and also not fleeing from battle, generosity and lordliness are the duties of the Kshatriyas, born of (their own) nature.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "7e297540307495f31a9b65a79c047e358103d33421c9f7b58de8b8cb5c96e98f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Agriculture, cattle-rearing and trade are the duties of the Vaisya (merchant), born of (their own) nature; and action consisting of service is the duty of the Sudra (servant-class), born of (their own) nature.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "b7d536f030aa9e120c25e5ef76ed526d3b003af1d314d7ee1d4546aa291b49a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Each man devoted to his own duty attains perfection. How he attains perfection while being engaged in his own duty, hear now.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "389f370854ebb3996d5ebfa9b417e591da8dcd663e10830c38b1e37e3d5fc33e",
+      "targetLanguage": "en",
+      "translatedMeaning": "He from Whom all the beings have evolved and by Whom all this is pervaded  worshipping Him with his own duty, man attains perfection.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "89859529d96e39e9736feab0a4c37de73103a90faf49afedb56aa0847249ac81",
+      "targetLanguage": "en",
+      "translatedMeaning": "Better is one's own duty (though) destitute of merits, than the duty of another well performed. He who does the duty ordained by his own nature incurs no sin.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "e7d9b733ab2ec5da5c1268ac2a89560cc1961ffab29d25634dea895537e9b7bd",
+      "targetLanguage": "en",
+      "translatedMeaning": "One should not abandon, O Arjuna, the duty to which one is born, though faulty; for, all undertakings are enveloped by evil, as fire by smoke.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "01d341b5473ac5d899e0e3d74b1eec0dde921636e0f47539bca26b360db71de9",
+      "targetLanguage": "en",
+      "translatedMeaning": "He whose intellect is unattached everywhere, who has subdued his self, from whom desire has fled,  he by renunciation, attains the supreme state of freedom from action.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "e3b7b2cb0f336c4372e4bb3b2dc9a1ad4ffe99aa953252403fa9500bec189faf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Learn from Me in brief, O Arjuna, how he who has attained perfection reaches Brahman (the Eternal), that supreme state of knowledge.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "1f1fdbbd227f9b509ab74f4af750574ab5f67833c33eda8609c55402f4bde2a1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Endowed with a pure intellect, controlling the self by firmness, relinishing sound and other objects and abandoning attraction and hatred.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "f80620462a514507bb845c06466129e98042996dc41b3e28bb294ebecbff304b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dwelling in solitude, eating but little, with speech, body and mind subdued, always engaged in meditation and concentration, resorting to dispassion.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "7d6ba18276413b20f3e0d276e8d6a9dbf2ed3c48705a4063ed0ac2c05856f8cb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Having abandoned egoism, strength, arrogance, desire, anger and covetousness, and free from the notion of 'mine' and peaceful,  he is fit for becoming Brahman.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "ac78bef7b29f577ee69cfcfae271fb16a8cbf40d4df77e06aa4f5c0959a8c88b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Becoming Brahman, serene in the Self, he neither grieves nor desires, the same to all beings, he obtains supreme devotion to Me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "6e99c6d87e7570cb08461491a07078be023f77463599eae849d2f602d6808511",
+      "targetLanguage": "en",
+      "translatedMeaning": "By devotion he knows Me in truth, what and who I am; then having known Me in truth, he forthwith enters into the Supreme.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "6b688c7662f03c1ca2d7dba3531afd93bd76c3a1efa3b7459f63582335ff128a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Doing all actions always having taken refuge in Me, by My grace he obtains the eternal indestructible state of being.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "16ae67b272b0d4b1fb812296b7aec44f0fbbce2a1e422330410e88185d772f54",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mentally renouncing all actions in Me, having Me as the highest goal, resorting to the Yoga of discrimination do thou ever fix thy mind on Me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "5105c4f42fcdeb6778aa734cc47c2f0147aefbbbb3fbaf62c4e248fc8f3e2906",
+      "targetLanguage": "en",
+      "translatedMeaning": "Fixing thy mind on Me, thou shalt by My grace overcome all obstacles; but if from egoism thou wilt not hear Me, thou shalt perish.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "e890723c988354c21264b384de45063e2c854e926d574e641e727a99682eea1f",
+      "targetLanguage": "en",
+      "translatedMeaning": "If, filled with egoism, thou thinkest: \"I will not fight\", vain is this, thy resolve; Nature will compel thee.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "eb9d0aa35f4141d9d779277ca2f76a0ac04da002abea3774c5700ecac1d9eab1",
+      "targetLanguage": "en",
+      "translatedMeaning": "O Arjuna, bound by thy own Karma (action) born of thy own nature, that which from delusion thou wishest not to do, even that thou shalt do helplessly.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "f280dcf6fc0145a529ddeea60f451045813f020cc47006fca4ef4ea551faf05d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Lord dwells in the hearts of all beings, O Arjuna, causing all beings, by His illusive power, to revolve as if mounted on a machine.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "2ceb43482fbcca5f97e3c1bdd2222ca53e58398e61441f39dce5bd81960c7459",
+      "targetLanguage": "en",
+      "translatedMeaning": "Fly unto Him for refuge with all thy being, O Arjuna; by His grace thou shalt obtain supreme peace (and) the eternal abode.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "5ea8fa189a23750d42b3977fee078d68978cec090bb0cb93679c5abfc34d9e81",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus has wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected over it fully, then act as thou wishest.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "3020b65928a60b5e002c2fc48b8fd54255fea8eb6a12b64ac154861bdeac348a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hear thou again My supreme word, most secret of all; because thou art dearly beloved of Me, I will tell thee what is good.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "1989d69b42ba338b33be01e8671fbebc7fff21ba7627c9a65a5fef4aab1402a0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Fix thy mind on Me, by devoted to Me, sacrifice to Me, bow down to Me. Thou shalt come even to Me; truly do I promise unto thee, (for) thou art dear to Me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "6671f9d8799276d08727c8e3eb1950f660eecd4a6f3de94ddadf822b7f56eaf3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Abandoning all duties, take refuge in Me alone: I will liberate thee from all sins; grieve not.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "8e54a9171a1245b67fd238abf28bda8116b5a3e34ab470cf4fbb028e1c99ef32",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is never to be spoken by thee to one who is devoid of austerities or devotion, nor to one who does not render service or who does not desire to listen, nor to one who cavils at Me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "c5aac081be52a2ceefb981bb0aa44eac87dd5ad8b3403a4c09270e29c5773fbc",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who with supreme devotion to Me will teach this supreme secret to My devotees, shall doubtlessly come to Me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "14fb5315c1f4a840feced8599e80bc05bd394acc72af7884f8208de1453e965a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nor is there any among men who does dearer service to Me, nor shall there be another on earth dearer to Me than he.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "95e06bb60400bada24935b90e845943aab42dbded784415a2572d153db50dc18",
+      "targetLanguage": "en",
+      "translatedMeaning": "And he who will study this sacred dialogue of ours, by him I shall have been worshipped by the sacrifice of wisdom,  such is My conviction.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "d2e25c80d22ef2324b78cbc3052829d338ef37b874144a3dd7ad84f98bd57f46",
+      "targetLanguage": "en",
+      "translatedMeaning": "Also the man who hears this, full of faith and free from malice, he, too, liberated, shall attain to the happy worlds of those of righteous deeds.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "a01807375b552376940890d9c98ad1fb63aee303869c8e8f4541a50edc3e6621",
+      "targetLanguage": "en",
+      "translatedMeaning": "Has this been heard, O Arjuna, with one-pointed mind? Has the delusion of thy ignorance been destroyed, O Dhananjaya?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "4f3ecbd6f64068de28a11da3f36390fd534c0c34b96406f6cb2d281ecfa4bc82",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arjuna said  Destroyed is my delusion as I have gained my knowledge (memory) through Thy grace, O Krishna. I remain freed from doubts. I will act according to Thy word.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "836ddc2374691090d34c4eda941a0f85afab0036f4acc212b6d2eb9c6cad46e0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sanjaya said  Thus I have heard this wonderful dialogue between Krishna and the high-souled Arjuna, which causes the hair to stand on end.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "e8d85d16914658b12faeb48a5fc241cfccf781d6ac78279e2f32ce6b34f6c7a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Through the grace of Vyasa I have heard this supreme and most secret Yoga direct from Krishna, the Lord of Yoga, Himself declaring it.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "303ecae2e8ebef2a7bf86cb621526e93c06c319bd036c6fa502f1d0089cce336",
+      "targetLanguage": "en",
+      "translatedMeaning": "O King, remembering this wonderful and holy dialogue between Krishna and Arjuna, I rejoice again and again.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "176a8f8fd40efea1e4838db7b96902902914f680c8d400c0ca7ea0259baa6dfe",
+      "targetLanguage": "en",
+      "translatedMeaning": "And, remembering again and again, also that most wonderful form of Hari, great is my wonder, O King; and I rejoice again and again.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "a021258af493a22c34083fed8d4f6c8fdec5fa3d99130d6e2b9e78a7d5141d67",
+      "targetLanguage": "en",
+      "translatedMeaning": "Wherever is Krishna, the Lord of Yoga; wherever is Arjuna, the wielder of the bow; there are prosperity, victory, happiness and firm policy; such is my conviction.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    }
+  ]
+}

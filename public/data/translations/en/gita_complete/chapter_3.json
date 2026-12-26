@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "gita_complete",
+  "chapterId": "chapter_3",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "528db68403dfd48af44452ef07cf1834ae0c4fc03705a6ec53ef99dbfc1353bd",
+  "verseCount": 43,
+  "missingCount": 0,
+  "generatedAt": "2026-12-26",
+  "provenance": "exported_from_local_public_domain_corpus_zero_paid_api",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "9e93e2f5ac8c9b4fba8d1194f20a5fa335690dda34a636716168cd9b4ba2a456",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arjuna said  If Thou thinkest that knowledge is superior to action, O Krishna, why then, O Kesava, dost Thou ask me to engage in this terrible action?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "e5fb7bf5a936d6646c4242553e3f23939e06a8f26bc43b0e47cbfe5df43c8d34",
+      "targetLanguage": "en",
+      "translatedMeaning": "With this apparently perplexing speech, Thou confusest, as it were, my understanding; therefore tell me that one way for certain by which I may attain bliss.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "0dd566517a750388213c9952cba0e7aac82647441d4b5454234ecff0fff9d4e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Blessed Lord said  In this world there is a twofold path, as I said before, O sinless one; the path of knowledge of the Sankhyas and the path of action of the Yogins.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "12a7a812148e7fefafaaee641793e6bcae4589a373c5e6e7cc8fd2dfb37bbd74",
+      "targetLanguage": "en",
+      "translatedMeaning": "Not by non-performance of actions does man reach actionlessness; nor by mere renunciation does he attain to perfection.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "f8d891cee4c8698272cf2fc8321c0d78eeb0763d401aaeda3383a523e89173c6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Verily none can ever remain for even a moment without performing action; for everyone is made to act helplessly indeed by the alities born of Nature.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "a12002b02260e3cabe7848d9b39d63e96181153730ec09a7e3586fba837e0dbe",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who, restraining the organs of action, sits thinking of the sense-objects in mind, he of deluded understanding is called a hypocrite.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "0bd03d7f5caab8f3a126dbdbee02796e2db5704e89d92f7cbe34878a1e2bc628",
+      "targetLanguage": "en",
+      "translatedMeaning": "But whosoever, controlling the senses by the mind, O Arjuna, engages himself in Karma Yoga with the organs of action, without attachment, he excels.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "1956c709dc61525cdc25643597cfdbeb9d2a606afaa1a456706b887f5aa2a9b7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do thou perform (thy) bounden duty, for action is superior to inaction and even the maintenance of the body would not be possible for thee by inaction.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "6d7719c0b11f341fe0cd261669b5adfaad96d1d81003fb614a47b2b78be11588",
+      "targetLanguage": "en",
+      "translatedMeaning": "The world is bound by actions other than those performed for the sake of sacrifice; do thou, therefore, O son of Kunti (Arjuna), perform action for that sake (for sacrifice alone), free from attachment.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "b99680e2529d20a55e45088bbba958afcab77a2ad98fc4b0390a0001bfbf56d8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Creator, having in the beginning (of creation) created mankind together with sacrifice, said, \"By this shall ye propagate; let this be the milch cow of your desires (the cow which yields all the desired objects).\"",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "02e8215a68339c696217afd201f744a4312aaed4e5cd99bd41f659a53a43eba1",
+      "targetLanguage": "en",
+      "translatedMeaning": "With this do ye nourish the gods and may those gods nourish you; thus nourishing one another, ye shall attain to the highest good.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "b529c5b97fac674ba3af229bc00dcbafe4469dc5c11a030b0e3ba35a29cce000",
+      "targetLanguage": "en",
+      "translatedMeaning": "The gods, nourished by the sacrifice, will give you the desired objects. So, he who enjoys the objects given by the gods without offering (in return) to them, is verily a thief.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "684e07f281587acc58bfc0a5850b9c779b72528ad0d89e6b2e080779ac8af131",
+      "targetLanguage": "en",
+      "translatedMeaning": "The righteous who eat the remnants of the sacrifice are freed from all sins; but those sinful ones who cook food (only) for their own sake verily eat sin.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "6304ec98d82df5695c0710492ef64c2c8a2473e8329e8bf7c9d3b881b9d33b90",
+      "targetLanguage": "en",
+      "translatedMeaning": "From food come forth beings; from rain food is produced; from sacrifice arises rain and sacrifice is born of action.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "8c290ad54d3bd154347e7fb7ceb1dcab710f8f44deb0c2e24e965f4041bb6de6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Know thou that action comes from Brahma and Brahma comes from the Imperishable. Therefore, the all-pervading (Brahma) ever rests in sacrifice.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "03c3f4bebd014d0df3a0f109de3825a3e5aecea0e85612eaee28e63cb82a6f39",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who does not follow here the wheel thus set revolving, who is of sinful life, rejoicing in the senses, he lives in vain, O Arjuna.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "78d9a3c169f9f2c04089a33aed836a7164961dd2686e4cf827f60122d105d6ee",
+      "targetLanguage": "en",
+      "translatedMeaning": "But for that man who rejoices only in the Self, who is satisfied with the Self and who is content in the Self alone, verily there is nothing to do.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "c2ddf20c95313061f3960ca247ac601d33bced9716f04ef4217d4d3b610e6d1d",
+      "targetLanguage": "en",
+      "translatedMeaning": "For him there is no interest whatever in what is done or what is not done; nor does he depend on any being for any object.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "b52069fb8136e508a39ad5d7eee0d4bb29df21bf200c8940299d23d0f092dc4e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore without attachment, do thou always perform action which should be done; for by performing action without attachment man reaches the Supreme.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "7b8ae3ff0ad6228d2a5d307d0d2332c9b500d34c43493c320228b99e444c97b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Janaka and others attained perfection verily by action only; even with a view to the protection of the masses thou shouldst perform action.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "9d1c6cb736df5cc0d390a9d020b65e01ca61eae7b33152ac13dd46ba588b125b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whatsoever a great man does, that the other men also do; whatever he sets up as the standard, that the world (mankind) follows.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "4191ca65e87781bf5b8e26eeeb6bb913073dac3a6b40590f8d9773bbcc816666",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is nothing in the three worlds, O Arjuna, that should be done by Me, nor is there anything unattained that should be attained; yet I engage Myself in action.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "ab2e8aef16ca801444f8dcbb05e3cf549b1f84d43f5dd12888a32fe3e1d98090",
+      "targetLanguage": "en",
+      "translatedMeaning": "For, should I not ever engage Myself in action, unwearied, men would in every way follow My path, O Arjuna.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "450f18d7c093c092d9248244f8937b003597b94c8e8be03d6d21982ab0371a93",
+      "targetLanguage": "en",
+      "translatedMeaning": "These worlds would perish if I did not perform action; I should be the author of confusion of castes and destruction of these beings.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "e6c75a095d672101ab6d35949d11ca71c46fa7bd5afd3f837b2c65342512d3e2",
+      "targetLanguage": "en",
+      "translatedMeaning": "As the ignorant men act from attachment to action, O Bharata (Arjuna), so should the wise act without attachment, wishing the welfare of the world.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "9fe657fae9bb5fa4c5cfc60caf40b5c8ca83617d80740a8b6730fa4ec5a20526",
+      "targetLanguage": "en",
+      "translatedMeaning": "Let no wise man unsettle the mind of ignorant people who are attached to action; he should engage them in all actions, himself fulfilling them with devotion.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "0333d1537290a7b006cc5334f00d62bf403a9485ec6a1478d90f39a93ea7b261",
+      "targetLanguage": "en",
+      "translatedMeaning": "All actions are wrought in all cases by the alities of Nature only. He whose mind is deluded by egoism thinks, \"I am the doer.\"",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "15198685f8a61b96bbe38d4b9971a6a1867cc700406815014df06eb4cdc9ba06",
+      "targetLanguage": "en",
+      "translatedMeaning": "But he who knows the Truth, O mighty-armed (Arjuna), about the divisions of the alities and (their) functions, knowing that the Gunas as senses move amidst the Gunas as the sense-objects, is not attached.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "a06ef99cf70c454778c46a09a8bbeb65243e2e5bfba1c7ac8483291fc40f48fc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those deluded by the alities of Nature are attached to the functions of the alities. The man of perfect knowledge should not unsettle the foolish one who is of imperfect knowledge.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "76fa44801f66507ebe1c04c89a0d2ab271e8f78d8b34c6b21ff4b0315045c7e1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Renouncing all actions in Me, with the mind centred in the Self, free from hope and egoism, and from (mental) fever, do thou fight.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "792d5b6c46088d27163ed6b203b297b605294fb26db2dffeb01c192f07abaa1b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those men who constantly practise this teaching of Mine with faith and without cavilling, they too are freed from actions.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "11b52181bd427a8cc1522096f94662c5db6b2e904d674776392258905bfb6089",
+      "targetLanguage": "en",
+      "translatedMeaning": "But those who carp at My teaching and do not practise it, deluded of all knowledge, and devoid of discrimination, know them to be doomed to destruction.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "e2f78751c75a6c030cac9aa792b47c8310e992805e3cc7ab8799b1003616699e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Even a wise man acts in accordance with his own nature; beings will follow Nature; what can \nrestraint do?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "ec85c57974ed49a2da146fd1c988f5e549f75c12283f0c25fef9154da95c5a1a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Attachment and aversion for the objects of the senses abide in the senses; let none come under their sway; for, they are his foes.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "5ebaf94e13a328ea30f0f59a05f99900b4121b0c3fc7716a58e7e9c35b8a38ed",
+      "targetLanguage": "en",
+      "translatedMeaning": "Better is one's own duty, though devoid of merit than the duty of another well discharged. Better is death in one's own duty; the duty of another is fraught with fear (is productive of danger).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "2eeafd80fdc93e34d42c1a1882432679da9d77777f98118e96ed334487d692d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arjuna said  But impelled by what does man commit sin, though against his wishes, O Varshneya (Krishna), constrained as it were, by force?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "dfaf21cf80c47fa6f91db9e47fb6b02a15fa802b03973a01dd0680eeb53ae625",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Blessed Lord said  It is desire, it is anger both of the ality of Rajas, all-devouring, all-sinful; know this as the foe here (in this world).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "48a26d8a2f4076777d3110469d46f9f2ca66f2b53172dec74dc828e8e156c8fc",
+      "targetLanguage": "en",
+      "translatedMeaning": "As fire is enveloped by smoke, as a mirror by dust, and as an embryo by the amnion, so is this enveloped by that.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "f34db12365c2359b92728f06d1677d7180f05904507e0cc033dea5381e4ad852",
+      "targetLanguage": "en",
+      "translatedMeaning": "O Arjuna, wisdom is enveloped by this constant enemy of the wise in the form of desire, which is unappeasable as fire.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "b2d0a5b718b557b887c29ad84856461725198ad196dd3ee5cf325b10d30a1863",
+      "targetLanguage": "en",
+      "translatedMeaning": "The senses, the mind and the intellect are said to be its seat; through these it deludes the embodied by veiling his wisdom.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "577a95dc91dad29dce27a9eb6f8fbe7f01f2dbcaecad1bfda6e7a964f3bf866e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, O best of the Bharatas (Arjuna), controlling the senses first, do thou kill this sinful thing, the destroyer of knowledge and realisation.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "46b5e78deb751ddf88d69e2bbb1a541795a99cae14b699e113b4114d3e19cbb7",
+      "targetLanguage": "en",
+      "translatedMeaning": "They say that the senses are superior (to the body); superior to the senses is the mind; superior to the mind is the intellect; one who is superior even to the intellect is He (the Self).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "bf398fb964bf8a1b76f79e8f7de393cbe33129cc3e22e617c3d41390fb671498",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus knowing Him Who is superior to the intellect and restraining the self by the Self, slay thou, O mighty-armed Arjuna, the enemy in the form of desire, hard to coner.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    }
+  ]
+}

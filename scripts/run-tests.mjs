@@ -1422,9 +1422,9 @@ try {
     const jaapSrc = fs.readFileSync('src/components/JaapPage.tsx', 'utf8');
     assert.ok(jaapSrc.includes('showExtraGuidance'), 'JaapPage must collapse optional guidance so the 108-bead Mala appears in the first viewport');
     const trManifest = JSON.parse(fs.readFileSync('public/data/translations/manifest.json', 'utf8'));
-    assert.equal(trManifest.entries.length, 2, 'GitHub translation pilot manifest must index hi and en Gita Ch1');
-    assert.equal(trManifest.entries[0].verseCount, 47, 'Gita Ch1 hi pilot must have 47 verses');
-    assert.equal(trManifest.entries[1].verseCount, 47, 'Gita Ch1 en pilot must have 47 verses');
+    assert.equal(trManifest.entries.length, 36, 'GitHub translation manifest must index all 18 Gita chapters in hi and en');
+    assert.equal(trManifest.coverage.hi.verses, 701, 'Gita hi static pack must have 701 verses');
+    assert.equal(trManifest.coverage.en.verses, 701, 'Gita en static pack must have 701 verses');
 
     // Performance & Mala SVG engineering regressions
     const malaSrc = fs.readFileSync('src/components/RotatingMalaRosary.tsx', 'utf8');
@@ -1432,7 +1432,8 @@ try {
     assert.ok(!malaSrc.includes('drop-shadow('), 'RotatingMalaRosary must not use expensive SVG drop-shadow filters');
     assert.ok(malaSrc.includes("willChange: 'transform'"), 'RotatingMalaRosary must hint GPU transform compositing');
     const staticLoaderSrc = fs.readFileSync('src/utils/staticTranslationLoader.ts', 'utf8');
-    assert.ok(staticLoaderSrc.includes('manifest.json'), 'staticTranslationLoader must read versioned manifest.json');
+    assert.ok(staticLoaderSrc.includes('manifest.json') && staticLoaderSrc.includes('computeSha256Hex'), 'staticTranslationLoader must verify SHA-256 against manifest.json');
+    assert.ok(granth.includes('staticTrRecords') && granth.includes('staticRec?.translatedMeaning'), 'SacredGranthReaderModal must render validated static translations visibly');
   });
 
   console.log(`\nALL ${passed} TESTS PASSED`);

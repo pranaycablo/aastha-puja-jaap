@@ -235,11 +235,44 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     return currentCategory.books[0] || SCRIPTURE_CANON_CATEGORIES[4].books[0];
   }, [currentCategory, selectedBookId]);
 
-  // Warm static zero-cost GitHub translation cache for the active book/chapter/language (never invokes paid AI)
+  // Load SHA-256-verified static zero-cost translation records for the actual selected language (never fakes Hindi as another language)
+  const [staticTrRecords, setStaticTrRecords] = useState<
+    Record<string, { translatedMeaning: string; reviewState: string; verifiedSha256?: boolean }>
+  >({});
+
   useEffect(() => {
+    let cancelled = false;
     const chNum = selectedChapterIndex + 1;
-    const targetLang = preferredLanguage === 'en' ? 'en' : 'hi';
-    void loadStaticChapterTranslation(currentBook.id, `chapter_${chNum}`, targetLang);
+    const targetLang = preferredLanguage;
+    if (!targetLang || targetLang === 'sa') {
+      setStaticTrRecords({});
+      return;
+    }
+    loadStaticChapterTranslation(currentBook.id, `chapter_${chNum}`, targetLang)
+      .then((file) => {
+        if (cancelled) return;
+        if (!file || !Array.isArray(file.records)) {
+          setStaticTrRecords({});
+          return;
+        }
+        const map: Record<string, { translatedMeaning: string; reviewState: string; verifiedSha256?: boolean }> = {};
+        for (const rec of file.records) {
+          if (rec.verseId && rec.translatedMeaning) {
+            map[String(rec.verseId)] = {
+              translatedMeaning: rec.translatedMeaning,
+              reviewState: rec.reviewState,
+              verifiedSha256: file.verifiedSha256
+            };
+          }
+        }
+        setStaticTrRecords(map);
+      })
+      .catch(() => {
+        if (!cancelled) setStaticTrRecords({});
+      });
+    return () => {
+      cancelled = true;
+    };
   }, [currentBook.id, selectedChapterIndex, preferredLanguage]);
 
   // Register into App.tsx's single ordered hardware Back dispatcher so first Back closes ONLY the book list
@@ -1199,7 +1232,10 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                           const trSourceLang = hasRealHindi ? 'hi' : 'sa';
                           const trSourceText = hasRealHindi ? verse.hindi : verse.sanskrit;
                           const trKey = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, verse.shlokaNum, trSourceLang, trLang, trSourceText || '');
-                          const displayText = skipAutoTr ? primaryText : (liveTranslatedMap[trKey] || primaryText);
+                          const staticRec = !skipAutoTr ? staticTrRecords[String(verse.shlokaNum)] : undefined;
+                          const displayText = skipAutoTr
+                            ? primaryText
+                            : (staticRec?.translatedMeaning || liveTranslatedMap[trKey] || primaryText);
                           return (
                             <div className="pt-0.5">
                               <p
@@ -1208,6 +1244,13 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                               >
                                 {displayText}
                               </p>
+                              {staticRec?.verifiedSha256 && (
+                                <span className="inline-block mt-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-900 border border-amber-200">
+                                  {staticRec.reviewState === 'HUMAN_REVIEWED'
+                                    ? (isHi ? 'समीक्षित अनुवाद' : 'Reviewed Translation')
+                                    : (isHi ? 'स्रोत-आधारित • समीक्षा प्रतीक्षित' : 'Source-backed • Review Pending')}
+                                </span>
+                              )}
                             </div>
                           );
                         })()}
