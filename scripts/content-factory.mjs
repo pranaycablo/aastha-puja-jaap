@@ -780,6 +780,42 @@ const QUEUE = [
     titleHi: 'अग्नि पुराण',
     chapters: Array.from({ length: 54 }, (_, i) => 146 + i),
     titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  // Batch 40: Upgrade smallest Vedic/Gita/Niti books (Shatapatha Brahmana, Ashtavakra Gita, Avadhuta Gita, Chanakya Niti, Chandogya)
+  {
+    bookId: 'shatapatha_brahmana',
+    titleHi: 'शतपथ ब्राह्मण (काण्ड १)',
+    chapters: Array.from({ length: 30 }, (_, i) => 2 + i),
+    titlesFor: (n) => {
+      const idx = n - 2;
+      const adhyaya = Math.floor(idx / 5) + 1;
+      const brahmana = (idx % 5) + 1;
+      return [`शतपथब्राह्मणम्/काण्डम् १/अध्यायः ${toDeva(adhyaya)}/ब्राह्मण ${toDeva(brahmana)}`];
+    }
+  },
+  {
+    bookId: 'ashtavakra_gita',
+    titleHi: 'अष्टावक्र गीता (सम्पूर्ण मूल)',
+    chapters: [6],
+    titlesFor: () => ['अष्टावक्रगीता']
+  },
+  {
+    bookId: 'avadhuta_gita',
+    titleHi: 'अवधूत गीता (सम्पूर्ण मूल)',
+    chapters: [6],
+    titlesFor: () => ['अवधूतगीता']
+  },
+  {
+    bookId: 'chanakya_niti',
+    titleHi: 'चाणक्य नीति (सम्पूर्ण मूल)',
+    chapters: [6],
+    titlesFor: () => ['चाणक्यनीतिः', 'चाणक्यनीतिदर्पणः']
+  },
+  {
+    bookId: 'chandogya_upanishad',
+    titleHi: 'छान्दोग्य उपनिषद् (सम्पूर्ण मूल)',
+    chapters: [6],
+    titlesFor: () => ['छान्दोग्योपनिषत्']
   }
 ];
 
