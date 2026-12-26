@@ -13,7 +13,9 @@ import {
 import { audioEngine, SOUND_STYLES, SOUND_STYLES_EN } from '../utils/audioEngine';
 import { ttsEngine, DIVINE_VOICE_PROFILES, calculateMantraRecommendedDuration } from '../utils/ttsEngine';
 import { getTranslations } from '../utils/i18n';
+import { DEITY_CONFIG, DEITY_CONFIG_EN } from '../data/mantraDatabase';
 import { useAppLanguage } from '../contexts/LanguageContext';
+import { isPlayStoreChannel } from '../config/buildChannel';
 import { APP_LANGUAGES_META } from '../utils/indicScriptEngine';
 import { KarMalaMudraGuide } from './KarMalaMudraGuide';
 import {
@@ -118,6 +120,39 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
 }) => {
   const t = getTranslations(language);
   const { preferredLanguage, onSelectLanguage, localize } = useAppLanguage();
+  const [restoreStatus, setRestoreStatus] = useState<string>('');
+  const [isRestoringPurchases, setIsRestoringPurchases] = useState<boolean>(false);
+
+  const handleRestorePurchases = async () => {
+    if (isRestoringPurchases) return;
+    setIsRestoringPurchases(true);
+    setRestoreStatus('');
+    try {
+      const { restorePlayPurchases } = await import('../services/payment/playBillingService');
+      const restored = await restorePlayPurchases();
+      if (restored.length === 0) {
+        setRestoreStatus(
+          language === 'hi'
+            ? 'Google Play पर पुनर्स्थापित करने योग्य कोई खरीद नहीं मिली।'
+            : 'No restorable purchases found on Google Play.'
+        );
+      } else {
+        setRestoreStatus(
+          language === 'hi'
+            ? `${restored.length} खरीद सत्यापित होकर मिलीं।`
+            : `Found ${restored.length} purchase(s) on Google Play.`
+        );
+      }
+    } catch {
+      setRestoreStatus(
+        language === 'hi'
+          ? 'Google Play Billing से अभी संपर्क नहीं हो सका।'
+          : 'Could not reach Google Play Billing right now.'
+      );
+    } finally {
+      setIsRestoringPurchases(false);
+    }
+  };
   const soundStylesList = language === 'hi' ? SOUND_STYLES : SOUND_STYLES_EN;
 
   const [previewingId, setPreviewingId] = useState<string | null>(null);
@@ -128,6 +163,22 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
   const [copiedUpi, setCopiedUpi] = useState<boolean>(false);
   const [selectedDonationAmt, setSelectedDonationAmt] = useState<number>(101);
   const [showMudraModal, setShowMudraModal] = useState<boolean>(false);
+  const [largeTextMode, setLargeTextMode] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('divya_jaap_large_text') === 'true';
+    } catch {
+      return false;
+    }
+  });
+
+  const handleToggleLargeText = () => {
+    const next = !largeTextMode;
+    setLargeTextMode(next);
+    try {
+      localStorage.setItem('divya_jaap_large_text', next ? 'true' : 'false');
+    } catch {}
+    document.documentElement.classList.toggle('large-text-mode', next);
+  };
 
   const handleCopyUPI = (upiId: string = 'aasthapoojajap@naviaxis') => {
     try {
@@ -217,7 +268,10 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
   };
 
   return (
-    <div className="w-full max-w-lg mx-auto flex flex-col select-none pb-24 animate-fadeIn">
+    <div
+      className="w-full max-w-lg mx-auto flex flex-col select-none animate-fadeIn"
+      style={{ paddingBottom: 'calc(6.5rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
+    >
       {/* Top Header & Back Navigation */}
       <div className="flex items-center justify-between mb-3">
         <button
@@ -245,11 +299,11 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
               🕉️
             </span>
             <div>
-              <h3 className="text-sm font-black text-orange-950">
-                {userProfile.name && userProfile.name !== 'साधक' ? userProfile.name : (language === 'hi' ? 'दैनिक प्रोफ़ाइल' : 'Spiritual Profile')}
+              <h3 data-no-translit="true" className="text-sm font-black text-orange-950">
+                {userProfile.name && userProfile.name !== 'साधक' && userProfile.name !== 'Devotee' ? userProfile.name : (language === 'hi' ? 'दैनिक प्रोफ़ाइल' : 'Spiritual Profile')}
               </h3>
               <p className="text-xs text-orange-800 font-bold">
-                {language === 'hi' ? 'गोत्र:' : 'Gotra:'} {userProfile.gotra || 'सर्वगोत्र'} • {language === 'hi' ? 'इष्ट:' : 'Isht:'} {userProfile.ishtDevta || 'महादेव'}
+                {language === 'hi' ? 'गोत्र:' : 'Gotra:'} {userProfile.gotra || (language === 'hi' ? 'सर्वगोत्र' : 'Any / Unknown')} • {language === 'hi' ? 'इष्ट:' : 'Deity:'} {((language === 'hi' ? DEITY_CONFIG : DEITY_CONFIG_EN)[userProfile.ishtDevta || 'shiva']?.label) || userProfile.ishtDevta || (language === 'hi' ? 'महादेव' : 'Lord Shiva')}
               </p>
             </div>
           </div>
@@ -272,11 +326,11 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           </div>
           <div className="p-2 rounded-xl bg-white/80 border border-orange-200">
             <span className="text-xs text-gray-500 font-bold block">{language === 'hi' ? 'साधना स्तर' : 'Level'}</span>
-            <span className="font-black text-orange-950">{userProfile.sadhanaLevel === 'advanced' ? (language === 'hi' ? 'सिद्ध' : 'Siddha') : (language === 'hi' ? 'नित्य' : 'Regular')}</span>
+            <span className="font-black text-orange-950">{userProfile.sadhanaLevel === 'advanced' ? (language === 'hi' ? 'सिद्ध' : 'Advanced') : (language === 'hi' ? 'नित्य' : 'Regular')}</span>
           </div>
           <div className="p-2 rounded-xl bg-white/80 border border-orange-200">
             <span className="text-xs text-gray-500 font-bold block">{language === 'hi' ? 'जन्म तिथि' : 'DOB'}</span>
-            <span className="font-black text-orange-950 text-[11px] truncate">{userProfile.dob || 'दर्ज करें'}</span>
+            <span className="font-black text-orange-950 text-[11px] truncate">{userProfile.dob || (language === 'hi' ? 'दर्ज करें' : 'Add DOB')}</span>
           </div>
         </div>
       </div>
@@ -286,11 +340,11 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
         <div className="flex items-center justify-between mb-2">
           <span className="text-xs font-black text-orange-950 flex items-center gap-1.5">
             <span>🌐</span>
-            <span>{localize('ऐप की मुख्य भाषा (Primary Language)', 'Primary App Language')}</span>
+            <span>{localize('ऐप की मुख्य भाषा', 'Primary App Language')}</span>
           </span>
           <span className="text-[11px] font-bold text-amber-800 uppercase">{preferredLanguage}</span>
         </div>
-        <div className="grid grid-cols-3 sm:grid-cols-4 gap-1.5">
+        <div className="grid grid-cols-3 sm:grid-cols-4 gap-1.5" data-no-translit="true">
           {APP_LANGUAGES_META.map((item) => {
             const active = item.id === preferredLanguage;
             return (
@@ -311,6 +365,63 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           })}
         </div>
       </div>
+
+      {/* Senior Citizen / Large Text Accessibility Toggle */}
+      <div className="bg-white/95 border-2 border-amber-200 rounded-3xl p-3.5 shadow-sm mb-3 flex items-center justify-between gap-3">
+        <div>
+          <h4 className="text-xs sm:text-sm font-black text-orange-950">
+            {localize('वरिष्ठ नागरिक / बड़ा अक्षर मोड', 'Senior-Friendly Large Text')}
+          </h4>
+          <p className="text-[11px] text-amber-800 font-medium">
+            {localize('आसान पढ़ने के लिए अक्षर बड़े और स्पष्ट दिखाएं', 'Increase text size across the app for easy reading')}
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={handleToggleLargeText}
+          className={`px-3.5 py-2 rounded-xl text-xs font-black transition-all shrink-0 border cursor-pointer ${
+            largeTextMode
+              ? 'bg-orange-600 text-white border-orange-700 shadow-sm'
+              : 'bg-amber-50 text-orange-950 border-amber-300'
+          }`}
+        >
+          {largeTextMode ? localize('बड़ा अक्षर: चालू', 'Large: ON') : localize('सामान्य', 'Normal')}
+        </button>
+      </div>
+
+      {/* Google Play Restore Purchases (Play Store channel compliance) */}
+      {isPlayStoreChannel() && (
+        <div className="bg-white/95 border-2 border-amber-200 rounded-3xl p-3.5 shadow-sm mb-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="min-w-0 flex-1">
+              <h4 className="text-xs sm:text-sm font-black text-orange-950">
+                {localize('खरीद पुनर्स्थापित करें', 'Restore Purchases')}
+              </h4>
+              <p className="text-[11px] text-amber-800 font-medium leading-snug">
+                {localize(
+                  'पहले खरीदी गई PDF रिपोर्ट Google Play खाते से वापस लाएं',
+                  'Restore previously bought PDF reports from Google Play'
+                )}
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={handleRestorePurchases}
+              disabled={isRestoringPurchases}
+              className="min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-black bg-amber-50 text-orange-950 border border-amber-300 hover:bg-amber-100 active:scale-95 transition-all shrink-0 disabled:opacity-60 cursor-pointer"
+            >
+              {isRestoringPurchases
+                ? localize('जाँच जारी...', 'Checking...')
+                : localize('पुनर्स्थापित करें', 'Restore')}
+            </button>
+          </div>
+          {restoreStatus && (
+            <p className="text-[11px] font-bold text-orange-900 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2 mt-2">
+              {restoreStatus}
+            </p>
+          )}
+        </div>
+      )}
 
       {/* Android Home Screen Widget Setting Card */}
       {onOpenWidgetGuide && (
@@ -691,7 +802,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           <div className="grid grid-cols-4 gap-1.5">
             {[
               { id: 'none', label: language === 'hi' ? 'मूक (बंद)' : 'Off', icon: '⏹️' },
-              { id: 'omkar', label: 'ॐकार', icon: '🕉️' },
+              { id: 'omkar', label: language === 'hi' ? 'ॐकार' : 'Om', icon: '🕉️' },
               { id: 'tanpura', label: language === 'hi' ? 'तानपुरा' : 'Tanpura', icon: '🪕' },
               { id: 'ganga', label: language === 'hi' ? 'गंगाजल' : 'Ganga', icon: '🌊' }
             ].map((amb) => (
@@ -718,12 +829,12 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
         <div className="flex items-center justify-center gap-2 text-orange-950">
           <Heart className="w-5 h-5 text-red-600 fill-red-600" />
           <h3 className="text-sm font-black tracking-wide">
-            {language === 'hi' ? 'संस्था दान एवं धर्मार्थ सेवा (Sanstha Donation)' : 'Sanstha Donation & Divine Seva'}
+            {language === 'hi' ? 'संस्था दान एवं धर्मार्थ सेवा' : 'Sanstha Donation & Divine Seva'}
           </h3>
         </div>
         <p className="text-[11px] text-gray-700 font-medium max-w-sm mx-auto leading-relaxed">
           {language === 'hi'
-            ? 'दिव्य जप आध्यात्मिक सेवा ट्रस्ट • आपके द्वारा दी गई सहयोग राशि सनातन संस्कृति के संरक्षण, वेद पाठशाला, गौ सेवा एवं आश्रम विस्तार में समर्पित की जाती है।'
+            ? 'आस्था : पूजा जाप • आपके द्वारा दी गई सहयोग राशि सनातन संस्कृति के संरक्षण, वेद पाठशाला, गौ सेवा एवं आश्रम विस्तार में समर्पित की जाती है।'
             : 'Support Sanatan culture, Vedic school, cow care & spiritual ashram services.'}
         </p>
 
@@ -757,49 +868,60 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           ))}
         </div>
 
-        {/* UPI ID & COPY */}
-        <div className="max-w-xs mx-auto flex items-center justify-between p-2 bg-white/90 border border-orange-300 rounded-xl text-xs font-mono">
-          <span className="font-bold text-orange-950 truncate">aasthapoojajap@naviaxis</span>
-          <button
-            onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
-            className="px-2.5 py-1 bg-orange-100 rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-200 active:scale-95 flex items-center gap-1"
-          >
-            {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
-            <span>
-              {copiedUpi
-                ? localize('कॉपी हुआ', 'Copied')
-                : localize('कॉपी करें', 'Copy')}
-            </span>
-          </button>
-        </div>
+        {!isPlayStoreChannel() ? (
+          <>
+            {/* UPI ID & COPY */}
+            <div className="max-w-xs mx-auto flex items-center justify-between p-2 bg-white/90 border border-orange-300 rounded-xl text-xs font-mono">
+              <span className="font-bold text-orange-950 truncate">aasthapoojajap@naviaxis</span>
+              <button
+                onClick={() => handleCopyUPI('aasthapoojajap@naviaxis')}
+                className="px-2.5 py-1 bg-orange-100 rounded-lg border border-orange-300 font-sans font-bold text-xs text-orange-900 hover:bg-orange-200 active:scale-95 flex items-center gap-1"
+              >
+                {copiedUpi ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
+                <span>
+                  {copiedUpi
+                    ? localize('कॉपी हुआ', 'Copied')
+                    : localize('कॉपी करें', 'Copy')}
+                </span>
+              </button>
+            </div>
 
-        {/* Direct UPI Intent Link */}
-        <div className="pt-1">
-          <a
-            href={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${selectedDonationAmt}&tn=Sanstha%20Seva%20Dan&cu=INR`}
-            className="inline-flex items-center justify-center gap-1.5 px-6 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-md hover:from-emerald-700 hover:to-green-700 active:scale-95 transition-all"
-          >
-            <QrCode className="w-4 h-4" />
-            <span>{language === 'hi' ? `UPI ऐप से ₹${selectedDonationAmt} दान करें` : `Donate ₹${selectedDonationAmt} via UPI`}</span>
-          </a>
-        </div>
+            {/* Direct UPI Intent Link */}
+            <div className="pt-1">
+              <a
+                href={`upi://pay?pa=aasthapoojajap@naviaxis&pn=Aastha%20Pooja%20Jap&am=${selectedDonationAmt}&tn=Sanstha%20Seva%20Dan&cu=INR`}
+                className="inline-flex items-center justify-center gap-1.5 px-6 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-md hover:from-emerald-700 hover:to-green-700 active:scale-95 transition-all"
+              >
+                <QrCode className="w-4 h-4" />
+                <span>{language === 'hi' ? `UPI ऐप से ₹${selectedDonationAmt} दान करें` : `Donate ₹${selectedDonationAmt} via UPI`}</span>
+              </a>
+            </div>
+          </>
+        ) : (
+          <p className="text-xs font-bold text-orange-900 bg-white/80 rounded-xl p-2.5 border border-orange-200 max-w-xs mx-auto">
+            {localize(
+              'सहयोग के लिए Google Play पर सुरक्षित विकल्प चुनें।',
+              'Use Google Play for secure offerings inside the app.'
+            )}
+          </p>
+        )}
       </div>
 
       {/* Complete Legal & Spiritual Disclaimer (Liability-Free Assurance) */}
       <div className="bg-amber-50/80 border border-amber-300/80 rounded-2xl p-3.5 shadow-xs mb-3 space-y-1.5 text-left">
         <div className="flex items-center gap-1.5 text-amber-900 font-bold text-xs">
           <span>⚖️</span>
-          <span>{language === 'hi' ? 'वैधानिक एवं आध्यात्मिक अस्वीकरण (Legal Disclaimer):' : 'Legal & Spiritual Disclaimer:'}</span>
+          <span>{language === 'hi' ? 'वैधानिक एवं आध्यात्मिक अस्वीकरण:' : 'Legal & Spiritual Disclaimer:'}</span>
         </div>
         <p className="text-xs text-amber-900/80 leading-relaxed font-normal">
           {language === 'hi'
-            ? 'यह ऐप सनातन धर्म, वैदिक ग्रंथों, पौराणिक मंत्रों, पराशरी ज्योतिष एवं चालडियन अंक ज्योतिष के शास्त्रीय सिद्धांतों पर आधारित एक आध्यात्मिक व सांस्कृतिक साधन है। कुण्डली, रत्न, यन्त्र व ज्योतिषीय गणनाएँ केवल श्रद्धा व आत्म-मार्गदर्शन हेतु हैं। यह किसी भी प्रकार की चिकित्सीय (Medical), वित्तीय (Financial) या कानूनी (Legal) गारंटी अथवा विशेषज्ञ सलाह का विकल्प नहीं है। ऐप विकासकर्ता किसी भी व्यक्तिगत निर्णय या परिणाम के प्रति उत्तरदायी नहीं हैं।'
+            ? 'यह ऐप सनातन धर्म, वैदिक ग्रंथों, पौराणिक मंत्रों, पराशरी ज्योतिष एवं चालडियन अंक ज्योतिष के शास्त्रीय सिद्धांतों पर आधारित एक आध्यात्मिक व सांस्कृतिक साधन है। कुण्डली, रत्न, यन्त्र व ज्योतिषीय गणनाएँ केवल श्रद्धा व आत्म-मार्गदर्शन हेतु हैं। यह किसी भी प्रकार की चिकित्सीय, वित्तीय या कानूनी गारंटी अथवा विशेषज्ञ सलाह का विकल्प नहीं है। ऐप विकासकर्ता किसी भी व्यक्तिगत निर्णय या परिणाम के प्रति उत्तरदायी नहीं हैं।'
             : 'This app is a spiritual and cultural platform based on Sanatan Dharma and Vedic astrology. All astrological, numerological, yantra, and gemstone guidance is for faith, educational, and personal enrichment only. It is not a substitute for professional medical, financial, or legal advice.'}
         </p>
       </div>
 
       {/* Prominent Button to Begin Jaap Chanting */}
-      <div className="pt-3 pb-24 sm:pb-28">
+      <div className="pt-3 pb-6">
         <button
           onClick={onProceedToJaap}
           className="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-600 via-green-600 to-teal-700 text-white font-black text-base shadow-xl hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2 ring-4 ring-emerald-300"

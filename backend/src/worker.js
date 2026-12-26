@@ -8,6 +8,49 @@ const ALLOWED_SHA256 = [
   "ca956435690a9d1542626aba8ff86e4b9a1537ea0bdc31b7d36fe90d57b47e2f",
 ];
 
+// Zero Owner Cost runtime state (conservative isolate-level cache & daily AI cap)
+const TRANSLATE_CACHE_MAX = 300;
+const __aasthaTranslateCache = new Map();
+let __aasthaDailyAiDay = "";
+let __aasthaDailyAiCount = 0;
+
+function checkAndIncrementDailyAiQuota(env) {
+  // Fail-closed: if cost guard is explicitly turned off or unknown paid mode requested, block AI.
+  const freeOnly = String(env?.FREE_ONLY_MODE ?? "true").toLowerCase() === "true";
+  const allowPaidInference = String(env?.ALLOW_PAID_INFERENCE ?? "false").toLowerCase() === "true";
+  if (!freeOnly || allowPaidInference) {
+    return { allowed: false, reason: "PAID_INFERENCE_DISABLED" };
+  }
+  const maxDaily = Math.max(0, Math.min(500, parseInt(String(env?.AI_DAILY_MAX_REQUESTS || "250"), 10) || 250));
+  const todayUtc = new Date().toISOString().slice(0, 10);
+  if (__aasthaDailyAiDay !== todayUtc) {
+    __aasthaDailyAiDay = todayUtc;
+    __aasthaDailyAiCount = 0;
+  }
+  if (__aasthaDailyAiCount >= maxDaily) {
+    return { allowed: false, reason: "FREE_DAILY_QUOTA_REACHED" };
+  }
+  __aasthaDailyAiCount += 1;
+  return { allowed: true, used: __aasthaDailyAiCount, limit: maxDaily };
+}
+
+function getCachedTranslation(key) {
+  const hit = __aasthaTranslateCache.get(key);
+  if (!hit) return null;
+  // Refresh insertion order for simple LRU behavior
+  __aasthaTranslateCache.delete(key);
+  __aasthaTranslateCache.set(key, hit);
+  return hit;
+}
+
+function setCachedTranslation(key, value) {
+  if (__aasthaTranslateCache.size >= TRANSLATE_CACHE_MAX) {
+    const oldestKey = __aasthaTranslateCache.keys().next().value;
+    if (oldestKey !== undefined) __aasthaTranslateCache.delete(oldestKey);
+  }
+  __aasthaTranslateCache.set(key, value);
+}
+
 const DEFAULT_ALLOWED_ORIGINS = new Set([
   "https://localhost",
   "http://localhost",
@@ -126,9 +169,16 @@ export default {
     if (request.method === "GET" && path === "/api/config") {
       return jsonResponse({
         ok: true,
-        appVersion: env.APP_VERSION || "2.6.0",
-        allowedPackage: env.ALLOWED_PACKAGE || "com.divyajaap.app",
+        appVersion: env.APP_VERSION || "2.6.3",
+        allowedPackage: env.ALLOWED_PACKAGE || "com.aasthapujajaap.app",
         integrityRequired: true,
+        costGuard: {
+          freeOnlyMode: String(env.FREE_ONLY_MODE ?? "true").toLowerCase() === "true",
+          allowPaidApi: false,
+          allowPaidInference: false,
+          allowAutomaticUpgrade: false,
+          aiDailyLimit: Math.max(0, Math.min(500, parseInt(String(env.AI_DAILY_MAX_REQUESTS || "250"), 10) || 250)),
+        },
         timestamp: Date.now(),
       }, 200, request, env);
     }
@@ -664,34 +714,60 @@ export default {
           return jsonResponse({ ok: false, error: "EMPTY_TEXT" }, 400, request, env);
         }
 
-        // Priority 1: Cloudflare Workers AI @cf/meta/m2m100-1.2b (24/7 edge inference, free tier)
+        // Zero-cost reusable cache check BEFORE any AI or external call
+        const cacheKey = `${sourceLang}:${targetLang}:${text}`;
+        const cached = getCachedTranslation(cacheKey);
+        if (cached) {
+          return jsonResponse({
+            ok: true,
+            translatedText: cached.translatedText,
+            sourceLang,
+            targetLang,
+            provider: cached.provider,
+            verificationStatus: cached.verificationStatus,
+            cacheHit: true,
+          }, 200, request, env);
+        }
+
+        // Priority 1: Cloudflare Workers AI @cf/meta/m2m100-1.2b (24/7 edge inference, strictly capped free tier)
         // STRICT QUALITY GATE: Only languages verified accurate on real Gita benchmarks.
         // gu, pa, ta, kn, or, ne hallucinated on m2m100-1.2b and are BLOCKED to protect scripture integrity.
         const M2M_SUPPORTED = new Set(["hi", "en", "bn", "mr", "ml"]);
         if (env.AI && M2M_SUPPORTED.has(targetLang) && M2M_SUPPORTED.has(sourceLang) && sourceLang !== targetLang) {
-          try {
-            const aiRes = await env.AI.run("@cf/meta/m2m100-1.2b", {
-              text,
-              source_lang: sourceLang,
-              target_lang: targetLang
-            });
-            const aiText = String(aiRes?.translated_text || "").trim();
-            if (aiText && aiText !== text) {
-              return jsonResponse({
-                ok: true,
-                translatedText: aiText,
-                sourceLang,
-                targetLang,
-                provider: "cloudflare_workers_ai_m2m100_1_2b",
-                verificationStatus: "MACHINE_TRANSLATED_UNVERIFIED"
-              }, 200, request, env);
+          const quota = checkAndIncrementDailyAiQuota(env);
+          if (quota.allowed) {
+            try {
+              const aiRes = await env.AI.run("@cf/meta/m2m100-1.2b", {
+                text,
+                source_lang: sourceLang,
+                target_lang: targetLang
+              });
+              const aiText = String(aiRes?.translated_text || "").trim();
+              if (aiText && aiText !== text) {
+                const entry = {
+                  translatedText: aiText,
+                  provider: "cloudflare_workers_ai_m2m100_1_2b",
+                  verificationStatus: "MACHINE_TRANSLATED_UNVERIFIED",
+                };
+                setCachedTranslation(cacheKey, entry);
+                return jsonResponse({
+                  ok: true,
+                  ...entry,
+                  sourceLang,
+                  targetLang,
+                  cacheHit: false,
+                }, 200, request, env);
+              }
+            } catch {
+              // Fall through cleanly to permitted free fallback
             }
-          } catch {
-            // Fall through cleanly to permitted free fallback
           }
         }
 
-        // Priority 2: Safe fallback via translate.googleapis.com
+        // Priority 2: Safe fallback via translate.googleapis.com (unauthenticated free endpoint only; never paid API)
+        if (String(env?.ALLOW_PAID_API ?? "false").toLowerCase() === "true") {
+          return jsonResponse({ ok: false, error: "PAID_API_FORBIDDEN", verificationStatus: "TRANSLATION_PENDING" }, 403, request, env);
+        }
         const gUrl = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${encodeURIComponent(
           targetLang
         )}&dt=t&q=${encodeURIComponent(text)}`;
@@ -702,13 +778,18 @@ export default {
             ? data[0].map((part) => part[0]).join("").trim()
             : "";
           if (translated && translated !== text) {
+            const entry = {
+              translatedText: translated,
+              provider: "google_gtx_fallback",
+              verificationStatus: "MACHINE_TRANSLATED_UNVERIFIED",
+            };
+            setCachedTranslation(cacheKey, entry);
             return jsonResponse({
               ok: true,
-              translatedText: translated,
+              ...entry,
               sourceLang,
               targetLang,
-              provider: "google_gtx_fallback",
-              verificationStatus: "MACHINE_TRANSLATED_UNVERIFIED"
+              cacheHit: false,
             }, 200, request, env);
           }
         }
