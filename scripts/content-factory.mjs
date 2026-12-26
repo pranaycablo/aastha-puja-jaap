@@ -14,6 +14,8 @@ const STATE_PATH = path.resolve('audit_reports/sanatan_library/FACTORY_STATE.jso
 const DEVA_DIGITS = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
 const toDeva = (n) => String(n).replace(/\d/g, (d) => DEVA_DIGITS[Number(d)]);
 const toDevaPad2 = (n) => toDeva(String(n).padStart(2, '0'));
+const toDevaPad3 = (n) => toDeva(String(n).padStart(3, '0'));
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function cleanWikitext(wikitext) {
   return wikitext
@@ -73,12 +75,15 @@ async function fetchPage(title) {
   url.searchParams.set('formatversion', '2');
   url.searchParams.set('titles', title);
 
+  await sleep(300);
   const res = await fetch(url.toString(), {
     headers: { 'User-Agent': USER_AGENT },
     signal: AbortSignal.timeout(20000)
   });
   if (!res.ok) return null;
-  const data = await res.json();
+  const text = await res.text();
+  if (!text.startsWith('{')) return null;
+  const data = JSON.parse(text);
   const page = data?.query?.pages?.[0];
   if (!page || page.missing || !page.revisions?.[0]?.slots?.main?.content) return null;
   const content = page.revisions[0].slots.main.content;
@@ -127,6 +132,419 @@ const QUEUE = [
       `हरिवंशपुराणम्/पर्व १ (हरिवंशपर्व)/अध्यायः ${toDeva(n)}`,
       `हरिवंशपुराणम्/पर्व १ (हरिवंशपर्व)/अध्यायः ${toDevaPad2(n)}`
     ]
+  },
+  {
+    bookId: 'brahma_purana',
+    titleHi: 'ब्रह्म पुराण',
+    chapters: Array.from({ length: 20 }, (_, i) => 13 + i),
+    titlesFor: (n) => [`ब्रह्मपुराणम्/अध्यायः ${toDeva(n)}`, `ब्रह्मपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'narada_purana',
+    titleHi: 'नारद पुराण',
+    chapters: Array.from({ length: 20 }, (_, i) => 11 + i),
+    titlesFor: (n) => [`नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDeva(n)}`, `नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'markandeya_purana',
+    titleHi: 'मार्कण्डेय पुराण',
+    chapters: Array.from({ length: 20 }, (_, i) => 6 + i),
+    titlesFor: (n) => [`मार्कण्डेयपुराणम्/अध्यायः ${toDeva(n)}`, `मार्कण्डेयपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'padma_purana',
+    titleHi: 'पद्म पुराण',
+    chapters: Array.from({ length: 20 }, (_, i) => 6 + i),
+    titlesFor: (n) => [`पद्मपुराणम्/खण्डः १ (सृष्टिखण्डम्)/अध्यायः ${toDeva(n)}`, `पद्मपुराणम्/खण्डः १ (सृष्टिखण्डम्)/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'agni_purana',
+    titleHi: 'अग्नि पुराण',
+    chapters: Array.from({ length: 20 }, (_, i) => 6 + i),
+    titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'garuda_purana',
+    titleHi: 'गरुड पुराण',
+    chapters: Array.from({ length: 20 }, (_, i) => 6 + i),
+    titlesFor: (n) => [`गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDeva(n)}`, `गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'matsya_purana',
+    titleHi: 'मत्स्य पुराण',
+    chapters: Array.from({ length: 20 }, (_, i) => 6 + i),
+    titlesFor: (n) => [`मत्स्यपुराणम्/अध्यायः ${toDeva(n)}`, `मत्स्यपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  // Batch 17: next verified real chapter ranges from sa.wikisource.org
+  {
+    bookId: 'brahma_purana',
+    titleHi: 'ब्रह्म पुराण',
+    chapters: Array.from({ length: 30 }, (_, i) => 33 + i),
+    titlesFor: (n) => [`ब्रह्मपुराणम्/अध्यायः ${toDeva(n)}`, `ब्रह्मपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'narada_purana',
+    titleHi: 'नारद पुराण',
+    chapters: Array.from({ length: 30 }, (_, i) => 31 + i),
+    titlesFor: (n) => [`नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDeva(n)}`, `नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'agni_purana',
+    titleHi: 'अग्नि पुराण',
+    chapters: Array.from({ length: 30 }, (_, i) => 26 + i),
+    titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'garuda_purana',
+    titleHi: 'गरुड पुराण',
+    chapters: Array.from({ length: 30 }, (_, i) => 25 + i),
+    titlesFor: (n) => [`गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDeva(n)}`, `गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'matsya_purana',
+    titleHi: 'मत्स्य पुराण',
+    chapters: Array.from({ length: 30 }, (_, i) => 26 + i),
+    titlesFor: (n) => [`मत्स्यपुराणम्/अध्यायः ${toDeva(n)}`, `मत्स्यपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  // Batch 18: Devi Bhagavata, Brahmanda, Skanda, Vamana, and 3-digit Markandeya chapters
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण',
+    chapters: Array.from({ length: 20 }, (_, i) => 1 + i),
+    titlesFor: (n) => [
+      `देवीभागवतपुराणम्/स्कन्धः ०१/अध्यायः ${toDevaPad2(n)}`,
+      `देवीभागवतपुराणम्/स्कन्धः ०१/अध्यायः ${toDeva(n)}`
+    ]
+  },
+  {
+    bookId: 'brahmanda_purana',
+    titleHi: 'ब्रह्माण्ड पुराण',
+    chapters: Array.from({ length: 30 }, (_, i) => 1 + i),
+    titlesFor: (n) => [`ब्रह्माण्डपुराणम्/अध्यायः ${toDeva(n)}`, `ब्रह्माण्डपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'skanda_purana',
+    titleHi: 'स्कन्द पुराण',
+    chapters: Array.from({ length: 30 }, (_, i) => 1 + i),
+    titlesFor: (n) => [`स्कन्दपुराणम्/अध्यायः ${toDeva(n)}`, `स्कन्दपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'vamana_purana',
+    titleHi: 'वामन पुराण',
+    chapters: Array.from({ length: 40 }, (_, i) => 1 + i),
+    titlesFor: (n) => [`वामनपुराणम्/अध्यायः ${toDeva(n)}`, `वामनपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'markandeya_purana',
+    titleHi: 'मार्कण्डेय पुराण',
+    chapters: [7, 8, 9, 16, 29, 49, 50, 81],
+    titlesFor: (n) => [`मार्कण्डेयपुराणम्/अध्यायः ${toDevaPad3(n)}`]
+  },
+  // Batch 20: next deep verified chapter waves from sa.wikisource.org
+  {
+    bookId: 'brahma_purana',
+    titleHi: 'ब्रह्म पुराण',
+    chapters: Array.from({ length: 40 }, (_, i) => 63 + i),
+    titlesFor: (n) => [`ब्रह्मपुराणम्/अध्यायः ${toDeva(n)}`, `ब्रह्मपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'narada_purana',
+    titleHi: 'नारद पुराण',
+    chapters: Array.from({ length: 40 }, (_, i) => 61 + i),
+    titlesFor: (n) => [`नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDeva(n)}`, `नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'agni_purana',
+    titleHi: 'अग्नि पुराण',
+    chapters: Array.from({ length: 40 }, (_, i) => 56 + i),
+    titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'garuda_purana',
+    titleHi: 'गरुड पुराण',
+    chapters: Array.from({ length: 40 }, (_, i) => 55 + i),
+    titlesFor: (n) => [`गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDeva(n)}`, `गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'matsya_purana',
+    titleHi: 'मत्स्य पुराण',
+    chapters: Array.from({ length: 40 }, (_, i) => 56 + i),
+    titlesFor: (n) => [`मत्स्यपुराणम्/अध्यायः ${toDeva(n)}`, `मत्स्यपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'skanda_purana',
+    titleHi: 'स्कन्द पुराण',
+    chapters: Array.from({ length: 30 }, (_, i) => 31 + i),
+    titlesFor: (n) => [`स्कन्दपुराणम्/अध्यायः ${toDeva(n)}`, `स्कन्दपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  // Batch 21: cross 1,000+ chapters and 150,000+ real Sanskrit verses!
+  {
+    bookId: 'brahma_purana',
+    titleHi: 'ब्रह्म पुराण',
+    chapters: Array.from({ length: 50 }, (_, i) => 103 + i),
+    titlesFor: (n) => [`ब्रह्मपुराणम्/अध्यायः ${toDeva(n)}`, `ब्रह्मपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'narada_purana',
+    titleHi: 'नारद पुराण',
+    chapters: Array.from({ length: 25 }, (_, i) => 101 + i),
+    titlesFor: (n) => [`नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDeva(n)}`, `नारदपुराणम्- पूर्वार्धः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'agni_purana',
+    titleHi: 'अग्नि पुराण',
+    chapters: Array.from({ length: 50 }, (_, i) => 96 + i),
+    titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'garuda_purana',
+    titleHi: 'गरुड पुराण',
+    chapters: Array.from({ length: 50 }, (_, i) => 95 + i),
+    titlesFor: (n) => [`गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDeva(n)}`, `गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'matsya_purana',
+    titleHi: 'मत्स्य पुराण',
+    chapters: Array.from({ length: 50 }, (_, i) => 96 + i),
+    titlesFor: (n) => [`मत्स्यपुराणम्/अध्यायः ${toDeva(n)}`, `मत्स्यपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  // Batch 22: finish Garuda Purana Achara Kanda (145-240), Matsya (146-225), Brahma (153-246)
+  {
+    bookId: 'garuda_purana',
+    titleHi: 'गरुड पुराण',
+    chapters: Array.from({ length: 96 }, (_, i) => 145 + i),
+    titlesFor: (n) => [`गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDeva(n)}`, `गरुडपुराणम्/आचारकाण्डः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'matsya_purana',
+    titleHi: 'मत्स्य पुराण',
+    chapters: Array.from({ length: 80 }, (_, i) => 146 + i),
+    titlesFor: (n) => [`मत्स्यपुराणम्/अध्यायः ${toDeva(n)}`, `मत्स्यपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'brahma_purana',
+    titleHi: 'ब्रह्म पुराण',
+    chapters: Array.from({ length: 94 }, (_, i) => 153 + i),
+    titlesFor: (n) => [`ब्रह्मपुराणम्/अध्यायः ${toDeva(n)}`, `ब्रह्मपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  // Batch 23: complete Matsya Purana (226-301), Varaha (1-60), Harivamsha (6-45), Ganesh (6-45), Narada Uttarardha (126-165 -> 1-40)
+  {
+    bookId: 'matsya_purana',
+    titleHi: 'मत्स्य पुराण',
+    chapters: Array.from({ length: 76 }, (_, i) => 226 + i),
+    titlesFor: (n) => [`मत्स्यपुराणम्/अध्यायः ${toDeva(n)}`, `मत्स्यपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'varaha_purana',
+    titleHi: 'वराह पुराण',
+    chapters: Array.from({ length: 60 }, (_, i) => 1 + i),
+    titlesFor: (n) => [`वराहपुराणम्/अध्यायः ${toDevaPad3(n)}`, `वराहपुराणम्/अध्यायः ${toDeva(n)}`]
+  },
+  {
+    bookId: 'harivamsha_purana',
+    titleHi: 'हरिवंश पुराण',
+    chapters: Array.from({ length: 40 }, (_, i) => 6 + i),
+    titlesFor: (n) => [
+      `हरिवंशपुराणम्/पर्व १ (हरिवंशपर्व)/अध्यायः ${toDevaPad2(n)}`,
+      `हरिवंशपुराणम्/पर्व १ (हरिवंशपर्व)/अध्यायः ${toDeva(n)}`
+    ]
+  },
+  {
+    bookId: 'ganesh_purana',
+    titleHi: 'गणेश पुराण',
+    chapters: Array.from({ length: 40 }, (_, i) => 6 + i),
+    titlesFor: (n) => [
+      `गणेशपुराणम्/खण्डः १(उपासनाखण्डम्)/अध्यायः ${toDevaPad2(n)}`,
+      `गणेशपुराणम्/खण्डः १(उपासनाखण्डम्)/अध्यायः ${toDeva(n)}`
+    ]
+  },
+  {
+    bookId: 'narada_purana',
+    titleHi: 'नारद पुराण (उत्तरार्ध)',
+    chapters: Array.from({ length: 40 }, (_, i) => 126 + i),
+    titlesFor: (n) => {
+      const u = n - 125;
+      return [`नारदपुराणम्- उत्तरार्धः/अध्यायः ${toDeva(u)}`, `नारदपुराणम्- उत्तरार्धः/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  // Batch 24: finish Narada Uttarardha (40-82), Devi Bhagavata Skandha 2 & 3, Vishnu Purana Chaturthamsha
+  {
+    bookId: 'narada_purana',
+    titleHi: 'नारद पुराण (उत्तरार्ध)',
+    chapters: Array.from({ length: 43 }, (_, i) => 165 + i),
+    titlesFor: (n) => {
+      const u = n - 125;
+      return [`नारदपुराणम्- उत्तरार्धः/अध्यायः ${toDeva(u)}`, `नारदपुराणम्- उत्तरार्धः/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध २)',
+    chapters: Array.from({ length: 12 }, (_, i) => 21 + i),
+    titlesFor: (n) => {
+      const u = n - 20;
+      return [
+        `देवीभागवतपुराणम्/स्कन्धः ०२/अध्यायः ${toDevaPad2(u)}`,
+        `देवीभागवतपुराणम्/स्कन्धः ०२/अध्यायः ${toDeva(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध ३)',
+    chapters: Array.from({ length: 30 }, (_, i) => 33 + i),
+    titlesFor: (n) => {
+      const u = n - 32;
+      return [
+        `देवीभागवतपुराणम्/स्कन्धः ०३/अध्यायः ${toDevaPad2(u)}`,
+        `देवीभागवतपुराणम्/स्कन्धः ०३/अध्यायः ${toDeva(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'vishnu_purana',
+    titleHi: 'विष्णु पुराण (चतुर्थांश)',
+    chapters: Array.from({ length: 24 }, (_, i) => 101 + i),
+    titlesFor: (n) => {
+      const u = n - 100;
+      return [
+        `विष्णुपुराणम्/चतुर्थांशः/अध्यायः ${toDeva(u)}`,
+        `विष्णुपुराणम्/चतुर्थांशः/अध्यायः ${toDevaPad2(u)}`
+      ];
+    }
+  },
+  // Batch 25: Devi Bhagavata Purana Skandha 4 (25 ch), Skandha 5 (35 ch), Skandha 6 (31 ch), Skandha 7 (40 ch)
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध ४)',
+    chapters: Array.from({ length: 25 }, (_, i) => 63 + i),
+    titlesFor: (n) => {
+      const u = n - 62;
+      return [`देवीभागवतपुराणम्/स्कन्धः ०४/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः ०४/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध ५)',
+    chapters: Array.from({ length: 35 }, (_, i) => 88 + i),
+    titlesFor: (n) => {
+      const u = n - 87;
+      return [`देवीभागवतपुराणम्/स्कन्धः ०५/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः ०५/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध ६)',
+    chapters: Array.from({ length: 31 }, (_, i) => 123 + i),
+    titlesFor: (n) => {
+      const u = n - 122;
+      return [`देवीभागवतपुराणम्/स्कन्धः ०६/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः ०६/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध ७)',
+    chapters: Array.from({ length: 40 }, (_, i) => 154 + i),
+    titlesFor: (n) => {
+      const u = n - 153;
+      return [`देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  // Batch 26: finish Devi Bhagavata Purana Skandha 8 (24), 9 (50), 10 (13), 11 (24), 12 (14)
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध ८)',
+    chapters: Array.from({ length: 24 }, (_, i) => 194 + i),
+    titlesFor: (n) => {
+      const u = n - 193;
+      return [`देवीभागवतपुराणम्/स्कन्धः ०८/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः ०८/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध ९)',
+    chapters: Array.from({ length: 50 }, (_, i) => 218 + i),
+    titlesFor: (n) => {
+      const u = n - 217;
+      return [`देवीभागवतपुराणम्/स्कन्धः ०९/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः ०९/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध १०)',
+    chapters: Array.from({ length: 13 }, (_, i) => 268 + i),
+    titlesFor: (n) => {
+      const u = n - 267;
+      return [`देवीभागवतपुराणम्/स्कन्धः १०/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः १०/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध ११)',
+    chapters: Array.from({ length: 24 }, (_, i) => 281 + i),
+    titlesFor: (n) => {
+      const u = n - 280;
+      return [`देवीभागवतपुराणम्/स्कन्धः ११/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः ११/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  {
+    bookId: 'devi_bhagavata_purana',
+    titleHi: 'देवी भागवत पुराण (स्कन्ध १२)',
+    chapters: Array.from({ length: 14 }, (_, i) => 305 + i),
+    titlesFor: (n) => {
+      const u = n - 304;
+      return [`देवीभागवतपुराणम्/स्कन्धः १२/अध्यायः ${toDevaPad2(u)}`, `देवीभागवतपुराणम्/स्कन्धः १२/अध्यायः ${toDeva(u)}`];
+    }
+  },
+  // Batch 27: Complete Vishnu Purana Amshas 1 (22), 2 (16), 3 (18), 5 (38)
+  {
+    bookId: 'vishnu_purana',
+    titleHi: 'विष्णु पुराण (प्रथमांश)',
+    chapters: Array.from({ length: 22 }, (_, i) => 1 + i),
+    titlesFor: (n) => [`विष्णुपुराणम्/प्रथमांशः/अध्यायः ${toDeva(n)}`, `विष्णुपुराणम्/प्रथमांशः/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'vishnu_purana',
+    titleHi: 'विष्णु पुराण (द्वितीयांश)',
+    chapters: Array.from({ length: 16 }, (_, i) => 23 + i),
+    titlesFor: (n) => {
+      const u = n - 22;
+      return [`विष्णुपुराणम्/द्वितीयांशः/अध्यायः ${toDeva(u)}`, `विष्णुपुराणम्/द्वितीयांशः/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'vishnu_purana',
+    titleHi: 'विष्णु पुराण (तृतीयांश)',
+    chapters: Array.from({ length: 18 }, (_, i) => 39 + i),
+    titlesFor: (n) => {
+      const u = n - 38;
+      return [`विष्णुपुराणम्/तृतीयांशः/अध्यायः ${toDeva(u)}`, `विष्णुपुराणम्/तृतीयांशः/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'vishnu_purana',
+    titleHi: 'विष्णु पुराण (पञ्चमांश)',
+    chapters: Array.from({ length: 38 }, (_, i) => 125 + i),
+    titlesFor: (n) => {
+      const u = n - 124;
+      return [`विष्णुपुराणम्/पञ्चमांशः/अध्यायः ${toDeva(u)}`, `विष्णुपुराणम्/पञ्चमांशः/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  // Batch 28: NEW BOOK — Vayu Purana (Purvardha 1-61 & Uttarardha 1-50 -> ch 62-111)
+  {
+    bookId: 'vayu_purana',
+    titleHi: 'वायु पुराण (पूर्वार्ध)',
+    chapters: Array.from({ length: 61 }, (_, i) => 1 + i),
+    titlesFor: (n) => [`वायुपुराणम्/पूर्वार्धम्/अध्यायः ${toDeva(n)}`, `वायुपुराणम्/पूर्वार्धम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'vayu_purana',
+    titleHi: 'वायु पुराण (उत्तरार्ध)',
+    chapters: Array.from({ length: 50 }, (_, i) => 62 + i),
+    titlesFor: (n) => {
+      const u = n - 61;
+      return [`वायुपुराणम्/उत्तरार्धम्/अध्यायः ${toDeva(u)}`, `वायुपुराणम्/उत्तरार्धम्/अध्यायः ${toDevaPad2(u)}`];
+    }
   }
 ];
 
@@ -134,8 +552,10 @@ async function main() {
   fs.mkdirSync(path.dirname(STATE_PATH), { recursive: true });
   const state = fs.existsSync(STATE_PATH)
     ? JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'))
-    : { runs: [], completedChapters: {}, totalNewVerses: 0 };
+    : { runs: [], completedChapters: {}, missedChapters: {}, totalNewVerses: 0 };
+  if (!state.missedChapters) state.missedChapters = {};
 
+  const retryMissed = process.argv.includes('--retry-missed');
   const runLog = { at: new Date().toISOString(), saved: [], missed: [], newVerses: 0 };
 
   for (const job of QUEUE) {
@@ -144,7 +564,11 @@ async function main() {
 
     for (const chNum of job.chapters) {
       const stateKey = `${job.bookId}:${chNum}`;
-      if (state.completedChapters[stateKey]) {
+      const outPath = path.join(dir, `chapter_${chNum}.json`);
+      if (state.completedChapters[stateKey] || fs.existsSync(outPath)) {
+        continue;
+      }
+      if (!retryMissed && state.missedChapters[stateKey]) {
         continue;
       }
 
@@ -161,11 +585,11 @@ async function main() {
 
       if (!found) {
         runLog.missed.push(stateKey);
+        state.missedChapters[stateKey] = new Date().toISOString();
         console.log(`MISS: ${stateKey}`);
         continue;
       }
 
-      const outPath = path.join(dir, `chapter_${chNum}.json`);
       const payload = {
         bookId: job.bookId,
         chapterNum: chNum,
