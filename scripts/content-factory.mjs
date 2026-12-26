@@ -723,6 +723,56 @@ const QUEUE = [
         `पद्मपुराणम्/खण्डः ३ (स्वर्गखण्ड)/अध्यायः ${toDeva(u)}`
       ];
     }
+  },
+  // Batch 35: Skanda Kashi Khanda (1-100), Ayodhya Mahatmya (1-10), Padma Uttarakhanda (1-100), Agni (200-249)
+  {
+    bookId: 'skanda_purana',
+    titleHi: 'स्कन्द पुराण (काशीखण्ड)',
+    chapters: Array.from({ length: 100 }, (_, i) => 201 + i),
+    titlesFor: (n) => {
+      const u = n - 200;
+      return [
+        `स्कन्दपुराणम्/खण्डः ४ (काशीखण्डः)/अध्यायः ${toDevaPad3(u)}`,
+        `स्कन्दपुराणम्/खण्डः ४ (काशीखण्डः)/अध्यायः ${toDeva(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'skanda_purana',
+    titleHi: 'स्कन्द पुराण (अयोध्या माहात्म्य)',
+    chapters: Array.from({ length: 10 }, (_, i) => 301 + i),
+    titlesFor: (n) => {
+      const u = n - 300;
+      return [
+        `स्कन्दपुराणम्/खण्डः २ (वैष्णवखण्डः)/अयोध्यामाहात्म्यम्/अध्यायः ${toDevaPad2(u)}`,
+        `स्कन्दपुराणम्/खण्डः २ (वैष्णवखण्डः)/अयोध्यामाहात्म्यम्/अध्यायः ${toDeva(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'padma_purana',
+    titleHi: 'पद्म पुराण (उत्तरखण्ड)',
+    chapters: Array.from({ length: 100 }, (_, i) => 301 + i),
+    titlesFor: (n) => {
+      const u = n - 300;
+      return [
+        `पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ${toDevaPad3(u)}`,
+        `पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ${toDeva(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'agni_purana',
+    titleHi: 'अग्नि पुराण',
+    chapters: Array.from({ length: 50 }, (_, i) => 200 + i),
+    titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  // Batch 36: Agni Purana 250-383 (134 chapters -> smash past 2,000 chapters & 200K verses!)
+  {
+    bookId: 'agni_purana',
+    titleHi: 'अग्नि पुराण',
+    chapters: Array.from({ length: 134 }, (_, i) => 250 + i),
+    titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
   }
 ];
 
