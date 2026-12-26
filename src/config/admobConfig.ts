@@ -64,13 +64,13 @@ const env = (import.meta as unknown as { env?: Record<string, string | undefined
  * Explicit `VITE_ADMOB_MODE=LIVE` (via `npm run build:live`) is mandatory.
  */
 export const USER_PRODUCTION_AD_UNITS = {
-  appId: env.VITE_ADMOB_APP_ID || 'ca-app-pub-3326388153380424~5556706590',
-  banner: env.VITE_ADMOB_BANNER_ID || 'ca-app-pub-3326388153380424/8728122853',
+  appId: env.VITE_ADMOB_APP_ID || '',
+  banner: env.VITE_ADMOB_BANNER_ID || '',
   adaptiveBanner: env.VITE_ADMOB_ADAPTIVE_BANNER_ID || '',
-  nativeAdvanced: env.VITE_ADMOB_NATIVE_ID || 'ca-app-pub-3326388153380424/8185584417',
-  rewarded: env.VITE_ADMOB_REWARDED_ID || 'ca-app-pub-3326388153380424/6241947352',
+  nativeAdvanced: env.VITE_ADMOB_NATIVE_ID || '',
+  rewarded: env.VITE_ADMOB_REWARDED_ID || '',
   rewardedInterstitial: env.VITE_ADMOB_REWARDED_INTERSTITIAL_ID || '',
-  interstitial: env.VITE_ADMOB_INTERSTITIAL_ID || 'ca-app-pub-3326388153380424/7719835502',
+  interstitial: env.VITE_ADMOB_INTERSTITIAL_ID || '',
   appOpen: env.VITE_ADMOB_APP_OPEN_ID || ''
 } as const;
 
@@ -129,9 +129,10 @@ export function validateLiveAdMobUnits(): { ok: boolean; errors: string[] } {
  *   AND all required production IDs pass strict validation (fail-closed otherwise).
  */
 export function resolveAdMobMode(): AdMobMode {
-  const explicitLive =
-    String(env.VITE_ADMOB_MODE || '').trim().toUpperCase() === 'LIVE' ||
-    env.VITE_ADMOB_TEST_MODE === 'false';
+  const modeEnv = String(env.VITE_ADMOB_MODE || '').trim().toUpperCase();
+  // Explicit TEST mode ALWAYS wins over any legacy flag (including VITE_ADMOB_TEST_MODE=false)
+  if (modeEnv === 'TEST') return 'TEST';
+  const explicitLive = modeEnv === 'LIVE' || (modeEnv === '' && env.VITE_ADMOB_TEST_MODE === 'false');
   if (!explicitLive) return 'TEST';
   const check = validateLiveAdMobUnits();
   return check.ok ? 'LIVE' : 'TEST';

@@ -39,39 +39,68 @@ export const AutoUpdateModal: React.FC<AutoUpdateModalProps> = ({
     }, 1500);
   };
 
+  React.useEffect(() => {
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && !isMandatory) {
+        onClose();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [isMandatory, onClose]);
+
   return (
-    <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-md flex items-center justify-center p-4 select-none animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true"
+      data-fullscreen-overlay="true"
+      aria-label={isHindi ? 'ऐप अपडेट उपलब्ध' : 'App Update Available'}
+      className="fixed inset-0 z-[10060] bg-black/75 backdrop-blur-md flex items-center justify-center p-4 pt-[max(1rem,env(safe-area-inset-top,0px))] pb-[max(1rem,env(safe-area-inset-bottom,0px))] select-none animate-fadeIn"
+    >
       <div className="bg-[#FFFDF9] w-full max-w-md rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden flex flex-col">
         {/* Header */}
         <div className="bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white p-5 relative">
           {!isMandatory && (
             <button
+              type="button"
               onClick={onClose}
-              className="absolute top-4 right-4 p-1.5 rounded-full hover:bg-white/20 active:scale-95 transition-all text-amber-200"
+              aria-label={isHindi ? 'बंद करें' : 'Close'}
+              className="absolute top-3 right-3 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full hover:bg-white/20 active:scale-95 transition-all text-amber-200 cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
           )}
 
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-2xl p-0.5 bg-gradient-to-br from-amber-300 to-yellow-400 shadow-md ring-1 ring-yellow-200 shrink-0">
-              <img
-                src="/logo.png?v=5"
-                alt="Aastha"
-                className="w-full h-full object-contain rounded-2xl drop-shadow-md"
+            <div className="relative shrink-0">
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-2 rounded-full bg-[radial-gradient(circle,rgba(254,240,138,0.85)_0%,rgba(245,158,11,0.4)_50%,transparent_75%)] blur-xs"
               />
+              <div className="relative w-12 h-12 rounded-2xl p-[1.5px] bg-gradient-to-tr from-yellow-100 via-amber-400 to-orange-500 shadow-[0_0_18px_rgba(251,191,36,0.75)]">
+                <img
+                  src="/logo.png?v=6"
+                  alt="Aastha"
+                  className="w-full h-full object-contain rounded-[14px]"
+                />
+              </div>
             </div>
             <div>
               <span className="text-xs font-black uppercase tracking-widest bg-amber-400 text-orange-950 px-2 py-0.5 rounded">
                 {isHindi ? 'नया संस्करण उपलब्ध' : 'NEW VERSION AVAILABLE'}
               </span>
               <h3 className="text-base sm:text-lg font-bold text-amber-100 mt-0.5">
-                {manifest.title}
+                {isHindi ? manifest.title : `Aastha : Puja Jaap v${manifest.latestVersion}`}
               </h3>
               <p className="text-xs text-orange-200">
                 {isHindi
                   ? `संस्करण ${manifest.latestVersion} • ${manifest.releaseDate}`
-                  : `Version ${manifest.latestVersion} • ${manifest.releaseDate}`}
+                  : `Version ${manifest.latestVersion}`}
               </p>
             </div>
           </div>
@@ -105,7 +134,7 @@ export const AutoUpdateModal: React.FC<AutoUpdateModalProps> = ({
         </div>
 
         {/* Bottom Actions */}
-        <div className="p-4 bg-orange-50/90 border-t border-orange-200 flex flex-col gap-2">
+        <div className="px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom,0px))] bg-orange-50/90 border-t border-orange-200 flex flex-col gap-2">
           <button
             onClick={handleUpdateNow}
             disabled={isUpdating}

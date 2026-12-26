@@ -40,7 +40,10 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
   const [showHistoryModal, setShowHistoryModal] = useState<boolean>(false);
 
   return (
-    <div className="w-full max-w-lg mx-auto flex flex-col p-4 pb-28 select-none animate-fadeIn">
+    <div
+      className="w-full max-w-lg mx-auto flex flex-col p-4 select-none animate-fadeIn"
+      style={{ paddingBottom: 'calc(7rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
+    >
       {/* Royal Header */}
       <div className="bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white rounded-3xl p-5 shadow-lg mb-4 text-center relative overflow-hidden">
         <div className="relative z-10 flex flex-col items-center">
@@ -51,12 +54,14 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
             {isHindi ? 'दैनिक साधना सिद्धि व सांख्यिकी' : 'SACRED SADHANA STATS'}
           </span>
           <h2 className="text-xl font-bold text-amber-100 mt-0.5 break-words">
-            {userProfile.name} {isHindi ? 'का साधना विवरण' : "'s Sadhana Record"}
+            {userProfile.name && userProfile.name.trim()
+              ? (isHindi ? `${userProfile.name.trim()} का साधना विवरण` : `${userProfile.name.trim()}'s Sadhana Record`)
+              : (isHindi ? 'साधक का साधना विवरण' : 'Sadhana Record')}
           </h2>
           <p className="text-xs text-orange-200 mt-1">
             {isHindi
-              ? `गोत्र: ${userProfile.gotra} • इष्टदेव: ${deityLabel}`
-              : `Gotra: ${userProfile.gotra} • Deity: ${deityLabel}`}
+              ? `गोत्र: ${userProfile.gotra || 'सर्वगोत्र'} • इष्टदेव: ${deityLabel}`
+              : `Gotra: ${userProfile.gotra || 'Sarvagotra'} • Deity: ${deityLabel}`}
           </p>
         </div>
       </div>

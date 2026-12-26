@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useDeferredValue, useRef } from 'react';
 import { MantraItem, DeityType, MantraCategory, LanguageCode } from '../types';
 import {
   PRELOADED_MANTRAS,
@@ -12,6 +12,7 @@ import {
   ScripturalMasterCategory
 } from '../data/scripturalCategoriesData';
 import { getTranslations } from '../utils/i18n';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import { formatMantraForEasyRecitation } from '../utils/sanskritPronunciationHelper';
 import { getMantraUsageDetails, getMantraSpiritualDetails } from '../utils/mantraGuideHelper';
 import { ttsEngine } from '../utils/ttsEngine';
@@ -77,8 +78,9 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
   userIshtDevta = 'hanuman',
   language = 'hi'
 }) => {
+  const { localize, isEn } = useAppLanguage();
   const t = getTranslations(language);
-  const isHi = language === 'hi';
+  const isHi = !isEn;
   const deityConfig = isHi ? DEITY_CONFIG : DEITY_CONFIG_EN;
   const categoryInfo = isHi ? CATEGORY_INFO : CATEGORY_INFO_EN;
 
@@ -86,8 +88,32 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
   const [selectedDeity, setSelectedDeity] = useState<DeityType | 'all'>('all');
   const [masterCategory, setMasterCategory] = useState<MasterCategoryKey>('all');
   const [searchQuery, setSearchQuery] = useState('');
+  const deferredSearchQuery = useDeferredValue(searchQuery);
   const [previewingId, setPreviewingId] = useState<string | null>(null);
   const [expandedMantraId, setExpandedMantraId] = useState<string | null>(null);
+  const [visibleCount, setVisibleCount] = useState<number>(20);
+  const loadMoreRef = useRef<HTMLDivElement | null>(null);
+
+  // Reset visible slice when filter/search changes so filtering feels instant
+  useEffect(() => {
+    setVisibleCount(20);
+  }, [deferredSearchQuery, masterCategory, selectedDeity]);
+
+  // Incrementally load more mantras on scroll
+  useEffect(() => {
+    const el = loadMoreRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setVisibleCount((prev) => prev + 24);
+        }
+      },
+      { rootMargin: '250px' }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [deferredSearchQuery, masterCategory, selectedDeity, activeTab]);
 
   // Stop TTS speech on unmount
   useEffect(() => {
@@ -169,9 +195,9 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
     return counts;
   }, [allMantras]);
 
-  // Filtered mantras logic combining Search, Master Category, and Deity
+  // Filtered mantras logic combining Search (deferred for instant typing), Master Category, and Deity
   const filteredMantras = useMemo(() => {
-    const q = searchQuery.toLowerCase().trim();
+    const q = deferredSearchQuery.toLowerCase().trim();
 
     return allMantras.filter((m) => {
       // 1. Text Search across everything
@@ -233,7 +259,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
 
       return matchCategory && matchDeity;
     });
-  }, [searchQuery, masterCategory, selectedDeity, allMantras]);
+  }, [deferredSearchQuery, masterCategory, selectedDeity, allMantras]);
 
   const handleSelectDeity = (deity: DeityType | 'all') => {
     setSelectedDeity(deity);
@@ -343,7 +369,10 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
   const currentDeityConfig = selectedDeity !== 'all' ? deityConfig[selectedDeity] : null;
 
   return (
-    <div className="w-full max-w-lg mx-auto flex flex-col select-none pb-20 animate-fadeIn px-2 sm:px-0">
+    <div
+      className="w-full max-w-lg mx-auto flex flex-col select-none animate-fadeIn px-2 sm:px-0"
+      style={{ paddingBottom: 'calc(6rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
+    >
       {/* 1. TOP SEARCH BAR */}
       <div className="relative mb-2.5">
         <Search className="w-5 h-5 text-orange-600 absolute left-3.5 top-3.5" />
@@ -392,7 +421,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
           }`}
         >
           <PlusCircle className="w-3.5 h-3.5" />
-          <span>{isHi ? '+ अपना मंत्र' : '+ Custom'}</span>
+          <span>{isHi ? 'अपना मंत्र' : 'Custom'}</span>
         </button>
       </div>
 
@@ -402,23 +431,23 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
           <button
             type="button"
             onClick={onOpenMahakosh}
-            className="w-full bg-gradient-to-r from-[#4E0905] via-[#85160A] to-[#4E0905] text-white p-3 rounded-2xl border-2 border-yellow-400/90 shadow-md flex items-center justify-between active:scale-98 transition-all hover:brightness-105 cursor-pointer"
+            className="w-full min-w-0 bg-gradient-to-r from-[#4E0905] via-[#85160A] to-[#4E0905] text-white p-3 rounded-2xl border-2 border-yellow-400/90 shadow-md flex flex-wrap items-center justify-between gap-2 active:scale-98 transition-all hover:brightness-105 cursor-pointer"
           >
-            <div className="flex items-center gap-2.5">
+            <div className="flex items-center gap-2.5 min-w-0 flex-1">
               <span className="w-9 h-9 rounded-xl bg-yellow-400 text-stone-950 flex items-center justify-center text-lg font-black shadow-xs shrink-0">
                 📿
               </span>
-              <div className="text-left min-w-0">
-                <div className="text-xs font-black text-yellow-300 flex items-center gap-1">
-                  <span>मंत्र महाकोश (9 श्रेणियां)</span>
+              <div className="text-left min-w-0 flex-1">
+                <div className="text-xs font-black text-yellow-300 flex flex-wrap items-center gap-1 leading-snug">
+                  <span className="break-words">{localize('मंत्र महाकोश', 'Mantra Mahakosh')}</span>
                 </div>
-                <p className="text-[11px] text-amber-100 font-medium truncate">
-                  पूजा विधि, सिद्धि विधान व समय
+                <p className="text-[11px] text-amber-100 font-medium leading-snug break-words">
+                  {localize('पूजा विधि, सिद्धि विधान व समय', 'Puja Vidhi, Siddhi & Timing')}
                 </p>
               </div>
             </div>
-            <span className="text-xs font-black bg-yellow-400 text-stone-950 px-2 py-0.5 rounded-lg shrink-0 ml-1">
-              खोलें ➔
+            <span className="text-xs font-black bg-yellow-400 text-stone-950 px-2.5 py-1 rounded-lg shrink-0 whitespace-nowrap ml-auto">
+              {localize('खोलें ➔', 'Open ➔')}
             </span>
           </button>
         )}
@@ -427,24 +456,24 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
           <button
             type="button"
             onClick={onOpenNaamMantra}
-            className="w-full bg-gradient-to-r from-[#3B0764] via-[#581C87] to-[#3B0764] text-white p-3 rounded-2xl border-2 border-fuchsia-400/90 shadow-md flex items-center justify-between active:scale-98 transition-all hover:brightness-105 cursor-pointer"
+            className="w-full min-w-0 bg-gradient-to-r from-[#3B0764] via-[#581C87] to-[#3B0764] text-white p-3 rounded-2xl border-2 border-fuchsia-400/90 shadow-md flex flex-wrap items-center justify-between gap-2 active:scale-98 transition-all hover:brightness-105 cursor-pointer"
           >
-            <div className="flex items-center gap-2.5">
+            <div className="flex items-center gap-2.5 min-w-0 flex-1">
               <span className="w-9 h-9 rounded-xl bg-fuchsia-400 text-stone-950 flex items-center justify-center text-lg font-black shadow-xs shrink-0">
                 ✨
               </span>
-              <div className="text-left min-w-0">
-                <div className="text-xs font-black text-fuchsia-200 flex items-center gap-1">
-                  <span>नाम संपुटित मंत्र</span>
-                  <span className="px-1.5 py-0.2 rounded bg-amber-400 text-stone-950 text-[10px] font-black">विशेष</span>
+              <div className="text-left min-w-0 flex-1">
+                <div className="text-xs font-black text-fuchsia-200 flex flex-wrap items-center gap-1 leading-snug">
+                  <span className="break-words">{localize('नाम संपुटित मंत्र', 'Name-Infused Mantras')}</span>
+                  <span className="px-1.5 py-0.5 rounded bg-amber-400 text-stone-950 text-[10px] font-black shrink-0">{localize('विशेष', 'Special')}</span>
                 </div>
-                <p className="text-[11px] text-fuchsia-100 font-medium truncate">
-                  आपके नाम से सिद्ध महामंत्र जप
+                <p className="text-[11px] text-fuchsia-100 font-medium leading-snug break-words">
+                  {localize('आपके नाम से सिद्ध महामंत्र जप', 'Personalized Siddha Mahamantra')}
                 </p>
               </div>
             </div>
-            <span className="text-xs font-black bg-fuchsia-400 text-stone-950 px-2 py-0.5 rounded-lg shrink-0 ml-1">
-              देखें ➔
+            <span className="text-xs font-black bg-fuchsia-400 text-stone-950 px-2.5 py-1 rounded-lg shrink-0 whitespace-nowrap ml-auto">
+              {localize('देखें ➔', 'View ➔')}
             </span>
           </button>
         )}
@@ -452,22 +481,22 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
 
       {/* 2. SELECTED MANTRAS PLAYLIST & MANAGEMENT (Supports Multiple Mantras & Removing) */}
       <div className="bg-gradient-to-r from-amber-100/95 via-orange-50 to-amber-100/95 border-2 border-orange-300 rounded-3xl p-3 mb-3 shadow-xs space-y-2">
-        <div className="flex items-center justify-between border-b border-orange-200/80 pb-1.5">
-          <div className="flex items-center gap-1.5">
-            <span className="text-sm">📿</span>
-            <span className="text-xs font-black text-orange-950">
-              {isHi ? 'साधना हेतु चयनित मंत्र सूची' : 'Selected Mantras for Jaap'}
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-orange-200/80 pb-1.5">
+          <div className="flex items-center gap-1.5 min-w-0">
+            <span className="text-sm shrink-0">📿</span>
+            <span className="text-xs font-black text-orange-950 leading-tight">
+              {isHi ? 'चयनित मंत्र' : 'Selected Mantras'}
             </span>
-            <span className="text-xs font-black bg-orange-600 text-white px-2 py-0.2 rounded-full">
-              {(selectedMantras ? selectedMantras.length : 0)} मंत्र
+            <span className="text-xs font-black bg-orange-600 text-white px-2 py-0.5 rounded-full shrink-0 whitespace-nowrap">
+              {(selectedMantras ? selectedMantras.length : 0)} {isHi ? 'मंत्र' : ''}
             </span>
           </div>
 
           <button
             onClick={() => handleStartJaap(currentMantra)}
-            className="px-3 py-1 bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs rounded-xl shadow-xs hover:brightness-105 active:scale-95 transition-all flex items-center gap-1"
+            className="px-3 py-1.5 bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs rounded-xl shadow-xs hover:brightness-105 active:scale-95 transition-all flex items-center gap-1 shrink-0 whitespace-nowrap"
           >
-            <Play className="w-3 h-3 fill-current" />
+            <Play className="w-3 h-3 fill-current shrink-0" />
             <span>{isHi ? 'जाप शुरू करें 🔱' : 'Start Jaap 🔱'}</span>
           </button>
         </div>
@@ -567,7 +596,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                 </div>
 
                 {/* 9 CATEGORY BUTTONS GRID */}
-                <div className="grid grid-cols-3 gap-1.5">
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
                   {SCRIPTURAL_MASTER_CATEGORIES.map((cat) => {
                     const isSelected = masterCategory === cat.id;
                     const count = categoryCounts[cat.id] || 0;
@@ -671,7 +700,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                   : 'No chants found in this selection. Please select another.'}
               </div>
             ) : (
-              filteredMantras.map((item, index) => {
+              filteredMantras.slice(0, visibleCount).map((item, index) => {
                 const isSelectedInList = (selectedMantras && selectedMantras.length > 0
                   ? selectedMantras
                   : [currentMantra]
@@ -837,7 +866,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                           <div className="bg-white/90 p-2 rounded-xl border border-purple-200">
                             <span className="font-black text-purple-950 flex items-center gap-1 mb-0.5">
                               <span>🌟</span>
-                              <span>{isHi ? 'सतत गुंजन (पॉजिटिव ऑरा):' : 'Positive Aura Humming:'}</span>
+                              <span>{isHi ? 'निरंतर जप (सकारात्मक ऊर्जा):' : 'Positive Energy Chanting:'}</span>
                             </span>
                             <p className="text-[11px] text-purple-900 leading-tight">{usage.auraHummingGuide}</p>
                           </div>
@@ -979,7 +1008,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                               className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 text-white font-black text-xs hover:brightness-105 active:scale-95 transition-all shadow-sm flex items-center gap-1"
                             >
                               <Play className="w-3 h-3 fill-current" />
-                              <span>{isHi ? (item.category === 'stotram' || item.category === 'chalisa' ? 'पाठ करें 📖' : 'चुनें व जपें 📿') : (item.category === 'stotram' || item.category === 'chalisa' ? 'Select & Recite' : 'Select & Chant')}</span>
+                              <span>{isHi ? (item.category === 'stotram' || item.category === 'chalisa' ? 'पाठ करें' : 'जपें') : (item.category === 'stotram' || item.category === 'chalisa' ? 'Recite' : 'Chant')}</span>
                             </button>
                           </div>
                         )}
@@ -989,6 +1018,19 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                 </React.Fragment>
               );
             })
+            )}
+            {filteredMantras.length > visibleCount && (
+              <div ref={loadMoreRef} className="pt-2 pb-4 flex justify-center">
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((prev) => prev + 24)}
+                  className="px-4 py-2 rounded-xl bg-orange-100 hover:bg-orange-200 text-orange-950 font-black text-xs border border-orange-300 shadow-xs active:scale-95 transition-transform"
+                >
+                  {isHi
+                    ? `और मंत्र दिखाएं (${filteredMantras.length - visibleCount} शेष)`
+                    : `Show More (${filteredMantras.length - visibleCount} remaining)`}
+                </button>
+              </div>
             )}
           </div>
         </div>

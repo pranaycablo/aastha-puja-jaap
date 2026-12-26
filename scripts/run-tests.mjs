@@ -1372,6 +1372,31 @@ try {
     }
   });
 
+  await test('Codex Mobile Review Regressions: version sync, modal layering, Siddhi fallback, AdMob fail-closed, Play catalog', async () => {
+    const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
+    const gradle = fs.readFileSync('android/app/build.gradle', 'utf8');
+    const updateCfg = fs.readFileSync('src/config/updateConfig.ts', 'utf8');
+    assert.ok(updateCfg.includes(`version: '${pkg.version}'`), 'updateConfig version must match package.json');
+    assert.ok(updateCfg.includes('versionCode: 9'), 'updateConfig versionCode must match Gradle');
+    assert.ok(gradle.includes('versionCode 9') && gradle.includes(`versionName "${pkg.version}"`), 'Gradle must match package.json');
+
+    const onboarding = fs.readFileSync('src/components/SankalpOnboarding.tsx', 'utf8');
+    const updateModal = fs.readFileSync('src/components/AutoUpdateModal.tsx', 'utf8');
+    assert.ok(onboarding.includes('z-[10050]') && onboarding.includes('aria-modal="true"') && onboarding.includes('data-fullscreen-overlay="true"'), 'SankalpOnboarding must sit fullscreen above z-[10000] chrome');
+    assert.ok(updateModal.includes('z-[10060]') && updateModal.includes('aria-modal="true"') && updateModal.includes('data-fullscreen-overlay="true"'), 'AutoUpdateModal must sit fullscreen above z-[10000] chrome');
+    assert.ok(!onboarding.includes('(DD/MM/YYYY)'), 'SankalpOnboarding must not conflict with locale date input');
+
+    const siddhi = fs.readFileSync('src/components/SiddhiStatsPage.tsx', 'utf8');
+    assert.ok(siddhi.includes('साधक का साधना विवरण'), 'SiddhiStatsPage must provide neutral fallback when name is empty');
+
+    const admobCfg = fs.readFileSync('src/config/admobConfig.ts', 'utf8');
+    assert.ok(!admobCfg.includes('3326388153380424'), 'admobConfig must not embed hardcoded live publisher defaults');
+    assert.ok(admobCfg.includes("if (modeEnv === 'TEST') return 'TEST';"), 'Explicit TEST must override legacy flags');
+
+    const pbCfg = fs.readFileSync('src/config/playBillingConfig.ts', 'utf8');
+    assert.ok(pbCfg.includes('PLAY_DAKSHINA_POLICY_ENABLED = false'), 'Dakshina must stay policy-gated OFF in Play Store builds');
+  });
+
   console.log(`\nALL ${passed} TESTS PASSED`);
 } finally {
   if (fs.existsSync(outFile)) fs.unlinkSync(outFile);
