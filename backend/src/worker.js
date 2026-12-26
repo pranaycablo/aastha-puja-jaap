@@ -665,7 +665,9 @@ export default {
         }
 
         // Priority 1: Cloudflare Workers AI @cf/meta/m2m100-1.2b (24/7 edge inference, free tier)
-        const M2M_SUPPORTED = new Set(["hi", "en", "bn", "gu", "mr", "pa", "ta", "kn", "ml", "or", "ne"]);
+        // STRICT QUALITY GATE: Only languages verified accurate on real Gita benchmarks.
+        // gu, pa, ta, kn, or, ne hallucinated on m2m100-1.2b and are BLOCKED to protect scripture integrity.
+        const M2M_SUPPORTED = new Set(["hi", "en", "bn", "mr", "ml"]);
         if (env.AI && M2M_SUPPORTED.has(targetLang) && M2M_SUPPORTED.has(sourceLang) && sourceLang !== targetLang) {
           try {
             const aiRes = await env.AI.run("@cf/meta/m2m100-1.2b", {
