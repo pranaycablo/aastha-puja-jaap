@@ -285,7 +285,7 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = React.memo(({
   ];
 
   const handleTabClick = (tabId: BottomNavTab) => {
-    if (tabId === activeTab) return;
+    // Always invoke onTabChange so tapping the current tab closes open overlays (e.g. Granth reader) in ONE tap
     onTabChange(tabId);
     queueMicrotask(() => audioEngine.triggerVibration(12));
   };

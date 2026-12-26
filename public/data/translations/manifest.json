@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "pilotScope": "gita_complete/chapter_1 (hi, en)",
+  "costGuarantee": "zero_paid_api_local_export",
+  "entries": [
+    {
+      "bookId": "gita_complete",
+      "chapterId": "chapter_1",
+      "targetLanguage": "hi",
+      "path": "public/data/translations/hi/gita_complete/chapter_1.json",
+      "sha256": "ba23f499964ffead1121f83b0cedb615212630283d1959e50f4f2668713473a3",
+      "bytes": 30341,
+      "verseCount": 47,
+      "missingCount": 0,
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "bookId": "gita_complete",
+      "chapterId": "chapter_1",
+      "targetLanguage": "en",
+      "path": "public/data/translations/en/gita_complete/chapter_1.json",
+      "sha256": "b4d1b46ee2e812a3e6bd076808008e083f2dbcc526824b957524305136aee652",
+      "bytes": 23000,
+      "verseCount": 47,
+      "missingCount": 0,
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    }
+  ]
+}

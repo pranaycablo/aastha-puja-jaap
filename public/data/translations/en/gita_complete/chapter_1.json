@@ -1,0 +1,437 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "gita_complete",
+  "chapterId": "chapter_1",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "87511ceb1d5b9eb8edda6d20459bdfc8e45cb87cdef5de97fbad243b346a6ad7",
+  "verseCount": 47,
+  "missingCount": 0,
+  "generatedAt": "2026-12-26",
+  "provenance": "exported_from_local_public_domain_corpus_zero_paid_api",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "564a0839049e3b9cd7b52d94edafeca723f7a353e89757f757efef4d24304b64",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhritarashtra said What did my people and the sons of Pandu do when they had assembled together eager for battle on the holy plain of Kurukshetra, O Sanjaya.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "226ce06e6cd8b2313a9e5fac1f66df2e3b53b9b7785503521dca160d8bdf3110",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Sanjaya said  Having seen the army of the Pandavas drawn up in battle-array,\nKing Duryodhana then approached his teacher (Drona) and spoke these words.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d4745b13c77e9eccba29c116acf4b24dbd6e249c3ed0c3a8825ba1f7171d8074",
+      "targetLanguage": "en",
+      "translatedMeaning": ". \"Behold, O Teacher! this mighty army of the sons of Pandu,\narrayed by the son of Drupada, thy wise disciple.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "29c114aeea1fa1e8c879944e47741988d9dff253f73be3887da7dea76f256bfe",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Here are heroes, mighty archers, eal in battle to Bhima\nand Arjuna, Yoyudhana (Satyaki), Virata and Drupada, of the great car (mighty\nwarriors).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "36d28bb04181f0400849c0c4f7fa3a8cf3a72333910d221971e7015dfd15cd09",
+      "targetLanguage": "en",
+      "translatedMeaning": ". \"Dhrishtaketu, chekitana and the valiant king of Kasi, Purujit\nand Kuntibhoja and Saibya, the best men.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "8296c2a1ee883011a4422c4e200a4ab67400729a47415dd7ce3f28801fb57057",
+      "targetLanguage": "en",
+      "translatedMeaning": ". \"The strong Yodhamanyu and the brave Uttamaujas, the son\nof Subhadra (Abhimanyu, the son of Subhadra and Arjuna), and the sons of\nDraupadi, all of great chariots (great heroes).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "d2598398abbeec170d8210953e23eae8ef9b7be00f85e01f472cbbd9e24cd97e",
+      "targetLanguage": "en",
+      "translatedMeaning": ". \"Know also, O best among the twice-born! the names of those\nwho are the most distinguished amongst ourselves, the leaders of my army;\nthese I name to thee for thy information.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "5fb99a49f289b037396d83342c8a542465c4b1122ed16536239f9de6785268a0",
+      "targetLanguage": "en",
+      "translatedMeaning": ". \"Thyself and Bhishma, and Karna and also Kripa, the victorious\nin war, Asvatthama, Vikarna, and also Bhurisrava, the son of Somadatta.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "93f57980b6f1004e65dcd74022e69ba1b45750353fd5b89790419d99a02c343b",
+      "targetLanguage": "en",
+      "translatedMeaning": ". \"And also many other heroes who are ready to give up their\nlives for my sake, armed with various weapons and missiles, all well-skilled\nin battle.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "044983e0dbda24cc1b7309f9904264949921c0d426a8fc77bf8d75008ee38d91",
+      "targetLanguage": "en",
+      "translatedMeaning": ". \"This army of ours marshalled by Bhishma is insufficient,\nwhereas that army of theirs marshelled by Bhima is sufficient.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "876888b76564e4843934e920640d3ea5322c0c56461834eb2a01cb2b0a0eb92c",
+      "targetLanguage": "en",
+      "translatedMeaning": ". \"Therefore do ye all, stationed in your respective positions,\nin the several divisions of the army, protect Bhishma alone.\"",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "4bc11c66612f43fc5a462c717e536eb5e44d7359f65b9340330a4ac0547fa76e",
+      "targetLanguage": "en",
+      "translatedMeaning": ". His glorious grandsire (Bhishma), the oldest of the Kauravas,\nin order to cheer Duryodhana, now roared like a lion, and blew his conch.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "9b8a9d8ba1293abed0eda7a66c5c2f4706ed59998845364a6b3c8bb860174b4d",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Then (following Bhishma), conches and kettledrums, tabors,\ndrums and cow horns blared forth ite suddenly (from the Kaurava side)\nand the sound was tremendous.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "731f428e63aef27b86f56ebc45d6825b1ae90721f966daa5ae01030e6838a957",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Then, also, Madhava (Krishna) and the son of Pandu (Arjuna),\nseated in the magnificent chariot, yoked with white horses, blew divine\nconches.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "48a465546038807b16e972af2457b78f254f85e9f299c15be61a5fe4414df59d",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Hrishikesha blew the Panchajanya and Arjuna blew the Devadatta\nand Bhima (the wolf-bellied), the doer of terrible deeds, blew the great\nconch Paundra.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "62a1eeeaa8905f46452eae13c80a16d93f4c58f11864f26dfd5f1320408f37c2",
+      "targetLanguage": "en",
+      "translatedMeaning": ". The king Yodhishthira, the son of Kunti, blew the Anantavijaya;\nNakula and Sahadeva blew the Sughosha and the Manipushpaka.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "e3e8650f2fd08c65d80a83532f6ef38495bd05d816faad0069b0c96ae18d9b72",
+      "targetLanguage": "en",
+      "translatedMeaning": ". The king of Kasi, an exellent archer, Sikhandi, the mighty\ncar-warrior, Dhrishtadyumna and Virata and Satyaki, the unconered.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "0fcbb18603f74938a2f08c57ec3eb307e49f8f6070c6a5d876b42d0d3751c72c",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Drupada and the sons of Draupadi, O Lord of the earth, and\nthe son of Subhadra, the mighty-armed, blew their conches separately.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "1ae6511fd687ee7576bf832d41687d14e7f9e48a9278cd95545dccc035ed589a",
+      "targetLanguage": "en",
+      "translatedMeaning": ". That tumultuous sound rent the hearts of (the members of)\nDhritarashtra's party, making both the heaven and the earth resound.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "dda64209ef21e231a38d9a1b2fdb216f8c3dc19bf194535d7c52a364303e0add",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Then, seeing the people of Dhritarashtra’s party standing\narrayed and the discharge of weapons about to begin, Arjuna, the son of\nPandu, whose ensign was a monkey, took up his bow and said the following\nto Krishna, O Lord of the earth.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "53973b707c9b0f538c4b363090831062e663167ca03996eafbd1ff3f0115272c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arjuna said  In the middle between the two armies, place my chariot,\nO krishna, so that I may behold those who stand here desirous to fight,\nand know with whom I must fight, when the battle is about to commence.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "d7e589f1b4fd77ca25cb15cdfa2e0ff55b2b68b0e46c26fcd18dfbc3d195a72b",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Arjuna said  In the middle between the two armies, place my chariot,\nO krishna, so that I may behold those who stand here desirous to fight,\nand know with whom I must fight, when the battle is about to commence.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "d52fd1f35f13daa078e8038de7994f80eaad75dbe9c302ce6f729a839b9d668c",
+      "targetLanguage": "en",
+      "translatedMeaning": ". For I desire to observe those who are assembled here to fight,\nwishing to please in battle the evil-minded Duryodhana (the son of Dhritarashtra).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "088cb7ffe460c0f652b134bb2dd14313a7f4bc7556b9168eaaab0ba1de8d24ac",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Sanjaya said  Thus addressed by Arjuna, Krishna, having stationed that\nbest of chariots, O Dhritarashtra, in the midst of the two armies.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "b3bb7a617f01ee58234fe7c28557c6d146832e5d0534e62f6e6fc3f62b27a87c",
+      "targetLanguage": "en",
+      "translatedMeaning": ". In front of Bhishma and Drona, and all the rulers of the\nearth, said: \"O Arjuna (son of Pritha), behold these Kurus gathered together.\"",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "64b72a5a0de8d3162db4cce89ef8f098b21a9a55e8d7d1a13e4a7ffb9466cd29",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Then, Arjuna (son of Pritha) saw there (in the armies) stationed,\nfathers and grandfathers, teachers, maternal uncles, brothers, sons, grandsons\nand friends too.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "e56ca3302cb80486fbc3238b68e4a7645d25e90e4884276a6a064733519fdaaa",
+      "targetLanguage": "en",
+      "translatedMeaning": ". (He saw) fathers-in-law and friends also in both the armies.\nThe son of Kunti, Arjuna, seeing all those kinsmen thus standing arrayed,\nspoke this, sorrowfully filled with deep pity.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "acb537caf16fad4a98bdb66b03fcea727d1fcf07b04b6e2c4c23d192c26b36f0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arjuna said: Overwhelmed with deep compassion and sorrow, seeing these kinsmen arrayed and eager to fight...",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "488a1ec6011eb1c4ff6c61948984a5fee487bf95293fd3ece1a11c0993d3c207",
+      "targetLanguage": "en",
+      "translatedMeaning": "My limbs fail and my mouth is parched; my body quivers and my hair stands on end.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "fcb3744a0191002bfa626998b8a57559391f4d7115fbcea88c33d04713e51b41",
+      "targetLanguage": "en",
+      "translatedMeaning": ". The (bow) Gandiva slips from my hand, and also my skins burns\nall over; I am unable even to stand and my mind is reeling, as it were.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "0636496d63ba4fa54bafb5d1ccd3b98e16199d5ea965e67a17f21830b967be49",
+      "targetLanguage": "en",
+      "translatedMeaning": ". And I see adverse omens, O Kesava. I do not see any good\nin killing my kinsmen in battle.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "80842689ec31daf4b4557f41c12ae5e89614a9832a8d9644b0e69c5e57014aa8",
+      "targetLanguage": "en",
+      "translatedMeaning": ". I desire not victory, O Krishna, nor kingdom, nor pleasures.\nOf what avail is dominion to us, O Krishna, or pleasures or even life?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "b4ea74e45f0df58ef73af67ccda97cd14c544e95701b99852515a2944e0f41d5",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Those for whose sake we desire kingdom, enjoyments and pleasures,\nstand here in battle, having renounced life and wealth.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "6dd2a52b6d4ca3e00729b00680eb72638b4d46fce6253da502296098f07f37df",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Teachers, fathers, sons and also grandfathers, maternal uncles,\nfathers-in-law, grandsons, brothers-in-law and other relatives,-",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "010d6330e53d8bfdf369fa7de135bba1627dc1ac669ecd158e4e6c40693fe87d",
+      "targetLanguage": "en",
+      "translatedMeaning": ". These I do not wish to kill, though they kill me, O Krishna,\neven for the sake of dominion over the three worlds; leave alone killing\nthem for the sake of the earth.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "15e06bd7606206959842ef5d961c781bfb6ab6bc33819233506be944724ff210",
+      "targetLanguage": "en",
+      "translatedMeaning": ". By killing these sons of Dhritarashtra, what pleasure can\nbe ours, O Janardana? Only sin will accrue to us from killing these felons.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "d55f3353909fb6b67ef7f3158e3db66eb45a71d325425dbb82e1e8d46d9c6e74",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Therefore, we should not kill the sons of Dhritarashtra,\nour relatives; for how can we be happy by killing our own people, O Madhava\n(Krishna)?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "7c7a0cf63d19232522e2091ba2a480b0733644d8242cd1fcf2e9d95726934839",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Though they, with intelligence overpowered by greed, see\nno evil in the destruction of families, and no sin in hostility to friends,",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "29785e0f182c8684e58b733edf8e842e009b6f7dd7bf01e35184040731b32d99",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Why should not we who clearly see evil in the destruction\nof families, learn to turn away from this sin, O Janardana (Krishna)?",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "81916554200a406cc7f40ade6909a8f6a15aa43e7d9516261818901ac721a54c",
+      "targetLanguage": "en",
+      "translatedMeaning": ". In the destruction of a family, the immemorial religious\nrites of that family perish; on the destruction of spirituality, impiety,\nindeed, overcomes the whole family.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "cea65e71bf8910ecb687f2a82d6d43df462b1a659719317d9be6e0b0423b10ff",
+      "targetLanguage": "en",
+      "translatedMeaning": ". By the prevalence of impiety, O Krishna, the women of\nthe family become corrupt; and , women being corrupted, O Varshenya (descendant\nof Vrishni), there arises intermingling of castes.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "7d3cda8c8eaff2610093505fb553116dcfbdb3630c090c87117326026511af76",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Confusion of castes leads to hell the slayers of the family,\nfor their forefathers fall, deprived of the offerings of rice-ball and\nwater (libations).",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "0fdd1453f3c2e8debe3033817c537b94f7f1ca199000bd3a9a2b63d477dab96a",
+      "targetLanguage": "en",
+      "translatedMeaning": ". By these evil deeds of the destroyers of the family, which\ncause confusion of castes, the eternal religious rites of the caste and\nthe family are destroyed.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "7a6104fddb4b2d9339d40e4e7c97ac64ca437e60053854357d56ac4fd0667168",
+      "targetLanguage": "en",
+      "translatedMeaning": ". We have heard, O Janardana, that inevitable is the dwelling\nfor an unknown period in hell for those men in whose families the religious\npractices have been destroyed.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "4e3f43ac3d786766529cb994b4af4468e27a70234ed9a61634c54194a866abf2",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Alas! We are involved in a great sin, in that we are\nprepared to kill our kinsmen, through greed for the pleasures of a kingdom.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "c06efd5b6e1da9871b933bb5e0db79a53a9e99850cdb908883c3d019052e1f20",
+      "targetLanguage": "en",
+      "translatedMeaning": ". If the sons of Dhritarashtra with weapons in hand should\nslay me in battle, unresisting and unarmed, that would be better for me.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "a4b72104d831e37654bcfa987e6638b228163476abc6c515611b63ac286c174d",
+      "targetLanguage": "en",
+      "translatedMeaning": ". Sanjaya said  Having thus spoken in the midst of the battlefield, Arjuna,\ncasting away his bow and arrow, sat down on the seat of the chariot with\nhis mind overwhelmed with sorrow.",
+      "sourceEdition": "public_domain_gita_corpus",
+      "translationVersion": "1.0.0",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED"
+    }
+  ]
+}

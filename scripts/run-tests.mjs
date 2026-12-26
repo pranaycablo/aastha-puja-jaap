@@ -1399,7 +1399,7 @@ try {
     const granth = fs.readFileSync('src/components/SacredGranthReaderModal.tsx', 'utf8');
     assert.ok(!granth.includes("bg-white/5 text-amber-100/90"), 'Book category pills must have high-contrast dark text on white');
     assert.ok(!granth.includes("bg-white/5 text-amber-50"), 'Book list rows must have high-contrast dark text on white');
-    assert.ok(granth.includes("backButton") && granth.includes("setIsBookListOpen(false)"), 'Granth reader must close book list before exiting reader on Back');
+    assert.ok(granth.includes("setIsBookListOpen(false)") && granth.includes("__aasthaGranthCloseBookList"), 'Granth reader must close book list before exiting reader on Back');
 
     const wranglerToml = fs.readFileSync('backend/wrangler.toml', 'utf8');
     assert.ok(wranglerToml.includes('ENABLE_WORKERS_AI_INFERENCE = "false"'), 'Workers AI must stay disabled for strict zero-cost protection');
@@ -1411,6 +1411,20 @@ try {
     assert.ok(pbJava.includes('public void queryPurchases(PluginCall call)'), 'PlayBillingPlugin.java must implement native queryPurchases');
     const sadhanaSetup = fs.readFileSync('src/components/SadhanaSetupPage.tsx', 'utf8');
     assert.ok(!sadhanaSetup.includes('खरीद सत्यापित होकर मिलीं'), 'UI must not claim restored purchases are server-verified without backend verification');
+
+    // Samsung Master Prompt P0 regressions
+    const bottomNav = fs.readFileSync('src/components/BottomNavBar.tsx', 'utf8');
+    assert.ok(!bottomNav.includes('if (tabId === activeTab) return;'), 'BottomNavBar must call onTabChange even on same-tab tap so open overlays close in 1 tap');
+    const appSrc = fs.readFileSync('src/App.tsx', 'utf8');
+    assert.ok(appSrc.includes('__aasthaGranthCloseBookList'), 'App.tsx must use unified ordered back dispatcher for Granth book list');
+    const granthAfter = fs.readFileSync('src/components/SacredGranthReaderModal.tsx', 'utf8');
+    assert.ok(!granthAfter.includes("App.addListener('backButton'"), 'SacredGranthReaderModal must not register a competing native backButton listener');
+    const jaapSrc = fs.readFileSync('src/components/JaapPage.tsx', 'utf8');
+    assert.ok(jaapSrc.includes('showExtraGuidance'), 'JaapPage must collapse optional guidance so the 108-bead Mala appears in the first viewport');
+    const trManifest = JSON.parse(fs.readFileSync('public/data/translations/manifest.json', 'utf8'));
+    assert.equal(trManifest.entries.length, 2, 'GitHub translation pilot manifest must index hi and en Gita Ch1');
+    assert.equal(trManifest.entries[0].verseCount, 47, 'Gita Ch1 hi pilot must have 47 verses');
+    assert.equal(trManifest.entries[1].verseCount, 47, 'Gita Ch1 en pilot must have 47 verses');
   });
 
   console.log(`\nALL ${passed} TESTS PASSED`);
