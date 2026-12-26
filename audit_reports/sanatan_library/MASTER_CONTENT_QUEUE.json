@@ -1,281 +1,101 @@
 {
-  "generatedAt": "2026-12-26T11:39:20.802Z",
-  "totalPendingTranslationChapters": 1646,
-  "totalPendingMissingHi": 188353,
-  "totalPendingMissingEn": 167091,
+  "generatedAt": "2026-12-26T11:47:57.578Z",
+  "totalPendingTranslationChapters": 1626,
+  "totalPendingMissingHi": 188139,
+  "totalPendingMissingEn": 166877,
   "nextBatchPreview": [
     {
-      "relPath": "public/data/scriptures/agni_purana/chapter_228.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_340.json",
       "bookId": "agni_purana",
-      "chapter": "chapter_228.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
+      "chapter": "chapter_340.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/agni_purana/chapter_290.json",
+      "relPath": "public/data/scriptures/agni_purana/chapter_365.json",
       "bookId": "agni_purana",
-      "chapter": "chapter_290.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
+      "chapter": "chapter_365.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
       "priority": 1
     },
     {
-      "relPath": "public/data/scriptures/agni_purana/chapter_297.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_297.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_353.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_353.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_233.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_233.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_116.json",
-      "bookId": "shrimad_bhagavata_purana",
-      "chapter": "chapter_116.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_319.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_319.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_332.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_332.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_301.json",
-      "bookId": "devi_bhagavata_purana",
-      "chapter": "chapter_301.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_97.json",
+      "relPath": "public/data/scriptures/garuda_purana/chapter_35.json",
       "bookId": "garuda_purana",
-      "chapter": "chapter_97.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
+      "chapter": "chapter_35.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_120.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_120.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_144.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_144.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_179.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_179.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_181.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_181.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/garuda_purana/chapter_233.json",
+      "bookId": "garuda_purana",
+      "chapter": "chapter_233.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/matsya_purana/chapter_56.json",
+      "bookId": "matsya_purana",
+      "chapter": "chapter_56.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
+      "priority": 1
+    },
+    {
+      "relPath": "public/data/scriptures/matsya_purana/chapter_73.json",
+      "bookId": "matsya_purana",
+      "chapter": "chapter_73.json",
+      "totalVerses": 12,
+      "missingHi": 12,
+      "missingEn": 12,
       "priority": 1
     }
   ],
   "queue": [
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_228.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_228.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_290.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_290.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_297.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_297.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_353.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_353.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_233.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_233.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/shrimad_bhagavata_purana/chapter_116.json",
-      "bookId": "shrimad_bhagavata_purana",
-      "chapter": "chapter_116.json",
-      "totalVerses": 10,
-      "missingHi": 10,
-      "missingEn": 10,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_319.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_319.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/agni_purana/chapter_332.json",
-      "bookId": "agni_purana",
-      "chapter": "chapter_332.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/devi_bhagavata_purana/chapter_301.json",
-      "bookId": "devi_bhagavata_purana",
-      "chapter": "chapter_301.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_97.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_97.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_153.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_153.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_198.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_198.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_211.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_211.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/garuda_purana/chapter_220.json",
-      "bookId": "garuda_purana",
-      "chapter": "chapter_220.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_85.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_85.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_90.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_90.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_91.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_91.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_197.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_197.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_222.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_222.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
-    {
-      "relPath": "public/data/scriptures/matsya_purana/chapter_231.json",
-      "bookId": "matsya_purana",
-      "chapter": "chapter_231.json",
-      "totalVerses": 11,
-      "missingHi": 11,
-      "missingEn": 11,
-      "priority": 1
-    },
     {
       "relPath": "public/data/scriptures/agni_purana/chapter_340.json",
       "bookId": "agni_purana",
