@@ -1,0 +1,27 @@
+{
+  "glossaryVersion": "1.0.0",
+  "updatedAt": "2026-12-26",
+  "description": "Core Hindu Dharma sacred terminology glossary to preserve doctrinal precision during contextual verse translation.",
+  "terms": [
+    { "sanskrit": "धर्म", "iast": "Dharma", "preferredEn": "Dharma (righteous duty)", "preferredHi": "धर्म", "doNotReduceTo": ["religion"] },
+    { "sanskrit": "कर्म", "iast": "Karma", "preferredEn": "Karma (action and its moral consequence)", "preferredHi": "कर्म", "doNotReduceTo": ["luck", "fate"] },
+    { "sanskrit": "मोक्ष", "iast": "Moksha", "preferredEn": "Moksha (liberation)", "preferredHi": "मोक्ष", "doNotReduceTo": ["heaven"] },
+    { "sanskrit": "आत्मन्", "iast": "Atman", "preferredEn": "Atman (the eternal Self)", "preferredHi": "आत्मा", "doNotReduceTo": ["ghost"] },
+    { "sanskrit": "ब्रह्मन्", "iast": "Brahman", "preferredEn": "Brahman (Supreme Reality)", "preferredHi": "ब्रह्म", "doNotReduceTo": ["priest"] },
+    { "sanskrit": "भक्ति", "iast": "Bhakti", "preferredEn": "Bhakti (devotion)", "preferredHi": "भक्ति", "doNotReduceTo": ["worship only"] },
+    { "sanskrit": "यज्ञ", "iast": "Yajna", "preferredEn": "Yajna (sacred offering/sacrifice)", "preferredHi": "यज्ञ", "doNotReduceTo": ["fire party"] },
+    { "sanskrit": "साधना", "iast": "Sadhana", "preferredEn": "Sadhana (spiritual practice)", "preferredHi": "साधना", "doNotReduceTo": ["hobby"] },
+    { "sanskrit": "प्रकृति", "iast": "Prakriti", "preferredEn": "Prakriti (primordial nature)", "preferredHi": "प्रकृति", "doNotReduceTo": ["scenery"] },
+    { "sanskrit": "पुरुष", "iast": "Purusha", "preferredEn": "Purusha (pure consciousness)", "preferredHi": "पुरुष", "doNotReduceTo": ["male only"] },
+    { "sanskrit": "सत्त्व", "iast": "Sattva", "preferredEn": "Sattva (clarity and harmony)", "preferredHi": "सत्त्व" },
+    { "sanskrit": "रजस्", "iast": "Rajas", "preferredEn": "Rajas (activity and passion)", "preferredHi": "रजस" },
+    { "sanskrit": "तमस्", "iast": "Tamas", "preferredEn": "Tamas (inertia and darkness)", "preferredHi": "तमस" },
+    { "sanskrit": "माया", "iast": "Maya", "preferredEn": "Maya (divine illusion)", "preferredHi": "माया" },
+    { "sanskrit": "गुरु", "iast": "Guru", "preferredEn": "Guru (spiritual teacher)", "preferredHi": "गुरु" },
+    { "sanskrit": "मन्त्र", "iast": "Mantra", "preferredEn": "Mantra (sacred formula)", "preferredHi": "मंत्र" },
+    { "sanskrit": "सङ्कल्प", "iast": "Sankalpa", "preferredEn": "Sankalpa (sacred resolve)", "preferredHi": "संकल्प" },
+    { "sanskrit": "तपस्", "iast": "Tapas", "preferredEn": "Tapas (spiritual austerity)", "preferredHi": "तप" },
+    { "sanskrit": "स्वधर्म", "iast": "Swadharma", "preferredEn": "Swadharma (one's own righteous duty)", "preferredHi": "स्वधर्म" },
+    { "sanskrit": "ॐ", "iast": "Om", "preferredEn": "Om", "preferredHi": "ॐ", "preserveVerbatim": true }
+  ]
+}

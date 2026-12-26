@@ -545,6 +545,135 @@ const QUEUE = [
       const u = n - 61;
       return [`वायुपुराणम्/उत्तरार्धम्/अध्यायः ${toDeva(u)}`, `वायुपुराणम्/उत्तरार्धम्/अध्यायः ${toDevaPad2(u)}`];
     }
+  },
+  // Batch 31: Brahmavaivarta Purana (6-125), Skanda Arunachala Mahatmya 1 (101-130), Shrimad Bhagavata Sk1 (1-19)
+  {
+    bookId: 'brahmavaivarta_purana',
+    titleHi: 'ब्रह्मवैवर्त पुराण',
+    chapters: Array.from({ length: 120 }, (_, i) => 6 + i),
+    titlesFor: (n) => [`ब्रह्मवैवर्तपुराणम्/अध्यायः ${toDeva(n)}`, `ब्रह्मवैवर्तपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  {
+    bookId: 'skanda_purana',
+    titleHi: 'स्कन्द पुराण (अरुणाचल माहात्म्य १)',
+    chapters: Array.from({ length: 30 }, (_, i) => 101 + i),
+    titlesFor: (n) => {
+      const u = n - 100;
+      return [
+        `स्कन्दपुराणम्/खण्डः १ (माहेश्वरखण्डः)/अरुणाचलमाहात्म्यम् १/अध्यायः ${toDevaPad2(u)}`,
+        `स्कन्दपुराणम्/खण्डः १ (माहेश्वरखण्डः)/अरुणाचलमाहात्म्यम् १/अध्यायः ${toDeva(u)}`
+      ];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध १)',
+    chapters: Array.from({ length: 19 }, (_, i) => 1 + i),
+    titlesFor: (n) => [
+      `श्रीमद्भागवतपुराणम्/स्कन्धः १/अध्यायः ${toDeva(n)}`,
+      `श्रीमद्भागवतपुराणम्/स्कन्धः १/अध्यायः ${toDevaPad2(n)}`
+    ]
+  },
+  // Batch 32: Shrimad Bhagavata Purana Skandha 2 (10), 3 (33), 4 (31), 5 (26), 6 (19) -> ch 20..138
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध २)',
+    chapters: Array.from({ length: 10 }, (_, i) => 20 + i),
+    titlesFor: (n) => {
+      const u = n - 19;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः २/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः २/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध ३)',
+    chapters: Array.from({ length: 33 }, (_, i) => 30 + i),
+    titlesFor: (n) => {
+      const u = n - 29;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः ३/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः ३/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध ४)',
+    chapters: Array.from({ length: 31 }, (_, i) => 63 + i),
+    titlesFor: (n) => {
+      const u = n - 62;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः ४/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः ४/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध ५)',
+    chapters: Array.from({ length: 26 }, (_, i) => 94 + i),
+    titlesFor: (n) => {
+      const u = n - 93;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः ५/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः ५/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध ६)',
+    chapters: Array.from({ length: 19 }, (_, i) => 120 + i),
+    titlesFor: (n) => {
+      const u = n - 119;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः ६/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः ६/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  // Batch 33: Shrimad Bhagavata Purana Skandha 7 (15), 8 (24), 9 (24), 10 (90), 11 (31), 12 (13) -> ch 139..335
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध ७)',
+    chapters: Array.from({ length: 15 }, (_, i) => 139 + i),
+    titlesFor: (n) => {
+      const u = n - 138;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः ७/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः ७/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध ८)',
+    chapters: Array.from({ length: 24 }, (_, i) => 154 + i),
+    titlesFor: (n) => {
+      const u = n - 153;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः ८/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः ८/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध ९)',
+    chapters: Array.from({ length: 24 }, (_, i) => 178 + i),
+    titlesFor: (n) => {
+      const u = n - 177;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः ९/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः ९/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध १०)',
+    chapters: Array.from({ length: 90 }, (_, i) => 202 + i),
+    titlesFor: (n) => {
+      const u = n - 201;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः १०/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः १०/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध ११)',
+    chapters: Array.from({ length: 31 }, (_, i) => 292 + i),
+    titlesFor: (n) => {
+      const u = n - 291;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ${toDevaPad2(u)}`];
+    }
+  },
+  {
+    bookId: 'shrimad_bhagavata_purana',
+    titleHi: 'श्रीमद्भागवत पुराण (स्कन्ध १२)',
+    chapters: Array.from({ length: 13 }, (_, i) => 323 + i),
+    titlesFor: (n) => {
+      const u = n - 322;
+      return [`श्रीमद्भागवतपुराणम्/स्कन्धः १२/अध्यायः ${toDeva(u)}`, `श्रीमद्भागवतपुराणम्/स्कन्धः १२/अध्यायः ${toDevaPad2(u)}`];
+    }
   }
 ];
 
