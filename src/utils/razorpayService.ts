@@ -65,10 +65,9 @@ type DemoCheckoutListener = (
   resolve: (res: RazorpayPaymentResult) => void
 ) => void;
 
+import { BACKEND_BASE_URL } from '../config/backendConfig';
+
 const env = (import.meta as unknown as { env?: Record<string, string | undefined> }).env || {};
-const BACKEND_BASE_URL = (
-  env.VITE_BACKEND_URL || 'https://aastha-puja-jaap-edge.nitya-jaap-app.workers.dev'
-).replace(/\/+$/, '');
 
 // Production builds ALWAYS fail closed to live mode — even if VITE_RAZORPAY_MODE=demo is accidentally set.
 export const IS_RAZORPAY_DEMO_MODE =

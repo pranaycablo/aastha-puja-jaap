@@ -27,10 +27,9 @@ export interface StartupSnapshot {
   errorReason: string | null;
 }
 
-const env = (import.meta as unknown as { env?: Record<string, string | undefined> }).env || {};
-export const HEALTH_CHECK_URL = `${(
-  env.VITE_BACKEND_URL || 'https://aastha-puja-jaap-edge.nitya-jaap-app.workers.dev'
-).replace(/\/+$/, '')}/api/config`;
+import { BACKEND_BASE_URL } from '../config/backendConfig';
+
+export const HEALTH_CHECK_URL = `${BACKEND_BASE_URL}/api/config`;
 
 export const STARTUP_AD_TIMEOUT_MS = 3500;
 export const HEALTH_CHECK_TIMEOUT_MS = 4000;
