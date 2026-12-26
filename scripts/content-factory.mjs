@@ -773,6 +773,13 @@ const QUEUE = [
     titleHi: 'अग्नि पुराण',
     chapters: Array.from({ length: 134 }, (_, i) => 250 + i),
     titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
+  },
+  // Batch 37: Agni Purana 146-199 (fills the final gap in Agni Purana!)
+  {
+    bookId: 'agni_purana',
+    titleHi: 'अग्नि पुराण',
+    chapters: Array.from({ length: 54 }, (_, i) => 146 + i),
+    titlesFor: (n) => [`अग्निपुराणम्/अध्यायः ${toDeva(n)}`, `अग्निपुराणम्/अध्यायः ${toDevaPad2(n)}`]
   }
 ];
 

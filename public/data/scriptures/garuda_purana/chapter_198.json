@@ -7,85 +7,141 @@
   "sourceTitle": "गरुडपुराणम्/आचारकाण्डः/अध्यायः १९८",
   "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
   "fetchedAt": "2026-12-26T08:51:45.275Z",
-  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "translationStatus": "machine_translated_unverified_partial_or_full",
   "totalVerses": 11,
   "shlokas": [
     {
       "shlokaNum": 1,
       "sanskrit": "श्रीगरुडमहापुराणम् १९८ भैरव उवाच । नित्यक्लिन्नामथो वक्ष्ये त्रिपुरां भुक्तिमुक्तिदाम् । ओं ह्रीं आगच्छ देवि ऐं ह्रीं ह्रीं रेखाकारणम् । ओं ह्रीं क्लेदिनी भं नमः मदनक्षोभिणा तथा । ऐ यं यं क्रीं वा गुणरेखया ह्रीं मदनान्तरे च । ऐं ह्रीं ह्रीं च निरञ्जना वागति मदनान्तरेखे खनेत्रावलीति च । वेगवति महाप्रेतासनाय च पूजयेत् । ओं ह्रीं क्रैं नैं क्रैं नित्यं मदद्रवे क्रीं नमः । ऐं ह्रीं त्रिपुरायै नमः । ओं ह्रीं क्रीं पश्चिमवक्त्रं ओं ऐं ह्रीं ह्रीं च तथोत्तरम् । ऐं ह्रीं दक्षिणमूर्ध्वंवक्त्रं तु पश्चिमम् । ओं ह्रीं पाशाय क्रीं अङ्कुशाय ऐं कपालाय नमः । आद्यं भयं ऐं ह्रीं च तथा शिरः तथा शिखायै कवचे । ऐं ह्रीं क्रीं अस्त्रायफट्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "श्री गरुड़ महापुराणम् 198 भैरव ने कहा। अब मैं नित्य शुद्ध त्रिपुरा का वर्णन करूंगा, जो भोग और मुक्ति प्रदान करता है। ॐ ह्रीं आओ, हे देवी, ऐं ह्रीं ह्रीं, पंक्ति का कारण। ॐ ह्रीं क्लीदिनी भं नमः और मदन के हिलाने से। ऐं यं यं क्रीं या प्रकृति के गुणों की रेखा, ह्रीं, और भावुक के बीच। ऐं ह्रीं ह्रीं और निरंजना मदन और खनेत्रावली के बीच की पंक्ति में बोलते हैं। वेगवती महाप्रेतासन की भी पूजा करनी चाहिए। ॐ ह्रीं क्रां नै क्रां नित्य मदाद्रवे क्रीं नमः। ऐं ह्रीं त्रिपुरै नमः। ॐ ह्रीं क्रीं पश्चिम मुख है और ॐ ऐं ह्रीं ह्रीं उत्तर मुख है। ऐम ह्रीम को सिर के दाहिनी ओर और चेहरे के पश्चिम की ओर रखना चाहिए। ॐ ह्रीं पशाय क्रीं अंकुशाय ऐं कपालाय नमः। पहला डर ऐम ह्रीं है, और सिर शिखा के लिए ढाल है। ऐं ह्रीं क्रीं अस्त्रायफट।",
+      "english": "SHRI GARUDA MAHAPURANAM 198 Bhairava said. I shall now describe the eternally cleansed Tripura, which bestows enjoyment and liberation. OM HRIM Come, O Goddess, Aim Hrim Hrim, the cause of the line. ॐ hrīm kledinī bham namaḥ and by the shaking of Madana. Ai yam yam krim or the line of the modes of nature, hrīm, and between the passionate. Aim hrīm hrīm and Niranjana speak in the line between Madana and Khanetravali. One should also worship the Vegavati Mahapretasana. ॐ hr̥iṁ krāṁ nai krāṁ nitya madadrave krīṁ namaḥ. Aim Hrim Tripurai Namah. OM HRIM KRIM is the west face and OM AIM HRIM HRIM is the north face. Aim hrīm should be placed on the right side of the head and on the west side of the face. ॐ hr̥iṁ pashāya kriṁ ankuśāya aim kapalaya namaḥ. The first fear is Aim Hrim, and the head is the shield for the crest. Aim Hrim Krim Astrayaphat.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "cba1e505f5ed",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 2,
       "sanskrit": "पूर्वे कामरूपाय असिताङ्गाय भैरवाय नमो ब्रह्माण्यै । दक्षिणे चैव कन्दाय वै नमः रुरुभैरवाय माहेश्वर्या वा आवाहयेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "पूर्व दिशा में कामना रूप, अंधकारमय शरीर वाले, भयभीत करने वाले और ब्रह्म को नमस्कार है। दक्षिण दिशा में कंडा, रुरुभैरव या माहेश्वरी को प्रणाम करना चाहिए।",
+      "english": "Obeisances to the form of desire in the east, the dark-bodied, fearful, and the Brahman. On the southern side one should offer obeisances to Kanda or to Rurubhairava or to Maheshwari.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "b53a5b2b249c",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 3,
       "sanskrit": "तथा पश्चिमे चण्डाय वै नमः । कौमार्यै चोत्तरे चोल्काय क्रोधाय नमः वैष्णव्यै॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "इसी प्रकार, पश्चिम की ओर 'ओम चंदाय वै नमः' हे वैष्णव, कौमार्य को, चोलका को, क्रोध को, उत्तर की ओर, मैं प्रणाम करता हूं।",
+      "english": "Similarly, on the west side, 'Om Chandaya Vai Namah' O Vaishnava, to Kaumarya, to Cholka, to Krodha, in the north, I offer my obeisances.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "6f3bcd63baaa",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 4,
       "sanskrit": "अग्निकोणे अघोरायोन्मत्तभैरवायेति वाराह्यै । रक्षः कोणे साराय कपालिने भैरवाय माहेन्द्र्यै॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "अग्नि के कोने में, हे वाराही, आप अघोर कहलाते हैं, और आप अत्यधिक भयभीत हैं। कोने में राक्षस सराय कपाली भैरव इंद्र",
+      "english": "In the corner of the fire, O Vārāhī, you are called Aghora, and you are madly fearful. Rakshasa in the corner Sarai Kapali Bhairava Indra",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "8ff63d5b8230",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 5,
       "sanskrit": "वायुकोणे जालन्धराय भीषणाय भैरवाय चामुण्डायै । ईशकोणके वटुकाय संहारञ्चण्डिकाञ्च प्रपूजयेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वायुकोण में आप जलंधर, भयानक, भयानक और चामुंडा हैं। भगवान के कोने में वटुक और संहारा तथा चंडिका की पूजा करनी चाहिए।",
+      "english": "In the air corner, you are the Jalandhara, the terrible, the fearful, and the Cāmuṇḍā. In the corner of the Lord one should worship Vatuka and Samhara and Chandika.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "0038b7cf5602",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 6,
       "sanskrit": "रतिप्रीतिकामदेवान्पञ्चबाणान्यजेदथ । ध्यानार्चनाज्जप्यहोमाद्देवी सिद्धा च सर्वदा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "फिर दाम्पत्य सुख की इच्छा रखने वाले देवताओं के पांच बाणों की पूजा करनी चाहिए। ध्यान, पूजा, जप और यज्ञ से देवी दुर्गा सदैव सिद्ध होती हैं।",
+      "english": "Then one should worship the five arrows of the gods who desire conjugal pleasure. By meditation, worship, chanting and sacrifice, goddess Durga is always perfect.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "8dc4e6294432",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 7,
       "sanskrit": "नित्या च त्रिपुरा व्याधिं हन्याज्ज्वालामुखीक्रमात् । ज्वालामुखीक्रमं वक्ष्ये सा पूज्या मध्यतः शुभा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "सनातन त्रिपुर अग्नि क्रम से रोग का नाश करेगा। अब मैं अग्नि की ज्वालाओं के क्रम का वर्णन करूँगा, मध्य में स्थित उस शुभ वंदनीय स्त्री का",
+      "english": "The eternal Tripura will kill the disease in the order of the flames. I shall now describe the order of the flames That auspicious worshipable lady in the middle",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "3b71fe88066a",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 8,
       "sanskrit": "नित्यारुणा मदनातुरा महामोहा प्रकृत्यपि । महेन्द्राणी च कलनाकर्षिणी भारती तथा॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "वह हमेशा लाल रहती थी, काम-वासना से पीड़ित रहती थी और स्वभाव से अत्यधिक मोहित रहती थी। महेंद्रानी और कलानकर्षिणी और भारती।",
+      "english": "She was always red, tormented by passion, and greatly deluded by nature. Mahendrani and Kalanakarshini and Bharati.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "b4e10f78039d",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 9,
       "sanskrit": "ब्रह्माणी चैव माहेशी कौमारी वैष्णवी तथा । वाराही चैव माहेन्द्री चामुण्डा चापराजिता॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "ब्राह्मणी, महेशी, कौमारी और वैष्णवी भी जानी जाती हैं। वराह और गैन्द्री तथा चामुंडा भी अजेय हैं।",
+      "english": "Brahmāṇī, Māheśī, Kaumārī and Vaiṣṇavī are also known. Varaha and Gaindri and Chamunda are also invincible.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "c6f8748af965",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 10,
       "sanskrit": "विजया चाजिता चैवमोहिनी त्वरिता तथा । स्तम्भिनी जृम्भिणी पूज्या कालिका पद्मबाह्यतः । ज्वालामुखीक्रमं चार्चेद्विषादिहरणं भवेत्॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "विजया, अजिता, मोहिनी और त्वरिता। देवी कालिका की पूजा कमल के फूल के बाहर की जाती है। यदि अग्नि की क्रम से पूजा की जाए तो इससे विष नष्ट हो जाता है",
+      "english": "Vijaya, Ajita, Mohini and Tvarita. The goddess Kālīka is worshiped outside the lotus flower. If one worships the order of the flames it will destroy poison",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "bab48c5908de",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     },
     {
       "shlokaNum": 11,
       "sanskrit": "इति श्रीगारुडे महापुराणे पूर्वखण्डे प्रथमांशाख्ये आचारकाण्डे अष्टनवत्यधिकशततमोध्यायः॥",
-      "hindi": "",
-      "english": "",
-      "translationStatus": "sanskrit_only_pending_authentic_translation"
+      "hindi": "यह पूर्वखंड में आचार-कांड का एक सौ निन्यानवेवाँ अध्याय है, जो श्री गरुड़ द्वारा संकलित महा-पुराण का पहला भाग है।",
+      "english": "This is the one hundred and ninety-eighth chapter of the Ācāra-kanda in the Purvakhaṇḍa, the first part of the Maha-Purāṇa, compiled by Śrī Garuda.",
+      "translationStatus": "machine_translated_unverified",
+      "hindiTranslationStatus": "machine_translated_unverified",
+      "translationProvider": "google_gtx_free",
+      "sourceContentHash": "fd2b0f800ad8",
+      "translationVersion": "mt-gtx-v1",
+      "englishTranslationStatus": "machine_translated_unverified"
     }
-  ]
+  ],
+  "lastTranslatedAt": "2026-12-26T11:41:25.170Z"
 }
