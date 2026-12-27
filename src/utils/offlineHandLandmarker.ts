@@ -57,7 +57,7 @@ async function getOrCreateHandsInstance(): Promise<MediaPipeHandsInstance | null
       if (typeof HandsCtor !== 'function') return null;
 
       const instance = new HandsCtor({
-        locateFile: (file: string) => `/mediapipe/hands/${file}`
+        locateFile: (file: string) => `/hands/${file}`
       });
       instance.setOptions({
         selfieMode: false,

@@ -1739,7 +1739,7 @@ try {
       assert.ok(fs.existsSync(path.resolve(f)), `Missing offline MediaPipe asset: ${f}`);
     }
     const mpSrc = fs.readFileSync(path.resolve('src/utils/offlineHandLandmarker.ts'), 'utf8');
-    assert.ok(mpSrc.includes('/mediapipe/hands/') && !mpSrc.includes('cdn.jsdelivr.net'), 'MediaPipe loader must resolve local assets with zero CDN');
+    assert.ok((mpSrc.includes('/hands/') || mpSrc.includes('/mediapipe/hands/')) && !mpSrc.includes('cdn.jsdelivr.net'), 'MediaPipe loader must resolve local assets with zero CDN');
     assert.ok(mpSrc.includes('palmLineAnalysisAllowed: false'), 'MediaPipe landmark detection must keep palm-line predictions disabled');
 
     const wt = fs.readFileSync(path.resolve('backend/wrangler.toml'), 'utf8');
