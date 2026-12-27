@@ -1,26 +1,15 @@
-# AASTHA PUJA JAAP — Production Blocker Closure Report
+# AASTHA PUJA JAAP — Active Production Blocker Resolution Report
 
-**Baseline Commit:** `4e51eec`  
 **Date:** 2026-12-27 (IST)  
-**Device Tested:** Samsung Galaxy A12 (`SM-A127F`, Android `13`, `720×1600`, `60Hz`, serial `RZ8RC0VM9XL`)  
-**AdMob Mode:** `TEST` (all 7 official Google test IDs — intentionally unchanged)
+**Baseline Commit:** `aa8e821`  
+**Live Cloudflare Worker Version:** `ff66ef6b-e0b4-4705-9a7d-f12036cff5ca` (`https://aastha-puja-jaap-edge.nitya-jaap-app.workers.dev`)
 
----
+## Gate Status Table
 
-## Gate Summary Table
-
-| Phase / Gate | Status | Evidence |
+| Workstream / Gate | Status | Evidence |
 |---|---|---|
-| **TypeScript & Automated Tests** | **PASS** | `npx tsc --noEmit` exit `0`; `npm test` → **`ALL 51 TESTS PASSED`**; `npm run ads:check` → **`PASSED (TEST)`** |
-| **Cold Start & RAM Leak Check (100 transitions)** | **PASS** | Cold start: **`813 ms`** (`WaitTime: 818 ms`). `TOTAL PSS`: Idle **`126,802 KB`** → after 100 tab taps **`135,920 KB`** (`+9 MB` delta, no unbounded leak). |
-| **Phase 1 — `<10%` Janky Frames on SM-A127F** | **FAIL** | 100-tap reproducible run (`4 × 25` taps, `y=1450`): **`161/203 (79.31%)`** janky (`legacy: 133/203 = 65.52%`), `50th: 48ms`, `90th: 109ms`, `95th: 121ms`, `99th: 150ms`, `Missed Vsync: 0`, `Slow bitmap uploads: 0`, `Slow UI thread: 12`, `High input latency: 75`. Target `<10%` is NOT met. |
-| **Phase 2 — Live Payment Backend (`PAYMENT_KV` / `PAYMENT_LOCK_DO`)** | **BLOCKED** | Wrangler is authenticated (`riturajvashisth@gmail.com`), `npx wrangler kv namespace list` returned **`[]`** (zero KV namespaces exist yet). `PAYMENT_KV` & `PAYMENT_LOCK_DO` remain commented in `backend/wrangler.toml`, and Google Play Console live SKU verification is pending owner authorization/creation. Legacy `/api/paypal/create-order` already disabled (`4e51eec`). |
-| **Phase 3 — Offline MediaPipe Hand Landmarker** | **BLOCKED** | `@mediapipe/hands@0.4.1675469240` binaries exist inside `node_modules/@mediapipe/hands/` (`hand_landmark_lite.tflite` `2.07 MB`, `hand_landmark_full.tflite` `5.48 MB`, `hands_solution_wasm_bin.wasm` `5.92 MB`, etc.), **not** copied into `public/` or wired/validated yet. Individual palm scores remain honestly disabled (`PALM_LANDMARK_MODEL_NOT_INSTALLED`). |
-| **Phase 4 — 16-Language Translation Coverage** | **FAIL** | See [`TRANSLATION_16_LANG_COVERAGE.csv`](./TRANSLATION_16_LANG_COVERAGE.csv): across `77` scripture books, only **`hi`** and **`en`** have static packs (`18` chapters / `701` verses of `gita_complete`, `SOURCE_BACKED_HUMAN_REVIEW_REQUIRED`). Remaining **`14` languages** have `0` static chapters. |
-| **Phase 5 — Release Restrictions** | **PASS** | AdMob stays in **`TEST`** mode; **no production AAB generated**; **no Play Store publish**; **no secrets exposed**; owner data preserved in-place via `adb install -r`. |
-
----
-
-## Overall Production Approval Verdict: **NOT APPROVED (2 FAIL, 2 BLOCKED)**
-
-- Do **NOT** claim 100% production readiness while Phase 1 (`79.31%` jank > `10%`), Phase 2 (`PAYMENT_KV`/`PAYMENT_LOCK_DO`/Play SKUs), Phase 3 (MediaPipe wiring & validation), and Phase 4 (14 regional languages + scholar review) remain unresolved.
+| **Workstream A — Cloudflare `PAYMENT_KV` & `PAYMENT_LOCK_DO`** | **PASS (Infra)** / **BLOCKED (Play SKUs)** | Created free-tier KV `PAYMENT_KV` (`f0c9eea2550c473c8661feaba1f0325c`) + SQLite Durable Object `PAYMENT_LOCK_DO` (`PaymentReplayLock`). Deployed live (`ff66ef6b-e0b4-4705-9a7d-f12036cff5ca`) and verified `GET /api/config` (`ok: true`, `freeOnlyMode: true`, `allowPaidApi: false`, `aiDailyLimit: 0`). Live billing remains gated on Play Console SKUs & credentials. |
+| **Workstream B — Offline MediaPipe Hands** | **PARTIAL / BLOCKED (Device Validation)** | All 9 required `@mediapipe/hands@0.4.1675469240` runtime files copied locally into `public/mediapipe/hands/` (`hand_landmark_lite.tflite` `2.07 MB`, WASM + loaders, zero CDN). Lazy singleton loader created at `src/utils/offlineHandLandmarker.ts` with `palmLineAnalysisAllowed: false`. Real-image positive/negative corpus + airplane-mode device inference tests remain next. |
+| **Workstream C — Samsung `SM-A127F` `<10%` Jank** | **FAIL** | Reproducible 100-tap benchmark (`4 × 25` taps, `y=1450`): Cold start **`813 ms`**, Idle PSS **`126,802 KB`** → Post-100 PSS **`135,920 KB`** (`+9 MB`, no leak). Jank: **`161/203 (79.31%)`** (`legacy: 65.52%`), `50th: 48ms`, `90th: 109ms`, `95th: 121ms`, `99th: 150ms`, `Missed Vsync: 0`, `Slow bitmap: 0`. Target `<10%` not yet met. |
+| **Workstream D — 77×16 Translation Matrix** | **FAIL (Coverage)** | `scripts/audit-translation-matrix.mjs` generated `SCRIPTURE_77x16_COVERAGE_MATRIX.csv` (`77` books, `2,319` source chapters, `36` static pack entries: `gita_complete` `hi`/`en` only, `SOURCE_BACKED_HUMAN_REVIEW_REQUIRED`). Remaining `14` languages have `0` static chapters. |
+| **Release Restrictions & Automated QA** | **PASS** | `tsc --noEmit` exit `0`, `ads:check` PASSED (`TEST` mode), all automated tests PASSED (incl. new Blocker Closure regression test), `build:test` succeeded (`29.21s`). No production AAB, no Play Store publish, no secrets exposed. |

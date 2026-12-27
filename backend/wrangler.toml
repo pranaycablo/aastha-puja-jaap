@@ -16,21 +16,19 @@ AI_DAILY_MAX_REQUESTS = "0"
 [ai]
 binding = "AI"
 
-# Production PAYMENT_KV binding (REQUIRED before enabling live Razorpay payments).
-# Create the namespace via: npx wrangler kv namespace create PAYMENT_KV
-# Then replace the placeholder below with the REAL namespace ID returned by Cloudflare:
-# [[kv_namespaces]]
-# binding = "PAYMENT_KV"
-# id = "<ACTUAL_CLOUDFLARE_NAMESPACE_ID>"
-#
-# Production Durable Object binding for STRONGLY CONSISTENT atomic replay locking:
-# [[durable_objects.bindings]]
-# name = "PAYMENT_LOCK_DO"
-# class_name = "PaymentReplayLock"
-#
-# [[migrations]]
-# tag = "v1"
-# new_classes = ["PaymentReplayLock"]
+# Production PAYMENT_KV binding (free-tier Cloudflare KV namespace).
+[[kv_namespaces]]
+binding = "PAYMENT_KV"
+id = "f0c9eea2550c473c8661feaba1f0325c"
+
+# Production Durable Object binding for STRONGLY CONSISTENT atomic replay locking (SQLite free-tier compatible).
+[[durable_objects.bindings]]
+name = "PAYMENT_LOCK_DO"
+class_name = "PaymentReplayLock"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["PaymentReplayLock"]
 #
 # Required Worker secrets (set via `npx wrangler secret put <NAME>`, NEVER commit):
 # - RAZORPAY_KEY_ID

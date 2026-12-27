@@ -33,6 +33,9 @@ await build({
       export * from './src/utils/adBrain.ts';
       export * from './src/utils/cloudImageLoader.ts';
       export * from './src/utils/userDailySolutionEngine.ts';
+      export * from './src/data/offlineCityDatabase.ts';
+      export * from './src/utils/staticTranslationLoader.ts';
+      export { sadhanaHistoryManager } from './src/utils/sadhanaHistoryManager.ts';
       export * from './src/utils/ankaJyotishEngine.ts';
       export * from './src/utils/dailyGuidanceI18n.ts';
       export * from './src/utils/deityImageHelper.ts';
@@ -1434,7 +1437,7 @@ try {
     assert.ok(malaSrc.includes("willChange: 'transform'"), 'RotatingMalaRosary must hint GPU transform compositing');
     const staticLoaderSrc = fs.readFileSync('src/utils/staticTranslationLoader.ts', 'utf8');
     assert.ok(staticLoaderSrc.includes('manifest.json') && staticLoaderSrc.includes('computeSha256Hex'), 'staticTranslationLoader must verify SHA-256 against manifest.json');
-    assert.ok(granth.includes('staticTrRecords') && granth.includes('staticRec?.translatedMeaning'), 'SacredGranthReaderModal must render validated static translations visibly');
+    assert.ok(granth.includes('staticReady ? translation?.records.get') && granth.includes('file?.verifiedSha256') && granth.includes('staticRec?.translatedMeaning'), 'SacredGranthReaderModal must render validated static translations visibly');
   });
 
   await test('Personalization Truthfulness Audit: reject non-palm, future DOB, invalid Moolank/Bhagyank, no SADHAK, invalid DailySolution', async () => {
@@ -1650,6 +1653,104 @@ try {
         if (fs.existsSync(f)) fs.unlinkSync(f);
       }
     }
+  });
+
+  await test('Birth and current cities have separate purposes', () => {
+    const p = { name:'Kiran', dob:'1995-05-15', birthTime:'06:00', birthPlace:'Varanasi', isProfileSet:true };
+    const daily = changes => mod.getUserDailySolution({...p, ...changes});
+    assert.equal(daily({}).rahuKaalHi, '—');
+    assert.equal(daily({}).isPersonalized, true);
+    assert.equal(daily({birthPlace:'', address:'Delhi'}).isPersonalized, false);
+    assert.equal(daily({birthTime:''}).isPersonalized, false);
+    assert.equal(mod.resolveOfflineCity('notDelhi'), null);
+    const delhi = daily({panchangCity:'Delhi'});
+    assert.notEqual(delhi.rahuKaalHi, daily({panchangCity:'Kolkata'}).rahuKaalHi);
+    assert.equal(delhi.rahuKaalHi, daily({panchangCity:'Delhi',birthPlace:'Mumbai'}).rahuKaalHi);
+  });
+  await test('Local birth time handles DST gaps and overlaps', () => {
+    const city = mod.resolveOfflineCity('New York');
+    assert.equal(mod.birthOffset(city, Date.UTC(2024,6,1)), -4);
+    assert.equal(mod.birthOffset(city, Date.UTC(2024,0,1)), -5);
+    assert.throws(() => mod.birthOffset(city, Date.UTC(2024,2,10,2,30)), /Ambiguous/);
+    assert.throws(() => mod.birthOffset(city, Date.UTC(2024,10,3,1,30)), /Ambiguous/);
+  });
+  await test('Static reader accepts only intact chapters in requested language', async () => {
+    const original = globalThis.fetch;
+    try {
+      globalThis.fetch = async url => new Response(url.startsWith('/data/translations/') && !url.includes('chapter_2.')
+        ? fs.readFileSync('public'+url) : '{}');
+      const chapter = lang => mod.loadStaticChapterTranslation('gita_complete','chapter_1',lang);
+      assert.equal((await chapter('hi'))?.records.length, 47);
+      assert.equal((await chapter('en'))?.targetLanguage, 'en');
+      assert.equal(await chapter('es'), null);
+      assert.equal(await mod.loadStaticChapterTranslation('gita_complete','chapter_2','hi'), null);
+    } finally { globalThis.fetch = original; }
+  });
+  await test('Sankalp adds separate malas for the selected mantra once per day', () => {
+    const h = mod.sadhanaHistoryManager;
+    const save = (mantraId, beadsCount = 108) => h.saveSession({mantraId, beadsCount, malasCount:1});
+    const start = {planName:'11 days', targetDays:11, dailyTargetMalas:3, mantraId:'a', mantraName:'A'};
+    h.setActiveSankalp(start);
+    assert.equal(h.getTodayMantraMalas('a'), 0);
+    save('b');
+    save('a', 10);
+    assert.equal(h.getActiveSankalp().totalChantsCompleted, 0);
+    save('a'); save('a');
+    assert.equal(h.getActiveSankalp().daysCompleted, 0);
+    save('a');
+    assert.equal(h.getActiveSankalp().daysCompleted, 1);
+    save('a');
+    assert.equal(h.getActiveSankalp().daysCompleted, 1);
+    assert.equal(h.getActiveSankalp().totalChantsCompleted, 432);
+    assert.equal(h.getTodayMantraMalas('a'), 4);
+    assert.equal(h.getTodayMantraMalas('b'), 1);
+    const active = h.getActiveSankalp();
+    localStorage.setItem('aastha_active_sankalp_plan_v1', JSON.stringify({
+      ...active, progressDate:'2000-01-01', lastIncrementedIsoDate:'2000-01-01'
+    }));
+    save('a');
+    assert.equal(h.getActiveSankalp().malasToday, 1);
+    assert.equal(h.getActiveSankalp().daysCompleted, 1);
+    save('a'); save('a');
+    assert.equal(h.getActiveSankalp().daysCompleted, 2);
+  });
+  await test('Daily practice stays active, finite plans finish and stop counting', () => {
+    const h = mod.sadhanaHistoryManager;
+    const plan = {planName:'Practice', dailyTargetMalas:1, mantraId:'c', mantraName:'C'};
+    const save = () => h.saveSession({mantraId:'c',beadsCount:108,malasCount:1});
+    h.setActiveSankalp({...plan,targetDays:0});
+    save();
+    assert.equal(h.getActiveSankalp().daysCompleted, 1);
+    assert.equal(h.getActiveSankalp().status, 'active');
+    h.setActiveSankalp({...plan,targetDays:1});
+    save(); save();
+    assert.equal(h.getActiveSankalp().status, 'completed');
+    assert.equal(h.getActiveSankalp().totalChantsCompleted, 108);
+  });
+
+  await test('Blocker Closure: offline MediaPipe assets, zero CDN, PAYMENT_KV + DO bindings & 77x16 matrix', async () => {
+    for (const f of [
+      'public/mediapipe/hands/hands.js',
+      'public/mediapipe/hands/hands.binarypb',
+      'public/mediapipe/hands/hand_landmark_lite.tflite',
+      'public/mediapipe/hands/hands_solution_wasm_bin.wasm',
+      'public/mediapipe/hands/hands_solution_simd_wasm_bin.wasm'
+    ]) {
+      assert.ok(fs.existsSync(path.resolve(f)), `Missing offline MediaPipe asset: ${f}`);
+    }
+    const mpSrc = fs.readFileSync(path.resolve('src/utils/offlineHandLandmarker.ts'), 'utf8');
+    assert.ok(mpSrc.includes('/mediapipe/hands/') && !mpSrc.includes('cdn.jsdelivr.net'), 'MediaPipe loader must resolve local assets with zero CDN');
+    assert.ok(mpSrc.includes('palmLineAnalysisAllowed: false'), 'MediaPipe landmark detection must keep palm-line predictions disabled');
+
+    const wt = fs.readFileSync(path.resolve('backend/wrangler.toml'), 'utf8');
+    assert.ok(wt.includes('binding = "PAYMENT_KV"') && wt.includes('f0c9eea2550c473c8661feaba1f0325c'), 'PAYMENT_KV must be bound to real namespace ID');
+    assert.ok(wt.includes('name = "PAYMENT_LOCK_DO"') && wt.includes('new_sqlite_classes = ["PaymentReplayLock"]'), 'PAYMENT_LOCK_DO must be configured with SQLite migration');
+    assert.ok(wt.includes('ENABLE_WORKERS_AI_INFERENCE = "false"') && wt.includes('AI_DAILY_MAX_REQUESTS = "0"'), 'Zero-cost AI guards must remain enforced');
+
+    const matrixPath = path.resolve('audit_reports/blocker_closure/SCRIPTURE_77x16_COVERAGE_MATRIX.csv');
+    assert.ok(fs.existsSync(matrixPath), '77x16 translation matrix CSV must exist');
+    const lines = fs.readFileSync(matrixPath, 'utf8').trim().split('\n');
+    assert.equal(lines.length, 78, 'Matrix must contain header + 77 scripture books');
   });
 
   console.log(`\nALL ${passed} TESTS PASSED`);
