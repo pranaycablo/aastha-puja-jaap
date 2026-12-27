@@ -1,3 +1,4 @@
+import { OfflinePalmViewer } from './OfflinePalmViewer';
 import React, { useState, useRef } from 'react';
 import {
   HAST_REKHA_LINES,
@@ -54,7 +55,7 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
   const isHi = language === 'hi';
 
   // Sub-tabs
-  const [subTab, setSubTab] = useState<'scan' | 'lines' | 'parvats' | 'signs' | 'science'>('scan');
+  const [subTab, setSubTab] = useState<'scan' | 'lines' | 'parvats' | 'signs' | 'science'>('lines');
 
   // Always reset scroll to top on sub-tab change
   React.useEffect(() => {
@@ -174,6 +175,14 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
       ]);
       setRightBwImage(rightBw);
       setLeftBwImage(leftBw);
+
+      // Fail fast with honest error — NEVER run a fake 2.7s scanning animation when no model is installed
+      const anyValid = Boolean(rightMetrics?.isValidPalm || leftMetrics?.isValidPalm);
+      if (!anyValid) {
+        const result = analyzeHands(rightHandImage, leftHandImage, userProfile, rightMetrics, leftMetrics);
+        setAnalysisResult(result);
+        return;
+      }
 
       const steps = [
         { text: isHi ? 'हस्त तत्व व हथेली का आकार परीक्षण...' : 'Analyzing palm element...', pct: 18 },
@@ -326,21 +335,22 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
           <div>
             <div className="flex items-center gap-1.5">
               <h2 className="text-base sm:text-lg font-black tracking-wide">
-                {isHi ? 'सामुद्रिक हस्त ज्ञान एवं फलादेश' : 'Samudrika Palmistry & Analysis'}
+                {isHi ? 'हस्तरेखा परिचय' : 'Palmistry guide'}
               </h2>
               <span className="text-xs bg-amber-400 text-orange-950 font-black px-1.5 py-0.5 rounded uppercase">
-                {isHi ? 'स्कंद पुराण' : 'Vedic'}
+                {isHi ? 'परंपरा' : 'Tradition'}
               </span>
             </div>
             <p className="text-[11px] text-amber-100">
               {isHi
-                ? 'दायाँ व बायाँ हाथ स्कैन करें • सम्पूर्ण फलादेश, पर्वत, रेखाएं व शास्त्रोक्त रिपोर्ट'
-                : 'Scan Right & Left Hand • Complete Reading, Mounts, Lines & PDF Reports'}
+                ? 'केवल पारंपरिक जानकारी। फोटो से भविष्य या स्वास्थ्य की भविष्यवाणी नहीं की जाती।'
+                : 'Traditional interpretations only. No health or future predictions from photographs.'}
             </p>
           </div>
         </div>
       </div>
 
+      <OfflinePalmViewer hi={isHi} />
       {scanError && (
         <div className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-xs font-bold flex items-center justify-between gap-2">
           <span>⚠️ {scanError}</span>
@@ -349,21 +359,8 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
       )}
 
       {/* 2. SUB-TABS NAVIGATION */}
-      <div className="grid grid-cols-5 gap-1 p-1 bg-orange-100/80 rounded-2xl border border-orange-200 text-xs font-bold text-center">
-        <button
-          type="button"
-          onClick={() => setSubTab('scan')}
-          className={`py-2 px-1 rounded-xl transition-all ${
-            subTab === 'scan'
-              ? 'bg-gradient-to-r from-orange-600 to-amber-600 text-white shadow-xs font-black'
-              : 'text-orange-950 hover:bg-white/60'
-          }`}
-        >
-          <span>📸</span>
-          <span className="block text-xs sm:text-[11px] mt-0.5 font-bold">
-            {isHi ? 'हस्त स्कैन' : 'Scan'}
-          </span>
-        </button>
+      <div className="grid grid-cols-4 gap-1 p-1 bg-orange-100/80 rounded-2xl border border-orange-200 text-xs font-bold text-center">
+        
 
         <button
           type="button"

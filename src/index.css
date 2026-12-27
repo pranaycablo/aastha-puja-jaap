@@ -139,6 +139,7 @@ html.brahma-dark {
 
 @layer base {
   body {
+    text-rendering: optimizeLegibility;
     @apply m-0 p-0 overflow-x-hidden;
     font-family: 'Mukta', 'Noto Sans Devanagari', 'Segoe UI', system-ui, -apple-system, sans-serif;
     -webkit-tap-highlight-color: transparent;
@@ -459,5 +460,25 @@ html.large-text-mode {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* Keep tap feedback, avoid full-page opacity layers & expensive blur passes on touch WebViews. */
+@media (pointer: coarse) {
+  #root .animate-fadeIn, #root .animate-pulse, #root .animate-bounce {
+    animation: none !important;
+  }
+  #root .backdrop-blur-xs,
+  #root .backdrop-blur-sm,
+  #root .backdrop-blur,
+  #root .backdrop-blur-md,
+  #root .backdrop-blur-lg,
+  #root .backdrop-blur-xl {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  #root .aastha-chrome-bottom button,
+  #root .aastha-chrome-bottom button * {
+    transition-duration: 0s !important;
   }
 }
