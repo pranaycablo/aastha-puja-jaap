@@ -80,11 +80,6 @@ const MICRO_SANKALP_POOL = [
   }
 ];
 
-function scoreFromSeed(seed: number, min = 68, max = 95): number {
-  const mixed = ((seed * 1103515245 + 12345) >>> 16) & 0x7fff;
-  return min + (mixed % (max - min + 1));
-}
-
 export function getIstEpochDay(): number {
   return Math.floor((Date.now() + 5.5 * 3600000) / 86400000);
 }
@@ -101,16 +96,12 @@ export function getActiveRashiLuck(rashiNum: number, istEpochDay = getIstEpochDa
   };
 }
 
-export function getDailyMoodScores(rashiNum: number, istEpochDay = getIstEpochDay()): RashifalScoreMetric[] {
-  const safeRashi = rashiNum >= 1 && rashiNum <= 12 ? Math.floor(rashiNum) : 1;
-  const base = istEpochDay * 31 + safeRashi * 17;
-  return [
-    { key: 'work', labelHi: 'करियर', labelEn: 'Work', score: scoreFromSeed(base + 1, 70, 95), colorClass: 'bg-amber-600' },
-    { key: 'money', labelHi: 'धन', labelEn: 'Money', score: scoreFromSeed(base + 2, 66, 92), colorClass: 'bg-emerald-600' },
-    { key: 'love', labelHi: 'रिश्ते', labelEn: 'Love', score: scoreFromSeed(base + 3, 72, 96), colorClass: 'bg-pink-600' },
-    { key: 'health', labelHi: 'सेहत', labelEn: 'Health', score: scoreFromSeed(base + 4, 68, 94), colorClass: 'bg-blue-600' },
-    { key: 'peace', labelHi: 'मन की शांति', labelEn: 'Peace', score: scoreFromSeed(base + 5, 70, 96), colorClass: 'bg-purple-600' }
-  ];
+/**
+ * Artificial seed-based mood percentages removed per Religious Truthfulness Audit.
+ * Returns an empty list so UI displays honest qualitative devotional guidance only.
+ */
+export function getDailyMoodScores(_rashiNum: number, _istEpochDay = getIstEpochDay()): RashifalScoreMetric[] {
+  return [];
 }
 
 export function getDailyMicroSankalp(rashiNum: number, firstName?: string, istEpochDay = getIstEpochDay()): { hi: string; en: string } {

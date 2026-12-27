@@ -563,24 +563,26 @@ export const StructuredRashifalCards: React.FC<StructuredRashifalCardsProps> = R
           </button>
         </div>
 
-        {/* PERSONAL DAILY MOOD METERS & 1-MINUTE SANKALP */}
+        {/* 1-MINUTE SANKALP (Artificial seed-based mood percentages removed) */}
         <div className="pt-2.5 border-t border-stone-100 space-y-2">
-          <div className="grid grid-cols-3 sm:grid-cols-5 gap-2 text-center">
-            {moodScores.map((m) => (
-              <div key={m.key} className="space-y-1">
-                <div className="text-[10px] font-bold text-stone-600 leading-tight">
-                  {localize(m.labelHi, m.labelEn)}
+          {moodScores.length > 0 && (
+            <div className="grid grid-cols-3 sm:grid-cols-5 gap-2 text-center">
+              {moodScores.map((m) => (
+                <div key={m.key} className="space-y-1">
+                  <div className="text-[10px] font-bold text-stone-600 leading-tight">
+                    {localize(m.labelHi, m.labelEn)}
+                  </div>
+                  <div className="h-1.5 rounded-full bg-stone-100 overflow-hidden">
+                    <div
+                      className={`h-full rounded-full ${m.colorClass}`}
+                      style={{ width: `${m.score}%` }}
+                    />
+                  </div>
+                  <div className="text-[10px] font-black text-stone-900">{m.score}%</div>
                 </div>
-                <div className="h-1.5 rounded-full bg-stone-100 overflow-hidden">
-                  <div
-                    className={`h-full rounded-full ${m.colorClass}`}
-                    style={{ width: `${m.score}%` }}
-                  />
-                </div>
-                <div className="text-[10px] font-black text-stone-900">{m.score}%</div>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          )}
           <div className="p-2.5 rounded-xl bg-amber-50/80 border border-amber-200 text-[12px] text-amber-950 leading-snug">
             <strong className="font-black text-orange-900">{localize('आज का 1 मिनट संकल्प: ', 'Today’s 1-Minute Focus: ')}</strong>
             {localize(microSankalp.hi, microSankalp.en)}

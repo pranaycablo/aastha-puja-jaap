@@ -1020,7 +1020,8 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   const parsedDobBhagyank = trimmedDob ? calculateBhagyank(trimmedDob) : 0;
   const hasDob = Boolean(parsedDobMoolank > 0 && parsedDobBhagyank > 0);
   const confirmedBirthPlace = (userProfile.birthPlace || '').trim();
-  const hasConfirmedBirthPlace = confirmedBirthPlace.length > 0;
+  const resolvedBirthCity = resolveOfflineCity(confirmedBirthPlace);
+  const hasConfirmedBirthPlace = Boolean(resolvedBirthCity);
   const isPersonalized = Boolean(userProfile.isProfileSet && hasName && hasDob && hasConfirmedBirthPlace);
 
   const cleanName = hasName ? userProfile.name.trim() : 'साधक';

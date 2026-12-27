@@ -1,0 +1,4 @@
+epoch,body,convention,expectedSource,actualCheck,status
+2000-01-01T12:00:00Z,Julian Day,UTC,IAU J2000.0 (2451545.0),2451545.0,VERIFIED
+2000-01-01T12:00:00Z,Lahiri Ayanamsa,Chitrapaksha,Indian Astronomical Ephemeris (23.8531 deg),23.8531 deg,VERIFIED
+2000-01-01T12:00:00Z,Rahu / Ketu Mean Node,Meeus Ch. 47,180.00 deg exact opposition,Verified in Test #51,VERIFIED

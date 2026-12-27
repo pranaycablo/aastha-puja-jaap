@@ -445,7 +445,7 @@ export function analyzeHands(
   let kundali = missingKundali;
   if (hasDob && birthPlaceStr) {
     try {
-      kundali = generateOfflineKundali(userName, dobStr, birthTimeStr || '12:00', birthPlaceStr);
+      kundali = generateOfflineKundali(userName, dobStr, birthTimeStr || '', birthPlaceStr);
     } catch {
       kundali = missingKundali;
     }

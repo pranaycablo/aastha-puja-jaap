@@ -1,0 +1,11 @@
+city,latitude,longitude,ianaTimezone,utcOffsetHours,source
+Delhi,28.6139,77.2090,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Varanasi,25.3176,82.9739,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Kolkata,22.5726,88.3639,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Mumbai,19.0760,72.8777,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Chennai,13.0827,80.2707,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Bengaluru,12.9716,77.5946,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Jaipur,26.9124,75.7873,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Guwahati,26.1445,91.7362,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Srinagar,34.0837,74.7973,Asia/Kolkata,5.5,offlineCityDatabase.ts
+Kathmandu,27.7172,85.3240,Asia/Kathmandu,5.75,offlineCityDatabase.ts

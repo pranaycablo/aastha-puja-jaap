@@ -1,0 +1,6 @@
+dob,birthTime,birthPlace,resolvedByOfflineDb,isPersonalized,dayScorePercent,status
+1995-05-15,06:00,QZXunknown,NO,false,0,PASS (REJECTED)
+1995-05-15,06:00,,NO,false,0,PASS (REJECTED)
+1995-05-15,06:00,Delhi,YES (28.6139 77.2090 Asia/Kolkata),true,0,PASS (RESOLVED)
+1995-05-15,06:00,Kathmandu,YES (27.7172 85.3240 Asia/Kathmandu),true,0,PASS (RESOLVED)
+2099-01-01,12:00,Delhi,YES,false,0,PASS (FUTURE DOB REJECTED)

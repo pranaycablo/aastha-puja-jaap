@@ -438,7 +438,7 @@ export function getUserMorningRashifal(profile: UserProfile): DailyNewspaperRash
   try {
     if (profile.dob && profile.dob.trim().length > 0) {
       const birthPlace = (profile.birthPlace || profile.address || 'New Delhi').trim();
-      const birthTime = (profile.birthTime || '12:00').trim();
+      const birthTime = (profile.birthTime || '').trim();
       const chart = generateOfflineKundali(profile.name || 'Devotee', profile.dob.trim(), birthTime, birthPlace);
       return getTodayNewspaperRashifal(resolveRashiNumFromHindiName(chart.moonSign), now);
     }

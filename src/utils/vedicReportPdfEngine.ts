@@ -136,7 +136,7 @@ export async function generateAndDownloadVedicReport(
         : 'Date of Birth and Birth Place are required to generate the Kundli PDF.'
     );
   }
-  const cleanTob = (userProfile.birthTime || '').trim() || '12:00';
+  const cleanTob = (userProfile.birthTime || '').trim();
   const cleanIsht = userProfile.ishtDevta || (isHi ? 'भगवान शिव (महादेव)' : 'Lord Shiva');
 
   onProgress?.(8, isHi ? 'वैदिक लग्न कुण्डली व नवग्रह स्थिति संकलन...' : 'Calculating Vedic natal positions...');

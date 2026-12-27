@@ -131,6 +131,12 @@ export function computeOfflineSkySnapshot(params: {
   const marsEcl = Ecliptic(GeoVector(Body.Mars, astroTime, true));
   const jupiterEcl = Ecliptic(GeoVector(Body.Jupiter, astroTime, true));
   const saturnEcl = Ecliptic(GeoVector(Body.Saturn, astroTime, true));
+  // Mean ascending lunar node (Rahu) per Meeus Ch. 47 — J2000.0 polynomial
+  const T = (jd - 2451545.0) / 36525.0;
+  const meanNodeTropDeg = norm360(
+    125.04452 - 1934.136261 * T + 0.0020708 * T * T + (T * T * T) / 450000
+  );
+  const ketuTropDeg = norm360(meanNodeTropDeg + 180);
 
   const planets: SiderealPosition[] = [
     toSiderealPosition('Sun', sunEcl.elon, ayanamsa),
@@ -139,7 +145,9 @@ export function computeOfflineSkySnapshot(params: {
     toSiderealPosition('Venus', venusEcl.elon, ayanamsa),
     toSiderealPosition('Mars', marsEcl.elon, ayanamsa),
     toSiderealPosition('Jupiter', jupiterEcl.elon, ayanamsa),
-    toSiderealPosition('Saturn', saturnEcl.elon, ayanamsa)
+    toSiderealPosition('Saturn', saturnEcl.elon, ayanamsa),
+    toSiderealPosition('Rahu', meanNodeTropDeg, ayanamsa),
+    toSiderealPosition('Ketu', ketuTropDeg, ayanamsa)
   ];
 
   // Search sunrise/sunset from local midnight (when supplied) or start of UTC day

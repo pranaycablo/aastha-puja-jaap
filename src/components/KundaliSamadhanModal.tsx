@@ -156,7 +156,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   // Quick Inline Birth Details State for Immediate Free Kundali View
   const [quickName, setQuickName] = useState<string>(userProfile.name || '');
   const [quickDob, setQuickDob] = useState<string>(userProfile.dob || '');
-  const [quickTime, setQuickTime] = useState<string>(userProfile.birthTime || '12:00');
+  const [quickTime, setQuickTime] = useState<string>(userProfile.birthTime || '');
   const [quickPlace, setQuickPlace] = useState<string>(userProfile.birthPlace || userProfile.address || '');
   const [quickGotra, setQuickGotra] = useState<string>(userProfile.gotra || '');
   const [quickErrors, setQuickErrors] = useState<{ name?: boolean; dob?: boolean; place?: boolean }>({});
@@ -199,7 +199,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       ...userProfile,
       name: quickName.trim(),
       dob: quickDob.trim(),
-      birthTime: quickTime.trim() || '12:00',
+      birthTime: quickTime.trim(),
       birthPlace: quickPlace.trim(),
       address: quickPlace.trim(),
       gotra: quickGotra.trim() || userProfile.gotra || '',
@@ -260,7 +260,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       return generateOfflineKundali(
         userProfile.name.trim(),
         (userProfile.dob || '').trim(),
-        userProfile.birthTime || '12:00',
+        userProfile.birthTime || '',
         (userProfile.birthPlace || userProfile.address || '').trim()
       );
     } catch {

@@ -1547,7 +1547,10 @@ try {
       });
       assert.equal(sky.julianDay, 2451545.0, 'J2000.0 Julian Day must be exactly 2451545.0');
       assert.ok(Math.abs(sky.lahiriAyanamsaDeg - 23.8531) < 0.01, `Unexpected Lahiri ayanamsa: ${sky.lahiriAyanamsaDeg}`);
-      assert.equal(sky.planets.length, 7, 'Must compute Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn');
+      assert.equal(sky.planets.length, 9, 'Must compute all 9 Navagrahas including mean Rahu and Ketu');
+      const rahu = sky.planets.find((p) => p.body === 'Rahu');
+      const ketu = sky.planets.find((p) => p.body === 'Ketu');
+      assert.ok(rahu && ketu && Math.abs(((ketu.tropicalLongitudeDeg - rahu.tropicalLongitudeDeg + 360) % 360) - 180) < 0.01, 'Ketu must be exactly 180 deg opposite Rahu');
       for (const p of sky.planets) {
         assert.ok(p.siderealLongitudeDeg >= 0 && p.siderealLongitudeDeg < 360, `Invalid sidereal longitude for ${p.body}`);
         assert.ok(p.rashiNumber >= 1 && p.rashiNumber <= 12);
@@ -1600,13 +1603,29 @@ try {
       assert.ok(kWithTime.lagnaNumber >= 1 && kWithTime.lagnaNumber <= 12, 'Known birth time must return valid Lagna');
       assert.equal(kWithTime.houses.length, 12, 'Known birth time must return 12 houses');
 
-      // 4. DailySolution missing birthPlace & future DOB honesty + zero fake percentages
+      // 4. DailySolution missing birthPlace, invalid city (QZXunknown) & future DOB honesty + zero fake percentages
       const dailyNoPlace = d.getUserDailySolution({ name: 'Kiran', dob: '1995-05-15', isProfileSet: true, language: 'hi' });
       assert.equal(dailyNoPlace.isPersonalized, false, 'Missing birthPlace must NOT produce isPersonalized: true');
       assert.equal(dailyNoPlace.dayScorePercent, 0, 'Must never show artificial dayScorePercent');
+      const dailyUnknownCity = d.getUserDailySolution({ name: 'Kiran', dob: '1995-05-15', birthTime: '06:00', birthPlace: 'QZXunknown', isProfileSet: true, language: 'hi' });
+      assert.equal(dailyUnknownCity.isPersonalized, false, 'Unrecognized city QZXunknown must NOT produce isPersonalized: true');
+      assert.equal(dailyUnknownCity.dayScorePercent, 0, 'Unrecognized city must never show artificial dayScorePercent');
       const dailyFuture = d.getUserDailySolution({ name: 'Kiran', dob: '2099-01-01', birthPlace: 'Delhi', isProfileSet: true, language: 'hi' });
       assert.equal(dailyFuture.isPersonalized, false);
       assert.equal(dailyFuture.dayScorePercent, 0, 'Unpersonalized/future DOB must never show fake dayScorePercent > 0');
+
+      // 4c. Zero remaining || '12:00' fallbacks in UI/engine files & no scoreFromSeed in premiumRashifalBrain
+      for (const f of [
+        'src/components/KundaliSamadhanModal.tsx',
+        'src/utils/dailyRashifalEngine.ts',
+        'src/utils/hastRekhaEngine.ts',
+        'src/utils/vedicReportPdfEngine.ts'
+      ]) {
+        const txt = fs.readFileSync(path.resolve(f), 'utf8');
+        assert.ok(!txt.includes("|| '12:00'"), `${f} must not contain silent || '12:00' fallback`);
+      }
+      const prb = fs.readFileSync(path.resolve('src/utils/premiumRashifalBrain.ts'), 'utf8');
+      assert.ok(!prb.includes('scoreFromSeed'), 'premiumRashifalBrain must not contain artificial scoreFromSeed');
 
       // 4b. HastRekhaSection error propagation check
       const hrUi = fs.readFileSync(path.resolve('src/components/HastRekhaSection.tsx'), 'utf8');
