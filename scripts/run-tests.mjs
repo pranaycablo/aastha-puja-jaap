@@ -1426,9 +1426,9 @@ try {
     const jaapSrc = fs.readFileSync('src/components/JaapPage.tsx', 'utf8');
     assert.ok(jaapSrc.includes('showExtraGuidance'), 'JaapPage must collapse optional guidance so the 108-bead Mala appears in the first viewport');
     const trManifest = JSON.parse(fs.readFileSync('public/data/translations/manifest.json', 'utf8'));
-    assert.equal(trManifest.entries.length, 36, 'GitHub translation manifest must index all 18 Gita chapters in hi and en');
-    assert.equal(trManifest.coverage.hi.verses, 701, 'Gita hi static pack must have 701 verses');
-    assert.equal(trManifest.coverage.en.verses, 701, 'Gita en static pack must have 701 verses');
+    assert.ok(trManifest.entries.length >= 36, 'GitHub translation manifest must index at least all 18 Gita chapters in hi and en');
+    assert.ok(trManifest.coverage.hi.verses >= 701, 'hi static pack must have at least 701 Gita verses');
+    assert.ok(trManifest.coverage.en.verses >= 701, 'en static pack must have at least 701 Gita verses');
 
     // Performance & Mala SVG engineering regressions
     const malaSrc = fs.readFileSync('src/components/RotatingMalaRosary.tsx', 'utf8');

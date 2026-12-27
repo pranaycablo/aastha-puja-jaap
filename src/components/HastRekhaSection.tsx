@@ -8,6 +8,7 @@ import {
 } from '../data/hastRekhaData';
 import { UserProfile } from '../types';
 import { analyzeHands, extractPalmImageMetrics, extractCleanBwPalmLinesImage, HandScanAnalysisResult } from '../utils/hastRekhaEngine';
+import { detectHandOffline, disposeHandLandmarker } from '../utils/offlineHandLandmarker';
 import { generateHastRekhaPdfReport } from '../utils/hastRekhaPdfEngine';
 import { PalmOutlineGuideSvg, PalmLinesOverlayPreview } from './PalmScanOverlay';
 import { isPlayStoreChannel } from '../config/buildChannel';
@@ -153,6 +154,11 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
   };
 
   const [scanError, setScanError] = useState<string>('');
+  React.useEffect(() => {
+    return () => {
+      void disposeHandLandmarker();
+    };
+  }, []);
 
   // Trigger Palm Scan (Works immediately with palm photos; enriches with DOB if provided)
   const handleStartScan = async () => {
@@ -176,9 +182,27 @@ export const HastRekhaSection: React.FC<HastRekhaSectionProps> = ({
       setRightBwImage(rightBw);
       setLeftBwImage(leftBw);
 
-      // Fail fast with honest error — NEVER run a fake 2.7s scanning animation when no model is installed
+      // Genuine offline MediaPipe 21-landmark hand-presence verification (zero CDN)
+      const imgData = rightHandImage || leftHandImage;
+      let mpStatusMsg = '';
+      if (imgData && typeof Image !== 'undefined') {
+        const imgEl = await new Promise<HTMLImageElement | null>((resolve) => {
+          const el = new Image();
+          el.onload = () => resolve(el);
+          el.onerror = () => resolve(null);
+          el.src = imgData;
+        });
+        const mpRes = await detectHandOffline(imgEl);
+        mpStatusMsg = isHi ? mpRes.messageHi : mpRes.messageEn;
+      }
+
+      // Fail fast with honest error — NEVER run a fake 2.7s scanning animation or invent palm-line scores
       const anyValid = Boolean(rightMetrics?.isValidPalm || leftMetrics?.isValidPalm);
       if (!anyValid) {
+        if (mpStatusMsg) {
+          setScanError(mpStatusMsg);
+          return;
+        }
         const result = analyzeHands(rightHandImage, leftHandImage, userProfile, rightMetrics, leftMetrics);
         setAnalysisResult(result);
         return;
