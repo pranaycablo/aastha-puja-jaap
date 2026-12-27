@@ -140,52 +140,17 @@ const paypalAdapter: PaymentProviderAdapter = {
       };
     }
 
-    try {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 12000);
-      try {
-        const res = await fetch(`${BACKEND_PAYMENT_BASE_URL}/api/paypal/create-order`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            productId: request.productId,
-            currency: request.currency,
-            environment: ACTIVE_PAYMENT_ENV
-          }),
-          signal: controller.signal
-        });
-        if (!res.ok) {
-          return {
-            status: res.status === 503 ? 'unconfigured_blocked' : 'failed',
-            provider: 'paypal',
-            environment: ACTIVE_PAYMENT_ENV,
-            currency: request.currency,
-            errorCode: `PAYPAL_HTTP_${res.status}`,
-            message: 'PayPal backend order creation is unavailable or not configured.'
-          };
-        }
-        const data = (await res.json()) as { orderId?: string };
-        return {
-          status: 'pending',
-          provider: 'paypal',
-          environment: ACTIVE_PAYMENT_ENV,
-          orderId: data.orderId,
-          currency: request.currency,
-          message: 'PayPal order created; awaiting buyer approval and server capture.'
-        };
-      } finally {
-        clearTimeout(timer);
-      }
-    } catch {
-      return {
-        status: 'failed',
-        provider: 'paypal',
-        environment: ACTIVE_PAYMENT_ENV,
-        currency: request.currency,
-        errorCode: 'PAYPAL_NETWORK_ERROR',
-        message: 'Could not reach PayPal backend service.'
-      };
-    }
+    // Google Play Billing is the sole active digital payment channel on Android.
+    return {
+      status: 'unconfigured_blocked',
+      provider: 'paypal',
+      environment: ACTIVE_PAYMENT_ENV,
+      currency: request.currency,
+      errorCode: 'PAYPAL_DISABLED_PLAY_BILLING_ONLY',
+      message: request.isHi
+        ? 'Google Play Billing ही एकमात्र सक्रिय भुगतान प्रणाली है।'
+        : 'Google Play Billing is the only active payment system.'
+    };
   }
 };
 
