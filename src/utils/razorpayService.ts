@@ -8,6 +8,7 @@
  */
 
 import { getSecureJson, setSecureJson } from './secureStorage';
+import { isPlayStoreChannel } from '../config/buildChannel';
 
 export type RazorpayProductId =
   | 'kundali_19'
@@ -200,6 +201,15 @@ export async function initiateRazorpayPayment(
       saveVerifiedEntitlementToken(productId, demoResult.entitlementToken);
     }
     return demoResult;
+  }
+
+  if (isPlayStoreChannel()) {
+    return {
+      success: false,
+      error: isHi
+        ? 'Google Play संस्करण में केवल Google Play Billing ही अनुमत है।'
+        : 'Only Google Play Billing is permitted in the Play Store build.'
+    };
   }
 
   const scriptLoaded = await loadRazorpayCheckoutScript();
