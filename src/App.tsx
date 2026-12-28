@@ -736,14 +736,14 @@ export const App: React.FC = () => {
     }));
   };
 
-  const handleSelectPreferredLanguage = (langId: AppLanguageId) => {
+  const handleSelectPreferredLanguage = useCallback((langId: AppLanguageId) => {
     const meta = getAppLanguageMeta(langId);
     setUserProfile((prev) => ({
       ...prev,
       language: meta.code,
       preferredLanguage: meta.id
     }));
-  };
+  }, []);
 
   // Update user stats with automatic daily streak calculation & zero bead loss
   const handleUpdateStats = (beadsAdded: number, malasCompleted: number) => {

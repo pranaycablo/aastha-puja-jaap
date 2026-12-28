@@ -488,3 +488,21 @@ html.large-text-mode {
   .aastha-deferred-card { content-visibility: auto; contain-intrinsic-size: auto 280px; }
   .aastha-chrome-bottom { transform: translateZ(0); }
 }
+
+/* Keep the page background independent of document height on mobile.
+   With a page-sized gradient every tab change invalidates the entire layer. */
+@media (pointer: coarse) {
+  #root .aastha-canvas-bg {
+    background: #fffbf5;
+  }
+  #root .aastha-chrome-bottom button:active {
+    transform: none;
+    scale: none;
+    background-color: rgb(255 255 255 / 14%);
+    border-radius: 12px;
+  }
+  #root main [class*="shadow-"]:not(:focus-visible) {
+    --tw-shadow: 0 1px 2px rgb(120 53 15 / 9%);
+  }
+  #root main [class*="drop-shadow-"] { --tw-drop-shadow: ; }
+}
