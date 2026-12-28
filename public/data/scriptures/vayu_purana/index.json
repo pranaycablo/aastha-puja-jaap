@@ -2,8 +2,38 @@
   "id": "vayu_purana",
   "titleHi": "वायु पुराण",
   "titleEn": "Vayu Purana",
-  "chapters": [9, 50, 62, 69, 73],
-  "authenticChapters": [9, 50, 62, 69, 73],
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    50,
+    62,
+    69,
+    73
+  ],
+  "authenticChapters": [
+    9,
+    50,
+    62,
+    69,
+    73
+  ],
   "status": "partial",
-  "source": "sa.wikisource.org"
+  "source": "sa.wikisource.org",
+  "edition": "Sanskrit Wikisource (Purvardham)",
+  "license": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "totalChapters": 19,
+  "totalVerses": 3044
 }
