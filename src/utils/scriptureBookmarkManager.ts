@@ -9,6 +9,7 @@ export interface ScriptureBookmark {
   bookTitle: string;
   categoryKey: string;
   chapterIndex: number;
+  chapterNumber?: number;
   chapterTitle: string;
   sectionIndex: number;
   verseRange: string;

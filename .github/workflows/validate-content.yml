@@ -6,6 +6,7 @@ on:
       - 'public/data/**'
       - 'scripts/generate-content-manifest.mjs'
       - 'scripts/validate-github-content.mjs'
+      - 'scripts/check-book-sync.mjs'
   pull_request:
     paths:
       - 'public/data/**'
@@ -24,6 +25,7 @@ jobs:
 
       - name: Validate scripture JSONs and manifest integrity
         run: |
+          node scripts/check-book-sync.mjs
           node scripts/validate-github-content.mjs
           node -e "
             const fs = require('fs');

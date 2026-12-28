@@ -17,7 +17,7 @@ import { AdMobNativeCard } from './AdMobNativeCard';
 import { DivineDeityDarshanCard } from './DivineDeityDarshanCard';
 import { EbookDakshinaDownloadModal } from './EbookDakshinaDownloadModal';
 import { cloudScriptureLoader } from '../utils/cloudScriptureLoader';
-import { GITHUB_CONTENT_REPO_BASE } from '../utils/contentManifestService';
+import { getCachedManifest, loadBundledCatalog, refreshManifestIfStale } from '../utils/contentManifestService';
 import { admobService, hasActiveAdFreePass, grantTemporaryAdFreePass, revokeAdFreePass } from '../utils/admobService';
 import { translateTextOnDemand, getCachedTranslation } from '../utils/liveTranslator';
 import { computeSha256Hex, loadStaticChapterTranslation, type StaticChapterTranslationRecord } from '../utils/staticTranslationLoader';
@@ -78,6 +78,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   const [activeCategoryKey, setActiveCategoryKey] = useState<string>('epics');
   const [selectedBookId, setSelectedBookId] = useState<string>('gita_complete');
   const [selectedChapterIndex, setSelectedChapterIndex] = useState<number>(0);
+  const resumeNumber = useRef<{book:string; number:number} | null>(null);
   const [isBookListOpen, setIsBookListOpen] = useState<boolean>(false);
 
   // 2. Reader Mode: Automatically syncs with user's chosen primary language
@@ -171,7 +172,8 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       setActiveBookmark(bm);
 
       if (bm) {
-        setSelectedChapterIndex(bm.chapterIndex);
+        resumeNumber.current = bm.chapterNumber ? { book: bm.bookId, number: bm.chapterNumber } : null;
+      setSelectedChapterIndex(bm.chapterIndex);
         setTimeout(() => {
           const key = `section-${bm.sectionIndex}`;
           const el = sectionRefs.current[key];
@@ -193,6 +195,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     const bm = scriptureBookmarkManager.getBookmark(selectedBookId);
     setActiveBookmark(bm);
     if (bm) {
+      resumeNumber.current = bm.chapterNumber ? { book: bm.bookId, number: bm.chapterNumber } : null;
       setSelectedChapterIndex(bm.chapterIndex);
       setTimeout(() => {
         const key = `section-${bm.sectionIndex}`;
@@ -218,13 +221,50 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     setTimeout(() => setToastMessage(null), 3800);
   };
 
+  const [catalog, setCatalog] = useState(getCachedManifest);
+  useEffect(() => {
+    if (!isOpen) return;
+    let alive = true;
+    loadBundledCatalog().then(next => { if (alive && next) setCatalog(prev => prev || next); });
+    const sync = () => {
+      if (!document.hidden && navigator.onLine) refreshManifestIfStale().then(next => {
+        if (alive && next) setCatalog(next);
+      });
+    };
+    sync();
+    const timer = window.setInterval(sync, 6 * 60 * 60 * 1000);
+    window.addEventListener('online', sync);
+    document.addEventListener('visibilitychange', sync);
+    return () => {
+      alive = false;
+      window.clearInterval(timer);
+      window.removeEventListener('online', sync);
+      document.removeEventListener('visibilitychange', sync);
+    };
+  }, [isOpen]);
+  const categories = useMemo(() => {
+    const extra: ScriptureBook[] = (catalog?.books || [])
+      .filter(b => !getScriptureBookById(b.contentId) && b.chapters.some(c => c.status === 'available'))
+      .map(b => ({
+        id: b.contentId, titleHi: b.title, titleEn: b.title, categoryKey: 'library_updates',
+        descriptionHi: '', descriptionEn: '', icon: '📖', badge: 'ग्रंथ',
+        chapters: b.chapters.filter(c => c.status === 'available').map(c => ({
+          chapterIndex: c.chapterNum, chapterTitleHi: 'अध्याय ' + c.chapterNum,
+          chapterTitleEn: 'Chapter ' + c.chapterNum, totalVersesText: '', sections: []
+        }))
+      }));
+    return extra.length ? [...SCRIPTURE_CANON_CATEGORIES, { key:'library_updates',
+      nameHi:'अतिरिक्त ग्रंथ', nameEn:'Additional books', icon:'📚', books:extra,
+      descriptionHi:'', descriptionEn:'' }] : SCRIPTURE_CANON_CATEGORIES;
+  }, [catalog]);
+
   // Resolve current active category
   const currentCategory = useMemo(() => {
     return (
-      SCRIPTURE_CANON_CATEGORIES.find((c) => c.key === activeCategoryKey) ||
+      categories.find((c) => c.key === activeCategoryKey) ||
       SCRIPTURE_CANON_CATEGORIES[4] // default to Epics
     );
-  }, [activeCategoryKey]);
+  }, [activeCategoryKey, categories]);
 
   // Resolve current active book
   const currentBook: ScriptureBook = useMemo(() => {
@@ -258,33 +298,8 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     };
   }, [isBookListOpen]);
 
-  // Cloud index.json chapter numbers for books with additional chapters on GitHub
-  const [cloudChapterNums, setCloudChapterNums] = useState<number[] | null>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-    const controller = new AbortController();
-    const timeoutId = window.setTimeout(() => controller.abort(), 6000);
-    setCloudChapterNums(null);
-    const localIdxUrl = `/data/scriptures/${currentBook.id}/index.json`;
-    const ghIdxUrl = `${GITHUB_CONTENT_REPO_BASE}/public/data/scriptures/${currentBook.id}/index.json`;
-    fetch(localIdxUrl, { signal: controller.signal })
-      .then((r) => (r.ok ? r.json() : fetch(ghIdxUrl, { signal: controller.signal }).then((gr) => (gr.ok ? gr.json() : null))))
-      .then((idxData) => {
-        if (!cancelled && idxData && Array.isArray(idxData.chapters) && idxData.chapters.length > 0) {
-          setCloudChapterNums(idxData.chapters);
-        }
-      })
-      .catch(() => {})
-      .finally(() => {
-        window.clearTimeout(timeoutId);
-      });
-    return () => {
-      cancelled = true;
-      window.clearTimeout(timeoutId);
-      controller.abort();
-    };
-  }, [currentBook.id]);
+  const cloudChapterNums = useMemo(() => catalog?.books.find(b => b.contentId === currentBook.id)
+    ?.chapters.filter(c => c.status === 'available').map(c => c.chapterNum), [catalog, currentBook.id]);
 
   // Resolve current chapters
   const availableChapters: ScriptureChapter[] = useMemo(() => {
@@ -406,8 +421,9 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       ];
     };
     const finalBase = resolveBaseChapters();
-    if (cloudChapterNums && cloudChapterNums.length > finalBase.length) {
-      return cloudChapterNums.map((chNum) => {
+    if (cloudChapterNums?.length) {
+      const numbers = Array.from(new Set([...finalBase.map(c => c.chapterIndex), ...cloudChapterNums])).sort((a,b) => a-b);
+      return numbers.map((chNum) => {
         const existing = finalBase.find((c) => c.chapterIndex === chNum);
         if (existing) return existing;
         const isVedaMandal = currentBook.id === 'rigveda_complete';
@@ -424,7 +440,16 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   }, [currentBook, cloudChapterNums]);
 
   // Active Chapter
-  const safeChapterIndex = Math.min(
+  const lastReading = React.useRef<{book:string; index:number; number:number; chapters:ScriptureChapter[]} | null>(null);
+  const last = lastReading.current;
+  const keepNumber = last?.book === currentBook.id && last.index === selectedChapterIndex &&
+    last.chapters !== availableChapters ? last.number : undefined;
+  const requestedNumber = resumeNumber.current?.book === currentBook.id ? resumeNumber.current.number : keepNumber;
+  const matchedIndex = requestedNumber == null ? -1 : availableChapters.findIndex(c => c.chapterIndex === requestedNumber);
+  const bookmarkIndex = activeBookmark?.chapterNumber
+    ? availableChapters.findIndex(c => c.chapterIndex === activeBookmark.chapterNumber)
+    : activeBookmark?.chapterIndex ?? -1;
+  const safeChapterIndex = matchedIndex >= 0 ? matchedIndex : Math.min(
     selectedChapterIndex,
     Math.max(0, availableChapters.length - 1)
   );
@@ -432,9 +457,16 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   const [loadedChapter, setLoadedChapter] = useState<ScriptureChapter | null>(null);
   const [isLoadingCloudChapter, setIsLoadingCloudChapter] = useState<boolean>(false);
   const [cloudLoadError, setCloudLoadError] = useState<boolean>(false);
+  React.useLayoutEffect(() => {
+    const chapter = availableChapters[safeChapterIndex];
+    if (chapter) lastReading.current = {book:currentBook.id, index:safeChapterIndex, number:chapter.chapterIndex, chapters:availableChapters};
+    if (matchedIndex >= 0) resumeNumber.current = null;
+    if (matchedIndex >= 0 && matchedIndex !== selectedChapterIndex) setSelectedChapterIndex(matchedIndex);
+  }, [currentBook.id, availableChapters, safeChapterIndex, selectedChapterIndex, matchedIndex]);
   const [cloudRetryTick, setCloudRetryTick] = useState<number>(0);
 
   useEffect(() => {
+    if (!isOpen) return;
     let isCancelled = false;
     const bundledFallback = availableChapters[safeChapterIndex];
     const targetChapterNum = bundledFallback?.chapterIndex || (safeChapterIndex + 1);
@@ -444,19 +476,14 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     const cached = cloudScriptureLoader.getCachedChapter(currentBook.id, targetChapterNum);
     if (cached) {
       setLoadedChapter(cached);
-      setIsLoadingCloudChapter(false);
-      return;
-    }
-
-    // 2. Set bundledFallback immediately as instant preview so UI is never blank
-    if (bundledFallback && bundledFallback.sections && bundledFallback.sections.length > 0) {
+    } else if (bundledFallback && bundledFallback.sections && bundledFallback.sections.length > 0) {
       setLoadedChapter(bundledFallback);
     } else {
       setLoadedChapter(null);
     }
 
     // 3. Cloud / Local asset fetch on user demand only
-    setIsLoadingCloudChapter(true);
+    setIsLoadingCloudChapter(!cached);
     cloudScriptureLoader
       .loadChapter(currentBook.id, targetChapterNum, bundledFallback)
       .then((data) => {
@@ -469,6 +496,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       .catch((err) => {
         if (!isCancelled) {
           setIsLoadingCloudChapter(false);
+          if (cached) { setLoadedChapter(cached); return; }
           if (bundledFallback && bundledFallback.sections && bundledFallback.sections.length > 0) {
             setLoadedChapter(bundledFallback);
           } else {
@@ -482,7 +510,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     return () => {
       isCancelled = true;
     };
-  }, [currentBook.id, safeChapterIndex, availableChapters, cloudRetryTick]);
+  }, [currentBook.id, safeChapterIndex, availableChapters, cloudRetryTick, catalog, isOpen]);
 
   const currentChapter = loadedChapter || availableChapters[safeChapterIndex] || availableChapters[0];
 
@@ -637,6 +665,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       bookTitle: currentBook.titleHi,
       categoryKey: activeCategoryKey,
       chapterIndex: safeChapterIndex,
+      chapterNumber: availableChapters[safeChapterIndex]?.chapterIndex,
       chapterTitle: currentChapter.chapterTitleHi,
       sectionIndex,
       verseRange,
@@ -657,8 +686,9 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     if (!activeBookmark) return;
 
     // If bookmark is in a different chapter, switch chapter first
-    if (activeBookmark.chapterIndex !== safeChapterIndex) {
-      setSelectedChapterIndex(activeBookmark.chapterIndex);
+    if (bookmarkIndex < 0) return;
+    if (bookmarkIndex !== safeChapterIndex) {
+      setSelectedChapterIndex(bookmarkIndex);
     }
 
     setTimeout(() => {
@@ -883,7 +913,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           <div className="bg-white border border-orange-200 rounded-2xl p-2 space-y-2 shadow-md animate-fadeIn">
             {/* Category Filter Grid */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
-              {SCRIPTURE_CANON_CATEGORIES.map((cat) => {
+              {categories.map((cat) => {
                 const isCatActive = cat.key === activeCategoryKey;
                 return (
                   <button
@@ -955,7 +985,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           <span className="text-xs font-bold text-orange-950">{isHi ? 'अध्याय/खण्ड:' : 'Chapter:'}</span>
           <select
             value={safeChapterIndex}
-            onChange={(e) => setSelectedChapterIndex(Number(e.target.value))}
+            onChange={(e) => { resumeNumber.current = null; setSelectedChapterIndex(Number(e.target.value)); }}
             className="bg-white border border-orange-300 text-orange-950 font-bold text-xs rounded-xl px-2.5 py-1 focus:outline-none focus:ring-1 focus:ring-amber-500 shadow-2xs max-w-[200px] truncate"
           >
             {availableChapters.map((ch, idx) => (
@@ -1112,7 +1142,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
           const isSectionBookmarked =
             activeBookmark &&
             activeBookmark.bookId === currentBook.id &&
-            activeBookmark.chapterIndex === safeChapterIndex &&
+            bookmarkIndex === safeChapterIndex &&
             activeBookmark.sectionIndex === section.sectionIndex;
 
           return (
@@ -1180,7 +1210,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                   const isThisShlokaBookmarked = Boolean(
                     activeBookmark &&
                     activeBookmark.bookId === currentBook.id &&
-                    activeBookmark.chapterIndex === safeChapterIndex &&
+                    bookmarkIndex === safeChapterIndex &&
                     activeBookmark.sectionIndex === section.sectionIndex &&
                     (activeBookmark.shlokaNum ? activeBookmark.shlokaNum === verse.shlokaNum : vIdx === 0)
                   );

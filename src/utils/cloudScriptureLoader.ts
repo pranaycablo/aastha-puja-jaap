@@ -29,17 +29,6 @@ export interface CachedContentMeta {
   status: 'valid' | 'corrupted';
 }
 
-function getCacheMeta(contentId: string): CachedContentMeta | null {
-  try {
-    const raw = localStorage.getItem(CACHE_META_KEY);
-    if (!raw) return null;
-    const map = JSON.parse(raw) as Record<string, CachedContentMeta>;
-    return map[contentId] || null;
-  } catch {
-    return null;
-  }
-}
-
 function recordCacheMeta(meta: CachedContentMeta): void {
   try {
     const raw = localStorage.getItem(CACHE_META_KEY);
@@ -177,15 +166,18 @@ export class CloudScriptureLoader {
   ): Promise<ScriptureChapter> {
     const key = this.getCacheKey(bookId, chapterNum);
     const cached = this.getCachedChapter(bookId, chapterNum);
-    if (cached) return cached;
+    const expected = getChapterManifestEntry(bookId, chapterNum)?.sha256;
+    if (cached && (!expected || (cached as any).sourceSha256 === expected ||
+        (typeof navigator !== 'undefined' && !navigator.onLine))) return cached;
+    const flightKey = key + ':' + (expected || 'local');
 
-    const existingFlight = IN_FLIGHT_CHAPTERS.get(key);
+    const existingFlight = IN_FLIGHT_CHAPTERS.get(flightKey);
     if (existingFlight) return existingFlight;
 
     const loadPromise = this.fetchAndCacheChapter(key, bookId, chapterNum, bundledFallback).finally(() => {
-      IN_FLIGHT_CHAPTERS.delete(key);
+      IN_FLIGHT_CHAPTERS.delete(flightKey);
     });
-    IN_FLIGHT_CHAPTERS.set(key, loadPromise);
+    IN_FLIGHT_CHAPTERS.set(flightKey, loadPromise);
     return loadPromise;
   }
 
@@ -202,15 +194,12 @@ export class CloudScriptureLoader {
     // Lazily refresh SHA-256 manifest (6h TTL, non-blocking) so integrity verification stays active
     refreshManifestIfStale().catch(() => {});
 
-    const contentId = `${bookId}:chapter:${chapterNum}`;
     const manifestEntry = getChapterManifestEntry(bookId, chapterNum);
-    const cachedMeta = getCacheMeta(contentId);
     const isOnline = typeof navigator === 'undefined' ? true : navigator.onLine;
-    const idbCached = await idbGet(key);
+    const idbCached = this.getCachedChapter(bookId, chapterNum) || await idbGet(key);
     const isCacheFresh =
       !manifestEntry?.sha256 ||
-      !cachedMeta?.sha256 ||
-      cachedMeta.sha256 === manifestEntry.sha256;
+      (idbCached as any)?.sourceSha256 === manifestEntry.sha256;
 
     if (idbCached && Array.isArray(idbCached.sections) && idbCached.sections.length > 0 && (isCacheFresh || !isOnline)) {
       setMemoryCache(key, idbCached);
@@ -250,8 +239,16 @@ export class CloudScriptureLoader {
       // Check local bundled APK/public asset FIRST (0ms instant load), verifying JSON content-type
       // so SPA fallback index.html (200 OK text/html) never skips GitHub/Wikisource!
       let response: Response | null = await fetch(localUrl).catch(() => null);
+      let localDigest: string | null = null;
+      if (isOnline && manifestEntry && response?.ok) {
+        const localText = await response.text();
+        localDigest = await sha256Hex(localText.replace(/\r\n/g, '\n'));
+        response = localDigest === manifestEntry.sha256
+          ? new Response(localText, {headers: {'content-type':'application/json'}}) : null;
+      }
       const localCt = response?.headers.get('content-type') || '';
       if ((!response || !response.ok || localCt.includes('text/html')) && isOnline) {
+        localDigest = null;
         response = await fetchFromGitHub();
       }
 
@@ -265,8 +262,8 @@ export class CloudScriptureLoader {
           if (utf8Bytes <= MAX_CHAPTER_BYTES) {
             const manifestEntry = getChapterManifestEntry(bookId, chapterNum);
             const normalizedForHash = rawText.replace(/\r\n/g, '\n');
-            const computedHash = manifestEntry?.sha256 ? await sha256Hex(normalizedForHash) : null;
-            if (manifestEntry?.sha256 && computedHash && computedHash !== manifestEntry.sha256) {
+            const computedHash = manifestEntry?.sha256 ? localDigest ?? await sha256Hex(normalizedForHash) : null;
+            if (manifestEntry?.sha256 && computedHash !== manifestEntry.sha256) {
               console.warn(`[cloudScriptureLoader] SHA-256 mismatch for ${bookId} ch ${chapterNum}`);
               throw new Error('CONTENT_INTEGRITY_MISMATCH');
             }
@@ -310,6 +307,9 @@ export class CloudScriptureLoader {
               };
             }
             if (chapterData && Array.isArray(chapterData.sections) && chapterData.sections.length > 0) {
+              if (computedHash) Object.assign(chapterData, { sourceSha256: computedHash });
+              if (getChapterManifestEntry(bookId, chapterNum)?.sha256 !== manifestEntry?.sha256)
+                throw new Error('CONTENT_INTEGRITY_MISMATCH');
               this.saveToCache(bookId, chapterNum, chapterData);
               recordCacheMeta({
                 contentId: `${bookId}:chapter:${chapterNum}`,
@@ -327,7 +327,7 @@ export class CloudScriptureLoader {
         }
       }
 
-      if (isOnline) {
+      if (isOnline && !manifestEntry) {
         const wikisourceChapter = await fetchChapterFromWikisource(bookId, chapterNum);
         if (wikisourceChapter && wikisourceChapter.sections.length > 0) {
           this.saveToCache(bookId, chapterNum, wikisourceChapter);
@@ -341,6 +341,7 @@ export class CloudScriptureLoader {
         return idbCached;
       }
     } catch (e) {
+      if (idbCached?.sections?.length) return idbCached;
       // Never swallow SHA-256 integrity mismatch into a silent fallback
       if (e instanceof Error && e.message === 'CONTENT_INTEGRITY_MISMATCH') {
         throw e;
@@ -349,7 +350,7 @@ export class CloudScriptureLoader {
     }
 
     // Return bundled fallback WITHOUT poisoning permanent IndexedDB/localStorage cache
-    if (bundledFallback) {
+    if (bundledFallback?.sections?.length) {
       return bundledFallback;
     }
 

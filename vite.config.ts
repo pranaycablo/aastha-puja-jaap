@@ -42,11 +42,7 @@ function pruneCloudChaptersPlugin(): Plugin {
           }
         }
       }
-      // Remove unused local copy of content-manifest.json (always fetched fresh from GitHub Raw CDN)
-      const localManifest = path.resolve(__dirname, 'dist/data/content-manifest.json');
-      if (fs.existsSync(localManifest)) {
-        fs.unlinkSync(localManifest);
-      }
+      // Preserve the small catalog for offline chapter selection.
       // Keep only gita_complete (hi & en) + manifest.json offline in dist/data/translations/
       // Remaining 983 chapters stay in public/data/translations/ & load on-demand from GitHub with SHA-256 verification.
       const trRoot = path.resolve(__dirname, 'dist/data/translations');

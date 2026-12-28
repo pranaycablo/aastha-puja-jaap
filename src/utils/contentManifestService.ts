@@ -75,13 +75,26 @@ export async function sha256Hex(input: string): Promise<string | null> {
   }
 }
 
+let memory: ContentManifest | null = null;
+function validIndex(m: ContentManifest): boolean {
+  return m?.schemaVersion === 1 && Array.isArray(m.books) && m.books.length > 0 &&
+    m.books.length === m.summary?.totalBooks &&
+    new Set(m.books.map(b => b.contentId)).size === m.books.length &&
+    m.books.every(b => isSafeContentId(b.contentId) && typeof b.title === 'string' &&
+      Array.isArray(b.chapters) && b.chapters.length === b.chapterCount &&
+      b.chapters.every((c, i) => Number.isSafeInteger(c.chapterNum) &&
+        c.chapterNum > (i ? b.chapters[i-1].chapterNum : 0) && /^[a-f0-9]{64}$/.test(c.sha256))) &&
+    m.books.reduce((n,b) => n + b.chapters.length,0) === m.summary.totalChapterFiles;
+}
+
 export function getCachedManifest(): ContentManifest | null {
   try {
+    if (memory) return memory;
     const raw = localStorage.getItem(MANIFEST_CACHE_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as { fetchedAt: number; data: ContentManifest };
-    if (parsed?.data?.books && Array.isArray(parsed.data.books)) {
-      return parsed.data;
+    if (validIndex(parsed.data)) {
+      return memory = parsed.data;
     }
     return null;
   } catch {
@@ -89,20 +102,35 @@ export function getCachedManifest(): ContentManifest | null {
   }
 }
 
+export async function loadBundledCatalog(): Promise<ContentManifest | null> {
+  if (getCachedManifest()) return memory;
+  try {
+    const res = await fetch('/data/content-manifest.json');
+    if (res.ok) {
+      const data = await res.json();
+      if (!memory && validIndex(data)) memory = data;
+    }
+  } catch { /* Older installations still have the embedded canon. */ }
+  return memory;
+}
+
 let inFlightRefreshPromise: Promise<ContentManifest | null> | null = null;
 const MAX_VERSION_BYTES = 16 * 1024;
-const MAX_MANIFEST_BYTES = 2 * 1024 * 1024;
+const MAX_MANIFEST_BYTES = 8 * 1024 * 1024;
 
 export async function refreshManifestIfStale(force = false): Promise<ContentManifest | null> {
   if (inFlightRefreshPromise) return inFlightRefreshPromise;
   inFlightRefreshPromise = (async () => {
     try {
-      const rawMeta = localStorage.getItem(VERSION_CACHE_KEY);
+      let rawMeta = localStorage.getItem(VERSION_CACHE_KEY);
+      if (rawMeta) {
+        try { JSON.parse(rawMeta); } catch { rawMeta = null; }
+      }
       const cachedVersion = rawMeta
         ? (JSON.parse(rawMeta) as { fetchedAt: number; data: ContentVersionInfo })
         : null;
 
-      if (!force && cachedVersion && Date.now() - cachedVersion.fetchedAt < REFRESH_INTERVAL_MS) {
+      if (!force && cachedVersion && getCachedManifest() && Date.now() - cachedVersion.fetchedAt < REFRESH_INTERVAL_MS) {
         return getCachedManifest();
       }
 
@@ -148,29 +176,27 @@ export async function refreshManifestIfStale(force = false): Promise<ContentMani
         const manifestText = await mRes.text();
         if (manifestText.length > MAX_MANIFEST_BYTES) return existingManifest;
         const digest = await sha256Hex(manifestText);
-        if (digest && remoteVersion.manifestSha256 && digest !== remoteVersion.manifestSha256) {
+        if (!digest || digest !== remoteVersion.manifestSha256) {
           console.warn('[contentManifestService] Manifest SHA-256 mismatch — keeping cached manifest');
           return existingManifest;
         }
         const manifest = JSON.parse(manifestText) as ContentManifest;
-        localStorage.setItem(
-          VERSION_CACHE_KEY,
-          JSON.stringify({ fetchedAt: Date.now(), data: remoteVersion })
-        );
-        localStorage.setItem(
-          MANIFEST_CACHE_KEY,
-          JSON.stringify({ fetchedAt: Date.now(), data: manifest })
-        );
+        if (!validIndex(manifest) || manifest.summary.totalBooks !== remoteVersion.totalBooks ||
+            manifest.summary.totalChapterFiles !== remoteVersion.totalChapterFiles) return existingManifest;
+        memory = manifest;
+        // Never mark the version as current before its catalog is durable.
+        try {
+          localStorage.setItem(MANIFEST_CACHE_KEY, JSON.stringify({ fetchedAt: Date.now(), data: manifest }));
+          localStorage.setItem(VERSION_CACHE_KEY, JSON.stringify({ fetchedAt: Date.now(), data: remoteVersion }));
+        } catch { /* Keep the verified index in memory if storage is full. */ }
         return manifest;
       } finally {
         clearTimeout(manTimer);
       }
     } catch {
       return getCachedManifest();
-    } finally {
-      inFlightRefreshPromise = null;
     }
-  })();
+  })().finally(() => { inFlightRefreshPromise = null; });
   return inFlightRefreshPromise;
 }
 

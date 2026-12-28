@@ -29,6 +29,7 @@ await build({
       export * from './src/utils/admobService.ts';
       export * from './src/utils/razorpayService.ts';
       export * from './src/utils/cloudScriptureLoader.ts';
+      export * from './src/utils/contentManifestService.ts';
       export * from './src/utils/startupCoordinator.ts';
       export * from './src/utils/adBrain.ts';
       export * from './src/utils/cloudImageLoader.ts';
@@ -663,6 +664,46 @@ try {
     assert.ok(versionObj.totalChapterFiles >= 475);
   });
 
+  await test('Reader refreshes cached and bundled chapters, keeps last good text on corruption', async () => {
+    const oldFetch = globalThis.fetch;
+    const previous = Object.getOwnPropertyDescriptor(navigator, 'onLine');
+    Object.defineProperty(navigator, 'onLine', { value: true, configurable: true });
+    const chapter = title => JSON.stringify({title, sections:[{content:title}]});
+    let raw = chapter('initial'), bad = false, requests = 0;
+    const book = 'sync_test';
+    try {
+      globalThis.fetch = async url => {
+        const index = JSON.stringify({schemaVersion:1,summary:{totalBooks:1,totalChapterFiles:1},
+          books:[{contentId:book,title:book,chapterCount:1,chapters:[{chapterNum:1,sha256:await mod.sha256Hex(raw),status:'available'}]}]});
+        if (url.endsWith('content-version.json')) {
+          requests++;
+          return Response.json({totalBooks:1,totalChapterFiles:1,manifestSha256:await mod.sha256Hex(index)});
+        }
+        if (url.endsWith('content-manifest.json')) return new Response(index);
+        if (url.startsWith('/')) return new Response(chapter('initial'));
+        return new Response(bad ? 'corrupt' : raw);
+      };
+      const load = () => mod.cloudScriptureLoader.loadChapter(book,1);
+      await mod.refreshManifestIfStale(true);
+      assert.equal((await load()).title,'initial');
+      await mod.refreshManifestIfStale();
+      assert.equal(requests,1);
+      raw = chapter('updated');
+      await mod.refreshManifestIfStale(true);
+      assert.equal((await load()).title,'updated');
+      raw = chapter('newest');
+      bad = true;
+      await mod.refreshManifestIfStale(true);
+      assert.equal((await load()).title,'updated');
+      bad = false;
+      assert.equal((await load()).title,'newest');
+    } finally {
+      globalThis.fetch = oldFetch;
+      if (previous) Object.defineProperty(navigator,'onLine',previous);
+      else delete navigator.onLine;
+    }
+  });
+
   await test('Worker rejects untrusted Origin and invalid targetLang on /api/translate', async () => {
     const workerMod = await import(`file:///${path.resolve('backend/src/worker.js').replace(/\\/g, '/')}`);
     const worker = workerMod.default;
@@ -1279,7 +1320,7 @@ try {
     // APK optimization
     assert.ok(viteCfg.includes('CLOUD_ONLY_CH1') && viteCfg.includes('mahabharata'), 'vite.config.ts must prune large origin/main chapter_1 JSONs from dist/');
     assert.ok(viteCfg.includes('UNUSED_ROOT_PNGS') && viteCfg.includes('hands_cropped_test.png'), 'vite.config.ts must prune duplicate/unused root PNGs from dist/');
-    assert.ok(viteCfg.includes("dist/data/content-manifest.json"), 'vite.config.ts must prune unused local manifest from dist/');
+    assert.ok(reader.includes('loadBundledCatalog') && !viteCfg.includes('unlinkSync(localManifest)'), 'Offline reader needs the chapter catalog in the APK');
 
     // Fake/silent P0 fixes
     assert.ok(mandir.includes('प्रतीकात्मक संकल्प पत्र (अ-वित्तीय)'), 'MandirLiveDarshanModal must clearly mark offering symbolic');
