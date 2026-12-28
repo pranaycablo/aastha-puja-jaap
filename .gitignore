@@ -45,3 +45,7 @@ android/app/google-services.json
 *.apk
 *.aab
 !Aastha-Puja-Jaap-v2.6-FINAL-GOLDEN.apk
+
+*.dpapi
+*.pfx
+*.bundle

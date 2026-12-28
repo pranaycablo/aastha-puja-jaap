@@ -482,3 +482,9 @@ html.large-text-mode {
     transition-duration: 0s !important;
   }
 }
+
+/* Only defer self-contained cards, never modal ancestors. */
+@media (pointer: coarse) {
+  .aastha-deferred-card { content-visibility: auto; contain-intrinsic-size: auto 280px; }
+  .aastha-chrome-bottom { transform: translateZ(0); }
+}

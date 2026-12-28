@@ -115,6 +115,13 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
     return () => observer.disconnect();
   }, [deferredSearchQuery, masterCategory, selectedDeity, activeTab]);
 
+  useEffect(() => {
+    const stop = () => {
+      if (previewingId) { ttsEngine.stop(); setPreviewingId(null); }
+    };
+    window.addEventListener('aastha:close-overlays',stop);
+    return () => window.removeEventListener('aastha:close-overlays',stop);
+  }, [previewingId]);
   // Stop TTS speech on unmount
   useEffect(() => {
     return () => {
@@ -295,9 +302,9 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
       setPreviewingId(id);
       const targetMantra = allMantras.find((m) => m.id === id);
       ttsEngine.speakMantra(text, {
-        lang: language,
+        lang: /[\u0900-\u097f]/.test(text) ? 'hi' : language,
         isCustom: targetMantra?.isCustom,
-        withDevotionalMusic: true,
+        withDevotionalMusic: false,
         devotionalMusicMode:
           targetMantra?.category === 'chalisa'
             ? 'chalisa_dhun'
@@ -943,6 +950,10 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                       </div>
                     )}
 
+                    <button type="button" onClick={() => handleTestVoice(item.id, item.text)}
+                      aria-pressed={previewingId===item.id} className="mt-2 px-4 min-h-[44px] font-bold rounded-xl bg-orange-100 text-orange-950 text-sm">
+                      {previewingId===item.id ? (isHi?'रोकें':'Stop') : (isHi?'मंत्र सुनें':'Listen to mantra')}
+                    </button>
                     {/* Actions Row */}
                     <div className="flex items-center justify-between gap-2 mt-2 pt-2 border-t border-orange-100 text-xs">
                       <button

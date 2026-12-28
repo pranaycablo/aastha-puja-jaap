@@ -533,6 +533,10 @@ export const AajKaDinModal: React.FC<AajKaDinModalProps> = ({
             <p data-no-translit="true" className="text-sm font-bold font-sanskrit text-amber-950 text-center bg-white/90 p-2.5 rounded-xl border border-orange-200 shadow-inner">
               {guidance.todaysMantraTextHi}
             </p>
+            <button type="button" onClick={handleToggleVoice} aria-pressed={isPlayingMantra}
+              className="my-2 px-4 min-h-[44px] font-bold rounded-xl bg-orange-50 text-orange-950 text-sm">
+              {isPlayingMantra ? (isHi?'रोकें':'Stop') : (isHi?'मंत्र सुनें':'Listen to mantra')}
+            </button>
 
             <button
               type="button"

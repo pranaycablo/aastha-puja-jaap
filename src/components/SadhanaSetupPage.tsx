@@ -259,7 +259,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       ttsEngine.speakMantra(mantra.text, {
         volume: voiceVolume,
         rate: speechSpeed,
-        lang: language,
+        lang: /[\u0900-\u097f]/.test(mantra.text) ? 'hi' : language,
         onEnd: () => setIsPlayingTestVoice(false),
         onError: () => setIsPlayingTestVoice(false)
       });
@@ -298,6 +298,10 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
         </button>
       </div>
 
+      <button type="button" onClick={handleTestVoice} aria-pressed={isPlayingTestVoice}
+        className="mb-3 w-full min-h-[44px] font-bold rounded-xl bg-orange-100 text-orange-950 text-sm">
+        {isPlayingTestVoice ? (language==='hi'?'रोकें':'Stop') : (language==='hi'?'चुना हुआ मंत्र सुनें':'Listen to selected mantra')}
+      </button>
       {/* 0. SADHAK PROFILE CARD & SETUP */}
       <div className="bg-gradient-to-r from-amber-100/90 via-orange-100/80 to-amber-100/90 border-2 border-orange-300 rounded-3xl p-3.5 sm:p-4 shadow-sm mb-3.5">
         <div className="flex items-center justify-between border-b border-orange-200 pb-2 mb-2.5">
@@ -481,7 +485,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </button>
 
       {/* Selected Mantra Banner */}
-      <div className="bg-gradient-to-r from-orange-50 via-amber-50 to-orange-50 border-2 border-orange-300 rounded-3xl p-4 shadow-sm mb-4 text-center">
+      <div className="aastha-deferred-card bg-gradient-to-r from-orange-50 via-amber-50 to-orange-50 border-2 border-orange-300 rounded-3xl p-4 shadow-sm mb-4 text-center">
         <span className="text-xs font-bold text-orange-800 uppercase tracking-wider block mb-1">
           {language === 'hi' ? 'जाप हेतु निर्धारित सिद्ध मंत्र' : 'Mantra Chosen for Chanting'}
         </span>
@@ -494,7 +498,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </div>
 
       {/* 1. MALA TARGET SECTION */}
-      <div className="bg-white border border-orange-200 rounded-2xl p-3.5 shadow-2xs mb-3">
+      <div className="aastha-deferred-card bg-white border border-orange-200 rounded-2xl p-3.5 shadow-2xs mb-3">
         <div className="flex items-center justify-between mb-2">
           <h4 className="text-xs font-bold uppercase tracking-wider text-orange-950 flex items-center gap-1.5">
             <Sliders className="w-4 h-4 text-orange-600" />
@@ -549,7 +553,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </div>
 
       {/* 2. COUNTING MODE SELECTION */}
-      <div className="bg-white border border-orange-200 rounded-2xl p-3.5 shadow-2xs mb-3">
+      <div className="aastha-deferred-card bg-white border border-orange-200 rounded-2xl p-3.5 shadow-2xs mb-3">
         <h4 className="text-xs font-bold uppercase tracking-wider text-orange-950 mb-2 flex items-center gap-1.5">
           <Touchpad className="w-4 h-4 text-orange-600" />
           <span>{language === 'hi' ? 'जाप विधि:' : 'Counting Mode:'}</span>
@@ -627,7 +631,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </div>
 
       {/* 3. VOLUMES & SOUND SELECTION */}
-      <div className="bg-white border border-orange-200 rounded-2xl p-3.5 shadow-2xs mb-3 space-y-3">
+      <div className="aastha-deferred-card bg-white border border-orange-200 rounded-2xl p-3.5 shadow-2xs mb-3 space-y-3">
         <div className="flex items-center justify-between">
           <h4 className="text-xs font-bold uppercase tracking-wider text-orange-950 flex items-center gap-1.5">
             <Volume2 className="w-4 h-4 text-orange-600" />
@@ -774,7 +778,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </div>
 
       {/* 4. MALA BEAD STYLE & SACRED AMBIENCE */}
-      <div className="bg-white border-2 border-orange-200 rounded-3xl p-4 shadow-sm mb-4 space-y-3">
+      <div className="aastha-deferred-card bg-white border-2 border-orange-200 rounded-3xl p-4 shadow-sm mb-4 space-y-3">
         {/* Rosary Bead Type */}
         <div>
           <h4 className="text-xs font-bold uppercase tracking-wider text-orange-950 mb-2 flex items-center gap-1.5">
@@ -832,7 +836,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </div>
 
       {/* 5. SANSTHA DONATION & SEVA SECTION */}
-      <div className="bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100 border-2 border-orange-300 rounded-3xl p-4 shadow-sm mb-4 space-y-3 text-center">
+      <div className="aastha-deferred-card bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100 border-2 border-orange-300 rounded-3xl p-4 shadow-sm mb-4 space-y-3 text-center">
         <div className="flex items-center justify-center gap-2 text-orange-950">
           <Heart className="w-5 h-5 text-red-600 fill-red-600" />
           <h3 className="text-sm font-black tracking-wide">
@@ -915,7 +919,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </div>
 
       {/* Complete Legal & Spiritual Disclaimer (Liability-Free Assurance) */}
-      <div className="bg-amber-50/80 border border-amber-300/80 rounded-2xl p-3.5 shadow-xs mb-3 space-y-1.5 text-left">
+      <div className="aastha-deferred-card bg-amber-50/80 border border-amber-300/80 rounded-2xl p-3.5 shadow-xs mb-3 space-y-1.5 text-left">
         <div className="flex items-center gap-1.5 text-amber-900 font-bold text-xs">
           <span>⚖️</span>
           <span>{language === 'hi' ? 'वैधानिक एवं आध्यात्मिक अस्वीकरण:' : 'Legal & Spiritual Disclaimer:'}</span>
@@ -928,7 +932,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </div>
 
       {/* Prominent Button to Begin Jaap Chanting */}
-      <div className="pt-3 pb-6">
+      <div className="aastha-deferred-card pt-3 pb-6">
         <button
           onClick={onProceedToJaap}
           className="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-600 via-green-600 to-teal-700 text-white font-black text-base shadow-xl hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2 ring-4 ring-emerald-300"

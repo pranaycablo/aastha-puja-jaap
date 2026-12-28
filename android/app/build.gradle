@@ -3,7 +3,9 @@ apply plugin: 'com.android.application'
 android {
     namespace = "com.divyajaap.app"
     compileSdk = rootProject.ext.compileSdkVersion
+    buildFeatures { buildConfig true }
     defaultConfig {
+        buildConfigField "boolean", "LOCAL_SIGNING_QA", System.getenv("AAS_LOCAL_QA") == "true" ? "true" : "false"
         applicationId "com.aasthapujajaap.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
@@ -24,7 +26,7 @@ android {
         release {
             def keystorePropsFile = rootProject.file("keystore.properties")
             def keystoreProps = new Properties()
-            if (keystorePropsFile.exists()) {
+            if (!System.getenv("AAS_KEYSTORE_FILE") && keystorePropsFile.exists()) {
                 keystoreProps.load(new FileInputStream(keystorePropsFile))
             }
             storeFile file(keystoreProps.getProperty("storeFile", System.getenv("AAS_KEYSTORE_FILE") ?: "divya-jaap-release-key.jks"))
@@ -84,4 +86,23 @@ try {
     }
 } catch(Exception e) {
     logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}
+
+// Inspect the actual signing certificate even for aggregate Gradle tasks.
+tasks.configureEach { t ->
+    if (t.name == 'validateSigningRelease') {
+        t.outputs.upToDateWhen { false }
+        t.doFirst {
+            def cfg = android.signingConfigs.release
+            def ks = java.security.KeyStore.getInstance(cfg.storeFile, cfg.storePassword.toCharArray())
+            def cert = ks.getCertificate(cfg.keyAlias)
+            def fingerprint = java.security.MessageDigest.getInstance("SHA-256").digest(cert.encoded).encodeHex().toString()
+            if (System.getenv("AAS_LOCAL_QA") == "true" && gradle.taskGraph.allTasks.any { it.project == t.project && it.name in ["bundleRelease", "signReleaseBundle", "packageReleaseBundle"] }) throw new GradleException("Local QA cannot create upload bundles")
+            if (fingerprint == "88afd0ec267b0f4dcf568c57f73d597c2375e4aba7c3f84afdc4a09d377836bf") {
+                if (System.getenv("AAS_LOCAL_QA") != "true") {
+                    throw new GradleException("Retired certificate. Configure the registered replacement upload key.")
+                }
+            }
+        }
+    }
 }

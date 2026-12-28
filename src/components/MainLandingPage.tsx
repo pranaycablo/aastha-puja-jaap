@@ -1270,7 +1270,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
           )}
         </div>
 
-        <div className="grid grid-cols-3 sm:grid-cols-5 gap-2.5">
+        <div className="aastha-deferred-card grid grid-cols-3 sm:grid-cols-5 gap-2.5" style={{containIntrinsicSize:"auto 566px"}}>
           {sanatanTiles.map((p) => (
             <button
               key={p.id}

@@ -132,6 +132,10 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
           </span>
         </div>
 
+        <button type="button" onClick={handleToggleMantraVoice} aria-pressed={isPlayingAudio}
+          className="mb-2 relative px-4 min-h-[44px] font-bold rounded-xl bg-orange-50 text-orange-950 text-sm">
+          {isPlayingAudio ? (isHi?'रोकें':'Stop') : (isHi?'मंत्र सुनें':'Listen to mantra')}
+        </button>
         {/* Title */}
         <h2 className="text-base sm:text-lg font-black tracking-tight leading-snug mb-2 text-amber-100">
           {mantra.name}

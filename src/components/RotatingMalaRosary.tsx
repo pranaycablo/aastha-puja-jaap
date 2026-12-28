@@ -12,7 +12,7 @@ interface RotatingMalaRosaryProps {
   mantraText?: string;
   timerInterval?: number;
   timerSecondsLeft?: number;
-  chantProgress?: number; // 0.0 to 1.0 representing progress of current mantra
+  progressSink?: React.MutableRefObject<((value: number) => void) | null>; // 0.0 to 1.0 representing progress of current mantra
 }
 
 const TOTAL_BEADS = 108;
@@ -29,8 +29,14 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = React.memo(
   isSpeaking = false,
   timerInterval = 5,
   timerSecondsLeft = 5,
-  chantProgress = 0
+  progressSink
 }) => {
+  const [chantProgress, updateProgress] = React.useState(0);
+  React.useLayoutEffect(() => {
+    if (!progressSink) return;
+    progressSink.current = updateProgress;
+    return () => { progressSink.current = null; };
+  }, [progressSink]);
   // Pre-calculate positions of all 108 beads along circle
   const beads = useMemo(() => {
     return Array.from({ length: TOTAL_BEADS }, (_, i) => {
@@ -253,7 +259,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = React.memo(
             transition: isAutoRunning ? 'transform 0.12s linear' : 'transform 0.22s ease-out'
           }}
         >
-          {beads.map((bead) => {
+          {useMemo(() => beads.map((bead) => {
             const isActive = bead.index === currentBead;
 
             return (
@@ -301,7 +307,7 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = React.memo(
                 )}
               </g>
             );
-          })}
+          }), [beads, currentBead, beadColors])}
 
           {/* 3. Golden Sumeru Bead Marker on the Rosary (Positioned at Bead 0 / Top) */}
           <g transform={`translate(${CENTER}, ${CENTER - RADIUS})`}>

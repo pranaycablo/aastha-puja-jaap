@@ -19,10 +19,14 @@ import java.util.List;
 public class SecurityGuardPlugin extends Plugin {
 
     private static final String EXPECTED_PACKAGE = "com.aasthapujajaap.app";
-    // Rotated Official Upload Keystore SHA-256 (Add Google Play App Signing SHA-256 here when enrolled)
-    private static final List<String> ALLOWED_SHA256 = Arrays.asList(
-        "88afd0ec267b0f4dcf568c57f73d597c2375e4aba7c3f84afdc4a09d377836bf"
-    );
+    // Play distribution certificates only. Direct QA installs use a separate trust list.
+    private static final List<String> ALLOWED_SHA256 = BuildConfig.LOCAL_SIGNING_QA
+        ? Arrays.asList("88afd0ec267b0f4dcf568c57f73d597c2375e4aba7c3f84afdc4a09d377836bf")
+        : Arrays.asList(
+            "37a587e53d3dcbe557270bc03e97fb333dc0c4fddcbdb78391d4825cb7c0cf9d",
+            "e61e5f667bdec8a5a0d494e78fe425689857d4c5c5ee9446ecb3d589e0bac94c",
+            "543de261cc157de12e1efb01a6c39f2d1b0d8455e41cee20b273a234ed552c6b"
+        );
 
     @PluginMethod
     public void verifyIntegrity(PluginCall call) {

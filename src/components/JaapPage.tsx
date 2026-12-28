@@ -213,7 +213,8 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   const [showAutoStartConfirm, setShowAutoStartConfirm] = useState<boolean>(false);
   const [showResetConfirm, setShowResetConfirm] = useState<boolean>(false);
   const [timerSecondsLeft, setTimerSecondsLeft] = useState<number>(timerInterval);
-  const [chantProgress, setChantProgress] = useState<number>(0);
+  const progressSink = useRef<((value: number) => void) | null>(null);
+  const setChantProgress = React.useCallback((value: number) => progressSink.current?.(value), []);
 
   // Automatically calibrate timer interval whenever active mantra or speed changes
   useEffect(() => {
@@ -1253,7 +1254,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         mantraText={mantra.text}
         timerInterval={timerInterval}
         timerSecondsLeft={timerSecondsLeft}
-        chantProgress={chantProgress}
+        progressSink={progressSink}
       />
 
       {/* 4. MODE CONTROLS: Timer (Auto) OR Tap (Manual) */}

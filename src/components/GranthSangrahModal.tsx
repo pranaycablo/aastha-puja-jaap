@@ -138,6 +138,10 @@ export const GranthSangrahModal: React.FC<GranthSangrahModalProps> = ({
               </p>
             </div>
           </div>
+          <button type="button" onClick={handleToggleAudio} aria-pressed={isPlayingAudio}
+            className="ml-auto shrink-0 min-h-[44px] px-3 bg-white/15 rounded-xl font-bold text-white text-xs">
+            {isPlayingAudio ? (isHi ? 'रोकें' : 'Stop') : (isHi ? 'सुनें' : 'Listen')}
+          </button>
           <button
             onClick={onClose}
             aria-label="Close"

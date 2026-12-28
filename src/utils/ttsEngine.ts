@@ -444,7 +444,10 @@ class TTSEngine {
       if (id !== this.generation) return;
       this.isSpeaking = false;
       if (options.withDevotionalMusic) audioEngine.stopDevotionalAccompaniment();
-      if (error) options.onError?.(error);
+      if (error) {
+        options.onError?.(error);
+        if (typeof window !== 'undefined') window.dispatchEvent(new Event('aastha:voice-unavailable'));
+      }
       else options.onEnd?.();
     };
     this.isSpeaking = true;

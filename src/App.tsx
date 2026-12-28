@@ -190,6 +190,24 @@ const TabContent = React.memo(
   (prev, next) => !next.visible && (!next.pauseOnHide || !prev.visible)
 );
 
+function VoiceNotice() {
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let timer: number;
+    const warn = () => {
+      setFailed(true);
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => setFailed(false), 4200);
+    };
+    window.addEventListener('aastha:voice-unavailable',warn);
+    return () => { window.clearTimeout(timer); window.removeEventListener('aastha:voice-unavailable',warn); };
+  }, []);
+  if (!failed) return null;
+  return <div role="status" className="fixed left-4 right-4 bottom-24 rounded-xl bg-stone-900 p-3 text-sm text-white pointer-events-none z-[30000]">
+    आवाज़ नहीं चल पाई। फोन की Text-to-speech सेटिंग में इस भाषा की ऑफलाइन आवाज़ जाँचें। / Check offline voice data.
+  </div>;
+}
+
 export const App: React.FC = () => {
   // 1. User Profile State
   const [userProfile, setUserProfile] = useState<UserProfile>(() => {
@@ -1149,9 +1167,9 @@ export const App: React.FC = () => {
       return;
     }
     closeAllOverlays();
-    setActiveTab(tab);
-    scrollToTop();
-  }, [closeAllOverlays]);
+    if (tab === activeTab) scrollToTop();
+    else setActiveTab(tab);
+  }, [activeTab, closeAllOverlays, setActiveTab]);
 
   const handleUpdateCountingMode = (mode: CountingMode) => {
     setCountingMode(mode);
@@ -1210,6 +1228,7 @@ export const App: React.FC = () => {
           }}
         />
 
+        <VoiceNotice />
         {/* Dynamic Multi-Page Content (Lazy-loaded per active tab) */}
         <main className="flex-1 flex flex-col justify-start">
           <Suspense

@@ -85,7 +85,7 @@ export const AartiSangrahModal: React.FC<AartiSangrahModalProps> = ({
       ttsEngine.speakMantra(activeAarti.text, {
         lang: 'hi',
         rate: 0.88,
-        withDevotionalMusic: true,
+        withDevotionalMusic: false,
         devotionalMusicMode: 'aarti_music',
         isShlokaChant: true,
         onStart: () => setIsPlayingAudio(true),
@@ -129,6 +129,10 @@ export const AartiSangrahModal: React.FC<AartiSangrahModalProps> = ({
               </p>
             </div>
           </div>
+          <button type="button" onClick={handleToggleAudio} aria-pressed={isPlayingAudio}
+            className="ml-auto shrink-0 min-h-[44px] px-3 bg-white/15 rounded-xl font-bold text-white text-xs">
+            {isPlayingAudio ? (isHi ? 'रोकें' : 'Stop') : (isHi ? 'सुनें' : 'Listen')}
+          </button>
           <button
             onClick={onClose}
             aria-label="Close"
