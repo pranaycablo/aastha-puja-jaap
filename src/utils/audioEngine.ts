@@ -15,7 +15,7 @@ export const SOUND_STYLES: SoundStyleItem[] = [
   {
     id: 'kedarnath_gong',
     title: 'केदारनाथ महाघंट (ब्रॉन्ज गोंग)',
-    subtitle: 'गहरा धीर-गंभीर नाद • 432Hz हीलिंग वाइब्रेशन',
+    subtitle: 'गहरा धीर-गंभीर नाद • मन को शांत करने वाली ध्वनि',
     type: 'bell',
     icon: '📿',
     frequency: '432 Hz'
@@ -30,7 +30,7 @@ export const SOUND_STYLES: SoundStyleItem[] = [
   },
   {
     id: 'tibetan_bowl',
-    title: 'ॐ नाद सिंगिग बोल (ध्यान घंटी)',
+    title: 'ॐ नाद सिंगिंग बोल (ध्यान घंटी)',
     subtitle: 'अखंड ॐकार कंपन युक्त ध्यान नाद • 528Hz',
     type: 'bell',
     icon: '🥣',
@@ -237,10 +237,18 @@ class DivineAudioEngine {
         ctx.resume().catch(() => {});
       }
       const now = ctx.currentTime;
-      const safeVol = Math.min(1.0, Math.max(0.01, volume * 0.9));
+      const safeVol = Math.min(2.4, Math.max(0.1, volume * 1.9));
+
+      const comp = ctx.createDynamicsCompressor();
+      comp.threshold.setValueAtTime(-14, now);
+      comp.knee.setValueAtTime(12, now);
+      comp.ratio.setValueAtTime(6, now);
+      comp.attack.setValueAtTime(0.003, now);
+      comp.release.setValueAtTime(0.2, now);
+      comp.connect(ctx.destination);
 
       const masterGain = ctx.createGain();
-      masterGain.connect(ctx.destination);
+      masterGain.connect(comp);
       masterGain.gain.setValueAtTime(safeVol, now);
 
       // Lowpass smoothing filter to give warm brass body without harsh digital hiss
@@ -381,11 +389,19 @@ class DivineAudioEngine {
         ctx.resume().catch(() => {});
       }
       const now = ctx.currentTime + 0.01;
-      const duration = 3.6;
-      const safeVol = Math.min(1.0, Math.max(0.01, volume * 0.9));
+      const duration = 3.8;
+      const safeVol = Math.min(2.5, Math.max(0.1, volume * 2.0));
+
+      const comp = ctx.createDynamicsCompressor();
+      comp.threshold.setValueAtTime(-12, now);
+      comp.knee.setValueAtTime(10, now);
+      comp.ratio.setValueAtTime(6, now);
+      comp.attack.setValueAtTime(0.005, now);
+      comp.release.setValueAtTime(0.25, now);
+      comp.connect(ctx.destination);
 
       const masterGain = ctx.createGain();
-      masterGain.connect(ctx.destination);
+      masterGain.connect(comp);
 
       // Natural breath breathing swell envelope
       masterGain.gain.setValueAtTime(0.0001, now);

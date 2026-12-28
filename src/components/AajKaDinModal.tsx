@@ -78,21 +78,13 @@ export const AajKaDinModal: React.FC<AajKaDinModalProps> = ({
     }
   }, [isOpen]);
 
-  const normalizedName = (userProfile.name || '').trim().toLowerCase();
-  const hasRealDetails = Boolean(
-    userProfile.isProfileSet &&
-    normalizedName &&
-    normalizedName !== 'साधक' &&
-    normalizedName !== 'भक्त' &&
-    normalizedName !== 'devotee' &&
-    userProfile.dob &&
-    userProfile.dob.trim().length > 0
-  );
+
 
   const guidance: AajKaDinInfo = React.useMemo(() => {
     return getTodayDivineGuidance(userProfile, selectedRashiNum);
   }, [userProfile, selectedRashiNum]);
 
+  const hasRealDetails = guidance.isPersonalized;
   const activeRashiNum = React.useMemo(() => {
     if (selectedRashiNum !== undefined) return selectedRashiNum;
     return resolveRashiNumFromHindiName(guidance.userRashiHi);
@@ -250,10 +242,7 @@ export const AajKaDinModal: React.FC<AajKaDinModalProps> = ({
               </h3>
             </div>
             <div className="flex flex-col items-end gap-1 shrink-0">
-              <span className="text-xs font-black text-amber-600 tracking-tight leading-none">
-                {'★'.repeat(newspaperRashifal.ratingStars)}
-                <span className="text-stone-300">{'★'.repeat(5 - newspaperRashifal.ratingStars)}</span>
-              </span>
+
               <button
                 type="button"
                 onClick={() => setShowOtherRashis((v) => !v)}
@@ -366,9 +355,7 @@ export const AajKaDinModal: React.FC<AajKaDinModalProps> = ({
                   {isHi ? newspaperRashifal.headlineHi : newspaperRashifal.headlineEn}
                 </h4>
               </div>
-              <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-900 font-black text-[11px] shrink-0">
-                {newspaperRashifal.scorePercent}%
-              </span>
+
             </div>
 
             <p className="text-xs sm:text-sm text-stone-800 leading-relaxed font-medium bg-amber-50/60 p-3 rounded-xl border border-amber-200">

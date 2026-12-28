@@ -6,6 +6,7 @@ import {
   getWeekdayDeityKey
 } from '../utils/deityImageHelper';
 import { UserProfile, LanguageCode, MantraItem } from '../types';
+import { useAppLanguage } from '../contexts/LanguageContext';
 import { CHALISA_SUNDARKAND_MANTRAS } from '../data/chalisaSundarkandData';
 import { COMPLETE_AARTI_COLLECTION, AartiItem } from '../data/aartiData';
 import { ttsEngine } from '../utils/ttsEngine';
@@ -310,7 +311,8 @@ export const DeityDarshanHeroCard: React.FC<DeityDarshanHeroCardProps> = ({
   onOpenAarti,
   onOpenChalisa
 }) => {
-  const isHi = language === 'hi';
+  const { isEn } = useAppLanguage();
+  const isHi = !isEn;
 
   // Determine user's specific deity: ishtDevta if set, or current day's deity
   const activeDeityKey = useMemo(() => {

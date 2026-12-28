@@ -52,7 +52,7 @@ export interface AvakahadaChakraResult {
 
 export interface SadeSatiPhaseItem {
   index: number;
-  type: 'साढ़े साती' | 'छोटी पनौती (ढैय्या)';
+  type: 'साढ़े साती' | 'छोटी ढैय्या (शनि लघु चक्र) (ढैय्या)';
   shaniRashi: string;
   startDate: string;
   endDate: string;
@@ -185,12 +185,21 @@ export function calculateAvakahadaDetails(kundali: KundaliAnalysis, dob: string)
     vashya = 'द्विपद (मनुष्य)';
   }
 
-  // Dasha Bhogya calculation (clean years, months, days)
-  const remTotalYears = Number(kundali.vimshottariDasha.balanceYearsAtBirth || 6);
-  const remY = Math.floor(remTotalYears);
+  // Dasha Bhogya calculation (clean years, months, days with rollover — no '30 दिन' or 0->6 bug)
+  const rawBal = kundali.vimshottariDasha.balanceYearsAtBirth;
+  const remTotalYears = Number.isFinite(Number(rawBal)) ? Math.max(0, Number(rawBal)) : 0;
+  let remY = Math.floor(remTotalYears);
   const remTotalMonths = (remTotalYears - remY) * 12;
-  const remM = Math.floor(remTotalMonths);
-  const remD = Math.round((remTotalMonths - remM) * 30);
+  let remM = Math.floor(remTotalMonths);
+  let remD = Math.round((remTotalMonths - remM) * 30);
+  if (remD >= 30) {
+    remD = 0;
+    remM += 1;
+  }
+  if (remM >= 12) {
+    remM = 0;
+    remY += 1;
+  }
   const dashaLord = kundali.nakshatraLordHi || 'बुध';
   const dashaBhogya = `${dashaLord} ${remY} वर्ष ${remM} माह ${remD} दिन`;
 
@@ -214,12 +223,12 @@ export function calculateAvakahadaDetails(kundali: KundaliAnalysis, dob: string)
     shubhLagna: string; shubhDhatu: string; shubhRatna: string;
     ghatakDin: string; ghatakLagna: string; ghatakNakshatra: string; ghatakRashi: string; ghatakTithi: string;
   }> = {
-    0: { shubhAnk: '1, 3, 9', ashubhAnk: '4, 8', shubhDin: 'मंगलवार, रविवार, गुरुवार', mitraRashi: 'सिंह, धनु, कर्क', shubhLagna: 'मेष, सिंह, धनु', shubhDhatu: 'तांबा व सुवर्ण', shubhRatna: 'लाल मूंगा, माणिक्य', ghatakDin: 'रविवार (अपराह्न)', ghatakLagna: 'मेष / कन्या', ghatakNakshatra: 'मघा', ghatakRashi: 'कन्या', ghatakTithi: '1, 6, 11' },
-    1: { shubhAnk: '2, 6, 7', ashubhAnk: '3, 9', shubhDin: 'शुक्रवार, बुधवार, शनिवार', mitraRashi: 'मकर, कन्या, कुंभ', shubhLagna: 'वृषभ, कन्या, मकर', shubhDhatu: 'चांदी व प्लैटिनम', shubhRatna: 'ओपल/हीरा, पन्ना', ghatakDin: 'शनिवार', ghatakLagna: 'वृश्चिक / धनु', ghatakNakshatra: 'हस्त', ghatakRashi: 'कन्या / धनु', ghatakTithi: '5, 10, 15' },
+    0: { shubhAnk: '1, 3, 9', ashubhAnk: '4, 8', shubhDin: 'मंगलवार, रविवार, गुरुवार', mitraRashi: 'सिंह, धनु, कर्क', shubhLagna: 'मेष, सिंह, धनु', shubhDhatu: 'तांबा व सुवर्ण', shubhRatna: 'लाल मूंगा, माणिक्य', ghatakDin: 'शनिवार (सायंकाल सावधानी)', ghatakLagna: 'कन्या / मकर', ghatakNakshatra: 'मघा', ghatakRashi: 'कन्या', ghatakTithi: '1, 6, 11' },
+    1: { shubhAnk: '2, 6, 7', ashubhAnk: '3, 9', shubhDin: 'शुक्रवार, बुधवार, शनिवार', mitraRashi: 'मकर, तुला, कुंभ', shubhLagna: 'वृषभ, कन्या, मकर', shubhDhatu: 'चांदी व प्लैटिनम', shubhRatna: 'ओपल/हीरा, पन्ना', ghatakDin: 'मंगलवार (धैर्य रखें)', ghatakLagna: 'वृश्चिक / धनु', ghatakNakshatra: 'हस्त', ghatakRashi: 'धनु', ghatakTithi: '5, 10, 15' },
     2: { shubhAnk: '3, 5, 6', ashubhAnk: '2, 8', shubhDin: 'बुधवार, शुक्रवार', mitraRashi: 'तुला, कुंभ, कन्या', shubhLagna: 'मिथुन, तुला, कुंभ', shubhDhatu: 'कांसा व चांदी', shubhRatna: 'पन्ना, हीरा', ghatakDin: 'सोमवार', ghatakLagna: 'वृश्चिक / मकर', ghatakNakshatra: 'स्वाती', ghatakRashi: 'कुंभ', ghatakTithi: '2, 7, 12' },
     3: { shubhAnk: '2, 4, 7', ashubhAnk: '6, 8', shubhDin: 'सोमवार, मंगलवार, गुरुवार', mitraRashi: 'वृश्चिक, मीन, मेष', shubhLagna: 'कर्क, वृश्चिक, मीन', shubhDhatu: 'चांदी व मोती-स्वर्ण', shubhRatna: 'सफेद मोती, पुखराज', ghatakDin: 'बुधवार', ghatakLagna: 'मकर / कुंभ', ghatakNakshatra: 'अनुराधा', ghatakRashi: 'मकर', ghatakTithi: '2, 7, 12' },
     4: { shubhAnk: '1, 4, 5', ashubhAnk: '6, 8', shubhDin: 'रविवार, मंगलवार, गुरुवार', mitraRashi: 'मेष, धनु, वृश्चिक', shubhLagna: 'सिंह, मेष, धनु', shubhDhatu: 'सुवर्ण व तांबा', shubhRatna: 'माणिक्य, मूंगा', ghatakDin: 'शनिवार', ghatakLagna: 'कुंभ / मकर', ghatakNakshatra: 'मूल', ghatakRashi: 'मकर / कुंभ', ghatakTithi: '3, 8, 13' },
-    5: { shubhAnk: '5, 6, 3', ashubhAnk: '1, 9', shubhDin: 'बुधवार, शुक्रवार', mitraRashi: 'वृषभ, मकर, मिथुन', shubhLagna: 'कन्या, वृषभ, मकर', shubhDhatu: 'चांदी व पीतल', shubhRatna: 'पन्ना, ओपल', ghatakDin: 'शनिवार', ghatakLagna: 'मीन / मेष', ghatakNakshatra: 'श्रवण', ghatakRashi: 'वृषभ / मीन', ghatakTithi: '5, 10, 15' },
+    5: { shubhAnk: '5, 6, 3', ashubhAnk: '1, 9', shubhDin: 'बुधवार, शुक्रवार', mitraRashi: 'वृषभ, मकर, मिथुन', shubhLagna: 'कन्या, वृषभ, मकर', shubhDhatu: 'चांदी व पीतल', shubhRatna: 'पन्ना, ओपल', ghatakDin: 'शनिवार', ghatakLagna: 'मीन / मेष', ghatakNakshatra: 'श्रवण', ghatakRashi: 'मीन', ghatakTithi: '5, 10, 15' },
     6: { shubhAnk: '6, 5, 8', ashubhAnk: '1, 9', shubhDin: 'शुक्रवार, शनिवार, बुधवार', mitraRashi: 'मिथुन, कुंभ, वृषभ', shubhLagna: 'तुला, मिथुन, कुंभ', shubhDhatu: 'चांदी व स्टील', shubhRatna: 'हीरा/ओपल, नीलम', ghatakDin: 'गुरुवार', ghatakLagna: 'मेष / मीन', ghatakNakshatra: 'शतभिषा', ghatakRashi: 'मीन / मेष', ghatakTithi: '4, 9, 14' },
     7: { shubhAnk: '1, 2, 9', ashubhAnk: '5, 6', shubhDin: 'मंगलवार, सोमवार, गुरुवार', mitraRashi: 'कर्क, मीन, मेष', shubhLagna: 'वृश्चिक, कर्क, मीन', shubhDhatu: 'तांबा व सुवर्ण', shubhRatna: 'लाल मूंगा, पुखराज', ghatakDin: 'शुक्रवार', ghatakLagna: 'वृषभ / तुला', ghatakNakshatra: 'रेवती', ghatakRashi: 'वृषभ / कुंभ', ghatakTithi: '1, 6, 11' },
     8: { shubhAnk: '3, 9, 1', ashubhAnk: '6, 8', shubhDin: 'गुरुवार, रविवार, मंगलवार', mitraRashi: 'मेष, सिंह, मीन', shubhLagna: 'धनु, मेष, सिंह', shubhDhatu: 'सुवर्ण व पीतल', shubhRatna: 'पीला पुखराज, मूंगा', ghatakDin: 'शुक्रवार', ghatakLagna: 'मिथुन / कन्या', ghatakNakshatra: 'भरणी', ghatakRashi: 'कन्या / तुला', ghatakTithi: '3, 8, 13' },
@@ -299,15 +308,15 @@ export function calculateSadeSatiTimeline(moonSign: string, dobString: string): 
     return `01/${String(mo).padStart(2, '0')}/${yr}`;
   };
 
-  const targetOffsets: Array<{ offset: number; type: 'साढ़े साती' | 'छोटी पनौती (ढैय्या)'; charan: 'ढैय्या' | 'उदय' | 'शिखर' | 'अस्त'; labelSuffix: string }> = [
+  const targetOffsets: Array<{ offset: number; type: 'साढ़े साती' | 'छोटी ढैय्या (शनि लघु चक्र) (ढैय्या)'; charan: 'ढैय्या' | 'उदय' | 'शिखर' | 'अस्त'; labelSuffix: string }> = [
     { offset: 11, type: 'साढ़े साती', charan: 'उदय', labelSuffix: '(12वां भाव)' },
     { offset: 0, type: 'साढ़े साती', charan: 'शिखर', labelSuffix: '(चन्द्र राशि)' },
     { offset: 1, type: 'साढ़े साती', charan: 'अस्त', labelSuffix: '(द्वितीय भाव)' },
-    { offset: 3, type: 'छोटी पनौती (ढैय्या)', charan: 'ढैय्या', labelSuffix: '(चतुर्थ भाव)' },
-    { offset: 7, type: 'छोटी पनौती (ढैय्या)', charan: 'ढैय्या', labelSuffix: '(अष्टम भाव)' },
+    { offset: 3, type: 'छोटी ढैय्या (शनि लघु चक्र) (ढैय्या)', charan: 'ढैय्या', labelSuffix: '(चतुर्थ भाव)' },
+    { offset: 7, type: 'छोटी ढैय्या (शनि लघु चक्र) (ढैय्या)', charan: 'ढैय्या', labelSuffix: '(अष्टम भाव)' },
   ];
 
-  const phases: Array<{ start: number; end: number; type: 'साढ़े साती' | 'छोटी पनौती (ढैय्या)'; shaniRashi: string; charan: 'ढैय्या' | 'उदय' | 'शिखर' | 'अस्त' }> = [];
+  const phases: Array<{ start: number; end: number; type: 'साढ़े साती' | 'छोटी ढैय्या (शनि लघु चक्र) (ढैय्या)'; shaniRashi: string; charan: 'ढैय्या' | 'उदय' | 'शिखर' | 'अस्त' }> = [];
   for (let cycle = -2; cycle <= 3; cycle++) {
     for (const t of targetOffsets) {
       const satSignIdx = (moonIdx + t.offset) % 12;
@@ -344,7 +353,7 @@ export function getLifeGuidanceNarrative(kundali: KundaliAnalysis, name: string)
   const currentIdx = Math.max(0, timeline.findIndex((d) => d.isCurrent));
   const currentDashaObj = timeline[currentIdx];
   const pastDashaObjs = timeline.slice(0, currentIdx);
-  const nextDashaObj = timeline[currentIdx + 1] || timeline[0];
+  const nextDashaObj = timeline[currentIdx + 1] || null;
 
   const currentDasha = kundali.vimshottariDasha.currentMahadasha || currentDashaObj?.planetHi || 'सूर्य';
   const currentAntar = kundali.vimshottariDasha.currentAntardasha || `${currentDasha} अंतरदशा`;
@@ -432,7 +441,15 @@ export function getLifeGuidanceNarrative(kundali: KundaliAnalysis, name: string)
       vastu: 'घर के ब्रह्मस्थान (मध्य भाग) को खाली व स्वच्छ रखें।'
     }
   };
-  const tmt = PLANET_TMT_MAP[currentDasha] || PLANET_TMT_MAP[kundali.lagnaLord] || PLANET_TMT_MAP['गुरु'];
+  const TMT_ALIASES: Record<string, string> = {
+    'चन्द्र': 'चन्द्रमा',
+    'चंद्र': 'चन्द्रमा',
+    'चंद्रमा': 'चन्द्रमा',
+    'बृहस्पति': 'गुरु',
+  };
+  const dashaKey = TMT_ALIASES[currentDasha] || currentDasha;
+  const lagnaKey = TMT_ALIASES[kundali.lagnaLord] || kundali.lagnaLord;
+  const tmt = PLANET_TMT_MAP[dashaKey] || PLANET_TMT_MAP[lagnaKey] || PLANET_TMT_MAP['गुरु'];
 
   const mistakes: LifeGuidanceResult['mistakesToAvoid'] = [
     {
@@ -496,11 +513,17 @@ export function getLifeGuidanceNarrative(kundali: KundaliAnalysis, name: string)
     }
   ];
 
+  const LK_ALIASES: Record<string, string> = {
+    'चन्द्र': 'चन्द्रमा',
+    'चंद्र': 'चन्द्रमा',
+    'चंद्रमा': 'चन्द्रमा',
+    'बृहस्पति': 'गुरु',
+  };
   const keyPlanetNames = Array.from(new Set([
     currentDasha,
     kundali.lagnaLord,
     ...kundali.planets.filter((p) => [6, 8, 12].includes(p.house) || p.isRetrograde).map((p) => p.hindiName),
-  ])).slice(0, 4);
+  ].map((n) => LK_ALIASES[n] || n))).slice(0, 4);
 
   const LAL_KITAB_REMEDY_BY_PLANET: Record<string, { caution: string; simpleRemedy: string }> = {
     'सूर्य': { caution: 'अहंकार व पिता से मतभेद न बढ़ाएं; सरकारी नियमों का पालन करें।', simpleRemedy: 'तांबे का सिक्का बहते जल में प्रवाहित करें व गुड़ खाकर कार्य पर निकलें।' },
@@ -509,17 +532,20 @@ export function getLifeGuidanceNarrative(kundali: KundaliAnalysis, name: string)
     'बुध': { caution: 'बहन-बेटी का दिल न दुखाएं और झूठे वादे न करें।', simpleRemedy: 'फिटकरी से दांत साफ करें व कन्याओं को हरे फल दें।' },
     'गुरु': { caution: 'गुरुजनों का अपमान और स्वर्ण का लापरवाह प्रदर्शन न करें।', simpleRemedy: 'नाभि व माथे पर केसर/हल्दी का तिलक लगाएं।' },
     'शुक्र': { caution: 'फटे/गंदे वस्त्र न पहनें और चरित्र में पूर्ण शुचिता रखें।', simpleRemedy: 'गाय को हरा चारा या ज्वार खिलाएं व इत्र का प्रयोग करें।' },
-    'शनि': { caution: 'श्रमिकों का शोषण व मांस-मदिरा का सेवन हरगिज न करें।', simpleRemedy: 'शनिवार को कटोरी में सरसों का तेल भरकर उसमें मुख देख दान करें।' },
-    'राहु': { caution: 'ससुराल पक्ष से विवाद व घर की छत पर कबाड़ इकट्ठा न करें।', simpleRemedy: 'जौ को दूध से धोकर बहते जल में प्रवाहित करें।' },
-    'केतु': { caution: 'संतान के प्रति कठोर न बनें और कान/रीढ़ की उपेक्षा न करें।', simpleRemedy: 'श्वान की सेवा करें व मंदिर में कंबल दान करें।' }
+    'शनि': { caution: 'श्रमिकों का सम्मान करें व सात्विक दिनचर्या अपनाएं।', simpleRemedy: 'शनिवार को कटोरी में सरसों का तेल भरकर दान करें।' },
+    'राहु': { caution: 'परिवार में शांत संवाद रखें व घर को स्वच्छ और व्यवस्थित रखें।', simpleRemedy: 'शनिवार को जौ या काले तिल का दान करें।' },
+    'केतु': { caution: 'संतान के प्रति स्नेहपूर्ण रहें और स्वास्थ्य का नियमित ध्यान रखें।', simpleRemedy: 'श्वान की सेवा करें व मंदिर में कंबल दान करें।' }
   };
 
   const lalKitabCautions = keyPlanetNames.map((pName) => {
-    const pObj = kundali.planets.find((p) => p.hindiName === pName);
-    const meta = LAL_KITAB_REMEDY_BY_PLANET[pName] || LAL_KITAB_REMEDY_BY_PLANET['गुरु'];
+    const cleanPName = LK_ALIASES[pName] || pName;
+    const pObj = kundali.planets.find(
+      (p) => p.hindiName === pName || p.hindiName === cleanPName || (LK_ALIASES[p.hindiName] || p.hindiName) === cleanPName
+    );
+    const meta = LAL_KITAB_REMEDY_BY_PLANET[cleanPName] || LAL_KITAB_REMEDY_BY_PLANET['गुरु'];
     return {
       graha: pObj ? `${pName} (${pObj.signName.split('(')[0].trim()})` : pName,
-      house: pObj?.house || 1,
+      house: pObj ? pObj.house : 0,
       caution: meta.caution,
       simpleRemedy: meta.simpleRemedy
     };

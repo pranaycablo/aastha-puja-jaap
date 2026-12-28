@@ -1,0 +1,25 @@
+{
+  "bookId": "ganesh_purana",
+  "chapterId": "chapter_3",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "ganesh_purana",
+      "chapterId": "chapter_3",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "275563150ecdbb57f18756ea19d91fa000ae0965f688c39e7bfafd16cafddd97",
+      "originalSanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। तदात्मानं सृजाम्यहम् परित्राणाय साधूनाम्॥",
+      "translatedMeaning": "Whenever righteousness declines and unrighteousness prevails, the Supreme Lord manifests to protect the virtuous and restore eternal Dharma.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

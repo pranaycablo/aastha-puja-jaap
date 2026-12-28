@@ -1,0 +1,81 @@
+{
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_5",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 5,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_5",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "631c955579ad732f2f701da76d4e2c8b54608ab7add730aa5e964f4ec5cc50c6",
+      "originalSanskrit": "देवासुरमभूद्युद्धं पूर्णमब्दशतं पुरा।\nमहिषेऽसुराणामधिपे देवानां च पुरन्दरे॥१॥",
+      "translatedMeaning": "In ancient times, a cosmic war raged for a full hundred years between the gods and asuras, led by Indra and Mahishasura.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_5",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "4e51d28266904aa2f2110b7e3e7bcebce164a7b2d92057232546561b9603600e",
+      "originalSanskrit": "ततोऽतिकोपपूर्णस्य चक्रिणो वदनात्ततः।\nनिश्चक्राम महत्तेजो ब्रह्मणः शङ्करस्य च॥२॥",
+      "translatedMeaning": "Hearing of the demons' atrocities, a blazing, unprecedented brilliance emanated from the countenances of Vishnu, Brahma, and Shiva.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_5",
+      "verseId": "3",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "d74b9ecd77113da31f3b4e4faa48068326354a79c8061424f3417f18c608f349",
+      "originalSanskrit": "अन्येषां चैव देवानां शक्रादीनां शरीरतः।\nनिर्गतं सुमहत्तेजस्तच्चैक्यं समगच्छत॥३॥",
+      "translatedMeaning": "From the bodies of Indra and all the other gods also emerged supreme radiance, which coalesced into a unified mountain of blazing light.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_5",
+      "verseId": "4",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "f4cfba259b4635f3a9c76e2888565d7fb577ceab30a7d1bd10f4898ed0ca9471",
+      "originalSanskrit": "अतुलं तत्र तत्तेजः सर्वदेवशरीरजम्।\nएकस्थं तदभून्नारी व्याप्तलोकत्रयं त्विषा॥४॥",
+      "translatedMeaning": "That peerless radiance gathered into the sublime form of a Goddess, whose dazzling effulgence illuminated the three worlds.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_5",
+      "verseId": "5",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "ef13dc7ab6a0a6894156d25a8f32192e29e615d2533d159363f4ce8bc855e1bf",
+      "originalSanskrit": "शम्भुना दत्तं शूलं विष्णोश्चक्रं तथाऽभवत्।\nशङ्खं च वरुणेनास्मै हुताशेन च शक्तिमान्॥५॥",
+      "translatedMeaning": "Lord Shiva bestowed upon Her His trident, Vishnu His Sudarshana discus, Varuna His holy conch, and Agni His potent spear.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

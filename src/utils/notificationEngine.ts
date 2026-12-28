@@ -3,12 +3,13 @@ import { UserProfile, LanguageCode, DeityType, MantraItem } from '../types';
 import { DEITY_CONFIG, DEITY_CONFIG_EN } from '../data/mantraDatabase';
 import { getPersonalizedSadhanaPlan } from './mantraSuggestionEngine';
 import { sadhanaHistoryManager } from './sadhanaHistoryManager';
+import { getUserMorningRashifal } from './dailyRashifalEngine';
 
 export type NotificationCategory = 'all' | 'muhurta' | 'sadhana' | 'astrology' | 'report';
 
 export interface SavedPdfReportPayload {
   reportType: 'hast_rekha';
-  tier: 19 | 197;
+  tier: 0 | 19 | 197;
   title: string;
   userName: string;
   generatedAt: string;
@@ -97,10 +98,14 @@ class NotificationEngine {
     const userDisplayName = hasName ? profile.name.trim() : '';
 
     try {
-      // Check and request runtime notification permission if needed (Android 13+ support)
+      // Check runtime notification permission cleanly (do NOT schedule if denied)
       const hasPerm = await this.checkPermissionStatus();
       if (!hasPerm) {
-        await this.requestPermission();
+        const granted = await this.requestPermission();
+        if (!granted) {
+          this.populateNotificationHistory(profile);
+          return;
+        }
       }
 
       // Clear previous pending reminders to prevent duplicate stacking
@@ -157,6 +162,16 @@ class NotificationEngine {
         ? `शयन से पूर्व 108 मणकों का जाप दिनभर के तनाव, चिंता व नकारात्मक विचारों का शमन करता है।`
         : `Chant for 5 tranquil minutes to release all stress and surrender into peaceful sleep.`;
 
+      // 6. Daily Morning Newspaper Rashifal Alert (07:00 AM)
+      // Use an evergreen personalized morning hook so repeating alarms never show a stale day's headline
+      const morningRashifal = getUserMorningRashifal(profile);
+      const rashifalTitle = isHindi
+        ? `🌅 आज का राशिफल • ${morningRashifal.rashiNameHi} राशि`
+        : `🌅 Today's Horoscope • ${morningRashifal.rashiNameEn}`;
+      const rashifalBody = isHindi
+        ? `सुप्रभात! आज का ताज़ा राशिफल, शुभ रंग, शुभ अंक व सरल उपाय देखने के लिए ऐप खोलें।`
+        : `Good morning! Open the app to see today's fresh horoscope, lucky color, number & tip.`;
+
       // Create Android Notification Channel for Android 8.0+ (API 26+)
       try {
         await LocalNotifications.createChannel({
@@ -170,71 +185,72 @@ class NotificationEngine {
         // Ignored on Web/iOS platforms
       }
 
-      // Schedule with LocalNotifications
-      await LocalNotifications.schedule({
-        notifications: [
-          {
-            id: 101,
-            title: brahmaTitle,
-            body: brahmaBody,
-            channelId: 'aastha_jaap_reminders',
-            schedule: {
-              on: { hour: 5, minute: 0 },
-              repeats: true,
-              allowWhileIdle: true
-            },
-            smallIcon: 'ic_launcher'
-          },
-          {
-            id: 102,
-            title: madhyahnaTitle,
-            body: madhyahnaBody,
-            channelId: 'aastha_jaap_reminders',
-            schedule: {
-              on: { hour: 12, minute: 0 },
-              repeats: true,
-              allowWhileIdle: true
-            },
-            smallIcon: 'ic_launcher'
-          },
-          {
-            id: 103,
-            title: sandhyaTitle,
-            body: sandhyaBody,
-            channelId: 'aastha_jaap_reminders',
-            schedule: {
-              on: { hour: 18, minute: 30 },
-              repeats: true,
-              allowWhileIdle: true
-            },
-            smallIcon: 'ic_launcher'
-          },
-          {
-            id: 104,
-            title: streakTitle,
-            body: streakBody,
-            channelId: 'aastha_jaap_reminders',
-            schedule: {
-              on: { hour: 20, minute: 30 },
-              repeats: true,
-              allowWhileIdle: true
-            },
-            smallIcon: 'ic_launcher'
-          },
-          {
-            id: 105,
-            title: ratriTitle,
-            body: ratriBody,
-            channelId: 'aastha_jaap_reminders',
-            schedule: {
-              on: { hour: 21, minute: 45 },
-              repeats: true,
-              allowWhileIdle: true
-            },
-            smallIcon: 'ic_launcher'
-          }
-        ]
-      });
+      // Schedule notifications respecting user's reminder toggles (default ON)
+      let brahmaOn = true;
+      let aartiOn = true;
+      let rashifalOn = true;
+      try {
+        if (localStorage.getItem('aastha_rem_brahma') === 'false') brahmaOn = false;
+        if (localStorage.getItem('aastha_rem_aarti') === 'false') aartiOn = false;
+        if (localStorage.getItem('aastha_rem_rashifal') === 'false') rashifalOn = false;
+      } catch {
+        // Ignore storage read errors
+      }
+
+      const toSchedule = [
+        brahmaOn && {
+          id: 101,
+          title: brahmaTitle,
+          body: brahmaBody,
+          channelId: 'aastha_jaap_reminders',
+          schedule: { on: { hour: 5, minute: 0 }, repeats: true, allowWhileIdle: true },
+          smallIcon: 'ic_launcher'
+        },
+        {
+          id: 102,
+          title: madhyahnaTitle,
+          body: madhyahnaBody,
+          channelId: 'aastha_jaap_reminders',
+          schedule: { on: { hour: 12, minute: 0 }, repeats: true, allowWhileIdle: true },
+          smallIcon: 'ic_launcher'
+        },
+        aartiOn && {
+          id: 103,
+          title: sandhyaTitle,
+          body: sandhyaBody,
+          channelId: 'aastha_jaap_reminders',
+          schedule: { on: { hour: 18, minute: 30 }, repeats: true, allowWhileIdle: true },
+          smallIcon: 'ic_launcher'
+        },
+        {
+          id: 104,
+          title: streakTitle,
+          body: streakBody,
+          channelId: 'aastha_jaap_reminders',
+          schedule: { on: { hour: 20, minute: 30 }, repeats: true, allowWhileIdle: true },
+          smallIcon: 'ic_launcher'
+        },
+        {
+          id: 105,
+          title: ratriTitle,
+          body: ratriBody,
+          channelId: 'aastha_jaap_reminders',
+          schedule: { on: { hour: 21, minute: 45 }, repeats: true, allowWhileIdle: true },
+          smallIcon: 'ic_launcher'
+        },
+        rashifalOn && {
+          id: 106,
+          title: rashifalTitle,
+          body: rashifalBody,
+          channelId: 'aastha_jaap_reminders',
+          schedule: { on: { hour: 7, minute: 0 }, repeats: true, allowWhileIdle: true },
+          smallIcon: 'ic_launcher'
+        }
+      ].filter(Boolean) as Array<any>;
+
+      if (toSchedule.length > 0) {
+        await LocalNotifications.schedule({ notifications: toSchedule });
+      }
 
       // Populate notification history in Notification Center
       this.populateNotificationHistory(profile);
@@ -301,27 +317,7 @@ class NotificationEngine {
       console.warn(e);
     }
 
-    // 2. Schedule push notification if supported
-    try {
-      const hasPerm = await this.checkPermissionStatus();
-      if (hasPerm) {
-        await LocalNotifications.schedule({
-          notifications: [
-            {
-              id: 999,
-              title: alertTitle,
-              body: alertBody,
-              channelId: 'aastha_jaap_reminders',
-              schedule: { at: new Date(Date.now() + 1000 * 10) }, // 10 seconds later
-              smallIcon: 'ic_launcher'
-            }
-          ]
-        });
-      }
-    } catch {
-      // Ignored
-    }
-
+    // Aggressive 10-second launch notification (id: 999) removed to respect user experience & retention.
     return true;
   }
 
@@ -336,16 +332,19 @@ class NotificationEngine {
   }
 
   addSavedPdfReportNotification(payload: SavedPdfReportPayload): DivineNotification {
+    const isHi = (localStorage.getItem('aastha_preferred_language') || 'hi') !== 'en';
     const newNotif: DivineNotification = {
       id: Date.now(),
       title: `📜 ${payload.title} (₹${payload.tier})`,
-      body: `${payload.userName} के लिए तैयार हस्तरेखा रिपोर्ट ऐप में सेव हो चुकी है। आप इसे कभी भी ऐप में पढ़ सकते हैं या जितनी बार चाहें PDF डाउनलोड कर सकते हैं।`,
+      body: isHi
+        ? `${payload.userName} के लिए तैयार रिपोर्ट ऐप में सेव हो चुकी है। आप इसे कभी भी ऐप में पढ़ सकते हैं या PDF डाउनलोड कर सकते हैं।`
+        : `Your report for ${payload.userName} is saved in the app. You can read it anytime or download the PDF.`,
       category: 'report',
       muhurtaType: 'pdf_report',
       timestamp: payload.generatedAt,
       read: false,
       deityIcon: '📜',
-      actionLabel: '📖 ऐप में पढ़ें / डाउनलोड',
+      actionLabel: isHi ? '📖 ऐप में पढ़ें / डाउनलोड' : '📖 Read / Download PDF',
       actionType: 'pdf_report',
       pdfReportPayload: payload,
     };
@@ -353,10 +352,35 @@ class NotificationEngine {
     try {
       const existingReports = this.getSavedPdfReportNotifications();
       const updatedReports = [newNotif, ...existingReports].slice(0, 20);
-      localStorage.setItem(SAVED_PDF_REPORTS_KEY, JSON.stringify(updatedReports));
+      // Persist full payload (including base64 images) in IndexedDB to avoid localStorage 5MB QuotaExceededError
+      import('./pdfStorageDb')
+        .then(({ savePdfRecord }) =>
+          savePdfRecord({
+            id: newNotif.id,
+            createdAt: newNotif.id,
+            payload: newNotif as unknown as Record<string, unknown>
+          })
+        )
+        .catch(() => {});
+
+      // Keep lightweight metadata only in localStorage so notifications stay fast & never overflow
+      const lightweight = updatedReports.map((n) =>
+        n.pdfReportPayload
+          ? {
+              ...n,
+              pdfReportPayload: {
+                ...n.pdfReportPayload,
+                rightHandImage: null,
+                leftHandImage: null
+              }
+            }
+          : n
+      );
+      localStorage.setItem(SAVED_PDF_REPORTS_KEY, JSON.stringify(lightweight));
 
       const history = this.getNotificationHistory().filter((n) => n.id !== newNotif.id);
-      localStorage.setItem(NOTIFICATION_HISTORY_KEY, JSON.stringify([newNotif, ...history]));
+      const lightweightNew = lightweight[0] || newNotif;
+      localStorage.setItem(NOTIFICATION_HISTORY_KEY, JSON.stringify([lightweightNew, ...history]));
     } catch (e) {
       console.warn(e);
     }
@@ -384,10 +408,10 @@ class NotificationEngine {
         id: 1,
         title: isHindi
           ? (hasName ? `🔱 प्रातः ब्रह्म मुहूर्त: ${userDisplayName} • ${plan.primaryIshtMantra.nameHi}` : `🔱 प्रातः ब्रह्म मुहूर्त: ${plan.primaryIshtMantra.nameHi}`)
-          : (hasName ? `🔱 Sacred Dawn: ${userDisplayName} • ${plan.primaryIshtMantra.nameHi}` : `🔱 Sacred Dawn: ${plan.primaryIshtMantra.nameHi}`),
+          : (hasName ? `🔱 Sacred Dawn: ${userDisplayName} • Daily Mantra` : `🔱 Sacred Dawn: Daily Mantra`),
         body: isHindi
           ? `आज ${plan.dayInfo.dayNameHi.split('(')[0]} का अमृत काल है। अपने इष्ट ${plan.ishtDevtaNameHi} का ध्यान कर "${plan.primaryIshtMantra.nameHi}" की 1 नित्य माला (108 जप) करें।`
-          : `Auspicious Brahma Muhurta. Chant 1 sacred mala of "${plan.primaryIshtMantra.nameHi}" for inner peace and divine grace.`,
+          : `Auspicious Brahma Muhurta. Chant 1 sacred mala (108 repetitions) of your daily chosen mantra for inner peace and divine grace.`,
         category: 'muhurta',
         muhurtaType: 'brahma',
         timestamp: isHindi ? 'आज प्रातः 5:00 बजे' : 'Today 5:00 AM',
@@ -417,12 +441,12 @@ class NotificationEngine {
         id: 3,
         title: isHindi
           ? `📖 सांध्य वेला: ${plan.primaryIshtPaath.titleHi}`
-          : `📖 Twilight Devotion: ${plan.primaryIshtPaath.titleHi}`,
+          : `📖 Twilight Devotion: Evening Prayer`,
         body: isHindi
           ? (hasName
               ? `${userDisplayName}, गोधूलि वेला में नित्य सांध्य दीप प्रज्वलित कर "${plan.primaryIshtPaath.titleHi}" का पाठ अथवा इष्ट नाम स्मरण करें।`
               : `गोधूलि वेला में नित्य सांध्य दीप प्रज्वलित कर "${plan.primaryIshtPaath.titleHi}" का पाठ अथवा इष्ट नाम स्मरण करें।`)
-          : `Twilight Aarti hour. Light the sacred lamp and recite "${plan.primaryIshtPaath.titleHi}".`,
+          : `Twilight Aarti hour. Light the sacred lamp and recite your daily evening prayer.`,
         category: 'muhurta',
         muhurtaType: 'sandhya',
         timestamp: isHindi ? 'आज सायं 6:30 बजे' : 'Today 6:30 PM',
@@ -486,7 +510,7 @@ class NotificationEngine {
     ];
 
     try {
-      const todayDateKey = new Date().toDateString();
+      const todayDateKey = `${new Date().toDateString()}_${isHindi ? 'hi' : 'en'}`;
       const existingDate = localStorage.getItem('aastha_notification_date_key');
       if (existingDate !== todayDateKey) {
         const merged = [...savedReports, ...sampleNotifications];

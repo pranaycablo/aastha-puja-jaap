@@ -26,7 +26,7 @@ export interface VedicYogaItem {
 }
 
 import { parseValidatedBirthTime } from './birthInputValidator';
-import { resolveOfflineCity } from '../data/offlineCityDatabase';
+import { resolveOfflineCity, birthOffset } from '../data/offlineCityDatabase';
 
 export interface KundaliAnalysis {
   birthTimeKnown?: boolean;
@@ -294,27 +294,21 @@ export const KNOWN_CITIES: Record<string, { lat: number; lng: number }> = {
 function matchCityKey(placeName: string): string | null {
   if (!placeName) return null;
   const norm = placeName.toLowerCase().trim();
-  const keys = Object.keys(KNOWN_CITIES).sort((a, b) => b.length - a.length);
-  for (const key of keys) {
-    // Match exact string or full word boundary so 'patna' never matches inside 'visakhapatnam'
-    if (norm === key) return key;
-    const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const re = new RegExp(`(?:^|[\\s,./()\\-])${escaped}(?:$|[\\s,./()\\-])`, 'i');
-    if (re.test(norm)) return key;
-  }
-  return null;
+  return Object.prototype.hasOwnProperty.call(KNOWN_CITIES, norm) ? norm : null;
 }
 
 export function isCityInDatabase(placeName: string): boolean {
-  return matchCityKey(placeName) !== null;
+  return Boolean(resolveOfflineCity(placeName) || matchCityKey(placeName));
 }
 
 export function lookupCityCoordinates(placeName: string): { lat: number; lng: number } {
+  const city = resolveOfflineCity(placeName);
+  if (city) return { lat: city.latitude, lng: city.longitude };
   const key = matchCityKey(placeName);
   if (key && KNOWN_CITIES[key]) {
     return KNOWN_CITIES[key];
   }
-  return { lat: 25.3176, lng: 82.9739 }; // Default: Varanasi Kashi (Meridian of India)
+  throw new Error('जन्म स्थान की पुष्टि करें / Confirm a supported birth city.');
 }
 
 const RAD = Math.PI / 180;
@@ -596,11 +590,11 @@ export function generateOfflineKundali(
   const coords = resolvedCity
     ? { lat: resolvedCity.latitude, lng: resolvedCity.longitude }
     : lookupCityCoordinates(placeString);
-  const isBirthPlaceFallback = !resolvedCity && !isCityInDatabase(placeString);
+  const isBirthPlaceFallback = false;
   const normPlace = placeString.toLowerCase();
   let tzOffsetHours: number;
   if (resolvedCity) {
-    tzOffsetHours = resolvedCity.standardOffsetHours;
+    tzOffsetHours = birthOffset(resolvedCity, Date.UTC(year, month - 1, day, hour, minute));
   } else if (normPlace.includes('kathmandu') || normPlace.includes('nepal') || normPlace.includes('pokhara')) {
     tzOffsetHours = 5.75;
   } else if (normPlace.includes('singapore')) {

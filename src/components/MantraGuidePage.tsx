@@ -90,7 +90,10 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
   };
 
   return (
-    <div className="w-full max-w-xl mx-auto flex flex-col select-none pb-28 px-3 sm:px-4 animate-fadeIn">
+    <div
+      className="w-full max-w-xl mx-auto flex flex-col select-none px-3 sm:px-4 animate-fadeIn"
+      style={{ paddingBottom: 'calc(7rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
+    >
       {/* 1. TOP NAVIGATION & STEPPER */}
       <div className="flex items-center justify-between pt-1 pb-2">
         <button
@@ -191,7 +194,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
             <div className="flex items-center justify-between flex-wrap gap-1">
               <span className="text-xs font-black text-amber-950 flex items-center gap-1.5">
                 <span>{usage.primaryTypeIcon}</span>
-                <span>{isHi ? 'मंत्र साधना एवं व्यावहारिक उपयोग निर्देश:' : 'Sacred Application & Aura Guide:'}</span>
+                <span>{isHi ? 'मंत्र साधना एवं व्यावहारिक उपयोग निर्देश:' : 'Sacred Application & Positive Energy Guide:'}</span>
               </span>
               <span className={`text-[11px] font-black px-2.5 py-0.5 rounded-full shadow-2xs ${usage.badgeBg}`}>
                 {usage.badgeText}
@@ -225,7 +228,7 @@ export const MantraGuidePage: React.FC<MantraGuidePageProps> = ({
               <div className="bg-white/95 p-2.5 rounded-2xl border border-purple-200 shadow-2xs space-y-1">
                 <div className="font-black text-purple-950 flex items-center gap-1">
                   <span>🌟</span>
-                  <span>{isHi ? 'सतत गुंजन (पॉजिटिव ऑरा कवच):' : 'Aura & Positive Energy Humming:'}</span>
+                  <span>{isHi ? 'मन में निरंतर जप (रक्षा कवच):' : 'Peaceful Chanting & Positive Energy:'}</span>
                 </div>
                 <p className="text-[11px] text-purple-900 leading-relaxed font-medium">
                   {localize(usage.auraHummingGuide)}

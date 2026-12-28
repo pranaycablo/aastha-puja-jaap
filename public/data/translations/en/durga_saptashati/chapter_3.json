@@ -1,0 +1,81 @@
+{
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_3",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 5,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "cb5aab08a8a8fdb7f288a441af46cd7d2dec9628aa8643543509abd20c6b76ad",
+      "originalSanskrit": "ॐ विशुद्धज्ञानदेहाय त्रिवेदीदिव्यचक्षुषे।\nश्रेयःप्राप्तिनिमित्ताय नमः सोमार्धधारिणे॥१॥",
+      "translatedMeaning": "Salutations to Lord Shiva, whose body is pure consciousness, whose three eyes are the three Vedas, who is the source of all auspiciousness, and who wears the crescent moon.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "8ede777c9171d24e3a4cc222bf77efc05419b0c12d7c8b4d6c4732d761d67d37",
+      "originalSanskrit": "सर्वमेतद्विजानीयान्मन्त्राणामभिकीलकम्।\nसोऽपि क्षेममवाप्नोति सततं जाप्यतत्परः॥२॥",
+      "translatedMeaning": "He who comprehends this mystical key to the sacred mantras and remains dedicated to japa constantly attains spiritual security and liberation.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "3",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "494af6fe8152bce67569cf50f25ae3f0b3b89be5ad6813f175d3d51b46954b31",
+      "originalSanskrit": "सिद्धयन्त्युच्चाटनादीनि वस्तूनि सकलान्यपि।\nएतेन स्तुवतां देवीं स्तोत्रमात्रेण सिध्यति॥३॥",
+      "translatedMeaning": "Even without complex esoteric rituals, by mere recitation of this hymn glorifying the Mother, all righteous aspirations of the devotee are fulfilled.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "4",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "a6a0749370a90e961075798edc5568772f8b6232708d5d06d28be8a2e1f320fc",
+      "originalSanskrit": "न मन्त्रो नौषधं तत्र न किञ्चिदपि विद्यते।\nविना जाप्येन सिद्ध्येत सर्वमुच्चाटनादिकम्॥४॥",
+      "translatedMeaning": "Neither extraneous formulas nor medicinal herbs are required; through persistent remembrance of the Divine Mother, all negativities are dispelled.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "5",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "929fdc6638700d47bc4596f0620dfb0d343a908c06ac433e17a5938acb62fda5",
+      "originalSanskrit": "ज्ञात्वा प्रारभ्य कुर्वीत न कुर्याद् ह्यविजानता।\nयः पार्थिवेन संसिद्धः स गच्छति परां गतिम्॥५॥",
+      "translatedMeaning": "He who initiates the sacred reading with full understanding attains highest spiritual perfection and ascends to the supreme realm.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

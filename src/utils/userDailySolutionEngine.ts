@@ -1,3 +1,4 @@
+import { parseValidatedBirthTime } from './birthInputValidator';
 /**
  * Aastha Puja Jaap - Authentic Kundali & Rashi-Based User Daily Solution Engine
  * 
@@ -25,10 +26,10 @@ import {
   NUMBER_RELATIONS,
   PLANET_RULERS
 } from './ankaJyotishEngine';
-import { generateOfflineKundali, NAKSHATRAS, computeRealPanchang } from './kundaliEngine';
+import { isCityInDatabase, generateOfflineKundali, NAKSHATRAS, computeRealPanchang } from './kundaliEngine';
 import { getNaamRashiFromName } from './naamRashiEngine';
 import { computeOfflinePanchang } from './offlinePanchangEngine';
-import { resolveOfflineCity } from '../data/offlineCityDatabase';
+import { resolveOfflineCity, offsetAt } from '../data/offlineCityDatabase';
 
 export interface UserDailySolution {
   dateStr: string;
@@ -1005,7 +1006,10 @@ export const ALL_RASHIS_LIST = Object.values(RASHI_CONFIGS).map((cfg) => ({
  */
 export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?: number): UserDailySolution {
   const now = new Date();
-  const dayIdx = now.getDay();
+  const locationCity = resolveOfflineCity(userProfile.panchangCity || '');
+  const offset = locationCity ? offsetAt(locationCity, now) : 0;
+  const local = new Date(now.getTime() + offset * 3600000);
+  const dayIdx = locationCity ? local.getUTCDay() : now.getDay();
   const todayBase = WEEKDAY_BASICS[dayIdx];
 
   const trimmedName = (userProfile.name || '').trim();
@@ -1020,9 +1024,8 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   const parsedDobBhagyank = trimmedDob ? calculateBhagyank(trimmedDob) : 0;
   const hasDob = Boolean(parsedDobMoolank > 0 && parsedDobBhagyank > 0);
   const confirmedBirthPlace = (userProfile.birthPlace || '').trim();
-  const resolvedBirthCity = resolveOfflineCity(confirmedBirthPlace);
-  const hasConfirmedBirthPlace = Boolean(resolvedBirthCity);
-  const isPersonalized = Boolean(userProfile.isProfileSet && hasName && hasDob && hasConfirmedBirthPlace);
+  let isPersonalized = Boolean(userProfile.isProfileSet && hasName && hasDob &&
+    isCityInDatabase(confirmedBirthPlace) && parseValidatedBirthTime(userProfile.birthTime).known);
 
   const cleanName = hasName ? userProfile.name.trim() : 'साधक';
 
@@ -1058,8 +1061,7 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
       if (foundSign) {
         rashiNum = foundSign.num;
       } else {
-        // Fallback: derive Rashi from Moolank & day of year
-        rashiNum = (((moolank + bhagyank - 1) % 12) + 1);
+        isPersonalized = false;
       }
 
       lagnaNum = offlineKundali.birthTimeKnown ? (offlineKundali.lagnaNumber || 0) : 0;
@@ -1073,11 +1075,8 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
       const rawAd = offlineKundali.vimshottariDasha?.currentAntardasha || '';
       currentAntardashaHi = rawAd ? (rawAd.includes('अंतरदशा') || rawAd.includes('अंतर्दशा') ? rawAd : `${rawAd} अंतर्दशा`) : 'शुभ अंतर्दशा';
     } catch (e) {
-      rashiNum = (((moolank + bhagyank - 1) % 12) + 1);
+      isPersonalized = false;
     }
-  } else {
-    // For non-personalized users, cycle Rashi by weekday to keep lively
-    rashiNum = ((dayIdx * 2) % 12) + 1;
   }
 
   if (overrideRashiNum && RASHI_CONFIGS[overrideRashiNum]) {
@@ -1145,7 +1144,7 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     5: { short: 'गुलाबी', full: 'चमकदार सफेद व गुलाबी', hex: '#DB2777' },
     6: { short: 'नीला', full: 'गहरा नीला व बैंगनी', hex: '#4338CA' }
   };
-  const todayDayIdx = now.getDay();
+  const todayDayIdx = dayIdx;
   const vaarColor = weekdayColorMap[todayDayIdx] || weekdayColorMap[0];
   const rashiShortColor = rashiCfg.shortColorName || 'शुभ रंग';
   const grahaSynergy = getGrahaSynergy(rashiCfg.lordGrahaKey, todayBase.grahaKey);
@@ -1179,74 +1178,16 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
     ? (grahaSynergy === 'friend' ? vaarColor.hex : rashiCfg.luckyColorHex)
     : vaarColor.hex;
 
-  // Rashi-Lord auspicious Hora window strictly avoiding today's Rahu Kaal (handles 12h AM/PM & afternoon rollover)
-  const horaSlots = ['06:30 - 07:45 AM', '09:15 - 10:25 AM', '04:45 - 06:00 PM', '07:15 - 08:30 AM'];
-  const toMinutes = (hhmm: string, defaultPm = false) => {
-    const m = hhmm.match(/(\d{1,2}):(\d{2})\s*(AM|PM)?/i);
-    if (!m) return 0;
-    let h = parseInt(m[1], 10);
-    const min = parseInt(m[2], 10);
-    const mer = (m[3] || '').toUpperCase();
-    if (mer === 'PM' && h < 12) h += 12;
-    else if (mer === 'AM' && h === 12) h = 0;
-    else if (!mer && defaultPm && h < 12) h += 12;
-    return h * 60 + min;
-  };
-  const parseRange = (rangeStr: string, assumeAfternoonIfNoMer = false) => {
-    const p = rangeStr.split('-');
-    const rawStart = p[0] || '';
-    const rawEnd = p[1] || '';
-    const hasMer = /AM|PM/i.test(rangeStr);
-    const endIsPm = /PM/i.test(rawEnd);
-    let s = toMinutes(rawStart, assumeAfternoonIfNoMer && !hasMer ? true : !/AM/i.test(rawStart) && endIsPm);
-    let e = toMinutes(rawEnd, assumeAfternoonIfNoMer && !hasMer);
-    if (e <= s) {
-      if (endIsPm && !/PM/i.test(rawStart) && s >= 12 * 60 && s < 24 * 60) {
-        s -= 12 * 60; // e.g. "11:50 - 12:40 PM" => 11:50 AM to 12:40 PM
-      } else {
-        e += 12 * 60;
-      }
-    }
-    return [s, e] as const;
-  };
-  const [rahuStart, rahuEnd] = parseRange(todayBase.rahuKaal, todayDayIdx === 0 || todayDayIdx === 2 || todayDayIdx === 3 || todayDayIdx === 4);
-  const isOverlappingRahu = (slot: string) => {
-    if (rahuStart < 0 || rahuEnd < 0) return false;
-    const [s, e] = parseRange(slot, false);
-    return s < rahuEnd && e > rahuStart;
-  };
-  const safeHoraSlots = horaSlots.filter((s) => !isOverlappingRahu(s));
-  const activeSlots = safeHoraSlots.length > 0 ? safeHoraSlots : ['06:10 - 07:15 AM'];
-  const pickedHora = activeSlots[(rashiCfg.luckyBase + todayDayIdx) % activeSlots.length];
-  const abhijitRaw = todayBase.luckyTime.split('(')[0].trim();
-  const abhijitLabel = /AM|PM/i.test(abhijitRaw) ? abhijitRaw : `${abhijitRaw} PM`;
-  const [pickedStartMin] = parseRange(pickedHora, false);
-  const [abhijitStartMin] = parseRange(abhijitLabel, false);
-  const computedShubhSamay = isPersonalized
-    ? (pickedStartMin < abhijitStartMin
-        ? `${pickedHora} • ${abhijitLabel}`
-        : `${abhijitLabel} • ${pickedHora}`)
-    : abhijitLabel;
-
-  const isAfternoonRahu = todayDayIdx === 0 || todayDayIdx === 2 || todayDayIdx === 3 || todayDayIdx === 4;
-  const rahuLabel = /AM|PM/i.test(todayBase.rahuKaal)
-    ? todayBase.rahuKaal
-    : `${todayBase.rahuKaal} ${isAfternoonRahu ? 'PM' : 'AM'}`;
-  const computedRahuKaal = isPersonalized
-    ? `${rahuLabel} (${grahaSynergy === 'challenging' ? 'अति सतर्कता' : 'सामान्य सतर्कता'})`
-    : rahuLabel;
-
   const dateOptions: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long', year: 'numeric' };
-  const dateStr = now.toLocaleDateString('hi-IN', dateOptions);
+  const dateStr = now.toLocaleDateString('hi-IN', { ...dateOptions, timeZone: locationCity?.ianaTimezone });
 
   // 6. Personalized Summaries (incorporating Rashi, Lagna, Nakshatra, Mahadasha, Navatara & Moolank)
   const forecastSummaryHi = isPersonalized
     ? `${cleanName}, आपकी जन्म कुण्डली अनुसार आपकी चन्द्र राशि ${rashiCfg.nameHi.split('(')[0].trim()} (स्वामी: ${rashiCfg.lordHi}), ${lagnaSignName} तथा जन्म नक्षत्र ${nakshatraName} (चरण ${charanNum}) है। आज गोचर में आपके लिए "${navatara.taraNameHi}" सक्रिय है, जो ${navatara.meaningHi} को दर्शाता है। आपका मूलांक ${moolank} (${moolankLordHi}) आज के सार्वभौमिक अंक ${universalDayNumber} के साथ "${moolankDaySynergyHi}" में है। आपकी वर्तमान ${currentMahadashaHi} के साथ आज का दिन आंतरिक संकल्प व कर्मसिद्धि हेतु विशेष मार्गदर्शन प्रदान कर रहा है।`
-    : `आज ${todayBase.nameHi} को ${todayBase.planetHi} की ऊर्जा सक्रिय है। आपकी राशि, जन्म नक्षत्र व मूलांक के अनुसार शत-प्रतिशत सटीक व सूक्ष्म फलादेश पाने के लिए अपना जन्म विवरण दर्ज करें।`;
+    : `आज ${todayBase.nameHi} को ${todayBase.planetHi} की ऊर्जा सक्रिय है। आपकी राशि, जन्म नक्षत्र व मूलांक के अनुसार पारंपरिक मार्गदर्शन के लिए सही जन्म विवरण दर्ज करें।`;
 
-  const muhuratLabel = todayDayIdx === 3 ? 'शुभ लाभ वेला' : 'अभिजित मुहूर्त';
   const careerFinanceSummaryHi = isPersonalized
-    ? `${rashiCfg.careerFocus} आज आपके लिए तारा संकेत "${navatara.meaningHi}" है। महत्वपूर्ण आर्थिक व व्यावसायिक निर्णय ${muhuratLabel} (${todayBase.luckyTime}) में लें। आपके लिए आज का मुख्य भाग्य अंक ${luckyNumber} तथा सहायक अंक ${secondaryLuckyNumber} अत्यंत लाभकारी सिद्ध होगा।`
+    ? `${rashiCfg.careerFocus} आज आपके लिए तारा संकेत "${navatara.meaningHi}" है। यह पारंपरिक व्याख्या है। आर्थिक निर्णय तथ्य जाँचकर लें।`
     : `कार्यक्षेत्र में धैर्य व एकाग्रता से लाभ होगा। किसी भी बड़े आर्थिक निर्णय से पूर्व बड़ों का मार्गदर्शन लें।`;
 
   const healthPeaceSummaryHi = isPersonalized
@@ -1257,6 +1198,24 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
   const todoIdx = (new Date().getDate() + moolank + bhagyank) % Math.max(1, rashiCfg.whatToDoList.length);
   const pickedTodo = rashiCfg.whatToDoList[todoIdx] || rashiCfg.whatToDoList[0];
   const dashaPlanet = (currentMahadashaHi || rashiCfg.lordHi).replace(' महादशा', '').trim();
+
+  const offlinePanchang = locationCity ? computeOfflinePanchang({
+    year: local.getUTCFullYear(),
+    month: local.getUTCMonth() + 1,
+    day: local.getUTCDate(),
+    latitude: locationCity.latitude,
+    longitude: locationCity.longitude,
+    timezoneOffsetHours: offset,
+    atUtcDate: now,
+    includeContinuity: false,
+    includeWindows: false
+  }) : null;
+  const liveRahuDisplay = offlinePanchang?.rahuKaal
+    ? `${offlinePanchang.rahuKaal.startLocal} - ${offlinePanchang.rahuKaal.endLocal}`
+    : '—';
+  const liveAbhijitDisplay = offlinePanchang?.abhijitMuhurta
+    ? `${offlinePanchang.abhijitMuhurta.startLocal} - ${offlinePanchang.abhijitMuhurta.endLocal}`
+    : '—';
 
   const whatToDo = isPersonalized
     ? [
@@ -1277,8 +1236,8 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
         },
         {
           title: `${dashaPlanet} दशा व ${todayBase.nameHi.split('(')[0].trim()} विशेष संकल्प`,
-          description: `${rashiCfg.daan} (शुभ मुहूर्त: ${todayBase.luckyTime} में मुख्य कार्य आरंभ करें)।`,
-          timing: todayBase.luckyTime
+          description: `${rashiCfg.daan} (शुभ मुहूर्त: ${(liveAbhijitDisplay === '—' ? 'पंचांग शहर चुनें' : liveAbhijitDisplay)} में मुख्य कार्य आरंभ करें)।`,
+          timing: (liveAbhijitDisplay === '—' ? 'पंचांग शहर चुनें' : liveAbhijitDisplay)
         }
       ]
     : [
@@ -1288,9 +1247,9 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
           timing: 'प्रातःकाल'
         },
         {
-          title: `शुभ मुहूर्त में मुख्य कार्य करें (${todayBase.luckyTime})`,
+          title: `शुभ मुहूर्त में मुख्य कार्य करें (${(liveAbhijitDisplay === '—' ? 'पंचांग शहर चुनें' : liveAbhijitDisplay)})`,
           description: 'आज के महत्वपूर्ण निर्णय व प्राथमिकता वाले कार्य शांत चित्त से पूर्ण करें।',
-          timing: todayBase.luckyTime
+          timing: (liveAbhijitDisplay === '—' ? 'पंचांग शहर चुनें' : liveAbhijitDisplay)
         },
         {
           title: 'सामान्य दान व सेवा करें',
@@ -1316,7 +1275,7 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
         },
         {
           title: `${challengingPl} संतुलन: जल्दबाजी व अकारण विवाद से बचें`,
-          reason: `आज राहुकाल (${todayBase.rahuKaal}) में ${challengingPl} से जुड़े बड़े आर्थिक सौदे, गारंटी या उग्र संवाद न करें।`
+          reason: `आज राहुकाल (${(liveRahuDisplay === '—' ? 'पंचांग शहर चुनें' : liveRahuDisplay)}) में ${challengingPl} से जुड़े बड़े आर्थिक सौदे, गारंटी या उग्र संवाद न करें।`
         },
         {
           title: `दिशाशूल: ${todayBase.dishaShool} में अकारण यात्रा से बचें`,
@@ -1329,7 +1288,7 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
           reason: 'संयम व धैर्य रखने से अनावश्यक त्रुटियां टलती हैं।'
         },
         {
-          title: `राहुकाल (${todayBase.rahuKaal}) में बड़े सौदे टालें`,
+          title: `राहुकाल (${(liveRahuDisplay === '—' ? 'पंचांग शहर चुनें' : liveRahuDisplay)}) में बड़े सौदे टालें`,
           reason: 'इस समय नए महत्वपूर्ण समझौते अथवा उग्र संवाद से बचना पारंपरिक रूप से उचित माना जाता है।'
         },
         {
@@ -1351,45 +1310,27 @@ export function getUserDailySolution(userProfile: UserProfile, overrideRashiNum?
 
   const naamRashi = getNaamRashiFromName(userProfile.name);
   const realPanchang = computeRealPanchang(now);
-  const locationCity = resolveOfflineCity(userProfile.address || userProfile.birthPlace || '') || resolveOfflineCity('Delhi')!;
-  const offlinePanchang = computeOfflinePanchang({
-    year: now.getFullYear(),
-    month: now.getMonth() + 1,
-    day: now.getDate(),
-    latitude: locationCity.latitude,
-    longitude: locationCity.longitude,
-    timezoneOffsetHours: locationCity.standardOffsetHours,
-    atUtcDate: now,
-    includeContinuity: false,
-    includeWindows: false
-  });
-  const liveRahuDisplay = offlinePanchang.rahuKaal
-    ? `${offlinePanchang.rahuKaal.startLocal} - ${offlinePanchang.rahuKaal.endLocal}`
-    : computedRahuKaal;
-  const liveAbhijitDisplay = offlinePanchang.abhijitMuhurta
-    ? `${offlinePanchang.abhijitMuhurta.startLocal} - ${offlinePanchang.abhijitMuhurta.endLocal}`
-    : computedShubhSamay;
 
   return {
     dateStr,
     weekdayNameHi: todayBase.nameHi,
     weekdayNameEn: todayBase.nameEn,
     rulingPlanetHi: todayBase.planetHi,
-    tithiHi: `${offlinePanchang.paksha} ${offlinePanchang.tithiName} (${offlinePanchang.nakshatraName} नक्षत्र)`,
+    tithiHi: !offlinePanchang ? realPanchang.tithiFullHi : `${offlinePanchang.paksha} ${offlinePanchang.tithiName} (${offlinePanchang.nakshatraName} नक्षत्र)`,
     tithiFullEn: realPanchang.tithiFullEn,
     vikramSamvat: realPanchang.vikramSamvat,
     masaHi: realPanchang.masaHi,
     masaEn: realPanchang.masaEn,
-    pakshaHi: offlinePanchang.paksha,
+    pakshaHi: offlinePanchang?.paksha ?? realPanchang.pakshaHi,
     pakshaEn: realPanchang.pakshaEn,
-    tithiNameHi: offlinePanchang.tithiName,
+    tithiNameHi: offlinePanchang?.tithiName ?? realPanchang.tithiNameHi,
     tithiNameEn: realPanchang.tithiNameEn,
-    sanatanDateHi: `विक्रम संवत् ${realPanchang.vikramSamvat} • ${realPanchang.masaHi} मास • ${offlinePanchang.paksha} ${offlinePanchang.tithiName} • दिन ${todayBase.nameHi}`,
+    sanatanDateHi: !offlinePanchang ? realPanchang.sanatanDateHi : `विक्रम संवत् ${realPanchang.vikramSamvat} • ${realPanchang.masaHi} मास • ${offlinePanchang.paksha} ${offlinePanchang.tithiName} • दिन ${todayBase.nameHi}`,
     sanatanDateEn: realPanchang.sanatanDateEn,
-    todayNakshatraHi: `${offlinePanchang.nakshatraName} नक्षत्र`,
+    todayNakshatraHi: !offlinePanchang ? `${realPanchang.nakshatraHi} नक्षत्र` : `${offlinePanchang.nakshatraName} नक्षत्र`,
     isPersonalized,
 
-    userRashiHi: rashiCfg.nameHi,
+    userRashiHi: isPersonalized || overrideRashiNum ? rashiCfg.nameHi : '',
     userRashiLordHi: rashiCfg.lordHi,
     userNaamRashiHi: naamRashi?.rashiHi,
     userNaamRashiLordHi: naamRashi?.lordHi,
@@ -1636,7 +1577,7 @@ export function getAll12DailyRashifal(
   // If user profile is available, compute user's personal Rashi
   let userRashiNum = 0;
   let userMoolank = 0;
-  if (userProfile?.isProfileSet && userProfile.dob && userProfile.birthPlace?.trim()) {
+  if (userProfile?.isProfileSet && userProfile.dob && parseValidatedBirthTime(userProfile.birthTime).known && userProfile.birthPlace?.trim()) {
     userMoolank = calculateMoolank(userProfile.dob);
     try {
       const offlineKundali = generateOfflineKundali(

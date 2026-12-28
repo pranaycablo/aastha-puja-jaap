@@ -31,7 +31,7 @@ export const DEITY_CONFIG: Record<string, { label: string; icon: string; title: 
   saraswati: { label: 'श्री सरस्वती जी', icon: '🪕', title: 'विद्या, बुद्धि व वाक् सिद्धि' },
   tridev: { label: 'श्री त्रिदेव जी (ब्रह्मा, विष्णु, महेश)', icon: '✨', title: 'सर्व मनोकामना पूर्ति' },
   navgraha: { label: 'श्री नवग्रह देव जी', icon: '☀️', title: 'ग्रह शांति व भाग्य वृद्धि' },
-  baglamukhi: { label: 'श्री बगलामुखी माता जी', icon: '⚡', title: 'शत्रु स्तम्भन व विजय' },
+  baglamukhi: { label: 'श्री बगलामुखी माता जी', icon: '⚡', title: 'न्याय, रक्षा व विजय' },
   custom: { label: 'स्वयं का लिखा मंत्र', icon: '✍️', title: 'साधक का व्यक्तिगत मंत्र' }
 };
 
@@ -327,7 +327,7 @@ const RAW_PRELOADED_MANTRAS: MantraItem[] = [
   {
     id: 'dhan-1',
     name: 'कनकधारा महालक्ष्मी बीज मंत्र',
-    text: 'ॐ श्रीं ह्रीं क्लीं त्रिभुवन महालक्ष्म्यै अस्मांक दारिद्र्य नाशय प्रचुर धन देहि देहि क्लीं ह्रीं श्रीं ॐ',
+    text: 'ॐ श्रीं ह्रीं क्लीं त्रिभुवन महालक्ष्म्यै अस्माकं दारिद्र्य नाशय प्रचुर धन देहि देहि क्लीं ह्रीं श्रीं ॐ',
     deity: 'lakshmi_kuber',
     deityLabel: 'माँ लक्ष्मी',
     category: 'dhan_siddhi',
@@ -431,7 +431,7 @@ const RAW_PRELOADED_MANTRAS: MantraItem[] = [
   {
     id: 'dhan-kanakdhara-maha',
     name: 'कनकधारा महालक्ष्मी अखंड धन वर्षा मंत्र',
-    text: 'ॐ श्रीं ह्रीं क्लीं त्रिभुवन महालक्ष्म्यै अस्मांक दारिद्र्य नाशय प्रचुर धन देहि देहि क्लीं ह्रीं श्रीं ॐ॥',
+    text: 'ॐ श्रीं ह्रीं क्लीं त्रिभुवन महालक्ष्म्यै अस्माकं दारिद्र्य नाशय प्रचुर धन देहि देहि क्लीं ह्रीं श्रीं ॐ॥',
     deity: 'lakshmi_kuber',
     deityLabel: 'आदि शंकराचार्य पूजित कनकधारा महालक्ष्मी',
     category: 'dhan_siddhi',
@@ -1242,12 +1242,12 @@ export const PRELOADED_MANTRAS: MantraItem[] = (() => {
   ]) {
     if (!m || !m.id || !m.text) continue;
     // Normalize text (ignore spaces, punctuation, devanagari danda)
-    const normText = m.text.replace(/[\s\n\r॥।0-9०-९]/g, '').slice(0, 35);
-    if (seenIds.has(m.id) || (normText.length >= 12 && seenTexts.has(normText))) {
+    const normText = m.text.replace(/[\s\n\r॥।,;:!?'"()\-0-9०-९]/g, '');
+    if (seenIds.has(m.id) || (normText.length >= 6 && seenTexts.has(normText))) {
       continue;
     }
     seenIds.add(m.id);
-    if (normText.length >= 12) {
+    if (normText.length >= 6) {
       seenTexts.add(normText);
     }
     cleanList.push(m);
@@ -1264,7 +1264,7 @@ export const DHARMIK_PRODUCTS: any[] = [
     price: '₹499',
     rating: 4.9,
     ratingCount: 1420,
-    imageUrl: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?auto=format&fit=crop&w=300&q=80',
+    imageUrl: '/images/deities/real_shiva.jpg',
     affiliateUrl: 'https://www.amazon.in/s?k=rudraksha+mala+original',
     badge: 'सर्वाधिक लोकप्रिय'
   },
@@ -1276,7 +1276,7 @@ export const DHARMIK_PRODUCTS: any[] = [
     price: '₹299',
     rating: 4.8,
     ratingCount: 980,
-    imageUrl: 'https://images.unsplash.com/photo-1617791160505-6f00b51616ec?auto=format&fit=crop&w=300&q=80',
+    imageUrl: '/images/deities/real_krishna.jpg',
     affiliateUrl: 'https://www.amazon.in/s?k=tulsi+mala+original',
     badge: 'वैष्णव प्रिय'
   },
@@ -1288,7 +1288,7 @@ export const DHARMIK_PRODUCTS: any[] = [
     price: '₹349',
     rating: 4.9,
     ratingCount: 820,
-    imageUrl: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=300&q=80',
+    imageUrl: '/images/deities/real_lakshmi.jpg',
     affiliateUrl: 'https://www.amazon.in/s?k=kamalgatta+mala+original',
     badge: 'लक्ष्मी सिद्धि'
   },
@@ -1296,11 +1296,11 @@ export const DHARMIK_PRODUCTS: any[] = [
     id: 'p4',
     title: 'पीली हल्दी (हरिद्रा) की 108 मनका माला',
     subtitle: 'माँ बगलामुखी व देवगुरु बृहस्पति साधना हेतु अत्यंत प्रभावशाली',
-    category: 'शत्रु स्तम्भन',
+    category: 'रक्षा व साधना',
     price: '₹299',
     rating: 4.7,
     ratingCount: 430,
-    imageUrl: 'https://images.unsplash.com/photo-1567591370504-2065e9ef028c?auto=format&fit=crop&w=300&q=80',
+    imageUrl: '/images/deities/real_durga.jpg',
     affiliateUrl: 'https://www.amazon.in/s?k=haldi+mala+original',
     badge: 'बगलामुखी प्रिय'
   }

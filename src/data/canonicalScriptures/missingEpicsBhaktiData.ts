@@ -26,7 +26,7 @@ function makeEpicOrBhaktiBook(
     descriptionHi,
     descriptionEn,
     category,
-    isCompleteEdition: true,
+    isCompleteEdition: false,
     totalChapters: 1,
     sections: [
       {

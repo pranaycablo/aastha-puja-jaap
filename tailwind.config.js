@@ -32,8 +32,9 @@ export default {
         }
       },
       fontFamily: {
-        sanskrit: ['Rozha One', 'serif'],
-        hindi: ['Yatra One', 'Mukta', 'sans-serif'],
+        sanskrit: ['Mukta', 'Noto Sans Devanagari', 'sans-serif'],
+        hindi: ['Mukta', 'Noto Sans Devanagari', 'sans-serif'],
+        display: ['Rozha One', 'Yatra One', 'Mukta', 'serif'],
       },
       animation: {
         'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',

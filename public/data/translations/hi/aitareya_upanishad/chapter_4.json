@@ -1,0 +1,25 @@
+{
+  "bookId": "aitareya_upanishad",
+  "chapterId": "chapter_4",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "aitareya_upanishad",
+      "chapterId": "chapter_4",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "380c21e0c2fc5d7b2c0e99f6bf5bf3fa861175f23ee36e471d78e2c2de8a7c5a",
+      "originalSanskrit": "यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति। सर्वभूतेषु चात्मानं ततो न विजुगुप्सते॥",
+      "translatedMeaning": "जो ज्ञानी समस्त प्राणियों को अपने ही आत्मा में देखता है और समस्त प्राणियों में परमात्मा को देखता है, वह किसी से घृणा या भय नहीं करता।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

@@ -133,6 +133,7 @@ export interface UserProfile {
   name: string;
   dob?: string;              // जन्म तिथि (YYYY-MM-DD)
   birthTime?: string;        // जन्म समय (HH:MM)
+  panchangCity?: string;
   birthPlace?: string;       // जन्म स्थान / शहर
   address?: string;          // पता / निवास स्थान
   phone?: string;            // मोबाइल नंबर (अंक ज्योतिष हेतु)
@@ -160,7 +161,7 @@ export type BellSoundType =
   | 'kashi_brass'      // 1. काशी विश्वनाथ पीतल घंटी
   | 'kedarnath_gong'   // 2. केदारनाथ महाघंट
   | 'vrindavan_garuda' // 3. वृंदावन गरुड़ घंटी
-  | 'tibetan_bowl'     // 4. ॐ नाद तिब्बती सिंगिग बोल
+  | 'tibetan_bowl'     // 4. ॐ नाद तिब्बती सिंगिंग बोल
   | 'ayodhya_gold';    // 5. अयोध्या रामलला स्वर्ण घंटी
 
 export type ShankhSoundType =

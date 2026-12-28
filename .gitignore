@@ -17,7 +17,10 @@ android/local.properties
 *.log
 .env
 .env.local
+.env.production
+.env.staging
 .env.*.local
+.dev.vars
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -32,6 +35,11 @@ Thumbs.db
 android/keystore.properties
 *.jks
 *.keystore
+*.p12
+*.pfx
+*.pem
+service-account*.json
+android/app/google-services.json
 
 # Large APK backups (keep release repo clean)
 *.apk

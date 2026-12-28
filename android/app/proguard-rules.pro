@@ -44,3 +44,4 @@
 -keep class com.divyajaap.app.AasthaPanchangWidgetProvider { *; }
 -keep class com.divyajaap.app.WidgetPinPlugin { *; }
 -keep class com.divyajaap.app.SecurityGuardPlugin { *; }
+-keep class com.divyajaap.app.PlayBillingPlugin { *; }

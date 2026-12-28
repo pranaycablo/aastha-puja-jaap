@@ -58,7 +58,9 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] bg-[#FFFDF9] flex flex-col items-center w-full h-full pb-4 overflow-hidden select-none animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden flex flex-col h-full">
         {/* HEADER */}
         <div className="p-4 bg-gradient-to-r from-[#7C1D13] via-[#9A3412] to-[#7C1D13] text-white flex items-center justify-between shadow-md shrink-0 border-b border-amber-400/50">
@@ -72,7 +74,7 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
                   {isHi ? 'शास्त्र सम्मत संपुट' : 'Personalized'}
                 </span>
                 <span className="text-xs text-amber-200 font-bold">
-                  {isHi ? 'शीघ्र फलदायी' : 'Fast Manifestation'}
+                  {isHi ? 'शीघ्र फलदायी' : 'Fast Results'}
                 </span>
               </div>
               <h2 className="text-base sm:text-lg font-black text-amber-100 tracking-wide mt-0.5">
@@ -81,8 +83,10 @@ export const NaamSamputitMantraModal: React.FC<NaamSamputitMantraModalProps> = (
             </div>
           </div>
           <button
+            type="button"
             onClick={onClose}
-            className="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition-all active:scale-90 cursor-pointer"
+            aria-label="Close"
+            className="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition-all active:scale-90 cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>

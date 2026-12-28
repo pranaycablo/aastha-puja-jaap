@@ -1,0 +1,81 @@
+{
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_9",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 5,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_9",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "fb7053917106072037764f15e84a1afdb1aa66216347824bce02139ca8be9583",
+      "originalSanskrit": "शिव उवाच -\nशृणु देवि प्रवक्ष्यामि कुञ्जिकास्तोत्रमुत्तमम्।\nयेन मन्त्रप्रभावेण चण्डीजापः शुभो भवेत्॥१॥",
+      "translatedMeaning": "भगवान शिव ने कहा: हे देवी! सुनो, मैं परम उत्तम कुञ्जिका स्तोत्र का उपदेश करता हूँ, जिस मन्त्र के प्रभाव से चण्डी का जप सिद्ध और परम फलदायी हो जाता है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_9",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "0f0a6a91fdf92ab9bb7902d3844f17bbb51bf8873f5c502c6839b9a8037f29f8",
+      "originalSanskrit": "न कवचं नार्गलास्तोत्रं कीलकं न रहस्यकम्।\nन सूक्तं नापि ध्यानं च न न्यासो न च वार्चनम्॥२॥",
+      "translatedMeaning": "इसके प्रभाव से कवच, अर्गला, कीलक, रहस्य, सूक्त, ध्यान, न्यास अथवा बाह्य अर्चन की भी अनिवार्यता नहीं रह जाती; यह स्वयं में पूर्ण सिद्ध है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_9",
+      "verseId": "3",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "4a96e11aa8001d02b57e83a43cda9b8538b612dddb3942514bd35948e37c071a",
+      "originalSanskrit": "कुञ्जिकापाठमात्रेण दुर्गापाठफलं लभेत्।\nअतिगुह्यतरं देवि देवानामपि दुर्लभम्॥३॥",
+      "translatedMeaning": "केवल कुञ्जिका स्तोत्र के पाठ मात्र से संपूर्ण दुर्गा सप्तशती का फल प्राप्त हो जाता है। हे देवी! यह अत्यंत गोपनीय और देवताओं के लिए भी दुर्लभ है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_9",
+      "verseId": "4",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "5bb9c60efe45901aced5f0b58e89ad9709c7d7c495b65377e67d912de72c3496",
+      "originalSanskrit": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे। ॐ ग्लौं हुं क्लीं जूं सः ज्वालय ज्वालय ज्वल ज्वल प्रज्वल प्रज्वल ऐं ह्रीं क्लीं चामुण्डायै विच्चे ज्वल हं सं लं क्षं फट् स्वाहा॥४॥",
+      "translatedMeaning": "यह सिद्ध नवार्ण बीज-मंत्र है। माँ चामुण्डा का यह परम तेजस्वी महामंत्र साधक के जीवन के समस्त अंधकार को मिटाकर आत्म-साक्षात्कार और विजय प्रदान करता है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_9",
+      "verseId": "5",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "8529bd7dd98c1b6d5176ae705ab67539b6b56ff16599432e219feee20a7178f0",
+      "originalSanskrit": "नमस्ते रुद्ररूपिण्यै नमस्ते मधुमर्दिनि।\nनमः कैटभहारिण्यै नमस्ते महिषार्दिनि॥\nनमस्ते शुम्भहन्त्र्यै च निशुम्भासुरघातिनि।\nजाग्रतं हि महादेवि जपं सिद्धं कुरुष्व मे॥५॥",
+      "translatedMeaning": "रुद्ररूपिणी माँ को नमस्कार, मधु-कैटभ का संहार करने वाली, महिषासुर का मर्दन करने वाली, तथा शुम्भ-निशुम्भ का नाश करने वाली हे महादेवी! मेरे इस जप को सिद्ध कीजिए।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

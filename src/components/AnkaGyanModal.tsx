@@ -142,7 +142,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
   // Input states - initialized strictly from real profile, no dummy defaults
   const [mobileInput, setMobileInput] = useState<string>(userProfile.phone || '');
   const [customDob, setCustomDob] = useState<string>(userProfile.dob || '');
-  const [birthTime, setBirthTime] = useState<string>(userProfile.birthTime || '06:00');
+  const [birthTime, setBirthTime] = useState<string>(userProfile.birthTime || '');
   const [userNameInput, setUserNameInput] = useState<string>(
     userProfile.name && userProfile.name !== 'साधक' ? userProfile.name : ''
   );
@@ -243,7 +243,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
       trimmedName !== 'भक्त' &&
       trimmedName !== 'Devotee';
     const hasRealDob = Boolean((customDob || userProfile.dob || '').trim());
-    const hasRealPlace = Boolean(((userProfile.birthPlace || userProfile.address) || '').trim());
+    const hasRealPlace = Boolean((userProfile.birthPlace || '').trim());
     const digitsOnly = (mobileInput || userProfile.phone || '').replace(/\D/g, '');
 
     if (!hasRealName || !hasRealDob || !hasRealPlace) {
@@ -695,8 +695,8 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
                           <span className="font-black text-orange-950 font-mono block">{moolank} / {bhagyank}</span>
                         </div>
                         <div>
-                          <span className="text-xs text-gray-500 font-bold block">ऊर्जा स्कोर:</span>
-                          <span className="font-black text-emerald-700 font-mono block">{mobile10Result.compatibilityScorePercent}%</span>
+                          <span className="text-xs text-gray-500 font-bold block">{isHi ? 'अंक योग' : 'Digit sum'}</span>
+                          <span className="font-black text-emerald-700 font-mono block">{mobile10Result.compoundTotal}</span>
                         </div>
                       </div>
 

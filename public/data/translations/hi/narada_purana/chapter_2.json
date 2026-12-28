@@ -1,0 +1,25 @@
+{
+  "bookId": "narada_purana",
+  "chapterId": "chapter_2",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "narada_purana",
+      "chapterId": "chapter_2",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "205af55d2bad503f4af2c08d03f7d697abbe268ddbf2b9cf7f5a06d0cbb497de",
+      "originalSanskrit": "सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च। वंशानुचरितं चैव पुराणं पञ्चलक्षणम्॥",
+      "translatedMeaning": "सृष्टि (सर्ग), प्रलय के बाद पुनः सृष्टि (प्रतिसर्ग), देव-ऋषि वंश, मन्वन्तर और राजवंशों का चरित्र — ये पाँच पुराण के मुख्य लक्षण हैं।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

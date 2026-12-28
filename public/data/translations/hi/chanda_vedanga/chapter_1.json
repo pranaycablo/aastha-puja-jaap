@@ -1,0 +1,25 @@
+{
+  "bookId": "chanda_vedanga",
+  "chapterId": "chapter_1",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "chanda_vedanga",
+      "chapterId": "chapter_1",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "6b44cf43f7ce2363522e5c65ad5b23f116b064ba62388bccd9dd3c8034631d4b",
+      "originalSanskrit": "गायत्र्युष्णिगनुष्टुब्बृहतीपङ्क्तिस्त्रिष्टुब्जगत्यः सप्त छन्दांसि।",
+      "translatedMeaning": "गायत्री, उष्णिक्, अनुष्टुप्, बृहती, पंक्ति, त्रिष्टुप् और जगती — ये सात प्रमुख वैदिक छन्द हैं।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

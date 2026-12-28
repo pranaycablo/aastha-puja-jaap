@@ -91,12 +91,12 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
   const deferredSearchQuery = useDeferredValue(searchQuery);
   const [previewingId, setPreviewingId] = useState<string | null>(null);
   const [expandedMantraId, setExpandedMantraId] = useState<string | null>(null);
-  const [visibleCount, setVisibleCount] = useState<number>(20);
+  const [visibleCount, setVisibleCount] = useState<number>(3);
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
   // Reset visible slice when filter/search changes so filtering feels instant
   useEffect(() => {
-    setVisibleCount(20);
+    setVisibleCount(3);
   }, [deferredSearchQuery, masterCategory, selectedDeity]);
 
   // Incrementally load more mantras on scroll
@@ -106,7 +106,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
     const observer = new IntersectionObserver(
       (entries) => {
         if (entries[0]?.isIntersecting) {
-          setVisibleCount((prev) => prev + 24);
+          setVisibleCount((prev) => prev + 5);
         }
       },
       { rootMargin: '250px' }
@@ -722,7 +722,8 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
                       />
                     )}
                     <div
-                      className={`p-3 rounded-3xl border-2 transition-all ${
+                      style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 180px' }}
+                      className={`p-3 rounded-3xl border-2 transition-colors ${
                       isActiveCurrent
                         ? 'bg-gradient-to-r from-orange-50 via-amber-50 to-orange-50 border-orange-500 shadow-md ring-2 ring-orange-400'
                         : isSelectedInList
@@ -1023,7 +1024,7 @@ export const MantraSelectionPage: React.FC<MantraSelectionPageProps> = ({
               <div ref={loadMoreRef} className="pt-2 pb-4 flex justify-center">
                 <button
                   type="button"
-                  onClick={() => setVisibleCount((prev) => prev + 24)}
+                  onClick={() => setVisibleCount((prev) => prev + 5)}
                   className="px-4 py-2 rounded-xl bg-orange-100 hover:bg-orange-200 text-orange-950 font-black text-xs border border-orange-300 shadow-xs active:scale-95 transition-transform"
                 >
                   {isHi

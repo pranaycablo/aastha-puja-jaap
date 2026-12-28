@@ -46,7 +46,7 @@ export async function verifyAppIntegrity(): Promise<IntegrityStatus> {
       }
       return { trusted: true };
     } catch {
-      return { trusted: true };
+      return { trusted: false, reason: 'Native integrity check failed' };
     }
   }
 

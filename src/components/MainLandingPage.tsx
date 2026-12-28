@@ -42,6 +42,7 @@ interface MainLandingPageProps {
   onOpenJap: () => void;
   onOpenAnkaGyan: () => void;
   onOpenProfileSetup: () => void;
+  onOpenNaamMantra: () => void;
   onOpenMantraMahakosh?: () => void;
   onOpenMandirDarshan?: () => void;
   onOpenYantraMahakosh?: () => void;
@@ -69,6 +70,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
   onOpenJap,
   onOpenAnkaGyan,
   onOpenProfileSetup,
+  onOpenNaamMantra,
   onOpenMantraMahakosh,
   onOpenMandirDarshan,
   onOpenYantraMahakosh,
@@ -109,14 +111,7 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
     normalizedUserName !== 'devotee'
   );
 
-  const hasUserDetailsForKundali = Boolean(
-    userProfile.isProfileSet &&
-    hasCustomUserName &&
-    userProfile.dob &&
-    userProfile.dob.trim().length > 0 &&
-    ((userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) ||
-     (userProfile.address && userProfile.address.trim().length > 0))
-  );
+
 
   // Compute hyper-personalized daily solution using primitive astro deps (avoids recompute on bead taps)
   const dailySolution: UserDailySolution = useMemo(() => {
@@ -127,13 +122,14 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
     userProfile.dob,
     userProfile.birthTime,
     userProfile.birthPlace,
-    userProfile.address,
+    userProfile.panchangCity,
     userProfile.gender,
     userProfile.language,
     userProfile.ishtDevta,
     userProfile.isProfileSet,
     selectedRashiNum
   ]);
+  const hasUserDetailsForKundali = dailySolution.isPersonalized;
 
   // Daily Japa Sadhana streak is ONLY shown if user has actively set up or started daily japa
   const isDailyJaapActive = useMemo(() => {
@@ -382,6 +378,14 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
       iconBg: 'bg-rose-500/15 text-rose-600',
       accentBorder: 'hover:border-rose-300',
       onClick: onOpenMantraMahakosh || (() => {})
+    },
+    {
+      id: 'naam-mantra',
+      title: localize('नाम मंत्र', 'Name Mantra'),
+      icon: '🪷',
+      iconBg: 'bg-pink-500/15 text-pink-700',
+      accentBorder: 'hover:border-pink-300',
+      onClick: onOpenNaamMantra
     },
     {
       id: 'mandir-darshan',
@@ -725,6 +729,9 @@ export const MainLandingPage: React.FC<MainLandingPageProps> = ({
                 </span>
               </div>
 
+              <button type="button" onClick={onOpenProfileSetup} className="col-span-full min-h-12 text-orange-900 font-bold text-sm bg-orange-50 rounded-xl">
+                {isHi ? 'पंचांग का शहर' : 'Panchang city'} · {userProfile.panchangCity || (isHi ? 'शहर चुनें' : 'Choose city')} ✎
+              </button>
               {/* 3. Shubh Muhurat */}
               <div className="bg-emerald-50/60 border border-emerald-200/60 rounded-[14px] py-2 px-2.5 min-w-0">
                 <span className="text-[11px] text-emerald-800 font-semibold block">{isHi ? 'शुभ मुहूर्त' : 'Auspicious Time'}</span>

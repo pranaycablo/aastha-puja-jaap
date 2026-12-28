@@ -1,5 +1,8 @@
 ﻿import React, { useState } from 'react';
+import { Browser } from '@capacitor/browser';
+import { isPlayStoreChannel } from '../config/buildChannel';
 import { LanguageCode } from '../types';
+import { admobService } from '../utils/admobService';
 import {
   X,
   Heart,
@@ -78,7 +81,7 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
   const upiNote = encodeURIComponent('Dharma Seva Dakshina - Aastha Pooja Jap');
   const upiUrl = `upi://pay?pa=${upiId}&pn=Aastha%20Pooja%20Jap&am=${effectiveAmount}&cu=INR&tn=${upiNote}`;
 
-  const shareText = `🚩 *आस्था : पूजा जाप* — सनातन धर्म का सम्पूर्ण महा-ऐप!\n\n✨ चार वेद, प्रमुख उपनिषद, 18 महापुराण\n✨ 27 सम्पूर्ण चालीसा पाठ (ऑडियो सहित)\n✨ वैदिक कुण्डली, अंकज्योतिष व नाम जप\n✨ हस्तरेखा व समस्या समाधान\n\nअभी निःशुल्क डाउनलोड करें:\nhttps://play.google.com/store/apps/details?id=com.divyajaap.app\n\nजय श्री राम! हर हर महादेव! 🕉️`;
+  const shareText = `🚩 *आस्था : पूजा जाप* — सनातन धर्म का सम्पूर्ण महा-ऐप!\n\n✨ चार वेद, प्रमुख उपनिषद, 18 महापुराण\n✨ 27 सम्पूर्ण चालीसा पाठ (ऑडियो सहित)\n✨ वैदिक कुण्डली, अंकज्योतिष व नाम जप\n✨ हस्तरेखा व समस्या समाधान\n\nअभी निःशुल्क डाउनलोड करें:\nhttps://play.google.com/store/apps/details?id=com.aasthapujajaap.app\n\nजय श्री राम! हर हर महादेव! 🕉️`;
 
   const handleCopyUpi = () => {
     navigator.clipboard?.writeText(upiId);
@@ -92,27 +95,38 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
         await navigator.share({
           title: 'आस्था : पूजा जाप - सम्पूर्ण सनातन ऐप',
           text: shareText,
-          url: 'https://play.google.com/store/apps/details?id=com.divyajaap.app'
+          url: 'https://play.google.com/store/apps/details?id=com.aasthapujajaap.app'
         });
         return;
-      } catch (err) {
-        // Fallback to clipboard
+      } catch {
+        // User cancelled or WebView share unsupported -> fallback below
       }
     }
-    navigator.clipboard?.writeText(shareText);
-    setHasCopiedShare(true);
-    setTimeout(() => setHasCopiedShare(false), 3000);
+    try {
+      await navigator.clipboard?.writeText(shareText);
+      setHasCopiedShare(true);
+      setTimeout(() => setHasCopiedShare(false), 3000);
+    } catch {}
+    handleWhatsAppShare();
   };
 
-  const handleWhatsAppShare = () => {
+  const handleWhatsAppShare = async () => {
     const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`;
-    window.open(waUrl, '_blank');
+    try {
+      await Browser.open({ url: waUrl });
+    } catch {
+      window.open(waUrl, '_blank');
+    }
   };
 
-  const handleSubmitRating = () => {
+  const handleSubmitRating = async () => {
     setHasSubmittedRating(true);
-    // Direct link to play store
-    window.open('https://play.google.com/store/apps/details?id=com.divyajaap.app', '_blank');
+    const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.aasthapujajaap.app';
+    try {
+      await Browser.open({ url: playStoreUrl });
+    } catch {
+      window.open(playStoreUrl, '_blank');
+    }
     try {
       localStorage.setItem('divya_jaap_app_rated', 'true');
     } catch (e) {}
@@ -146,7 +160,9 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] bg-[#FFFDF9] flex flex-col items-center w-full h-full pb-4 overflow-hidden select-none animate-fadeIn">
       <div className="bg-[#FFFDF9] border-2 border-amber-400 rounded-3xl max-w-lg w-full shadow-2xl overflow-hidden flex flex-col h-full">
         
         {/* HEADER */}
@@ -155,10 +171,10 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
             <span className="text-2xl p-1.5 rounded-2xl bg-white/20">🚩</span>
             <div>
               <h2 className="text-base font-black text-amber-100">
-                {isHi ? 'धर्म सेवा, सहयोग व प्रतिक्रिया' : 'Seva, Support & Feedback'}
+                {isHi ? 'धर्म सेवा' : 'Seva & Support'}
               </h2>
               <p className="text-[11px] text-amber-200">
-                {isHi ? 'सनातन धर्म प्रचार एवं ऐप सहयोग' : 'Community & Divine Mission'}
+                {isHi ? 'दान • रेटिंग • शेयर • सुझाव' : 'Donate • Rate • Share • Feedback'}
               </p>
             </div>
           </div>
@@ -171,26 +187,26 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
         </div>
 
         {/* 5 NAV TABS */}
-        <div className="grid grid-cols-5 gap-1 p-2 bg-orange-100/90 border-b border-orange-200 text-xs font-bold shrink-0">
+        <div className="grid grid-cols-5 gap-1 p-1.5 sm:p-2 bg-orange-100/90 border-b border-orange-200 font-bold shrink-0">
           {[
-            { id: 'donation', icon: '🪔', labelHi: 'दान सेवा' },
-            { id: 'policy', icon: '🛡️', labelHi: 'मुफ़्त नीति' },
-            { id: 'rating', icon: '⭐', labelHi: 'रेटिंग दें' },
-            { id: 'share', icon: '🚩', labelHi: 'शेयर करें' },
-            { id: 'feedback', icon: '💬', labelHi: 'सुझाव दें' }
+            { id: 'donation', icon: '🪔', labelHi: 'दान सेवा', labelEn: 'Donate' },
+            { id: 'policy', icon: '🛡️', labelHi: 'मुफ़्त नीति', labelEn: 'Free Policy' },
+            { id: 'rating', icon: '⭐', labelHi: 'रेटिंग', labelEn: 'Rate' },
+            { id: 'share', icon: '🚩', labelHi: 'शेयर', labelEn: 'Share' },
+            { id: 'feedback', icon: '💬', labelHi: 'सुझाव', labelEn: 'Feedback' }
           ].map((tab) => (
             <button
               key={tab.id}
               type="button"
               onClick={() => setActiveTab(tab.id as SevaTab)}
-              className={`py-2 rounded-xl text-center transition-all flex flex-col items-center gap-0.5 ${
+              className={`py-1.5 sm:py-2 px-0.5 rounded-xl text-center transition-all flex flex-col items-center gap-0.5 min-w-0 ${
                 activeTab === tab.id
                   ? 'bg-orange-600 text-white font-black shadow-xs'
                   : 'text-orange-950 hover:bg-white/50'
               }`}
             >
-              <span className="text-base">{tab.icon}</span>
-              <span className="text-xs truncate">{tab.labelHi}</span>
+              <span className="text-sm sm:text-base leading-none">{tab.icon}</span>
+              <span className="text-[10px] sm:text-xs leading-tight w-full truncate">{isHi ? tab.labelHi : tab.labelEn}</span>
             </button>
           ))}
         </div>
@@ -257,28 +273,36 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
                   <span className="text-base font-black text-amber-700">₹{effectiveAmount}.00</span>
                 </div>
 
-                {/* Instant Pay with Apps */}
-                <a
-                  href={upiUrl}
-                  onClick={() => setHasCompletedDonation(true)}
-                  className="w-full py-3 rounded-2xl bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 text-white font-black text-sm shadow-md active:scale-98 transition-all flex items-center justify-center gap-2"
-                >
-                  <Smartphone className="w-4 h-4" />
-                  <span>PhonePe / GPay / Paytm से दक्षिणा दें</span>
-                </a>
+                {!isPlayStoreChannel() ? (
+                  <>
+                    {/* Instant Pay with Apps */}
+                    <a
+                      href={upiUrl}
+                      onClick={() => setHasCompletedDonation(true)}
+                      className="w-full py-3 rounded-2xl bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 text-white font-black text-sm shadow-md active:scale-98 transition-all flex items-center justify-center gap-2"
+                    >
+                      <Smartphone className="w-4 h-4" />
+                      <span>PhonePe / GPay / Paytm से दक्षिणा दें</span>
+                    </a>
 
-                {/* Copy UPI ID */}
-                <div className="flex items-center justify-between p-2 rounded-xl bg-orange-50 border border-orange-200">
-                  <span className="font-mono text-xs text-orange-950 font-bold">{upiId}</span>
-                  <button
-                    type="button"
-                    onClick={handleCopyUpi}
-                    className="px-2.5 py-1 rounded-lg bg-amber-500 text-slate-950 font-black text-[11px] flex items-center gap-1 active:scale-95"
-                  >
-                    {hasCopiedUpi ? <Check className="w-3 h-3 text-emerald-950" /> : <Copy className="w-3 h-3" />}
-                    <span>{hasCopiedUpi ? 'कॉपी हुआ' : 'कॉपी'}</span>
-                  </button>
-                </div>
+                    {/* Copy UPI ID */}
+                    <div className="flex items-center justify-between p-2 rounded-xl bg-orange-50 border border-orange-200">
+                      <span className="font-mono text-xs text-orange-950 font-bold">{upiId}</span>
+                      <button
+                        type="button"
+                        onClick={handleCopyUpi}
+                        className="px-2.5 py-1 rounded-lg bg-amber-500 text-slate-950 font-black text-[11px] flex items-center gap-1 active:scale-95"
+                      >
+                        {hasCopiedUpi ? <Check className="w-3 h-3 text-emerald-950" /> : <Copy className="w-3 h-3" />}
+                        <span>{hasCopiedUpi ? 'कॉपी हुआ' : 'कॉपी'}</span>
+                      </button>
+                    </div>
+                  </>
+                ) : (
+                  <p className="text-xs font-bold text-orange-900 bg-orange-50 rounded-xl p-2.5 border border-orange-200">
+                    सहयोग के लिए कृपया Google Play पर सुरक्षित विकल्प चुनें।
+                  </p>
+                )}
               </div>
 
               {/* Thank you message or receipt */}
@@ -339,7 +363,7 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
               <div className="bg-white rounded-2xl p-3 border border-orange-200 shadow-xs space-y-1.5">
                 <div className="text-xs font-black text-orange-950 flex items-center gap-1.5">
                   <span>🚫</span>
-                  <span>{isHi ? 'शून्य बाधा विज्ञापन गारंटी (Zero-Irritation Guarantee):' : 'Zero Interruption Ad Guarantee:'}</span>
+                  <span>{isHi ? 'शून्य बाधा विज्ञापन गारंटी:' : 'Zero Interruption Ad Guarantee:'}</span>
                 </div>
                 <p className="text-[11px] text-gray-600 leading-relaxed">
                   {isHi
@@ -356,8 +380,8 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
                 </div>
                 <p className="text-[11px] text-amber-900 leading-relaxed">
                   {isHi
-                    ? '51-पेज कुण्डली व 31-पेज हस्तरेखा जैसी महा-संहिता रिपोर्ट्स वैदिक विद्वानों द्वारा तैयार की जाती हैं। नाममात्र ₹19, ₹97 व ₹197 का शुल्क सर्वर संधारण, तकनीकी विकास एवं गौशाला सेवा में समर्पित होता है।'
-                    : 'Detailed 51-page Kundali and 31-page Palmistry reports have nominal micro-fees to support app servers and Vedic community seva.'}
+                    ? 'कुण्डली व हस्तरेखा PDF रिपोर्ट्स ऐप के शास्त्रीय गणना इंजन द्वारा स्वतः तैयार की जाती हैं। नाममात्र शुल्क सर्वर संधारण व तकनीकी विकास में सहयोग करता है।'
+                    : 'Detailed Kundali and Palmistry PDF reports are generated automatically by our classical Vedic calculation engine. Nominal fees help support app servers and ongoing development.'}
                 </p>
               </div>
             </div>
@@ -519,8 +543,27 @@ export const SevaCommunityModal: React.FC<SevaCommunityModalProps> = ({
         </div>
 
         {/* FOOTER */}
-        <div className="p-3 bg-orange-100/70 border-t border-orange-200 text-center text-xs text-orange-900 font-bold">
-          🚩 सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः • आस्था : पूजा जाप
+        <div className="p-3 bg-orange-100/70 border-t border-orange-200 text-center text-xs text-orange-900 font-bold space-y-1">
+          <div>🚩 सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः • आस्था : पूजा जाप</div>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="https://pranaycablo.github.io/aastha-puja-jaap/privacy-policy.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline text-orange-800 hover:text-orange-950 font-bold"
+            >
+              गोपनीयता नीति / Privacy Policy
+            </a>
+            {admobService.isPrivacyOptionsRequired() && (
+              <button
+                type="button"
+                onClick={() => void admobService.showPrivacyOptionsForm()}
+                className="underline text-orange-800 hover:text-orange-950 font-bold"
+              >
+                विज्ञापन गोपनीयता / Ad Privacy Options
+              </button>
+            )}
+          </div>
         </div>
       </div>
     </div>

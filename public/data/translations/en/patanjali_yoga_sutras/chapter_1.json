@@ -1,0 +1,25 @@
+{
+  "bookId": "patanjali_yoga_sutras",
+  "chapterId": "chapter_1",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 500,
+  "records": [
+    {
+      "bookId": "patanjali_yoga_sutras",
+      "chapterId": "chapter_1",
+      "verseId": "130",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "2a12b503864e9aa1e4cecff78e8ea7c1a00d286ddafadeb766bd64196b7d1470",
+      "originalSanskrit": "2.4 तच्च प्रमाणपरम्।",
+      "translatedMeaning": "2.4 And that is beyond proof.",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

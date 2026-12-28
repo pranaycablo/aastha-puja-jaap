@@ -1,3 +1,4 @@
+import { parseValidatedBirthTime } from './birthInputValidator';
 /**
  * AASTHA : PUJA JAAP - APPLE-GRADE VEDIC ASTROLOGY & NUMEROLOGY PDF ENGINE
  * 100% Unique, Non-Repeating, Authentic Multi-Page Vedic PDF Reports
@@ -128,7 +129,7 @@ export async function generateAndDownloadVedicReport(
       : '');
 
   const cleanDob = (userProfile.dob || '').trim();
-  const cleanPob = (userProfile.birthPlace || userProfile.address || '').trim();
+  const cleanPob = (userProfile.birthPlace || '').trim();
   if (!cleanDob || !cleanPob) {
     throw new Error(
       isHi
@@ -137,6 +138,7 @@ export async function generateAndDownloadVedicReport(
     );
   }
   const cleanTob = (userProfile.birthTime || '').trim();
+  if (!parseValidatedBirthTime(cleanTob).known) throw new Error(isHi ? 'पूरी कुंडली के लिए सही जन्म समय चाहिए।' : 'A confirmed birth time is required for the full chart.');
   const cleanIsht = userProfile.ishtDevta || (isHi ? 'भगवान शिव (महादेव)' : 'Lord Shiva');
 
   onProgress?.(8, isHi ? 'वैदिक लग्न कुण्डली व नवग्रह स्थिति संकलन...' : 'Calculating Vedic natal positions...');
@@ -693,8 +695,7 @@ function renderCoverAndKundaliPage(ctx: any): string {
         </div>
         <div>
           <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'जन्म स्थान (अक्षांश/देशांतर):' : 'Birth Place (Lat/Lng):'}</span>
-          <strong style="color: #292524;">${String(cleanPob).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')} (${kundaliData.coordinates?.lat?.toFixed(1) || '25.3'}°N, ${kundaliData.coordinates?.lng?.toFixed(1) || '82.9'}°E)${kundaliData.isBirthPlaceFallback ? (isHi ? ' *' : ' *') : ''}</strong>
-          ${kundaliData.isBirthPlaceFallback ? `<span style="display:block;font-size:6.5px;color:#B45309;">${isHi ? '*अज्ञात नगर: निकटतम मानक (काशी) निर्देशांक प्रयुक्त' : '*Nearest standard location (Varanasi) used'}</span>` : ''}
+          <strong style="color: #292524;">${String(cleanPob).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')} (${kundaliData.coordinates?.lat?.toFixed(1) || '25.3'}°N, ${kundaliData.coordinates?.lng?.toFixed(1) || '82.9'}°E)</strong>
         </div>
         <div>
           <span style="color: #78716C; display: block; font-size: 8px;">${isHi ? 'लग्न राशि (अंश):' : 'Ascendant (Lagna):'}</span>
@@ -892,7 +893,7 @@ function renderNumerologyAndMobilePage(ctx: any): string {
       <!-- MOBILE ANALYSIS BOX -->
       <div style="background: #FFFFFF; border: 2px solid #D97706; border-radius: 8px; padding: 9px 12px; font-size: 10.5px;">
         <div style="font-weight: 900; color: #7C2D12; font-size: 12px; margin-bottom: 4px;">
-          📱 मोबाइल नंबर (${cleanPhone}) का सूक्ष्म प्रभाव स्कोर: ${mobileData?.compatibilityScorePercent ?? 0}/100
+          📱 मोबाइल नंबर (${cleanPhone}) का अंक योग: ${mobileData?.compoundTotal ?? "—"}
         </div>
         <div style="color: #451A03; line-height: 1.45; margin-bottom: 6px;">
           ${mobileData?.verdictTitleHi || 'वैदिक अंक विज्ञान के अनुसार मोबाइल नंबर के अंकों का संयुक्त योग आपके आर्थिक लेन-देन व संबंधों में महत्वपूर्ण भूमिका निभाता है।'}

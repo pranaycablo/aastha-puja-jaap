@@ -129,13 +129,35 @@ export function resolveOfflineCity(query: string): OfflineCityEntry | null {
       (c.aliases || []).some((a) => a.toLowerCase() === q || a === query.trim())
   );
   if (exact) return exact;
-  // Substring match fallback (e.g. "Varanasi, UP")
-  return (
-    OFFLINE_CITY_DATABASE.find(
-      (c) =>
-        q.includes(c.nameEn.toLowerCase()) ||
-        query.includes(c.nameHi) ||
-        (c.aliases || []).some((a) => q.includes(a.toLowerCase()) || query.includes(a))
-    ) || null
-  );
+  // Accept a city followed by its region/country, never a substring of another name.
+  const [city,...parts] = q.split(',').map(v => v.trim());
+  if (!city || !parts.length) return null;
+  return OFFLINE_CITY_DATABASE.find(c =>
+    [c.nameEn,c.nameHi,...(c.aliases || [])].some(v => v.toLowerCase() === city)
+    && parts.every(v => [c.stateOrRegion,c.country].some(p => p.toLowerCase() === v))
+  ) || null;
+}
+
+const formatters = new Map<string, Intl.DateTimeFormat>();
+
+/** Offset at an instant, including historical and seasonal changes in Android's timezone data. */
+export function offsetAt(city: OfflineCityEntry, instant: Date): number {
+  const zone = city.ianaTimezone;
+  let f = formatters.get(zone);
+  if (!f) {
+    f = new Intl.DateTimeFormat('en-GB', { timeZone: zone, hourCycle: 'h23',
+      year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric' });
+    formatters.set(zone, f);
+  }
+  const parts = Object.fromEntries(f.formatToParts(instant).map(p => [p.type, Number(p.value)]));
+  const wall = Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute, parts.second);
+  return (wall - Math.floor(instant.getTime()/1000)*1000) / 3600000;
+}
+
+/** A DST gap or repeated local time cannot identify one unique instant. */
+export function birthOffset(city: OfflineCityEntry, wallMs: number): number {
+  const candidates = new Set([-1, 0, 1].map(d => offsetAt(city, new Date(wallMs + d * 86400000))));
+  const matches = [...candidates].filter(h => offsetAt(city, new Date(wallMs - h * 3600000)) === h);
+  if (matches.length !== 1) throw new Error('जन्म समय की पुष्टि करें / Ambiguous or nonexistent local birth time.');
+  return matches[0];
 }

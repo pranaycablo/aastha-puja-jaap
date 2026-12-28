@@ -32,6 +32,7 @@ export interface StaticTranslationManifest {
 export interface StaticChapterTranslationRecord {
   verseId: string;
   sourceHash: string;
+  sourceContentHash?: string;
   targetLanguage: string;
   translatedMeaning: string;
   sourceEdition: string;
@@ -98,10 +99,7 @@ function writeStorage(key: string, value: unknown): void {
 export async function loadStaticTranslationManifest(): Promise<StaticTranslationManifest | null> {
   if (cachedManifest) return cachedManifest;
   const stored = readStorage<StaticTranslationManifest>('manifest');
-  if (stored && Array.isArray(stored.entries)) {
-    cachedManifest = stored;
-    return stored;
-  }
+  const offline = Array.isArray(stored?.entries) ? stored : null;
   if (manifestInFlight) return manifestInFlight;
 
   manifestInFlight = (async () => {
@@ -112,14 +110,14 @@ export async function loadStaticTranslationManifest(): Promise<StaticTranslation
           signal: AbortSignal.timeout(8000)
         });
       }
-      if (!res.ok) return null;
+      if (!res.ok) return offline;
       const data = (await res.json()) as StaticTranslationManifest;
-      if (!Array.isArray(data?.entries)) return null;
+      if (!Array.isArray(data?.entries)) return offline;
       cachedManifest = data;
       writeStorage('manifest', data);
       return data;
     } catch {
-      return null;
+      return offline;
     } finally {
       manifestInFlight = null;
     }
@@ -133,51 +131,53 @@ export async function loadStaticChapterTranslation(
   chapterId: string,
   targetLanguage: string
 ): Promise<StaticChapterTranslationFile | null> {
-  const key = `${targetLanguage}:${bookId}:${chapterId}`;
-  const mem = chapterMemoryCache.get(key);
-  if (mem) return mem;
-
-  const stored = readStorage<StaticChapterTranslationFile>(key);
-  if (stored && Array.isArray(stored.records)) {
-    chapterMemoryCache.set(key, stored);
-    return stored;
-  }
-
+  const manifest = await loadStaticTranslationManifest();
+  const entry = manifest?.entries.find(e =>
+    e.bookId === bookId && e.chapterId === chapterId && e.targetLanguage === targetLanguage);
+  if (!entry || !/^[a-f0-9]{64}$/i.test(entry.sha256)) return null;
+  const key = [targetLanguage, bookId, chapterId, entry.sha256].join(':');
+  const memory = chapterMemoryCache.get(key);
+  if (memory) return memory;
   const inFlight = chapterInFlight.get(key);
   if (inFlight) return inFlight;
 
   const promise = (async () => {
     try {
-      const manifest = await loadStaticTranslationManifest();
-      const entry = manifest?.entries.find(
-        (e) => e.bookId === bookId && e.chapterId === chapterId && e.targetLanguage === targetLanguage
-      );
-      // Do NOT silently fall back to Hindi when the requested language is missing from the manifest
-      if (!entry) return null;
-
-      const localUrl = `/${entry.path.replace(/^public\//, '')}`;
-      let res = await fetch(localUrl, { signal: AbortSignal.timeout(6000) });
-      if (!res.ok) {
-        res = await fetch(`${GITHUB_RAW_BASE}${entry.path}`, { signal: AbortSignal.timeout(10000) });
+      const expected = entry.sha256.toLowerCase();
+      const stored = readStorage<string>(key);
+      let rawText = typeof stored === 'string' && await computeSha256Hex(stored) === expected ? stored : '';
+      if (!rawText) {
+        const path = entry.path.replace(/^public\//, '');
+        if (!/^data\/translations\/[a-zA-Z0-9_/-]+\.json$/.test(path)) return null;
+        for (const url of ['/' + path, GITHUB_RAW_BASE + 'public/' + path]) {
+          try {
+            const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
+            if (!res.ok) continue;
+            const text = await res.text();
+            if (await computeSha256Hex(text) === expected) { rawText = text; break; }
+          } catch { /* try the remaining source */ }
+        }
       }
-      if (!res.ok) return null;
-      const rawText = await res.text();
-
-      // Verify SHA-256 against trusted manifest entry (reject corrupted or tampered files)
-      const actualHash = await computeSha256Hex(rawText);
-      const hashMatched = actualHash ? actualHash.toLowerCase() === entry.sha256.toLowerCase() : false;
-      if (actualHash && !hashMatched) {
-        return null;
-      }
-
+      if (!rawText) return null;
       const file = JSON.parse(rawText) as StaticChapterTranslationFile;
-      if (!Array.isArray(file?.records)) return null;
-      const validated: StaticChapterTranslationFile = {
-        ...file,
-        verifiedSha256: hashMatched
-      };
+      if (file?.bookId !== bookId || file.chapterId !== chapterId ||
+          file.targetLanguage !== targetLanguage || !Array.isArray(file.records) ||
+          file.records.length !== entry.verseCount ||
+          file.records.some(r => r.targetLanguage !== targetLanguage) ||
+          new Set(file.records.map(r => r.verseId)).size !== file.records.length) return null;
+      // Both exporter schemas refer to the SHA-256 of the trimmed Sanskrit source.
+      for (const record of file.records) {
+        if (record.sourceHash && record.sourceContentHash && record.sourceHash !== record.sourceContentHash) return null;
+        const hash = record.sourceHash || record.sourceContentHash;
+        if (!hash || !/^[a-f0-9]{64}$/i.test(hash)) return null;
+        record.sourceHash = hash.toLowerCase();
+        record.verseId = String(record.verseId);
+      }
+      if (new Set(file.records.map(r => r.verseId)).size !== file.records.length) return null;
+      const validated = { ...file, verifiedSha256: true };
+      if (chapterMemoryCache.size >= 12) chapterMemoryCache.delete(chapterMemoryCache.keys().next().value!);
       chapterMemoryCache.set(key, validated);
-      writeStorage(key, validated);
+      if (stored !== rawText) writeStorage(key, rawText);
       return validated;
     } catch {
       return null;

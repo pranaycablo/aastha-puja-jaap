@@ -1,0 +1,25 @@
+{
+  "bookId": "kena_upanishad",
+  "chapterId": "chapter_5",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "kena_upanishad",
+      "chapterId": "chapter_5",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "c4001227feb6004b8a7bfb9e1cc2ae85a8a85a13276c997784ac5b4f848d4b0c",
+      "originalSanskrit": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः। ॐ शान्तिः शान्तिः शान्तिः॥",
+      "translatedMeaning": "Truth alone triumphs, never falsehood. Through truth the divine path is laid out leading to supreme peace.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

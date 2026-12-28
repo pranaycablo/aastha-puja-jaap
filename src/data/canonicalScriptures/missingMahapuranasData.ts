@@ -25,7 +25,7 @@ function makePuranBook(
     descriptionHi,
     descriptionEn,
     category: 'purana',
-    isCompleteEdition: true,
+    isCompleteEdition: false,
     totalChapters: 1,
     sections: [
       {

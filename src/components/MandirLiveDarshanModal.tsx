@@ -2,7 +2,6 @@
 import { MandirDarshanItem, MANDIR_LIVE_DARSHAN_LIST } from '../data/mandirLiveDarshanData';
 import { MantraItem, LanguageCode } from '../types';
 import { audioEngine } from '../utils/audioEngine';
-import { loadCachedDarshanImage } from '../utils/cloudImageLoader';
 import { AdMobNativeCard } from './AdMobNativeCard';
 import {
   MapPin,
@@ -29,33 +28,29 @@ function isVerifiedYoutubeEmbed(url?: string): boolean {
   );
 }
 
-const CloudDarshanImg: React.FC<{
+const DarshanImg: React.FC<{
   src: string;
   alt: string;
   className?: string;
   ariaHidden?: boolean;
 }> = ({ src, alt, className = '', ariaHidden }) => {
-  const [resolvedSrc, setResolvedSrc] = useState<string>(src);
-  useEffect(() => {
-    let cancelled = false;
-    loadCachedDarshanImage(src).then((url) => {
-      if (!cancelled && url) setResolvedSrc(url);
-    });
-    return () => { cancelled = true; };
-  }, [src]);
-
+  const [failed, setFailed] = useState('');
+  if (failed === src) {
+    return ariaHidden ? null : (
+      <span role="img" aria-label={alt} className="flex h-full items-center justify-center text-center text-sm">
+        {alt} · चित्र उपलब्ध नहीं / Image unavailable
+      </span>
+    );
+  }
   return (
     <img
-      src={resolvedSrc}
+      key={src}
+      src={src}
       alt={alt}
       aria-hidden={ariaHidden}
       decoding="async"
-      onError={(e) => {
-        const target = e.currentTarget;
-        if (!target.src.includes('real_shiva.jpg')) {
-          target.src = '/images/deities/real_shiva.jpg';
-        }
-      }}
+      loading="lazy"
+      onError={() => setFailed(src)}
       className={className}
     />
   );
@@ -504,7 +499,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                       className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(245,158,11,0.22),transparent_72%)] pointer-events-none"
                     />
                     {/* Main crisp uncropped image - 100% full view */}
-                    <CloudDarshanImg
+                    <DarshanImg
                       src={activeImage}
                       alt={temple.name}
                       className="relative z-5 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -743,7 +738,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                 ) : (
                 <div className="relative w-full h-[360px] sm:h-[440px] rounded-2xl overflow-hidden bg-gradient-to-b from-[#1A0503] to-black border-2 border-amber-500/60 flex flex-col items-center justify-center p-5 text-center space-y-3">
                   <div className="w-28 h-28 rounded-2xl overflow-hidden border-2 border-amber-400/70 shadow-lg bg-black flex items-center justify-center">
-                    <CloudDarshanImg
+                    <DarshanImg
                       src={activeDarshanTemple.deityImageUrl}
                       alt={activeDarshanTemple.name}
                       className="max-h-full max-w-full object-contain"
@@ -777,7 +772,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
               <div className="relative w-full h-[360px] sm:h-[440px] rounded-2xl overflow-hidden bg-black border-2 border-amber-500/70 shadow-[inset_0_0_50px_rgba(0,0,0,0.95)] flex items-center justify-center p-2">
                 
                 {/* Ambient blurred backdrop layer for sacred temple atmosphere */}
-                <CloudDarshanImg
+                <DarshanImg
                   src={sanctumViewMode === 'deity' ? activeDarshanTemple.deityImageUrl : activeDarshanTemple.mandirImageUrl}
                   alt=""
                   ariaHidden={true}
@@ -785,7 +780,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
                 />
 
                 {/* Main 100% Full Uncropped Image showing complete Shikhara, Kalash, & Deity Vigraha */}
-                <CloudDarshanImg
+                <DarshanImg
                   src={sanctumViewMode === 'deity' ? activeDarshanTemple.deityImageUrl : activeDarshanTemple.mandirImageUrl}
                   alt={activeDarshanTemple.name}
                   className="relative z-10 max-h-full max-w-full object-contain mx-auto drop-shadow-[0_8px_30px_rgba(0,0,0,0.95)] transition-all duration-300"
@@ -1246,7 +1241,7 @@ export const MandirLiveDarshanModal: React.FC<MandirLiveDarshanModalProps> = ({
             </div>
 
             <div className="relative flex-1 w-full max-w-4xl flex items-center justify-center overflow-hidden my-2">
-              <CloudDarshanImg
+              <DarshanImg
                 src={sanctumViewMode === 'deity' ? activeDarshanTemple.deityImageUrl : activeDarshanTemple.mandirImageUrl}
                 alt={activeDarshanTemple.name}
                 className="max-h-full max-w-full object-contain rounded-2xl drop-shadow-[0_10px_40px_rgba(245,158,11,0.5)] border border-amber-500/40"

@@ -1,3 +1,6 @@
+import { OFFLINE_CITY_DATABASE } from '../data/offlineCityDatabase';
+import { parseValidatedBirthDate } from '../utils/birthInputValidator';
+import { isCityInDatabase } from '../utils/kundaliEngine';
 import React, { useState } from 'react';
 import { UserProfile, LanguageCode, AppLanguageId } from '../types';
 import { useAppLanguage } from '../contexts/LanguageContext';
@@ -6,7 +9,6 @@ import {
   User,
   Calendar,
   Clock,
-  MapPin,
   Phone,
   ChevronRight,
   ChevronLeft,
@@ -53,51 +55,9 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
   const [dob, setDob] = useState(
     initialProfile?.dob && initialProfile.dob !== '1995-01-01' ? initialProfile.dob : ''
   );
-  const [birthTime, setBirthTime] = useState(
-    initialProfile?.birthTime && initialProfile.birthTime !== '06:00' ? initialProfile.birthTime : ''
-  );
-  const [birthPlace, setBirthPlace] = useState(initialProfile?.birthPlace || initialProfile?.address || '');
-  const [showPlaceSuggestions, setShowPlaceSuggestions] = useState(false);
-  const [placeSuggestions, setPlaceSuggestions] = useState<string[]>([]);
-  const [isSearchingPlace, setIsSearchingPlace] = useState(false);
-
-  React.useEffect(() => {
-    const q = birthPlace.trim();
-    if (q.length < 2) {
-      setPlaceSuggestions([]);
-      setIsSearchingPlace(false);
-      return;
-    }
-
-    const controller = new AbortController();
-    const timer = setTimeout(async () => {
-      setIsSearchingPlace(true);
-      try {
-        const res = await fetch(
-          `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=10&language=en&format=json`,
-          { signal: controller.signal }
-        );
-        if (!res.ok) throw new Error('Geocoding failed');
-        const data = await res.json();
-        const results: string[] = (data.results || []).map((item: any) => {
-          const parts = [item.name, item.admin1, item.country].filter(Boolean);
-          return parts.join(', ');
-        });
-        setPlaceSuggestions(Array.from(new Set(results)));
-      } catch (err: any) {
-        if (err?.name !== 'AbortError') {
-          setPlaceSuggestions([]);
-        }
-      } finally {
-        setIsSearchingPlace(false);
-      }
-    }, 300);
-
-    return () => {
-      clearTimeout(timer);
-      controller.abort();
-    };
-  }, [birthPlace]);
+  const [birthTime, setBirthTime] = useState(initialProfile?.birthTime || '');
+  const [birthPlace, setBirthPlace] = useState(initialProfile?.birthPlace || '');
+  const [panchangCity, setPanchangCity] = useState(initialProfile?.panchangCity || '');
   const [phone, setPhone] = useState(initialProfile?.phone || '');
   const [gender, setGender] = useState<'male' | 'female' | 'other'>(
     initialProfile?.gender || 'male'
@@ -127,10 +87,14 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
       errors.phone = true;
     }
 
-    if (!dob.trim()) {
+    if (!parseValidatedBirthDate(dob)) {
       errors.dob = true;
     }
 
+    if (birthPlace.trim() && !isCityInDatabase(birthPlace)) {
+      setErrorMessage(language === 'hi' ? 'सूची से जन्म शहर चुनें या खाली छोड़ें।' : 'Select a listed birth city or leave it blank.');
+      return;
+    }
     setFieldErrors(errors);
 
     if (errors.name || errors.phone || errors.dob) {
@@ -145,9 +109,10 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
     const updatedProfile: UserProfile = {
       name: name.trim(),
       dob: dob.trim(),
-      birthTime: birthTime.trim() || '06:00',
+      birthTime: birthTime.trim(),
       birthPlace: birthPlace.trim(),
-      address: birthPlace.trim(),
+      address: initialProfile?.address,
+      panchangCity,
       phone: phone.trim(),
       gender: gender,
       gotra: gotra.trim(),
@@ -170,7 +135,8 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
       dob: dob.trim(),
       birthTime: birthTime.trim(),
       birthPlace: birthPlace.trim(),
-      address: birthPlace.trim(),
+      address: initialProfile?.address,
+      panchangCity,
       phone: phone.trim(),
       gender: gender,
       gotra: gotra.trim(),
@@ -555,66 +521,22 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                 <label className="text-xs font-bold text-gray-700 mb-1 block">
                   {language === 'hi' ? 'जन्म स्थान / शहर' : 'City / Place'}
                 </label>
-                <div className="relative">
-                  <MapPin className="w-4 h-4 text-amber-500 stroke-[2.75] absolute left-3 top-3" />
-                  <input
-                    type="text"
-                    value={birthPlace}
-                    onFocus={() => setShowPlaceSuggestions(true)}
-                    onBlur={() => setTimeout(() => setShowPlaceSuggestions(false), 180)}
-                    onChange={(e) => {
-                      setBirthPlace(e.target.value);
-                      setShowPlaceSuggestions(true);
-                    }}
-                    placeholder={language === 'hi' ? 'शहर या राज्य चुनें / लिखें' : 'Select or type City / State'}
-                    className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-gray-200 text-sm font-semibold text-gray-900 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 bg-gray-50/50"
-                  />
-                </div>
-                {showPlaceSuggestions && (() => {
-                  const defaultCities = [
-                    'Varanasi, Uttar Pradesh, India',
-                    'Ayodhya, Uttar Pradesh, India',
-                    'New Delhi, Delhi, India',
-                    'Mumbai, Maharashtra, India',
-                    'Jaipur, Rajasthan, India',
-                    'Ujjain, Madhya Pradesh, India',
-                    'Haridwar, Uttarakhand, India',
-                    'Prayagraj, Uttar Pradesh, India',
-                    'Kolkata, West Bengal, India',
-                    'Bengaluru, Karnataka, India',
-                  ];
-                  const q = birthPlace.trim();
-                  const listToShow = q.length >= 2 ? placeSuggestions : defaultCities;
-
-                  if (!isSearchingPlace && listToShow.length === 0) return null;
-
-                  return (
-                    <div className="absolute left-0 right-0 bottom-full mb-1 max-h-44 overflow-y-auto bg-white border border-amber-300 rounded-xl shadow-xl z-50 divide-y divide-amber-100">
-                      {isSearchingPlace && (
-                        <div className="px-3 py-2 text-xs font-semibold text-amber-700 flex items-center gap-2">
-                          <span className="animate-spin inline-block w-3 h-3 border-2 border-amber-500 border-t-transparent rounded-full" />
-                          <span>{language === 'hi' ? 'दुनिया भर में शहर खोज रहे हैं...' : 'Searching cities globally...'}</span>
-                        </div>
-                      )}
-                      {listToShow.map((city) => (
-                        <button
-                          key={city}
-                          type="button"
-                          onMouseDown={(e) => {
-                            e.preventDefault();
-                            setBirthPlace(city);
-                            setShowPlaceSuggestions(false);
-                          }}
-                          className="w-full text-left px-3 py-2 text-xs font-semibold text-gray-800 hover:bg-amber-50 hover:text-orange-900 flex items-center gap-2 transition-colors"
-                        >
-                          <MapPin className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                          <span className="truncate">{city}</span>
-                        </button>
-                      ))}
-                    </div>
-                  );
-                })()}
+                <input type="text" list="aastha-birth-cities" value={birthPlace}
+                  aria-label={language === 'hi' ? 'जन्म स्थान' : 'Birth city'}
+                  onChange={e => setBirthPlace(e.target.value)}
+                  className="w-full px-3 py-3 rounded-xl border bg-gray-50" />
+                <datalist id="aastha-birth-cities">
+                  {OFFLINE_CITY_DATABASE.map(c => <option key={c.id} value={language === 'hi' ? c.nameHi : c.nameEn}>{c.nameEn} · {c.stateOrRegion}</option>)}
+                </datalist>
               </div>
+              <label className="block text-sm font-bold text-gray-800">
+                {language === 'hi' ? 'पंचांग के लिए वर्तमान शहर' : 'Current city for Panchang'}
+                <select value={panchangCity} onChange={e => setPanchangCity(e.target.value)}
+                  className="mt-1 w-full rounded-xl border bg-white px-3 py-3">
+                  <option value="">{language === 'hi' ? 'शहर चुनें (वैकल्पिक)' : 'Choose city (optional)'}</option>
+                  {OFFLINE_CITY_DATABASE.map(c => <option key={c.id} value={c.nameEn}>{language === 'hi' ? c.nameHi : c.nameEn} · {c.stateOrRegion}</option>)}
+                </select>
+              </label>
             </div>
 
             {/* Bottom Actions */}

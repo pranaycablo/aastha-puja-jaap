@@ -72,7 +72,9 @@ export const DivineMantraSuggestionModal: React.FC<DivineMantraSuggestionModalPr
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400/90 flex flex-col h-full overflow-hidden">
         {/* Royal Shrine Header */}
         <div className="bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white p-4 flex items-center justify-between border-b-2 border-amber-400/80 shadow-md">

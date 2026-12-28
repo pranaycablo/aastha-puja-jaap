@@ -1,0 +1,25 @@
+{
+  "bookId": "kurma_purana",
+  "chapterId": "chapter_3",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "kurma_purana",
+      "chapterId": "chapter_3",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "275563150ecdbb57f18756ea19d91fa000ae0965f688c39e7bfafd16cafddd97",
+      "originalSanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। तदात्मानं सृजाम्यहम् परित्राणाय साधूनाम्॥",
+      "translatedMeaning": "जब-जब धर्म की हानि होती है और अधर्म बढ़ता है, तब-तब सज्जनों की रक्षा और धर्म की स्थापना के लिए भगवान दिव्य अवतार ग्रहण करते हैं।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

@@ -6,6 +6,11 @@ export interface AajKaDinInfo {
   dayNameHi: string;
   dayNameEn: string;
   tithiHi: string;
+  sanatanDateHi?: string;
+  sanatanDateEn?: string;
+  vikramSamvat?: number;
+  masaHi?: string;
+  masaEn?: string;
   nakshatraHi: string;
   auspiciousColorNameHi: string;
   auspiciousColorHex: string;
@@ -43,6 +48,10 @@ export interface AajKaDinInfo {
   dayScorePercent?: number;
   dayVerdictHi?: string;
 
+  // Do's & Don'ts
+  whatToDo?: { title: string; description: string; timing: string }[];
+  whatToAvoid?: { title: string; reason: string }[];
+
   // Magic Palm Code
   magicPalmHand?: string;
   magicPalmPen?: string;
@@ -52,8 +61,8 @@ export interface AajKaDinInfo {
   magicPalmEffect?: string;
 }
 
-export function getTodayDivineGuidance(userProfile: UserProfile): AajKaDinInfo {
-  const sol = getUserDailySolution(userProfile);
+export function getTodayDivineGuidance(userProfile: UserProfile, overrideRashiNum?: number): AajKaDinInfo {
+  const sol = getUserDailySolution(userProfile, overrideRashiNum);
 
   const auspiciousColorDescHi = sol.isPersonalized
     ? `आपकी ${sol.userRashiHi} राशि (स्वामी: ${sol.userRashiLordHi}) व मूलांक ${sol.moolank} के अनुसार यह शुभ रंग आपकी आभा व मानसिक एकाग्रता को प्रखर करेगा।`
@@ -64,7 +73,12 @@ export function getTodayDivineGuidance(userProfile: UserProfile): AajKaDinInfo {
     dayNameHi: sol.weekdayNameHi,
     dayNameEn: sol.weekdayNameEn,
     tithiHi: sol.tithiHi,
-    nakshatraHi: sol.userNakshatraHi,
+    sanatanDateHi: sol.sanatanDateHi,
+    sanatanDateEn: sol.sanatanDateEn,
+    vikramSamvat: sol.vikramSamvat,
+    masaHi: sol.masaHi,
+    masaEn: sol.masaEn,
+    nakshatraHi: sol.todayNakshatraHi || sol.userNakshatraHi,
     auspiciousColorNameHi: sol.luckyColorName,
     auspiciousColorHex: sol.luckyColorHex,
     auspiciousColorDescHi,
@@ -77,7 +91,7 @@ export function getTodayDivineGuidance(userProfile: UserProfile): AajKaDinInfo {
     dailyPredictionHi: sol.forecastSummaryHi,
     healthPredictionHi: sol.healthPeaceSummaryHi,
     careerFinanceHi: sol.careerFinanceSummaryHi,
-    spiritualSankalpHi: `आज नित्य 108 बार '${sol.todaysMantra.titleHi}' का जप करें। ${sol.todaysMantra.benefitsHi}`,
+    spiritualSankalpHi: `आज नित्य ${sol.todaysMantra.countRecommendation || '108 बार'} '${sol.todaysMantra.textHi || sol.todaysMantra.titleHi}' का जप करें। ${sol.todaysMantra.benefitsHi}`,
     todaysMantraHi: sol.todaysMantra.titleHi,
     todaysMantraTextHi: sol.todaysMantra.textHi,
     todaysCharityHi: sol.dailyDaanSevaHi,
@@ -103,6 +117,8 @@ export function getTodayDivineGuidance(userProfile: UserProfile): AajKaDinInfo {
     magicPalmPenHex: sol.magicPalmRemedy.penColorHex,
     magicPalmCode: sol.magicPalmRemedy.codeOrWord,
     magicPalmProcedure: sol.magicPalmRemedy.procedure,
-    magicPalmEffect: sol.magicPalmRemedy.magicalEffect
+    magicPalmEffect: sol.magicPalmRemedy.magicalEffect,
+    whatToDo: sol.whatToDo,
+    whatToAvoid: sol.whatToAvoid
   };
 }

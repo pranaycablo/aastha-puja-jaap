@@ -1,0 +1,25 @@
+{
+  "bookId": "brahmavaivarta_purana",
+  "chapterId": "chapter_1",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "brahmavaivarta_purana",
+      "chapterId": "chapter_1",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "03b046cd23de5ee67bb87cf291fc744c8149a34bbee5f7afaf15b74dd9f15cf2",
+      "originalSanskrit": "कृष्णाय वासुदेवाय हरये परमात्मने। प्रणतः क्लेशनाशाय गोविन्दाय नमो नमः॥",
+      "translatedMeaning": "कष्टों का नाश करने वाले परमात्मा श्रीकृष्ण, वासुदेव, हरि और गोविन्द को बारंबार प्रणाम है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

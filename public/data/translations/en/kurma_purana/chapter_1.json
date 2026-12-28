@@ -1,0 +1,25 @@
+{
+  "bookId": "kurma_purana",
+  "chapterId": "chapter_1",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "kurma_purana",
+      "chapterId": "chapter_1",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "bba3384ea5f4825071c5f02874685e8e9970aa1cb769486f9bfa236630283980",
+      "originalSanskrit": "नमोऽस्तु कूर्माय महाबलाय समुद्रमन्थनसहायकाय।",
+      "translatedMeaning": "Salutations to the mighty Lord Kurma who supported Mount Mandara during the churning of the ocean.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

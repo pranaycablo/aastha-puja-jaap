@@ -1,0 +1,25 @@
+{
+  "bookId": "isha_upanishad",
+  "chapterId": "chapter_3",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "isha_upanishad",
+      "chapterId": "chapter_3",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "cd84e9982732a2d2b49e68d3bd373541bbda3d18e78ea5fd473cb26ead5d6052",
+      "originalSanskrit": "न जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चित्। अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे॥",
+      "translatedMeaning": "The Atman is neither born nor does it die. Unborn, eternal, constant, and ancient, it is not slain when the body is slain.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

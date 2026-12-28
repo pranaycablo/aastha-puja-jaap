@@ -25,7 +25,7 @@ export const WIKISOURCE_BOOK_MAP: Record<string, { pagePrefix: string; chapterLa
   shvetashvatara_upanishad: { pagePrefix: 'श्वेताश्वतरोपनिषत्', chapterLabel: 'अध्यायः' },
 
   // Mahapuranas & Upapuranas
-  shrimad_bhagavata_purana: { pagePrefix: 'श्रीमद्भागवतपुराणम्/स्कन्धः', chapterLabel: 'स्कन्धः' },
+  shrimad_bhagavata_purana: { pagePrefix: 'श्रीमद्भागवतपुराणम्', chapterLabel: 'स्कन्धः' },
   shiva_purana: { pagePrefix: 'शिवपुराणम्', chapterLabel: 'संहिता' },
   vishnu_purana: { pagePrefix: 'विष्णुपुराणम्', chapterLabel: 'अंशः' },
   garuda_purana: { pagePrefix: 'गरुडपुराणम्', chapterLabel: 'काण्डः' },
@@ -102,14 +102,17 @@ export async function fetchChapterFromWikisource(
       .map((d) => devDigits[parseInt(d, 10)] || d)
       .join('');
 
-  const candidatePages =
-    chapterNum === 1
-      ? [mapping.pagePrefix, `${mapping.pagePrefix}/अध्यायः_${toDevNum(1)}`, `${mapping.pagePrefix}/${chapterNum}`]
-      : [
-          `${mapping.pagePrefix}/अध्यायः_${toDevNum(chapterNum)}`,
-          `${mapping.pagePrefix}/${mapping.chapterLabel}_${toDevNum(chapterNum)}`,
-          `${mapping.pagePrefix}/${chapterNum}`
-        ];
+  const candidatePages = Array.from(
+    new Set(
+      chapterNum === 1
+        ? [mapping.pagePrefix, `${mapping.pagePrefix}/अध्यायः_${toDevNum(1)}`, `${mapping.pagePrefix}/${chapterNum}`]
+        : [
+            `${mapping.pagePrefix}/अध्यायः_${toDevNum(chapterNum)}`,
+            `${mapping.pagePrefix}/${mapping.chapterLabel}_${toDevNum(chapterNum)}`,
+            `${mapping.pagePrefix}/${chapterNum}`
+          ]
+    )
+  );
 
   for (const pageTitle of candidatePages) {
     try {
@@ -118,8 +121,12 @@ export async function fetchChapterFromWikisource(
       )}`;
       const controller = new AbortController();
       const tId = setTimeout(() => controller.abort(), 7000);
-      const res = await fetch(url, { signal: controller.signal }).catch(() => null);
-      clearTimeout(tId);
+      let res: Response | null = null;
+      try {
+        res = await fetch(url, { signal: controller.signal }).catch(() => null);
+      } finally {
+        clearTimeout(tId);
+      }
 
       if (!res || !res.ok) continue;
       const json = await res.json();

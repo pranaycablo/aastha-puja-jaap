@@ -1,3 +1,4 @@
+import { readableMeaning } from '../utils/readerLanguage';
 ﻿import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { MantraItem, LanguageCode } from '../types';
 import {
@@ -19,12 +20,11 @@ import { cloudScriptureLoader } from '../utils/cloudScriptureLoader';
 import { GITHUB_CONTENT_REPO_BASE } from '../utils/contentManifestService';
 import { admobService, hasActiveAdFreePass, grantTemporaryAdFreePass, revokeAdFreePass } from '../utils/admobService';
 import { translateTextOnDemand, getCachedTranslation } from '../utils/liveTranslator';
-import { loadStaticChapterTranslation } from '../utils/staticTranslationLoader';
+import { computeSha256Hex, loadStaticChapterTranslation, type StaticChapterTranslationRecord } from '../utils/staticTranslationLoader';
 import {
   APP_LANGUAGES_META,
   ScriptureDisplayLanguage,
   SCRIPTURE_LANGUAGE_OPTIONS,
-  getSingleLanguageVerseContent,
   getScriptureDisplayLanguageForApp,
   devanagariToBengali,
   devanagariToTamil
@@ -234,46 +234,6 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     if (globalBook) return globalBook;
     return currentCategory.books[0] || SCRIPTURE_CANON_CATEGORIES[4].books[0];
   }, [currentCategory, selectedBookId]);
-
-  // Load SHA-256-verified static zero-cost translation records for the actual selected language (never fakes Hindi as another language)
-  const [staticTrRecords, setStaticTrRecords] = useState<
-    Record<string, { translatedMeaning: string; reviewState: string; verifiedSha256?: boolean }>
-  >({});
-
-  useEffect(() => {
-    let cancelled = false;
-    const chNum = selectedChapterIndex + 1;
-    const targetLang = preferredLanguage;
-    if (!targetLang || targetLang === 'sa') {
-      setStaticTrRecords({});
-      return;
-    }
-    loadStaticChapterTranslation(currentBook.id, `chapter_${chNum}`, targetLang)
-      .then((file) => {
-        if (cancelled) return;
-        if (!file || !Array.isArray(file.records)) {
-          setStaticTrRecords({});
-          return;
-        }
-        const map: Record<string, { translatedMeaning: string; reviewState: string; verifiedSha256?: boolean }> = {};
-        for (const rec of file.records) {
-          if (rec.verseId && rec.translatedMeaning) {
-            map[String(rec.verseId)] = {
-              translatedMeaning: rec.translatedMeaning,
-              reviewState: rec.reviewState,
-              verifiedSha256: file.verifiedSha256
-            };
-          }
-        }
-        setStaticTrRecords(map);
-      })
-      .catch(() => {
-        if (!cancelled) setStaticTrRecords({});
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [currentBook.id, selectedChapterIndex, preferredLanguage]);
 
   // Register into App.tsx's single ordered hardware Back dispatcher so first Back closes ONLY the book list
   useEffect(() => {
@@ -530,6 +490,39 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   const resolveTranslationTargetLang = (mode: ReaderLanguageMode): typeof preferredLanguage =>
     APP_LANGUAGES_META.find((m) => m.scriptureMode === mode)?.id || preferredLanguage;
 
+  const readerLang = resolveTranslationTargetLang(langMode);
+  const chapterId = 'chapter_' + (availableChapters[safeChapterIndex]?.chapterIndex || safeChapterIndex + 1);
+  const translationKey = [currentBook.id, chapterId, readerLang].join(':');
+  const [translation, setTranslation] = useState<{
+    key: string; chapter: typeof currentChapter; records: Map<ScriptureVerseUnit, StaticChapterTranslationRecord>;
+  } | null>(null);
+  const staticReady = translation?.key === translationKey && translation.chapter === currentChapter;
+  useEffect(() => {
+    if (!isOpen || !currentChapter || langMode === 'sanskrit') return;
+    let cancelled = false;
+    const records = new Map<ScriptureVerseUnit, StaticChapterTranslationRecord>();
+    const finish = () => {
+      if (!cancelled) setTranslation({ key: translationKey, chapter: currentChapter, records });
+    };
+    loadStaticChapterTranslation(currentBook.id, chapterId, readerLang).then(async file => {
+      if (cancelled || !file?.verifiedSha256) return;
+      const byId = new Map(file.records.map(r => [String(r.verseId), r]));
+      const verses = currentChapter.sections.flatMap(section => section.verses);
+      for (let offset = 0; !cancelled && offset < verses.length; offset += 32) {
+        await Promise.all(verses.slice(offset, offset + 32).map(async (verse,i) => {
+          const source = verse.sanskrit?.trim();
+          if (!source) return;
+          const raw = verse as ScriptureVerseUnit & { id?: string; verseNum?: number };
+          const ids = [raw.id, raw.verseNum, offset + i + 1, verse.shlokaNum];
+          const digest = await computeSha256Hex(source);
+          const record = ids.map(id => byId.get(String(id))).find(r => r?.sourceHash === digest);
+          if (record?.translatedMeaning) records.set(verse, record);
+        }));
+      }
+    }).catch(() => records.clear()).finally(finish);
+    return () => { cancelled = true; };
+  }, [isOpen, currentChapter, currentBook.id, chapterId, readerLang, langMode, translationKey]);
+
   const buildVerseTranslationCacheKey = (
     bookId: string,
     chapterIdx: number,
@@ -560,11 +553,13 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     if (langMode === 'sanskrit') {
       return;
     }
+    if (!staticReady) return;
     const targetLang = resolveTranslationTargetLang(langMode);
     const isOffline = typeof navigator !== 'undefined' && !navigator.onLine;
     let cancelled = false;
     const allVerses = (currentChapter.sections || []).flatMap((s) => s.verses || []);
     const toTranslate = allVerses.slice(0, translationBatchLimit).filter((v) => {
+      if (translation?.records.has(v)) return false;
       const hasRealHindi = Boolean(v.hindi && v.hindi.trim() && v.hindi.trim() !== (v.sanskrit || '').trim());
       if (langMode === 'hindi') {
         // Only translate genuinely Sanskrit-only verses into Hindi
@@ -589,13 +584,15 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
         const settled = await Promise.allSettled(
           batch.map(async (v) => {
             const hasRealHindi = Boolean(v.hindi && v.hindi.trim() && v.hindi.trim() !== (v.sanskrit || '').trim());
-            const sourceLang = hasRealHindi ? 'hi' : 'sa';
+            const sourceLang = hasRealHindi ? 'hi' : /^[A-Za-z]/.test(v.sanskrit || '') ? 'en' : 'sa';
             const src = hasRealHindi ? v.hindi : v.sanskrit;
             const key = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, v.shlokaNum, sourceLang, targetLang, src);
             const cached = getCachedTranslation(src, targetLang, sourceLang);
             if (cached) return { key, val: cached };
             if (isOffline || (typeof navigator !== 'undefined' && !navigator.onLine)) return null;
-            const translated = await translateTextOnDemand(src, targetLang, undefined, sourceLang);
+            await translateTextOnDemand(src, targetLang, undefined, sourceLang);
+            // Only a successful translation enters the cache, never the transliteration fallback.
+            const translated = getCachedTranslation(src, targetLang, sourceLang);
             return translated ? { key, val: translated } : null;
           })
         );
@@ -612,7 +609,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     return () => {
       cancelled = true;
     };
-  }, [isOpen, currentBook.id, safeChapterIndex, currentChapter, langMode, preferredLanguage, translationBatchLimit]);
+  }, [isOpen, currentBook.id, safeChapterIndex, currentChapter, langMode, preferredLanguage, translationBatchLimit, staticReady, translation]);
 
   // Trigger non-intrusive frequency-capped Interstitial when user switches chapters
   useEffect(() => {
@@ -700,6 +697,28 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
     }
   };
 
+  const verseDisplay = (verse: ScriptureVerseUnit) => {
+    const source = verse.sanskrit || '';
+    if (langMode === 'sanskrit') {
+      const latin = /[A-Za-z]/.test(source) && !/[\u0900-\u097f]/.test(source);
+      return { text: source, label: latin ? 'स्रोत में संस्कृत उपलब्ध नहीं • Source text in Latin script' : '', pending: latin };
+    }
+    const hindi = readableMeaning(verse.hindi, 'hi', source);
+    const staticRec = staticReady ? translation?.records.get(verse) : undefined;
+    const saved = readableMeaning(staticRec?.translatedMeaning, readerLang, source);
+    if (saved) return { text: saved, label: staticRec?.reviewState === 'HUMAN_REVIEWED'
+      ? (isHi ? 'समीक्षित अनुवाद' : 'Reviewed translation')
+      : (isHi ? 'स्रोत आधारित • समीक्षा शेष' : 'Source based • Review pending'), pending:false };
+    const embedded = readerLang === 'hi' ? hindi : readerLang === 'en' ? readableMeaning(verse.english, 'en', source) : '';
+    if (embedded) return { text:embedded, label:isHi?'संकलित अर्थ • समीक्षा शेष':'Collected meaning • Review pending', pending:false };
+    if (readerLang === 'en' && /^[A-Za-z]/.test(source)) return {text:source,label:'English source • Review pending',pending:false};
+    const input = hindi ? verse.hindi : source;
+    const key = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, verse.shlokaNum, hindi ? 'hi' : /^[A-Za-z]/.test(source) ? 'en' : 'sa', readerLang, input || '');
+    const live = readableMeaning(liveTranslatedMap[key], readerLang, input || '');
+    if (live) return { text:live, label:isHi?'मशीन अनुवाद • अप्रमाणित':'Machine translation • Unverified', pending:false };
+    return {text:source, label:isHi?'अनुवाद उपलब्ध नहीं • मूल पाठ':'Translation unavailable • Original text', pending:true};
+  };
+
   // Audio Chant Handler for current chapter
   const handleToggleAudio = () => {
     if (isPlayingAudio) {
@@ -709,62 +728,21 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
       ttsEngine.stop();
       setIsPlayingAudio(true);
 
-      // Collect pure text based on selected single language
-      let textToChant = '';
-      let targetLang = 'hi';
-      let isChant = false;
-
-      if (langMode === 'sanskrit') {
-        textToChant = currentChapter.sections
-          .flatMap((s) => s.verses.map((v) => v.sanskrit))
-          .join('\n\n');
-        targetLang = 'hi';
-        isChant = true;
-      } else if (langMode === 'hindi') {
-        textToChant = currentChapter.sections
-          .flatMap((s) => s.verses.map((v) => v.hindi || v.sanskrit))
-          .join('\n\n');
-        targetLang = 'hi';
-      } else if (langMode === 'english') {
-        textToChant = currentChapter.sections
-          .flatMap((s) => s.verses.map((v) => v.english || v.hindi || v.sanskrit))
-          .join('\n\n');
-        targetLang = 'en';
-      } else if (langMode === 'bengali') {
-        textToChant = currentChapter.sections
-          .flatMap((s) => s.verses.map((v) => getSingleLanguageVerseContent(v, 'bengali').primaryText))
-          .join('\n\n');
-        targetLang = 'bn';
-      } else if (langMode === 'tamil') {
-        textToChant = currentChapter.sections
-          .flatMap((s) => s.verses.map((v) => getSingleLanguageVerseContent(v, 'tamil').primaryText))
-          .join('\n\n');
-        targetLang = 'ta';
-      } else {
-        // Fallback for all other 11 Indian languages so chanting is never silent
-        textToChant = currentChapter.sections
-          .flatMap((s) =>
-            s.verses.map((v) => {
-              const trLang = resolveTranslationTargetLang(langMode);
-              const hasRealHindi = Boolean(v.hindi && v.hindi.trim() && v.hindi.trim() !== (v.sanskrit || '').trim());
-              const trSourceLang = hasRealHindi ? 'hi' : 'sa';
-              const trSourceText = hasRealHindi ? v.hindi : v.sanskrit;
-              const trKey = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, v.shlokaNum, trSourceLang, trLang, trSourceText || '');
-              return liveTranslatedMap[trKey] || v.hindi || v.sanskrit;
-            })
-          )
-          .join('\n\n');
-        targetLang = preferredLanguage || 'hi';
+      const rows = currentChapter.sections.flatMap(section => section.verses.map(verseDisplay));
+      if (!rows.length || rows.some(r => r.pending || !r.text.trim())) {
+        setIsPlayingAudio(false);
+        showToast(isHi ? 'इस भाषा का पूरा पाठ उपलब्ध नहीं है। मूल पाठ चुनें।' : 'Incomplete translation. Select the original text.');
+        return;
       }
-
+      const textToChant = rows.map(row => row.text).join('\n\n');
       ttsEngine.speakMantra(textToChant, {
         rate: langMode === 'sanskrit' ? 0.82 : 0.88,
         volume: 1,
-        isShlokaChant: isChant,
-        lang: (targetLang === 'en' ? 'en' : 'hi'),
+        isShlokaChant: langMode === 'sanskrit',
+        lang: readerLang,
         onStart: () => setIsPlayingAudio(true),
         onEnd: () => setIsPlayingAudio(false),
-        onError: () => setIsPlayingAudio(false)
+        onError: () => { setIsPlayingAudio(false); showToast(isHi ? 'इस भाषा की ऑफलाइन आवाज़ उपलब्ध नहीं है।' : 'Offline voice unavailable.'); }
       });
     }
   };
@@ -1003,7 +981,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
             <button
               key={opt.key}
               type="button"
-              onClick={() => setLangMode(opt.key)}
+              onClick={() => { ttsEngine.stop(); setIsPlayingAudio(false); setLangMode(opt.key); }}
               className={`px-2.5 py-1 rounded-lg transition-all whitespace-nowrap ${
                 langMode === opt.key
                   ? 'bg-orange-600 text-white shadow-xs font-black'
@@ -1225,17 +1203,8 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
                         {/* PURE SINGLE-LANGUAGE VERSE (ZERO MIXING!) */}
                         {(() => {
-                          const { primaryText, scriptFontClass } = getSingleLanguageVerseContent(verse, langMode);
-                          const skipAutoTr = langMode === 'sanskrit';
-                          const trLang = resolveTranslationTargetLang(langMode);
-                          const hasRealHindi = Boolean(verse.hindi && verse.hindi.trim() && verse.hindi.trim() !== (verse.sanskrit || '').trim());
-                          const trSourceLang = hasRealHindi ? 'hi' : 'sa';
-                          const trSourceText = hasRealHindi ? verse.hindi : verse.sanskrit;
-                          const trKey = buildVerseTranslationCacheKey(currentBook.id, safeChapterIndex, verse.shlokaNum, trSourceLang, trLang, trSourceText || '');
-                          const staticRec = !skipAutoTr ? staticTrRecords[String(verse.shlokaNum)] : undefined;
-                          const displayText = skipAutoTr
-                            ? primaryText
-                            : (staticRec?.translatedMeaning || liveTranslatedMap[trKey] || primaryText);
+                          const { text:displayText, label } = verseDisplay(verse);
+                          const scriptFontClass = langMode === 'sanskrit' ? 'font-sanskrit text-amber-950 font-bold' : 'text-gray-950 font-medium';
                           return (
                             <div className="pt-0.5">
                               <p
@@ -1244,11 +1213,9 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
                               >
                                 {displayText}
                               </p>
-                              {staticRec?.verifiedSha256 && (
+                              {label && (
                                 <span className="inline-block mt-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-900 border border-amber-200">
-                                  {staticRec.reviewState === 'HUMAN_REVIEWED'
-                                    ? (isHi ? 'समीक्षित अनुवाद' : 'Reviewed Translation')
-                                    : (isHi ? 'स्रोत-आधारित • समीक्षा प्रतीक्षित' : 'Source-backed • Review Pending')}
+                                  {label}
                                 </span>
                               )}
                             </div>

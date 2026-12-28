@@ -18,10 +18,10 @@ import java.util.List;
 @CapacitorPlugin(name = "SecurityGuard")
 public class SecurityGuardPlugin extends Plugin {
 
-    private static final String EXPECTED_PACKAGE = "com.divyajaap.app";
-    // Official Release Keystore SHA-256 (Add Google Play App Signing SHA-256 here when enrolled)
+    private static final String EXPECTED_PACKAGE = "com.aasthapujajaap.app";
+    // Rotated Official Upload Keystore SHA-256 (Add Google Play App Signing SHA-256 here when enrolled)
     private static final List<String> ALLOWED_SHA256 = Arrays.asList(
-        "ca956435690a9d1542626aba8ff86e4b9a1537ea0bdc31b7d36fe90d57b47e2f"
+        "88afd0ec267b0f4dcf568c57f73d597c2375e4aba7c3f84afdc4a09d377836bf"
     );
 
     @PluginMethod
@@ -66,17 +66,19 @@ public class SecurityGuardPlugin extends Plugin {
         }
 
         ret.put("packageValid", packageValid);
-        ret.put("signatureValid", signatureValid || isDebuggable);
+        ret.put("signatureValid", signatureValid);
         ret.put("isDebuggable", isDebuggable);
         ret.put("hookDetected", hookDetected);
-        ret.put("trusted", packageValid && (signatureValid || isDebuggable) && !hookDetected);
+        ret.put("trusted", packageValid && signatureValid && !isDebuggable && !hookDetected);
         call.resolve(ret);
     }
 
     private boolean hasHookFramework() {
         String[] knownHooks = new String[] {
             "de.robv.android.xposed.XposedBridge",
-            "com.saurik.substrate.MS"
+            "com.saurik.substrate.MS",
+            "org.lsposed.lspd.core.Startup",
+            "re.frida.Server"
         };
         for (String cls : knownHooks) {
             try {
@@ -84,6 +86,15 @@ public class SecurityGuardPlugin extends Plugin {
                 return true;
             } catch (ClassNotFoundException ignored) {}
         }
+        try (java.io.BufferedReader br = new java.io.BufferedReader(new java.io.FileReader("/proc/self/maps"))) {
+            String line;
+            while ((line = br.readLine()) != null) {
+                String lower = line.toLowerCase();
+                if (lower.contains("frida") || lower.contains("xposed") || lower.contains("lsposed") || lower.contains("magisk")) {
+                    return true;
+                }
+            }
+        } catch (Exception ignored) {}
         return false;
     }
 }

@@ -5,20 +5,11 @@
 
 export function scrollToTop(container?: HTMLElement | null): void {
   try {
-    // 1. Reset Window & Document Root Scroll
-    if (typeof window !== 'undefined') {
+    // Chromium scrollTo already resets the root scroller. Avoid redundant layout flushes.
+    if (typeof window !== 'undefined' && (window.scrollY || window.scrollX)) {
       window.scrollTo(0, 0);
     }
-    if (typeof document !== 'undefined') {
-      if (document.documentElement) {
-        document.documentElement.scrollTop = 0;
-      }
-      if (document.body) {
-        document.body.scrollTop = 0;
-      }
-    }
 
-    // 2. Reset Container Scroll if provided
     if (container) {
       container.scrollTop = 0;
     }

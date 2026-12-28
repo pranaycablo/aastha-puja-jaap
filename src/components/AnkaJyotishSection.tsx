@@ -235,8 +235,8 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                       : 'bg-rose-600 text-white'
                   }`}
                 >
-                  <span className="text-xs block opacity-80">{isHi ? 'अनुकूलता' : 'Score'}</span>
-                  <span className="text-base">{analyzedMobile.compatibilityScorePercent}%</span>
+                  <span className="text-xs block opacity-80">{isHi ? 'अंक योग' : 'Digit sum'}</span>
+                  <span className="text-base">{analyzedMobile.compoundTotal}</span>
                 </div>
               </div>
             </div>
@@ -497,14 +497,14 @@ export const AnkaJyotishSection: React.FC<AnkaJyotishSectionProps> = ({
                         key={idx}
                         className="bg-white border border-orange-200 rounded-2xl p-2.5 shadow-xs space-y-1"
                       >
-                        <div className="flex items-center justify-between">
+                        <div className="flex flex-wrap items-center justify-between gap-1.5">
                           <div className="flex items-center gap-1.5">
                             <span className="font-black text-orange-950 text-xs">{pos.code}</span>
-                            <span className="text-xs font-bold text-amber-800 bg-amber-100 px-2 py-0.2 rounded-full">
+                            <span className="text-xs font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full">
                               {pos.area}
                             </span>
                           </div>
-                          <div className="flex items-center gap-1">
+                          <div className="flex flex-wrap items-center gap-1">
                             <span className="text-xs font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 rounded">
                               श्रेष्ठ: {pos.best}
                             </span>

@@ -1,0 +1,39 @@
+{
+  "bookId": "patanjali_yoga_sutras",
+  "chapterId": "chapter_1",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 2,
+  "missingCount": 499,
+  "records": [
+    {
+      "bookId": "patanjali_yoga_sutras",
+      "chapterId": "chapter_1",
+      "verseId": "128",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "26881a0e769ef623850e5ef207f283b560c135eb5518986f0f037ba3de3d638f",
+      "originalSanskrit": "2.2. तत्संस्करणं विभूतिः।",
+      "translatedMeaning": "2.2. वह संस्करण महिमा है.",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "patanjali_yoga_sutras",
+      "chapterId": "chapter_1",
+      "verseId": "130",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "2a12b503864e9aa1e4cecff78e8ea7c1a00d286ddafadeb766bd64196b7d1470",
+      "originalSanskrit": "2.4 तच्च प्रमाणपरम्।",
+      "translatedMeaning": "2.4 और यह प्रमाण से परे है।",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

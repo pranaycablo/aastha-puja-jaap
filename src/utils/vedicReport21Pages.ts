@@ -41,7 +41,7 @@ export function buildNorthIndianNavamshaDiamondSvg(kundali: KundaliAnalysis): st
   };
 
   const lagnaSignIdx = ((kundali.lagnaNumber || 1) - 1) % 12;
-  const lagnaDeg = kundali.lagnaDegree || 15.0;
+  const lagnaDeg = kundali.lagnaDegree ?? 0;
   const navLagnaSignIdx = getNavSignIndex(lagnaSignIdx, lagnaDeg);
   const navLagnaSignNum = navLagnaSignIdx + 1;
 
@@ -52,7 +52,7 @@ export function buildNorthIndianNavamshaDiamondSvg(kundali: KundaliAnalysis): st
   }
 
   (kundali.planets || []).forEach((p) => {
-    const pNavSignIdx = getNavSignIndex(p.signIndex, p.degree || 10.0);
+    const pNavSignIdx = getNavSignIndex(p.signIndex, p.degree ?? 0);
     const pNavSignNum = pNavSignIdx + 1;
     for (let h = 1; h <= 12; h++) {
       if (navHouseMap[h].signNumber === pNavSignNum) {
@@ -295,7 +295,7 @@ export function render21_Page2_ChartsAndGrahaSthiti(ctx: any, svgLagnaChart: str
                 <td style="padding: 2px 4px; border: 1px solid #FDE68A; font-weight: 900; color: #9A3412;">${p.hindiName} (${p.symbol})</td>
                 <td style="padding: 2px 4px; border: 1px solid #FDE68A;">${p.signName}</td>
                 <td style="padding: 2px 4px; border: 1px solid #FDE68A; font-weight: bold;">भाव ${p.house}</td>
-                <td style="padding: 2px 4px; border: 1px solid #FDE68A;">${(p.degree || 12.5).toFixed(1)}°</td>
+                <td style="padding: 2px 4px; border: 1px solid #FDE68A;">${(p.degree ?? 0).toFixed(1)}°</td>
                 <td style="padding: 2px 4px; border: 1px solid #FDE68A; color: ${p.isRetrograde ? '#DC2626' : '#059669'}; font-weight: bold;">${p.isRetrograde ? 'वक्री (R)' : 'मार्गी (D)'}</td>
                 <td style="padding: 2px 4px; border: 1px solid #FDE68A;">${idx === 0 ? 'आत्मकारक' : idx === 1 ? 'मातृकारक' : idx === 4 ? 'पुत्र/ज्ञानकारक' : 'शुभ फल प्रदाता'}</td>
               </tr>
@@ -406,7 +406,7 @@ export function render21_Page4_SadeSatiLifetimeTimeline(ctx: any, sadeSatiTimeli
   return `
     <div style="display: flex; flex-direction: column; gap: 7px;">
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 7px; padding: 5px 8px; font-weight: 900; color: #78350F; font-size: 11px; text-align: center;">
-        🪐 शनि साढ़े साती एवं छोटी पनौती (ढैय्या) सम्पूर्ण जीवन तालिका (AstroSage Table)
+        🪐 शनि साढ़े साती एवं छोटी ढैय्या (शनि लघु चक्र) (ढैय्या) सम्पूर्ण जीवन तालिका (AstroSage Table)
       </div>
 
       <div style="background: #FFFDF9; border: 1.5px solid #FCD34D; border-radius: 7px; padding: 6px 9px; font-size: 9px; line-height: 1.45; color: #451A03;">
@@ -729,7 +729,7 @@ export function render21_Page11_HealthLongevity(ctx: any): string {
       </div>
 
       <div style="background: #EFF6FF; border: 1.5px solid #3B82F6; border-radius: 7px; padding: 6px 9px; font-size: 8.5px; color: #1E3A8A; line-height: 1.45;">
-        <strong>🛡️ महामृत्युंजय आरोग्य कवच:</strong> स्वास्थ्य रक्षा हेतु नित्य स्नान के उपरांत 11 बार महामृत्युंजय मंत्र का जप करें: <em>ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्य pushy-मुक्षीय मामृतात्॥</em>
+        <strong>🛡️ महामृत्युंजय आरोग्य कवच:</strong> स्वास्थ्य रक्षा हेतु नित्य स्नान के उपरांत 11 बार महामृत्युंजय मंत्र का जप करें: <em>ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात्॥</em>
       </div>
     </div>
   `;
@@ -880,11 +880,13 @@ export function render21_Page15_CurrentLifeStatus(ctx: any, life: LifeGuidanceRe
   const { cleanName, kundaliData } = ctx;
   const status = life.currentLifeStatus;
 
+  const curYear = new Date().getFullYear();
+  const nextYear = curYear + 1;
   return `
     <div style="display: flex; flex-direction: column; gap: 7px;">
       <div style="background: linear-gradient(135deg, #78350F 0%, #B45309 100%); color: #FFFFFF; border-radius: 7px; padding: 6px 10px; text-align: center;">
         <div style="font-size: 9px; color: #FDE68A; font-weight: bold; text-transform: uppercase;">॥ कालचक्र एवं तात्कालिक गोचर विश्लेषण ॥</div>
-        <div style="font-size: 13px; font-weight: 900; margin: 1px 0;">🧭 वर्तमान जीवन स्थिति व वर्ष 2026-2027 भविष्यफल (How Life is Going Right Now)</div>
+        <div style="font-size: 13px; font-weight: 900; margin: 1px 0;">🧭 वर्तमान जीवन स्थिति व वर्ष ${curYear}-${nextYear} भविष्यफल (How Life is Going Right Now)</div>
         <div style="font-size: 8px; color: #FED7AA;">सक्रिय महादशा, अंतर्दशा, मानसिक-शारीरिक स्थिति एवं आगामी 2 वर्षों का गोचर दर्पण</div>
       </div>
 
@@ -912,12 +914,12 @@ export function render21_Page15_CurrentLifeStatus(ctx: any, life: LifeGuidanceRe
         </div>
       </div>
 
-      <!-- 2026-2027 FORECAST -->
+      <!-- ${curYear}-${nextYear} FORECAST -->
       <div style="background: #ECFDF5; border: 1.5px solid #10B981; border-radius: 7px; padding: 6px 9px; font-size: 8.5px; color: #065F46; line-height: 1.45;">
         <strong style="color: #047857; font-size: 9.5px; display: block; margin-bottom: 2px;">
-          🔮 वर्ष 2026 एवं 2027 का संयुक्त ग्रह गोचर फल:
+          🔮 वर्ष ${curYear} एवं ${nextYear} का संयुक्त ग्रह गोचर फल:
         </strong>
-        देवगुरु बृहस्पति का शुभ गोचर आपके लाभ और भाग्य भाव को सक्रिय करेगा। वर्ष 2026 के मध्य से 2027 के अंत तक आपके अटके हुए कार्य गति पकड़ेंगे। कोई नया अनुबंध, भूमि या वाहन प्राप्ति का सशक्त योग बनेगा। परिवार में कोई मांगलिक कार्य संपन्न होगा।
+        देवगुरु बृहस्पति का शुभ गोचर आपके लाभ और भाग्य भाव को सक्रिय करेगा। वर्ष ${curYear} के मध्य से ${nextYear} के अंत तक आपके अटके हुए कार्य गति पकड़ेंगे। कोई नया अनुबंध, भूमि या वाहन प्राप्ति का सशक्त योग बनेगा। परिवार में कोई मांगलिक कार्य संपन्न होगा।
       </div>
     </div>
   `;
@@ -1080,21 +1082,21 @@ export function render21_Page20_LalKitabPrecautions(ctx: any, life: LifeGuidance
         <div style="font-size: 8px; color: #FED7AA;">ग्रह शांति हेतु बिना किसी खर्च के अत्यंत सरल, घरेलू व शास्त्रोक्त सावधानियां</div>
       </div>
 
-      <!-- 9 PLANETS LAL KITAB RULES GRID -->
+      <!-- ALL PLANETS LAL KITAB GUIDANCE GRID -->
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; font-size: 8px;">
-        ${lalKitab.slice(0, 8).map((l, idx) => `
-          <div style="background: #FFFDF9; border: 1px solid #FCA5A5; border-radius: 5px; padding: 4.5px 6.5px; line-height: 1.35;">
-            <strong style="color: #991B1B; font-size: 8.5px; display: block; margin-bottom: 1px;">
+        ${lalKitab.map((l) => `
+          <div style="background: #FFFDF9; border: 1px solid #FCD34D; border-radius: 5px; padding: 4.5px 6.5px; line-height: 1.35;">
+            <strong style="color: #9A3412; font-size: 8.5px; display: block; margin-bottom: 1px;">
               ${l.graha} (भाव ${l.house}):
             </strong>
-            <div style="color: #7F1D1D; margin-bottom: 1.5px;"><strong>⚠️ सावधानी:</strong> ${l.caution}</div>
-            <div style="color: #065F46; font-weight: bold;"><strong>🌿 सरल उपाय:</strong> ${l.simpleRemedy}</div>
+            <div style="color: #78350F; margin-bottom: 1.5px;"><strong>🌿 सजगता:</strong> ${l.caution}</div>
+            <div style="color: #065F46; font-weight: bold;"><strong>✨ सरल उपाय:</strong> ${l.simpleRemedy}</div>
           </div>
         `).join('')}
       </div>
 
       <div style="background: #FEF3C7; border: 1.5px solid #F59E0B; border-radius: 7px; padding: 5px 8px; font-size: 8.5px; color: #78350F; line-height: 1.4;">
-        <strong>🔒 लाल किताब का मौलिक सिद्धांत:</strong> कभी भी किसी से मुफ्त में वस्तु न लें और न ही व्यर्थ में अपनी शक्ति का अपव्यय करें। अपने घर के नल से पानी टपकना तुरंत बंद कराएं, क्योंकि इससे धन की बरकत नष्ट होती है।
+        <strong>✨ सकारात्मक जीवन सिद्धांत:</strong> स्वावलंबन, सत्यनिष्ठा, समय का सम्मान और जल-संरक्षण जैसी सरल आदतें जीवन में स्थिरता, समृद्धि और मानसिक शांति बढ़ाती हैं।
       </div>
     </div>
   `;
@@ -1105,17 +1107,48 @@ export function render21_Page20_LalKitabPrecautions(ctx: any, life: LifeGuidance
 // ----------------------------------------------------------------------------
 export function render21_Page21_FinalSynthesisAndBlessings(ctx: any, av: AvakahadaChakraResult): string {
   const { cleanName, cleanIsht, kundaliData } = ctx;
+  const safeName = String(cleanName || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  const lagnaLord = String(kundaliData?.lagnaLord || 'सूर्य').trim();
+  const rudrakshaByLord: Record<string, string> = {
+    'सूर्य': '1 मुखी / 12 मुखी',
+    'चन्द्रमा': '2 मुखी',
+    'चन्द्र': '2 मुखी',
+    'मंगल': '3 मुखी',
+    'बुध': '4 मुखी',
+    'गुरु': '5 मुखी नेपाली',
+    'बृहस्पति': '5 मुखी नेपाली',
+    'शुक्र': '6 मुखी',
+    'शनि': '7 मुखी',
+    'राहु': '8 मुखी',
+    'केतु': '9 मुखी',
+  };
+  const yantraByLord: Record<string, string> = {
+    'सूर्य': 'सूर्य यन्त्र',
+    'चन्द्रमा': 'चन्द्र यन्त्र',
+    'चन्द्र': 'चन्द्र यन्त्र',
+    'मंगल': 'मंगल यन्त्र',
+    'बुध': 'बुध यन्त्र',
+    'गुरु': 'गुरु यन्त्र',
+    'बृहस्पति': 'गुरु यन्त्र',
+    'शुक्र': 'शुक्र यन्त्र',
+    'शनि': 'शनि यन्त्र',
+    'राहु': 'राहु यन्त्र',
+    'केतु': 'केतु यन्त्र',
+  };
+  const personalRudraksha = rudrakshaByLord[lagnaLord] || '5 मुखी नेपाली';
+  const personalYantra = yantraByLord[lagnaLord] || 'श्री यन्त्र';
+  const personalMantra = cleanIsht ? `${String(cleanIsht).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')} इष्ट मंत्र (नित्य 108 जप)` : 'लग्नेश / इष्ट मंत्र (नित्य 108 जप)';
 
   return `
     <div style="display: flex; flex-direction: column; gap: 7px; text-align: center;">
       <!-- TOP BANNER -->
       <div style="background: linear-gradient(135deg, #7C1D13 0%, #991B1B 100%); color: #FFFFFF; border-radius: 7px; padding: 7px 10px;">
-        <div style="font-size: 10px; font-weight: bold; color: #FDE047;">॥ ॐ तत्सत् • ॐ नमः शिवाय ॥</div>
+        <div style="font-size: 10px; font-weight: bold; color: #FDE047;">॥ ॐ तत्सत् • शुभम् भवतु ॥</div>
         <div style="font-size: 14px; font-weight: 900; margin: 2px 0;">सम्पूर्ण 21 पृष्ठ वैदिक जीवन संहिता उपसंहार एवं दैवीय आशीर्वाद</div>
-        <div style="font-size: 8.5px; color: #FED7AA;">आस्था सनातन सेवा प्रकल्प द्वारा प्रमाणित व्यक्तिगत मार्गदर्शन</div>
+        <div style="font-size: 8.5px; color: #FED7AA;">आस्था : पूजा जाप • व्यक्तिगत आध्यात्मिक मार्गदर्शन</div>
       </div>
 
-      <!-- LUCKY SUMMARY GRID -->
+      <!-- LUCKY SUMMARY GRID (Strictly aligned to this user's Lagna Lord & Isht) -->
       <div style="
         display: grid;
         grid-template-columns: repeat(4, 1fr);
@@ -1128,17 +1161,17 @@ export function render21_Page21_FinalSynthesisAndBlessings(ctx: any, av: Avakaha
         text-align: left;
       ">
         <div><span style="color: #78716C; display: block;">सर्वोत्तम भाग्य रत्न:</span><strong style="color: #9A3412;">${av.anukoolBindu.shubhRatna.split(',')[0]}</strong></div>
-        <div><span style="color: #78716C; display: block;">अनुकूल रुद्राक्ष:</span><strong style="color: #047857;">पंचमुखी / सातमुखी</strong></div>
-        <div><span style="color: #78716C; display: block;">सिद्ध यन्त्र:</span><strong style="color: #7C2D12;">श्री यन्त्र / महामृत्युंजय</strong></div>
-        <div><span style="color: #78716C; display: block;">इष्ट मंत्र:</span><strong style="color: #9A3412;">ॐ नमः शिवाय</strong></div>
+        <div><span style="color: #78716C; display: block;">अनुकूल रुद्राक्ष (${lagnaLord}):</span><strong style="color: #047857;">${personalRudraksha}</strong></div>
+        <div><span style="color: #78716C; display: block;">व्यक्तिगत यन्त्र:</span><strong style="color: #7C2D12;">${personalYantra}</strong></div>
+        <div><span style="color: #78716C; display: block;">नित्य साधना मंत्र:</span><strong style="color: #9A3412;">${personalMantra}</strong></div>
       </div>
 
       <!-- BLESSINGS LETTER -->
       <div style="background: #FFFDF9; border: 2px solid #D97706; border-radius: 7px; padding: 9px 12px; font-size: 9.5px; line-height: 1.55; color: #451A03; text-align: left;">
         <strong style="color: #9A3412; font-size: 10.5px; display: block; margin-bottom: 3px; text-align: center;">
-          🌸 ${cleanName} के कल्याण हेतु गुरु संकल्प एवं शुभाशीर्वाद:
+          🌸 ${safeName} के कल्याण हेतु सकारात्मक संकल्प एवं शुभाशीर्वाद:
         </strong>
-        यह 21 पृष्ठों की वैदिक संहिता आपकी पत्रिका का पूर्ण दर्पण है। इसमें दिए गए 'क्या गलती नहीं करनी है', 'कहाँ सोच-समझ कर फैसला लें' तथा 'वर्तमान जीवन स्थिति' के सूत्रों को अपने जीवन में आत्मसात करें। ग्रहों का अनुकूल प्रभाव आपके सभी मनोरथों को सिद्ध करे। आपके परिवार में सुख, शांति, उत्तम स्वास्थ्य, अखण्ड सौभाग्य एवं समृद्धि का चिरकाल तक वास रहे।
+        यह संहिता आपकी जन्म विवरण पर आधारित पारंपरिक वैदिक मार्गदर्शन है। इसमें दिए गए संतुलन, मंत्र-जाप, पूजा और सुविचारित निर्णय सूत्रों को अपनी दिनचर्या में अपनाएं। आत्मविश्वास, निरंतर प्रयास और श्रद्धा से आपका आने वाला समय अधिक उज्ज्वल, शांत और समृद्ध हो — यही मंगलकामना है।
       </div>
 
       <!-- PEACE MANTRA -->

@@ -1,0 +1,81 @@
+{
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 5,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_6",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "originalSanskrit": "निहन्यमानं तत्सैन्यमवलोक्य महासुरः।\nसेनानीश्चिक्षुरः कोपाद्ययौ योद्धुमथाम्बिकाम्॥१॥",
+      "translatedMeaning": "अपनी सेना को कटते देखकर महादैत्य सेनापति चिक्षुर अत्यंत क्रोधित होकर भगवती जगदम्बा से युद्ध करने दौड़ा।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_6",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "originalSanskrit": "स चिक्षेप शरव्रातान् देवीमुपरि सायकैः।\nचिच्छेद तानि बाणानि लीलयैव महेश्वरी॥२॥",
+      "translatedMeaning": "उसने देवी पर तीक्ष्ण बाणों की वर्षा की; किंतु परमेश्वरी दुर्गा ने खेल-खेल में ही अपने बाणों से उसके समस्त बाण काट डाले।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_6",
+      "verseId": "3",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "originalSanskrit": "एवं क्रुद्धो महावीर्यो महिषो देवकण्टकः।\nचक्रे रूपमनेकाख्यं मायया मोहयन् जगत्॥३॥",
+      "translatedMeaning": "तब देवताओं का कंटक, महाबलशाली महिषासुर क्रोधित होकर अपनी माया से सिंह, हाथी और भैंसे का रूप बदल-बदल कर युद्ध करने लगा।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_6",
+      "verseId": "4",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "originalSanskrit": "ततस्तं पाशमाबध्य पातयामास भूतले।\nपादमाक्रम्य कण्ठे च शूलेनैव व्यताडयत्॥४॥",
+      "translatedMeaning": "तब भगवती ने अपने पाश में उसे बांधकर धरती पर पटक दिया, उसके कंठ पर अपना पावन चरण रखकर त्रिशूल से उस पर प्रहार किया।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_6",
+      "verseId": "5",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "originalSanskrit": "ततो हाहाकृतं सर्वं दैत्यसैन्यं ननाश तत्।\nप्रहर्षं च परं जग्मुः सकला देवतार्षयः॥५॥",
+      "translatedMeaning": "महिषासुर के वध से संपूर्ण दैत्य सेना हाहाकार करती हुई नष्ट हो गई, और समस्त देवता व ऋषि-मुनि परम आनंद में मग्न हो गए।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

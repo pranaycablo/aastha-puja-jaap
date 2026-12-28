@@ -30,12 +30,42 @@ const NAKSHATRA_LIST: Array<[string, string, string, string, string]> = [
   ['revati', 'रेवती नक्षत्र मंत्र', 'ॐ पूष्णे नमः॥', 'पूषा देव', 'यात्रा रक्षा, पोषण व पशु-धन वृद्धि हेतु।'],
 ];
 
+const NAKSHATRA_DEITY_MAP: Record<string, MantraItem['deity']> = {
+  ashwini: 'tridev',
+  bharani: 'shani',
+  krittika: 'surya',
+  rohini: 'tridev',
+  mrigashira: 'navgraha',
+  ardra: 'shiva',
+  punarvasu: 'devi',
+  pushya: 'navgraha',
+  ashlesha: 'shiva',
+  magha: 'tridev',
+  'purva-phalguni': 'surya',
+  'uttara-phalguni': 'surya',
+  hasta: 'surya',
+  chitra: 'vishwakarma',
+  swati: 'hanuman',
+  vishakha: 'tridev',
+  anuradha: 'surya',
+  jyeshtha: 'tridev',
+  mula: 'devi',
+  'purva-ashadha': 'ganga',
+  'uttara-ashadha': 'tridev',
+  shravana: 'vishnu',
+  dhanishta: 'tridev',
+  shatabhisha: 'shiva',
+  'purva-bhadrapada': 'shiva',
+  'uttara-bhadrapada': 'shiva',
+  revati: 'surya',
+};
+
 export const NAKSHATRA_27_MANTRAS: MantraItem[] = NAKSHATRA_LIST.map(
   ([slug, name, text, deityLabel, meaning]) => ({
     id: `nakshatra-${slug}`,
     name,
     text,
-    deity: 'vishnu',
+    deity: NAKSHATRA_DEITY_MAP[slug] || 'tridev',
     deityLabel,
     category: 'ved',
     categoryLabel: '२७ नक्षत्र वैदिक मंत्र',

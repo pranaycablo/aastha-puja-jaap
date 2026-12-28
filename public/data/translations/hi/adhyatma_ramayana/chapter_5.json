@@ -1,0 +1,81 @@
+{
+  "bookId": "adhyatma_ramayana",
+  "chapterId": "chapter_5",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 5,
+  "missingCount": 5,
+  "records": [
+    {
+      "bookId": "adhyatma_ramayana",
+      "chapterId": "chapter_5",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "fa8745c945eb3bab345d1b1fa901062d4a144339e9b0e3a5fb61091bda12f939",
+      "originalSanskrit": "नश्यन्त्येव न सन्देहो रामस्य वचनं यथा .. ५५.. योऽतिभ्रष्टोऽतिपापी परधनपरदारेषु नित्योद्यतो वा स्तेयी ब्रह्मघ्नमातापितृवधनिरतो योगिवृन्दापकारी यः संपूज्याभिरामं पठति च हृदयं रामचन्द्रस्य भक्त्या योगीन्द्रैरप्यलभ्यं पदमिह लभते सर्वदेवैः स पूज्यम्।",
+      "translatedMeaning": "राम के वचनों के समान वे निःसंदेह नष्ट हो जाते हैं।।55।। जो अत्यंत भ्रष्ट, अत्यंत पापी, दूसरे का धन या दूसरे की स्त्री को लेने के लिए सदैव तैयार रहता है, या चोर, ब्रह्म-हत्यारा, माता-पिता का हत्यारा, योग करने वाला अपराधी है।",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "adhyatma_ramayana",
+      "chapterId": "chapter_5",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "056908ba493936b2273fb62073111d54e4f734e5a16066dc204a60cd01d6e30e",
+      "originalSanskrit": "।।इति श्रीमदध्यात्मरामायणे उमामहेश्वरसंवादे बालकाण्डे श्रीरामहृदयं नाम प्रथमः सर्गः ।",
+      "translatedMeaning": "यह श्रीमद-भागवतम का पहला श्लोक है, बालकांड में उमा और महेश्वर के बीच बातचीत, जिसका शीर्षक श्रीराम-हृदय है।",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "adhyatma_ramayana",
+      "chapterId": "chapter_5",
+      "verseId": "3",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "dee4270e8a7d6ccd072563b8b2fac6bbf9a852d4a091e178dd587d7ef91eec2a",
+      "originalSanskrit": ".. बाल काण्डम्.. .. द्वितीयः सर्गः.. पार्वत्युवाच- धन्यास्म्यनुगृहीतास्मि कृतार्थास्मि जगत्प्रभो . विच्छिन्नो मेऽस्तिसन्देहग्रन्थिर्भवदनुग्रहात् .. १.. त्वन्मुखाद्गलितं रामतत्त्वामृतरसायनम् . पिबन्ति मे मनो देव न तृप्यति भवापहम् .. २.. श्रीरामस्य कथा त्वत्तः शृता संक्षेपतो मया . इदानीं श्रोतुमिच्छामि विस्तरेण स्फुटाक्षरम् .. ३.. श्रीमहादेव उवाच- शृणु देवि प्रवक्ष्यामि गुह्याद्गुह्यतरं महत् . अध्यात्मरामचरतिं रामेणोक्तं पुरा मम .. ४ . तदद्य कथयिष्यामि शृणु तापत्रयापहम् . यच्छृत्वा मुच्यते जन्तुरज्ञानोत्थमहाभयात् . प्राप्नोति परमामृद्धिम् दीर्घायुः पुत्रसन्ततिम् .. ५.. भूमिर्भारेण मग्ना दशवदनमुखाशेषरक्षोगणानां धृत्वा गोरूपमादौ दिविजमुनिजनैःसाकमब्जासनस्य . गत्वा लोकं रूदन्ती व्यसनमुपगतं ब्रह्मणे प्राह सर्वं ब्रह्मा ध्यात्वा मुहूर्तं सकलमपिहृदावेदशेषात्मकत्वात् ।",
+      "translatedMeaning": ".. बाल काण्ड.. .. दूसरा प्रकरण.. पार्वती ने कहा: मैं धन्य हूं, मैं अनुग्रहित हूं, मैं पूर्ण हूं, ब्रह्मांड के स्वामी आपकी कृपा से मेरे संदेह की गांठ टूट गई है.. 1.. आपके मुख से राम के सार का अमृत पिघल गया है, हे भगवान, मेरा मन मृत्यु के विनाशक से संतुष्ट नहीं है.. 2.. मैंने आपसे श्री राम की कहानी संक्षेप में सुनी है। अब मैं क्रिस्टलीय पत्र में विस्तार से सुनना चाहता हूं .. 3.. श्री महादेव ने कहा: सुनो, हे देवी, मैं तुम्हें उस रहस्य से भी बड़ा रहस्य बताऊंगा जो अध्यात्म राम चरतिम राम ने मुझे अतीत में बताया था, मैं आज तुम्हें बताऊंगा जिसे सुनने से जानवर अज्ञान के महान भय से मुक्त हो जाता है, उसे सर्वोच्च समृद्धि और लंबी आयु और पुत्र और संतान प्राप्त होती है। जब वह दुनिया में गई, तो उसने रोते हुए भगवान ब्रह्मा को बताया कि वह संकट में थी।",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "adhyatma_ramayana",
+      "chapterId": "chapter_5",
+      "verseId": "8",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "101c90abab8452fb19adbbb43985a9fcfdbd54c3195e592ceb125e19ed589154",
+      "originalSanskrit": "संप्राप्नोत्यमरसुदुर्लभं विमोक्षं कैवल्यं विरतिपुरःसरं क्रमेण ।",
+      "translatedMeaning": "व्यक्ति धीरे-धीरे मुक्ति प्राप्त करता है, जो अमर लोगों को बहुत कम ही प्राप्त होती है, और जो समाप्ति से पहले होती है।",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "adhyatma_ramayana",
+      "chapterId": "chapter_5",
+      "verseId": "9",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "1b4b27f77168909513abee9a138549ef9f44ea42eebdb31c09519f7d4853833c",
+      "originalSanskrit": "।।इति श्रीमदध्यात्मरामयणे उमामहेश्वरसंवादे अयोध्याकाण्डे प्रथमः सर्गः ।",
+      "translatedMeaning": "।।यह श्रीमद् अध्यात्म रामायण में उमामहेश्वर संवाद के अयोध्याकांड का पहला श्लोक है।",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

@@ -19,6 +19,7 @@ interface SiddhiStatsPageProps {
   currentMantra: MantraItem;
   completedMalasInSession: number;
   totalSessionBeads: number;
+  certificateMalas: number;
   onOpenCertificate: () => void;
   onGoToJaap: () => void;
   language?: LanguageCode;
@@ -29,6 +30,7 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
   currentMantra,
   completedMalasInSession,
   totalSessionBeads,
+  certificateMalas,
   onOpenCertificate,
   onGoToJaap,
   language = 'hi'
@@ -164,11 +166,12 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
 
       {/* Royal Siddhi Certificate CTA Button */}
       <button
+        disabled={certificateMalas < 1}
         onClick={onOpenCertificate}
         className="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-600 to-amber-600 text-white font-black text-base shadow-xl hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2 ring-4 ring-amber-300 mb-3"
       >
         <Award className="w-5 h-5 text-amber-100" />
-        <span>{isHindi ? '📜 दिव्य सिद्धि प्रमाण पत्र प्राप्त करें' : '📜 View Sacred Siddhi Certificate'}</span>
+        <span>{certificateMalas > 0 ? (isHindi ? '📜 आज का जाप प्रमाण पत्र' : '📜 Today’s chant certificate') : (isHindi ? 'प्रमाण पत्र के लिए आज इस मंत्र की एक माला पूरी करें' : 'Complete one mala of this mantra today for a certificate')}</span>
       </button>
 
       {/* Back to Jaap Button */}

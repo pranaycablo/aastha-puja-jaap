@@ -58,6 +58,8 @@ import {
 } from 'lucide-react';
 
 interface JaapPageProps {
+  visible: boolean;
+  onUpdateTargetMalas: (count: number) => void;
   mantra: MantraItem;
   userProfile: UserProfile;
   targetMalas: number;
@@ -101,6 +103,8 @@ interface JaapPageProps {
 }
 
 export const JaapPage: React.FC<JaapPageProps> = ({
+  visible,
+  onUpdateTargetMalas,
   mantra,
   userProfile,
   targetMalas,
@@ -155,8 +159,12 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       setIsSelectingSadhana(false);
     }
   }, [hasChosenMantra]);
-  const plan = React.useMemo(() => getPersonalizedSadhanaPlan(userProfile, language), [userProfile, language]);
+  const plan = React.useMemo(() => getPersonalizedSadhanaPlan(userProfile, language), [userProfile.name, userProfile.dob, userProfile.ishtDevta, language, new Date().toDateString()]);
 
+  const [initialOwner] = useState(() => {
+    try { return localStorage.getItem('aastha_partial_mala_owner'); } catch { return null; }
+  });
+  const malaOwner = useRef<string | null>(initialOwner);
   const [currentBead, setCurrentBead] = useState<number>(() => {
     try {
       const saved = parseInt(localStorage.getItem('divya_jaap_current_bead') || '0', 10);
@@ -185,6 +193,9 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   useEffect(() => {
     try {
       localStorage.setItem('divya_jaap_current_bead', String(currentBead));
+      if (currentBead === 0) localStorage.removeItem('aastha_partial_mala_owner');
+      else if (malaOwner.current) localStorage.setItem('aastha_partial_mala_owner', malaOwner.current);
+      else localStorage.removeItem('aastha_partial_mala_owner');
     } catch {}
   }, [currentBead]);
   const [showVoiceModal, setShowVoiceModal] = useState<boolean>(false);
@@ -197,6 +208,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   const recommendedMantraSeconds = calculateMantraRecommendedDuration(mantra.text, speechSpeed);
 
   // Timer State - ALWAYS START PAUSED (User must explicitly click Play or Tap)
+  const timerMalas = useRef(0);
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(false);
   const [showAutoStartConfirm, setShowAutoStartConfirm] = useState<boolean>(false);
   const [showResetConfirm, setShowResetConfirm] = useState<boolean>(false);
@@ -205,6 +217,8 @@ export const JaapPage: React.FC<JaapPageProps> = ({
 
   // Automatically calibrate timer interval whenever active mantra or speed changes
   useEffect(() => {
+    setIsTimerRunning(false);
+    setShowCertificateModal(false);
     const optimalSec = calculateMantraRecommendedDuration(mantra.text, speechSpeed);
     onUpdateTimerInterval(optimalSec);
     setTimerSecondsLeft(optimalSec);
@@ -217,30 +231,33 @@ export const JaapPage: React.FC<JaapPageProps> = ({
     setCustomSecondsInput(timerInterval.toString());
   }, [timerInterval]);
 
-  // Screen Wake-Lock so phone screen never turns off during Jaap
+  // A pending request may resolve after navigation. Release that lock too.
   useEffect(() => {
-    let wakeLock: any = null;
-    const requestWakeLock = async () => {
-      try {
-        if ('wakeLock' in navigator) {
-          wakeLock = await (navigator as any).wakeLock.request('screen');
-        }
-      } catch {}
-    };
-    requestWakeLock();
-    const handleVisibility = () => {
-      if (document.visibilityState === 'visible') {
-        requestWakeLock();
+    if (!visible || isSelectingSadhana || !('wakeLock' in navigator)) return;
+    let lock: WakeLockSentinel | undefined;
+    let generation = 0;
+    const sync = async () => {
+      const current = ++generation;
+      if (document.hidden) {
+        void lock?.release().catch(() => {});
+        lock = undefined;
+        return;
       }
-    };
-    document.addEventListener('visibilitychange', handleVisibility);
-    return () => {
-      document.removeEventListener('visibilitychange', handleVisibility);
+      if (lock && !lock.released) return;
       try {
-        wakeLock?.release?.();
-      } catch {}
+        const acquired = await navigator.wakeLock.request('screen');
+        if (current !== generation || document.hidden) await acquired.release();
+        else lock = acquired;
+      } catch { /* Screen lock is optional. */ }
     };
-  }, []);
+    void sync();
+    document.addEventListener('visibilitychange', sync);
+    return () => {
+      generation++;
+      document.removeEventListener('visibilitychange', sync);
+      void lock?.release().catch(() => {});
+    };
+  }, [visible, isSelectingSadhana]);
 
   // Mode Selection Handlers: Exactly ONE working at a time ('tap' OR 'timer')
   const handleSelectMode = (mode: CountingMode) => {
@@ -304,11 +321,37 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   const activeSpeakerRef = useRef(isSpeakerActive);
   activeSpeakerRef.current = isSpeakerActive;
 
-  // Touch latency prevention ref (0ms touch)
-  const lastTouchTimeRef = useRef<number>(0);
+
+  const malaStartedAt = useRef<number | null>(null);
+  const bannerTimer = useRef<number | undefined>(undefined);
+  const certificateTimer = useRef<number | undefined>(undefined);
+  const clearCelebrations = () => {
+    window.clearTimeout(bannerTimer.current);
+    window.clearTimeout(certificateTimer.current);
+  };
+  useEffect(() => {
+    const pause = () => {
+      setIsTimerRunning(false);
+      malaStartedAt.current = null;
+      clearCelebrations();
+      setShowCertificateModal(false);
+      setShowAutoStartConfirm(false);
+      setMalaCompletionBanner(null);
+    };
+    if (!visible || isSelectingSadhana) pause();
+    const handleVisibility = () => {
+      if (document.hidden) pause();
+    };
+    document.addEventListener('visibilitychange', handleVisibility);
+    return () => {
+      clearCelebrations();
+      document.removeEventListener('visibilitychange', handleVisibility);
+    };
+  }, [visible, isSelectingSadhana]);
 
   // Start Ambience sound if configured
   useEffect(() => {
+    if (!visible || isSelectingSadhana) return;
     if (activeAmbience && activeAmbience !== 'none') {
       audioEngine.startAmbience(activeAmbience, 0.35);
     }
@@ -316,10 +359,17 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       audioEngine.stopAmbience();
       ttsEngine.stop();
     };
-  }, [activeAmbience]);
+  }, [activeAmbience, visible, isSelectingSadhana]);
 
   // Main Bead & Count Advancement Handler
   const advanceBead = () => {
+    if (!visible || isSelectingSadhana || document.hidden) return;
+    if (currentBead === 0) {
+      malaStartedAt.current = performance.now();
+      malaOwner.current = mantra.id;
+    } else if (malaOwner.current !== mantra.id) {
+      malaOwner.current = null;
+    }
     const nextBead = currentBead + 1;
     const isMalaDone = nextBead === 108;
     setTotalSessionBeads((prev) => prev + 1);
@@ -339,6 +389,11 @@ export const JaapPage: React.FC<JaapPageProps> = ({
     if (isMalaDone) {
       setCurrentBead(0);
       const nextCompleted = completedMalasInSession + 1;
+      const sameMantra = malaOwner.current === mantra.id;
+      const completedToday = sameMantra ? sadhanaHistoryManager.getTodayMantraMalas(mantra.id) + 1 : 0;
+      if (isTimerRunning) timerMalas.current++;
+      const reachedTarget = sameMantra && completedToday % targetMalas === 0;
+      const stopTimer = isTimerRunning && timerMalas.current >= targetMalas;
       setCompletedMalasInSession(nextCompleted);
 
       // Play triumphant sacred temple Shankh (Conch Horn)
@@ -350,13 +405,13 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       // Automatically preserve japa session in Sadhana History Journal
       try {
         sadhanaHistoryManager.saveSession({
-          mantraId: mantra.id,
-          mantraName: localize(mantra.name),
+          mantraId: malaOwner.current ?? 'mixed-or-unknown',
+          mantraName: malaOwner.current ? localize(mantra.name) : (isHindi ? 'मिश्रित या अपुष्ट मंत्र' : 'Mixed or unconfirmed mantra'),
           beadsCount: 108,
           malasCount: 1,
           targetMalas: targetMalas,
-          completed: nextCompleted >= targetMalas,
-          durationMinutes: 10,
+          completed: reachedTarget,
+          durationMinutes: malaStartedAt.current === null ? 0 : Math.floor((performance.now() - malaStartedAt.current) / 60000),
           sankalpPlan: targetMalas > 1 ? `${targetMalas} माला संकल्प` : (isHindi ? 'दैनिक नित्य नियम' : 'Daily Routine'),
           deityName: mantra.category
         });
@@ -366,7 +421,8 @@ export const JaapPage: React.FC<JaapPageProps> = ({
 
       // Royal Golden Confetti
       confetti({
-        particleCount: 160,
+        particleCount: 48,
+        disableForReducedMotion: true,
         spread: 90,
         origin: { y: 0.6 },
         colors: ['#ea580c', '#f59e0b', '#fbbf24', '#ffffff', '#10b981']
@@ -377,13 +433,15 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         ? `🔱 बधाई! माला ${nextCompleted} पूर्ण हुई • पावन शंखनाद!`
         : `🔱 Mala ${nextCompleted} Completed • Sacred Conch Blast!`;
       setMalaCompletionBanner(bannerMsg);
-      setTimeout(() => setMalaCompletionBanner(null), 4500);
+      clearCelebrations();
+      bannerTimer.current = window.setTimeout(() => setMalaCompletionBanner(null), 4500);
 
       // Pause auto-jaap immediately when target mala(s) complete (after Shankh plays)
-      if (nextCompleted >= targetMalas) {
+      if (stopTimer) setIsTimerRunning(false);
+      if (reachedTarget) {
         setIsTimerRunning(false);
-        setTimeout(() => {
-          setShowCertificateModal(true);
+        certificateTimer.current = window.setTimeout(() => {
+          if (malaOwner.current === mantra.id && sadhanaHistoryManager.getTodayMantraMalas(mantra.id) > 0) setShowCertificateModal(true);
         }, 1400);
       }
     } else {
@@ -406,24 +464,10 @@ export const JaapPage: React.FC<JaapPageProps> = ({
     }
   };
 
-  // Instant Touch / Click Dispatcher
-  const handleCentralAction = (e: React.TouchEvent | React.MouseEvent) => {
-    const now = Date.now();
-    if (e.type === 'touchstart') {
-      lastTouchTimeRef.current = now;
-      if (countingMode === 'tap') {
-        incrementCount();
-      } else if (countingMode === 'timer') {
-        handleToggleAutoTimer();
-      }
-    } else if (e.type === 'click') {
-      if (now - lastTouchTimeRef.current < 400) return;
-      if (countingMode === 'tap') {
-        incrementCount();
-      } else if (countingMode === 'timer') {
-        handleToggleAutoTimer();
-      }
-    }
+  // One activation per completed tap. A scroll or cancelled touch must not count.
+  const handleCentralAction = () => {
+    if (countingMode === 'tap') incrementCount();
+    else if (countingMode === 'timer') handleToggleAutoTimer();
   };
 
   // Synchronized Timer Mode Loop:
@@ -501,6 +545,9 @@ export const JaapPage: React.FC<JaapPageProps> = ({
   };
 
   const confirmResetSession = () => {
+    clearCelebrations();
+    setMalaCompletionBanner(null);
+    malaStartedAt.current = null;
     setShowResetConfirm(false);
     setIsTimerRunning(false);
     setCurrentBead(0);
@@ -517,7 +564,30 @@ export const JaapPage: React.FC<JaapPageProps> = ({
 
   const [selectedDurationDays, setSelectedDurationDays] = useState<number>(0);
 
+  const option = plan.sadhanaPlanGuide.durationOptions.find(o => o.days === selectedDurationDays);
+  const dailyMalas = option?.malasPerDay ?? 1;
+  const dailyLabel = isHindi ? `नित्य ${dailyMalas * 108} जप (${dailyMalas} माला)` : `Daily: ${dailyMalas * 108} chants (${dailyMalas} mala)`;
   const handleStartPrimaryJaap = () => {
+    if (!option) return;
+    const mantraId = plan.primaryIshtMantra.mantraItem.id;
+    const active = sadhanaHistoryManager.getActiveSankalp();
+    const resume = active?.status === 'active' && active.mantraId === mantraId &&
+      active.targetDays === option.days && active.dailyTargetMalas === option.malasPerDay;
+    if (!resume) {
+      if (active && active.status !== 'completed' && !window.confirm(isHindi
+        ? 'नया संकल्प शुरू करने पर पुराने संकल्प की प्रगति बदल जाएगी। जारी रखें?'
+        : 'Replace your current plan and its progress?')) return;
+      try {
+        sadhanaHistoryManager.setActiveSankalp({
+          planName: option.labelHi, targetDays: option.days, dailyTargetMalas: option.malasPerDay,
+          mantraId, mantraName: plan.primaryIshtMantra.nameHi
+        });
+      } catch {
+        window.alert(isHindi ? 'संकल्प सेव नहीं हुआ। कृपया फोन में जगह जाँचें।' : 'Unable to save the plan. Check device storage.');
+        return;
+      }
+    }
+    onUpdateTargetMalas(option.malasPerDay);
     onSelectMantra?.(plan.primaryIshtMantra.mantraItem);
     onSetHasChosenMantra?.(true);
     setIsSelectingSadhana(false);
@@ -586,7 +656,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
               ⭐ {isHindi ? 'आपका 1 मुख्य नित्य इष्ट मंत्र' : 'Your 1 Primary Isht Mantra'}
             </span>
             <span className="text-xs font-black text-orange-900 font-mono">
-              {plan.primaryIshtMantra.dailyTargetCount}
+              {dailyLabel}
             </span>
           </div>
 
@@ -638,7 +708,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
             <div className="grid grid-cols-2 gap-1.5 pt-1 border-t border-orange-200/80 text-[11px]">
               <div className="bg-white/90 p-1.5 rounded-lg border border-purple-200">
                 <span className="font-black text-purple-950 block">🎯 {isHindi ? 'जप सीमा:' : 'Limit:'}</span>
-                <span className="font-bold text-purple-900">{plan.primaryIshtMantra.dailyTargetCount}</span>
+                <span className="font-bold text-purple-900">{dailyLabel}</span>
               </div>
               <div className="bg-white/90 p-1.5 rounded-lg border border-amber-300">
                 <span className="font-black text-amber-950 block">⏳ {isHindi ? 'अवधि:' : 'Duration:'}</span>
@@ -652,7 +722,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
             className="w-full py-3 rounded-2xl bg-gradient-to-r from-orange-600 via-amber-600 to-orange-600 text-white font-black text-sm shadow-md hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2"
           >
             <Play className="w-4 h-4 fill-current" />
-            <span>{isHindi ? 'यह मुख्य साधना अभी आरंभ करें (108 मणके)' : 'Start Chanting This Mantra'}</span>
+            <span>{isHindi ? `साधना आरंभ करें (${dailyMalas * 108} मणके)` : `Start chanting (${dailyMalas * 108} beads)`}</span>
           </button>
         </div>
 
@@ -704,12 +774,21 @@ export const JaapPage: React.FC<JaapPageProps> = ({
             </span>
           </div>
 
-          <div className="space-y-2 pt-1">
+          <div role="radiogroup" aria-label={isHindi ? "संकल्प अवधि" : "Plan duration"} className="space-y-2 pt-1">
             {plan.sadhanaPlanGuide.durationOptions.map((opt) => {
               const isSelected = selectedDurationDays === opt.days;
               return (
                 <div
                   key={opt.days}
+                  role="radio"
+                  tabIndex={0}
+                  aria-checked={isSelected}
+                  onKeyDown={event => {
+                    if (event.key === 'Enter' || event.key === ' ') {
+                      event.preventDefault();
+                      setSelectedDurationDays(opt.days);
+                    }
+                  }}
                   onClick={() => setSelectedDurationDays(opt.days)}
                   className={`p-3 rounded-2xl border-2 transition-all cursor-pointer ${
                     isSelected
@@ -948,7 +1027,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
           className="w-full mt-1.5 py-1.5 px-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-950 text-[11px] font-black flex items-center justify-between transition-colors cursor-pointer"
         >
           <span>
-            {isHindi ? 'लाभ, जप सीमा व विधि विवरण' : 'Benefits, Count Limit & Guidance'}
+            {isHindi ? 'उच्चारण अभ्यास, लाभ और विधि' : 'Benefits, Count Limit & Guidance'}
           </span>
           <ChevronDown className={`w-3.5 h-3.5 transition-transform ${showExtraGuidance ? 'rotate-180' : ''}`} />
         </button>
@@ -996,7 +1075,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
               <span>{isHindi ? 'सरल शुद्ध उच्चारण स्वरूप' : 'Easy Recitation Format'}</span>
             </span>
             <div className="flex items-center gap-1.5">
-              {onOpenPronunciationStudio && (
+              {showExtraGuidance && onOpenPronunciationStudio && (
                 <button
                   type="button"
                   onClick={() => onOpenPronunciationStudio(mantra)}
@@ -1033,7 +1112,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
                 className="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 hover:brightness-105 text-stone-950 font-black text-xs shadow-md flex items-center gap-1.5 active:scale-95 transition-all cursor-pointer ring-2 ring-amber-400/40"
               >
                 <span>🎙️</span>
-                <span>{isHindi ? 'इस मंत्र का AI उच्चारण जांचें (शुद्ध वाणी टेस्ट)' : 'Check Mantra Pronunciation with AI'}</span>
+                <span>{isHindi ? 'उच्चारण अभ्यास' : 'Pronunciation practice'}</span>
               </button>
             </div>
           )}
@@ -1303,7 +1382,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         <SiddhiCertificateModal
           userProfile={userProfile}
           mantra={mantra}
-          completedMalas={completedMalasInSession || targetMalas}
+          completedMalas={sadhanaHistoryManager.getTodayMantraMalas(mantra.id)}
           onClose={() => setShowCertificateModal(false)}
         />
       )}
@@ -1437,6 +1516,7 @@ export const JaapPage: React.FC<JaapPageProps> = ({
                 type="button"
                 onClick={() => {
                   setShowAutoStartConfirm(false);
+                  timerMalas.current = 0;
                   setIsTimerRunning(true);
                 }}
                 className="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-600 text-white font-black text-xs shadow-md"

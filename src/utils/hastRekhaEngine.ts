@@ -430,7 +430,7 @@ export function analyzeHands(
   const dobStr = (userProfile?.dob || (userProfile as any)?.birthDate || '').trim();
   const hasDob = Boolean(dobStr);
   const birthTimeStr = userProfile?.birthTime?.trim() || '';
-  const birthPlaceStr = userProfile?.birthPlace?.trim() || userProfile?.address?.trim() || '';
+  const birthPlaceStr = userProfile?.birthPlace?.trim() || '';
   const gender = userProfile?.gender || 'male';
 
   // 1. NEVER invent Lagna, Moolank or Bhagyank from image pixel signatures!

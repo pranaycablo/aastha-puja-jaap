@@ -1,0 +1,81 @@
+{
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_3",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 5,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "cb5aab08a8a8fdb7f288a441af46cd7d2dec9628aa8643543509abd20c6b76ad",
+      "originalSanskrit": "ॐ विशुद्धज्ञानदेहाय त्रिवेदीदिव्यचक्षुषे।\nश्रेयःप्राप्तिनिमित्ताय नमः सोमार्धधारिणे॥१॥",
+      "translatedMeaning": "विशुद्ध ज्ञान ही जिनका शरीर है, तीनों वेद जिनके दिव्य नेत्र हैं, और जो कल्याण प्राप्ति के हेतु हैं—उन अर्धचंद्रधारी भगवान शिव को नमस्कार है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "8ede777c9171d24e3a4cc222bf77efc05419b0c12d7c8b4d6c4732d761d67d37",
+      "originalSanskrit": "सर्वमेतद्विजानीयान्मन्त्राणामभिकीलकम्।\nसोऽपि क्षेममवाप्नोति सततं जाप्यतत्परः॥२॥",
+      "translatedMeaning": "जो मनुष्य इस सप्तशती के कीलक मन्त्र को समझकर नित्य जप करता है, वह संपूर्ण कल्याण और मोक्ष को प्राप्त कर लेता है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "3",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "494af6fe8152bce67569cf50f25ae3f0b3b89be5ad6813f175d3d51b46954b31",
+      "originalSanskrit": "सिद्धयन्त्युच्चाटनादीनि वस्तूनि सकलान्यपि।\nएतेन स्तुवतां देवीं स्तोत्रमात्रेण सिध्यति॥३॥",
+      "translatedMeaning": "अन्य किसी कठिन तंत्र-विधान के बिना, केवल इस स्तोत्र से देवी की स्तुति करने मात्र से ही साधक के समस्त मनोरथ सिद्ध हो जाते हैं।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "4",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "a6a0749370a90e961075798edc5568772f8b6232708d5d06d28be8a2e1f320fc",
+      "originalSanskrit": "न मन्त्रो नौषधं तत्र न किञ्चिदपि विद्यते।\nविना जाप्येन सिद्ध्येत सर्वमुच्चाटनादिकम्॥४॥",
+      "translatedMeaning": "इसमें किसी अन्य मन्त्र अथवा औषधि की आवश्यकता नहीं है; भगवती के पावन नाम के जप से ही संपूर्ण विघ्नों का उच्चाटन हो जाता है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_3",
+      "verseId": "5",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "929fdc6638700d47bc4596f0620dfb0d343a908c06ac433e17a5938acb62fda5",
+      "originalSanskrit": "ज्ञात्वा प्रारभ्य कुर्वीत न कुर्याद् ह्यविजानता।\nयः पार्थिवेन संसिद्धः स गच्छति परां गतिम्॥५॥",
+      "translatedMeaning": "जो इसके रहस्य को भली-भांति जानकर पाठ आरंभ करता है, उसका कल्याण होता है और वह परम गति (मोक्ष) को प्राप्त करता है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

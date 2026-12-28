@@ -6,6 +6,7 @@ import {
   DEFAULT_ONLINE_MANIFEST,
   AppVersionManifest
 } from '../config/updateConfig';
+import { resolveUpdateUrl } from '../config/buildChannel';
 
 export interface UpdateCheckResult {
   hasUpdate: boolean;
@@ -31,7 +32,7 @@ class UpdateEngine {
         if (status.connected) {
           this.checkIfOnlineAndTrigger();
         }
-      });
+      }).catch(() => {});
     } catch {
       // Browser fallback
       if (typeof window !== 'undefined') {
@@ -42,8 +43,13 @@ class UpdateEngine {
     }
   }
 
-  onUpdateAvailable(cb: UpdateCallback) {
-    this.listeners.push(cb);
+  onUpdateAvailable(cb: UpdateCallback): () => void {
+    if (!this.listeners.includes(cb)) {
+      this.listeners.push(cb);
+    }
+    return () => {
+      this.listeners = this.listeners.filter((fn) => fn !== cb);
+    };
   }
 
   private async checkIfOnlineAndTrigger() {
@@ -101,13 +107,16 @@ class UpdateEngine {
 
       // Fetch remote manifest with cache-buster
       const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 4000);
-
-      const response = await fetch(`${UPDATE_MANIFEST_URL}?t=${Date.now()}`, {
-        signal: controller.signal,
-        headers: { 'Cache-Control': 'no-cache' }
-      });
-      clearTimeout(timeoutId);
+      const timeoutId = setTimeout(() => controller.abort(), 5000);
+      let response: Response;
+      try {
+        response = await fetch(`${UPDATE_MANIFEST_URL}?t=${Date.now()}`, {
+          signal: controller.signal,
+          cache: 'no-store'
+        });
+      } finally {
+        clearTimeout(timeoutId);
+      }
 
       let manifest: AppVersionManifest;
       if (response.ok) {
@@ -139,7 +148,7 @@ class UpdateEngine {
    * Download and launch update
    */
   async startUpdate(manifest: AppVersionManifest): Promise<void> {
-    const targetUrl = manifest.apkDownloadUrl || manifest.playStoreUrl;
+    const targetUrl = resolveUpdateUrl(manifest);
     try {
       await Browser.open({ url: targetUrl });
     } catch {

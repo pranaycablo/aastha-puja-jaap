@@ -329,7 +329,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
         <div className="grid grid-cols-3 gap-2 text-center text-xs">
           <div className="p-2 rounded-xl bg-white/80 border border-orange-200">
             <span className="text-xs text-gray-500 font-bold block">{language === 'hi' ? 'दैनिक लक्ष्य' : 'Target'}</span>
-            <span className="font-black text-orange-950">{userProfile.dailyTargetMalas || targetMalas} {language === 'hi' ? 'माला' : 'Malas'}</span>
+            <span className="font-black text-orange-950">{targetMalas} {language === 'hi' ? 'माला' : 'Malas'}</span>
           </div>
           <div className="p-2 rounded-xl bg-white/80 border border-orange-200">
             <span className="text-xs text-gray-500 font-bold block">{language === 'hi' ? 'साधना स्तर' : 'Level'}</span>

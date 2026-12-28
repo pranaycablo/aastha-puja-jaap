@@ -53,7 +53,9 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-md animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] flex items-center justify-center p-2 sm:p-4 bg-black/80 animate-fadeIn">
       <div className="relative w-full max-w-2xl bg-gradient-to-b from-[#FFFDF9] via-[#FFF9EE] to-[#FFF5E5] rounded-3xl shadow-2xl border-2 border-amber-400 h-full flex flex-col overflow-hidden text-stone-900">
         
         {/* HEADER */}
@@ -76,7 +78,8 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 active:scale-95 flex items-center justify-center text-white transition-all cursor-pointer"
+            aria-label="Close"
+            className="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 active:scale-95 flex items-center justify-center text-white transition-all cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -347,7 +350,7 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
         {/* FOOTER */}
         <div className="px-4 py-2.5 pb-16 bg-amber-100/70 border-t border-amber-300/80 flex items-center justify-between text-[11px] text-amber-950 font-bold shrink-0">
           <span>💎 प्रामाणिक वैदिक रत्न विज्ञान</span>
-          <span>आस्था पूजा व जाप</span>
+          <span>आस्था : पूजा जाप</span>
         </div>
       </div>
     </div>

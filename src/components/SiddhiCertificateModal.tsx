@@ -24,12 +24,15 @@ export const SiddhiCertificateModal: React.FC<SiddhiCertificateModalProps> = ({
   const deityLabel = deity?.label ? deity.label.split('(')[0].trim() : (lang === 'hi' ? 'भगवान शिव' : 'Lord Shiva');
 
   const currentDate = new Date().toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-US', {
+    timeZone: 'Asia/Kolkata',
     day: 'numeric',
     month: 'long',
     year: 'numeric'
   });
 
   const [copiedMsg, setCopiedMsg] = useState<string>('');
+
+  if (!Number.isSafeInteger(completedMalas) || completedMalas < 1) return null;
 
   const handleShare = () => {
     const text = lang === 'hi'

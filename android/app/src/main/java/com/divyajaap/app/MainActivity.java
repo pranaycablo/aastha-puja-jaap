@@ -56,6 +56,7 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(WidgetPinPlugin.class);
         registerPlugin(SecurityGuardPlugin.class);
         registerPlugin(PlayBillingPlugin.class);
+        registerPlugin(LocalReadingPlugin.class);
         super.onCreate(savedInstanceState);
 
         // Enforce reliable inset padding for API 24-36 (mandatory edge-to-edge on Android 15/16)

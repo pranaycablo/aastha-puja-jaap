@@ -1,0 +1,81 @@
+{
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_4",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 5,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_4",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "64cb0ad2b17e9f04fca0766b553491831fc17c5b98fbbcfc37c6e36e0e22f302",
+      "originalSanskrit": "ॐ नमश्चण्डिकायै।\nमार्कण्डेय उवाच -\nसावर्णिः सूर्यतनयो यो मनुः कथ्यतेऽष्टमः।\nनिशामय तदुत्पत्तिं विस्तराद् गदतो मम॥१॥",
+      "translatedMeaning": "मार्कण्डेय जी बोले: सूर्यपुत्र सावर्णि जो आठवें मनु कहे जाते हैं, उनकी उत्पत्ति की पावन कथा का विस्तारपूर्वक मुझसे श्रवण करो।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_4",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "925a6cb3864b6062d894c8bb4a08494d9fa833e7cfa324740a814ef83fc098a6",
+      "originalSanskrit": "महामायाप्रभावेण यथा मन्वन्तराधिपः।\nस बभूव महाभागः सावर्णिस्तनयो रवेः॥२॥",
+      "translatedMeaning": "महामाया भगवती की असीम कृपा से वे महाभाग सावर्णि किस प्रकार मन्वन्तर के अधिपति बने, वह दिव्य इतिहास सुनो।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_4",
+      "verseId": "3",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "2f13eac69bcd2297f05eae2cd045dc2971eec92a96361b9a079899a5dd371973",
+      "originalSanskrit": "स्वारोचिषेऽन्तरे पूर्वं चैत्रवंशसमुद्भवः।\nसुरथो नाम राजाभूत्समस्ते क्षितिमण्डले॥३॥",
+      "translatedMeaning": "पूर्वकाल में स्वारोचिष मन्वन्तर में चैत्र वंश में उत्पन्न राजा सुरथ नाम के चक्रवर्ती सम्राट संपूर्ण पृथ्वी पर राज्य करते थे।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_4",
+      "verseId": "4",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "0205907f76a9a091b97516f92581b59723fc27a01d0e11781706000192956ebb",
+      "originalSanskrit": "तस्य पालयतः सम्यक् प्रजाः पुत्रानिवौरसान्।\nबभूवुः शत्रवो भूपाः कोलाविध्वंसिनस्तदा॥४॥",
+      "translatedMeaning": "वे राजा अपनी प्रजा का अपने औरस पुत्रों के समान धर्मपूर्वक पालन करते थे; किंतु दुष्ट शत्रुओं ने उनके राज्य पर आक्रमण कर दिया।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "durga_saptashati",
+      "chapterId": "chapter_4",
+      "verseId": "5",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "b35fb1b3a533182325bcebaf91fec84986d7b7b46d715a68986610eee7c0ce7d",
+      "originalSanskrit": "ततस्तौ सहितौ विप्र प्रणिपत्य कृतानुकौ।\nजग्मतुस्तस्य मुनेराश्रमं मेधसः शुभम्॥५॥",
+      "translatedMeaning": "तब राजा सुरथ और समाधि नामक वैश्य दोनों शोकग्रस्त होकर मेधा मुनि के पावन आश्रम में शरण लेने पहुँचे।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

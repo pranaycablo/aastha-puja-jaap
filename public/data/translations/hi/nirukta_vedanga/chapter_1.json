@@ -1,0 +1,25 @@
+{
+  "bookId": "nirukta_vedanga",
+  "chapterId": "chapter_1",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "nirukta_vedanga",
+      "chapterId": "chapter_1",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "aba8fba17b00885e2189443723cbcb0bb843ae458b931b33f125599359354bb4",
+      "originalSanskrit": "स्थाणुरयं भारहारः किलाभूदधीत्य वेदं न विजानाति योऽर्थम्।",
+      "translatedMeaning": "जो वेद को केवल रटता है पर उसका अर्थ नहीं जानता, वह भार ढोने वाले वृक्ष के समान है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

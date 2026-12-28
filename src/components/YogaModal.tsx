@@ -5,25 +5,50 @@ import { YOGA_PLANS, YogaPlanItem } from '../data/yogaData';
 import { useAppLanguage } from '../contexts/LanguageContext';
 import { AdMobNativeCard } from './AdMobNativeCard';
 
+const getAsanaPoseVisual = (name: string): { emoji: string; badge: string; grad: string } => {
+  const n = name.toLowerCase();
+  if (n.includes('मुद्रा') || n.includes('mudra')) return { emoji: '👌', badge: 'मुद्रा', grad: 'from-amber-100 to-orange-200' };
+  if (n.includes('प्राणायाम') || n.includes('pranayama') || n.includes('नाड़ी')) return { emoji: '🌬️', badge: 'प्राणायाम', grad: 'from-sky-100 to-cyan-200' };
+  if (n.includes('सूर्य') || n.includes('surya')) return { emoji: '☀️', badge: 'सूर्य नमस्कार', grad: 'from-yellow-100 to-amber-200' };
+  if (n.includes('त्राटक') || n.includes('trataka')) return { emoji: '🕯️', badge: 'त्राटक', grad: 'from-orange-100 to-rose-200' };
+  if (n.includes('बकासन') || n.includes('गरुड़ासन') || n.includes('वृक्षासन') || n.includes('उत्कटासन')) return { emoji: '🧘', badge: 'संतुलन आसन', grad: 'from-emerald-100 to-teal-200' };
+  if (n.includes('सिंहासन') || n.includes('सिंहगर्जना')) return { emoji: '🦁', badge: 'कंठ आसन', grad: 'from-amber-100 to-red-200' };
+  return { emoji: '🪷', badge: 'योगासन', grad: 'from-orange-100 to-amber-200' };
+};
+
 const AsanaSymbolicSvg: React.FC<{
   src: string;
   alt: string;
+  titleText: string;
   onZoom: () => void;
-}> = ({ src, alt, onZoom }) => {
+}> = ({ src, alt, titleText, onZoom }) => {
+  const [imgFailed, setImgFailed] = useState(false);
+  const pose = getAsanaPoseVisual(alt);
   return (
     <button
       type="button"
       onClick={onZoom}
-      className="relative group shrink-0 cursor-pointer focus:outline-none"
-      title="बड़ा देखने के लिए क्लिक करें"
+      className={`relative group shrink-0 cursor-pointer focus:outline-none w-20 h-20 sm:w-24 sm:h-24 rounded-2xl border-2 border-amber-300 shadow-sm bg-gradient-to-br ${pose.grad} flex flex-col items-center justify-center overflow-hidden`}
+      title={titleText}
     >
-      <img
-        src={src}
-        alt={alt}
-        className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl object-cover border-2 border-amber-300 shadow-sm bg-amber-50 group-hover:scale-105 transition-transform"
-        loading="lazy"
-      />
-      <span className="absolute bottom-1 right-1 bg-black/65 text-white text-[9px] px-1.5 py-0.5 rounded-full opacity-90">
+      {!imgFailed ? (
+        <img
+          src={src}
+          alt={alt}
+          onError={() => setImgFailed(true)}
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform"
+          loading="lazy"
+        />
+      ) : (
+        <div className="flex flex-col items-center justify-center p-1 text-center">
+          <span className="text-3xl leading-none">{pose.emoji}</span>
+          <span className="text-[10px] font-black text-amber-950 mt-1">{pose.badge}</span>
+        </div>
+      )}
+      <span className="absolute top-1 left-1 bg-white/90 text-amber-950 text-[10px] font-black px-1.5 py-0.5 rounded-full shadow-xs">
+        {pose.emoji} {pose.badge}
+      </span>
+      <span className="absolute bottom-1 right-1 bg-black/65 text-white text-[10px] px-1.5 py-0.5 rounded-full opacity-90">
         🔍
       </span>
     </button>
@@ -58,10 +83,12 @@ export const YogaModal: React.FC<YogaModalProps> = ({
   });
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] bg-[#FFFDF9] flex flex-col w-full h-full pb-4 overflow-hidden animate-fadeIn">
       <div className="w-full h-full flex flex-col overflow-hidden">
         {/* Header */}
-        <div className="bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] border-b-2 border-amber-400/90 text-white px-4 py-3 flex items-center justify-between shrink-0">
+        <div className="bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] border-b-2 border-amber-400/90 text-white px-4 py-2.5 pt-[max(0.6rem,env(safe-area-inset-top,0px))] flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2">
             <Sun className="w-5 h-5 text-yellow-200" />
             <div>
@@ -73,7 +100,8 @@ export const YogaModal: React.FC<YogaModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="p-1.5 rounded-full bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
+            aria-label="Close"
+            className="p-1.5 rounded-full bg-white/15 hover:bg-white/25 transition-colors cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -95,6 +123,23 @@ export const YogaModal: React.FC<YogaModalProps> = ({
 
         {/* Yoga Cards */}
         <div className="p-3 overflow-y-auto space-y-2.5 flex-1">
+          {filtered.length === 0 ? (
+            <div className="text-center py-10 px-4 bg-amber-50/70 rounded-2xl border border-amber-200 space-y-2">
+              <p className="text-sm font-black text-amber-950">
+                {localize('कोई आसन नहीं मिला', 'No yoga pose found')}
+              </p>
+              <p className="text-xs text-stone-600">
+                {localize('कृपया दूसरा शब्द लिखकर खोजें।', 'Please try another keyword.')}
+              </p>
+              <button
+                type="button"
+                onClick={() => setSearch('')}
+                className="px-4 py-1.5 rounded-xl bg-orange-600 text-white text-xs font-bold cursor-pointer"
+              >
+                {localize('सभी आसन दिखाएं', 'Show All Poses')}
+              </button>
+            </div>
+          ) : null}
           {filtered.map((item, idx) => (
             <React.Fragment key={item.id}>
             <div
@@ -104,6 +149,7 @@ export const YogaModal: React.FC<YogaModalProps> = ({
                 <AsanaSymbolicSvg
                   src={item.imageUrl}
                   alt={localize(item.asanaNameHi)}
+                  titleText={localize('बड़ा देखने के लिए क्लिक करें', 'Tap to zoom')}
                   onZoom={() => setZoomedItem(item)}
                 />
                 <div className="flex-1 min-w-0">
@@ -144,7 +190,7 @@ export const YogaModal: React.FC<YogaModalProps> = ({
       {/* Fullscreen Image Lightbox with Step-by-Step Guide */}
       {zoomedItem && (
         <div
-          className="fixed inset-0 z-[60] bg-black/85 backdrop-blur-sm flex flex-col items-center justify-center p-4 animate-fadeIn"
+          className="fixed inset-0 z-[110] bg-black/85 flex flex-col items-center justify-center p-4 animate-fadeIn"
           onClick={() => setZoomedItem(null)}
         >
           <div
@@ -154,6 +200,7 @@ export const YogaModal: React.FC<YogaModalProps> = ({
             <button
               type="button"
               onClick={() => setZoomedItem(null)}
+              aria-label="Close"
               className="absolute top-2 right-2 w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center shadow-lg hover:bg-orange-700 cursor-pointer z-10"
             >
               <X className="w-4 h-4" />

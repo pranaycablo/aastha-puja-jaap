@@ -3,6 +3,7 @@ import { X, Calendar, Clock, Flame, CheckCircle2, Award, Sparkles, TrendingUp, R
 import { sadhanaHistoryManager, JapaHistoryEntry, ActiveSankalp } from '../utils/sadhanaHistoryManager';
 import { UserProfile, LanguageCode } from '../types';
 import { AdMobNativeCard } from './AdMobNativeCard';
+import { setSecureJson } from '../utils/secureStorage';
 
 interface SadhanaHistoryModalProps {
   isOpen: boolean;
@@ -51,9 +52,6 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
         userProfile,
         japaHistory: history,
         activeSankalp,
-        unlockedTiers: localStorage.getItem('divya_jaap_unlocked_tiers')
-          ? JSON.parse(localStorage.getItem('divya_jaap_unlocked_tiers')!)
-          : {},
         bookmarks: localStorage.getItem('aastha_scripture_bookmarks')
           ? JSON.parse(localStorage.getItem('aastha_scripture_bookmarks')!)
           : []
@@ -89,16 +87,13 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
         }
 
         if (parsed.userProfile) {
-          localStorage.setItem('aastha_user_profile_v2', JSON.stringify(parsed.userProfile));
+          setSecureJson('divya_jaap_profile', parsed.userProfile);
         }
         if (parsed.japaHistory) {
           localStorage.setItem('aastha_japa_history_records_v1', JSON.stringify(parsed.japaHistory));
         }
         if (parsed.activeSankalp) {
           localStorage.setItem('aastha_active_sankalp_plan_v1', JSON.stringify(parsed.activeSankalp));
-        }
-        if (parsed.unlockedTiers) {
-          localStorage.setItem('divya_jaap_unlocked_tiers', JSON.stringify(parsed.unlockedTiers));
         }
         if (parsed.bookmarks) {
           localStorage.setItem('aastha_scripture_bookmarks', JSON.stringify(parsed.bookmarks));
@@ -119,7 +114,9 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/70 backdrop-blur-md animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] flex items-center justify-center p-3 pb-6 sm:p-4 bg-black/70 animate-fadeIn">
       <div className="relative w-full max-w-lg bg-gradient-to-b from-[#180A2D] via-[#100620] to-[#0A0414] text-white rounded-3xl border border-amber-500/30 shadow-2xl overflow-hidden flex flex-col h-full">
         
         {/* Modal Top Header */}
@@ -332,8 +329,11 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                   <ul className="list-disc pl-4 space-y-0.5 text-[11px] text-amber-200/80">
                     <li>{isHi ? 'आपकी प्रोफ़ाइल (नाम, जन्म विवरण, इष्टदेव)' : 'Your Profile and Isht Devta'}</li>
                     <li>{isHi ? 'समस्त जाप सत्र एवं कुल माला संख्या' : 'All Chanting sessions and total malas'}</li>
-                    <li>{isHi ? 'अनलॉक कुण्डली व अंक ज्योतिष रिपोर्ट्स' : 'Unlocked Reports and Scripture Bookmarks'}</li>
+                    <li>{isHi ? 'ग्रंथ बुकमार्क व पठन प्रगति' : 'Scripture Bookmarks & Reading Progress'}</li>
                   </ul>
+                  <p className="text-[10px] text-amber-300/70 pt-1">
+                    {isHi ? 'नोट: बैकअप फाइल में आपका प्रोफ़ाइल डेटा होता है; इसे सार्वजनिक रूप से साझा न करें।' : 'Note: Backup contains your profile data; do not share it publicly.'}
+                  </p>
                 </div>
 
                 {backupStatus && (
@@ -370,6 +370,30 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                     className="hidden"
                   />
                 </div>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    const ok = window.confirm(
+                      isHi
+                        ? 'क्या आप वाकई अपना व्यक्तिगत प्रोफ़ाइल डेटा, जाप इतिहास और बुकमार्क मिटाना चाहते हैं? यह क्रिया वापस नहीं होगी।'
+                        : 'Are you sure you want to delete your personal profile, chanting history, and bookmarks? This cannot be undone.'
+                    );
+                    if (!ok) return;
+                    try {
+                      localStorage.removeItem('divya_jaap_profile');
+                      localStorage.removeItem('aastha_user_profile_v2');
+                      localStorage.removeItem('aastha_japa_history_records_v1');
+                      localStorage.removeItem('aastha_active_sankalp_plan_v1');
+                      localStorage.removeItem('aastha_scripture_bookmarks');
+                      localStorage.removeItem('divya_jaap_ad_free_pass');
+                    } catch {}
+                    window.location.reload();
+                  }}
+                  className="w-full py-2 px-3 rounded-xl bg-red-950/60 hover:bg-red-900/70 text-red-200 font-bold text-[11px] border border-red-500/40 active:scale-95 transition-all cursor-pointer"
+                >
+                  {isHi ? '🗑️ मेरा व्यक्तिगत डेटा मिटाएं (Clear Personal Data)' : '🗑️ Clear Personal Data'}
+                </button>
               </div>
             </div>
           )}
@@ -457,7 +481,7 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
 
                   <div className="grid grid-cols-2 gap-2 text-xs pt-1">
                     <div className="p-2.5 rounded-xl bg-black/30 border border-white/5">
-                      <span className="text-xs text-amber-300/70 block">{isHi ? 'दैनिक लक्ष्य' : 'Daily Quota'}</span>
+                      <span className="text-xs text-amber-300/70 block">{isHi ? 'दैनिक लक्ष्य' : 'Daily Goal'}</span>
                       <span className="text-sm font-bold text-amber-200 font-mono">
                         {activeSankalp.dailyTargetMalas} {isHi ? 'माला / दिन' : 'malas/day'}
                       </span>
@@ -512,8 +536,11 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                   <ul className="list-disc pl-4 space-y-0.5 text-[11px] text-amber-200/80">
                     <li>{isHi ? 'आपकी प्रोफ़ाइल (नाम, जन्म विवरण, इष्टदेव)' : 'Your Profile and Isht Devta'}</li>
                     <li>{isHi ? 'समस्त जाप सत्र एवं कुल माला संख्या' : 'All Chanting sessions and total malas'}</li>
-                    <li>{isHi ? 'अनलॉक कुण्डली व अंक ज्योतिष रिपोर्ट्स' : 'Unlocked Reports and Scripture Bookmarks'}</li>
+                    <li>{isHi ? 'ग्रंथ बुकमार्क व पठन प्रगति' : 'Scripture Bookmarks & Reading Progress'}</li>
                   </ul>
+                  <p className="text-[10px] text-amber-300/70 pt-1">
+                    {isHi ? 'नोट: बैकअप फाइल में आपका प्रोफ़ाइल डेटा होता है; इसे सार्वजनिक रूप से साझा न करें।' : 'Note: Backup contains your profile data; do not share it publicly.'}
+                  </p>
                 </div>
 
                 {backupStatus && (
@@ -550,6 +577,30 @@ export const SadhanaHistoryModal: React.FC<SadhanaHistoryModalProps> = ({
                     className="hidden"
                   />
                 </div>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    const ok = window.confirm(
+                      isHi
+                        ? 'क्या आप वाकई अपना व्यक्तिगत प्रोफ़ाइल डेटा, जाप इतिहास और बुकमार्क मिटाना चाहते हैं? यह क्रिया वापस नहीं होगी।'
+                        : 'Are you sure you want to delete your personal profile, chanting history, and bookmarks? This cannot be undone.'
+                    );
+                    if (!ok) return;
+                    try {
+                      localStorage.removeItem('divya_jaap_profile');
+                      localStorage.removeItem('aastha_user_profile_v2');
+                      localStorage.removeItem('aastha_japa_history_records_v1');
+                      localStorage.removeItem('aastha_active_sankalp_plan_v1');
+                      localStorage.removeItem('aastha_scripture_bookmarks');
+                      localStorage.removeItem('divya_jaap_ad_free_pass');
+                    } catch {}
+                    window.location.reload();
+                  }}
+                  className="w-full py-2 px-3 rounded-xl bg-red-950/60 hover:bg-red-900/70 text-red-200 font-bold text-[11px] border border-red-500/40 active:scale-95 transition-all cursor-pointer"
+                >
+                  {isHi ? '🗑️ मेरा व्यक्तिगत डेटा मिटाएं (Clear Personal Data)' : '🗑️ Clear Personal Data'}
+                </button>
               </div>
             </div>
           )}

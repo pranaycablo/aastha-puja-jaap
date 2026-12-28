@@ -92,7 +92,7 @@ const DEV_TO_BN: Record<string, string> = {
   'प': 'প', 'फ': 'ফ', 'ब': 'ব', 'भ': 'ভ', 'म': 'ম',
   'य': 'য', 'र': 'র', 'ल': 'ল', 'व': 'ব', 'श': 'শ', 'ष': 'ষ', 'स': 'স', 'ह': 'হ',
   'ा': 'া', 'ि': 'ি', 'ी': 'ী', 'ु': 'ু', 'ू': 'ূ', 'ृ': 'ৃ', 'ॄ': 'ৄ', 'े': 'ে', 'ै': 'ৈ', 'ो': 'ো', 'ौ': 'ৌ',
-  '्': '্', 'ं': 'ং', 'ः': 'ঃ', 'ँ': 'ঁ', 'ऽ': 'ঽ',
+  '्': '্', 'ं': 'ং', 'ः': 'ঃ', 'ँ': 'ঁ', 'ऽ': 'ঽ', '़': '', 'ऑ': 'অ্যা', 'ॉ': '্যা', 'ॐ': 'ওঁ',
   '०': '০', '१': '১', '२': '২', '३': '৩', '४': '৪', '५': '৫', '६': '৬', '७': '৭', '८': '৮', '९': '৯',
   '।': '।', '॥': '॥'
 };
@@ -221,10 +221,10 @@ const BRAHMIC_OFFSETS: Partial<Record<AppLanguageId, number>> = {
 
 // Characters that exist in Devanagari but are absent or non-standard in some target Brahmic blocks
 const DEV_NORMALIZE_FOR_OFFSET: Record<string, string> = {
-  'ॐ': 'ओम',
+  'ॐ': 'ओम्',
   'ऋ': 'रि',
   'ॠ': 'री',
-  'ऌ': 'लृ',
+  'ऌ': 'लि',
   'ऍ': 'ए',
   'ऑ': 'ओ',
   'ॅ': 'े',
@@ -268,6 +268,12 @@ export function transliterateDevanagariByOffset(text: string, target: AppLanguag
         out += String.fromCharCode(0x0a02); // Gurmukhi Bindi
       } else if (target === 'pa' && code === 0x0937) {
         out += String.fromCharCode(0x0a36); // श equivalent in Gurmukhi
+      } else if (target === 'pa' && code === 0x0943) {
+        // Gurmukhi has no vocalic R matra (U+0A43 is unassigned); render as 'ਿ' (ri)
+        out += String.fromCharCode(0x0a30) + String.fromCharCode(0x0a3f);
+      } else if ((target === 'te' || target === 'ml') && code === 0x093c) {
+        // Skip nukta — unassigned in Telugu/Malayalam blocks
+        continue;
       } else {
         out += String.fromCharCode(code + offset);
       }
@@ -288,33 +294,49 @@ const DEV_TO_LATIN: Record<string, string> = {
   'य': 'y', 'र': 'r', 'ल': 'l', 'व': 'v', 'श': 'sh', 'ष': 'sh', 'स': 's', 'ह': 'h',
   'क्ष': 'ksh', 'त्र': 'tr', 'ज्ञ': 'gy', 'ॐ': 'Om',
   'ा': 'a', 'ि': 'i', 'ी': 'ee', 'ु': 'u', 'ू': 'oo', 'ृ': 'ri', 'े': 'e', 'ै': 'ai', 'ो': 'o', 'ौ': 'au',
-  '्': '', 'ं': 'm', 'ः': 'h', 'ँ': 'n', 'ऽ': "'", '़': '',
+  '्': '', 'ं': 'n', 'ः': 'h', 'ँ': 'n', 'ऽ': "'", '़': '',
   '०': '0', '१': '1', '२': '2', '३': '3', '४': '4', '५': '5', '६': '6', '७': '7', '८': '8', '९': '9',
   '।': '.', '॥': '||'
 };
 
+const LATIN_VOWELS = new Set(['अ', 'आ', 'इ', 'ई', 'उ', 'ऊ', 'ऋ', 'ए', 'ऐ', 'ओ', 'औ', 'ॐ']);
+const LATIN_MATRAS = new Set(['ा', 'ि', 'ी', 'ु', 'ू', 'ृ', 'े', 'ै', 'ो', 'ौ', '्']);
+const LATIN_LABIALS = new Set(['प', 'फ', 'ब', 'भ', 'म']);
+
 export function devanagariToLatin(text: string): string {
   if (!text) return '';
   let out = '';
-  const vowels = new Set(['अ', 'आ', 'इ', 'ई', 'उ', 'ऊ', 'ऋ', 'ए', 'ऐ', 'ओ', 'औ', 'ॐ']);
-  const matras = new Set(['ा', 'ि', 'ी', 'ु', 'ू', 'ृ', 'े', 'ै', 'ो', 'ौ', '्']);
   for (let i = 0; i < text.length; i++) {
     const ch = text[i];
     const next = text[i + 1];
+    const three = text.slice(i, i + 3);
+    if (three.length === 3 && DEV_TO_LATIN[three] !== undefined) {
+      out += DEV_TO_LATIN[three];
+      i += 2;
+      const after = text[i + 1];
+      if (after && !LATIN_MATRAS.has(after) && after !== '्' && /[\u0900-\u097F]/.test(after)) {
+        out += 'a';
+      }
+      continue;
+    }
     const two = ch + (next || '');
     if (DEV_TO_LATIN[two] !== undefined && two.length === 2) {
       out += DEV_TO_LATIN[two];
       i++;
       const after = text[i + 1];
-      if (!after || (!matras.has(after) && after !== '्' && /[\u0900-\u097F]/.test(after))) {
+      if (after && !LATIN_MATRAS.has(after) && after !== '्' && /[\u0900-\u097F]/.test(after)) {
         out += 'a';
       }
+      continue;
+    }
+    if (ch === 'ं') {
+      out += (next && LATIN_LABIALS.has(next)) ? 'm' : 'n';
       continue;
     }
     if (DEV_TO_LATIN[ch] !== undefined) {
       out += DEV_TO_LATIN[ch];
       const isConsonant = ch >= 'क' && ch <= 'ह';
-      if (isConsonant && (!next || (!matras.has(next) && !vowels.has(next) && /[\u0915-\u0939]/.test(next)))) {
+      if (isConsonant && next && !LATIN_MATRAS.has(next) && !LATIN_VOWELS.has(next) && /[\u0915-\u0939]/.test(next)) {
         out += 'a';
       }
     } else {
@@ -354,6 +376,95 @@ export function devanagariToAssamese(text: string): string {
   return out;
 }
 
+const HI_TO_EN_PHRASES: [RegExp, string][] = [
+  // Dates & Months
+  [/जनवरी/g, 'January'], [/फरवरी/g, 'February'], [/मार्च/g, 'March'], [/अप्रैल/g, 'April'],
+  [/मई/g, 'May'], [/जून/g, 'June'], [/जुलाई/g, 'July'], [/अगस्त/g, 'August'],
+  [/सितंबर|सितम्बर/g, 'September'], [/अक्टूबर/g, 'October'], [/नवंबर|नवम्बर/g, 'November'], [/दिसंबर|दिसम्बर/g, 'December'],
+  // Weekdays
+  [/रविवार/g, 'Sunday'], [/सोमवार/g, 'Monday'], [/मंगलवार/g, 'Tuesday'],
+  [/बुधवार/g, 'Wednesday'], [/गुरुवार|बृहस्पतिवार/g, 'Thursday'], [/शुक्रवार/g, 'Friday'], [/शनिवार/g, 'Saturday'],
+  // Compound colors MUST come BEFORE single color words!
+  [/विद्युत नीला/g, 'Electric Blue'], [/गहरा बैंगनी/g, 'Deep Purple'],
+  [/गहरा नीला/g, 'Deep Blue'], [/गहरा हरा/g, 'Forest Green'], [/गहरा लाल/g, 'Deep Red'], [/गहरा नारंगी/g, 'Deep Orange'],
+  [/हल्का नीला/g, 'Light Blue'], [/हल्का हरा/g, 'Light Green'], [/हल्का पीला/g, 'Light Yellow'], [/हल्का गुलाबी/g, 'Light Pink'], [/हल्की सफेद|हल्का सफेद/g, 'Off White'],
+  [/आसमानी नीला/g, 'Sky Blue'], [/मोती श्वेत|दूधिया सफेद/g, 'Pearl White'], [/चमकदार सफेद/g, 'Bright White'],
+  [/पन्ना हरा/g, 'Emerald Green'], [/हल्दी पीला/g, 'Turmeric Yellow'], [/सिंदूरी लाल/g, 'Vermilion Red'],
+  [/रक्षा रंग/g, 'Protection Color'], [/शुभ रंग/g, 'Lucky Color'],
+  [/स्लेटी/g, 'Slate'], [/जामुनी/g, 'Purple'], [/भूरा/g, 'Brown'], [/खाकी/g, 'Khaki'], [/क्रीम/g, 'Cream'],
+  [/पिस्ता/g, 'Pistachio'], [/तोतिया/g, 'Parrot Green'], [/मटमैला/g, 'Earth Brown'], [/फिरोजी/g, 'Turquoise'],
+  [/(?<![\u0900-\u097F])गहरा(?![\u0900-\u097F])/g, 'Deep'],
+  [/(?<![\u0900-\u097F])हल्का(?![\u0900-\u097F])/g, 'Light'],
+  [/(?<![\u0900-\u097F])रंग(?![\u0900-\u097F])/g, 'Color'],
+  // Standalone colors (boundary-safe so 'गहरा' never becomes 'gGreen' and 'अश्वेत' never becomes 'aWhite'!)
+  [/(?<![\u0900-\u097F])नीला(?![\u0900-\u097F])/g, 'Blue'],
+  [/(?<![\u0900-\u097F])लाल(?![\u0900-\u097F])/g, 'Red'],
+  [/(?<![\u0900-\u097F])हरा(?![\u0900-\u097F])/g, 'Green'],
+  [/(?<![\u0900-\u097F])हरे(?![\u0900-\u097F])/g, 'Green'],
+  [/(?<![\u0900-\u097F])पीला(?![\u0900-\u097F])/g, 'Yellow'],
+  [/(?<![\u0900-\u097F])पीले(?![\u0900-\u097F])/g, 'Yellow'],
+  [/(?<![\u0900-\u097F])(?:सफेद|श्वेत)(?![\u0900-\u097F])/g, 'White'],
+  [/(?<![\u0900-\u097F])केसरिया(?![\u0900-\u097F])/g, 'Saffron'],
+  [/(?<![\u0900-\u097F])गुलाबी(?![\u0900-\u097F])/g, 'Pink'],
+  [/(?<![\u0900-\u097F])बैंगनी(?![\u0900-\u097F])/g, 'Purple'],
+  [/(?<![\u0900-\u097F])काला(?![\u0900-\u097F])/g, 'Black'],
+  [/(?<![\u0900-\u097F])(?:सुनहरा|स्वर्णिम)(?![\u0900-\u097F])/g, 'Golden'],
+  [/(?<![\u0900-\u097F])नारंगी(?![\u0900-\u097F])/g, 'Orange'],
+  [/(?<![\u0900-\u097F])(?:सिल्वर|चांदी)(?![\u0900-\u097F])/g, 'Silver'],
+  // Core Astrology & UI Terms
+  [/पूर्ण पंचांग/g, 'Full Panchang'],
+  [/चन्द्र राशि|चंद्र राशि/g, 'Moon Sign'],
+  [/जन्म राशि/g, 'Birth Sign'],
+  [/नाम राशि/g, 'Name Sign'],
+  [/जन्म लग्न/g, 'Birth Ascendant'],
+  [/नवतारा चक्र/g, 'Navatara Chakra'],
+  [/शुभ प्रभाव/g, 'Auspicious'],
+  [/अति सतर्कता/g, 'High Caution'],
+  [/सामान्य सतर्कता/g, 'Normal Caution'],
+  [/मूलांक/g, 'Root No.'],
+  [/भाग्यांक/g, 'Destiny No.'],
+  [/(?<![\u0900-\u097F])नक्षत्र(?![\u0900-\u097F])/g, 'Nakshatra'],
+  [/(?<![\u0900-\u097F])स्वामी(?![\u0900-\u097F])/g, 'Lord'],
+  [/महादशा/g, 'Mahadasha'],
+  [/अंतरदशा/g, 'Antardasha'],
+  [/श्री शिव जी|भगवान शिव/g, 'Lord Shiva'],
+  [/श्री हनुमान जी|हनुमान जी/g, 'Lord Hanuman'],
+  [/श्री विष्णु मंगलाचरण/g, 'Lord Vishnu Mangalacharan'],
+  [/भगवान विष्णु|श्री विष्णु/g, 'Lord Vishnu'],
+  [/शिव पंचाक्षरी महामंत्र/g, 'Shiva Panchakshari Mahamantra'],
+  [/शनि देव|शनिदेव/g, 'Saturn'],
+  [/सूर्य देव|सूर्यदेव/g, 'Sun'],
+  [/चन्द्र देव|चंद्र देव/g, 'Moon'],
+  [/मंगल देव/g, 'Mars'],
+  [/बुध देव/g, 'Mercury'],
+  [/गुरु देव|बृहस्पति/g, 'Jupiter'],
+  [/शुक्र देव|शुक्राचार्य/g, 'Venus'],
+  [/राहु देव/g, 'Rahu'],
+  [/केतु देव/g, 'Ketu'],
+  [/महामंत्र/g, 'Mahamantra'],
+  [/(?<![\u0900-\u097F])(?:मंत्र|मन्त्र)(?![\u0900-\u097F])/g, 'Mantra'],
+  [/(?<![\u0900-\u097F])लग्न(?![\u0900-\u097F])/g, 'Ascendant'],
+  // 12 Zodiac Signs
+  [/मेष/g, 'Aries'], [/वृषभ/g, 'Taurus'], [/मिथुन/g, 'Gemini'], [/कर्क/g, 'Cancer'],
+  [/सिंह/g, 'Leo'], [/कन्या/g, 'Virgo'], [/तुला/g, 'Libra'], [/वृश्चिक/g, 'Scorpio'],
+  [/धनु/g, 'Sagittarius'], [/मकर/g, 'Capricorn'], [/कुंभ|कुम्भ/g, 'Aquarius'], [/मीन/g, 'Pisces'],
+  // Conjunction 'व' / 'एवं' and 'राशि योग'
+  [/राशि योग/g, 'Sign Harmony'],
+  [/(?<![\u0900-\u097F])(व|एवं)(?![\u0900-\u097F])/g, '&']
+];
+
+function applyCleanEnglishGlossary(text: string): string {
+  let out = text;
+  for (const [re, rep] of HI_TO_EN_PHRASES) {
+    out = out.replace(re, rep);
+  }
+  return out
+    .replace(/\b([A-Za-z]+)\s*\(\1\)/g, '$1')
+    .replace(/\s*&\s*/g, ' & ')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
 export function transliterateDevanagariForAppLang(text: string, preferredLang: AppLanguageId = 'hi'): string {
   if (!text) return '';
   switch (preferredLang) {
@@ -365,7 +476,7 @@ export function transliterateDevanagariForAppLang(text: string, preferredLang: A
     case 'kok':
       return text;
     case 'en':
-      return devanagariToLatin(text);
+      return devanagariToLatin(applyCleanEnglishGlossary(text));
     case 'bn':
       return hindiToBengaliMeaning(text);
     case 'as':
@@ -392,7 +503,7 @@ export function localizeText(
   const effectiveLang: AppLanguageId =
     preferredLang && preferredLang !== 'hi' ? preferredLang : baseLang === 'en' ? 'en' : 'hi';
   if (effectiveLang === 'en') {
-    return enText && enText.trim() ? enText : devanagariToLatin(hiText);
+    return enText && enText.trim() ? enText : devanagariToLatin(applyCleanEnglishGlossary(hiText));
   }
   return transliterateDevanagariForAppLang(hiText, effectiveLang);
 }
@@ -496,7 +607,7 @@ export function getSingleLanguageVerseContent(
       const mText = verse.hindi ? transliterateDevanagariByOffset(verse.hindi, targetId) : '';
       return {
         primaryText: mText && mText !== vText ? `${vText}\n\n${mText}` : vText,
-        languageTitle: `${meta?.nativeName || ''} পাঠ / अनुवाद`,
+        languageTitle: `${meta?.nativeName || 'Scripture'} / Meaning`,
         scriptFontClass: 'text-gray-950 font-semibold leading-relaxed'
       };
     }

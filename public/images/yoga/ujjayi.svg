@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A3412"/>
+      <stop offset="100%" stop-color="#431407"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="24" fill="url(#bg)"/>
+  <circle cx="120" cy="72" r="46" fill="#FDE68A" opacity="0.45"/>
+  <!-- Yoga Mat -->
+  <rect x="26" y="186" width="188" height="10" rx="5" fill="#D97706" opacity="0.45"/>
+
+    <circle cx="120" cy="74" r="11" fill="url(#body)"/>
+    <path d="M120,86 L120,136" stroke="url(#body)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M120,96 L94,122 L84,138" stroke="url(#body)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M120,96 L146,122 L156,138" stroke="url(#body)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M120,136 L90,152 L114,162" stroke="url(#body)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M120,136 L150,152 L126,162" stroke="url(#body)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <path d="M108,86 Q120,94 132,86" stroke="#0284C7" stroke-width="3" fill="none"/>
+
+
+  <text x="120" y="222" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#7C2D12">Ujjayi</text>
+</svg>

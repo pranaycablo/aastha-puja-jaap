@@ -172,24 +172,57 @@ export const FREE_SPIRITUAL_FEATURES = [
 /**
  * AASTHA : SANSTHA UPI & DAKSHINA CONFIGURATION
  */
+export const PLAY_CONSOLE_PDF_SKUS = {
+  basic_19: {
+    sku: 'aastha_pdf_basic_19',
+    priceInr: 19,
+    titleHi: 'सारांश PDF / एकल ग्रंथ निर्यात',
+    titleEn: 'Summary PDF / Single Granth Export'
+  },
+  detailed_54: {
+    sku: 'aastha_pdf_detailed_54',
+    priceInr: 54,
+    titleHi: 'विस्तृत कुण्डली / हस्तरेखा / अंक ज्ञान रिपोर्ट',
+    titleEn: 'Detailed Kundali / Palmistry / Numerology Report'
+  },
+  complete_94: {
+    sku: 'aastha_pdf_complete_94',
+    priceInr: 94,
+    titleHi: 'सम्पूर्ण महा-संहिता / जीवन रिपोर्ट',
+    titleEn: 'Complete Maha-Samhita / Full Life Report'
+  }
+} as const;
+
+export const SWACHHA_DAKSHINA_OPTIONS = [
+  { amount: 5, sku: 'aastha_dakshina_5', labelHi: '₹5', labelEn: '₹5', descHi: 'शुभ संकल्प', descEn: 'Goodwill offering' },
+  { amount: 11, sku: 'aastha_dakshina_11', labelHi: '₹11', labelEn: '₹11', descHi: 'स्वैच्छिक सहयोग', descEn: 'Voluntary support' },
+  { amount: 21, sku: 'aastha_dakshina_21', labelHi: '₹21', labelEn: '₹21', descHi: 'ग्रंथ संरक्षण सहयोग', descEn: 'Scripture preservation' },
+  { amount: 51, sku: 'aastha_dakshina_51', labelHi: '₹51', labelEn: '₹51', descHi: 'धर्मार्थ सेवा', descEn: 'Charitable seva' },
+  { amount: 111, sku: 'aastha_dakshina_111', labelHi: '₹111', labelEn: '₹111', descHi: 'विशेष धर्मार्थ सहयोग', descEn: 'Patron support' },
+  { amount: 551, sku: 'aastha_dakshina_551', labelHi: '₹551', labelEn: '₹551', descHi: 'महा-सेवा सहयोग', descEn: 'Grand seva offering' },
+  { amount: 1111, sku: 'aastha_dakshina_1111', labelHi: '₹1111', labelEn: '₹1111', descHi: 'परम आस्था सहयोग', descEn: 'Supreme patron offering' }
+] as const;
+
 export const SANSTHA_UPI_CONFIG = {
-  // Official App UPI ID (Navi Axis)
+  // Official App UPI ID (Navi Axis) — used strictly in direct channel builds only
   vpa: 'aasthapoojajap@naviaxis',
   payeeName: 'Aastha Pooja Jap',
   merchantCode: '0000',
   defaultDakshinaAmount: 11,
-  minDakshina: 1,
-  maxDakshina: 11,
+  minDakshina: 5,
+  maxDakshina: 1111,
   shastraMaryadaText:
-    'सनातन धर्म शास्त्र सम्मत मर्यादा: धार्मिक व पवित्र ग्रंथों, वेदों, उपनिषदों व पुराणों के ज्ञान को बिना गुरु/धर्म दक्षिणा ग्रहण करना अनुचित व अपूर्ण माना गया है। अतः मात्र ₹1 से ₹11 तक की स्वैच्छिक दक्षिणा समर्पित कर प्रभु कृपा व ग्रंथ की अधिकृत PDF प्राप्त करें।'
+    'ऐप में सभी पवित्र ग्रंथों का पाठ सदा निःशुल्क है। यदि आप स्वैच्छिक धर्मार्थ सहयोग करना चाहते हैं, तो अपनी इच्छानुसार ₹5 से ₹1111 की दक्षिणा अर्पित कर सकते हैं।'
 };
 
 export const DAKSHINA_TIER_OPTIONS = [
-  { amount: 1, label: '₹1 • शुभ संकल्प', desc: 'आरंभिक शुभ संकल्प दक्षिणा' },
-  { amount: 3, label: '₹3 • त्रिदेव दक्षिणा', desc: 'ब्रह्मा, विष्णु, महेश नमन' },
-  { amount: 5, label: '₹5 • पंचतत्व दक्षिणा', desc: 'पंचतत्व संतुलन दक्षिणा' },
-  { amount: 7, label: '₹7 • सप्तर्षि दक्षिणा', desc: 'सप्तर्षि ज्ञान आशीर्वाद' },
-  { amount: 11, label: '₹11 • एकादश रुद्र (अनुशंसित)', desc: 'सर्वाधिक लोकप्रिय व पूर्ण दक्षिणा' }
+  { amount: 5, label: '₹5 • शुभ संकल्प', desc: 'स्वैच्छिक शुभ सहयोग' },
+  { amount: 11, label: '₹11 • स्वैच्छिक सहयोग', desc: 'लोकप्रिय सहयोग राशि' },
+  { amount: 21, label: '₹21 • ग्रंथ संरक्षण', desc: 'डिजिटल ग्रंथ संधारण सहयोग' },
+  { amount: 51, label: '₹51 • धर्मार्थ सेवा', desc: 'सनातन सेवा सहयोग' },
+  { amount: 111, label: '₹111 • विशेष सहयोग', desc: 'विशेष धर्मार्थ सहयोग' },
+  { amount: 551, label: '₹551 • महा-सेवा सहयोग', desc: 'प्रमुख धर्मार्थ सेवा सहयोग' },
+  { amount: 1111, label: '₹1111 • परम आस्था सहयोग', desc: 'सर्वोच्च स्वैच्छिक सेवा सहयोग' }
 ];
 
 export function generateDynamicUpiQrUrl(
@@ -201,8 +234,7 @@ export function generateDynamicUpiQrUrl(
   const encodedNote = encodeURIComponent(transactionNote.slice(0, 50));
   const encodedName = encodeURIComponent(payeeName);
   const upiUrl = `upi://pay?pa=${vpa}&pn=${encodedName}&am=${amount.toFixed(2)}&cu=INR&tn=${encodedNote}`;
-  const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=8&data=${encodeURIComponent(upiUrl)}`;
-  return { upiUrl, qrImageUrl };
+  return { upiUrl, qrImageUrl: upiUrl };
 }
 
 /**

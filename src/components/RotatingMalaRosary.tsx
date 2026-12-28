@@ -6,7 +6,7 @@ interface RotatingMalaRosaryProps {
   completedMalas: number;
   targetMalas: number;
   beadType: MalaBeadVisualType;
-  onBeadTap: (e: React.TouchEvent | React.MouseEvent) => void;
+  onBeadTap: () => void;
   isAutoRunning?: boolean;
   isSpeaking?: boolean;
   mantraText?: string;
@@ -97,9 +97,15 @@ export const RotatingMalaRosary: React.FC<RotatingMalaRosaryProps> = React.memo(
     <div className="relative w-full max-w-[232px] sm:max-w-[276px] aspect-square mx-auto flex items-center justify-center select-none my-0">
       {/* Interactive touch/click surface covering entire rosary */}
       <div
-        onTouchStart={onBeadTap}
+        role="button"
+        tabIndex={0}
+        onKeyDown={event => {
+          if (event.key !== 'Enter' && event.key !== ' ') return;
+          event.preventDefault();
+          if (!event.repeat) onBeadTap();
+        }}
         onClick={onBeadTap}
-        className="absolute inset-0 z-20 cursor-pointer rounded-full active:scale-[0.98] transition-transform duration-75 flex items-center justify-center"
+        className="absolute inset-0 z-20 touch-manipulation cursor-pointer rounded-full active:scale-[0.98] transition-transform duration-75 flex items-center justify-center"
         title="स्पर्श करें या जाप आगे बढ़ाएं"
       >
         {/* Center Sacred Sanctum Dial */}

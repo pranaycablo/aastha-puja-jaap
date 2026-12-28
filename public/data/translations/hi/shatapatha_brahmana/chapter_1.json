@@ -1,0 +1,81 @@
+{
+  "bookId": "shatapatha_brahmana",
+  "chapterId": "chapter_1",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 5,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "shatapatha_brahmana",
+      "chapterId": "chapter_1",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "64f23a4fab1d7c18f2d9b0cc6e4febefa629f53b689a1267310d48c94598e1ff",
+      "originalSanskrit": "{{header | title = | author = | translator = | section = | previous = ब्राह्मण ४ | next = ब्राह्मण १ | year = | notes = }} १०.१.५॥",
+      "translatedMeaning": "{{हेडर | शीर्षक = | लेखक = | अनुवादक = | अनुभाग = | पिछला=ब्राह्मण4| अगला=ब्राह्मण1| वर्ष = | नोट्स = }} 10.1.5.",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "shatapatha_brahmana",
+      "chapterId": "chapter_1",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "e5fd53c7496da0638cf308cd57f7499a0db8abf965e941f7707b54e89d9e54b3",
+      "originalSanskrit": "सर्वे हैते यज्ञा योऽयमग्निश्चितः स यत्पशुमालभते तदग्न्याधेयमथ यदुखां सम्भरति तान्यग्न्याधेयहवींष्यथ यद्दीक्षते तदग्निहोत्रमथ यद्दीक्षितः समिधावादधाति ते अग्निहोत्राहुती - १०.१.५.१॥",
+      "translatedMeaning": "ये सब बलिदान हैं. यह अग्नि जिस प्राणी को प्राप्त करती है वह यज्ञ अग्नि है; जो भी कष्ट इससे संतुष्ट होता है, वह अग्नि में अर्पित किया गया बलिदान है; वह जो भी आरंभ करता है वह अग्निहोत्र है;",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "shatapatha_brahmana",
+      "chapterId": "chapter_1",
+      "verseId": "3",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "5d11752e9b8a4529627f5d815ecf27a19389a328fd03f89f1b44985803a49245",
+      "originalSanskrit": "ते वै सायंप्रातरादधाति सायंप्रातर्ह्यग्निहोत्राहुती जुह्वति समानेन मन्त्रेण समानेन हि मन्त्रेणाग्निहोत्राहुती जुह्वत्यथ यद्वनीवाहनं च भस्मनश्चाभ्यवहरणं तौ दर्शपूर्णमासावथ यद्गार्हपत्यं चिनोति तानि चातुर्मास्यान्यथ यदूर्ध्वं गार्हपत्यादा सर्वौषधात्ता इष्टयोऽथ यदूर्ध्वं सर्वौषधात्प्राचीनं चितिभ्यस्ते पशुबन्धा य एवैतेषु यज्ञेषु विष्णुक्रमास्ते विष्णुक्रमा यज्जप्यं तद्वात्सप्रम् - १०.१.५.२॥",
+      "translatedMeaning": "वे शाम और सुबह एक ही मंत्र के साथ अग्निहोत्र आहुतियां देते हैं, क्योंकि एक ही मंत्र के साथ वे अग्निहोत्र आहुतियां देते हैं, और जंगल की गाड़ी और राख की पेशकश, दोनों पूरे दर्शन महीने में करते हैं। जो सभी जड़ी-बूटियों से ऊपर है, आग से प्राचीन है, वह जानवरों का बंधन है, और इन बलिदानों में विष्णु का आदेश विष्णु का आदेश है, और जो जप किया जाना है वह वत्सप्र है।",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "shatapatha_brahmana",
+      "chapterId": "chapter_1",
+      "verseId": "4",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "5fce2595a0b237ba025e0bafd13ac85719ccf2aa8d6890cba7cabf6d38065b35",
+      "originalSanskrit": "सौम्योऽध्वरः प्रथमा चितिः यत्प्राचीनं सवेभ्यो राजसूयो द्वितीया वाजपेयस्तृतीयाश्वमेधश्चतुर्थ्यग्निसवः पञ्चमी यैश्चितं सामभिः परिगायति तन्महाव्रतमथ यत्तत्रोद्गातुः पुरस्ताज्जप्यं तच्छतरुद्रियं वसोर्धारा महदुक्थमथ यदूर्ध्वं सामभ्यः प्राचीनं वसोर्धारायै यदेव तत्र होतुः पुरस्ताज्जप्यं तत्तदथ यदूर्ध्वं वसोर्धारायै ते गृहमेधा एतावन्तो वै सर्वे यज्ञास्तानग्निनाऽऽप्नोति - १०.१.५.३॥",
+      "translatedMeaning": "सौम्य अध्वर प्रथम चिति, सर्वप्राचीन, राजसूय, द्वितीय वाजपेय, तृतीय अश्वमेध, चतुर्थ अग्नि सवा, पंचम महाव्रत है, जिसका जप सामस के समक्ष किया जाता है, जो वसु के सहयोग के लिए ऊपर है, गृह यज्ञ, इतने सारे, ये सभी यज्ञ अग्नि से प्राप्त होते हैं -",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    },
+    {
+      "bookId": "shatapatha_brahmana",
+      "chapterId": "chapter_1",
+      "verseId": "5",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "c7eeae58b823a98c3d70444e41749d933bfa5b9cf0c9a1bf34534b7f8e969b5c",
+      "originalSanskrit": "अथातो यज्ञवीर्याणामेव सायंप्रातर्ह वा अमुष्मिंलोकेऽग्निहोत्रहुदश्नाति तावतीह तस्मिन्यज्ञ ऊर्गर्धमासेऽर्धमासे दर्शपूर्णमासयाजी चतुर्षु चतुर्षु मासेषु चातुर्मास्ययाजी षट्सु षट्सु पशुबन्धयाजी संवत्सरे संवत्सरे सोमयाजी शते शते संवत्सरेष्वग्निचित्काममश्नाति कामं न तद्धैतद्यावच्छतं संवत्सरास्तावदमृतमनन्तमपर्यन्तं स सो हैतदेवं वेदैवं हैवास्यैतदमृतमनन्तमपर्यन्तं भवति तस्य यदपीषीकयेवोपहन्यात्तदेवास्यामृतमनन्तमपर्यन्तं भवति - १०.१.५.४॥",
+      "translatedMeaning": "इसलिए, शाम और सुबह यज्ञीय शक्तियों में, या इस संसार में, अग्निहोत्रहुदश्नाति तवतिहा तस्मिन्यज्ञ उर्र्गधामसे अर्धमसे दर्शपूर्णमास याजी चतुर्सु चातुर्मास चातुर्मास्य याजी छः छः पशुबंध याजी संवत्सरे संवत्सरे सोमयाजी सते शते संवत्सरेश्वाग्निचितकमश्नाति कामम न वह जो एक के लिए है सौ वर्ष अनंत तक अमृत के समान है; जो यह जानता है कि अनंत तक यही अमृत है; इस प्रकार यह अनंत तक उसका अमृत है;",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

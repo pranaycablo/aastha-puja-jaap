@@ -1,3 +1,5 @@
+import { Capacitor, registerPlugin } from '@capacitor/core';
+const reading = registerPlugin<{read(args: {text:string;lang:string;rate:number;pitch:number;volume:number}):Promise<void>;stop():Promise<void>}>('LocalReading');
 // High-reliability Authentic Voice Chanting Engine for Android WebView and Mobile Browsers
 // Provides real human-like vocal pronunciation for Vedic, Pauranik, and Custom user mantras.
 import { VoiceProfileId, VoiceProfileItem } from '../types';
@@ -272,6 +274,7 @@ export function calculateMantraRecommendedDuration(rawText: string, speedModifie
 }
 
 class TTSEngine {
+  private generation = 0;
   private synth: SpeechSynthesis | null = null;
   private voices: SpeechSynthesisVoice[] = [];
   private fallbackTimer: NodeJS.Timeout | null = null;
@@ -423,7 +426,7 @@ class TTSEngine {
       rate?: number;
       pitch?: number;
       voiceProfileId?: VoiceProfileId;
-      lang?: 'hi' | 'en';
+      lang?: string;
       isShlokaChant?: boolean;
       isCustom?: boolean;
       withDevotionalMusic?: boolean;
@@ -433,7 +436,19 @@ class TTSEngine {
       onError?: (err: any) => void;
     } = {}
   ): void {
-    // If devotional background music is requested, play sacred tanpura/dhun safely
+    this.stop();
+    const id = this.generation;
+    const lang = options.lang || 'hi';
+    const args = { text, lang: lang === 'sa' ? 'hi' : lang, volume: options.volume ?? 1, pitch: options.pitch ?? 1, rate: options.rate ?? 1 };
+    const finish = (error?: unknown) => {
+      if (id !== this.generation) return;
+      this.isSpeaking = false;
+      if (options.withDevotionalMusic) audioEngine.stopDevotionalAccompaniment();
+      if (error) options.onError?.(error);
+      else options.onEnd?.();
+    };
+    this.isSpeaking = true;
+    options.onStart?.();
     if (options.withDevotionalMusic) {
       try {
         audioEngine.startDevotionalAccompaniment(
@@ -443,11 +458,22 @@ class TTSEngine {
       } catch {}
     }
 
-    // Safely invoke lifecycle callbacks without invoking broken browser TTS
-    options.onStart?.();
-    setTimeout(() => {
-      options.onEnd?.();
-    }, 1500);
+    if (Capacitor.getPlatform() === 'android') {
+      void reading.read(args).then(() => finish(), finish);
+      return;
+    }
+    if (!this.synth || typeof SpeechSynthesisUtterance === 'undefined') {
+      finish(new Error('Speech unavailable'));
+      return;
+    }
+    const voice = this.synth.getVoices().find(v=>v.localService && v.lang.split(/[-_]/)[0] === args.lang);
+    if (!voice) { finish(new Error('Offline voice unavailable')); return; }
+    const speech = new SpeechSynthesisUtterance(text);
+    speech.voice = voice; speech.lang = voice.lang;
+    speech.pitch = args.pitch; speech.rate = args.rate; speech.volume = args.volume;
+    speech.onend = () => finish();
+    speech.onerror = finish;
+    this.synth.speak(speech);
   }
 
   /**
@@ -556,6 +582,8 @@ class TTSEngine {
   }
 
   public stop(closeAudioContext: boolean = true): void {
+    this.generation++;
+    if (this.isSpeaking && Capacitor.getPlatform() === 'android') void reading.stop().catch(() => {});
     try {
       audioEngine.stopDevotionalAccompaniment();
     } catch (e) {}

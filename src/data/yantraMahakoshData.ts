@@ -709,9 +709,13 @@ export function getYantrasForKundali(
   const dashaYantraMap: Record<string, string> = {
     'सूर्य': 'surya_yantra',
     'चन्द्रमा': 'chandra_yantra',
+    'चन्द्र': 'chandra_yantra',
+    'चंद्र': 'chandra_yantra',
+    'चंद्रमा': 'chandra_yantra',
     'मंगल': 'mangal_yantra',
     'बुध': 'budh_yantra',
     'गुरु': 'guru_yantra',
+    'बृहस्पति': 'guru_yantra',
     'शुक्र': 'shukra_yantra',
     'शनि': 'shani_yantra',
     'राहु': 'rahu_yantra',

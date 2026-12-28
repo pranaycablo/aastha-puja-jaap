@@ -1,3 +1,5 @@
+import { sadhanaHistoryManager } from './utils/sadhanaHistoryManager';
+import { isCityInDatabase } from './utils/kundaliEngine';
 import React, { useState, useEffect, useRef, useCallback, Suspense, lazy } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
@@ -182,6 +184,12 @@ function calculateNewStreak(lastJaapDateStr?: string, currentStreak: number = 1)
   }
 }
 
+// Retain scroll and selection state without reconciling hidden tabs on every bead.
+const TabContent = React.memo(
+  ({ children }: React.PropsWithChildren<{ visible: boolean; pauseOnHide?: boolean }>) => <>{children}</>,
+  (prev, next) => !next.visible && (!next.pauseOnHide || !prev.visible)
+);
+
 export const App: React.FC = () => {
   // 1. User Profile State
   const [userProfile, setUserProfile] = useState<UserProfile>(() => {
@@ -224,12 +232,41 @@ export const App: React.FC = () => {
   const currentMantra = selectedMantras[activeMantraIndex] || selectedMantras[0] || DEFAULT_FALLBACK_MANTRA;
 
   // 3. Navigation Tab State: 'home' | 'jaap' | 'mantra' | 'setup' | 'siddhi' | 'alerts'
-  const [activeTab, setActiveTab] = useState<BottomNavTab>('home');
+  const [activeTab, setCurrentTab] = useState<BottomNavTab>('home');
+  // Prepare one navigation chunk at a time, only while the WebView is idle.
+  useEffect(() => {
+    if (typeof window.requestIdleCallback !== 'function') return;
+    const queue = [
+      () => import('./components/MantraSelectionPage'),
+      () => import('./components/JaapPage'),
+      () => import('./components/SiddhiStatsPage'),
+      () => import('./components/SadhanaSetupPage')
+    ];
+    let idle: number | undefined;
+    let cancelled = false;
+    const schedule = () => {
+      if (cancelled || !queue.length) return;
+      idle = window.requestIdleCallback(() => {
+        const load = queue.shift();
+        if (load) void load().then(schedule, schedule);
+      });
+    };
+    const timer = window.setTimeout(schedule, 3500);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+      if (idle !== undefined) window.cancelIdleCallback(idle);
+    };
+  }, []);
   const [visitedTabs, setVisitedTabs] = useState<Record<string, boolean>>({ home: true });
 
-  useEffect(() => {
-    setVisitedTabs((prev) => (prev[activeTab] ? prev : { ...prev, [activeTab]: true }));
-  }, [activeTab]);
+  // Batch first mount with navigation so a new tab never paints an empty frame.
+  const setActiveTab = useCallback((tab: BottomNavTab) => {
+    if (tab === 'jaap' || tab === 'mantra') {
+      setVisitedTabs(prev => prev[tab] ? prev : { ...prev, [tab]: true });
+    }
+    setCurrentTab(tab);
+  }, []);
   const [sessionMalas, setSessionMalas] = useState<number>(() => {
     try {
       const saved = parseInt(localStorage.getItem('divya_jaap_session_malas') || '0', 10);
@@ -270,9 +307,11 @@ export const App: React.FC = () => {
       if (document.visibilityState === 'hidden') flushNow();
     };
     document.addEventListener('visibilitychange', onVisibility);
+    window.addEventListener('pagehide', flushNow);
     return () => {
       window.clearTimeout(timer);
       document.removeEventListener('visibilitychange', onVisibility);
+      window.removeEventListener('pagehide', flushNow);
     };
   }, [sessionBeads, sessionMalas]);
   const [showSiddhiCertModal, setShowSiddhiCertModal] = useState<boolean>(false);
@@ -370,8 +409,14 @@ export const App: React.FC = () => {
   // 5. Sadhana Configuration Parameters (Persisted in state)
   const [targetMalas, setTargetMalas] = useState<number>(() => {
     const saved = localStorage.getItem('divya_jaap_target_malas');
-    return saved ? parseInt(saved, 10) : 1;
+    const count = Number(saved);
+    return Number.isSafeInteger(count) && count > 0 ? count : 1;
   });
+  const changeTargetMalas = useCallback((count: number) => {
+    if (!Number.isSafeInteger(count) || count <= 0) return;
+    setTargetMalas(count);
+    setUserProfile(prev => prev.dailyTargetMalas === count ? prev : { ...prev, dailyTargetMalas: count });
+  }, []);
   const [countingMode, setCountingMode] = useState<CountingMode>(() => {
     const saved = localStorage.getItem('divya_jaap_counting_mode');
     return (saved as CountingMode) || 'tap';
@@ -435,15 +480,24 @@ export const App: React.FC = () => {
 
   // Debounced Sync profile to localStorage
   useEffect(() => {
-    const handler = setTimeout(() => {
+    const saveProfile = () => {
       try {
         setSecureJson('divya_jaap_profile', userProfile);
       } catch (e) {
         console.warn('Could not save profile:', e);
       }
-    }, 800);
-
-    return () => clearTimeout(handler);
+    };
+    const handler = window.setTimeout(saveProfile, 800);
+    const onHide = () => {
+      if (document.visibilityState === 'hidden') saveProfile();
+    };
+    document.addEventListener('visibilitychange', onHide);
+    window.addEventListener('pagehide', saveProfile);
+    return () => {
+      window.clearTimeout(handler);
+      document.removeEventListener('visibilitychange', onHide);
+      window.removeEventListener('pagehide', saveProfile);
+    };
   }, [userProfile]);
 
   // Sync current mantra
@@ -795,8 +849,7 @@ export const App: React.FC = () => {
     hasBasicUserInformation &&
     userProfile.dob &&
     userProfile.dob.trim().length > 0 &&
-    ((userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) ||
-     (userProfile.address && userProfile.address.trim().length > 0))
+    isCityInDatabase(userProfile.birthPlace || '')
   );
 
   const hasAnkaGyanInformation = Boolean(
@@ -1096,16 +1149,6 @@ export const App: React.FC = () => {
       return;
     }
     closeAllOverlays();
-    if (tab === 'jaap') {
-      setActiveTab('jaap');
-      scrollToTop();
-      return;
-    }
-    if (tab === 'mantra') {
-      setActiveTab('mantra');
-      scrollToTop();
-      return;
-    }
     setActiveTab(tab);
     scrollToTop();
   }, [closeAllOverlays]);
@@ -1185,6 +1228,7 @@ export const App: React.FC = () => {
           {/* TAB 0: Master Landing Page (Home Hub) */}
           {visitedTabs.home && (
             <div className={activeTab === 'home' ? 'w-full' : 'hidden'}>
+              <TabContent visible={activeTab === 'home'}>
               <MainLandingPage
                 userProfile={userProfile}
                 currentMantra={currentMantra}
@@ -1207,6 +1251,7 @@ export const App: React.FC = () => {
                 }}
                 onOpenJap={handleOpenJaapSafe}
                 onOpenAnkaGyan={handleOpenAnkaGyanSafe}
+                onOpenNaamMantra={() => setShowNaamMantraModal(true)}
                 onOpenMantraMahakosh={() => setShowMantraMahakoshModal(true)}
                 onOpenMandirDarshan={() => setShowMandirDarshanModal(true)}
                 onOpenYantraMahakosh={() => setShowYantraMahakoshModal(true)}
@@ -1224,12 +1269,16 @@ export const App: React.FC = () => {
                 }}
                 language={userProfile.language}
               />
+            </TabContent>
             </div>
           )}
           {/* TAB 1: Sacred 108-Bead Jaap Sanctuary (lazy-mounted on first visit) */}
           {visitedTabs.jaap && (
           <div className={activeTab === 'jaap' ? 'w-full' : 'hidden'}>
+              <TabContent visible={activeTab === 'jaap'} pauseOnHide>
             <JaapPage
+              visible={activeTab === 'jaap'}
+              onUpdateTargetMalas={changeTargetMalas}
               mantra={currentMantra}
               userProfile={userProfile}
               targetMalas={targetMalas}
@@ -1297,12 +1346,14 @@ export const App: React.FC = () => {
                 } catch (e) {}
               }}
             />
-          </div>
+          </TabContent>
+            </div>
           )}
 
           {/* TAB 2: 50+ Vedic Mantras & Custom Mantra Granth */}
           {visitedTabs.mantra && (
             <div className={activeTab === 'mantra' ? 'w-full' : 'hidden'}>
+              <TabContent visible={activeTab === 'mantra'}>
               <MantraSelectionPage
                 currentMantra={currentMantra}
                 selectedMantras={selectedMantras}
@@ -1328,6 +1379,7 @@ export const App: React.FC = () => {
                   slotName="Mantra Selection Page"
                 />
               </div>
+            </TabContent>
             </div>
           )}
 
@@ -1363,7 +1415,7 @@ export const App: React.FC = () => {
                 mantra={currentMantra}
                 userProfile={userProfile}
                 targetMalas={targetMalas}
-                onUpdateTargetMalas={setTargetMalas}
+                onUpdateTargetMalas={changeTargetMalas}
                 countingMode={countingMode}
                 onUpdateCountingMode={handleUpdateCountingMode}
                 timerInterval={timerInterval}
@@ -1417,6 +1469,7 @@ export const App: React.FC = () => {
                 currentMantra={currentMantra}
                 completedMalasInSession={sessionMalas}
                 totalSessionBeads={sessionBeads}
+                certificateMalas={sadhanaHistoryManager.getTodayMantraMalas(currentMantra.id)}
                 onOpenCertificate={() => setShowSiddhiCertModal(true)}
                 onGoToJaap={handleOpenJaapSafe}
                 language={userProfile.language}
@@ -1509,7 +1562,7 @@ export const App: React.FC = () => {
           <SiddhiCertificateModal
             userProfile={userProfile}
             mantra={currentMantra}
-            completedMalas={sessionMalas || targetMalas}
+            completedMalas={sadhanaHistoryManager.getTodayMantraMalas(currentMantra.id)}
             onClose={() => setShowSiddhiCertModal(false)}
           />
         )}

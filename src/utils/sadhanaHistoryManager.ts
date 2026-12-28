@@ -33,8 +33,20 @@ export interface ActiveSankalp {
   mantraName: string;
   startDate: string; // YYYY-MM-DD
   daysCompleted: number;
+  lastIncrementedIsoDate?: string;
+  progressDate?: string;
+  malasToday?: number;
   totalChantsCompleted: number;
   status: 'active' | 'completed' | 'paused';
+}
+
+export function getIstIsoDate(d: Date = new Date()): string {
+  try {
+    return d.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+  } catch {
+    const ist = new Date(d.getTime() + 5.5 * 3600 * 1000);
+    return ist.toISOString().split('T')[0];
+  }
 }
 
 class SadhanaHistoryManager {
@@ -77,7 +89,7 @@ class SadhanaHistoryManager {
       hour12: true
     });
 
-    const isoDate = now.toISOString().split('T')[0];
+    const isoDate = getIstIsoDate(now);
 
     const newEntry: JapaHistoryEntry = {
       id: `japa_${Date.now()}_${Math.random().toString(36).substring(2, 6)}`,
@@ -92,7 +104,7 @@ class SadhanaHistoryManager {
     localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(updated));
 
     // Update active sankalp if matched
-    this.updateActiveSankalpProgress(record.malasCount, record.beadsCount);
+    this.updateActiveSankalpProgress(newEntry);
 
     return newEntry;
   }
@@ -101,7 +113,7 @@ class SadhanaHistoryManager {
    * Check if user has performed japa today
    */
   hasChantedToday(): boolean {
-    const today = new Date().toISOString().split('T')[0];
+    const today = getIstIsoDate();
     const history = this.getHistory();
     return history.some((h) => h.isoDate === today && (h.malasCount > 0 || h.beadsCount >= 10));
   }
@@ -109,8 +121,17 @@ class SadhanaHistoryManager {
   /**
    * Today's total completed malas
    */
+  getTodayMantraMalas(mantraId: string): number {
+    const today = getIstIsoDate(new Date());
+    return this.getHistory().reduce((total, entry) =>
+      entry?.mantraId === mantraId && entry.isoDate === today &&
+      Number.isSafeInteger(entry.malasCount) && entry.malasCount > 0 &&
+      entry.beadsCount === entry.malasCount * 108
+        ? total + entry.malasCount : total, 0);
+  }
+
   getTodayTotals(): { malas: number; beads: number; sessionsCount: number } {
-    const today = new Date().toISOString().split('T')[0];
+    const today = getIstIsoDate();
     const history = this.getHistory();
     const todayRecords = history.filter((h) => h.isoDate === today);
     
@@ -132,7 +153,7 @@ class SadhanaHistoryManager {
     for (let i = 6; i >= 0; i--) {
       const d = new Date();
       d.setDate(d.getDate() - i);
-      const iso = d.toISOString().split('T')[0];
+      const iso = getIstIsoDate(d);
       const dayName = daysHindi[d.getDay()];
 
       const dayRecords = history.filter((h) => h.isoDate === iso);
@@ -170,7 +191,7 @@ class SadhanaHistoryManager {
   setActiveSankalp(sankalp: Omit<ActiveSankalp, 'id' | 'startDate' | 'daysCompleted' | 'totalChantsCompleted' | 'status'>): ActiveSankalp {
     const active: ActiveSankalp = {
       id: `sankalp_${Date.now()}`,
-      startDate: new Date().toISOString().split('T')[0],
+      startDate: getIstIsoDate(),
       daysCompleted: 0,
       totalChantsCompleted: 0,
       status: 'active',
@@ -180,13 +201,20 @@ class SadhanaHistoryManager {
     return active;
   }
 
-  private updateActiveSankalpProgress(malasAdded: number, beadsAdded: number) {
+  private updateActiveSankalpProgress(entry: JapaHistoryEntry) {
     const sankalp = this.getActiveSankalp();
-    if (!sankalp || sankalp.status !== 'active') return;
+    if (!sankalp || sankalp.status !== 'active' || entry.mantraId !== sankalp.mantraId ||
+        !Number.isSafeInteger(entry.malasCount) || entry.malasCount < 1 ||
+        entry.beadsCount !== entry.malasCount * 108) return;
 
-    sankalp.totalChantsCompleted += beadsAdded;
-    if (malasAdded >= sankalp.dailyTargetMalas) {
-      sankalp.daysCompleted = Math.min(sankalp.targetDays, sankalp.daysCompleted + 1);
+    const todayIso = entry.isoDate;
+    const earlier = sankalp.progressDate === todayIso ? (sankalp.malasToday ?? 0) : 0;
+    sankalp.progressDate = todayIso;
+    sankalp.malasToday = earlier + entry.malasCount;
+    sankalp.totalChantsCompleted += entry.beadsCount;
+    if (sankalp.malasToday >= sankalp.dailyTargetMalas && sankalp.lastIncrementedIsoDate !== todayIso) {
+      sankalp.daysCompleted = sankalp.targetDays > 0 ? Math.min(sankalp.targetDays, sankalp.daysCompleted + 1) : sankalp.daysCompleted + 1;
+      sankalp.lastIncrementedIsoDate = todayIso;
       if (sankalp.daysCompleted >= sankalp.targetDays && sankalp.targetDays > 0) {
         sankalp.status = 'completed';
       }

@@ -1,0 +1,25 @@
+{
+  "bookId": "vishnu_sahasranama",
+  "chapterId": "chapter_5",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "vishnu_sahasranama",
+      "chapterId": "chapter_5",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "b306011e454809b6edad85952cc60507366eb112529fd280b069d8a13daffd96",
+      "originalSanskrit": "य इदं पठते नित्यं श्रद्धया भक्तिसंयुतः। स सर्वपापनिर्मुक्तः परमं पदमाप्नुयात्॥",
+      "translatedMeaning": "Whoever studies and reflects upon this sacred text daily with faith and devotion attains freedom from obstacles and supreme grace.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

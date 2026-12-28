@@ -199,7 +199,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     selectLanguageTitle: 'पवित्र भाषा का चयन करें',
     selectLanguageSubtitle: 'आपकी पसंद अनुसार पूरी ऐप उसी भाषा में कार्य करेगी',
     languageModalNote: '💡 भाषा को आप बाद में भी सेटिंग्स से कभी भी बदल सकते हैं।',
-    changeLanguage: 'भाषा बदलें (Language)',
+    changeLanguage: 'भाषा बदलें',
 
     // Header
     blessingGreeting: 'ॐ श्री गणेशाय नमः',
@@ -339,7 +339,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     tabVolumes: 'वॉल्यूम व गति',
     tabStyles: '10 पवित्र संगीत शैलियाँ',
     masterSoundToggle: 'ध्वनि प्रभाव (Sound)',
-    hapticToggle: 'मनका कम्पन (Vibration)',
+    hapticToggle: 'मनका कम्पन',
     voiceVolumeLabel: 'पावन वाणी वॉल्यूम:',
     testVoiceBtn: 'वाणी परीक्षण करें',
     stopVoiceBtn: 'वाणी रोकें',
@@ -386,13 +386,13 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     selectLanguageTitle: 'Select Your Sacred Language',
     selectLanguageSubtitle: 'The entire application will operate strictly in your chosen language',
     languageModalNote: '💡 You can switch the language anytime from the settings.',
-    changeLanguage: 'Change Language (भाषा बदलें)',
+    changeLanguage: 'Change Language',
 
     // Header
     blessingGreeting: 'Om Shri Ganeshaya Namah',
     dailyStreak: 'Daily Sadhana',
     dayUnit: 'Days',
-    nameLabel: 'Sadhak',
+    nameLabel: 'Devotee',
     gotraLabel: 'Gotra',
     ishtdevLabel: 'Deity',
     libraryBtn: 'Mantra Library',

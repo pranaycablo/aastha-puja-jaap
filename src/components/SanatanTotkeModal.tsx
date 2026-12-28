@@ -1,5 +1,5 @@
 ﻿import React, { useState } from 'react';
-import { X, Sparkles, Clock, Flame, ShieldAlert, CheckCircle2, ChevronRight, Heart } from 'lucide-react';
+import { X, Sparkles, Clock, Flame, ShieldAlert, CheckCircle2, ChevronRight, Heart, Search } from 'lucide-react';
 import { SANATAN_TOTKE_DATA, SanatanTotkaItem } from '../data/sanatanTotkeData';
 import { useAppLanguage } from '../contexts/LanguageContext';
 
@@ -15,6 +15,7 @@ export const SanatanTotkeModal: React.FC<SanatanTotkeModalProps> = ({
   const { isHi: ctxIsHi, localize } = useAppLanguage();
   const isHi = ctxIsHi && isHiProp;
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedTotka, setSelectedTotka] = useState<SanatanTotkaItem | null>(null);
 
   const categories = [
@@ -30,12 +31,21 @@ export const SanatanTotkeModal: React.FC<SanatanTotkeModalProps> = ({
     { id: 'parivar', label: localize('गृह व परिवार', 'Family'), icon: '🪔' }
   ];
 
-  const filteredTotke = selectedCategory === 'all'
-    ? SANATAN_TOTKE_DATA
-    : SANATAN_TOTKE_DATA.filter(t => t.category === selectedCategory);
+  const filteredTotke = SANATAN_TOTKE_DATA.filter(t => {
+    const matchCat = selectedCategory === 'all' || t.category === selectedCategory;
+    const q = searchQuery.trim().toLowerCase();
+    const matchSearch =
+      !q ||
+      t.title.toLowerCase().includes(q) ||
+      t.benefit.toLowerCase().includes(q) ||
+      t.categoryLabelHi.toLowerCase().includes(q);
+    return matchCat && matchSearch;
+  });
 
   return (
-    <div className="fixed inset-0 z-[70] bg-black/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4 pb-16 overflow-y-auto select-none animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[70] bg-black/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4 pb-16 overflow-y-auto select-none animate-fadeIn">
       <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400 overflow-hidden flex flex-col h-full">
         {/* MODAL HEADER */}
         <div className="p-4 bg-gradient-to-r from-[#7C1D13] via-[#9A3412] to-[#7C1D13] text-white flex items-center justify-between shadow-md shrink-0 border-b border-amber-400/50">
@@ -86,6 +96,32 @@ export const SanatanTotkeModal: React.FC<SanatanTotkeModalProps> = ({
             </button>
           ))}
         </div>
+
+        {/* SEARCH BAR */}
+        {!selectedTotka && (
+          <div className="px-3 pt-2.5 pb-1 bg-amber-50/40 border-b border-orange-100 shrink-0">
+            <div className="relative">
+              <Search className="w-4 h-4 text-orange-600 absolute left-3 top-2.5" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder={localize('टोटका खोजें (जैसे: धन, नजर, विवाह, व्यापार)...', 'Search totka (e.g. wealth, job, peace)...')}
+                className="w-full pl-9 pr-8 py-2 rounded-xl border border-orange-200 bg-white text-xs font-semibold text-gray-800 focus:outline-none focus:border-orange-500"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  aria-label="Clear search"
+                  className="absolute right-2.5 top-2 text-gray-400 hover:text-gray-700 cursor-pointer"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              )}
+            </div>
+          </div>
+        )}
 
         {/* CONTENT AREA */}
         <div className="p-3 sm:p-4 overflow-y-auto space-y-3.5 flex-1">
@@ -174,13 +210,28 @@ export const SanatanTotkeModal: React.FC<SanatanTotkeModalProps> = ({
               <div className="p-2.5 rounded-2xl bg-amber-50 border border-amber-300 text-[11px] text-amber-950 flex items-center gap-2">
                 <span className="text-xl">🪔</span>
                 <span>
-                  <strong>{localize('ऋषि मुनि परम्परा:', 'Vedic Rishi Tradition:')}</strong>{' '}
+                  <strong>{localize('सात्विक परम्परा:', 'Sattvik Tradition:')}</strong>{' '}
                   {localize(
-                    'ये सभी टोटके विशुद्ध सात्विक हैं और किसी को बिना कष्ट पहुंचाए अपनी ऊर्जा, वातावरण व भाग्य को अनुकूल करने के लिए हैं।',
-                    'All these remedies are pure Sattvik upayas designed to harmonize your energy, home environment, and fortune without harming anyone.'
+                    'सभी उपाय पूर्णतः सात्विक हैं और सकारात्मक ऊर्जा व सुख-शांति के लिए हैं।',
+                    'All these remedies are pure Sattvik upayas for positive energy and peace.'
                   )}
                 </span>
               </div>
+
+              {filteredTotke.length === 0 ? (
+                <div className="text-center py-10 px-4 bg-amber-50/70 rounded-2xl border border-amber-200 space-y-2">
+                  <p className="text-sm font-black text-amber-950">
+                    {localize('कोई टोटका नहीं मिला', 'No totka found')}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => { setSearchQuery(''); setSelectedCategory('all'); }}
+                    className="px-4 py-1.5 rounded-xl bg-orange-600 text-white text-xs font-bold cursor-pointer"
+                  >
+                    {localize('सभी टोटके दिखाएं', 'Show All Totke')}
+                  </button>
+                </div>
+              ) : null}
 
               {filteredTotke.map((t) => (
                 <button

@@ -1,0 +1,25 @@
+{
+  "bookId": "bhaktamal",
+  "chapterId": "chapter_1",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "bhaktamal",
+      "chapterId": "chapter_1",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "214460e5aebacf5656dc2b0e091e670542145e267c7375d8696d64c380856508",
+      "originalSanskrit": "भक्त भक्ति भगवन्त गुरु चतुर नाम वपु एक। इनके पद बन्दन किए नाशै विघ्न अनेक॥",
+      "translatedMeaning": "Devotee, Devotion, God, and Guru are four in name yet one in essence; bowing to their feet removes all obstacles.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

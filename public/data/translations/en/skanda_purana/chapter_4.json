@@ -1,0 +1,25 @@
+{
+  "bookId": "skanda_purana",
+  "chapterId": "chapter_4",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "skanda_purana",
+      "chapterId": "chapter_4",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "d01afc74c02e87dee37c51e5bf787b159333404007ba54568cf3d97803752498",
+      "originalSanskrit": "तीर्थयात्रा तपः शौचं सत्यं दानं दया क्षमा। एते धर्मस्य पन्थानः सर्वपापप्रणाशनाः॥",
+      "translatedMeaning": "Pilgrimage, austerity, purity, truthfulness, charity, compassion, and forgiveness are the sacred paths of Dharma that purify the soul.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

@@ -28,15 +28,15 @@ const NAAM_RASHI_RULES: RashiRule[] = [
     rashiShortHi: 'मेष',
     rashiEn: 'Aries',
     lordHi: 'मंगल',
-    hiPrefixes: ['चू', 'चे', 'चो', 'ला', 'ली', 'लू', 'ले', 'लो', 'अ', 'आ'],
-    enPrefixes: ['chu', 'che', 'cho', 'la', 'li', 'lu', 'le', 'lo', 'aa', 'a'],
+    hiPrefixes: ['चू', 'चु', 'चे', 'चो', 'ला', 'ली', 'लि', 'लू', 'लु', 'ले', 'लो', 'ल', 'अ', 'आ', 'ब्र', 'व्र', 'बा', 'बी', 'बि', 'बू', 'बु', 'बे', 'बो', 'ब'],
+    enPrefixes: ['chu', 'che', 'cho', 'la', 'li', 'lu', 'le', 'lo', 'aa', 'a', 'br', 'vr', 'ba', 'bi', 'bu', 'be', 'bo', 'b'],
   },
   {
     rashiHi: 'वृषभ (Taurus)',
     rashiShortHi: 'वृषभ',
     rashiEn: 'Taurus',
     lordHi: 'शुक्र',
-    hiPrefixes: ['इ', 'ई', 'उ', 'ऊ', 'ए', 'ओ', 'वा', 'वी', 'वू', 'वे', 'वो'],
+    hiPrefixes: ['इ', 'ई', 'उ', 'ऊ', 'ए', 'ओ', 'वा', 'वी', 'वि', 'वू', 'वु', 'वे', 'वो', 'व'],
     enPrefixes: [
       'ee', 'oo', 'va', 'wa', 'vi', 'wi', 'vu', 'wu', 've', 'we', 'vo', 'wo',
       'i', 'u', 'e', 'o',
@@ -47,15 +47,15 @@ const NAAM_RASHI_RULES: RashiRule[] = [
     rashiShortHi: 'मिथुन',
     rashiEn: 'Gemini',
     lordHi: 'बुध',
-    hiPrefixes: ['का', 'की', 'कू', 'घ', 'ङ', 'छ', 'के', 'को', 'हा'],
-    enPrefixes: ['chha', 'chh', 'gha', 'gh', 'ka', 'ki', 'ku', 'ke', 'ko', 'ha', 'ng'],
+    hiPrefixes: ['का', 'की', 'कि', 'कू', 'कु', 'क्र', 'क', 'घ', 'ङ', 'छ', 'के', 'को', 'हा', 'ह'],
+    enPrefixes: ['chha', 'chh', 'gha', 'gh', 'ka', 'ki', 'ku', 'ke', 'ko', 'kr', 'ha', 'ng'],
   },
   {
     rashiHi: 'कर्क (Cancer)',
     rashiShortHi: 'कर्क',
     rashiEn: 'Cancer',
     lordHi: 'चन्द्र',
-    hiPrefixes: ['ही', 'हू', 'हे', 'हो', 'डा', 'डी', 'डू', 'डे', 'डो'],
+    hiPrefixes: ['ही', 'हि', 'हू', 'हु', 'हे', 'हो', 'डा', 'डी', 'डि', 'डू', 'डु', 'डे', 'डो', 'ड'],
     enPrefixes: ['hi', 'hu', 'he', 'ho', 'da', 'di', 'du', 'de', 'do'],
   },
   {
@@ -63,23 +63,23 @@ const NAAM_RASHI_RULES: RashiRule[] = [
     rashiShortHi: 'सिंह',
     rashiEn: 'Leo',
     lordHi: 'सूर्य',
-    hiPrefixes: ['मा', 'मी', 'मू', 'मे', 'मो', 'टा', 'टी', 'टू', 'टे'],
-    enPrefixes: ['ma', 'mi', 'mu', 'me', 'mo', 'ta', 'ti', 'tu', 'te'],
+    hiPrefixes: ['मा', 'मी', 'मि', 'मू', 'मु', 'मे', 'मो', 'म', 'टा', 'टी', 'टि', 'टू', 'टु', 'टे', 'ट'],
+    enPrefixes: ['ma', 'mi', 'mu', 'me', 'mo'],
   },
   {
     rashiHi: 'कन्या (Virgo)',
     rashiShortHi: 'कन्या',
     rashiEn: 'Virgo',
     lordHi: 'बुध',
-    hiPrefixes: ['टो', 'पा', 'पी', 'पू', 'ष', 'ण', 'ठ', 'पे', 'पो'],
-    enPrefixes: ['sha', 'sh', 'tha', 'to', 'pa', 'pi', 'pu', 'na', 'pe', 'po'],
+    hiPrefixes: ['टो', 'पा', 'पी', 'पि', 'पू', 'पु', 'प्र', 'प', 'ष', 'ण', 'ठ', 'पे', 'पो', 'शा', 'शी', 'शि', 'शु', 'शू', 'शे', 'शो', 'श्र', 'श'],
+    enPrefixes: ['sha', 'shri', 'shr', 'sh', 'pa', 'pi', 'pu', 'pr', 'pe', 'po'],
   },
   {
     rashiHi: 'तुला (Libra)',
     rashiShortHi: 'तुला',
     rashiEn: 'Libra',
     lordHi: 'शुक्र',
-    hiPrefixes: ['रा', 'री', 'रू', 'रे', 'रो', 'ता', 'ती', 'तू', 'ते'],
+    hiPrefixes: ['रा', 'री', 'रि', 'रू', 'रु', 'रे', 'रो', 'र', 'ता', 'ती', 'ति', 'तू', 'तु', 'ते', 'त'],
     enPrefixes: ['ra', 'ri', 'ru', 're', 'ro', 'ta', 'ti', 'tu', 'te'],
   },
   {
@@ -87,7 +87,7 @@ const NAAM_RASHI_RULES: RashiRule[] = [
     rashiShortHi: 'वृश्चिक',
     rashiEn: 'Scorpio',
     lordHi: 'मंगल',
-    hiPrefixes: ['तो', 'ना', 'नी', 'नू', 'ने', 'नो', 'या', 'यी', 'यू'],
+    hiPrefixes: ['तो', 'ना', 'नी', 'नि', 'नू', 'नु', 'ने', 'नो', 'न', 'या', 'यी', 'यि', 'यू', 'यु', 'य'],
     enPrefixes: ['to', 'na', 'ni', 'nu', 'ne', 'no', 'ya', 'yi', 'yu'],
   },
   {
@@ -95,32 +95,32 @@ const NAAM_RASHI_RULES: RashiRule[] = [
     rashiShortHi: 'धनु',
     rashiEn: 'Sagittarius',
     lordHi: 'बृहस्पति',
-    hiPrefixes: ['ये', 'यो', 'भा', 'भी', 'भू', 'धा', 'फा', 'ढा', 'भे'],
-    enPrefixes: ['bha', 'bhi', 'bhu', 'bhe', 'dha', 'pha', 'fa', 'ye', 'yo'],
+    hiPrefixes: ['ये', 'यो', 'भा', 'भी', 'भि', 'भू', 'भु', 'भे', 'भ', 'धा', 'धि', 'धी', 'धू', 'ध', 'फा', 'फ', 'ढा', 'ढ'],
+    enPrefixes: ['bha', 'bhi', 'bhu', 'bhe', 'bh', 'dha', 'dh', 'pha', 'ph', 'fa', 'fi', 'fu', 'fe', 'fo', 'ye', 'yo'],
   },
   {
     rashiHi: 'मकर (Capricorn)',
     rashiShortHi: 'मकर',
     rashiEn: 'Capricorn',
     lordHi: 'शनि',
-    hiPrefixes: ['भो', 'जा', 'जी', 'खी', 'खू', 'खे', 'खो', 'गा', 'गी'],
-    enPrefixes: ['bho', 'khi', 'khu', 'khe', 'kho', 'ja', 'ji', 'ga', 'gi'],
+    hiPrefixes: ['भो', 'जा', 'जी', 'जि', 'जू', 'जु', 'ज्यो', 'ज', 'खी', 'खि', 'खू', 'खु', 'खे', 'खो', 'ख', 'गा', 'गी', 'गि', 'ज्ञ', 'ग'],
+    enPrefixes: ['bho', 'khi', 'khu', 'khe', 'kho', 'kh', 'ja', 'ji', 'ju', 'je', 'jo', 'jy', 'ga', 'gi', 'gy', 'gr'],
   },
   {
     rashiHi: 'कुंभ (Aquarius)',
     rashiShortHi: 'कुंभ',
     rashiEn: 'Aquarius',
     lordHi: 'शनि',
-    hiPrefixes: ['गू', 'गे', 'गो', 'सा', 'सी', 'सू', 'से', 'सो', 'दा'],
-    enPrefixes: ['sau', 'gu', 'ge', 'go', 'sa', 'si', 'su', 'se', 'so', 'da'],
+    hiPrefixes: ['गू', 'गु', 'गे', 'गो', 'सा', 'सी', 'सि', 'सू', 'सु', 'से', 'सो', 'सौ', 'स्व', 'स्म', 'स', 'दा', 'द'],
+    enPrefixes: ['sau', 'gu', 'ge', 'go', 'sa', 'si', 'su', 'se', 'so', 'sr', 'sw', 'sm'],
   },
   {
     rashiHi: 'मीन (Pisces)',
     rashiShortHi: 'मीन',
     rashiEn: 'Pisces',
     lordHi: 'बृहस्पति',
-    hiPrefixes: ['दी', 'दू', 'थ', 'झ', 'ञ', 'दे', 'दो', 'चा', 'ची'],
-    enPrefixes: ['dee', 'doo', 'cha', 'chi', 'tha', 'jha', 'nya', 'di', 'du', 'de', 'do'],
+    hiPrefixes: ['दी', 'दि', 'दू', 'दु', 'थ', 'त्र', 'झ', 'ञ', 'दे', 'दो', 'चा', 'ची', 'चि', 'च'],
+    enPrefixes: ['dee', 'doo', 'cha', 'chi', 'tha', 'th', 'tr', 'jha', 'jh', 'nya', 'dr'],
   },
 ];
 
@@ -149,8 +149,14 @@ export function getNaamRashiFromName(name?: string | null): NaamRashiResult | nu
   const trimmed = name.trim();
   if (!trimmed) return null;
 
-  // Use the first word (first name) for Naam Rashi
-  const firstWord = trimmed.split(/\s+/)[0];
+  // Strip common honorific prefixes (Shri, Smt, Dr., Pt., Mr., Mrs., etc.) before matching
+  const words = trimmed.split(/\s+/);
+  const HONORIFICS = new Set(['shri', 'shree', 'sri', 'smt', 'kumari', 'km', 'mr', 'mrs', 'ms', 'dr', 'prof', 'pt', 'pandit', 'swami', 'acharya', 'श्री', 'श्रीमती', 'कु', 'कुमारी', 'डॉ', 'पं', 'पंडित']);
+  let firstWord = words[0];
+  if (words.length > 1 && HONORIFICS.has(firstWord.toLowerCase().replace(/[.]/g, ''))) {
+    firstWord = words[1];
+  }
+  firstWord = firstWord.replace(/\u093C/g, '');
 
   // Check Devanagari prefixes first
   for (const item of HI_LOOKUP) {

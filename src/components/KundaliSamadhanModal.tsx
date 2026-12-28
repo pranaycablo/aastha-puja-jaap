@@ -1,3 +1,6 @@
+import { OFFLINE_CITY_DATABASE } from '../data/offlineCityDatabase';
+import { isCityInDatabase } from '../utils/kundaliEngine';
+import { parseValidatedBirthDate, parseValidatedBirthTime } from '../utils/birthInputValidator';
 ﻿import React, { useState, useMemo } from 'react';
 import { UserProfile, MantraItem, LanguageCode } from '../types';
 import { generateOfflineKundali, KundaliAnalysis } from '../utils/kundaliEngine';
@@ -157,7 +160,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   const [quickName, setQuickName] = useState<string>(userProfile.name || '');
   const [quickDob, setQuickDob] = useState<string>(userProfile.dob || '');
   const [quickTime, setQuickTime] = useState<string>(userProfile.birthTime || '');
-  const [quickPlace, setQuickPlace] = useState<string>(userProfile.birthPlace || userProfile.address || '');
+  const [quickPlace, setQuickPlace] = useState<string>(userProfile.birthPlace || '');
   const [quickGotra, setQuickGotra] = useState<string>(userProfile.gotra || '');
   const [quickErrors, setQuickErrors] = useState<{ name?: boolean; dob?: boolean; place?: boolean }>({});
   const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
@@ -175,16 +178,20 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
   React.useEffect(() => {
     if (userProfile.dob) setQuickDob(userProfile.dob);
     if (userProfile.name) setQuickName(userProfile.name);
-    if (userProfile.birthTime) setQuickTime(userProfile.birthTime);
-    if (userProfile.birthPlace || userProfile.address) setQuickPlace(userProfile.birthPlace || userProfile.address || '');
+    setQuickTime(userProfile.birthTime || '');
+    setQuickPlace(userProfile.birthPlace || '');
     if (userProfile.gotra) setQuickGotra(userProfile.gotra);
   }, [userProfile]);
 
   const handleQuickSubmitBirthDetails = () => {
     const isNameInvalid = !quickName.trim() || quickName.trim() === 'साधक' || quickName.trim() === 'भक्त' || quickName.trim() === 'Devotee';
-    const isDobInvalid = !quickDob.trim();
-    const isPlaceInvalid = !quickPlace.trim();
+    const isDobInvalid = !parseValidatedBirthDate(quickDob);
+    const isPlaceInvalid = !isCityInDatabase(quickPlace);
 
+    if (!parseValidatedBirthTime(quickTime).known) {
+      notifyUser(isHi ? 'लग्न के लिए जन्म समय आवश्यक है। अज्ञात हो तो अनुमान न लगाएँ।' : 'Enter a confirmed birth time for the ascendant. Do not guess.');
+      return;
+    }
     if (isNameInvalid || isDobInvalid || isPlaceInvalid) {
       setQuickErrors({
         name: isNameInvalid,
@@ -201,7 +208,6 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       dob: quickDob.trim(),
       birthTime: quickTime.trim(),
       birthPlace: quickPlace.trim(),
-      address: quickPlace.trim(),
       gotra: quickGotra.trim() || userProfile.gotra || '',
       isProfileSet: true
     };
@@ -246,13 +252,10 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       userProfile.name !== 'Devotee'
     );
     const hasDob = Boolean(userProfile.dob && userProfile.dob.trim().length > 0);
-    const hasLocation = Boolean(
-      (userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) ||
-      (userProfile.address && userProfile.address.trim().length > 0)
-    );
+    const hasLocation = isCityInDatabase(userProfile.birthPlace || '');
 
     // STRICT SHASTRA RULE: If Name, DOB, or Birth Location is missing, Kundali MUST NOT be created!
-    if (!hasName || !hasDob || !hasLocation) {
+    if (!hasName || !hasDob || !hasLocation || !parseValidatedBirthTime(userProfile.birthTime).known) {
       return null;
     }
 
@@ -261,7 +264,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
         userProfile.name.trim(),
         (userProfile.dob || '').trim(),
         userProfile.birthTime || '',
-        (userProfile.birthPlace || userProfile.address || '').trim()
+        (userProfile.birthPlace || '').trim()
       );
     } catch {
       return null;
@@ -381,11 +384,8 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
       trimmedName !== 'भक्त' &&
       trimmedName !== 'Devotee';
     const hasDob = Boolean(userProfile.dob && userProfile.dob.trim().length > 0);
-    const hasLocation = Boolean(
-      (userProfile.birthPlace && userProfile.birthPlace.trim().length > 0) ||
-      (userProfile.address && userProfile.address.trim().length > 0)
-    );
-    const hasTime = Boolean(userProfile.birthTime && userProfile.birthTime.trim().length > 0);
+    const hasLocation = isCityInDatabase(userProfile.birthPlace || '');
+    const hasTime = parseValidatedBirthTime(userProfile.birthTime).known;
 
     if (!hasName || !hasDob || !hasLocation || !hasTime) {
       const missingHi: string[] = [];
@@ -630,8 +630,8 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     </h3>
                     <p className="text-xs text-stone-600 leading-relaxed max-w-sm mx-auto">
                       {isHi
-                        ? 'नाम, जन्म तिथि एवं जन्म स्थान दर्ज करते ही आपकी कुण्डली तुरंत स्क्रीन पर दिखेगी।'
-                        : 'Enter your Name, Date of Birth, and Birth Location to instantly view your Kundali.'}
+                        ? 'नाम, जन्म तिथि, सही समय और शहर दर्ज करें। समय अज्ञात हो तो अनुमान न लगाएँ।'
+                        : 'Enter your name, date, confirmed birth time and city. Do not guess the time.'}
                     </p>
                   </div>
 
@@ -697,7 +697,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                         </label>
                         <input
                           type="text"
-                          value={quickPlace}
+                          list="quick-city-list" value={quickPlace}
                           onChange={(e) => {
                             setQuickPlace(e.target.value);
                             if (quickErrors.place) setQuickErrors(prev => ({ ...prev, place: false }));
@@ -709,6 +709,8 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                               : 'border-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-500 bg-white'
                           }`}
                         />
+                        <datalist id="quick-city-list">{OFFLINE_CITY_DATABASE.map(c => <option key={c.id} value={isHi ? c.nameHi : c.nameEn}>{c.nameEn}</option>)}</datalist>
+                        {quickErrors.place && <p role="alert">{isHi ? 'सूची से जन्म शहर चुनें।' : 'Choose a supported birth city.'}</p>}
                       </div>
 
                       <div>
@@ -770,7 +772,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
                     </span>
                     <span className="flex items-center gap-1">
                       <MapPin className="w-3 h-3 text-orange-600" />
-                      <span>{userProfile.birthPlace || userProfile.address || (isHi ? 'स्थान दर्ज नहीं' : 'Place not set')}</span>
+                      <span>{userProfile.birthPlace || (isHi ? 'स्थान दर्ज नहीं' : 'Place not set')}</span>
                     </span>
                   </div>
                 </div>

@@ -1,0 +1,25 @@
+{
+  "bookId": "dhanurveda_samhita",
+  "chapterId": "chapter_3",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "dhanurveda_samhita",
+      "chapterId": "chapter_3",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "b6d645456c3d44286ebe16fed51de261fc87b4e623ebcf1baf6d71fac800bf05",
+      "originalSanskrit": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु। युक्तस्वप्नावबोधस्य योगो भवति दुःखहा॥",
+      "translatedMeaning": "For one who is regulated in food, recreation, action, sleep, and wakefulness, spiritual discipline removes all sorrow.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

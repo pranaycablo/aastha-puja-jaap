@@ -1,0 +1,25 @@
+{
+  "bookId": "narada_purana",
+  "chapterId": "chapter_5",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "narada_purana",
+      "chapterId": "chapter_5",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "0674b26852945a409e81574ca395c36ed31b8d638cb57b8e01eb0d84816a07dc",
+      "originalSanskrit": "श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्। अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्॥",
+      "translatedMeaning": "Hearing, chanting, remembering, serving, worshipping, bowing, servitude, friendship, and complete surrender constitute ninefold devotion leading to liberation.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

@@ -95,7 +95,7 @@ export const RIGVEDA_BOOK: ScriptureBook = {
             },
             {
               shlokaNum: 8,
-              sanskrit: `राजन्तमध्वराणां गोपाामृतस्य दीदिविम् ।
+              sanskrit: `राजन्तमध्वराणां गोपामृतस्य दीदिविम् ।
 वर्धमानं स्वे दमे ॥ ८ ॥`,
               hindi: `यज्ञों के अधिपति, शाश्वत ऋत (ब्रह्मांडीय सत्य) के रक्षक और अपने धाम में निरंतर देदीप्यमान अग्नि की हम शरण लेते हैं।`,
               english: `Ruler of sacrifices, guardian of cosmic truth (Rita), radiant guardian growing in his own sanctuary.`

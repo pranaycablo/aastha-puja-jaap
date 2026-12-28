@@ -35,6 +35,7 @@ export const FullScreenRewardAdModal: React.FC<FullScreenRewardAdModalProps> = (
       setSecondsLeft((prev) => {
         if (prev <= 1) {
           setCanSkip(true);
+          clearInterval(timer);
           return 0;
         }
         return prev - 1;
@@ -45,7 +46,9 @@ export const FullScreenRewardAdModal: React.FC<FullScreenRewardAdModalProps> = (
   }, []);
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#160d08] text-white flex flex-col justify-between p-4 sm:p-6 select-none animate-fadeIn overflow-y-auto">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] bg-[#160d08] text-white flex flex-col justify-between p-4 pb-6 sm:p-6 select-none animate-fadeIn overflow-y-auto">
       {/* Top Countdown / Skip Header */}
       <div className="flex items-center justify-between border-b border-orange-500/30 pb-3 pt-1">
         <div className="flex items-center gap-2">
@@ -116,11 +119,9 @@ export const FullScreenRewardAdModal: React.FC<FullScreenRewardAdModalProps> = (
           <span className="text-xl font-black text-amber-300">
             {product.price}
           </span>
-          <div className="flex items-center text-xs text-amber-400 font-bold">
-            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400 mr-1" />
-            <span>{product.rating}</span>
-            <span className="text-gray-400 font-normal ml-1">({product.ratingCount}+ {language === 'hi' ? 'समीक्षाएं' : 'reviews'})</span>
-          </div>
+          <span className="text-xs text-amber-200/80 font-medium">
+            {language === 'hi' ? '• आध्यात्मिक सुझाव' : '• Curated Spiritual Item'}
+          </span>
         </div>
 
         <a

@@ -34,6 +34,16 @@ subprojects {
                 }
             }
         }
+        if (project.extensions.findByName('java') != null) {
+            project.java {
+                toolchain {
+                    languageVersion = JavaLanguageVersion.of(17)
+                }
+            }
+        }
+        if (project.extensions.findByName('kotlin') != null && project.kotlin.metaClass.respondsTo(project.kotlin, 'jvmToolchain', Integer)) {
+            project.kotlin.jvmToolchain(17)
+        }
         project.tasks.configureEach { task ->
             if (task.class.name.contains("KotlinCompile")) {
                 task.kotlinOptions.jvmTarget = "17"

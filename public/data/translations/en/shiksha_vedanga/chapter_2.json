@@ -1,0 +1,25 @@
+{
+  "bookId": "shiksha_vedanga",
+  "chapterId": "chapter_2",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "shiksha_vedanga",
+      "chapterId": "chapter_2",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "01d8e00a077e2fd00c1e1e86c4e7aef8c937f771f016213f435daa95e2477651",
+      "originalSanskrit": "श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः। ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति॥",
+      "translatedMeaning": "The faithful, devoted, and self-controlled seeker attains true wisdom, and swiftly achieves supreme peace.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

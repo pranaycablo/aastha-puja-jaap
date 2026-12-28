@@ -36,10 +36,12 @@ export const AyurvedaModal: React.FC<AyurvedaModalProps> = ({
   });
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden animate-fadeIn">
+    <div
+      role="dialog"
+      aria-modal="true" className="fixed inset-0 z-[100] bg-[#FFFDF9] flex flex-col w-full h-full pb-4 overflow-hidden animate-fadeIn">
       <div className="w-full h-full flex flex-col overflow-hidden">
         {/* Header */}
-        <div className="bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] border-b-2 border-amber-400/90 text-white px-4 py-3 flex items-center justify-between shrink-0">
+        <div className="bg-gradient-to-r from-[#7C2D12] via-[#9A3412] to-[#7C2D12] border-b-2 border-amber-400/90 text-white px-4 py-3 pt-[max(0.75rem,env(safe-area-inset-top,0px))] flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2">
             <Leaf className="w-5 h-5 text-emerald-200" />
             <div>
@@ -51,7 +53,8 @@ export const AyurvedaModal: React.FC<AyurvedaModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="p-1.5 rounded-full bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
+            aria-label="Close"
+            className="p-1.5 rounded-full bg-white/15 hover:bg-white/25 transition-colors cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -93,7 +96,24 @@ export const AyurvedaModal: React.FC<AyurvedaModalProps> = ({
         </div>
 
         {/* Remedies List */}
-        <div className="p-3 overflow-y-auto space-y-2.5 flex-1">
+        <div className="p-3 pb-6 overflow-y-auto space-y-2.5 flex-1">
+          {filtered.length === 0 ? (
+            <div className="text-center py-10 px-4 bg-emerald-50/70 rounded-2xl border border-emerald-200 space-y-2">
+              <p className="text-sm font-black text-emerald-950">
+                {localize('कोई उपचार नहीं मिला', 'No remedy found')}
+              </p>
+              <p className="text-xs text-stone-600">
+                {localize('कृपया दूसरा रोग या लक्षण लिखें।', 'Please try another symptom or herb.')}
+              </p>
+              <button
+                type="button"
+                onClick={() => { setSearch(''); setActiveCat('all'); }}
+                className="px-4 py-1.5 rounded-xl bg-emerald-700 text-white text-xs font-bold cursor-pointer"
+              >
+                {localize('सभी उपचार दिखाएं', 'Show All Remedies')}
+              </button>
+            </div>
+          ) : null}
           {filtered.map((item, idx) => (
             <React.Fragment key={item.id}>
             <div

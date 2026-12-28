@@ -1,5 +1,5 @@
 import { AppLanguageId } from '../types';
-import { BACKEND_BASE_URL } from '../config/backendConfig';
+
 
 export type VerificationStatus =
   | 'SOURCE_VERIFIED'
@@ -35,8 +35,8 @@ const CONFIGURED_TRANSLATOR_URL = (
   ''
 ).replace(/\/$/, '');
 
-// Falls back automatically to the live zero-cost Cloudflare Worker `/api/translate` contract.
-const TRANSLATOR_BASE_URL = CONFIGURED_TRANSLATOR_URL || BACKEND_BASE_URL.replace(/\/$/, '');
+// Only use an independent endpoint if deliberately configured.
+const TRANSLATOR_BASE_URL = CONFIGURED_TRANSLATOR_URL;
 
 const IN_FLIGHT_PAGE_REQUESTS = new Map<string, Promise<PageVerseTranslation[] | null>>();
 const MEMORY_PAGE_CACHE = new Map<string, PageVerseTranslation[]>();

@@ -42,6 +42,12 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
   const [isRequesting, setIsRequesting] = useState<boolean>(false);
   const [activeReportViewer, setActiveReportViewer] = useState<SavedPdfReportPayload | null>(null);
   const [isRedownloading, setIsRedownloading] = useState<boolean>(false);
+  const [confirmClear, setConfirmClear] = useState<boolean>(false);
+  const [toastMsg, setToastMsg] = useState<{ text: string; tone: 'ok' | 'err' } | null>(null);
+  const showToast = (text: string, tone: 'ok' | 'err' = 'ok') => {
+    setToastMsg({ text, tone });
+    setTimeout(() => setToastMsg(null), 3500);
+  };
 
   useEffect(() => {
     // Load notification history
@@ -60,10 +66,11 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
     setPermissionGranted(granted);
     if (granted) {
       await notificationEngine.scheduleDailyDivineReminders(userProfile);
-      alert(
+      showToast(
         isHindi
-          ? 'शुभ सूचनाएं सक्रिय हो गई हैं! आपको ब्रह्म मुहूर्त, सांध्य काल व नित्य साधना की पावन सूचनाएं प्राप्त होंगी।'
-          : 'Divine notifications enabled! You will receive reminders for Brahma Muhurta, twilight sadhana, and daily streak.'
+          ? 'शुभ सूचनाएं सक्रिय हो गई हैं! आपको ब्रह्म मुहूर्त, सांध्य काल व नित्य साधना की सूचनाएं मिलेंगी।'
+          : 'Divine notifications enabled for Brahma Muhurta, twilight sadhana, and daily streak.',
+        'ok'
       );
     }
     setIsRequesting(false);
@@ -94,25 +101,60 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
   const handleRedownloadPdf = async (payload: SavedPdfReportPayload) => {
     try {
       setIsRedownloading(true);
+      // Retain purchased tier strictly when a valid verified entitlement token exists for that tier; otherwise fail closed to free (0)
+      let allowedTier: 0 | 19 | 197 = 0;
+      if (payload.tier > 0) {
+        const { hasVerifiedEntitlementToken } = await import('../utils/razorpayService');
+        const skuCandidates =
+          payload.tier >= 94
+            ? ['hastrekha_197', 'aastha_pdf_complete_94', 'kundali_97']
+            : payload.tier >= 54
+              ? ['aastha_pdf_detailed_54', 'hastrekha_19']
+              : ['hastrekha_19', 'aastha_pdf_basic_19'];
+        const isEntitled = skuCandidates.some((sku) => hasVerifiedEntitlementToken(sku as any));
+        allowedTier = isEntitled ? (payload.tier >= 94 ? 197 : 19) : 0;
+      }
+      // Recover full base64 images from IndexedDB if stripped from lightweight localStorage cache
+      let rightImg = payload.rightHandImage || null;
+      let leftImg = payload.leftHandImage || null;
+      if (!rightImg && !leftImg) {
+        const { listPdfRecords } = await import('../utils/pdfStorageDb');
+        const stored = await listPdfRecords();
+        const match = stored.find(
+          (r) =>
+            (r.payload?.pdfReportPayload as SavedPdfReportPayload | undefined)?.generatedAt ===
+            payload.generatedAt
+        );
+        const full = match?.payload?.pdfReportPayload as SavedPdfReportPayload | undefined;
+        if (full) {
+          rightImg = full.rightHandImage || null;
+          leftImg = full.leftHandImage || null;
+        }
+      }
       await generateHastRekhaPdfReport({
         userProfile,
         analysis: payload.analysisData,
-        tierPrice: payload.tier,
-        rightHandImage: payload.rightHandImage || null,
-        leftHandImage: payload.leftHandImage || null,
+        tierPrice: allowedTier,
+        rightHandImage: rightImg,
+        leftHandImage: leftImg,
       });
     } catch {
-      alert(isHindi ? 'PDF डाउनलोड करने में समस्या आई।' : 'Failed to re-download PDF.');
+      showToast(isHindi ? 'PDF डाउनलोड करने में समस्या आई।' : 'Failed to re-download PDF.', 'err');
     } finally {
       setIsRedownloading(false);
     }
   };
 
   const handleClearHistory = () => {
-    if (window.confirm(isHindi ? 'क्या आप सभी सूचनाएं हटाना चाहते हैं?' : 'Clear all notification history?')) {
-      notificationEngine.clearHistory();
-      setNotifications([]);
+    if (!confirmClear) {
+      setConfirmClear(true);
+      setTimeout(() => setConfirmClear(false), 4000);
+      return;
     }
+    notificationEngine.clearHistory();
+    setNotifications([]);
+    setConfirmClear(false);
+    showToast(isHindi ? 'सभी सूचनाएं हटा दी गईं।' : 'All notifications cleared.', 'ok');
   };
 
   // Filtered notifications
@@ -124,10 +166,14 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
   const unreadCount = notifications.filter((n) => !n.read).length;
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col w-full h-full pb-14 overflow-hidden select-none animate-fadeIn">
-      <div className="bg-[#FFFDF9] w-full max-w-lg rounded-3xl shadow-2xl border-2 border-amber-400/90 flex flex-col h-full overflow-hidden">
+    <div
+      className="fixed inset-0 z-50 bg-[#FFFDF9] flex flex-col items-center w-full h-full pb-[env(safe-area-inset-bottom,0px)] overflow-hidden select-none animate-fadeIn"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div className="bg-[#FFFDF9] w-full max-w-lg mx-auto sm:rounded-3xl shadow-2xl border-x sm:border-2 border-amber-400/90 flex flex-col h-full overflow-hidden">
         {/* Pro Header */}
-        <div className="bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white p-4 flex items-center justify-between border-b-2 border-amber-400/80 shadow-md">
+        <div className="bg-gradient-to-r from-[#5C0F08] via-[#85180C] to-[#5C0F08] text-white px-4 pb-3.5 pt-[max(0.875rem,env(safe-area-inset-top,0px))] flex items-center justify-between border-b-2 border-amber-400/80 shadow-md">
           <div className="flex items-center gap-2.5">
             <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-yellow-300 via-amber-400 to-yellow-500 text-stone-950 flex items-center justify-center text-xl shadow-[0_0_12px_rgba(245,158,11,0.5)] ring-1.5 ring-yellow-200 shrink-0">
               🔔
@@ -147,11 +193,49 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
             </div>
           </div>
           <button
+            type="button"
             onClick={onClose}
-            className="p-2 rounded-full hover:bg-white/20 active:scale-95 transition-all text-amber-200"
+            aria-label={isHindi ? 'बंद करें' : 'Close'}
+            className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full hover:bg-white/20 active:scale-95 transition-all text-amber-200 cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
+        </div>
+
+        {/* Respectful User-Controlled Reminder Toggles */}
+        <div className="px-3 py-2 bg-[#FAF7F2] border-b border-amber-200/80 flex items-center gap-1.5 overflow-x-auto scrollbar-none">
+          {[
+            { key: 'aastha_rem_brahma', labelHi: '🌅 ब्रह्म मुहूर्त', labelEn: '🌅 Brahma Muhurta' },
+            { key: 'aastha_rem_vrat', labelHi: '🌙 एकादशी / प्रदोष', labelEn: '🌙 Vrat Alerts' },
+            { key: 'aastha_rem_aarti', labelHi: '🪔 सांध्य आरती', labelEn: '🪔 Evening Aarti' }
+          ].map((rem) => {
+            const enabled = (() => {
+              try {
+                return localStorage.getItem(rem.key) !== 'false';
+              } catch {
+                return true;
+              }
+            })();
+            return (
+              <button
+                key={rem.key}
+                type="button"
+                onClick={() => {
+                  try {
+                    localStorage.setItem(rem.key, enabled ? 'false' : 'true');
+                    setNotifications((prev) => [...prev]);
+                  } catch {}
+                }}
+                className={`min-h-[36px] px-2.5 rounded-full text-[0.6875rem] font-bold shrink-0 border transition-all ${
+                  enabled
+                    ? 'bg-amber-800 text-white border-amber-900'
+                    : 'bg-white text-stone-600 border-stone-300'
+                }`}
+              >
+                {enabled ? '✓ ' : ''}{isHindi ? rem.labelHi : rem.labelEn}
+              </button>
+            );
+          })}
         </div>
 
         {/* Pro Category Filter Bar */}
@@ -242,7 +326,9 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
               <span>{isHindi ? 'दैनिक पावन मुहूर्त सूचनाएं सक्रिय हैं' : 'Daily divine reminders active'}</span>
             </span>
-            <span className="text-xs text-emerald-700 font-mono">100% Shastra Timed</span>
+            <span className="text-[10px] text-emerald-700 font-bold shrink-0">
+              {isHindi ? 'शास्त्र-आधारित समय' : 'Vedic Schedule'}
+            </span>
           </div>
         )}
 
@@ -250,7 +336,11 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
         <div className="px-4 py-2 bg-[#FFFDF9] border-b border-orange-100 flex items-center justify-between text-xs">
           <span className="text-orange-950 font-black flex items-center gap-1 truncate max-w-[220px]">
             <Sparkles className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-            <span>{userProfile.name ? `${userProfile.name} की सूचनाएं` : (isHindi ? 'दैनिक पावन सूचनाएं' : 'Divine Notifications')}</span>
+            <span>
+              {userProfile.name
+                ? (isHindi ? `${userProfile.name} की सूचनाएं` : `${userProfile.name}'s Alerts`)
+                : (isHindi ? 'दैनिक पावन सूचनाएं' : 'Divine Notifications')}
+            </span>
           </span>
           <div className="flex items-center gap-3">
             {unreadCount > 0 && (
@@ -263,11 +353,17 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
               </button>
             )}
             <button
+              type="button"
               onClick={handleClearHistory}
-              className="text-gray-400 hover:text-rose-600 p-1 rounded-lg transition-colors"
+              className={`px-2 py-1 rounded-lg transition-colors flex items-center gap-1 cursor-pointer ${
+                confirmClear
+                  ? 'bg-rose-600 text-white text-[10px] font-black'
+                  : 'text-gray-400 hover:text-rose-600'
+              }`}
               title={isHindi ? 'इतिहास साफ़ करें' : 'Clear history'}
             >
               <Trash2 className="w-3.5 h-3.5" />
+              {confirmClear && <span>{isHindi ? 'पक्का?' : 'Confirm?'}</span>}
             </button>
           </div>
         </div>
@@ -384,7 +480,7 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
         {/* Pro Footer */}
         <div className="p-3 bg-gradient-to-r from-orange-50 to-amber-50 border-t border-amber-200 flex items-center justify-between text-xs">
           <span className="text-[11px] text-orange-950 font-bold">
-            {isHindi ? 'दैनिक 5 पावन वेलाओं में स्वतः स्मरण' : 'Automated 5-Muhurta Reminders'}
+            {isHindi ? 'दैनिक 6 पावन वेलाओं में स्वतः स्मरण' : 'Automated 6 Daily Reminders'}
           </span>
           <button
             onClick={onClose}
@@ -444,6 +540,17 @@ export const NotificationCenterModal: React.FC<NotificationCenterModalProps> = (
               </button>
             </div>
           </div>
+        </div>
+      )}
+      {toastMsg && (
+        <div
+          className={`fixed bottom-20 left-1/2 -translate-x-1/2 z-[120] max-w-[90vw] px-4 py-2.5 rounded-xl text-xs font-bold shadow-lg border ${
+            toastMsg.tone === 'ok'
+              ? 'bg-emerald-700 text-white border-emerald-500'
+              : 'bg-rose-700 text-white border-rose-500'
+          }`}
+        >
+          {toastMsg.text}
         </div>
       )}
     </div>

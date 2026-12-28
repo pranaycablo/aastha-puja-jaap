@@ -1,0 +1,25 @@
+{
+  "bookId": "linga_purana",
+  "chapterId": "chapter_1",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "linga_purana",
+      "chapterId": "chapter_1",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "e09c8ee25bc56a79a2ffef53af408be89288469587c701b2a34b8566889cf526",
+      "originalSanskrit": "नमः शिवाय शान्ताय कारणत्रयहेतवे। निवेदयामि चात्मानं त्वं गतिः परमेश्वर॥",
+      "translatedMeaning": "Salutations to the peaceful Lord Shiva, cause of the three worlds. O Supreme Lord, You are my sole refuge.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

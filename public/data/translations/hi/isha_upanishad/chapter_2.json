@@ -1,0 +1,25 @@
+{
+  "bookId": "isha_upanishad",
+  "chapterId": "chapter_2",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "isha_upanishad",
+      "chapterId": "chapter_2",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "f1f238641b189cbbe9a547c3f6162d209b924eb5001ff5485a154bee85505104",
+      "originalSanskrit": "ओमित्येतदक्षरमिदं सर्वं तस्योपव्याख्यानं भूतं भवद्भविष्यदिति सर्वमोङ्कार एव॥",
+      "translatedMeaning": "यह अविनाशी अक्षर 'ॐ' ही सम्पूर्ण जगत् है। भूत, वर्तमान और भविष्य — सब कुछ ओंकार ही है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

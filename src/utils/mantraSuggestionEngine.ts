@@ -251,7 +251,7 @@ export function getPersonalizedSadhanaPlan(
     ? profile.name.trim()
     : '';
 
-  const moolank = profile.dob ? calculateMoolank(profile.dob) : 1;
+  const moolank = profile.dob ? calculateMoolank(profile.dob) : 0;
   const ishtKey = (profile.ishtDevta in DEITY_SADHANA_MAP) ? profile.ishtDevta : 'shiva';
   const ishtProfile = DEITY_SADHANA_MAP[ishtKey];
   const deityCfg = DEITY_CONFIG[profile.ishtDevta] || DEITY_CONFIG.shiva;

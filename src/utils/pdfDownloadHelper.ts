@@ -1,6 +1,8 @@
 import { LocalNotifications } from '@capacitor/local-notifications';
+import { isNativePlatform, savePdfNative, sharePdfNative } from './nativePdfService';
+import { sanitizePdfFilename } from './pdfHtmlSecurity';
 
-let lastDownloadedPdf: { url: string; fileName: string; blob: Blob } | null = null;
+let lastDownloadedPdf: { url: string; fileName: string; blob: Blob; nativeUri?: string; displayPath?: string } | null = null;
 let listenerRegistered = false;
 
 function ensureNotificationListener() {
@@ -19,7 +21,11 @@ function ensureNotificationListener() {
   }
 }
 
-function openPdfFromMemory(pdfData: { url: string; fileName: string; blob: Blob }) {
+function openPdfFromMemory(pdfData: { url: string; fileName: string; blob: Blob; nativeUri?: string }) {
+  if (pdfData.nativeUri && isNativePlatform()) {
+    sharePdfNative(pdfData.nativeUri, pdfData.fileName).catch(() => {});
+    return;
+  }
   try {
     const win = window.open(pdfData.url, '_blank');
     if (!win) {
@@ -37,55 +43,47 @@ function openPdfFromMemory(pdfData: { url: string; fileName: string; blob: Blob 
 }
 
 export function sanitizePdfFileName(rawName: string): string {
-  const cleaned = rawName
-    .replace(/[^\x20-\x7E]/g, '_')
-    .replace(/[^a-zA-Z0-9._-]/g, '_')
-    .replace(/_+/g, '_')
-    .replace(/^_+|_+$/g, '');
-  const base = cleaned || 'Aastha_Report';
-  return base.toLowerCase().endsWith('.pdf') ? base : `${base}.pdf`;
+  return sanitizePdfFilename(rawName);
 }
 
 /**
- * Downloads a PDF Blob reliably (without premature URL revocation that corrupts files)
- * and sends a mobile/desktop notification that opens the PDF when tapped.
+ * Downloads/saves a PDF Blob reliably on both Native Android (via @capacitor/filesystem
+ * + @capacitor/share) and Web browsers, and sends a notification with the actual save location.
  */
 export async function downloadPdfWithNotification(
   rawBlob: Blob,
   rawFileName: string,
   isHi = true
-): Promise<{ fileName: string; url: string }> {
+): Promise<{ fileName: string; url: string; displayPath?: string; nativeUri?: string }> {
   ensureNotificationListener();
 
-  const fileName = sanitizePdfFileName(rawFileName);
   const pdfBlob =
     rawBlob.type === 'application/pdf'
       ? rawBlob
       : new Blob([rawBlob], { type: 'application/pdf' });
 
-  const url = URL.createObjectURL(pdfBlob);
+  const saveRes = await savePdfNative(pdfBlob, rawFileName);
+  const fileName = saveRes.fileName;
+  const url = saveRes.uri;
 
-  // Keep latest PDF in memory for notification tap action
-  if (lastDownloadedPdf?.url) {
+  // Keep latest PDF reference for notification tap action
+  if (lastDownloadedPdf?.url && lastDownloadedPdf.url.startsWith('blob:')) {
     const oldUrl = lastDownloadedPdf.url;
     setTimeout(() => URL.revokeObjectURL(oldUrl), 30000);
   }
-  lastDownloadedPdf = { url, fileName, blob: pdfBlob };
-
-  // Trigger reliable browser/WebView download
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = fileName;
-  link.rel = 'noopener';
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
+  lastDownloadedPdf = {
+    url,
+    fileName,
+    blob: pdfBlob,
+    nativeUri: saveRes.location !== 'web_blob' ? saveRes.uri : undefined,
+    displayPath: saveRes.displayPath,
+  };
 
   // Send Mobile Notification (Capacitor LocalNotifications) with Web fallback
-  const title = isHi ? `📄 रिपोर्ट डाउनलोड पूर्ण` : `📄 Report Downloaded`;
+  const title = isHi ? `📄 रिपोर्ट सहेजी गई` : `📄 Report Saved`;
   const body = isHi
-    ? `${fileName} तैयार है। देखने के लिए यहाँ टैप करें।`
-    : `${fileName} is ready. Tap here to open.`;
+    ? `${saveRes.displayPath} में सुरक्षित है। खोलने/शेयर करने के लिए टैप करें।`
+    : `Saved to ${saveRes.displayPath}. Tap to open or share.`;
 
   try {
     const perm = await LocalNotifications.checkPermissions();
@@ -98,7 +96,7 @@ export async function downloadPdfWithNotification(
       await LocalNotifications.schedule({
         notifications: [
           {
-            id: Math.floor(Date.now() % 1000000),
+            id: Math.floor((Date.now() % 900000) + Math.floor(Math.random() * 99999)),
             title,
             body,
             schedule: { at: new Date(Date.now() + 300) },
@@ -126,5 +124,10 @@ export async function downloadPdfWithNotification(
     }
   }
 
-  return { fileName, url };
+  return {
+    fileName,
+    url,
+    displayPath: saveRes.displayPath,
+    nativeUri: saveRes.location !== 'web_blob' ? saveRes.uri : undefined,
+  };
 }

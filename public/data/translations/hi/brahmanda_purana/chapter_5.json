@@ -1,0 +1,25 @@
+{
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_5",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "brahmanda_purana",
+      "chapterId": "chapter_5",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "0674b26852945a409e81574ca395c36ed31b8d638cb57b8e01eb0d84816a07dc",
+      "originalSanskrit": "श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्। अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्॥",
+      "translatedMeaning": "भगवान की कथा सुनना, कीर्तन करना, स्मरण, चरण-सेवा, पूजन, वंदन, दास्य, सख्य और आत्म-समर्पण — ये नवधा भक्ति मोक्ष प्रदान करती है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

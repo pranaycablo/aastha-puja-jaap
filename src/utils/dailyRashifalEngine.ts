@@ -390,9 +390,8 @@ export function getTodayNewspaperRashifal(
   const weekdayIdx = ist.getUTCDay();
 
   const summaryIdx = (dayOfYear + safeRashi) % tpl.summaryHi.length;
-  const scoreJitter = ((dayOfYear + safeRashi * 3) % 5) - 2;
-  const scorePercent = Math.max(66, Math.min(96, tpl.baseScore + scoreJitter));
-  const ratingStars = scorePercent >= 90 ? 5 : scorePercent >= 80 ? 4 : 3;
+  const scorePercent = 0;
+  const ratingStars = 0;
 
   const remedy = WEEKDAY_REMEDIES[weekdayIdx] || WEEKDAY_REMEDIES[0];
 
@@ -437,7 +436,7 @@ export function getUserMorningRashifal(profile: UserProfile): DailyNewspaperRash
   const now = new Date();
   try {
     if (profile.dob && profile.dob.trim().length > 0) {
-      const birthPlace = (profile.birthPlace || profile.address || 'New Delhi').trim();
+      const birthPlace = (profile.birthPlace || '').trim();
       const birthTime = (profile.birthTime || '').trim();
       const chart = generateOfflineKundali(profile.name || 'Devotee', profile.dob.trim(), birthTime, birthPlace);
       return getTodayNewspaperRashifal(resolveRashiNumFromHindiName(chart.moonSign), now);

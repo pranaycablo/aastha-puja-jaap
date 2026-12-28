@@ -35,6 +35,7 @@ await build({
       export * from './src/utils/userDailySolutionEngine.ts';
       export * from './src/data/offlineCityDatabase.ts';
       export * from './src/utils/staticTranslationLoader.ts';
+      export * from './src/utils/readerLanguage.ts';
       export { sadhanaHistoryManager } from './src/utils/sadhanaHistoryManager.ts';
       export * from './src/utils/ankaJyotishEngine.ts';
       export * from './src/utils/dailyGuidanceI18n.ts';
@@ -1683,6 +1684,9 @@ try {
       assert.equal((await chapter('hi'))?.records.length, 47);
       assert.equal((await chapter('en'))?.targetLanguage, 'en');
       assert.equal(await chapter('es'), null);
+      const packed = await mod.loadStaticChapterTranslation('atharvaveda_complete','chapter_9','hi');
+      assert.ok(packed?.records[0].sourceHash);
+      assert.equal(packed.records[0].sourceHash, packed.records[0].sourceContentHash);
       assert.equal(await mod.loadStaticChapterTranslation('gita_complete','chapter_2','hi'), null);
     } finally { globalThis.fetch = original; }
   });
@@ -1753,6 +1757,12 @@ try {
     assert.equal(lines.length, 78, 'Matrix must contain header + 77 scripture books');
   });
 
+  await test('Reader rejects copied originals, metadata and wrong scripts', () => {
+    assert.equal(mod.readableMeaning('कर्म', 'ta', 'धर्म'), '');
+    assert.equal(mod.readableMeaning('कर्म', 'mr', 'कर्म'), '');
+    assert.equal(mod.readableMeaning('Rigveda Mandala 1', 'en', 'कर्म'), '');
+    assert.equal(mod.readableMeaning('செயல்', 'ta', 'कर्म'), 'செயல்');
+  });
   console.log(`\nALL ${passed} TESTS PASSED`);
 } finally {
   if (fs.existsSync(outFile)) fs.unlinkSync(outFile);

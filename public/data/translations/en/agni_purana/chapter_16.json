@@ -1,0 +1,25 @@
+{
+  "bookId": "agni_purana",
+  "chapterId": "chapter_16",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 13,
+  "records": [
+    {
+      "bookId": "agni_purana",
+      "chapterId": "chapter_16",
+      "verseId": "2",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "df729ddc6eb1a1040b90534f2e1ab8f390c358be0fdaa875901e3018d39bc438",
+      "originalSanskrit": "रक्ष रक्षेति शरणं वदन्तो जग्मुरीश्वरम्। मायामोहस्वरूपोसौ शुद्धोदनसुतोऽभवत् ।। २ ।।",
+      "translatedMeaning": "They went to the Lord, crying out, \"Protect us, protect us!\" He became the son of Shuddhodana in the form of illusion and delusion. 2 ।।",
+      "source": "sa.wikisource.org",
+      "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

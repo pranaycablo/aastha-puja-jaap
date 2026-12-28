@@ -1,0 +1,25 @@
+{
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_2",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "brahmanda_purana",
+      "chapterId": "chapter_2",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "en",
+      "sourceContentHash": "205af55d2bad503f4af2c08d03f7d697abbe268ddbf2b9cf7f5a06d0cbb497de",
+      "originalSanskrit": "सर्गश्च प्रतिसर्गश्च वंशो मन्वन्तराणि च। वंशानुचरितं चैव पुराणं पञ्चलक्षणम्॥",
+      "translatedMeaning": "Primary creation, secondary dissolution and renewal, divine lineages, cosmic eras (Manvantaras), and royal dynasties are the five hallmarks of a Purana.",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

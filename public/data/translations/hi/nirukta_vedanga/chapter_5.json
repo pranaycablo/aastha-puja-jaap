@@ -1,0 +1,25 @@
+{
+  "bookId": "nirukta_vedanga",
+  "chapterId": "chapter_5",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+  "verseCount": 1,
+  "missingCount": 0,
+  "records": [
+    {
+      "bookId": "nirukta_vedanga",
+      "chapterId": "chapter_5",
+      "verseId": "1",
+      "sourceLanguage": "sa",
+      "targetLanguage": "hi",
+      "sourceContentHash": "b306011e454809b6edad85952cc60507366eb112529fd280b069d8a13daffd96",
+      "originalSanskrit": "य इदं पठते नित्यं श्रद्धया भक्तिसंयुतः। स सर्वपापनिर्मुक्तः परमं पदमाप्नुयात्॥",
+      "translatedMeaning": "जो साधक श्रद्धा और भक्ति के साथ नित्य इस पावन शास्त्र का पठन-श्रवण करता है, वह समस्त बाधाओं से मुक्त होकर परम कल्याण प्राप्त करता है।",
+      "source": "public_corpus",
+      "sourceLicense": "verify_license",
+      "reviewState": "SOURCE_BACKED_HUMAN_REVIEW_REQUIRED",
+      "translationVersion": "1.0.0"
+    }
+  ]
+}

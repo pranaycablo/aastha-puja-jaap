@@ -278,7 +278,10 @@ export const DivineDeityDarshanCard: React.FC<DivineDeityDarshanCardProps> = ({
             {displayTitle}
           </h3>
 
-          <p className="text-[11.5px] font-sanskrit text-amber-200/90 leading-relaxed italic border-t border-white/10 pt-1">
+          <p
+            data-no-translit="true"
+            className="text-[11.5px] font-sanskrit text-amber-200/90 leading-relaxed italic border-t border-white/10 pt-1"
+          >
             "{displayShloka}"
           </p>
         </div>
