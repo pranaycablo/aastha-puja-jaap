@@ -20,7 +20,7 @@ import { cloudScriptureLoader } from '../utils/cloudScriptureLoader';
 import { getCachedManifest, loadBundledCatalog, refreshManifestIfStale } from '../utils/contentManifestService';
 import { admobService, hasActiveAdFreePass, grantTemporaryAdFreePass, revokeAdFreePass } from '../utils/admobService';
 import { translateTextOnDemand, getCachedTranslation } from '../utils/liveTranslator';
-import { computeSha256Hex, loadStaticChapterTranslation, type StaticChapterTranslationRecord } from '../utils/staticTranslationLoader';
+import { computeSha256Hex, syncTranslationIndex, loadStaticChapterTranslation, type StaticChapterTranslationRecord } from '../utils/staticTranslationLoader';
 import {
   APP_LANGUAGES_META,
   ScriptureDisplayLanguage,
@@ -222,6 +222,28 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
   };
 
   const [catalog, setCatalog] = useState(getCachedManifest);
+  const [translationRevision, setTranslationRevision] = useState(0);
+  const [checkingBooks, setCheckingBooks] = useState(false);
+  useEffect(() => {
+    if (!isOpen || !catalog?.translationIndexSha256) return;
+    let alive = true;
+    syncTranslationIndex(catalog.translationIndexSha256).then(changed => {
+      if (changed && alive) setTranslationRevision(n => n + 1);
+    });
+    return () => { alive = false; };
+  }, [isOpen, catalog]);
+  const checkBooks = async () => {
+    if (checkingBooks) return;
+    setCheckingBooks(true);
+    try {
+      const next = await refreshManifestIfStale(true);
+      if (next) setCatalog(next);
+      setCloudRetryTick(n => n + 1);
+      showToast(next && next !== catalog
+        ? (isHi ? 'ग्रंथ सूची फिर से लोड हुई' : 'Catalog reloaded')
+        : (isHi ? 'उपलब्ध सूची दिखाई जा रही है' : 'Showing available catalog'));
+    } finally { setCheckingBooks(false); }
+  };
   useEffect(() => {
     if (!isOpen) return;
     let alive = true;
@@ -520,7 +542,7 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
   const readerLang = resolveTranslationTargetLang(langMode);
   const chapterId = 'chapter_' + (availableChapters[safeChapterIndex]?.chapterIndex || safeChapterIndex + 1);
-  const translationKey = [currentBook.id, chapterId, readerLang].join(':');
+  const translationKey = [currentBook.id, chapterId, readerLang, translationRevision].join(':');
   const [translation, setTranslation] = useState<{
     key: string; chapter: typeof currentChapter; records: Map<ScriptureVerseUnit, StaticChapterTranslationRecord>;
   } | null>(null);
@@ -911,6 +933,11 @@ export const SacredGranthReaderModal: React.FC<SacredGranthReaderModalProps> = (
 
         {isBookListOpen && (
           <div className="bg-white border border-orange-200 rounded-2xl p-2 space-y-2 shadow-md animate-fadeIn">
+            <button type="button" disabled={checkingBooks} onClick={checkBooks}
+              className="w-full min-h-[44px] bg-orange-50 text-orange-900 text-sm font-bold rounded-xl">
+              {checkingBooks ? (isHi ? 'जाँच जारी है…' : 'Checking…') :
+                (isHi ? '↻ नए ग्रंथ और अध्याय जाँचें' : '↻ Check for new books and chapters')}
+            </button>
             {/* Category Filter Grid */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
               {categories.map((cat) => {

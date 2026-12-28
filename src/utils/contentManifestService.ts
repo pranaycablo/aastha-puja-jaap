@@ -35,6 +35,7 @@ export interface BookManifestEntry {
 }
 
 export interface ContentManifest {
+  translationIndexSha256?: string;
   schemaVersion: number;
   repository: string;
   branch: string;

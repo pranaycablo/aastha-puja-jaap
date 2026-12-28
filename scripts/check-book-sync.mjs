@@ -7,6 +7,19 @@ const bytes = fs.readFileSync('public/data/content-manifest.json');
 assert.equal(hash(bytes), version.manifestSha256, 'Regenerate the manifest and version together');
 assert.ok(bytes.length <= 8 * 1024 * 1024, 'Catalog exceeds reader limit');
 const manifest = JSON.parse(bytes);
+const translations = fs.readFileSync('public/data/translations/manifest.json','utf8').replace(/\r\n/g,'\n');
+assert.equal(hash(translations), manifest.translationIndexSha256, 'Regenerate the catalog after translation changes');
+const packs = JSON.parse(translations).entries;
+const packPaths = new Set();
+for (const row of packs) {
+  const file = row.path;
+  assert.match(file, /^public\/data\/translations\/[a-zA-Z0-9_-]+\/[a-zA-Z0-9_-]+\/chapter_[0-9]+\.json$/);
+  assert.equal(file, ['public/data/translations',row.targetLanguage,row.bookId,row.chapterId+'.json'].join('/'));
+  assert.ok(!packPaths.has(file), file);
+  packPaths.add(file);
+  assert.equal(hash(fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n')),row.sha256,file);
+}
+console.log('Verified', packs.length, 'translation packs');
 const remaining = new Set(fs.globSync('public/data/scriptures/*/chapter_*.json').map(p=>p.replaceAll('\\','/')));
 const books = new Set();
 let count = 0;

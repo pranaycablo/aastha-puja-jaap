@@ -96,6 +96,31 @@ function writeStorage(key: string, value: unknown): void {
   }
 }
 
+let activeDigest: string | null = null;
+let refreshFlight: Promise<boolean> | null = null;
+export async function syncTranslationIndex(expected?: string): Promise<boolean> {
+  if (!expected || !/^[a-f0-9]{64}$/.test(expected)) return false;
+  if (refreshFlight) return refreshFlight;
+  refreshFlight = (async () => {
+    const current = await loadStaticTranslationManifest();
+    if (current && activeDigest === expected) return false;
+    try {
+      const response = await fetch(GITHUB_RAW_BASE + 'public/data/translations/manifest.json',
+        {cache:'no-cache', signal: AbortSignal.timeout(12000)});
+      if (!response.ok) return false;
+      const raw = (await response.text()).replace(/\r\n/g,'\n');
+      if (raw.length > 8000000 || await computeSha256Hex(raw) !== expected) return false;
+      const index = JSON.parse(raw) as StaticTranslationManifest;
+      if (!Array.isArray(index?.entries) || !index.entries.length) return false;
+      cachedManifest = index;
+      activeDigest = expected;
+      writeStorage('syncedIndex', {expected, raw});
+      return true;
+    } catch { return false; }
+  })().finally(() => { refreshFlight = null; });
+  return refreshFlight;
+}
+
 export async function loadStaticTranslationManifest(): Promise<StaticTranslationManifest | null> {
   if (cachedManifest) return cachedManifest;
   const stored = readStorage<StaticTranslationManifest>('manifest');
@@ -104,6 +129,11 @@ export async function loadStaticTranslationManifest(): Promise<StaticTranslation
 
   manifestInFlight = (async () => {
     try {
+      const synced = readStorage<{expected:string;raw:string}>('syncedIndex');
+      if (synced?.raw && synced.expected && await computeSha256Hex(synced.raw) === synced.expected) {
+        activeDigest = synced.expected;
+        return cachedManifest = JSON.parse(synced.raw);
+      }
       let res = await fetch('/data/translations/manifest.json', { signal: AbortSignal.timeout(6000) });
       if (!res.ok) {
         res = await fetch(`${GITHUB_RAW_BASE}public/data/translations/manifest.json`, {
@@ -111,7 +141,9 @@ export async function loadStaticTranslationManifest(): Promise<StaticTranslation
         });
       }
       if (!res.ok) return offline;
-      const data = (await res.json()) as StaticTranslationManifest;
+      const raw = (await res.text()).replace(/\r\n/g,'\n');
+      activeDigest = await computeSha256Hex(raw);
+      const data = JSON.parse(raw) as StaticTranslationManifest;
       if (!Array.isArray(data?.entries)) return offline;
       cachedManifest = data;
       writeStorage('manifest', data);
@@ -153,7 +185,7 @@ export async function loadStaticChapterTranslation(
           try {
             const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
             if (!res.ok) continue;
-            const text = await res.text();
+            const text = (await res.text()).replace(/\r\n/g,'\n');
             if (await computeSha256Hex(text) === expected) { rawText = text; break; }
           } catch { /* try the remaining source */ }
         }

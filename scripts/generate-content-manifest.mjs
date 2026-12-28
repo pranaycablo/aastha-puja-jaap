@@ -79,6 +79,7 @@ for (const bookId of bookDirs) {
 
 const manifest = {
   schemaVersion: 1,
+  translationIndexSha256: sha256(fs.readFileSync(path.join(ROOT, 'public/data/translations/manifest.json'), 'utf8').replace(/\r\n/g, '\n')),
   repository: 'pranaycablo/aastha-puja-jaap',
   branch: 'main',
   rawBaseUrl: 'https://raw.githubusercontent.com/pranaycablo/aastha-puja-jaap/main',

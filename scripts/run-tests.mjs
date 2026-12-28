@@ -1731,6 +1731,21 @@ try {
       assert.equal(await mod.loadStaticChapterTranslation('gita_complete','chapter_2','hi'), null);
     } finally { globalThis.fetch = original; }
   });
+  await test('Translation catalog only replaces the bundled list after matching the published digest', async () => {
+    const original = globalThis.fetch;
+    const old = await mod.loadStaticTranslationManifest();
+    const raw = JSON.stringify({...old, pilotScope:'sync fixture'});
+    const expected = await mod.computeSha256Hex(raw);
+    try {
+      globalThis.fetch = async () => new Response('corrupt');
+      assert.equal(await mod.syncTranslationIndex(expected), false);
+      assert.equal(await mod.loadStaticTranslationManifest(), old);
+      globalThis.fetch = async () => new Response(raw);
+      assert.equal(await mod.syncTranslationIndex(expected), true);
+      assert.equal((await mod.loadStaticTranslationManifest()).pilotScope, 'sync fixture');
+      assert.equal(await mod.syncTranslationIndex(expected), false);
+    } finally { globalThis.fetch = original; }
+  });
   await test('Sankalp adds separate malas for the selected mantra once per day', () => {
     const h = mod.sadhanaHistoryManager;
     const save = (mantraId, beadsCount = 108) => h.saveSession({mantraId, beadsCount, malasCount:1});
