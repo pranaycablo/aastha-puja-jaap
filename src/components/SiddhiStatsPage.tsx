@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 
 interface SiddhiStatsPageProps {
+  visible?: boolean;
   userProfile: UserProfile;
   currentMantra: MantraItem;
   completedMalasInSession: number;
@@ -26,6 +27,7 @@ interface SiddhiStatsPageProps {
 }
 
 export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
+  visible = true,
   userProfile,
   currentMantra,
   completedMalasInSession,
@@ -40,6 +42,7 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
   const deity = deityConfig[userProfile.ishtDevta] || deityConfig.shiva;
   const deityLabel = deity?.label ? deity.label.split('(')[0].trim() : (isHindi ? 'भगवान शिव' : 'Lord Shiva');
   const [showHistoryModal, setShowHistoryModal] = useState<boolean>(false);
+  React.useEffect(() => { if (!visible) setShowHistoryModal(false); }, [visible]);
 
   return (
     <div

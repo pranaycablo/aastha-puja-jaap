@@ -128,14 +128,14 @@ export async function initiatePlayBillingPurchase(
         pending: true,
         errorCode: 'PURCHASE_PENDING',
         error: isHi
-          ? 'Google Play पर भुगतान लंबित है। पुष्टि होने पर यह स्वतः अनलॉक होगा।'
+          ? 'Google Play पर भुगतान लंबित है। पुष्टि होने तक दोबारा भुगतान न करें।'
           : 'Payment is pending confirmation on Google Play.'
       };
     }
-    if (res?.purchased && res.purchaseToken) {
+    if (res?.purchased === true && res.productId === catalogProduct.productId && res.purchaseToken?.trim()) {
       return {
         success: true,
-        sku: res.productId || catalogProduct.productId,
+        sku: catalogProduct.productId,
         purchaseToken: res.purchaseToken
       };
     }
@@ -210,7 +210,7 @@ export async function restorePlayPurchases(): Promise<RestorePurchasesResult> {
   }
   try {
     const res = await plugin.queryPurchases({ type: 'inapp' });
-    if (res?.ok === false) {
+    if (res?.ok !== true || !Array.isArray(res.purchases)) {
       return {
         ok: false,
         purchases: [],
@@ -219,7 +219,8 @@ export async function restorePlayPurchases(): Promise<RestorePurchasesResult> {
       };
     }
     const list = (res?.purchases || [])
-      .filter((p) => Boolean(p.productId && p.purchaseToken))
+      .filter((p) => p.purchaseState === 1 && Boolean(p.purchaseToken?.trim()) &&
+        getAuthorizedPlayProduct(p.productId)?.kind === 'non_consumable')
       .map((p) => ({
         productId: p.productId,
         purchaseToken: p.purchaseToken,

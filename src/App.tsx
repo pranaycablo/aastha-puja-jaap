@@ -280,7 +280,7 @@ export const App: React.FC = () => {
 
   // Batch first mount with navigation so a new tab never paints an empty frame.
   const setActiveTab = useCallback((tab: BottomNavTab) => {
-    if (tab === 'jaap' || tab === 'mantra') {
+    if (tab === 'jaap' || tab === 'mantra' || tab === 'setup' || tab === 'siddhi') {
       setVisitedTabs(prev => prev[tab] ? prev : { ...prev, [tab]: true });
     }
     setCurrentTab(tab);
@@ -1428,78 +1428,82 @@ export const App: React.FC = () => {
           )}
 
           {/* TAB 4: Sadhana Setup (10 Divine Voices, Bells, Shankh, Beads) */}
-          {activeTab === 'setup' && (
-            <div className="w-full">
-              <SadhanaSetupPage
-                mantra={currentMantra}
-                userProfile={userProfile}
-                targetMalas={targetMalas}
-                onUpdateTargetMalas={changeTargetMalas}
-                countingMode={countingMode}
-                onUpdateCountingMode={handleUpdateCountingMode}
-                timerInterval={timerInterval}
-                onUpdateTimerInterval={handleUpdateTimerInterval}
-                speechSpeed={speechSpeed}
-                onUpdateSpeechSpeed={setSpeechSpeed}
-                bellVolume={bellVolume}
-                shankhVolume={shankhVolume}
-                voiceVolume={voiceVolume}
-                onUpdateVolumes={handleVolumeChange}
-                isBellEnabled={isBellEnabled}
-                onToggleBell={setIsBellEnabled}
-                isShankhEnabled={isShankhEnabled}
-                onToggleShankh={setIsShankhEnabled}
-                selectedBell={selectedBell}
-                selectedShankh={selectedShankh}
-                onSelectBell={setSelectedBell}
-                onSelectShankh={setSelectedShankh}
-                selectedMalaBead={selectedMalaBead}
-                onSelectMalaBead={setSelectedMalaBead}
-                activeAmbience={activeAmbience}
-                onSelectAmbience={setActiveAmbience}
-                isVoiceChantingEnabled={isVoiceChantingEnabled}
-                onToggleVoiceChanting={setIsVoiceChantingEnabled}
-                selectedVoiceProfile={selectedVoiceProfile}
-                onSelectVoiceProfile={setSelectedVoiceProfile}
-                onBackToMantraSelect={() => setActiveTab('guide')}
-                onProceedToJaap={handleProceedToJaapWithRewardAd}
-                onOpenProfileSetup={() => {
-                  setIsEditingProfile(true);
-                  setShowOnboarding(true);
-                }}
-                onOpenWidgetGuide={() => setShowWidgetGuideModal(true)}
-                language={userProfile.language}
-              />
-              <div className="max-w-xl mx-auto px-4 pb-32 pt-2">
-                <AdMobNativeCard
+          {visitedTabs.setup && (
+            <div className={activeTab === 'setup' ? 'w-full' : 'hidden'}>
+              <TabContent visible={activeTab === 'setup'} pauseOnHide>
+                <SadhanaSetupPage visible={activeTab === 'setup'}
+                  mantra={currentMantra}
+                  userProfile={userProfile}
+                  targetMalas={targetMalas}
+                  onUpdateTargetMalas={changeTargetMalas}
+                  countingMode={countingMode}
+                  onUpdateCountingMode={handleUpdateCountingMode}
+                  timerInterval={timerInterval}
+                  onUpdateTimerInterval={handleUpdateTimerInterval}
+                  speechSpeed={speechSpeed}
+                  onUpdateSpeechSpeed={setSpeechSpeed}
+                  bellVolume={bellVolume}
+                  shankhVolume={shankhVolume}
+                  voiceVolume={voiceVolume}
+                  onUpdateVolumes={handleVolumeChange}
+                  isBellEnabled={isBellEnabled}
+                  onToggleBell={setIsBellEnabled}
+                  isShankhEnabled={isShankhEnabled}
+                  onToggleShankh={setIsShankhEnabled}
+                  selectedBell={selectedBell}
+                  selectedShankh={selectedShankh}
+                  onSelectBell={setSelectedBell}
+                  onSelectShankh={setSelectedShankh}
+                  selectedMalaBead={selectedMalaBead}
+                  onSelectMalaBead={setSelectedMalaBead}
+                  activeAmbience={activeAmbience}
+                  onSelectAmbience={setActiveAmbience}
+                  isVoiceChantingEnabled={isVoiceChantingEnabled}
+                  onToggleVoiceChanting={setIsVoiceChantingEnabled}
+                  selectedVoiceProfile={selectedVoiceProfile}
+                  onSelectVoiceProfile={setSelectedVoiceProfile}
+                  onBackToMantraSelect={() => setActiveTab('guide')}
+                  onProceedToJaap={handleProceedToJaapWithRewardAd}
+                  onOpenProfileSetup={() => {
+                    setIsEditingProfile(true);
+                    setShowOnboarding(true);
+                  }}
+                  onOpenWidgetGuide={() => setShowWidgetGuideModal(true)}
                   language={userProfile.language}
-                  variant="banner"
-                  slotName="Sadhana Setup Page"
                 />
-              </div>
+                <div className="max-w-xl mx-auto px-4 pb-32 pt-2">
+                  <AdMobNativeCard
+                    language={userProfile.language}
+                    variant="banner"
+                    slotName="Sadhana Setup Page"
+                  />
+                </div>
+              </TabContent>
             </div>
           )}
 
           {/* TAB 4: Siddhi Stats, Streaks & Progress Certificate */}
-          {activeTab === 'siddhi' && (
-            <div className="w-full">
-              <SiddhiStatsPage
-                userProfile={userProfile}
-                currentMantra={currentMantra}
-                completedMalasInSession={sessionMalas}
-                totalSessionBeads={sessionBeads}
-                certificateMalas={sadhanaHistoryManager.getTodayMantraMalas(currentMantra.id)}
-                onOpenCertificate={() => setShowSiddhiCertModal(true)}
-                onGoToJaap={handleOpenJaapSafe}
-                language={userProfile.language}
-              />
-              <div className="max-w-xl mx-auto px-4 pb-32 pt-2">
-                <AdMobNativeCard
+          {visitedTabs.siddhi && (
+            <div className={activeTab === 'siddhi' ? 'w-full' : 'hidden'}>
+              <TabContent visible={activeTab === 'siddhi'} pauseOnHide>
+                <SiddhiStatsPage visible={activeTab === 'siddhi'}
+                  userProfile={userProfile}
+                  currentMantra={currentMantra}
+                  completedMalasInSession={sessionMalas}
+                  totalSessionBeads={sessionBeads}
+                  certificateMalas={sadhanaHistoryManager.getTodayMantraMalas(currentMantra.id)}
+                  onOpenCertificate={() => setShowSiddhiCertModal(true)}
+                  onGoToJaap={handleOpenJaapSafe}
                   language={userProfile.language}
-                  variant="native_advanced"
-                  slotName="Siddhi Stats Page"
                 />
-              </div>
+                <div className="max-w-xl mx-auto px-4 pb-32 pt-2">
+                  <AdMobNativeCard
+                    language={userProfile.language}
+                    variant="native_advanced"
+                    slotName="Siddhi Stats Page"
+                  />
+                </div>
+              </TabContent>
             </div>
           )}
           </Suspense>

@@ -41,6 +41,7 @@ import {
 } from 'lucide-react';
 
 interface SadhanaSetupPageProps {
+  visible?: boolean;
   mantra: MantraItem;
   userProfile: UserProfile;
   targetMalas: number;
@@ -82,6 +83,7 @@ const POPULAR_MALA_TARGETS = [1, 3, 11, 21, 51, 108];
 const POPULAR_INTERVALS = [2, 3, 5, 8, 10, 15, 30];
 
 export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
+  visible = true,
   mantra,
   userProfile,
   targetMalas,
@@ -201,10 +203,15 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
 
   // Stop voice and preview sounds when leaving setup
   React.useEffect(() => {
-    return () => {
-      ttsEngine.stop();
-    };
-  }, []);
+    if (!visible) {
+      setPreviewingId(null);
+      setPreviewingVoiceId(null);
+      setIsPlayingTestVoice(false);
+      setShowMudraModal(false);
+      return;
+    }
+    return () => { ttsEngine.stop(); };
+  }, [visible]);
 
   const bellSounds = soundStylesList.filter((s) => s.type === 'bell');
   const shankhSounds = soundStylesList.filter((s) => s.type === 'shankh');

@@ -193,8 +193,9 @@ export const PLAY_BILLING_PRODUCTS: Record<string, PlayBillingProduct> = {
 };
 
 export function resolvePdfPlaySkuByPrice(priceInr: number): string {
-  if (priceInr <= 19) return PLAY_BILLING_PRODUCTS.aastha_pdf_basic_19.productId;
-  if (priceInr <= 91) return PLAY_BILLING_PRODUCTS.aastha_pdf_detailed_54.productId;
+  if (priceInr === 19) return PLAY_BILLING_PRODUCTS.aastha_pdf_basic_19.productId;
+  if (priceInr === 54) return PLAY_BILLING_PRODUCTS.aastha_pdf_detailed_54.productId;
+  if (priceInr !== 94) return '';
   return PLAY_BILLING_PRODUCTS.aastha_pdf_complete_94.productId;
 }
 

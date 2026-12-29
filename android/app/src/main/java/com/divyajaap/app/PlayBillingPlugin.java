@@ -221,6 +221,11 @@ public class PlayBillingPlugin extends Plugin implements PurchasesUpdatedListene
                 return;
             }
             ProductDetails details = productDetailsList.get(0);
+            if (pendingCall == null || !productId.equals(pendingProductId)) return;
+            if (!productId.equals(details.getProductId())) {
+                resolvePendingError("Unexpected Google Play product.");
+                return;
+            }
             Activity activity = getActivity();
             if (activity == null) {
                 resolvePendingError("Activity unavailable for Play Billing sheet");
@@ -247,6 +252,7 @@ public class PlayBillingPlugin extends Plugin implements PurchasesUpdatedListene
 
     @Override
     public void onPurchasesUpdated(@NonNull BillingResult billingResult, List<Purchase> purchases) {
+        if (pendingCall == null || pendingProductId == null) return;
         int code = billingResult.getResponseCode();
         if (code == BillingClient.BillingResponseCode.USER_CANCELED) {
             resolvePendingCancelled();
@@ -260,7 +266,7 @@ public class PlayBillingPlugin extends Plugin implements PurchasesUpdatedListene
                     if (qResult.getResponseCode() == BillingClient.BillingResponseCode.OK && list != null) {
                         for (Purchase p : list) {
                             if (p.getPurchaseState() == Purchase.PurchaseState.PURCHASED &&
-                                (targetSku == null || p.getProducts().contains(targetSku))) {
+                                p.getProducts().contains(targetSku)) {
                                 finalizePurchase(p);
                                 return;
                             }
@@ -276,21 +282,26 @@ public class PlayBillingPlugin extends Plugin implements PurchasesUpdatedListene
             return;
         }
 
-        Purchase target = purchases.get(0);
-        if (pendingProductId != null) {
-            for (Purchase p : purchases) {
-                if (p.getProducts().contains(pendingProductId)) {
-                    target = p;
-                    break;
-                }
+        for (Purchase purchase : purchases) {
+            if (purchase.getProducts().contains(pendingProductId)) {
+                finalizePurchase(purchase);
+                return;
             }
         }
-        finalizePurchase(target);
+        resolvePendingError("Google Play did not return the requested product.");
     }
 
     private void finalizePurchase(@NonNull Purchase purchase) {
+        String sku = pendingProductId;
+        if (pendingCall == null || sku == null || !purchase.getProducts().contains(sku)) return;
         if (purchase.getPurchaseState() == Purchase.PurchaseState.PENDING) {
-            resolvePendingError("Payment is pending confirmation on Google Play.");
+            JSObject result = new JSObject();
+            result.put("pending", true);
+            result.put("purchased", false);
+            PluginCall call = pendingCall;
+            pendingCall = null;
+            pendingProductId = null;
+            call.resolve(result);
             return;
         }
         if (purchase.getPurchaseState() != Purchase.PurchaseState.PURCHASED) {
@@ -298,8 +309,11 @@ public class PlayBillingPlugin extends Plugin implements PurchasesUpdatedListene
             return;
         }
 
-        String sku = !purchase.getProducts().isEmpty() ? purchase.getProducts().get(0) : pendingProductId;
         String token = purchase.getPurchaseToken();
+        if (token == null || token.trim().isEmpty()) {
+            resolvePendingError("Missing Google Play purchase token.");
+            return;
+        }
 
         if (CONSUMABLE_SKUS.contains(sku)) {
             ConsumeParams consumeParams = ConsumeParams.newBuilder()
@@ -329,7 +343,7 @@ public class PlayBillingPlugin extends Plugin implements PurchasesUpdatedListene
     }
 
     private void resolvePendingSuccess(String sku, String token) {
-        if (pendingCall == null) return;
+        if (pendingCall == null || !sku.equals(pendingProductId)) return;
         JSObject ret = new JSObject();
         ret.put("purchased", true);
         ret.put("productId", sku);
