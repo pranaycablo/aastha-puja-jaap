@@ -279,7 +279,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
   // Open Payment Modal for a Tier (skip payment if already unlocked)
   const handleInitiateUnlock = (tier: TierPricing) => {
     if (!validateAnkaInputsBeforePdf()) return;
-    if (unlockedTiers[tier.id]) {
+    if (tier.price === 0 || (!isPlayStoreChannel() && unlockedTiers[tier.id] && hasVerifiedEntitlementToken(`anka_${tier.price}`))) {
       startPdfGeneration(tier);
       return;
     }

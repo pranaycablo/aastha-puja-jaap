@@ -151,7 +151,9 @@ export default {
         appVersion: env.APP_VERSION || "2.6.3",
         allowedPackage: env.ALLOWED_PACKAGE || "com.aasthapujajaap.app",
         integrityRequired: true,
-        playVerificationConfigured: configured(env),
+        // Older app versions use this field as permission to initiate a charge.
+        playVerificationConfigured: configured(env) && env.PLAY_CHECKOUT_ENABLED === 'true',
+        playReceiptVerificationEnabled: configured(env),
         costGuard: {
           freeOnlyMode: String(env.FREE_ONLY_MODE ?? "true").toLowerCase() === "true",
           allowPaidApi: false,

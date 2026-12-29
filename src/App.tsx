@@ -185,6 +185,12 @@ function calculateNewStreak(lastJaapDateStr?: string, currentStreak: number = 1)
 }
 
 // Retain scroll and selection state without reconciling hidden tabs on every bead.
+// Keep the off-screen DOM inert without invalidating the computed style of every child.
+const enableTab = (node: HTMLDivElement | null) => { if (node) node.inert = false; };
+const muteInactiveTab = (node: HTMLDivElement | null) => {
+  if (node) node.inert = true;
+};
+
 const TabContent = React.memo(
   ({ children }: React.PropsWithChildren<{ visible: boolean; pauseOnHide?: boolean }>) => <>{children}</>,
   (prev, next) => !next.visible && (!next.pauseOnHide || !prev.visible)
@@ -1246,7 +1252,7 @@ export const App: React.FC = () => {
           >
           {/* TAB 0: Master Landing Page (Home Hub) */}
           {visitedTabs.home && (
-            <div className={activeTab === 'home' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'home'}>
+            <div ref={activeTab === 'home' ? enableTab : muteInactiveTab} className={activeTab === 'home' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'home'}>
               <TabContent visible={activeTab === 'home'}>
               <MainLandingPage
                 userProfile={userProfile}
@@ -1293,7 +1299,7 @@ export const App: React.FC = () => {
           )}
           {/* TAB 1: Sacred 108-Bead Jaap Sanctuary (lazy-mounted on first visit) */}
           {visitedTabs.jaap && (
-          <div className={activeTab === 'jaap' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'jaap'}>
+          <div ref={activeTab === 'jaap' ? enableTab : muteInactiveTab} className={activeTab === 'jaap' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'jaap'}>
               <TabContent visible={activeTab === 'jaap'} pauseOnHide>
             <JaapPage
               visible={activeTab === 'jaap'}
@@ -1371,7 +1377,7 @@ export const App: React.FC = () => {
 
           {/* TAB 2: 50+ Vedic Mantras & Custom Mantra Granth */}
           {visitedTabs.mantra && (
-            <div className={activeTab === 'mantra' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'mantra'}>
+            <div ref={activeTab === 'mantra' ? enableTab : muteInactiveTab} className={activeTab === 'mantra' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'mantra'}>
               <TabContent visible={activeTab === 'mantra'}>
               <MantraSelectionPage
                 currentMantra={currentMantra}
@@ -1429,7 +1435,7 @@ export const App: React.FC = () => {
 
           {/* TAB 4: Sadhana Setup (10 Divine Voices, Bells, Shankh, Beads) */}
           {visitedTabs.setup && (
-            <div className={activeTab === 'setup' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'setup'}>
+            <div ref={activeTab === 'setup' ? enableTab : muteInactiveTab} className={activeTab === 'setup' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'setup'}>
               <TabContent visible={activeTab === 'setup'} pauseOnHide>
                 <SadhanaSetupPage visible={activeTab === 'setup'}
                   mantra={currentMantra}
@@ -1484,7 +1490,7 @@ export const App: React.FC = () => {
 
           {/* TAB 4: Siddhi Stats, Streaks & Progress Certificate */}
           {visitedTabs.siddhi && (
-            <div className={activeTab === 'siddhi' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'siddhi'}>
+            <div ref={activeTab === 'siddhi' ? enableTab : muteInactiveTab} className={activeTab === 'siddhi' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'siddhi'}>
               <TabContent visible={activeTab === 'siddhi'} pauseOnHide>
                 <SiddhiStatsPage visible={activeTab === 'siddhi'}
                   userProfile={userProfile}

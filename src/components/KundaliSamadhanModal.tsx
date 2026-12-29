@@ -418,7 +418,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
     }
 
     const productId = `kundali_${tier.price}` as RazorpayProductId;
-    if (unlockedTiers[tier.id] && (isPlayStoreChannel() || (await verifyEntitlementWithServer(productId)))) {
+    if (!isPlayStoreChannel() && unlockedTiers[tier.id] && await verifyEntitlementWithServer(productId)) {
       startPdfGeneration(tier);
       return;
     }

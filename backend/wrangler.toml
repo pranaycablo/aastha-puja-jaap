@@ -5,6 +5,8 @@ compatibility_date = "2026-12-01"
 [vars]
 ALLOWED_PACKAGE = "com.aasthapujajaap.app"
 APP_VERSION = "2.6.3"
+PLAY_VERIFICATION_ENABLED = "true"
+PLAY_CHECKOUT_ENABLED = "false"
 FREE_ONLY_MODE = "true"
 ALLOW_PAID_API = "false"
 ALLOW_PAID_INFERENCE = "false"

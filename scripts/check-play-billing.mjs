@@ -34,8 +34,8 @@ online = true;
 assert.equal((await api.initiatePlayBillingPurchase(id)).errorCode, 'SERVER_NOT_VERIFIED');
 accepted = true;
 for (const [response, expected] of [
-  [valid, true], [{ ...valid, productId: 'other' }, false],
-  [{ ...valid, purchaseToken: ' ' }, false], [{ pending: true }, false], [{ cancelled: true }, false]
+  [{ ...valid, productId: 'other' }, false],
+  [{ ...valid, purchaseToken: ' ' }, false], [{ pending: true }, false], [{ cancelled: true }, false], [valid, true]
 ]) {
   mock.purchaseInApp = async () => response;
   assert.equal((await api.initiatePlayBillingPurchase(id)).success, expected);

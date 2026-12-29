@@ -2,7 +2,6 @@ package com.divyajaap.app;
 
 import android.app.Activity;
 import androidx.annotation.NonNull;
-import com.android.billingclient.api.AcknowledgePurchaseParams;
 import com.android.billingclient.api.BillingClient;
 import com.android.billingclient.api.BillingClientStateListener;
 import com.android.billingclient.api.BillingFlowParams;
@@ -335,18 +334,8 @@ public class PlayBillingPlugin extends Plugin implements PurchasesUpdatedListene
                     resolvePendingError("Consume failed: " + consumeResult.getDebugMessage());
                 }
             });
-        } else if (!purchase.isAcknowledged()) {
-            AcknowledgePurchaseParams ackParams = AcknowledgePurchaseParams.newBuilder()
-                .setPurchaseToken(token)
-                .build();
-            billingClient.acknowledgePurchase(ackParams, ackResult -> {
-                if (ackResult.getResponseCode() == BillingClient.BillingResponseCode.OK) {
-                    resolvePendingSuccess(sku, token);
-                } else {
-                    resolvePendingError("Acknowledge failed: " + ackResult.getDebugMessage());
-                }
-            });
         } else {
+            // Server verifies and records the PDF entitlement before acknowledging.
             resolvePendingSuccess(sku, token);
         }
     }

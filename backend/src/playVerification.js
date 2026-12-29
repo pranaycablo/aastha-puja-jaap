@@ -18,7 +18,7 @@ async function publisherToken(env) {
   const input = segment({ alg: 'RS256', typ: 'JWT' }) + '.' + claims;
   const signature = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', key, bytes.encode(input));
   const response = await fetch(oauth, {
-    method: 'POST', redirect: 'error', signal: AbortSignal.timeout(5000),
+    method: 'POST', redirect: 'manual', signal: AbortSignal.timeout(5000),
     body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer',
       assertion: input + '.' + encode(new Uint8Array(signature)) })
   });
@@ -31,7 +31,7 @@ async function publisherToken(env) {
 }
 
 export function configured(env) {
-  return env.PLAY_VERIFICATION_ENABLED === 'true' && !!env.PLAY_SERVICE_ACCOUNT_JSON &&
+  return !!env.PAYMENT_KV && env.PLAY_VERIFICATION_ENABLED === 'true' && !!env.PLAY_SERVICE_ACCOUNT_JSON &&
     env.ALLOWED_PACKAGE === 'com.aasthapujajaap.app';
 }
 
@@ -43,12 +43,24 @@ export async function verifyPlay(env, productId, token) {
     const url = 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/' +
       env.ALLOWED_PACKAGE + '/purchases/products/' + productId + '/tokens/' + encodeURIComponent(token);
     const res = await fetch(url, { headers: { Authorization: 'Bearer ' + auth },
-      signal: AbortSignal.timeout(6000), redirect: 'error', cache: 'no-store' });
+      signal: AbortSignal.timeout(6000), redirect: 'manual', cache: 'no-store' });
     if (!res.ok) return [400, 404, 410].includes(res.status) ? 403 : 503;
     const purchase = await res.json();
     if (purchase.purchaseState !== 0 || purchase.consumptionState !== 0 ||
         (purchase.productId !== undefined && purchase.productId !== productId) ||
         (purchase.purchaseToken !== undefined && purchase.purchaseToken !== token)) return 403;
+    if (purchase.acknowledgementState !== 0 && purchase.acknowledgementState !== 1) return 503;
+    if (purchase.acknowledgementState === 0) {
+      // Persist a stable grant before acknowledging. Never store the raw Play token.
+      // Restores must still recheck Play for refunds and cancellations.
+      const digest = encode(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes.encode(token))));
+      await env.PAYMENT_KV.put('play:grant:' + digest, JSON.stringify({ productId, grantedAt: Date.now() }));
+      const ack = await fetch(url + ':acknowledge', {
+        method: 'POST', headers: { Authorization: 'Bearer ' + auth, 'Content-Type': 'application/json' },
+        body: '{}', redirect: 'manual', signal: AbortSignal.timeout(5000)
+      });
+      if (!ack.ok) return 503;
+    }
     return 200;
   } catch { return 503; }
 }

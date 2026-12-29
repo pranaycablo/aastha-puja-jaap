@@ -172,6 +172,7 @@ export async function initiatePlayBillingPurchase(
         success: false, errorCode: 'SERVER_NOT_VERIFIED',
         error: isHi ? 'खरीद की पुष्टि नहीं हुई। दोबारा भुगतान न करें। बाद में खरीद पुनर्स्थापित करें।' : 'Could not verify purchase. Do not pay again. Retry Restore Purchases later.'
       };
+      restored.set(productId, res.purchaseToken);
       return {
         success: true,
         sku: catalogProduct.productId,

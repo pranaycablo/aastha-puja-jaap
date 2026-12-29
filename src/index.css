@@ -523,8 +523,7 @@ html.large-text-mode {
   top: 0;
   height: 0;
   overflow: clip;
-  visibility: hidden;
+  opacity: 0;
   pointer-events: none;
   contain: layout paint;
 }
-.aastha-inactive-tab * { visibility: hidden !important; }
