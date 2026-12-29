@@ -119,7 +119,18 @@ function offlineHands(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [react(), offlineHands(), pruneCloudChaptersPlugin()],
+  plugins: [react(), offlineHands(), pruneCloudChaptersPlugin(), {
+    name: 'free-only-release',
+    apply: 'build',
+    configResolved(config) {
+      const env = config.env;
+      if (env.VITE_AASTHA_TRANSLATOR_URL?.trim() ||
+          ['VITE_ALLOW_PAID_API', 'VITE_ALLOW_PAID_INFERENCE', 'VITE_ALLOW_AUTOMATIC_UPGRADE']
+            .some(key => /^(1|true|yes)$/i.test(env[key]?.trim() || ''))) {
+        throw new Error('Free-only build requires static translation packs and no paid API flags.');
+      }
+    }
+  }],
   server: {
     port: 3000,
     host: '127.0.0.1'

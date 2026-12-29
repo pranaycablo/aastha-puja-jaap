@@ -218,6 +218,7 @@ class AdMobService {
     // 100% Inline / In-Feed Ad Architecture:
     // Floating / pinned native overlay banners are intentionally disabled so Header & BottomNavBar
     // remain 100% clean and unobstructed. All ads render inline via AdMobNativeCard.
+    if (this.bannerEpoch > 0 && !this.bannerVisible && !this.bannerHeightPx) return;
     this.bannerEpoch++;
     this.bannerVisible = false;
     this.bannerHeightPx = 0;

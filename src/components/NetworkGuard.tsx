@@ -3,7 +3,6 @@ import { Network } from '@capacitor/network';
 import { WifiOff, RefreshCw } from 'lucide-react';
 import { useAppLanguage } from '../contexts/LanguageContext';
 import {
-  checkHybridConnectivity,
   NO_INTERNET_MESSAGE_EN,
   NO_INTERNET_MESSAGE_HI
 } from '../utils/startupCoordinator';
@@ -22,13 +21,9 @@ export const NetworkGuard: React.FC<NetworkGuardProps> = ({ children }) => {
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
   const verifyRealConnection = async (): Promise<boolean> => {
-    const result = await checkHybridConnectivity({
-      isDeviceConnected: async () => {
-        const status = await Network.getStatus();
-        return status.connected;
-      }
-    });
-    return result.connected && result.backendReachable;
+    // Network availability is independent of an optional payment backend's quota.
+    try { return (await Network.getStatus()).connected; }
+    catch { return typeof navigator !== 'undefined' && navigator.onLine; }
   };
 
   useEffect(() => {

@@ -251,10 +251,12 @@ export const JaapPage: React.FC<JaapPageProps> = ({
         else lock = acquired;
       } catch { /* Screen lock is optional. */ }
     };
-    void sync();
+    // Avoid native wake-lock churn for brief visits while switching tabs.
+    const wakeTimer = window.setTimeout(sync, 1000);
     document.addEventListener('visibilitychange', sync);
     return () => {
       generation++;
+      window.clearTimeout(wakeTimer);
       document.removeEventListener('visibilitychange', sync);
       void lock?.release().catch(() => {});
     };

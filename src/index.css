@@ -495,14 +495,22 @@ html.large-text-mode {
   #root .aastha-canvas-bg {
     background: #fffbf5;
   }
-  #root .aastha-chrome-bottom button:active {
+}
+
+/* Avoid a full WebView redraw before navigation commits on touch screens. */
+@media (pointer: coarse) {
+  body { text-rendering: auto; }
+  #root nav.aastha-chrome-bottom button:active {
     transform: none;
     scale: none;
-    background-color: rgb(255 255 255 / 14%);
-    border-radius: 12px;
   }
+  #root nav.aastha-chrome-bottom button, #root nav.aastha-chrome-bottom button * {
+    transition: none !important;
+  }
+  #root nav.aastha-chrome-bottom button:active { opacity: .85; }
+  #root main .aastha-card { box-shadow: none; }
   #root main [class*="shadow-"]:not(:focus-visible) {
-    --tw-shadow: 0 1px 2px rgb(120 53 15 / 9%);
+    --tw-shadow: 0 0 transparent;
   }
-  #root main [class*="drop-shadow-"] { --tw-drop-shadow: ; }
+  #root main [class*="drop-shadow-"] { filter: none; }
 }

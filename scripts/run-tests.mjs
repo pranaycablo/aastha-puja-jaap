@@ -724,6 +724,27 @@ try {
     assert.equal((await badLangRes.json()).error, 'INVALID_TARGET_LANG');
   });
 
+  await test('Paid flags cannot trigger inference or upstream requests on the free-only Worker', async () => {
+    const {default: worker} = await import('../backend/src/worker.js');
+    const original = globalThis.fetch;
+    let calls = 0;
+    globalThis.fetch = async () => { calls++; throw new Error('unexpected network'); };
+    try {
+      const env = {
+        FREE_ONLY_MODE: 'true', ALLOW_PAID_API: 'true',
+        ENABLE_WORKERS_AI_INFERENCE: 'true', AI_DAILY_MAX_REQUESTS: '500',
+        AI: { run: async () => { calls++; } }
+      };
+      const response = await worker.fetch(new Request('https://edge.test/api/translate', {
+        method: 'POST', headers: {Origin:'capacitor://localhost','Content-Type':'application/json'},
+        body: JSON.stringify({text:'परीक्षण',sourceLang:'hi',targetLang:'en'})
+      }), env);
+      assert.equal(response.status, 403);
+      assert.equal((await response.json()).error, 'PAID_API_FORBIDDEN');
+      assert.equal(calls, 0);
+    } finally { globalThis.fetch = original; }
+  });
+
   await test('Android configuration locks package com.divyajaap.app, official brand, and TEST AdMob ID', () => {
     const stringsXml = fs.readFileSync(path.resolve('android/app/src/main/res/values/strings.xml'), 'utf8');
     const manifestXml = fs.readFileSync(path.resolve('android/app/src/main/AndroidManifest.xml'), 'utf8');
@@ -1451,7 +1472,9 @@ try {
     assert.ok(wranglerToml.includes('ENABLE_WORKERS_AI_INFERENCE = "false"'), 'Workers AI must stay disabled for strict zero-cost protection');
     assert.ok(wranglerToml.includes('AI_DAILY_MAX_REQUESTS = "0"'), 'AI_DAILY_MAX_REQUESTS must default to 0');
     const workerSrc = fs.readFileSync('backend/src/worker.js', 'utf8');
-    assert.ok(workerSrc.includes('function parseSafeDailyAiLimit'), 'worker.js must parse daily limit safely without || 250 bug');
+    assert.ok(!wranglerToml.includes('[ai]') && !workerSrc.includes('env.AI.run'), 'No metered AI binding or invocation is allowed');
+    const guard = fs.readFileSync('src/components/NetworkGuard.tsx','utf8');
+    assert.ok(!guard.includes('checkHybridConnectivity'), 'Network retry must not call the owner backend');
 
     const pbJava = fs.readFileSync('android/app/src/main/java/com/divyajaap/app/PlayBillingPlugin.java', 'utf8');
     assert.ok(pbJava.includes('public void queryPurchases(PluginCall call)'), 'PlayBillingPlugin.java must implement native queryPurchases');

@@ -8,42 +8,9 @@ const ALLOWED_SHA256 = [
   "ca956435690a9d1542626aba8ff86e4b9a1537ea0bdc31b7d36fe90d57b47e2f",
 ];
 
-// Zero Owner Cost runtime state (conservative isolate-level cache & daily AI cap)
+// Zero Owner Cost runtime state (bounded in-memory cache, no AI binding)
 const TRANSLATE_CACHE_MAX = 300;
 const __aasthaTranslateCache = new Map();
-let __aasthaDailyAiDay = "";
-let __aasthaDailyAiCount = 0;
-
-function parseSafeDailyAiLimit(raw) {
-  if (raw === undefined || raw === null || String(raw).trim() === "") return 0;
-  const parsed = Number.parseInt(String(raw).trim(), 10);
-  if (!Number.isFinite(parsed) || parsed <= 0) return 0;
-  return Math.min(500, parsed);
-}
-
-function checkAndIncrementDailyAiQuota(env) {
-  // Fail-closed: if cost guard is off, paid mode requested, or Workers AI disabled, block inference.
-  const freeOnly = String(env?.FREE_ONLY_MODE ?? "true").toLowerCase() === "true";
-  const allowPaidInference = String(env?.ALLOW_PAID_INFERENCE ?? "false").toLowerCase() === "true";
-  const aiEnabled = String(env?.ENABLE_WORKERS_AI_INFERENCE ?? "false").toLowerCase() === "true";
-  if (!freeOnly || allowPaidInference || !aiEnabled) {
-    return { allowed: false, reason: "WORKERS_AI_DISABLED_FOR_ZERO_COST" };
-  }
-  const maxDaily = parseSafeDailyAiLimit(env?.AI_DAILY_MAX_REQUESTS);
-  if (maxDaily <= 0) {
-    return { allowed: false, reason: "AI_DAILY_MAX_REQUESTS_ZERO" };
-  }
-  const todayUtc = new Date().toISOString().slice(0, 10);
-  if (__aasthaDailyAiDay !== todayUtc) {
-    __aasthaDailyAiDay = todayUtc;
-    __aasthaDailyAiCount = 0;
-  }
-  if (__aasthaDailyAiCount >= maxDaily) {
-    return { allowed: false, reason: "FREE_DAILY_QUOTA_REACHED" };
-  }
-  __aasthaDailyAiCount += 1;
-  return { allowed: true, used: __aasthaDailyAiCount, limit: maxDaily };
-}
 
 function getCachedTranslation(key) {
   const hit = __aasthaTranslateCache.get(key);
@@ -188,9 +155,9 @@ export default {
           allowPaidApi: false,
           allowPaidInference: false,
           allowAutomaticUpgrade: false,
-          workersAiInferenceEnabled: String(env.ENABLE_WORKERS_AI_INFERENCE ?? "false").toLowerCase() === "true",
+          workersAiInferenceEnabled: false,
           globalQuotaEnforced: false,
-          aiDailyLimit: parseSafeDailyAiLimit(env.AI_DAILY_MAX_REQUESTS),
+          aiDailyLimit: 0,
         },
         timestamp: Date.now(),
       }, 200, request, env);
@@ -742,42 +709,7 @@ export default {
           }, 200, request, env);
         }
 
-        // Priority 1: Cloudflare Workers AI @cf/meta/m2m100-1.2b (24/7 edge inference, strictly capped free tier)
-        // STRICT QUALITY GATE: Only languages verified accurate on real Gita benchmarks.
-        // gu, pa, ta, kn, or, ne hallucinated on m2m100-1.2b and are BLOCKED to protect scripture integrity.
-        const M2M_SUPPORTED = new Set(["hi", "en", "bn", "mr", "ml"]);
-        if (env.AI && M2M_SUPPORTED.has(targetLang) && M2M_SUPPORTED.has(sourceLang) && sourceLang !== targetLang) {
-          const quota = checkAndIncrementDailyAiQuota(env);
-          if (quota.allowed) {
-            try {
-              const aiRes = await env.AI.run("@cf/meta/m2m100-1.2b", {
-                text,
-                source_lang: sourceLang,
-                target_lang: targetLang
-              });
-              const aiText = String(aiRes?.translated_text || "").trim();
-              if (aiText && aiText !== text) {
-                const entry = {
-                  translatedText: aiText,
-                  provider: "cloudflare_workers_ai_m2m100_1_2b",
-                  verificationStatus: "MACHINE_TRANSLATED_UNVERIFIED",
-                };
-                setCachedTranslation(cacheKey, entry);
-                return jsonResponse({
-                  ok: true,
-                  ...entry,
-                  sourceLang,
-                  targetLang,
-                  cacheHit: false,
-                }, 200, request, env);
-              }
-            } catch {
-              // Fall through cleanly to permitted free fallback
-            }
-          }
-        }
-
-        // Priority 2: Safe fallback via translate.googleapis.com (unauthenticated free endpoint only; never paid API)
+        // No inference binding, even if a deployment variable is mistakenly enabled.
         if (String(env?.ALLOW_PAID_API ?? "false").toLowerCase() === "true") {
           return jsonResponse({ ok: false, error: "PAID_API_FORBIDDEN", verificationStatus: "TRANSLATION_PENDING" }, 403, request, env);
         }
