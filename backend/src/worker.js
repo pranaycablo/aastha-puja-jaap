@@ -1,3 +1,4 @@
+import { configured, verifyPlay } from './playVerification.js';
 /**
  * Aastha Puja Jaap - Edge Security & Secret Isolation Worker
  * Keeps HMAC signing secrets, integrity verification, and scripture/translation proxies
@@ -150,6 +151,7 @@ export default {
         appVersion: env.APP_VERSION || "2.6.3",
         allowedPackage: env.ALLOWED_PACKAGE || "com.aasthapujajaap.app",
         integrityRequired: true,
+        playVerificationConfigured: configured(env),
         costGuard: {
           freeOnlyMode: String(env.FREE_ONLY_MODE ?? "true").toLowerCase() === "true",
           allowPaidApi: false,
@@ -287,44 +289,15 @@ export default {
       }
     }
 
-    // 3. Server-side purchase / entitlement verification (fail-closed unless Play Billing or test flag configured)
     if (request.method === "POST" && path === "/api/verify-purchase") {
-      try {
-        const body = await request.json();
-        const token = String(body.purchaseToken || "").trim();
-        const productId = String(body.productId || "").trim();
-        if (!token || !productId || token.length < 16) {
-          return jsonResponse({ ok: false, valid: false, error: "INVALID_PURCHASE_DATA" }, 400, request, env);
-        }
-        // Fail closed: never trust client-supplied JSON as Play Integrity proof.
-        if (env.ALLOW_TEST_INTEGRITY_STUB !== "true") {
-          return jsonResponse(
-            {
-              ok: false,
-              verified: false,
-              error: "PLAY_INTEGRITY_ATTESTATION_REQUIRED",
-            },
-            501,
-            request,
-            env
-          );
-        }
-
-        const secret = env.APP_HMAC_SECRET;
-        if (!secret) {
-          return jsonResponse({ ok: false, error: "SERVER_SECRET_NOT_CONFIGURED" }, 500, request, env);
-        }
-        if (env.ALLOW_TEST_PURCHASE_STUB !== "true") {
-          return jsonResponse({ ok: false, valid: false, error: "PLAY_BILLING_VERIFICATION_REQUIRED" }, 501, request, env);
-        }
-        const receiptToken = await signHmacToken(secret, {
-          productId,
-          verifiedAt: Date.now(),
-        });
-        return jsonResponse({ ok: true, valid: true, receiptToken }, 200, request, env);
-      } catch {
-        return jsonResponse({ ok: false, error: "INVALID_REQUEST" }, 400, request, env);
-      }
+      let body;
+      try { body = await request.json(); }
+      catch { return jsonResponse({ ok: false, valid: false }, 400, request, env); }
+      const status = await verifyPlay(env, body?.productId, body?.purchaseToken);
+      return jsonResponse(status === 200
+        ? { ok: true, valid: true, productId: body.productId }
+        : { ok: false, valid: false, error: status === 503 ? "PLAY_VERIFICATION_UNAVAILABLE" : "INVALID_PURCHASE" },
+        status, request, env);
     }
 
     // 3b. Razorpay Order Creation (Server-side price authority)

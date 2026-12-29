@@ -824,8 +824,8 @@ export const KarMalaMudraGuide: React.FC<KarMalaMudraGuideProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center p-2.5 sm:p-4 bg-black/75 backdrop-blur-md animate-fadeIn">
-      <div className="relative w-full max-w-lg bg-gradient-to-b from-[#180A2D] via-[#100620] to-[#0A0414] text-white rounded-3xl border-2 border-amber-500/40 shadow-2xl overflow-hidden flex flex-col max-h-[92dvh]">
+    <div role="dialog" aria-label={isHi ? 'करमाला और हस्त मुद्रा' : 'Kar-Mala and hand gestures'} className="fixed inset-0 z-[100] flex items-center justify-center p-2.5 sm:p-4 bg-black/75 backdrop-blur-md animate-fadeIn">
+      <div className="relative w-full max-w-lg bg-gradient-to-b from-[#180A2D] via-[#100620] to-[#0A0414] text-white rounded-3xl border-2 border-amber-500/40 shadow-2xl overflow-hidden flex flex-col max-h-full">
         
         {/* MODAL HEADER */}
         <div className="relative px-4 sm:px-5 pt-3.5 pb-3 bg-gradient-to-r from-orange-950/70 via-amber-900/50 to-purple-950/70 border-b border-amber-500/30 flex items-center justify-between">
@@ -843,6 +843,7 @@ export const KarMalaMudraGuide: React.FC<KarMalaMudraGuideProps> = ({
             </div>
           </div>
           <button
+            aria-label={isHi ? 'बंद करें' : 'Close'}
             onClick={onClose}
             className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 active:scale-90 flex items-center justify-center text-amber-200 border border-white/10 transition-colors"
           >

@@ -148,8 +148,8 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       } else {
         setRestoreStatus(
           language === 'hi'
-            ? `Google Play से ${result.purchases.length} खरीद मिलीं (सर्वर सत्यापन आवश्यक है)।`
-            : `Found ${result.purchases.length} purchase(s) on Google Play (server verification required).`
+            ? `Google Play से ${result.purchases.length} खरीद सत्यापित हुईं। रिपोर्ट खोलने के लिए संबंधित विकल्प चुनें।`
+            : `Found ${result.purchases.length} verified purchase(s). Select the corresponding report to open it.`
         );
       }
     } catch {

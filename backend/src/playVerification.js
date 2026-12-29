@@ -1,0 +1,54 @@
+const oauth = 'https://oauth2.googleapis.com/token';
+const products = new Set(['aastha_pdf_basic_19', 'aastha_pdf_detailed_54', 'aastha_pdf_complete_94']);
+const bytes = new TextEncoder();
+function encode(data) {
+  return btoa(String.fromCharCode(...data)).replaceAll('+', '-').replaceAll('/', '_').replace(/=+$/, '');
+}
+const segment = value => encode(bytes.encode(JSON.stringify(value)));
+let cached;
+async function publisherToken(env) {
+  const now = Math.floor(Date.now() / 1000);
+  if (cached?.account === env.PLAY_SERVICE_ACCOUNT_JSON && cached.until > now + 60) return cached.token;
+  const account = JSON.parse(env.PLAY_SERVICE_ACCOUNT_JSON);
+  const der = atob(account.private_key.replace(/-----[^-]+-----|\s/g, ''));
+  const key = await crypto.subtle.importKey('pkcs8', Uint8Array.from(der, c => c.charCodeAt(0)),
+    { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['sign']);
+  const claims = segment({ iss: account.client_email, iat: now, exp: now + 3300,
+    aud: oauth, scope: 'https://www.googleapis.com/auth/androidpublisher' });
+  const input = segment({ alg: 'RS256', typ: 'JWT' }) + '.' + claims;
+  const signature = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', key, bytes.encode(input));
+  const response = await fetch(oauth, {
+    method: 'POST', redirect: 'error', signal: AbortSignal.timeout(5000),
+    body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer',
+      assertion: input + '.' + encode(new Uint8Array(signature)) })
+  });
+  if (!response.ok) throw Error('Publisher unavailable');
+  const result = await response.json();
+  if (!result.access_token) throw Error('No Publisher token');
+  cached = { account: env.PLAY_SERVICE_ACCOUNT_JSON, token: result.access_token,
+    until: now + Math.min(3600, Number(result.expires_in)) };
+  return cached.token;
+}
+
+export function configured(env) {
+  return env.PLAY_VERIFICATION_ENABLED === 'true' && !!env.PLAY_SERVICE_ACCOUNT_JSON &&
+    env.ALLOWED_PACKAGE === 'com.aasthapujajaap.app';
+}
+
+export async function verifyPlay(env, productId, token) {
+  if (!products.has(productId) || typeof token !== 'string' || !/^[a-zA-Z0-9._~+-]{16,2048}$/.test(token) || /^\.+$/.test(token)) return 400;
+  if (!configured(env)) return 503;
+  try {
+    const auth = await publisherToken(env);
+    const url = 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/' +
+      env.ALLOWED_PACKAGE + '/purchases/products/' + productId + '/tokens/' + encodeURIComponent(token);
+    const res = await fetch(url, { headers: { Authorization: 'Bearer ' + auth },
+      signal: AbortSignal.timeout(6000), redirect: 'error', cache: 'no-store' });
+    if (!res.ok) return [400, 404, 410].includes(res.status) ? 403 : 503;
+    const purchase = await res.json();
+    if (purchase.purchaseState !== 0 || purchase.consumptionState !== 0 ||
+        (purchase.productId !== undefined && purchase.productId !== productId) ||
+        (purchase.purchaseToken !== undefined && purchase.purchaseToken !== token)) return 403;
+    return 200;
+  } catch { return 503; }
+}

@@ -410,6 +410,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
             </div>
           </div>
           <button
+            aria-label={isHi ? 'बंद करें' : 'Close'}
             onClick={onClose}
             className="p-1.5 rounded-full hover:bg-white/20 active:scale-95 transition-all text-amber-200"
           >
@@ -769,6 +770,7 @@ export const AnkaGyanModal: React.FC<AnkaGyanModalProps> = ({
         <div className="fixed inset-0 z-[75] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 overflow-y-auto animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-orange-400 rounded-3xl max-w-sm w-full p-4 shadow-2xl space-y-3.5 text-center relative select-none">
             <button
+              aria-label={isHi ? 'भुगतान विंडो बंद करें' : 'Close payment window'}
               onClick={() => setShowPaymentModal(false)}
               className="absolute top-3 right-3 p-1 rounded-full hover:bg-orange-100 text-gray-500"
             >

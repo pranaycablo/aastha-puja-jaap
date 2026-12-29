@@ -543,6 +543,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
               <span>{isHi ? 'वास्तु' : 'Vastu'}</span>
             </button>
             <button
+              aria-label={isHi ? 'बंद करें' : 'Close'}
               onClick={onClose}
               className="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition-all active:scale-90"
             >
@@ -2248,6 +2249,7 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
         <div className="fixed inset-0 z-[75] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 overflow-y-auto animate-fadeIn">
           <div className="bg-[#FFFDF9] border-2 border-orange-400 rounded-3xl max-w-sm w-full p-4 shadow-2xl space-y-3.5 text-center relative select-none">
             <button
+              aria-label={isHi ? 'भुगतान विंडो बंद करें' : 'Close payment window'}
               onClick={() => setShowPaymentModal(false)}
               className="absolute top-3 right-3 p-1 rounded-full hover:bg-orange-100 text-gray-500"
             >

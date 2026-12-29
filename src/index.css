@@ -514,3 +514,17 @@ html.large-text-mode {
   }
   #root main [class*="drop-shadow-"] { filter: none; }
 }
+
+/* Preserve layout of visited tab contents. Clip the inactive wrapper so it
+   cannot add scroll distance, receive touches, or expose fixed overlays. */
+.aastha-inactive-tab {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 0;
+  overflow: clip;
+  visibility: hidden;
+  pointer-events: none;
+  contain: layout paint;
+}
+.aastha-inactive-tab * { visibility: hidden !important; }

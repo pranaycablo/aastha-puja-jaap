@@ -68,6 +68,7 @@ export const SanatanTotkeModal: React.FC<SanatanTotkeModalProps> = ({
             </div>
           </div>
           <button
+            aria-label={isHi ? 'बंद करें' : 'Close'}
             onClick={onClose}
             className="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 text-white flex items-center justify-center transition-all active:scale-90 cursor-pointer"
           >

@@ -7,12 +7,36 @@
  * - Fails closed when native Play Billing plugin is unavailable or product is policy-gated.
  */
 
+import { BACKEND_BASE_URL } from '../../config/backendConfig';
 import { Capacitor, registerPlugin } from '@capacitor/core';
 import {
   getPlayBillingProduct,
   isPlayProductEnabled,
   type PlayBillingProduct
 } from '../../config/playBillingConfig';
+
+// Keep verified tokens in memory only. Always revalidate before reuse.
+const restored = new Map<string, string>();
+
+async function verifyOnServer(productId?: string, purchaseToken?: string): Promise<boolean> {
+  if (!BACKEND_BASE_URL.startsWith('https://')) return false;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 13000);
+  try {
+    const response = await fetch(BACKEND_BASE_URL + (productId ? '/api/verify-purchase' : '/api/config'), {
+      method: productId ? 'POST' : 'GET', cache: 'no-store', redirect: 'error',
+      signal: controller.signal,
+      headers: productId ? { 'Content-Type': 'application/json' } : {},
+      body: productId ? JSON.stringify({ productId, purchaseToken }) : undefined
+    });
+    if (!response.ok) return false;
+    const result = await response.json();
+    return result.ok === true && (productId
+      ? result.valid === true && result.productId === productId
+      : result.playVerificationConfigured === true && result.allowedPackage === 'com.aasthapujajaap.app');
+  } catch { return false; }
+  finally { clearTimeout(timer); }
+}
 
 export interface PlayBillingPurchaseResult {
   success: boolean;
@@ -115,6 +139,17 @@ export async function initiatePlayBillingPurchase(
   }
 
   try {
+    const existing = restored.get(productId);
+    if (existing) {
+      if (await verifyOnServer(productId, existing)) return { success: true, sku: productId, purchaseToken: existing };
+      restored.delete(productId);
+      return { success: false, errorCode: 'RESTORE_RECHECK_FAILED',
+        error: isHi ? 'पुरानी खरीद की पुष्टि नहीं हुई। दोबारा भुगतान न करें।' : 'Restore recheck failed. Do not pay again.' };
+    }
+    if (!await verifyOnServer()) return {
+      success: false, errorCode: 'VERIFIER_OFFLINE',
+      error: isHi ? 'खरीद का सत्यापन उपलब्ध नहीं है। भुगतान शुरू नहीं हुआ।' : 'Verification unavailable. Checkout has not started.'
+    };
     const res = await plugin.purchaseInApp({
       productId: catalogProduct.productId,
       type: catalogProduct.playType
@@ -133,6 +168,10 @@ export async function initiatePlayBillingPurchase(
       };
     }
     if (res?.purchased === true && res.productId === catalogProduct.productId && res.purchaseToken?.trim()) {
+      if (!await verifyOnServer(res.productId, res.purchaseToken)) return {
+        success: false, errorCode: 'SERVER_NOT_VERIFIED',
+        error: isHi ? 'खरीद की पुष्टि नहीं हुई। दोबारा भुगतान न करें। बाद में खरीद पुनर्स्थापित करें।' : 'Could not verify purchase. Do not pay again. Retry Restore Purchases later.'
+      };
       return {
         success: true,
         sku: catalogProduct.productId,
@@ -209,6 +248,7 @@ export async function restorePlayPurchases(): Promise<RestorePurchasesResult> {
     };
   }
   try {
+    restored.clear();
     const res = await plugin.queryPurchases({ type: 'inapp' });
     if (res?.ok !== true || !Array.isArray(res.purchases)) {
       return {
@@ -226,6 +266,12 @@ export async function restorePlayPurchases(): Promise<RestorePurchasesResult> {
         purchaseToken: p.purchaseToken,
         isAcknowledged: Boolean(p.isAcknowledged)
       }));
+    for (const item of list) {
+      if (!await verifyOnServer(item.productId, item.purchaseToken)) {
+        return { ok: false, purchases: [], error: 'Purchase verification unavailable or denied.' };
+      }
+    }
+    for (const item of list) restored.set(item.productId, item.purchaseToken);
     return { ok: true, purchases: list };
   } catch (err) {
     return {

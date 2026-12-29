@@ -226,6 +226,15 @@ public class PlayBillingPlugin extends Plugin implements PurchasesUpdatedListene
                 resolvePendingError("Unexpected Google Play product.");
                 return;
             }
+            ProductDetails.OneTimePurchaseOfferDetails offer = details.getOneTimePurchaseOfferDetails();
+            long rupees = productId.equals("aastha_pdf_basic_19") ? 19 :
+                productId.equals("aastha_pdf_detailed_54") ? 54 :
+                productId.equals("aastha_pdf_complete_94") ? 94 : 0;
+            if (rupees == 0 || offer == null || !"INR".equals(offer.getPriceCurrencyCode())
+                    || offer.getPriceAmountMicros() != rupees * 1000000L) {
+                resolvePendingError("Google Play price differs from the displayed price. No payment started.");
+                return;
+            }
             Activity activity = getActivity();
             if (activity == null) {
                 resolvePendingError("Activity unavailable for Play Billing sheet");
