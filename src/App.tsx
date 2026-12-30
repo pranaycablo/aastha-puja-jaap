@@ -26,7 +26,7 @@ import type { SevaTab } from './components/SevaCommunityModal';
 import { IS_RAZORPAY_DEMO_MODE } from './utils/razorpayService';
 import { isPlayStoreChannel } from './config/buildChannel';
 
-import { MainLandingPage } from './components/MainLandingPage';
+import { MainLandingPage as Landing } from './components/MainLandingPage';
 const RazorpayDemoModal = lazy(() =>
   import('./components/RazorpayDemoModal').then((m) => ({ default: m.RazorpayDemoModal }))
 );
@@ -43,9 +43,31 @@ const DEFAULT_FALLBACK_MANTRA: MantraItem = {
   benefits: 'मानसिक शांति, भय मुक्ति एवं आध्यात्मिक उन्नति।'
 };
 
-const MantraSelectionPage = lazy(() =>
+// The navigation shell recreates handlers on every tab switch. Keep handler
+// identities stable while forwarding clicks to the latest committed props.
+function memoizeTab<P extends object>(Page: React.ComponentType<P>) {
+  const View = React.memo<P & { refreshHour?: number }>(props => React.createElement(Page, props));
+  return function CachedTab(props: P & { refreshHour?: number }) {
+    const { refreshHour, ...data } = props;
+    const latest = useRef(props);
+    React.useLayoutEffect(() => { latest.current = props; });
+    const [handlers] = useState(() => new Map<string, (...args: unknown[]) => unknown>());
+    const forwarded = { ...data } as Record<string, unknown>;
+    for (const [name, value] of Object.entries(data)) {
+      if (!/^on[A-Z]/.test(name) || typeof value !== 'function') continue;
+      if (!handlers.has(name)) handlers.set(name, (...args) => {
+        const fn = (latest.current as Record<string, unknown>)[name];
+        if (typeof fn === 'function') return fn(...args);
+      });
+      forwarded[name] = handlers.get(name);
+    }
+    return <View {...(forwarded as P)} refreshHour={refreshHour} />;
+  };
+}
+const MainLandingPage = memoizeTab(Landing);
+const MantraSelectionPage = memoizeTab(lazy(() =>
   import('./components/MantraSelectionPage').then((m) => ({ default: m.MantraSelectionPage }))
-);
+));
 const MantraGuidePage = lazy(() =>
   import('./components/MantraGuidePage').then((m) => ({ default: m.MantraGuidePage }))
 );
@@ -1255,6 +1277,7 @@ export const App: React.FC = () => {
             <div ref={activeTab === 'home' ? enableTab : muteInactiveTab} className={activeTab === 'home' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'home'}>
               <TabContent visible={activeTab === 'home'}>
               <MainLandingPage
+                refreshHour={new Date().getHours() + 24 * new Date().getDate()}
                 userProfile={userProfile}
                 currentMantra={currentMantra}
                 onOpenKundali={() => handleOpenKundaliSafe('kundali')}

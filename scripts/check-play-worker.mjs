@@ -54,4 +54,23 @@ code = 429;
 assert.equal((await post()).status, 503);
 code = 404;
 assert.equal((await post()).status, 403);
+let refreshes = 0, lookups = 0;
+globalThis.fetch = async url => {
+  if (url === 'https://oauth2.googleapis.com/token') {
+    refreshes++;
+    return Response.json({access_token: 'refreshed-fixture', expires_in: 3600});
+  }
+  lookups++;
+  if (lookups === 2) return Response.json(payload);
+  const reason = lookups === 1 ? 'authError' : 'permissionDenied';
+  return Response.json({error:{errors:[{reason}]}}, {status:401});
+};
+assert.equal((await post()).status, 200);
+assert.equal(refreshes, 1);
+const denied = await post();
+assert.equal(denied.status, 502);
+assert.equal((await denied.json()).error, 'PLAY_PUBLISHER_ACCESS_DENIED');
+assert.equal(lookups, 3);
+assert.equal(refreshes, 1);
+assert.equal(writes, 1);
 console.log('PASS offline Publisher API verification fixtures');

@@ -39,11 +39,25 @@ export async function verifyPlay(env, productId, token) {
   if (!products.has(productId) || typeof token !== 'string' || !/^[a-zA-Z0-9._~+-]{16,2048}$/.test(token) || /^\.+$/.test(token)) return 400;
   if (!configured(env)) return 503;
   try {
-    const auth = await publisherToken(env);
+    const reused = cached?.account === env.PLAY_SERVICE_ACCOUNT_JSON &&
+      cached.until > Date.now() / 1000 + 60;
+    let auth = await publisherToken(env);
     const url = 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/' +
       env.ALLOWED_PACKAGE + '/purchases/products/' + productId + '/tokens/' + encodeURIComponent(token);
-    const res = await fetch(url, { headers: { Authorization: 'Bearer ' + auth },
+    const lookup = () => fetch(url, { headers: { Authorization: 'Bearer ' + auth },
       signal: AbortSignal.timeout(6000), redirect: 'manual', cache: 'no-store' });
+    let res = await lookup();
+    // Refresh a stale cached credential once. Never retry a Play permissions
+    // failure or turn it into a rejection of the customer's purchase.
+    if (res.status === 401 && reused) {
+      const reason = (await res.json().catch(() => null))?.error?.errors?.[0]?.reason;
+      if (reason === 'authError' || reason === 'invalidCredentials') {
+        if (cached?.token === auth) cached = undefined;
+        auth = await publisherToken(env);
+        res = await lookup();
+      }
+    }
+    if (res.status === 401 || res.status === 403) return 502;
     if (!res.ok) return [400, 404, 410].includes(res.status) ? 403 : 503;
     const purchase = await res.json();
     if (purchase.purchaseState !== 0 || purchase.consumptionState !== 0 ||

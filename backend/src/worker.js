@@ -296,6 +296,9 @@ export default {
       try { body = await request.json(); }
       catch { return jsonResponse({ ok: false, valid: false }, 400, request, env); }
       const status = await verifyPlay(env, body?.productId, body?.purchaseToken);
+      if (status === 502) {
+        return jsonResponse({ ok: false, valid: false, error: 'PLAY_PUBLISHER_ACCESS_DENIED' }, status, request, env);
+      }
       return jsonResponse(status === 200
         ? { ok: true, valid: true, productId: body.productId }
         : { ok: false, valid: false, error: status === 503 ? "PLAY_VERIFICATION_UNAVAILABLE" : "INVALID_PURCHASE" },
