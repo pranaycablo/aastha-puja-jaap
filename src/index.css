@@ -507,7 +507,9 @@ html.large-text-mode {
   #root nav.aastha-chrome-bottom button, #root nav.aastha-chrome-bottom button * {
     transition: none !important;
   }
-  #root nav.aastha-chrome-bottom button:active { opacity: .85; }
+  /* The selected icon and underline provide feedback on activation.
+     Avoid a separate full WebView draw for the transient pressed state. */
+  #root nav.aastha-chrome-bottom button { -webkit-tap-highlight-color: transparent; }
   #root main .aastha-card { box-shadow: none; }
   #root main [class*="shadow-"]:not(:focus-visible) {
     --tw-shadow: 0 0 transparent;
@@ -515,15 +517,21 @@ html.large-text-mode {
   #root main [class*="drop-shadow-"] { filter: none; }
 }
 
-/* Preserve layout of visited tab contents. Clip the inactive wrapper so it
-   cannot add scroll distance, receive touches, or expose fixed overlays. */
-.aastha-inactive-tab {
+/* Keep the same scroll viewport and layer bounds when switching tabs.
+   Do not transform the wrapper: fixed dialogs must stay viewport-relative. */
+.aastha-canvas-bg > main {
+  position: relative;
+  min-height: calc(100dvh - var(--aastha-header-h) - var(--aastha-bottombar-h) - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+}
+.aastha-canvas-bg > main > div[aria-hidden] {
   position: absolute;
-  inset-inline: 0;
-  top: 0;
-  height: 0;
-  overflow: clip;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  will-change: opacity;
+}
+.aastha-inactive-tab {
   opacity: 0;
   pointer-events: none;
-  contain: layout paint;
 }

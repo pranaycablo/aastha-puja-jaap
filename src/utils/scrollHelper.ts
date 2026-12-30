@@ -10,9 +10,10 @@ export function scrollToTop(container?: HTMLElement | null): void {
       window.scrollTo(0, 0);
     }
 
-    if (container) {
-      container.scrollTop = 0;
-    }
+    const scroller = container ?? document.querySelector<HTMLElement>(
+      '.aastha-canvas-bg > main > div[aria-hidden="false"]'
+    );
+    if (scroller) scroller.scrollTop = 0;
   } catch (e) {
     // Graceful fallback
   }
