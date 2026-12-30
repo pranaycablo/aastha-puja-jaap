@@ -2,7 +2,7 @@
   "id": "vyakarana_vedanga",
   "titleHi": "व्याकरण वेदांग (पाणिनि अष्टाध्यायी सार)",
   "titleEn": "Vyakarana Vedanga (Panini Ashtadhyayi)",
-  "totalChapters": 1,
+  "totalChapters": 5,
   "categoryKey": "vedangas",
   "chapters": [
     1,
@@ -10,5 +10,7 @@
     3,
     4,
     5
-  ]
+  ],
+  "totalVerses": 14,
+  "status": "partial"
 }

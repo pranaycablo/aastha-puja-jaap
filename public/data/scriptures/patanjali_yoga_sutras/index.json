@@ -2,7 +2,7 @@
   "id": "patanjali_yoga_sutras",
   "titleHi": "पातञ्जल योगदर्शन (योगसूत्र)",
   "titleEn": "Patanjali Yoga Sutras",
-  "totalChapters": 1,
+  "totalChapters": 5,
   "categoryKey": "darshanas",
   "chapters": [
     1,
@@ -10,5 +10,9 @@
     3,
     4,
     5
-  ]
+  ],
+  "totalVerses": 505,
+  "source": "sa.wikisource.org",
+  "license": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "status": "partial"
 }

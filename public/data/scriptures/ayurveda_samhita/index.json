@@ -2,7 +2,7 @@
   "id": "ayurveda_samhita",
   "titleHi": "आयुर्वेद संहिता (चरक व सुश्रुत सार)",
   "titleEn": "Ayurveda Samhita",
-  "totalChapters": 1,
+  "totalChapters": 5,
   "categoryKey": "upavedas",
   "chapters": [
     1,
@@ -10,5 +10,7 @@
     3,
     4,
     5
-  ]
+  ],
+  "totalVerses": 14,
+  "status": "partial"
 }

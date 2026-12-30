@@ -1,12 +1,16 @@
 {
   "id": "chanakya_niti",
   "titleHi": "चाणक्य नीति",
-  "totalChapters": 1,
+  "totalChapters": 5,
   "chapters": [
     1,
     2,
     3,
     4,
     5
-  ]
+  ],
+  "totalVerses": 304,
+  "source": "sa.wikisource.org",
+  "license": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "status": "partial"
 }

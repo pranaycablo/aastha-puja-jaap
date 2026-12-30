@@ -1,14 +1,29 @@
 {
   "id": "ganesh_purana",
-  "titleHi": "श्री गणेश पुराण",
+  "titleHi": "गणेश पुराण",
   "titleEn": "Ganesh Purana",
-  "totalChapters": 1,
+  "totalChapters": 15,
   "categoryKey": "upapuranas",
   "chapters": [
     1,
     2,
     3,
     4,
-    5
-  ]
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "source": "sa.wikisource.org",
+  "edition": "Sanskrit Wikisource (Upasanakhanda)",
+  "license": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "totalVerses": 758,
+  "status": "partial"
 }

@@ -2,7 +2,7 @@
   "id": "samkhya_darshana",
   "titleHi": "सांख्य दर्शन (महर्षि कपिल)",
   "titleEn": "Samkhya Darshana",
-  "totalChapters": 1,
+  "totalChapters": 5,
   "categoryKey": "darshanas",
   "chapters": [
     1,
@@ -10,5 +10,9 @@
     3,
     4,
     5
-  ]
+  ],
+  "totalVerses": 75,
+  "source": "sa.wikisource.org",
+  "license": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "status": "partial"
 }
