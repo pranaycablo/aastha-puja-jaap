@@ -63,7 +63,13 @@ jobs:
           pip install "transformers>=4.41,<4.49" sentencepiece IndicTransToolkit
 
       - name: Run FREE_ONLY_MODE batch translation
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
+          if [ -z "${HF_TOKEN:-}" ]; then
+            echo "::error::Missing HF_TOKEN secret. Accept the free MIT license on https://huggingface.co/ai4bharat/indictrans2-indic-indic-dist-320M (and indictrans2-indic-en-dist-200M), create a free read-only Hugging Face token, and add it as GitHub Secret HF_TOKEN."
+            exit 1
+          fi
           python scripts/translate-free-batch.py \
             --lang "${{ inputs.target_lang }}" \
             --book "${{ inputs.book_id }}" \

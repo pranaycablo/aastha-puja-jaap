@@ -114,9 +114,10 @@ def load_indictrans_model(target_lang: str):
         else "ai4bharat/indictrans2-indic-indic-dist-320M"
     )
     device = "cuda" if torch.cuda.is_available() else "cpu"
+    hf_token = os.environ.get("HF_TOKEN") or None
     print(f"Loading MIT model {model_id} on {device}...")
-    tokenizer = AutoTokenizer.from_pretrained(model_id, trust_remote_code=True)
-    model = AutoModelForSeq2SeqLM.from_pretrained(model_id, trust_remote_code=True).to(device)
+    tokenizer = AutoTokenizer.from_pretrained(model_id, trust_remote_code=True, token=hf_token)
+    model = AutoModelForSeq2SeqLM.from_pretrained(model_id, trust_remote_code=True, token=hf_token).to(device)
     model.eval()
     processor = IndicProcessor(inference=True)
     return model_id, device, tokenizer, model, processor
