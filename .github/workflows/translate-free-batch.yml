@@ -60,7 +60,7 @@ jobs:
         run: |
           pip install --upgrade pip
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install transformers sentencepiece IndicTransToolkit
+          pip install "transformers>=4.41,<4.49" sentencepiece IndicTransToolkit
 
       - name: Run FREE_ONLY_MODE batch translation
         run: |
