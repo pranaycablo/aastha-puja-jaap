@@ -8,11 +8,18 @@
     3,
     4,
     5,
+    7,
+    8,
+    9,
     15,
     23,
     29,
     49,
     50,
+    51,
+    68,
+    72,
+    77,
     81
   ],
   "authenticChapters": [
@@ -20,7 +27,7 @@
   ],
   "status": "sanskrit_chapters_fetched_translation_pending",
   "source": "sa.wikisource.org (CC-BY-SA-4.0 / Public Domain)",
-  "totalChapters": 11,
-  "totalVerses": 980,
+  "totalChapters": 18,
+  "totalVerses": 1656,
   "license": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)"
 }
