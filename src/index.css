@@ -535,3 +535,10 @@ html.large-text-mode {
   opacity: 0;
   pointer-events: none;
 }
+/* Give mobile WebView an opaque scroll layer so the entire canvas
+   underneath need not be blended on every tab switch. */
+@media (pointer: coarse) {
+  .aastha-canvas-bg > main > div[aria-hidden] {
+    background-color: #fffbf5;
+  }
+}

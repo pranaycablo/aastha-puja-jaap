@@ -111,7 +111,7 @@ export const RatnaGyanModal: React.FC<RatnaGyanModalProps> = ({
         </div>
 
         {/* MAIN SCROLLABLE CONTENT */}
-        <div className="flex-1 overflow-y-auto p-3.5 sm:p-5 space-y-4">
+        <div key={selectedGemstone.id} className="flex-1 overflow-y-auto p-3.5 sm:p-5 space-y-4">
           
           {/* GEMSTONE HERO DISPLAY */}
           <div className="bg-white border-2 border-amber-300 rounded-3xl p-4 shadow-sm flex flex-col sm:flex-row items-center gap-4 relative overflow-hidden">
