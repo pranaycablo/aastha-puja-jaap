@@ -1,0 +1,603 @@
+{
+  "bookId": "vayu_purana",
+  "chapterNum": 19,
+  "titleHi": "वायु पुराण — अध्याय 19",
+  "source": "sa.wikisource.org",
+  "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A4%BE%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%AE%E0%A5%8D%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF",
+  "sourceTitle": "वायुपुराणम्/पूर्वार्धम्/अध्यायः १९",
+  "sourceLicense": "CC-BY-SA-4.0 / Public Domain (Sanskrit Wikisource)",
+  "edition": "Sanskrit Wikisource (Purvardham)",
+  "fetchedAt": "2026-12-30T11:02:19.276Z",
+  "translationStatus": "sanskrit_only_pending_authentic_translation",
+  "totalVerses": 84,
+  "shlokas": [
+    {
+      "shlokaNum": 1,
+      "sanskrit": "।। वायुरुवाच ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 2,
+      "sanskrit": "अत ऊर्द्ध्वं प्रवक्ष्यामि अरिष्टानि निबोधत॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 3,
+      "sanskrit": "येन ज्ञानविशेषेण मृत्युं पश्यति चात्मनः ।। १९.१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 4,
+      "sanskrit": "अरुन्धतीं ध्रुवञ्चैव सोमच्छायां महापथम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 5,
+      "sanskrit": "यो न पश्येत्स नो जीवेन्नरः संवत्सरात्परम् ।। १९.२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 6,
+      "sanskrit": "अरश्मिवन्तमादित्यं रश्मिवन्तञ्च पावकम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 7,
+      "sanskrit": "यः पश्येन्न च जीवेत मासादेकादशात्परम् ।। १९.३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 8,
+      "sanskrit": "वमेन्मूत्रं करीषं वा सुवर्णं रजतं तथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 9,
+      "sanskrit": "प्रत्यक्षमथ वा स्वप्ने दशमासान् स जीवति ।। १९.४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 10,
+      "sanskrit": "अग्रतः पृष्ठतो वापि खण्टं यस्य पदम्भवेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 11,
+      "sanskrit": "पांसुले कर्दमे वापि सप्तमासान् स जीवति ।। १९.५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 12,
+      "sanskrit": "काकः कपोतो गृध्रो वा निलीयेद्यस्य मूर्द्धनि॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 13,
+      "sanskrit": "क्रव्यादो वा खगः कश्चित् षण्मासान्नातिवर्त्तते ।। १९.६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 14,
+      "sanskrit": "बध्ये द्वायसपङ्क्तीभिः पांशुवर्षैण वा पुनः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 15,
+      "sanskrit": "छायां वा विकृतां पश्येच्चतुःपञ्च स जीवति ।। १९.७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 16,
+      "sanskrit": "अनभ्रे विद्युतं पश्येद्दक्षिणां दिशमाश्रिताम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 17,
+      "sanskrit": "उदकेन्द्रध नुर्वापि त्रयो द्वौवा स जीवति ।। १९.८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 18,
+      "sanskrit": "अप्सु वा यदि वाऽऽदर्शे आत्मानं यो न पश्यति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 19,
+      "sanskrit": "अशिरस्कं तथात्मानं मासादूर्द्ध्वं न जीवति ।। १९.९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 20,
+      "sanskrit": "शवगन्धि भवेद्गात्रं वसागन्धि ह्यथापि वा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 21,
+      "sanskrit": "मृत्युर्ह्युपस्थितस्तस्य अर्द्धमासं स जीवति ।। १९.१० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 22,
+      "sanskrit": "सम्भिन्नो मारुतो यस्य मर्मस्थानानि कृन्तति॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 23,
+      "sanskrit": "अद्भिः स्पृष्टो न दृष्येच्च तस्य मृत्युरुपस्थितः ।। १९.११ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 24,
+      "sanskrit": "ऋक्षवानरयुक्तेन रथेनाशान्तु दक्षिणाम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 25,
+      "sanskrit": "गायन्नथ व्रजेत् स्वप्ने विद्यान्मृत्युरुपस्थितः ।। १९.१२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 26,
+      "sanskrit": "कृष्णाम्ब रधरा श्यामा गायन्ती वाथ चाङ्गना॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 27,
+      "sanskrit": "यन्नयेद्दक्षिणामाशां स्वप्ने सोऽपि न जीवति ।। १९.१३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 28,
+      "sanskrit": "छिद्रं वासशचव कृष्णञ्च स्वप्रे यो विधृयान्नरः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 29,
+      "sanskrit": "भग्नं वा श्रवणं दृष्ट्वा विद्यान्मृत्युरुपस्थितः ।। १९.१४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 30,
+      "sanskrit": "आमस्तकतलाद्यस्तु निमज्जेत्पङ्कसागरे॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 31,
+      "sanskrit": "दृष्ट्वा तु तादृशं स्वप्नं सद्य एव न जीवति ।। १९.१५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 32,
+      "sanskrit": "भस्माङ्गाराश्च केशांश्च नदीं शुष्कां भुजङ्गमान्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 33,
+      "sanskrit": "पश्येद्यो दशरात्रन्तु न स जीवेत तादृशः ।। १९.१६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 34,
+      "sanskrit": "कृष्णैश्च विकटैश्चैव पुरुषैरुद्यतायुधैः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 35,
+      "sanskrit": "पाषाणैस्ताड्यते स्वप्ने यः सद्यो न स जीवति ।। १९.१७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 36,
+      "sanskrit": "सूर्योदये प्रत्युषसि प्रत्यक्षं यस्य वै शिवा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 37,
+      "sanskrit": "क्रोशन्ती सम्मुखाभ्येति म गतायुर्भवेन्नरः ।। १९.१८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 38,
+      "sanskrit": "यस्य वै स्रातमात्रस्य हृदयं पीङ्यते भृशम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 39,
+      "sanskrit": "जायते दन्तहर्षश्च तं गतायुषमादिशेत् ।। १९.१९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 40,
+      "sanskrit": "भूयो भूयः श्वसेद्यस्तु रात्रौ वा यदि वा दिवा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 41,
+      "sanskrit": "दीपगन्धञ्च नो वेत्ति विद्यान्मृत्युमुपस्थितम् ।। १९.२० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 42,
+      "sanskrit": "रात्रौ चेन्द्रायुधं पश्येद्दिवा नक्षत्रमण्डलम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 43,
+      "sanskrit": "परनेत्रेषु चात्मानं न पश्येन्न स जीवति ।। १९.२१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 44,
+      "sanskrit": "नेत्रमेकं स्रवेद्यस्य कर्णौ स्थानाच्च भ्रश्यतः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 45,
+      "sanskrit": "नासा च वक्रा भवति स ज्ञेयो गतजीवितः ।। १९.२२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 46,
+      "sanskrit": "यस्य कृष्णा खरा जिह्वा पङ्कभासञ्च वै मुखम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 47,
+      "sanskrit": "गण्डे चिपिटके रक्ते तस्य मृत्युरुपस्थितः ।। १९.२३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 48,
+      "sanskrit": "मुक्तकेशो हसंश्चैव गायन् नृत्यंश्च यो नरः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 49,
+      "sanskrit": "याम्याशाभिमुखो गच्छेत्तदन्तं तस्य जीवितम् ।। १९.२४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 50,
+      "sanskrit": "यस्य स्वेदसमुद्भूताः श्वेतसर्षपसन्निभाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 51,
+      "sanskrit": "स्वेदा भवन्ति ह्यसकृत्तस्य मृत्युरुपश्थितः ।। १९.२५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 52,
+      "sanskrit": "उष्ठ्रा वा रासभा वापि युक्ताः स्व्परे रथेऽशुभाः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 53,
+      "sanskrit": "यस्य सोपि न जीवेत दक्षिणाभिमुखो गतः ।। १९.२६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 54,
+      "sanskrit": "द्वे चात्र परमेऽरिष्टे एतद्रूपं परं भवेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 55,
+      "sanskrit": "घोषं न श्रृणुयात् कर्णे ज्योतिर्न्नेत्रे न पश्यति ।। १९.२७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 56,
+      "sanskrit": "श्वभ्रेयो निपतेत् स्वप्ने द्वारञ्चास्य न विद्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 57,
+      "sanskrit": "न चोतिष्ठति यः श्वब्रात्तदन्तं तस्य जीवितम् ।। १९.२८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 58,
+      "sanskrit": "ऊर्द्ध्वा च दृष्टिर्न च सम्प्रतिष्ठा रक्ता पुनः सम्परिवर्त्तमाना॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 59,
+      "sanskrit": "मुखस्य चोष्मा मुषिरा च नाभिरत्युष्णमूत्रो विषमस्थ एव ।। १९.२९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 60,
+      "sanskrit": "दिवा वा यति वा रात्रौ प्रत्यक्षं योऽभिहन्यते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 61,
+      "sanskrit": "तं पश्येदथ हन्तारं स हतस्तु न जीवति ।। १९.३० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 62,
+      "sanskrit": "अग्निप्रवेशं कुरुते स्वप्नान्ते यस्तु मानवः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 63,
+      "sanskrit": "स्मृतिं नोपलभेच्चापि तदन्तं तस्य जीवितम् ।। १९.३१ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 64,
+      "sanskrit": "यस्तु प्रावरणं शुक्लं स्वकं पश्यति मानवः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 65,
+      "sanskrit": "रक्तं कृष्णमपि स्वप्ने तस्य मृत्युरुपस्थितः ।। १९.३२ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 66,
+      "sanskrit": "अरिष्टसूचिते देहे तस्मिन् काल उपागते॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 67,
+      "sanskrit": "त्यक्त्वा भयविषादञ्च उद्गच्छेदूभुद्धिमान्नरः ।। १९.३३ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 68,
+      "sanskrit": "प्राचीं वा यदि वोदीचीं दिशं निष्क्रम्य वै शुचिः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 69,
+      "sanskrit": "समेऽतिस्थावरे देशे विविक्ते जनवर्ज्जिते ।। १९.३४ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 70,
+      "sanskrit": "उदङ्मुखः प्राङ्मुखो वा स्वस्थः स्वाचान्त एव च॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 71,
+      "sanskrit": "स्वस्तिकोपनिविष्टश्च नमस्कृत्य महेश्वरम्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 72,
+      "sanskrit": "समकायशिरोग्रीवं धार्येन्नावलोकयेत् ।। १९.३५ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 73,
+      "sanskrit": "यथा दीपो निवातस्यो नेङ्गते सोपमा स्मृता॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 74,
+      "sanskrit": "प्रागुदक्प्रवणे देशे तस्माद्युञ्जीत योगवित् ।। १९.३६ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 75,
+      "sanskrit": "प्राणे च रमते नित्यं चक्षुषोः स्पर्शने तथा॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 76,
+      "sanskrit": "श्रोत्रे मनसि बुद्धौ च तथा वक्षसि धारयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 77,
+      "sanskrit": "न तस्य धारणायोगाद्वायुः सर्वं प्रवर्त्तते ।। १९.३७ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 78,
+      "sanskrit": "कालघर्मझ्च विज्ञाय समूह़ञ्चैव सर्वशः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 79,
+      "sanskrit": "द्वादशाध्यात्ममित्येवं योगधारणमुच्यते ।। १९.३८ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 80,
+      "sanskrit": "शतमष्ट शतं वापि धारणां मूर्ध्नि धारयेत्॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 81,
+      "sanskrit": "न तस्य धारणायोगाद्वायुः सर्वं प्रवर्तते ।। १९.३९ ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 82,
+      "sanskrit": "ततस्त्वापूरयेद्देहमोङ्कारेण समाहितः॥",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 83,
+      "sanskrit": "अथोङ्कारमयो योगी न क्षरेत्त्वक्षरी भवेत् । १९.४० ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    },
+    {
+      "shlokaNum": 84,
+      "sanskrit": "इति श्रीमहापुराणे वायुप्रोक्ते अरिष्टानि नामैकोनविंशोऽध्यायः ।",
+      "hindi": "",
+      "english": "",
+      "translationStatus": "sanskrit_only_pending_authentic_translation"
+    }
+  ]
+}
