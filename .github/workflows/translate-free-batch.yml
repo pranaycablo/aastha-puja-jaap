@@ -1,0 +1,89 @@
+name: Free Open-Source Batch Translation (IndicTrans2)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_lang:
+        description: 'Target language code (hi, en, bn, ta, te, mr, gu, kn, ml, or, as, ne, mai, kok, pa)'
+        required: true
+        default: 'hi'
+        type: choice
+        options:
+          - hi
+          - en
+          - bn
+          - as
+          - ne
+          - mai
+          - kok
+          - mr
+          - gu
+          - pa
+          - ta
+          - te
+          - kn
+          - ml
+          - or
+      book_id:
+        description: 'Optional single bookId (leave blank for next untranslated chapters)'
+        required: false
+        default: ''
+        type: string
+      max_chapters:
+        description: 'Max chapters to translate in this free run (1-10)'
+        required: false
+        default: '3'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  translate-batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install MIT-licensed AI4Bharat IndicTrans2 dependencies (CPU, $0)
+        run: |
+          pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers sentencepiece IndicTransToolkit
+
+      - name: Run FREE_ONLY_MODE batch translation
+        run: |
+          python scripts/translate-free-batch.py \
+            --lang "${{ inputs.target_lang }}" \
+            --book "${{ inputs.book_id }}" \
+            --max-chapters "${{ inputs.max_chapters }}"
+
+      - name: Regenerate catalogs and verify integrity
+        run: |
+          node scripts/generate-content-manifest.mjs
+          node scripts/check-book-sync.mjs
+          npm test
+
+      - name: Commit and push verified translation packs
+        run: |
+          if [ -z "$(git status --porcelain public/data/translations public/data/content-manifest.json public/data/content-version.json)" ]; then
+            echo "No new translation packs generated."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/translations public/data/content-manifest.json public/data/content-version.json
+          git commit -m "chore(translations): add free IndicTrans2 batch for ${{ inputs.target_lang }}"
+          git push
