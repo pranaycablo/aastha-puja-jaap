@@ -1,5 +1,25 @@
 import assert from 'node:assert/strict';
 import { build } from 'esbuild';
+import { readFileSync } from 'node:fs';
+import ts from 'typescript';
+
+// The donation image used to sit outside the guard protecting the UPI link.
+const setup = ts.createSourceFile('SadhanaSetupPage.tsx',
+  readFileSync('src/components/SadhanaSetupPage.tsx', 'utf8'),
+  ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+function checkPaymentMarkup(node, directOnly = false) {
+  if (ts.isBinaryExpression(node) && node.operatorToken.kind === ts.SyntaxKind.AmpersandAmpersandToken &&
+      node.left.getText(setup) === '!isPlayStoreChannel()') {
+    checkPaymentMarkup(node.right, true);
+    return;
+  }
+  if ((ts.isStringLiteralLike(node) || ts.isTemplateHead(node)) &&
+      /sanstha_donation_qr|upi:\/\/pay/i.test(node.text)) {
+    assert.ok(directOnly, 'Play settings must hide both the donation QR and UPI intent');
+  }
+  ts.forEachChild(node, child => checkPaymentMarkup(child, directOnly));
+}
+checkPaymentMarkup(setup);
 
 const { outputFiles } = await build({
   stdin: { contents: `export * from './src/services/payment/playBillingService.ts';

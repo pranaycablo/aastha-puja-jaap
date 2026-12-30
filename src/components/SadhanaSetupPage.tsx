@@ -843,6 +843,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       </div>
 
       {/* 5. SANSTHA DONATION & SEVA SECTION */}
+      {!isPlayStoreChannel() && (
       <div className="aastha-deferred-card bg-gradient-to-br from-amber-50 via-orange-50 to-amber-100 border-2 border-orange-300 rounded-3xl p-4 shadow-sm mb-4 space-y-3 text-center">
         <div className="flex items-center justify-center gap-2 text-orange-950">
           <Heart className="w-5 h-5 text-red-600 fill-red-600" />
@@ -886,8 +887,6 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
           ))}
         </div>
 
-        {!isPlayStoreChannel() ? (
-          <>
             {/* UPI ID & COPY */}
             <div className="max-w-xs mx-auto flex items-center justify-between p-2 bg-white/90 border border-orange-300 rounded-xl text-xs font-mono">
               <span className="font-bold text-orange-950 truncate">aasthapoojajap@naviaxis</span>
@@ -914,16 +913,8 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
                 <span>{language === 'hi' ? `UPI ऐप से ₹${selectedDonationAmt} दान करें` : `Donate ₹${selectedDonationAmt} via UPI`}</span>
               </a>
             </div>
-          </>
-        ) : (
-          <p className="text-xs font-bold text-orange-900 bg-white/80 rounded-xl p-2.5 border border-orange-200 max-w-xs mx-auto">
-            {localize(
-              'सहयोग के लिए Google Play पर सुरक्षित विकल्प चुनें।',
-              'Use Google Play for secure offerings inside the app.'
-            )}
-          </p>
-        )}
       </div>
+      )}
 
       {/* Complete Legal & Spiritual Disclaimer (Liability-Free Assurance) */}
       <div className="aastha-deferred-card bg-amber-50/80 border border-amber-300/80 rounded-2xl p-3.5 shadow-xs mb-3 space-y-1.5 text-left">
