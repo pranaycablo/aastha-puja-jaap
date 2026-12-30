@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { OnTabHide } from './TabLifecycle';
 import { UserProfile, MantraItem, LanguageCode } from '../types';
 import { DEITY_CONFIG, DEITY_CONFIG_EN } from '../data/mantraDatabase';
 import { AdMobNativeCard } from './AdMobNativeCard';
@@ -15,7 +16,6 @@ import {
 } from 'lucide-react';
 
 interface SiddhiStatsPageProps {
-  visible?: boolean;
   userProfile: UserProfile;
   currentMantra: MantraItem;
   completedMalasInSession: number;
@@ -27,7 +27,6 @@ interface SiddhiStatsPageProps {
 }
 
 export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
-  visible = true,
   userProfile,
   currentMantra,
   completedMalasInSession,
@@ -42,13 +41,13 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
   const deity = deityConfig[userProfile.ishtDevta] || deityConfig.shiva;
   const deityLabel = deity?.label ? deity.label.split('(')[0].trim() : (isHindi ? 'भगवान शिव' : 'Lord Shiva');
   const [showHistoryModal, setShowHistoryModal] = useState<boolean>(false);
-  React.useEffect(() => { if (!visible) setShowHistoryModal(false); }, [visible]);
 
   return (
     <div
       className="w-full max-w-lg mx-auto flex flex-col p-4 select-none"
       style={{ paddingBottom: 'calc(7rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
     >
+      <OnTabHide onHide={() => setShowHistoryModal(false)} />
       {/* Royal Header */}
       <div className="bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white rounded-3xl p-5 shadow-lg mb-4 text-center relative overflow-hidden">
         <div className="relative z-10 flex flex-col items-center">

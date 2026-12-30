@@ -19,6 +19,7 @@ import { NetworkGuard } from './components/NetworkGuard';
 import { Header } from './components/Header';
 import { AdMobNativeCard } from './components/AdMobNativeCard';
 import { BottomNavBar, BottomNavTab } from './components/BottomNavBar';
+import { TabVisible } from './components/TabLifecycle';
 import type { VerificationRedirectTarget } from './components/SankalpOnboarding';
 import type { JyotishTabType } from './components/KundaliSamadhanModal';
 import type { ScriptureCategory } from './components/SacredGranthReaderModal';
@@ -71,9 +72,9 @@ const MantraSelectionPage = memoizeTab(lazy(() =>
 const MantraGuidePage = lazy(() =>
   import('./components/MantraGuidePage').then((m) => ({ default: m.MantraGuidePage }))
 );
-const SadhanaSetupPage = lazy(() =>
+const SadhanaSetupPage = memoizeTab(lazy(() =>
   import('./components/SadhanaSetupPage').then((m) => ({ default: m.SadhanaSetupPage }))
-);
+));
 const FullScreenRewardAdModal = lazy(() =>
   import('./components/FullScreenRewardAdModal').then((m) => ({ default: m.FullScreenRewardAdModal }))
 );
@@ -89,9 +90,9 @@ const NotificationCenterModal = lazy(() =>
 const AutoUpdateModal = lazy(() =>
   import('./components/AutoUpdateModal').then((m) => ({ default: m.AutoUpdateModal }))
 );
-const SiddhiStatsPage = lazy(() =>
+const SiddhiStatsPage = memoizeTab(lazy(() =>
   import('./components/SiddhiStatsPage').then((m) => ({ default: m.SiddhiStatsPage }))
-);
+));
 const SiddhiCertificateModal = lazy(() =>
   import('./components/SiddhiCertificateModal').then((m) => ({ default: m.SiddhiCertificateModal }))
 );
@@ -213,10 +214,20 @@ const muteInactiveTab = (node: HTMLDivElement | null) => {
   if (node) node.inert = true;
 };
 
-const TabContent = React.memo(
+const CachedContent = React.memo(
   ({ children }: React.PropsWithChildren<{ visible: boolean; pauseOnHide?: boolean }>) => <>{children}</>,
   (prev, next) => !next.visible && (!next.pauseOnHide || !prev.visible)
 );
+
+function TabContent(props: React.ComponentProps<typeof CachedContent>) {
+  return (
+    <TabVisible.Provider value={props.visible}>
+      <Suspense fallback={<div role="progressbar" aria-busy="true" className="mx-4 mt-3 h-44 rounded-2xl bg-orange-100" />}>
+        <CachedContent {...props} />
+      </Suspense>
+    </TabVisible.Provider>
+  );
+}
 
 function VoiceNotice() {
   const [failed, setFailed] = useState(false);
@@ -1459,8 +1470,8 @@ export const App: React.FC = () => {
           {/* TAB 4: Sadhana Setup (10 Divine Voices, Bells, Shankh, Beads) */}
           {visitedTabs.setup && (
             <div ref={activeTab === 'setup' ? enableTab : muteInactiveTab} className={activeTab === 'setup' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'setup'}>
-              <TabContent visible={activeTab === 'setup'} pauseOnHide>
-                <SadhanaSetupPage visible={activeTab === 'setup'}
+              <TabContent visible={activeTab === 'setup'}>
+                <SadhanaSetupPage
                   mantra={currentMantra}
                   userProfile={userProfile}
                   targetMalas={targetMalas}
@@ -1514,13 +1525,13 @@ export const App: React.FC = () => {
           {/* TAB 4: Siddhi Stats, Streaks & Progress Certificate */}
           {visitedTabs.siddhi && (
             <div ref={activeTab === 'siddhi' ? enableTab : muteInactiveTab} className={activeTab === 'siddhi' ? 'w-full' : 'aastha-inactive-tab'} aria-hidden={activeTab !== 'siddhi'}>
-              <TabContent visible={activeTab === 'siddhi'} pauseOnHide>
-                <SiddhiStatsPage visible={activeTab === 'siddhi'}
+              <TabContent visible={activeTab === 'siddhi'}>
+                <SiddhiStatsPage
                   userProfile={userProfile}
                   currentMantra={currentMantra}
                   completedMalasInSession={sessionMalas}
                   totalSessionBeads={sessionBeads}
-                  certificateMalas={sadhanaHistoryManager.getTodayMantraMalas(currentMantra.id)}
+                  certificateMalas={activeTab === 'siddhi' ? sadhanaHistoryManager.getTodayMantraMalas(currentMantra.id) : 0}
                   onOpenCertificate={() => setShowSiddhiCertModal(true)}
                   onGoToJaap={handleOpenJaapSafe}
                   language={userProfile.language}

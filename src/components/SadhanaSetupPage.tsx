@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { OnTabHide } from './TabLifecycle';
 import {
   MantraItem,
   UserProfile,
@@ -41,7 +42,6 @@ import {
 } from 'lucide-react';
 
 interface SadhanaSetupPageProps {
-  visible?: boolean;
   mantra: MantraItem;
   userProfile: UserProfile;
   targetMalas: number;
@@ -83,7 +83,6 @@ const POPULAR_MALA_TARGETS = [1, 3, 11, 21, 51, 108];
 const POPULAR_INTERVALS = [2, 3, 5, 8, 10, 15, 30];
 
 export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
-  visible = true,
   mantra,
   userProfile,
   targetMalas,
@@ -202,16 +201,14 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
   const recommendedMantraSeconds = calculateMantraRecommendedDuration(mantra.text, speechSpeed);
 
   // Stop voice and preview sounds when leaving setup
-  React.useEffect(() => {
-    if (!visible) {
-      setPreviewingId(null);
-      setPreviewingVoiceId(null);
-      setIsPlayingTestVoice(false);
-      setShowMudraModal(false);
-      return;
-    }
-    return () => { ttsEngine.stop(); };
-  }, [visible]);
+  const stopPreviews = () => {
+    if (isPlayingTestVoice || previewingVoiceId) ttsEngine.stop();
+    setPreviewingId(null);
+    setPreviewingVoiceId(null);
+    setIsPlayingTestVoice(false);
+    setShowMudraModal(false);
+  };
+  React.useEffect(() => () => { ttsEngine.stop(); }, []);
 
   const bellSounds = soundStylesList.filter((s) => s.type === 'bell');
   const shankhSounds = soundStylesList.filter((s) => s.type === 'shankh');
@@ -286,6 +283,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       className="w-full max-w-lg mx-auto flex flex-col select-none animate-fadeIn"
       style={{ paddingBottom: 'calc(6.5rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
     >
+      <OnTabHide onHide={stopPreviews} />
       {/* Top Header & Back Navigation */}
       <div className="flex items-center justify-between mb-3">
         <button
