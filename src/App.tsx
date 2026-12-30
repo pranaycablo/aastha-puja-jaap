@@ -19,7 +19,7 @@ import { NetworkGuard } from './components/NetworkGuard';
 import { Header } from './components/Header';
 import { AdMobNativeCard } from './components/AdMobNativeCard';
 import { BottomNavBar, BottomNavTab } from './components/BottomNavBar';
-import { TabVisible } from './components/TabLifecycle';
+import { TabVisible, dismissTabDialog } from './components/TabLifecycle';
 import type { VerificationRedirectTarget } from './components/SankalpOnboarding';
 import type { JyotishTabType } from './components/KundaliSamadhanModal';
 import type { ScriptureCategory } from './components/SacredGranthReaderModal';
@@ -1063,6 +1063,7 @@ export const App: React.FC = () => {
       return true;
     }
 
+    if (dismissTabDialog()) return true;
     // Secondary sub-tab stepping:
     if (activeTab === 'guide') {
       setActiveTab('mantra');

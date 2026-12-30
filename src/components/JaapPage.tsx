@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { DialogBack } from './TabLifecycle';
 import {
   MantraItem,
   UserProfile,
@@ -339,6 +340,11 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       clearCelebrations();
       setShowCertificateModal(false);
       setShowAutoStartConfirm(false);
+      setShowResetConfirm(false);
+      setShowCustomIntervalModal(false);
+      setShowMudraModal(false);
+      setShowHistoryModal(false);
+      setShowAddMantraModal(false);
       setMalaCompletionBanner(null);
     };
     if (!visible || isSelectingSadhana) pause();
@@ -1532,6 +1538,14 @@ export const JaapPage: React.FC<JaapPageProps> = ({
       )}
 
       {/* Confirmation Modal for Resetting Session */}
+      {showResetConfirm ? <DialogBack close={() => setShowResetConfirm(false)} />
+        : showAutoStartConfirm ? <DialogBack close={() => setShowAutoStartConfirm(false)} />
+        : showAddMantraModal ? <DialogBack close={() => setShowAddMantraModal(false)} />
+        : showHistoryModal ? <DialogBack close={() => setShowHistoryModal(false)} />
+        : showMudraModal ? <DialogBack close={() => setShowMudraModal(false)} />
+        : showCertificateModal ? <DialogBack close={() => setShowCertificateModal(false)} />
+        : showCustomIntervalModal ? <DialogBack close={() => setShowCustomIntervalModal(false)} />
+        : null}
       {showResetConfirm && (
         <div className="fixed inset-0 z-[90] bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
           <div className="bg-white rounded-3xl border-2 border-amber-300 shadow-2xl max-w-sm w-full p-5 text-center space-y-3">

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { OnTabHide } from './TabLifecycle';
+import { DialogBack, OnTabHide } from './TabLifecycle';
 import {
   MantraItem,
   UserProfile,
@@ -284,6 +284,7 @@ export const SadhanaSetupPage: React.FC<SadhanaSetupPageProps> = ({
       style={{ paddingBottom: 'calc(6.5rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
     >
       <OnTabHide onHide={stopPreviews} />
+      {showMudraModal && <DialogBack close={() => setShowMudraModal(false)} />}
       {/* Top Header & Back Navigation */}
       <div className="flex items-center justify-between mb-3">
         <button

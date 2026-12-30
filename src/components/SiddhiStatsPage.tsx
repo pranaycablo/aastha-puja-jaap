@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { OnTabHide } from './TabLifecycle';
+import { DialogBack, OnTabHide } from './TabLifecycle';
 import { UserProfile, MantraItem, LanguageCode } from '../types';
 import { DEITY_CONFIG, DEITY_CONFIG_EN } from '../data/mantraDatabase';
 import { AdMobNativeCard } from './AdMobNativeCard';
@@ -48,6 +48,7 @@ export const SiddhiStatsPage: React.FC<SiddhiStatsPageProps> = ({
       style={{ paddingBottom: 'calc(7rem + var(--admob-banner-height, 0px) + env(safe-area-inset-bottom, 0px))' }}
     >
       <OnTabHide onHide={() => setShowHistoryModal(false)} />
+      {showHistoryModal && <DialogBack close={() => setShowHistoryModal(false)} />}
       {/* Royal Header */}
       <div className="bg-gradient-to-r from-orange-700 via-amber-600 to-orange-800 text-white rounded-3xl p-5 shadow-lg mb-4 text-center relative overflow-hidden">
         <div className="relative z-10 flex flex-col items-center">

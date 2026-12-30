@@ -81,3 +81,34 @@ React 18.3.1 harness on PC
 Before acceptance, install this hash in place, repeat the same first and
 warm navigation measurements, check retained counters, modal dismissal,
 background audio, back navigation and recovery after interruptions.
+
+## Connected Samsung follow-up, payment excluded
+
+Both signed builds were installed in place on the SM-A127F. Installed
+hashes matched the local APKs. No uninstall or app data clear was used.
+
+| Build | Run | Late frames | Median | P90 |
+| --- | --- | --- | --- | --- |
+| 95557886 | First navigation pass | 19/19 | 42 ms | 300 ms |
+| 95557886 | Repeat | 15/15 | 29 ms | 57 ms |
+| 3B2AE70E | After modal checks | 16/16 | 34 ms | 81 ms |
+| 3B2AE70E | Repeat | 15/15 | 31 ms | 69 ms |
+
+The runs after modal checks are not cold-start measurements. Release
+remains blocked by tab jank. Do not interpret these figures as missed taps.
+
+On the first build, Android Back left the reset confirmation open behind
+Home. Returning to Jaap exposed it again. The follow-up build routes Back
+to the active tab dialog before leaving the page and dismisses stale
+confirmations when Jaap pauses. Back closed the reset prompt on Jaap and it
+stayed closed after navigating away and returning. The owner confirmed
+resetting the session manually. Siddhi retained 33 lifetime chants.
+
+The installed follow-up SHA-256 is
+`3B2AE70E52AC50717CC50F322F4564CF9B06BC2B1430FD219F57087888F15FA2`.
+Verified Setup and Jaap mudra dialogs, widget guide, and selected Ganesh
+mantra audio. An isolated React fixture exercised 39 of 40 rendered setup
+button handlers (restore excluded) and 3 of 3 Siddhi handlers using sample
+data and stub callbacks. This is not complete physical device coverage.
+Automatic review blocked the history tap and an ambiguous multi-tap sequence.
+Do not count them as on-device passes. 61 tests and 130 static checks passed.
