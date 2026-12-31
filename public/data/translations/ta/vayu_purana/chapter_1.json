@@ -1,0 +1,4064 @@
+{
+  "schemaVersion": 1,
+  "bookId": "vayu_purana",
+  "chapterId": "chapter_1",
+  "targetLanguage": "ta",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "25d64875e8705aced34278aa7a6ab658cf6e4160ea178434124716236c1f9119",
+  "verseCount": 405,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T12:49:59.633273Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "f983ef3aa0d280f2f535462c7e6a857a426a6bf6f5a6c49dd76a0002fb6ed015",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஸ்ரீகணேஷயா நமமா.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6f86ab36104e1ba0ea67b95b4022d678dfc45f0a43e5d50d367258dd8beb8025",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நாராயணிடம் வணக்கம் செலுத்தும் நரஞ்சைவ நாரோதம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a5a6754dee4da42ebd5c2e0f58c5f4a390da757a1274275cc06ea0d2617233d4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சரஸ்வதியின் தெய்வம் சாய்வா மற்றும் ஜெயமுதிரியாக இருக்க வேண்டும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "0b56cbd396d06e31d0099d3af66164bcda6255930e11ccb12996a31fc8ff93a5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஜெய்தி பராஷர் சூனின் உண்மையான இதய மகிழ்ச்சியான வியாஸ்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1b1c1b9c4389b33971534b58a17663871532b53faf3eee1c56170a7109016c86",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர் வாசித்த இலக்கியம் உலகம் முழுவதும் குடிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "2fc7516ef68cef8f1f7ac9e978292170e2d801ea9e2a4bab9a54f8b57e3d62ec",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தேவிமீஷா என்றென்றும் துருவமாக இருக்க வேண்டும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "6e86663a488efaa02783727fd2cbebf793dc7459bb9563f2443571bd2e1499be",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மகாதேவா தான் அனைவரின் உலகத்தின் கணவர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "c0f4772dff514d8cd7847757df9da5dde4edd1dcc98ca4a6c098d00f5b581058",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரபஞ்சத்தின் உலகக் கடவுளை எல்லாம் அறிந்தவர் வென்றார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "3998a70bd5634dbd05e48eafe5e779ac0c8c855e5d240d56e4005a37e4f3ffd1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கர்த்தருக்கும், பரலோகத்திற்கும், வம்சத்திற்கும் ஆசீர்வதிக்கப்பட்டவர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "fa3c827b28eba7086c1104825d7e463c476a4b82334fd8c116af01b4eec5befb",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஞானம் மற்றும் அவரது விரோதம் ஆகியவை உலகபதியின் உருவங்களாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "4a03a457da26384fc96095269f4a3181fe73492344b695ff069d2f23c0906a85",
+      "targetLanguage": "ta",
+      "translatedMeaning": "செல்வமும் மதமும் ஒரே மாதிரியான சாதனைகளாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "221041bf9d6a017fb8c9894e00c5e398ecb60628a359c016eb7dcb5ddc03c81b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "உணர்ச்சிகள் இணக்கமாக இருப்பதை யார் பார்க்கிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "5679528b6ccf6c958d1fd2a4818c27ec47acdb9250c829faa595379fe995714e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதே செயல்பாட்டின் அர்த்தம் கடவுளாகத் தோன்றுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "ca3e2c0acee8f403a5fa681281fdc9db704b8698fb6851526a09e2078610dcb2",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நாட்டுப்புற வேதியியலாளர்கள் யோகா நிலையின் கூறுகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "0147d56e523a8dc6af9b1be6dfe552dd8d74821d7a33ec9dce2dc159f213ff74",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அசைக்க முடியாத அனைத்து நிலையான மற்றும் பறவை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "a177d1d959b049584769b3d188e36f83d5a9397d8284e526d968e375a788a0e6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "உங்கள் உலகப் படைப்புகளைத் தேர்ந்தெடுப்பதன் மூலம் மக்கள் நலம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "a6b7f58f03f547aa96088811aa8a781652a9f465b3d9d1124e96b2c30855df66",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புராணக் கதைகளின்படி, பிரார்த்தனை செய்வதன் மூலம் சரணடையுங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "9418e82d739db642ed7a845fa4ad6b3b39adbce4551bdff6ada036f39dadbd8d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரம்மவாயின் மையங்களுக்கு வணக்கம் செலுத்தும் போது அடக்கம் செய்யப்பட்டார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "7e52f1f9df910c5904604c68fa4f1badab89c5b4935c7676124c573a3b04da95",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவரது மூத்த தந்தையான வசிஷ்டர் மகாத்மாவில்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "3eb29c7b796f60255b34a638bf6a675e96eaa507297401a1e6dbbace60e6209e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தான்பத்ராவில், நாற்பது நாட்களில், ஜாட்டு ஒரு கன்னத்தை இழுக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "e770fad1844a98c25ecc365d94664abc22054c0bf381861f2829149e06a1ce02",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வசிஷ்டா மற்றும் கிருஷ்ண தெய்வீகத்தில் தூய்மை மற்றும் தெய்வீகம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "67a1b217e558613ca1e185008a61cb6867e1f24f4c0f5e05252f76608b6864d5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புராணம் என்பது வேதத்தை ஏற்றுக்கொள்வது போன்ற பிரம்மாக்களைக் குறிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "dd71b4c76f475e0595dfc7da6f3a7be031ad301160d2245dc76fc10f25376b39",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அறக்கட்டளை நீதிமன்றங்களின் கூட்டத்தின் மூலம் பாராட்டப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "1d1c25a01051ab087b6355f20bc984a3bbae4194e9856488deed219ca38a0228",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அசிமக்ரஷ்னே விக்ராந்த ராஜாவாக மாறுகிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "f62d0650695b9fc00b5ed06a05972bbda88709d3953cba4e017916ae94988992",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நிர்வாகத்தின் மதத்தின் அடிப்படையில் நிலங்கள் நிலப்பரப்பாக உள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "2ccb5def9e12e84f7d0f9c444c8aeba3cc6f01f67eb9cd6fca518bed0e577536",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ரிஷி சமந்தத்ஃ சத்யவரத் பரானர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "27afb35fec8ec34431516bec0a7a6057ee665cd876f0139bdcf94242c63a4cce",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சிந்துதா தந்தா ஜிதேந்திரியா, ரிஜுவா நாஸ்டார் ராஜ்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "2b0c8d090b723416a3da40d037d49d588bc7a7c6a57ecd1daf8c4965b96cb16b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எகிப்தில் மதத்தில் குருவின் நிலத்தில் நீண்ட ஸ்தானம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "a07cba6b15b873bd7544177dbb619547cf30a3ed900fb15e17bc4c769bce52b4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஆற்றில் உள்ள இரண்டு பார்வைகள் நல்லொழுக்கத்தின் தூய்மையான உத்வேகத்தை அளிக்கின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "2c349fcf7c88c39df879032b2523384a57e1cc5a63436e0862c6eb2a44a35f3a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தட்சித் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம் சமஸ்தானம்",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "bd84715d104352f9a954878f5fd745a8c93d1a8422491d11db0ef99c54bfd91b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர்களைப் பார்க்க, அவர் மகாபுத்திர உடையில் மிகவும் புகழ்பெற்றவர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "a07834324b42a5ead4165ea2ce3d763e5a6002f86d59e09975b81b9e30160fa7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "செவிகளில் இருந்து நல்ல வார்த்தைகளைச் சொல்வதன் மூலம் அவர்கள் மகிழ்ச்சியடைகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "5a7369f976dbfd6ab78fda3e90c7211702dce582ad67cfd51dc417783dd2192e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கர்ம்மம் என்று அழைக்கப்படும் மக்கள் அனைவரும் கொல்லப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "e382058f11e60ef794f57a35667653ad0baa3d42e24166559a391961d1e1ef0c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மன இறுக்கம், மன இறுக்கம், மன இறுக்கம் ஆகியவற்றைக் குறிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "7a1c8b31f874ba5c367a33a1532d680c7f246842044f39d1061b4267ca905219",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சீடர்கள் மூன்று திறமையான நபர்களுடன் குடியேறினர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "5ffc009b35cd2a3a52bd397cfd07a8e2c211fa461442a99a3fec714357dcad1a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புராண வேதம் சரியான முறையில் நிறுவப்பட்டுள்ளது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "d34045a5e67a7e847a95462f735256c5bcfe4a2db503cf1d56699e73b8c4d371",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இந்திய சைவ விஞ்ஞானி விபுலா மகாபாரதவர்த்தினி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "c43b8a46babd149ee1401ab5a7077db5c65a920297ee5b7bbd2cc4d8a26fbea1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நன்கொடை அறக்கட்டளைகள் எதை நம்பியுள்ளன என்பது பற்றிய கதை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "fbfeae626e64517beb113a3b9582fca6234ae7a3ed58e032d2d34da9ff6a8bb7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "துல்லியமான மற்றும் சிறந்த மொழிகள் போன்ற நிலப் பணப் பரிவர்த்தனைகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "19dc179142bf7052df397eb2dffede110eacf7db65c24f6b69fa0aa37a16b011",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர் அவர்களை நியாயமான முறையில் தீர்ப்பளித்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "b3b7389922b9119ac0bad4dd495bc0a7e8d05328fb59fa53083d2bf613a035c3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அணுகலைப் பொறுத்தவரை வணக்கம் செலுத்துவதன் மூலம் அஞ்சலி செலுத்தப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "6a9bbc02ea4f78f8cbc2ca818d9d1265bbe62c7598babcba7ea854b68c960792",
+      "targetLanguage": "ta",
+      "translatedMeaning": "உன்னதமான மனத்தாழ்மையுடன், உன்னதமான மனத்தாழ்மையுடன், உன்னதமான மனத்தாழ்மையுடன், உன்னதமான மனத்தாழ்மையுடன், உன்னதமான மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன், மனத்தாழ்மையுடன்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "48cddbf642181c047bcbcee1994f4de5047a483ba8ebdb384603d9283abd031a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர்கள் போட்டியாளர்களை நேசிக்கிறார்கள், மாண்புமிகு மாணவர்களை நேசிக்கிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "e1cfbc29862fce0aa8a603918a946d99491d21dd2b0e458b2c647528ec34d722",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவருக்கும் சாம் பூஜாவுக்கும் அதே நிலைதான்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "f168838f08bfe44594f3bfa5d9e17730bd6c9ede0bf78d9c66ebbb38857c5ac1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இதன் மூலம் அவர்கள் புராணத்தின் குறிப்பைப் பெற்றனர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "429151bf72f0c2e11a5a9ff8425b66b321adcebbc160bcfa03486e107f7b39f5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவரைப் பார்க்கும்போது, அறிஞரான லோமஹர்ஷனா அவரை நம்புகிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "fe9001cad766a52b466db0fe2f46199382bf8454b290bb56c5b9e0f1ee5a76bd",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அந்த அமர்வில், வீட்டுக்காரர் அனைத்து அறிவியல் நிபுணர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "b5ae45e998c741d8204ad77bc5e21a224e2aaf5bf5b27ab6ceb77368aa3ef6c4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "குறிப்புகளைப் பார்த்த பிறகு, அவர்கள் தங்கள் ஆடைகளை அழுத்திக் கொண்டிருந்தனர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "0e0b304bb7939ccac62c590a69fc6804fde2ec05c975953b708bc004a36845c0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நீங்கள் சமஸ்தான மகாபூதிக்கு பிரம்மா விதம் என்று அழைக்கப்படுகிறீர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "9ab65d569a821b225a25334532a5e0af088d9e4cee5d11b0f3ac100584c0e36d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இதிஹாஸ புராணத்தில் வியாஸ் சம்யகுப்தர் என்று அழைக்கப்படுகிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "31c4b8ee27536e12f55b14e49ae7d385a0f583dd16ec29eb0236566dbe52fa4e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நீங்கள் பழைய ஆதரவைப் பற்றி பேச வேண்டும் என்று நீங்கள் விரும்புகிறீர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "1f0e56e5ccf2bf6347e57d793823fabb22d7b2008ef18c7f7182a31956bfc014",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இது முனிவர்களின் புராணத்தை நோக்கிச் செல்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "26d80bcb4f11548e24295adc4f6483728ebc76898f78b19bd68ecb4cfdf6e141",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நர்சிங் என்ற பெரிய போரில் நீங்கள் கிளர்ச்சி செய்திருக்கலாம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "086a0ac52918774d722e64a479bbfb115dedcff65c8976fcd375e9ec2c4597e6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அனைத்து நரகங்களிலும், பெரியவர்களின் பல்வேறு பழங்குடியினர் கூடினர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "861664e00f142852e1b6cf667b0e06f9ed0f14642fcd863130506e052166179d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணர்கள் தங்கள் சொந்த வம்சாவளிகளை புராணங்களில் தொகுத்துள்ளனர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "b8a6eddf04684af3bf8cc76f8e354fecaf04325d742bcc454bb89889cb351e15",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மகன்களின் நீண்ட வரிசையில், மன்ச்ரவியேதா முனினத்",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "6948ce9935eb9bce7581811351e2379ff336bc99671317ff5adc70efa9864042",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராகஸியில் காணப்பட்ட அனைத்து வைரஸ்களையும் நினைவு கூர்ந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "2b0685a2d7be65f5c0451f9e4f590e77379d72fe7278656470016eb0466c5e35",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இது முனிவர்களால் அங்கீகரிக்கப்பட்ட நூலாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "776125a4b632c92f3080412830b6f1b39302a6e7e79757d8129cb62e19819dd2",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புராண அறிஞர்கள் மூலம் புராணத்திற்கு சத்தியப்பிரதா பிரயணங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "56c472d33ea0d49a09b62dbc126dc4ace03d898a12cec4ba038988aed5e01253",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பழமையானவர்கள் தங்கள் சொந்த மதத்தின் இந்த நூலை நன்கு மதிக்கிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "64ddf01594e7a3da5f0e2031cc89dcff1748954d877e952b0a0cf38d278381b7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுளாலும், மிருகத்தனத்தாலும், ராஜாவின் மகிமை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "47f92953f37be5a8376bc5b66739a7027fca7e5c851216c2a3b0dbf7bfbaef79",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மகாத்மாக்களின் வம்சாவளியைப் பராமரிப்பது மற்றும் அவர்களின் வேலையைக் கேட்பது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "55e60d2b97a5f57be829858cc296bc530ad4e2962d71f7679140ae979b426d88",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணர்களால் உருவாக்கப்பட்ட புராணங்களில் வரலாறு காணப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "9d25afce7f95dceea5d59c4cd48f8417002006c10a5bcf219b9f1ebb7dfc5a38",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வேதத்தின் உரிமை எந்த நூலிலும் இல்லை என்று தோன்றுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "39e855ac8503ab3ee00d586ba1a3911af3803fc0042c152fe7b390dd5948deff",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இந்த வேதியியல் துறையைச் சேர்ந்த மகாத்மா.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "29cec43c51b86b942b1d0dd4d4c7e20081c77acee6f688eb24ff63eff77ba469",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பருத்தியில் தோன்றிய பருத்தி முதலில் வண்ணமயமாக்கப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "72819845635702cbaa9f68a02c9081fac8efdba3b7d28ed48ded3968997f1056",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஞானம் வியாழனை நோக்கிச் செல்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "0cdef1fa26f0c17904c65d47078fc8b48babf80a77728b0f1abcbe8fd13ab37a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஜுஹாவெந்திரா தேவா பின்னர் ஒரு சூதாட்ட ஆடையை அணிந்திருந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "6920833f6996dd0a97e96f7380a32378e0e5f2dff58dea4cd5f50cfc9b1449d7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தவறுகள் மற்றும் பிராயச்சித்த நடவடிக்கைகளில்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "a4e962d57640ceceddf801d686ffdff5acdaf41c2b0f7a27e5a1bc6b42f75894",
+      "targetLanguage": "ta",
+      "translatedMeaning": "குருர்ஹவியின் சீடர்களால் பெறப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "92988a8c73aac11493a1fa0e519bc5659c4af1a12dcc554ea1ee40cae4c3e257",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கீழ்நிலை பழக்கவழக்கங்கள் மூலம், அறிவாற்றல் வேறுபடுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "74b2b251f309c2a1bc986cf54c0eee7dd553c8c044264791b2d21f27ae1e937a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இது சத்ராவைச் சேர்ந்த சமபாதா பிராமணருக்குச் சென்றது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "898266d81a36d7dddf65a388cbbafb56dfb37e8b4ab5d5278e29104727ac8a81",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதன்பிறகு, மதச்சார்பின்மை மற்றும் மதச்சார்பின்மை பண்டைய காலத்தில் பின்பற்றப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "b3173d8b994d16ac75f78bd8b4bd7bc56fbd1138565c33b737cd904b1c001bc1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நடுத்தரம் என்பது ஒரு நூலின் மதம்-சத்ரபர்களின் வாழ்க்கை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "5bc0be118ee8f43f5aafa8b59dc261bcc54412fd158150ee7f183c91658f254d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ரதநாக் சுவாசம் மற்றும் அசிங்கமான சிகிச்சைக்கு உட்படுத்தப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "4fb178dece1dd32752536e9764593647d16494bf15fabe884ec0bd8bcc3dc0f4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதை உங்கள் சொந்த மதத்திற்குச் சொல்லுங்கள், நீங்கள் பிராமணர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "0e6c469398fa0537bcab65b064c2d36990efc1125b17233a775db5dcfbc51844",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சில சமயங்களில் புராண விலங்குகளை வணங்குவது எப்படி இருந்தது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "4b67af051801149552f7a3b23248a63516e084078972cf5487ca4e054ccc729b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தந்தைகளின் மனநலப் பெண் வஸாவி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "e76392414768b226f04635620d0fa7c86516dcc935f220e5705790d97a7141f6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர் தனது தகுதியற்ற மற்றும் தகுதியற்ற தந்தையான மீன்பிடிப்பாளராக இருந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "365dfa2d8333d95875d27055f679dbac470d7006f2edf913b883fe9d43c4fc31",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிறக்கும் ஹுதுஷாவுக்காக அனிவா",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "bbf86922a7674014b139cd47a2d9c18b5619ee104088596db70c78f68c54a561",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவருக்கு மகாயோகி வியாஸோ ஒரு வேத விதவையாகப் பிறந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "d6d5711de09974768937742e38421e59c8d95d77beecf0c9f0b016e188db3e09",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவரை கடவுளாக மாற்றியதன் மூலம் நமோ வியாஸைத் தேடினார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "83b4d2d8612f255ec3fa0bdb4f793e3ef48c3b2d5880619f0f95289d7df2811e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புருவ புராணத்தில் ப௃குவாக்கியம் அறிமுகப்படுத்தப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "55539ca01c8c76eb53be7fa83f6c7044b3a3ca00b61a2360a7649529e071941a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விஷ்ணுவே மனிதனின் உருவமாக பிரபஞ்ச விஷ்ணுவைக் குறிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "ddeeb9e34c7417eb5633fc59380dd7ea1a6523fdb9eeb93992915eab6e36f632",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இது வேதத்தின் மேற்புறத்தில் உள்ள ஒரு தொகுப்பாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "db20d5349b6a20c997f8602a99b65fad4f8397ebc2e32eefd83806c13d82f44c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மதத்தைப் போற்றுவதன் மூலம் அவர் ஜாதியை தழுவினார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "d093f20b32086577540127027129a87a6f2cdada36cda47ce6b589894703c4a2",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சூர்ய சமுத்திரத்திலிருந்து ஒரு கணம் சிந்தனை செய்ய முடியும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "560fd0080d102328b1bf41f7df5768658cb40028e65cd6a2f671813d76044e88",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரகாஷ் பிறந்தவர் மகாபாரத சந்திரன்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "17fd31f210693908e3f93cd7b6ca758600f28e01ab45db06c6afe7b6957f7e47",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வேதமும் வேதமும் அவற்றைப் பெற்றன, அவை சமமாக இருந்தன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "088438a61d5e99060062c2646bbbffd13fd0e75d1e5b23a1c99949719ae32d8e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பூமியின் தரங்களைப் பெற்ற பிறகு, துரும் போன்ற பல கிளைகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "97c78a3f9287cddcf5b59c77c50eb0eba7608174bb03b386769415c8ab2724de",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர்களிடமிருந்து, ஹாமுப்பிருத்யா புராணம் என்பது பிராமணர் பற்றியது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "9fe240ede71e40f14512ef68a2d4ac5232080a7489174fe5496251ba98a6506a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அனைத்து வேதங்களிலும் வணங்கப்படும் பிரகாசமான ஒளி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "25656dea8469b4233858441bc613c19cccd14522c0e4f42a7f42b937b341a710",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இந்த புராணம் தனது தாயார் கடவுளை நோக்கிச் செல்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "5e9fe242405b28469a8c0c1afb1cef77f0814a595114ebc4ed11c5108d6b5016",
+      "targetLanguage": "ta",
+      "translatedMeaning": "முனிவர்கள் கேட்கப்படுவதற்கு முன்பு நைமிசியர் ஆன்மாக்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "c837750f23ad453570b35480a8364f58e6922ccb3d59edcb1c3da5bfc1b8aa45",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மஹேஷ்வர், ஆனால் இந்த மனிதர் பல வழிகளில் முன்னோக்கிச் செல்கிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "c99f3f1fd9031a1e005590f6d5d6e2ab5f2405f57581728f49717c17b66efc78",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அசிந்தனை மற்றும் நம்பிக்கையுடன், கடவுள் தன்னைத்தானே வைத்திருக்கிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "d8d0fd9914ac882419b107f1251b877e61464bd5e718edf35365f8760a06eb09",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தெளிவற்ற காரணம், அது நியாயமானதாக இருந்தாலும் சரி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "bf3905a1677ca024e643cc1e70a7ab4cb3e12220be369b47050bb4820048ffd1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒரு பெரிய தனித்துவத்தை உருவாக்குவதற்கான முடிவு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "43da8a1b3429ad75609842fd0ff248e55c7948148db6ee204370fee6c5d2fafa",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிறகு, முட்டைகள் வெட்டப்பட்டன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "e62d3277c81acf8051e38de237a6670c485375badf141aa5f8588b90929d787a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "முட்டையின் மேற்பரப்பு மற்றும் மேற்பரப்பு பிரகாசமானது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "e99e1bb2a6560868bfe1b017a7ddb23f8a9bfe233f3be77d9e5b3138e0c5eba5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "காற்றினால் அவரது மூச்சுத்திணறல் மறைந்துவிட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "612a7edde2ac672d4d2ce9cd25b61d63ae5f90c05f49d911eb9e9fc34e1d6078",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பாவம் மற்றும் சைவ மறக்கமுடியாதது மிகவும் பெரியது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "8c04dadf484c2a9ee981f3f18c22f2d14d4a31690d0fb537a0fc856f8944c8b9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அப்படியானால், பிரபஞ்சத்தின் தேவன் மிருகத்தை விவரிக்கிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "7cdebab741999b618a4dffd53f140952127c7de24b020769afbcf00e058a7f64",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஆறுகள் மற்றும் மலைகளின் தோற்றம் இங்கு பயிரிடப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "a7629869b090d7328ca6a2d91cab3e0bbe4a1a2d616aecef20e6e1c64f2918e5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மனந்தராக்களின் அனைத்து கற்பனைகளையும் விவரிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "aec645de42365bec51093bc7905c4cf1fdb1af1c56371971e3b0fb605afa0f1f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கீர்த்தனை என்பது பிரம்மசக்தர் மற்றும் பிரம்மாவின் பிறப்பைக் குறிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "14227556e8a3c8b4ed762668c8270e637361cd4f97e242921412866585c7fb9f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அப்படியானால், பிராமணர்களின் படைப்பை ஜனநாயகம் விவரிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "d82ee518775b1c7bf3d2b1dac0522e421f9d505658bb1b5dfc7db034687471f0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணரின் தனித்துவமான பிறப்பு நிலைகள் ஒவ்வொரு நிலையிலும் கொண்டாடப்படுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "9f5fdd83a536fb722f3a6cf3016d2ae2143a9893d5faad009035e8bb181b1e84",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கல்பனைகளின் வம்சாவளியைச் சேர்ந்த மக்கள் உலகை உருவாக்கினர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "298d5e332d7f0e844e6898b5da8cf69aafbbbc6516ad1347709fc80414aaacf4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "படுக்கை மற்றும் ஒவ்வொரு இடத்திலும் தரை எரியும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "8b12c551659d8e2e4aaf77ff09c25e5fbfa998fdfffc875b95c9a2d47ec900d3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "காட்சிஃ புராடியின் வர்ணா ஷ்ராம் பிரிவு",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "dd981e076a8f7581c9dbd1964ee4d967ad7350891b19cce3ef42f586a55d50fd",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மரங்களின் வீட்டுவசதி நிறுவனங்களை அகற்றுதல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "04893172e789a26da50c102a2feabdb79e616a71353f3a41baad07bba428e8c9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "திட்டங்களின் பரப்பளவு பன்முகப்படுத்தப்பட்டுள்ளது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "111542ac507e4a2fc1921ac7294b206383c85b48e95eea24498d39e96dcfab56",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சொர்க்கத்திலும் இடங்களிலும் உள்ள பிரிவுகள் மார்டியர்களின் நிலப்பரப்பைப் பற்றியது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "7f3a8fa7e93355be055565668ba91c8b656cfa23f236b58c9d08d73a8d3f45ab",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மரங்கள் மற்றும் விலங்கினங்களை வழிபடுதல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "164d6beca3b43a6c7f2656e441a56bd4df149d8c0ac2e4b969f3be5e90beb749",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மரங்களில் உள்ள பூச்சிக்கொல்லிகள் மார்டியர்களைச் சுற்றி வந்தன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "578d3b27406b436267b3389ae89fee60c220bbad69da0be42fb0cc696889faa8",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுளுக்கும் மனிதனுக்கும் இரண்டு சாஸ்திரங்கள் உள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "83acb76c421ecdc693f59bb9dfe5af1a783dbf1eab27421a70fd00105a207d39",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இந்த நாளும் அவளும் படைப்பாளிகள் என்று அழைக்கப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "0d14093498395c1a546a568a1ea0dc32301206720002da06e816b59134f1fc56",
+      "targetLanguage": "ta",
+      "translatedMeaning": "முதலில் அனைத்து சாஸ்திரங்களின் புராணத்தை பிராமணர் நினைவு கூர்ந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "c3c589e53444796f622a6aaaffecc77cf01de10d0372812e7ca9008ebe5375fa",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பின்னர் வேதத்தை வக்கர்களுக்கு வழங்கப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "17762146d15f509a7fe72b0e98ec1bd840ba24aa2f287c9c71f2fdea4bc54296",
+      "targetLanguage": "ta",
+      "translatedMeaning": "உறுப்புகள் மற்றும் இறையியல் பிரார்த்தனைகளை ஒழுங்குபடுத்துகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "281856b737d27100540d5c894e666073b859a29e52f2791949bc7e661817c5d2",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விலங்குகள் மற்றும் ஆண்கள் சாத்தியமானவை என்று அறியப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "ea79ff98b1f675f0a87f91ccbbee9917b73b3992a4e1d6d041aebee110575f03",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மேலும் கற்பனை மற்றும் கற்பனையின் கருணை என்று வரையறுக்கப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "6c3c4e8d8c94a7060a38a77361f468a09eb1fd8f6dceb2e0b0fc068cec770815",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புதிய வானங்களை மீண்டும் உருவாக்கிய பிராமணருக்கு புத்திசாலித்தனம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "ee0b0c37db3032ce23480f286e4cb02e29f93ded311ec348ba0fdc1a32f3acd6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மூன்று பேருக்கும் மேலாக, அவர் புத்திசாலித்தனமாக அவரைக் கண்டுபிடித்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "4c7b431fe50e9eb9acc0eb30273a3b41b98097316f73e426199a24ebac673433",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணர்கள் மற்றும் மதங்கள் போன்ற சமூகங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "bad9949fb078953c556f04fd190bd133c0b609cd7f9d5f68173b2e82517606fc",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பன்னிரண்டு பிறக்கும் மக்கள் மீண்டும் மீண்டும் கற்பனை செய்கிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "83133afc87effb601b3b98afcb700b242e13bd26990c956318d0075184af0409",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதன் பிறகு, நெருக்கடியும் நெருக்கடியும் உள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "d62810d50b66025a19fa4ffa254bc9504d127d8d430e7dd85b0b64dc690c4bc7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தமாமத்ராவை விட பிராமணருக்கு தர்மம் சாத்தியமானது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "e4b2909418c4e9688e47af066cf2797582b662a5a8474c34611255323c16f9f6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இதேபோல் சதுரங்கத்தின் சாத்தியக்கூறுகள் மற்றும் பின்னர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "423130fbbbc571f3264e22f11d6c57d06c59fde458a923fb9a81503fc670cdea",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அன்பான வெரோட்டோட்டன் கால்கள் மற்றும் பிறப்பு",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "44352313e509e707448bf87c3e28cf118e3f65b547d3c0eb47d569f2c1d8742c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மக்கள் புனிதப்படுத்தப்படும் தூதுவர்கள் கொண்டாடப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "97a1b7d647f19cb8435a15f83e1f1458411026b198ed0aa158a1514af4c11cd5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சுவை கொண்ட பட்டாம்பூச்சிகள் இரண்டு குடும்பங்களில் மிதமான உணர்வைத் தருகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "7a9497c64fae45c61b62f1d1990a911ffb348bcb5a1ec57c348df4f6c954f9fc",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரசவத்திற்குப் பிறகும் திறமையான மகள்கள் பிறக்க நேரிடும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "4812bb46148ffd7f811a352566cd3863f548ede03791afbd0edcad5be484d9cc",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தட்சிணர்கள் மீது படையெடுத்துச் செல்வதற்கு மகாத்மாக்கள் அஞ்சலி செலுத்துகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "2c29f802a15e76ebaa442486d184999b1f0e1bc92ca160023de22bcbc7c58beb",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தர்மம் என்று அழைக்கப்படும் சொர்க்கம் சாத்விக் மகிழ்ச்சியைக் குறிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "84755ecc0cda76e8bf81adb7cff11b7af4d8ae2783eaa5e2e93e02c13c4788b3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மத வன்முறையில் நீங்கள் ஒரு நல்ல பண்பு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "992304ede07b17c6e89e5c077b32c58bf608cadd9b54846ec07def93f469c814",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மகேஷ்வரன் மற்றும் அவரது சமூகத்தினர் பாராட்டினர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "877db37d607437f1cff68add3fef5f091cf89bbb6a5d9552529fa1685b16d7ce",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வெற்றிகரமான பிரபஞ்சம் மீண்டும் இதேபோல் உச்சரிக்கப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "68b8e712ce57e939edef8e8d803ac3988593a8f9c0a4449eb95ceec43ba8245b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "யோகா யோகா நிதிஃ பிரா இரட்டையர்களின் மீட்புக்காக.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "d4d40f792a54eb60c5d77239a3f2c70ffba03ab82ca025f6753cef142a8d659f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவதாரம் மற்றும் ருதுராவின் மகத்தான அதிர்ஷ்டம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "5d4cb83e276a70075d1165d1bc01257902ef6403d0f687bbbf720a623ff58914",
+      "targetLanguage": "ta",
+      "translatedMeaning": "திரிவேதிகா கதைகள் மற்றும் உரையாடல்கள் அனைத்தும் சிறந்தவை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "efe7c2def72ac91519f4ef675ad4de3f1243a0ab848f01bba95ad29d889e9bb0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணநாராயணன் உரையை நிகழ்த்துகிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "53152980552bcc25d9790877e4be4b598d51437c57b7fdaa4ed28bb8354da1ef",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வணக்கம் செலுத்தும் தெய்வம் சிவபெருமான்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "1253dc1ad8202eb2ff4094c5e621f205f237968652b006ec58b02c077d604c15",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இங்குதான் ருத்ரா தனது பிராமணர் மகாத்மாவாக உருவெடுத்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "146",
+      "sourceHash": "e2216238efd8d113c83335295925a40077bb2027f418e48100ff69bb0ff5d56e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கீர்த்தனைகள் மற்றும் பெயர்கள் மற்றும் ரோஸ்டன் ஹாமாக்கள் போன்ற குறிக்கோள்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "147",
+      "sourceHash": "51cd8a3e62d5b19d59c967bde8cd97ec255655ab0c5dd6a487d09b43cc517db8",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ருத்ராடி தனது ஹஸ்ட்டில் பெயரிடப்பட்டதைப் போலவே தன்னையும் பெற்றெடுத்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "148",
+      "sourceHash": "f8c482539f4808a6f853418fb49018ac3b5c29d4516fe12de83e566c1a9b4aea",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதாவது, தைர்விய வடிவத்தின் மூன்று உலகங்கள் பொதுவானவை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "149",
+      "sourceHash": "aaae86261083485d9ab86f40aca7f07013000ce740d905884e2e7df96db6fb40",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ப௃குவாடி மற்றும் ஜனநாயகம் பற்றிய விவரிப்பு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "150",
+      "sourceHash": "5193df9e045a3dafa4507a675f4a11d2472b5d26438fd1ac772a9ca3d9a6b340",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வசிஷ்டர் மற்றும் பிரம்மசேரி ஆகியோரின் கோத்திரம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "151",
+      "sourceHash": "2d95b4caa42da323a7ee5cfac7626f3eae794c0485475a2fcfbe3ecfaf5d1ef3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தீயின் பிரஜைகளின் இரங்கல் ஸ்வாஹாவில் கொண்டாடப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "152",
+      "sourceHash": "0260a11a779f271585a33e40039f96fde6cd4d794724e33d492415f09bdfe0ee",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தந்தையர்கள் இருதரப்பு விஷயங்களை அனுபவித்த பிறகு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "153",
+      "sourceHash": "28a9900d1320c343206dc1cf269349d2adfe8d1053e7402e19cd90c6bda29136",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மேஷ்வரிடமிருந்து தந்தைவழி மற்றும் புகழ்பெற்ற குடும்பங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "154",
+      "sourceHash": "94927ea1fc13fb83144bfa53e36cc1319f5e45b6114b12d9c6a140133bbe6fe9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தட்சிணரின் சாபம் சத்தியமானதாகவும், பிடிவாதமாகவும் இருந்தது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "155",
+      "sourceHash": "669854b76491d4c555df68fc3760ff9d6e3d18d3301d3fd84a51513b60390114",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ருதுராவின் திறமையான அற்புதமான செயல்களை பிரதிபலிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "156",
+      "sourceHash": "f5aac1d538c0581fc8e46616490c2c1f29c3e1340afae4055cca2a107154e26a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எதிர்ப்பு மற்றும் விரோதம் எங்கு விரிவடைகிறது என்பதைப் பாராட்டுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "157",
+      "sourceHash": "536225376d031d476b03adb25b06357226699d0fafbdbd53654632588607aa26",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர்கள் நியாகோ தீவுகள் மற்றும் நாடுகளில் தனித்தனியாக உள்ளனர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "158",
+      "sourceHash": "69e4f52a82e2e56be44fba8214db3bace72f339cb47f4dc9667ad7afbac79130",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தன்னிறைவு பெற்றவரின் சொர்க்கத்தைத் தொடர்ந்து ஞானம் பெறுதல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "159",
+      "sourceHash": "49f0294cf98220dbeb7e8d82b8d4f0ec7ac3b4ac3e4807d38490da3d34e8240f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஆண்மையும் மணமும் மகாத்மா என்று சொல்லுங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "160",
+      "sourceHash": "6e477f6ba5ecef54a011520a8b4dc361afe353af969d46a9cb289029069a9952",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தீவுகள் மற்றும் கடல்கள் மற்றும் மலைகளின் கீர்த்தனை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "161",
+      "sourceHash": "d9770c5abed1b1d60db6eea10965f367191964cefc74f3043cdd7378b23bfdc3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மழைப்பொழிவு, நதி மற்றும் அதன் வேறுபாடுகள் அனைத்தும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "162",
+      "sourceHash": "8259d562650e4cd3349c753b32b20222b058d0ff9d16a6afb4a9ad7864a52347",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தீவுகளில் உள்ள வேறுபாடுகள் ஆயிரக்கணக்கானவை மற்றும் ஏழு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "163",
+      "sourceHash": "113c8528d98eeb23e26eeee9a4a48c501c3bd2ac327d4e737ed4779e3f185a29",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஜம்பு தீவுகள் மற்றும் கடல்களின் பரந்த மண்டலாக்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "164",
+      "sourceHash": "921cf67d300d0595793692b55ff5a691c936739fd7e0f3a1ac595ea26da1f137",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஆதாரம் மலைகளுடன் ஒரு திட்டத்துடன் கொண்டாடப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "165",
+      "sourceHash": "c6d037f5d485253bddb4aa64e02af46ce38c44ddb8329f8d26a823f6793f8f88",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவுஃ பனிப்பொழிவு",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "166",
+      "sourceHash": "c6b7b7aff0a9b00d82e12ef48d2d7e2b0786eac6cf0c4ff885f72cf0a9b9e177",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நீலம், வெள்ளை மற்றும் கொம்புகள் கொண்ட வருடாந்திர மலைகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "167",
+      "sourceHash": "0eeddb7334652bee06a8950012752bf99e34f23825dd03bbb8b4aeae746e805d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர்களின் பிற்காலக் கூம்புகள் உச்சத்தில் விரிவடைந்தன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "168",
+      "sourceHash": "2b58033d189c3465558780e8f3459175996012410513dae0e3e3619721239808",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அங்கு வசிப்பவர்கள் மற்றும் திட்டமிடுபவர்களால் பாராட்டப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "169",
+      "sourceHash": "cd2f0ceb23eec47970edee1480d97c03ab8bcc1ef100b1b43157ff419cbddc16",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இந்தியாவின் அனைத்து ஆண்டுகளும் ஆறுகளின் மூலம் மலைகளாக மாறுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "170",
+      "sourceHash": "6322265eac03f2da11e806747913af022f7744d65a660d4f7884d4c79616e143",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடந்த காலத்தின் செயல்பாட்டை மாற்றியமைத்தல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "171",
+      "sourceHash": "7adf6b22964a847969e687ce25fc3cf01f0424e3f70dc2300457b5d63ff16e60",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஜம்பு தீவுகள் ஏழு கடல்களால் பிரிக்கப்பட்டுள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "172",
+      "sourceHash": "373d722a093edd289934a20a719250b90376070079edd54c1b2e3d80cb221073",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இதைத் தொடர்ந்து, பூமி மற்றும் நிலப்பரப்பில் உள்ள மக்கள் கொண்டாடப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "173",
+      "sourceHash": "7bc78d6b9af4ce0de0572778ab587192ff827efaeb48a75d0ab59f467ab93871",
+      "targetLanguage": "ta",
+      "translatedMeaning": "முட்டைகளை உள்ளடக்கிய மக்கள் மற்றும் ஏழு தீவுகள் கொண்ட மெடினி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "174",
+      "sourceHash": "5131ee29dbaf05bba5c0cf88e75bab2a3eab0657555ab6b6d3cd9ba830c3c9ed",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வனாக்கள் மற்றும் பிராகிருதங்களுடன் பூத்ரியாக்கள் பாடப்படுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "175",
+      "sourceHash": "fca2182f7fd6289d790b9acbfea576ff87df7d6c7f2518c1289e60794f0e2e14",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எல்லாவற்றிற்கும் ஒரு பரிமாணம் முக்கியமானது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "176",
+      "sourceHash": "ea69fc5f73fb33776d017b71eeff71ca7ff28d043b28b57fb5c68a18ac50fea5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சுவை மற்றும் அளவு சுருக்கமாக உச்சரிக்கப்படுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "177",
+      "sourceHash": "824c9f84acf76c4f15cbebbba0aaafa79ca65b0402115d16c6668e7dc2e379ee",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சூரியன் மற்றும் சந்திரனில் வசிப்பவர்கள் பூமியை விட்டு வெளியேறிய பிறகு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "178",
+      "sourceHash": "8f25a147eff170789717320c81d6ae9f25ef4c7e93a6f439fae6110820618463",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சமூக நம்பிக்கையாளர்கள் மூலம் ஆதார திட்டமிடல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "179",
+      "sourceHash": "0fea88f59283e4e59c48d42e7cc4e4a76c352ac6b19bbf8f4cd80e1b39e9c69a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மகேந்திராதியின் கூட்டங்கள் புனேவில் மனசோத்தராவில் நடைபெற்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "180",
+      "sourceHash": "7e35be3622eb6a78aacc63fee4cd1753288c80f41ac06d25bb92b66cc69a2caa",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எனவே மேலே நகர்வது சொர்க்கத்தில் உள்ளதைப் போன்றது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "181",
+      "sourceHash": "3d4196dcf9f5ad47ca9bd821089c03d0de6b077f8c6acef6e5b2e2297cfd649b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நாகவீதி மற்றும் ஜுவேதி ஆகியவற்றின் பண்புகள் பிரதிபலிக்கப்படுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "182",
+      "sourceHash": "8e75ac1a1f62143814a441876eed0a1fc075359b2f266010894da32631322818",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மரக்கட்டைகள் மற்றும் நகரங்களில் வசிப்பவர்கள் திட்டங்கள் மூலம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "183",
+      "sourceHash": "8f3f7a2e44d1863b609c552a03672d96750d59937915796a9a9f5a0867ef46a8",
+      "targetLanguage": "ta",
+      "translatedMeaning": "உள்ளூர் உலகின் மாலை ஒரு சமவெளியாக மாறியது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "184",
+      "sourceHash": "263ac96a60c62334ed0fed33614ebbece33528cd122379ecb8d083649e8c7312",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நான்கு திசைகளிலும் நிலவும் மக்கள்தொகையை மக்கள் பாடுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "185",
+      "sourceHash": "2a9b4abcf00c9682df473aba0624acccdad44d0a2e3b62ac719ea4de7fd2d5f7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தந்தைவழி மற்றும் தெய்வ வழிபாட்டு முறைகள் தெற்கில் உள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "186",
+      "sourceHash": "b9ad16d23c7250f3e0f1d4c27c1c81ce56362d6aeed39d171d442f9b60a9425a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வீட்டுக்காரர்கள் அறக்கட்டளைக்கு பணம் செலுத்த வேண்டும் என்ற கோரிக்கையை முன்வைத்தனர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "187",
+      "sourceHash": "770b138850892eab078fe179e190eb0eb7aaa028e93ef610606665e28aea5e0e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விஷ்ணுவர்தர்மாதியால் கீர்த்தனை செய்யப்பட்ட சொல் இங்கு உள்ளது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "188",
+      "sourceHash": "282a0e551a478ca136c6ddc73c788472a583f79bda2067f8d6a4707abaf01188",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சூரிய சந்திரன் கிரகங்களின் ஒளி மற்றும்",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "189",
+      "sourceHash": "527df330a23a4cbb38cf468994a7bb959b79db834a8d23f8e785ee5410a525ef",
+      "targetLanguage": "ta",
+      "translatedMeaning": "துருவ திறனுக்காகவும், மக்களின் நல்வாழ்த்துக்களுக்காகவும் கொண்டாடப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "190",
+      "sourceHash": "df7ad287e6da557f0c209b275f0c7a84a736818c38d1fa334c130ffa5f7f0df6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணரால் உருவாக்கப்பட்ட சூரியன், உண்மையில் தன்னைத்தானே உருவாக்குகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "191",
+      "sourceHash": "18aed684edd17c5b7e7e2ed6f221732f70419e3ada08a88fc595eb106b13089f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரகாசிக்கும் தெய்வமாகிய கடவுளைப் புகழ்ந்து பேசுங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "192",
+      "sourceHash": "2513df2c1d5779cfe7f7d48752609b97b60d90881e1b47e98b704da886338ecd",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர் ஒரு ரதத்தை வைத்திருப்பவர் என்று தெய்வீக ஆதித்யா ரிஷி வித்யா கூறினார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "193",
+      "sourceHash": "b405ede07af879bb0003fecee570cd29ee55b5761d9fb06637a7c2df5c764980",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கந்தர்வைரப்பிரசுக்களும் கிராமனி சர்பாக்ஷாய்களாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "194",
+      "sourceHash": "4617e0eaf25578e5c4f3118464e56580d5f1baeee2ec140bc191f3c24a5393df",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நீங்கள் அனைவரும் ஆராதனை செய்து பாராட்டுகிறீர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "195",
+      "sourceHash": "beffd0c135f98de511b4571b66ff0ff5a86971ab39b8ca84954b83f30b14b707",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வளரும் இழப்புகள் மற்றும் சூரிய கிரகணங்கள் மென்மையாக உள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "196",
+      "sourceHash": "436b88142c942616c94ec84360804c5465d5a37dbf834d139a2d2eb86c1a29f7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சூரிய ஒளியின் ஆரவாரங்கள் துருவத்திலிருந்து சிதறடிக்கப்படுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "197",
+      "sourceHash": "f17620daecff2a34e89137c4c77dd62fc71054381b433af3329e0f9be667f43c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒரு துருவத்தை காதில் வைத்திருக்கும் ஒரு குழந்தை மற்றும் மகன் கொண்டாடப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "198",
+      "sourceHash": "016d5211c7b9a223886008d05d727604160feb519eed9d548b1ca6dfc199a50c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நட்சத்திர வடிவங்கள் அனைத்து நட்சத்திரங்களும் கிரகங்களுடன்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "199",
+      "sourceHash": "d3002b0169967230f16e8305c562b777da3f7e22805920518710dea25329d479",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தெய்வங்களின் புனிதமான செயல்களைக் கொண்டாடும் இல்லம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "200",
+      "sourceHash": "2f8e1efdb4befade9481ef16a159a997cfb2592bc31ce7a35014e08ae6256880",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சூரிய மற்றும் சூரிய ஒளியில் ஆண்டுக்கு குளிர்ச்சியான மழைப்பொழிவு இருக்கும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "201",
+      "sourceHash": "1d9adf9784fda512697e628fdff62a150bb9e35fb162641963dc731a63dbadd7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நுழைவாயில்கள் மற்றும் நுழைவாயில்கள் ரஷ்மியின் பெயரில் கர்மாவைக் குறிக்கின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "202",
+      "sourceHash": "8ccd8643a62686c911dff660b2be904eef52560ab6bc86e800a096b2e7e24e75",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பரிமாண வேகச் சங்கிலியில் கிரகங்களின் சூரிய அடைக்கலத்திலிருந்து.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "203",
+      "sourceHash": "739d436540e19345fde78dcfb37d017c30c8e44f5f46d51e30d7c5b773147bc5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சாஷுவுக்கு விஷம் கொடுத்த சம்புவின் கழுத்தில் நீல நிறம் இருப்பது போல.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "204",
+      "sourceHash": "508341f87975a30bc5726ac4b0435aa01100aadd6d3d236485ab22d16d532510",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரம்மா பிரசாத்தின் விதவை மனச்சோர்வடைகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "205",
+      "sourceHash": "1fc94f0373846188d1e6e4dbdad20ca706f7b81bb4a326417fa5b303f58c4638",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சுரேர்விஷ்ணு வணக்கம் செலுத்தும் தேவர் மகேஷ்வர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "206",
+      "sourceHash": "c231fb8c6a01a2f325e147146e7c1a5274620f44ead19d998f241915508a78a5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பாலினக் கதை புனே அனைத்து பாபப்பிரணஷிணியும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "207",
+      "sourceHash": "f0f64e5de27cf02926d23f2f99140463df722abc64ba1ae92dc7777faf25bc56",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரபஞ்ச வடிவத்திலிருந்து ஆதிக்கம் செலுத்திய விளைவு ஆச்சரியமாக இருக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "208",
+      "sourceHash": "1bdfc564fc552fbf5b4f3e156a886bf948a9d62fb1c9cba54b5a2fd1f2d43548",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பண்டைய ஐலின் மகத்தான பிரதிபலிப்பு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "209",
+      "sourceHash": "d8a6d458e2a425baf7e74e023debe6c24e9ad773e54e6e4283e21bf7198627e9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தந்தையின் இரண்டு வகையான டார்பிங் தோல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "210",
+      "sourceHash": "7f97156a8d29a06f28d5c618995653964dfbbc05a718408d2f679630f413cd61",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதன்பிறகு, பருவமழை கொண்டாடப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "211",
+      "sourceHash": "fcbcccffea3a9bcf96673411a9a90604ebbc9ce1c52d546e9e9a25892837eaae",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சொர்க்கம் உலகத்தையும் உலகத்தையும் சென்றடைகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "212",
+      "sourceHash": "35ef0b0d28935f61d064633188b43041add5f6555c35094519896ae615211a04",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தந்தைகளின் இரண்டு வகையான பிரார்த்தனைகளால் ஆசீர்வதிக்கப்பட்ட ஆசீர்வாதம் சிறந்தது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "213",
+      "sourceHash": "aa9c5e7c824149eded0af8223dbee77a2db9414c457014d40bf544cfd9af592f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சகாப்தம் என்பது எண்கள் மற்றும் பாராட்டுகளுக்கான சகாப்தம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "214",
+      "sourceHash": "a589a7c66f7539d6b4d168c88ab2ef86bb12de724d753b9702bdfb90d45465b4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மூன்று வயதிற்குள் ஒரு சாபக் கடிகாரத்தின் எழுச்சி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "215",
+      "sourceHash": "2864fe440b7cb02ffd57334829613c7e56baf32e42606712063f2269c8f9ad23",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விவரங்கள் மற்றும் எண்களைத் தொடங்குங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "216",
+      "sourceHash": "f8fa16b5fe112c7cb303339063f22d7a6ae94a12455ce55bc01ad544ea643a20",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விவரிப்புகள் மற்றும் அறக்கட்டளைகள் நிறுவன ரீதியான மாற்றத்திற்கு வழிவகுத்தன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "217",
+      "sourceHash": "0704d27f11195da2118fb92fbea4c6c7b3d20f968957affa83c3ad9c8f3e50de",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரார்த்தனை செய்யப்படும் சொற்பொழிவும் உரையாடலாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "218",
+      "sourceHash": "1a46e558bce813973cdf1cc2247f44387daf2d96b27693b38aef967748efe7fd",
+      "targetLanguage": "ta",
+      "translatedMeaning": "துறவிகளின் வம்சத்துடன் சேர்ந்து வம்சத்தை மறுசீரமைத்தல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "219",
+      "sourceHash": "20d8e95ffb35de9a26c2e48cddfca1bc9438222b42694d5d6b3b39e4f93efd94",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கேள்விகள் மற்றும் தவறான தன்மை சுயாதீனமாக உணரப்பட வேண்டும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "220",
+      "sourceHash": "ea3e6b0fc47775037c8d60d48a3a9d3bc79ef7a9be4a80dbfbd5c886895b8575",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பாராட்டு மனந்திரும்புதல் மற்றும் சகாப்தம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "221",
+      "sourceHash": "0ab5c772d41ce22f0b776d28acad1eaa22cae94b752b2a8b45246bc571f9f304",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மணமகளின் கலையில் ஒரு சுருக்கமான குறிப்பு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "222",
+      "sourceHash": "a35863ba09e61b9dabd4e74db168d975c1bf5b6b7bfbe1500d7b80726e5c471f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தெய்வங்கள் மற்றும் மனிதர்களின் சான்றுகள் பல ஆண்டுகளாக உள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "223",
+      "sourceHash": "4712a3f35b907540796f0b08c617b620beb51935c8c9b6510cf7e6b1eb625337",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கிளர்ச்சியாளர்களின் சகாப்தத்தின் திறன்களிலிருந்து வந்தவர்கள் என்று பாராட்டப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "224",
+      "sourceHash": "4b7f26227d923fcc3d58f6801a299e28f278dc38123fb341aa8d6275c6f32095",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒழுக்கம் மற்றும் பழக்கவழக்கங்களின் வழிகாட்டுதல் மற்றும் தோற்றம் பாராட்டப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "225",
+      "sourceHash": "f6c0be060393cd2bb2b6a82c502a28a51ef5d8948a9dbdb847bfdb90db0e6775",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வேதத்தின் பிற அவதாரங்கள் மற்றும் மந்திரங்களைப் புகழ்ந்து பேசுதல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "226",
+      "sourceHash": "a652095b33b9d48b5d74a7fb43811da3d65b039b387fd9e165fdc7c7a2f44ef5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கிளைகள் மற்றும் அளவுகள் வேதவ்யாஸத்தின் சொல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "227",
+      "sourceHash": "14f5510a02a4b54bed051950ca218571d226e99b15c5114ba1e619181db45d92",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மனந்தராக்களை அழிக்கவும் அழிக்கவும் முடியும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "228",
+      "sourceHash": "d34c6d47cd9dbca7dc6c7e614309c16acdf58191c347255f72b3940b79640fb1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தெய்வங்கள் மற்றும் விலங்குகளின் மனமும் தந்தையர்களின் மனமும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "229",
+      "sourceHash": "571e27ea0d7998e9269333e20167128f0a355d1278002d71e3bf28452a0ceec4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விரிவான மற்றும் வரையறுக்கப்பட்ட சமரசம் சாத்தியமில்லை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "230",
+      "sourceHash": "8325b246ba8982ed76353c106251403fcf534be93009d5665c9bf8c8c050e537",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மன்வந்தர் மற்றும் அவரது எண்ணிக்கை மனிதர்களால் பாராட்டப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "231",
+      "sourceHash": "7e8b14f8415ab1592d4820f470b2618ff70abbab3f141687007c64fa62d9c5f5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மனந்தராக்கள் மற்றும் நம் அனைவரின் கடவுளின் அடையாளம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "232",
+      "sourceHash": "d2bca6291a0b00a5a77b9d0b2c3f2a9083fe84b3b427b45be93addab3aa87eab",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடந்த காலத்தையும் நிகழ்காலத்தையும் புகழ்ந்து பேசுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "233",
+      "sourceHash": "787497b9a54cddd615003508518b37a458dd34f5b97dec6494edaffe7b810f52",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மேலும் மனந்தரா மற்றும் மூச்சுத்திணறல் பண்புகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "234",
+      "sourceHash": "d215b77a3de09b19f260a4217f72cc340eca570e45e31e23ace7563ffb276b93",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடந்த காலமும், கடந்த காலமும், கடவுளுக்குள் இருப்பதாகக் கூறுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "235",
+      "sourceHash": "0bb940d5f9f56a5fb3490d7308cbe92cf54927d59f52d5fba7161b34c5b4daf9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மூன்று மாண்டர்கள் மற்றும் சைவ கால அறிவைப் பற்றி கொண்டாடப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "236",
+      "sourceHash": "acbf9c1216c76d07ca31b3c7009935383abd1e32d7a8a2d6e0948b419e83c1b1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மாண்டாரில் உள்ள கடவுள்களுக்கும் பிரஜேஷாவுக்கும் கீர்த்தனை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "237",
+      "sourceHash": "de4f36f104b83f44c00429b1cd7dbb01ec82bda33e5b08b06ef488c51c21e2ba",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தட்சிணாவின் இரண்டு மகள்களும் ஒரு அன்பான பாலூட்டியின் மகன்களாக இருந்தனர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "238",
+      "sourceHash": "486b7e23af105bd7d6cd0b1411c8e56fc088aaf5bb1bfe05d22363aa2bba25a9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரம்மாவில் பிறந்து வலதுபுறத்தில் மெதுவாக இருக்கிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "239",
+      "sourceHash": "7ae99f73105da0578b51ce97c318997e375653a3f5f906ecd62465ce7df710cb",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மணம் மற்றும் முதுகெலும்பை நம்பியிருக்கும் சூரிய மற்றும் சூரிய உதவிகளின் கொண்டாட்டங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "240",
+      "sourceHash": "87889fae146841466c7447565900b567dcfa0f0080627dff601480c2c005a7bb",
+      "targetLanguage": "ta",
+      "translatedMeaning": "துருவ அரிசியின் கால்களின் ஜனரஞ்சகமான விளக்கம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "241",
+      "sourceHash": "767d16dd252b63fcb515bd502badb2a66644d285133b42195fc8d752109798ad",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பூமியின் மீது படையெடுத்துச் செல்வது என்பது அனைவராலும் விரும்பப்படும் ஒன்று.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "242",
+      "sourceHash": "5313a562d613c7b936f3e2562b31cf06697986f37b578f3f63093e3b0fed7e63",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கதாபாத்திரங்களின் பணம் மற்றும் சைவ வம்சங்களின் பெயர்ச்சொல்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "243",
+      "sourceHash": "31b16ffdf51cce3e9ecbcad92a8d6de26d1303c55aa7dcf81835f771ae8afff1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வசுந்தரா என்ற பாலை பிராமணர்கள் ஏற்கனவே வைத்திருந்தனர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "244",
+      "sourceHash": "f63bca5b735df1495808b6360f0f6787ce2e68c3094d2fa42d574853c4ef215f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மரிஸில் உள்ள பட்டாம்பூச்சிகள் பத்து ஊடுருவல்களுக்குப் பிந்தையவை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "245",
+      "sourceHash": "b0d896ed61a1e8a034e56357165752a19848a39fc0740ddd38fb82989619468c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கௌஷலை புகழ்ந்து, சோமாஸ்சன் மெதுவாகப் பிறந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "246",
+      "sourceHash": "f4374b47dc2abb23eec517652e92e1dddb8f715b859ac69e9cd6d60efb383ad4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பேய் மற்றும் மகேந்திரர்களின் ஆடைகள் புகழ் பெற்றவை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "247",
+      "sourceHash": "06b917399eb9956e1d964aa15b0de53071f9b4bf1f3ef2bfeedd2bd1f89214ee",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கதைகளைச் சொல்வதற்குப் பதிலாக, கதைகளைச் சொல்வதற்கும் மனிதாபிமானம் இருக்கும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "248",
+      "sourceHash": "968e867bd20b5b33f4bca8e4c6cade8f76edc300f6191dcae6f4bf63994cf0e7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வைஸ்வத் மற்றும் மனதின் பிரபஞ்சம் பிரகாசிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "249",
+      "sourceHash": "039798daa49e3639844120aacb91c92be27b2dbdd8e31f4c9c0bafe5feef6148",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுளின் மகத்தான தியாகத்தில் வருங்காலத்தை உடைக்க வேண்டும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "250",
+      "sourceHash": "50c1fca0457e38bcb5751d83882cb5d3530cf770e010cd15be50b2b113eeb999",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரம்மசுக்ரம் மற்றும் சமுதிருதம் போன்றவற்றால் பாராட்டப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "251",
+      "sourceHash": "91231fd8c62a68493619204a7dbfc075c2117029f118061ecf3e3b6ebd8bdc01",
+      "targetLanguage": "ta",
+      "translatedMeaning": "திரும்பப் பெறப்பட்ட ஜனநாயகம் பார்வையாளர்களுக்கு நல்வாழ்த்துக்களைத் தருகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "252",
+      "sourceHash": "ff7eb41f882ed9ba56657ae97e2ed1839398df9d840ea7e18c63af974ef40fe0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "திறமையானவர் இரண்டு தியானங்களுக்குள் செர்கோவாகப் பாடப்படுகிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "253",
+      "sourceHash": "bc441f9adb86fae29860ea2b23128657677d4f724d2ea9ef4d6fc10dab24759a",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நாரதர் தட்சிண மகன்களின் மகன்களை நேசித்தவர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "254",
+      "sourceHash": "4c1da4fc4a4a165614c2cf9709ddf17e11895cb50d757c61bcda170859d8a98e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணர் தனது ஆத்மாவை அழிவுக்காக அழுத்தினார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "255",
+      "sourceHash": "4e149649c186cc6c6179778bd319baca026eeba61bd834d6e393d4f3c672d008",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மிகவும் திறமையான பெண் குழந்தைகளே அவர்களை நம்புகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "256",
+      "sourceHash": "2714be24535a544e7751da831f371a91d26999be82e89ffac45e1eb67a70bd57",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தர்மசர்கர் மற்றும் கஷ்யப் ஆகியோரின் புகழ் மென்மையாக உள்ளது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "257",
+      "sourceHash": "06236d44c5a3b78a34df0cf415871d68d661ff07f6ea614a6088f24117084b77",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எனவே, பிராமணரும் விஷ்ணுவிலும் வசிப்பவர்கள், உங்களிலும் வசிப்பவர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "258",
+      "sourceHash": "0ad7676444efdac72bebd1c788a698f4a1361079cd152089ff028ef2ffb6d97b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒற்றுமை, பிரிவினை மற்றும் தனித்துவம் பாராட்டப்படுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "259",
+      "sourceHash": "de708cec9c8b9e3aee6c63a8a8d962bc94913bd3cc1ab3088c6c2000b08b36ac",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுள் கடவுளால் சபிக்கப்பட்டபடி தன்னைத்தானே ஆசீர்வதிப்பார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "260",
+      "sourceHash": "56037f9780185402567b3c088e1be9794819034f41a56a7c0f34b87f5ff81ba5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும் மாபெரும்",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "261",
+      "sourceHash": "ae515b406ca1f34840179d99deb96f7ffd1b2b9f7c5abedf06e9fe0ad95fecd2",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஏழு வாரங்கள் கொண்டாடப்படும் மருதஞ்சாத்தா என்று அழைக்கப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "262",
+      "sourceHash": "d2dcac779b889e87df161a4fef4bee40a546c1aeb8b1d737b7806b160c1c6989",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தந்தையின் வார்த்தையின் மூலம் கடவுள்கள் காற்றின் தண்டால் வளர்க்கப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "263",
+      "sourceHash": "48b37f6b829073f7909e97a8e64aad74525c97ce27a766b0df7352d6ccb49ab5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "காந்தர்வோரர் இரட்சகம், பேய்கள் மற்றும் பேய்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "264",
+      "sourceHash": "7d7559858a32b331a69f8807e8d06b1a84d62310b5fadfdbb805c3765d89dae7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அனைத்து பேய் விலங்குகளின் பறவைகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "265",
+      "sourceHash": "997e05d7e2ba765998a0222f91f486f9abae2463a1121ae4466d6f906b6f3b36",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதன் தோற்றம் மற்றும் உச்சரிப்புகள் பல அடுக்குகளாக பாடப்படுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "266",
+      "sourceHash": "82b1231fbd4d08720b3b75b290d7779d2d9ab1b75a84c168cbfff5d1d9cedb37",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடலால் இணைக்கப்பட்ட ஒரு பிறவி யானை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "267",
+      "sourceHash": "c6c458f92cc52e65a6705ecb7c1a20fc912445521f3882ce057b5cb11de964af",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பல்வேறு வகையான தயாரிப்புகள் மற்றும் தயாரிப்புகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "268",
+      "sourceHash": "4bf67ad8dbbb319f4ba62adad35e25dbc37198960704b0fbd3f34b9f7f0a5b5f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கற்றாழையின் விரிவாக்கம் சாங்கிர் சாம் என்றும் அழைக்கப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "269",
+      "sourceHash": "3e633f70075f182ed8211c3359b83e3866c58a8fceda289ab6356e6c53e1a0c5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கஷ்யப்பின் நிலைப்பாட்டைப் பற்றி மனசாட்சியுடன் இருங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "270",
+      "sourceHash": "817a390c5d386324f4ab093caee99c4ce35e7fa459fcd198781d032e5093c062",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பராஷர் மற்றும் மனுவின் மக்கள் எங்கு விரிவடைகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "271",
+      "sourceHash": "5e96dc277aa21cb4b01507200ddfce9adde588e013a0810918d051b67b0e9944",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுளையும் மிருகங்களையும் வளர்க்கிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "272",
+      "sourceHash": "74f551808c8d72c6042ba89ab45909aae03f6a5fe4fd6b999c07e7f9d7515624",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மக்கள் புனிதப்படுத்தப்பட்ட மூன்று மகள்கள் வணங்கப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "273",
+      "sourceHash": "f2a38d1fa0e548b67a1ee59716fc82f48cc67c6117457c93edcef63506a3555e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுள்களின் பிறப்பைத் தேர்ந்தெடுப்பது தந்துரோகித் நிர்தேஷாவாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "274",
+      "sourceHash": "ef149baf155494a4b745142e5e38e73cbe113278e0bd09cfc342d791dc49f1d7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விரிவாக்கப்பட்ட கடவுள் ஐந்து நல்ல ஆத்மாக்களைக் கொண்டவர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "275",
+      "sourceHash": "cd93048ff891ed4c0921c27ec560c2710114afb455e75d0a1dc5c308836c2fc0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஆதித்யாவைத் தொடர்ந்து இலயா விரிவாக்கம் செய்ய முடிவு செய்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "276",
+      "sourceHash": "650683507f40f63c0d89b557503296b6899bb7d26c215b11d8f3490f1089c095",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மூடுபனி நிறைந்த மக்கள் தப்பிக்கிறார்கள் என்று விவரிக்கப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "277",
+      "sourceHash": "6330e84cb952d5fba90b0a87942937850c303633a2698b83f7f792404419ce93",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மாபெரும் வலிமை கொண்ட குறுக்குவெட்டு விண்மீன் எறிதல் பயிற்சியாளர்கள் குறிக்கப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "278",
+      "sourceHash": "42b96f2ec95f31249f80b97f97ed59ef48819b5942a9c6e42bdcb43c74edd06c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "காலவரிசை மற்றும் முனைகளின் கணக்கிடுபவர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "279",
+      "sourceHash": "06d0b31986a6e6a4e2955fe52b8e2b4bb3f94e8a8552994f6ff2e7a7e0987488",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எவரும் எதைச் செய்தாலும் அதை விரிவுபடுத்துங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "280",
+      "sourceHash": "8b5cd0e6e3ba25ae9c879d79d760137aca12e01b353b4d9fea4a44f66d952ef3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "யவுஷா சமவெளியும் ஹையாவும் விரிவடைகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "281",
+      "sourceHash": "09251a54a749bb3bc75ae7fc9e79e367dba89d45ba42b247b3600cfc06ad1b4f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "க்ரோஸ்டோருக்குப் பிறகு சோக்டியா வம்சம் விரிவடைந்தது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "282",
+      "sourceHash": "610eb7af02733cd4ddf43faa8d484b095ee24aed985ed101e234ae6428c94b0d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஜாம்கா மற்றும் ஜனநாயகம் ஆகிய இரண்டின் மகத்துவத்தையும், மகத்துவத்தையும் பாராட்டுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "283",
+      "sourceHash": "47c54da4727e8bd8c536f4472fb49c3926a3ab39f1ef524b7a2c2b81e4c9e359",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மகாத்மா தேவ்ருதாவின் அவசர மழையில் வசித்து வந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "284",
+      "sourceHash": "d6f2283364501868681261d84e95a6aaedccfc483598d9991f919e7a5349d002",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அத்ரிமித்ரன்வா மக்கள் விஷ்ணுவர்டிவய்யா வம்சத்தை ஆட்சி செய்கிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "285",
+      "sourceHash": "0529427eb43bb48679a44d029917317c8b33f16f2fd14febeca9d597409e4f37",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தனக்குள்ளேயே இராஜ்ஜியத்தின் மென்மையைக் கொண்டிருங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "286",
+      "sourceHash": "ca2f045806c0755b07edf56589f1de0e9fd6d1677c887a1ad0e7be1eec06ed65",
+      "targetLanguage": "ta",
+      "translatedMeaning": "போர் வெற்றிஃ ஜனநாயகம் மற்றும் புகழ் மகாத்மா",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "287",
+      "sourceHash": "994b6829d5776f7e111925897518883126e0c8107b6813f4bca9e19e60d57d2b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பாராட்டப்பட வேண்டியவர் ஸ்ரீ ராஜர்ஷேதேவா மீதுஷ்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "288",
+      "sourceHash": "3c402f0ff8e470f0098def7798151ba843499d8202e5a40e843d8b24f6de9478",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மீண்டும் பிறந்தவர் சரிதான் மகாத்மா.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "289",
+      "sourceHash": "6e6f4682b9de96247170f9a09b8a022169d242fd9aab953028427385c546511b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கச்சாவையும், துராத்தியத்தையும் கச்சாவுடன் இணைத்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "290",
+      "sourceHash": "bee0bb413068c87e75f4d9564b840f9312150795b61abd01cc6119c59bf448fe",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வைசுதேவின் தெய்வீகக் கவிதையில் விஷ்ணுவின் பிறப்பு பிரஜாபதி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "291",
+      "sourceHash": "e198b775d82f04c726e1920372b098656defafa851a86c7a2ba3d8a92a7f92e4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விஷ்ணுவையும் பிந்தைய ஜனரஞ்சகத்தையும் விவரிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "292",
+      "sourceHash": "59f879d27b04973c5383391c36302f2d2907473b77c25e8b2408e7e0ee5fcf7d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விஷ்ணுவால் ஆண்மைப்படுத்தப்படுவதற்காக கடவுளால் பெறப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "293",
+      "sourceHash": "4b61c690a8468f0ef61d08e4ec6be8fdc49b55e5998eb74c13d10db389a3b33d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவரைப் பாதுகாத்ததற்காகக் கண்டனம் செய்யப்பட்ட பூனை!",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "294",
+      "sourceHash": "2bdd6be1897375cd86972d4ed9f7290b9e629e7c5f3c10bac2c2d1f8b2bf7a01",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரகாசமான சூரியனில் வெள்ளியின் தாயார் விழித்தெழுந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "295",
+      "sourceHash": "db9d1d216151714d59acbeda635c3979927940a32603fae24260af599ad51ff1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுளுக்கும் சுசுராவுக்கும் இடையேயான போராட்டம் பன்னிரண்டு ஆண்டுகள் நீடித்தது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "296",
+      "sourceHash": "bb9bb345406f56e91a3b059dd4b6f5914c5e78d8695e34844b11798977e33e0d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நரசிம்மர் போன்றோர் உயிரை மாய்த்துக் கொண்டுள்ளனர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "297",
+      "sourceHash": "7f60859f2ff17d13302e6eaf5b3b9dbd58a0a911fca5a56a0687632847d0fd34",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நன்றி செலுத்தும் பணம் நிலையான சோதனைக்கு உட்படுத்தப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "298",
+      "sourceHash": "171171f0d618ef0314599fbf3e93cbb2e9a3fc8aa86bb57a68fb5f384ba606d5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஆசீர்வாதத்தால் கவர்ந்திழுக்கப்பட்டு, அனைத்து விஷயங்களும் செய்யப்பட்டன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "299",
+      "sourceHash": "d03174bd7b8c944d51c5d07b5266f04bdee5750cfb8ad075f45a6a324f178306",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பின்னர் விவரிக்கப்பட்ட தேவசுவரர் முயற்சியை மேற்கொண்டார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "300",
+      "sourceHash": "9c0c0849216583d74ecd00f78ed126a661a00db1523051cce1eb7045e1406fa1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஜெயந்தியுடன் நீங்கள் எங்கு சென்றாலும், மகாத்மாவுக்கு நன்றி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "301",
+      "sourceHash": "4c84949422fab7bb9fc3288d9dfc24efa4b0d19aa2498d6b2cdec7da9fb60a77",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அசுரர்களுக்கு நன்றி, புத்திசாலித்தனம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "302",
+      "sourceHash": "ef86a54b709e4e8f91bb9bc49553e27629f58e34e99de1d262ed4a088a30c56d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வியாழக்கிழமை அவர்களுக்கு நன்றிஃ சஷப் சுமாதித்யுதி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "303",
+      "sourceHash": "2866636793947ca3ee3862003ffbb8e9fca6e921ceb6b28e132d6c077f4bbaf6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விஷ்ணுமாதிரி என்ற சொல் விஷ்ணுமாதிரி என்று பொருள்படும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "304",
+      "sourceHash": "405948c3ab7ac52a6110f58b3cc966ae234d491cb400a6ca2cd072cb14ee65dd",
+      "targetLanguage": "ta",
+      "translatedMeaning": "துர்வாவின் நன்றி தெய்வாயணத்தில் தோன்றியது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "305",
+      "sourceHash": "edc46a737bda1f904d67922d221af7e37387b07e51ad94a7318b2a3c29ff8ea7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நிருத்ருஹுவியா புர்ரியாதித்யம் மூலம் நடித்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "306",
+      "sourceHash": "8077141147e955f932f5885188b097dc90c883998781a4f6ccc27e64e49e30b7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இங்கு வம்சாவளியைச் சேர்ந்த பெரியவர்களின் நில உடைமைகள் உள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "307",
+      "sourceHash": "25d3d7d11492e844593599ad555caf3a11fc0af8fd00816e5b8b207f335c8374",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பாராட்டு மற்றும் நீண்ட ஆயுள் மிகவும் மெல்லியதாக இருக்கும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "308",
+      "sourceHash": "34587c93127146552ddcf8e398cbefc94b43e45a6aa51397613a7e14566ec6ec",
+      "targetLanguage": "ta",
+      "translatedMeaning": "குஷிகா மற்றும் விரக்தியின் நல்ல இறையாண்மை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "309",
+      "sourceHash": "ac83e0ca3545f0fa5ae0f2b871932b356db5edbba562a55c2d949edec20cb3d6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நீண்ட நேரத்திற்குப் பிறகு அவர் சபிக்கப்பட்டதாகத் தெரிகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "310",
+      "sourceHash": "05459a6210803722bf86a8173bd16244b9bf1b7e3e5208ea67378ab66a790e7d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கீர்த்தனம் என்பது ஜான் வம்சத்தின் அமைதிக்கான வார்த்தையாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "311",
+      "sourceHash": "48c090c2182ccba371efd8a6ebda882588a15b28094c1826e78c85679b4d441e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எதிர்காலம் மற்றும் மன்னரின் முடிவுக்கான வார்த்தை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "312",
+      "sourceHash": "54cc4dbc4f9192085ff14e3435e6227806a12ff433d299b6430639bee0b88a67",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புதிதாகப் பிறந்த ஏழு மனங்களை சித்தரிப்பது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "313",
+      "sourceHash": "ede17d865b8a16de2727fbddc60bcfbcfa5402917ce7c8b995d97e00ea49f71d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பூமியின் முடிவில் கலி யுகத்தில் வீழ்ச்சியடைந்த அழிவை விவரிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "314",
+      "sourceHash": "54c8fc69829cd02495d3d94075f3c698b1051bf7ed14d85eeb17b92ea7be35f1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மற்ற பகுதிகளைச் சேர்ந்த மக்கள் இந்த அம்சத்தை மறுபரிசீலனை செய்கிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "315",
+      "sourceHash": "7f2fed7164d58adcf440acd3746bb7f395e058ff4537ff8e2dfeb714acbba99e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரம்மானோ யோஜனா மூலம் அளவீட்டு முடிவு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "316",
+      "sourceHash": "7c2ee044a3815e231f19905984b92de1733da7c579e801992fb066d50e72ade1",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சாதாரண இயற்கையான வானிலை நினைவுகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "317",
+      "sourceHash": "f34a8b2c1e7e4c1d1e38431264e9411331d5f9e2777b9d1da64699a23f04c1b5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மூன்று வகையான அனைத்து பேய்களும் பிரதிபலிக்கின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "318",
+      "sourceHash": "16dae56d62ca705d6abb7a7bd5c58dd18fd99d45a01b2f5e43c513119b459ff9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வறட்சியின் போது கடுமையான மழைப்பொழிவுகள் ஏற்படுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "319",
+      "sourceHash": "f8328485ede063aa34e61360c13167a8f74c5ff75e811e6a4ebc3939eabb5907",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மேகம் என்பது வாயுவிலிருந்து இரவு நேர உணர்ச்சிக்கு மாறுபடும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "320",
+      "sourceHash": "bfad74062962620b20883cef847665a2d4aaeade8f310efee584b5019851b459",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சிறுபான்மையினர், குறிப்பாக பிராமணர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "321",
+      "sourceHash": "2e9ef43be65d415c14b1afe48900c0990759ca27be409e0702572b9794781ab3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பூமி மற்றும் உலகம் பற்றிய ஏழு விவரங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "322",
+      "sourceHash": "7d0db14ca47c45fe908fd31e1cf5428d8566ed6ecae69bfa6835146f6e574609",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பாவங்களை எதிர்த்துப் போராடும் கலைஞர்கள் என்று உச்சரிக்கப்படுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "323",
+      "sourceHash": "46dff2c3efba5a83a42cd2ff4d55659db22ccdd2973c448342d1fb341fbb95e9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணர்கள் சிவனின் இருப்பிடமாக பிரார்த்தனை செய்கிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "324",
+      "sourceHash": "4356e3aaaa1568a8eba6615fd9e089b9d82eee8d6ebad5372da3f2ecfbea6bbe",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அனைத்து ஆபத்துக்களிலும் அழியும் இடத்தில்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "325",
+      "sourceHash": "faeedaf83208c8cb86d3ab83554d6bf727c2a0d2b31afd2a5aec31240401fc21",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அனைத்து சைவ சக்திகளின் விளைவு முடிவு",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "326",
+      "sourceHash": "4bcf8e5728888467275c29ce8b7b5616c5b6d81b62425f64716f08ab5fa2d73f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணரின் மறுமலர்ச்சியில் அனைத்து முடிவுகளையும் விவரிக்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "327",
+      "sourceHash": "522c3bc9d77406658d7b91adf2044adcd8364c9ecd21f0fd1113146c5fe50d0f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எட்டு இரவுகளும் உயிரும் தான் என்று கூறுகின்றன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "328",
+      "sourceHash": "499d2ff2ae3c8ce7a32c90e213e384e4e90bb2715d05d46a03abfe8ec13c08c8",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தர்ம தர்மத்தின் ஆதரவிலிருந்து வேகம் மற்றும் வேகம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "329",
+      "sourceHash": "1abeca256ae4618eef4524684a4d3f1517243dc326747f5cc480a933e532096f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கற்பனை மற்றும் கற்பனையில் பேய்களின் மிகப்பெரிய அழிவு.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "330",
+      "sourceHash": "b9b356061e0c60558ffd389b0e909d5e012124abed00080c43b82c9fff4734d7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எண்ணற்றவர்களுக்கும் வேதனைகளுக்கும் பிராமணர்கள் சகிப்புத்தன்மை கொண்டவர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "331",
+      "sourceHash": "8a8a508b47151294c0714db705695cc7d9ca5d44a30e24c3840773c6fef203d4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தீவிர சைவ உணவு உண்பவர்களின் விளைவு முடிவு",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "332",
+      "sourceHash": "33f821de9cc6feb7c4a832891b8d252420a5f1f74c4be6128a584e876f1f9fe3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அரிய தன்மை மற்றும் மீட்பின் விரோதம் பற்றிய தவறான பார்வை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "333",
+      "sourceHash": "05cf18ae2d2cac8f3a7d39addeabbf69f010626eaf82bee04bbeea1e65cc42ee",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சுயத்தை விட்டு வெளியேறிய பிறகு, சாதவம் பிராமணராக மாறியது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "334",
+      "sourceHash": "be4a48412ac7404ac071b608d0f7daf3c7019b961aa7dd883fe37aed760bd8f2",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பன்முகத்தன்மை மோதலை அது மேலும் விரிவுபடுத்துகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "335",
+      "sourceHash": "15fcc2da501e6f45b255b36cee3bb45f3c6af6d93df6cba173769607c23d8c44",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அந்த நேரத்தில், நிராயுதபாணியான மற்றும் மறைக்கப்பட்ட கடிதங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "336",
+      "sourceHash": "2074246df79a8972185ab10d6d18b30c666861e3db843518706569829ffbe760",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணரைப் பற்றி மகிழ்ச்சியடைய வேண்டாம் என்று கூச்சலிடுங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "337",
+      "sourceHash": "7503fb751b1b0e60bae314653af37ba250695eb648aec7e3f7b88d644eac61d7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிராமணரை விட பிராமணரைப் போலவே மீண்டும் பிரார்த்தனை செய்கிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "338",
+      "sourceHash": "d8c80d11f3d13381317dfc6948a8d555608e8f2676b81409c15aa585dfb1c157",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கீர்த்தனை மற்றும் ரிஷி வம்சம் அனைத்து பாவங்களையும் வெளிப்படுத்துகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "339",
+      "sourceHash": "2e4a44515a941f07ef20dcf460f8cea9d93a600d74f7227aeb060e7fc346f3b0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இந்தச் செயலின் நோக்கம் புராணங்களில் விவரிக்கப்பட்டுள்ளது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "340",
+      "sourceHash": "f40a0a809965d82a15db7aefb84bad6bfbdf11cfa9f568947bd6f377d2d232cb",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரார்த்தனை செய்யப்பட்ட உலகில் அனைத்து பேரழிவுகளும் இப்போது நடந்துள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "341",
+      "sourceHash": "0accf873b57f2607e841b50bf486bee95fcadf1c284696162d9d93efe0aee30c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "போக்குகள் மற்றும் பேய்களின் ஓய்வூதியத்தின் விளைவுகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "342",
+      "sourceHash": "5e2e4ee3c724a551229b6b0692b94ee0651770e044d95612db5f107278cae13c",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தோன்றியதிலிருந்து வசிஷ்டியின் சக்தி உருவானது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "343",
+      "sourceHash": "68f7af627fb203c453f0a1af9cd2c2abd6a8ce4071afb5d0d970d0bbdb5939d3",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சூரிய கிரகம் மற்றும் பிரம்மச்சரிய கிரகம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "344",
+      "sourceHash": "88c804499c342ea486560b9e3477c32bd45895bb0da2d30e7bc1760c80e7c5bb",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பக்கவாட்டின் வெளிப்புறக் காட்சிப்படுத்தல் வகைப்படுத்தப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "345",
+      "sourceHash": "49f078ee3b985ef8afb00729bd3a9cd2726de2b0773543ca655489a36539b254",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஞானிகள் போன்ற தந்தைகள் மற்றும் மகள்களில் வியாஸ்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "346",
+      "sourceHash": "5ad159ed29ead7a4f83721c13e19edd01e07bdf1dfd625b431470ef652d2f90e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வண்டு மற்றும் பிறப்புடன் ஒரு மகனின் மென்மை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "347",
+      "sourceHash": "d94c4aa588d2bb794157f0aeb3480d7f6437cc5c6709784d66e1968a5ad66e7f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பராசரின் தீர்க்கதரிசி விஸ்வமித்ராவைப் போல.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "348",
+      "sourceHash": "792675653cc11c85671b6bc22070ab5c2d6cd95a2b038350d0ffdb684314bbfe",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வசிஷ்டா சம்பிரதாய சங்க்ஷன் விஸ்வமித்ர ஜிங்கன் என்பவரால் அங்கீகரிக்கப்பட்டது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "349",
+      "sourceHash": "45c37f9e2eff5fa262c78c288fea5d2332bc55eece817491c5abe5d097be93e4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "குழந்தைகளைப் பெற்றெடுத்ததன் மூலம் சிதைந்துபோன எலும்புக்கூடு மென்மையாக இருந்தது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "350",
+      "sourceHash": "1c7b3bd694e1e48b6c2d07fd51d3b394cd810021e53c44d350545e47251cb683",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுளின் விதியின் மூலம், விப்பிர விஸ்வமித்ரஹிதைசினா.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "351",
+      "sourceHash": "0e7913b8917c2e8096c241ed8ae8321869543c2c0cfa8df526af508a0af337f4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒரு வேதனைக்காரரை மீண்டும் கடவுளுடன் இணைத்துக் கொள்ளுங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "352",
+      "sourceHash": "aa2c38479bec54f8ea137b81e854a98b64ef37c6a6b9294bab72da7b12cf0422",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விதிவிலக்கு பகவான் வியாஸ் அனைவரும் தங்கள் சொந்த அறிவைப் பெற்றதைப் போல.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "353",
+      "sourceHash": "61b96dcdc48edf447cee1e4beb9ff9c73f80693c7b6c07a9cf631718d51e1004",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவரது சீடர்கள் மற்றும் பயிற்சியாளர்களின் கிளை வேறுபாடுகள் மீண்டும் உருவாக்கப்பட்டன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "354",
+      "sourceHash": "3f3114e7c7756525b169493e3d1d5516e0d5fdf675b1522f82caec2e86ae9d0f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சோதனைகள் மற்றும் ஆறு மடங்கு மூலம் கேட்கப்பட்டபடி தன்னிறைவு பெற்றவர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "355",
+      "sourceHash": "30223ae8b84308b9aab5287bee0619db2917621cda6d668c7cb69ebae0243fb4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவரிடம் கேட்கப்பட்டபடி, நீங்கள் மதத்தை விரும்புகிறீர்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "356",
+      "sourceHash": "d30b6e2f6e02682440ad8a1a91165cbbaaad819521e172fe9311f0572f2c371e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தேசம் புனிதமான மாம்பழத்தின் சந்ததியினரால் பிரிக்கப்பட்டுள்ளது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "357",
+      "sourceHash": "9835231b9e1897fa76360a146c6078e0fa8fd46fd6c8f1b871da90e03b9501a0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சூரியனின் தெய்வீக உருவம் சத்தியம் மற்றும் நல்லொழுக்கம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "358",
+      "sourceHash": "6fe40610d31697513d622477607df03c97f6ec8017672265aa1508c0719a8040",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தனித்துவமான சுழற்சி தற்போதைய மத மையங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "359",
+      "sourceHash": "a8b34bc2b0e6d4e612860041aedad5d4b3c39bc761f158fec466fe34d02a9947",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பின்னோக்கிச் செல்லும்போது, அது ஒரு நிலையான உண்மையைப் பெற வேண்டிய கட்டாயத்தில் இருந்தது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "360",
+      "sourceHash": "c497ff2236829e542c23b9678c8ac9bca0b17af51fb709cfcdd6723d04bf80c0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தர்மச் சுழற்சிக்குச் செல்வது, அங்கு நேரியம் செல்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "361",
+      "sourceHash": "7f0351277cac7f620f81bebfadc9281a0557d4927872c2d87e51282158063931",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கர்த்தர் அப்பொழுது கர்த்தரை நோக்கிஃ அவர் தேசத்தை நோக்கிஃ கர்த்தர் சொல்லுகிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "362",
+      "sourceHash": "7058f91cd8b448f1ae10dfb710fbc71496a155d680d10cdd2a4129193a72e1a4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இதைச் சொல்வதன் மூலம், சைவ விலங்குகள் பிரம்மாவைக் கண்டன, அவர் தன்னை வென்றார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "363",
+      "sourceHash": "6ce23e1a9de3602ab7507f37737867d537275a718b23063a2fce70090ed2cbff",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கங்காகிரக சமஸ்தானம் மற்றும் நேர்த்தித்தன்மை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "364",
+      "sourceHash": "c6100a915a2ca8b4158b9166948cad12d2b67d5cf90fdc7834824a18c38af728",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எகிப்தில் ஒரு சைவ சடங்கின் போது மூனியோ நைஸ்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "365",
+      "sourceHash": "dfcff223cad04c696b4dfe25be56cb5638a154e365371132979076b8613b88b0",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இறக்கும் நிலையில், அவர் தூக்கிலிடப்பட்டார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "366",
+      "sourceHash": "f2cef671f009535f5b2679c3a2a827e245c6ffd3e817c6210385437fe2e679b2",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ரிஷி நைமிஷேஸ்து மீண்டும் விசுவாசத்தில் இருக்கிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "367",
+      "sourceHash": "9d914a9156509955d9b405697b7a169fbd9f8bd2869fb2405aeed97f85332081",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒரு வரையறுக்கப்பட்ட கிராமத்தை உருவாக்கி ராஜன்மாரன்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "368",
+      "sourceHash": "da6499b88fc0b361a4e6bf14bd4771bbc75c7d6f59c3fe484e365361361331ff",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சாஸ்திரிகள் வழக்கம் போல் தமாதியை வணங்கினர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "369",
+      "sourceHash": "2e94d5b1d5a8b19f6f6af71cb5b18cec11827ce2e1b101a75febfb2147d14ca8",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அன்பும் விருந்தினரும் ராஜாவை நியாயப்படுத்தினர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "370",
+      "sourceHash": "81ab092aa0d60e1a4f2b1ec7c33eb131423e9449f034eac6832d2433c01af7ec",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அடிமட்டத்தில் இருந்த கொடூரமான சுர்வனூர் சவுக்கால் விடுத்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "371",
+      "sourceHash": "5e051dd2ff2adc4e3d53152ca843b9eeb58b26cc8275773ef0d3439660342970",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புரோகிராம் போன்ற நரபாமிதம் பின்தொடர்கிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "372",
+      "sourceHash": "44306094a8d34e637c6ca9b9d95bfe3d5f6e1181b67b1ab59c91253a348c6127",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கல்பா கிராமவாசிகள் காந்தர்வாவுடன் பார்க்கிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "373",
+      "sourceHash": "ca1d44d5f06fc081cd9dc6d00f26dc37df0d854a8deeef8dff299c9abd6e06f6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "முனிவர்கள் தியாகம் செய்ததைப் போல மீண்டும் விழுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "374",
+      "sourceHash": "96af45340afde3e5c938af0487fdb0fedbfa79c798b306fa796dc72dc552aa25",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒரு வைரத்தைப் பார்க்கும்போது, அதை தியாகம் செய்யும் அனைத்தும் மகாத்மாக்களுக்குச் சொந்தமானவை.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "375",
+      "sourceHash": "772f9d9fdf2bab2a8850e25a46a05770240e09e4f92fc90668fb67134bfb5778",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பின்னர் அவர் நைமீசியர்களின் அமர்வில் பன்னிரண்டு வயதாக இருந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "376",
+      "sourceHash": "bf192b5593cd7cdfadc8f805e41d325c86cdb28fee048a0d1241d8ab3dadaad7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விவரிக்கப்படும் ஐடி நிறுவப்பட்டவர்களால்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "377",
+      "sourceHash": "2db240d239a862b701d60a5a8c4c138b21db5a0f226fcf180d34e804a246a41e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரசவத்தின் முடிவில் ஒரு பெண் குழந்தை சரியானது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "378",
+      "sourceHash": "ccfb48d25938cc0499294684344c031d88549b04adc1b26e2dcbdf14198ece56",
+      "targetLanguage": "ta",
+      "translatedMeaning": "முடிவடைந்த பிறகு, அது மூன்று மணி நேரம் நீடிக்கும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "379",
+      "sourceHash": "051f85c35f66efda0bce918e98ec1fcfd34e2b9ed02b8be350647ce6942ad8ac",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இவை அனைத்தும் துல்லியமாக விவரிக்கப்படும் இரட்டைச் சொத்துகள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "380",
+      "sourceHash": "f99e12142e44d7d8783f1fb1f5ee235e94c1325af1659ac4ce3ba057bfd477f6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இரட்சகர்களின் விருப்பப்படி ஜனநாயகம் சிறந்தது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "381",
+      "sourceHash": "7b90b8d46591d194f7a26dbe15dd56ed9aae3f3a16852268de0089d4ae4893ac",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புராணம் ஞானம் என்று பிராமணர்கள் கூறுகிறார்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "382",
+      "sourceHash": "5e28fd2d295633c0a114815072ad123e09ab3bae5eaeaf305f3cb0b4d76af090",
+      "targetLanguage": "ta",
+      "translatedMeaning": "உருத்ராவின் இரட்டைப் பரிமாற்றத்தின் காரணமாக அவதாரங்களும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "383",
+      "sourceHash": "e97bcebc15c402f756df303e71eec5c4327fada3d7deeecbb03e80e747642f57",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மேலும் பசுபதா யோகா என்பது இரு இடங்களிலும் உள்ள கீர்த்தனையாகும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "384",
+      "sourceHash": "37662a1776a3d2c015e1417d707cbf0bc2fdf49a57d85740a138743a2ad2b60d",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பாலினம் மற்றும் கடவுளின் நீல நிறம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "385",
+      "sourceHash": "9c644e2521b429a3cc4b32b698a329579d73b22a3d8ae43dc7a64a31e344c1b9",
+      "targetLanguage": "ta",
+      "translatedMeaning": "விபிராவின் காற்றில் பிரம்மவாதிகள் இருப்பதாகக் கூறப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "386",
+      "sourceHash": "6d5739f47705256bdae53b2cb6cb71a4a835e33c353a07737253277ade7ddbab",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஆசீர்வதிக்கப்பட்ட வெற்றி, ஆசீர்வதிக்கப்பட்ட நல்லொழுக்கம் மற்றும் பாவம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "387",
+      "sourceHash": "2682ec4e26b1586009d6508de4c1cff9564f9a9207e8c94f04a4bd2c79fc8f31",
+      "targetLanguage": "ta",
+      "translatedMeaning": "குறிப்பாக கீர்த்தனையைக் கேட்பதும் பிடிப்பதும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "388",
+      "sourceHash": "01bf87424a7e9591f28b4a1a8b209a4be48a0039feba05ad38dd8087ec4d3f7f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இது தொடர்ச்சியான புராணங்களை வெளிப்படுத்துகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "389",
+      "sourceHash": "2e1cb9e51054ea6a0f73d4797b45ee396200bfca1d15e5066de3ef894d635f06",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சுக்மர்த் என்ற சொற்பொழிவுடன் மகாபுபுவைப் பெறலாம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "390",
+      "sourceHash": "11e4f379e9c239c38a3b65f92b16597d3072b61ba7b7cc63e505c8f4747831c7",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதிலிருந்து சற்று மேலே, பின்புறத்தில் இரண்டு கால் அகலம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "391",
+      "sourceHash": "f4ad02ee2baf7903aa302a60369f58584eb83f80851397ba905b29ac0d4b8e06",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இந்த இலை ஒரு நல்ல விஞ்ஞானி.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "392",
+      "sourceHash": "8d7c6885a3d6bb2a34593d384f023ee6004d1b13cf46258bb0f6cb19682b6da5",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதற்கு அப்பாற்பட்ட புராணம், அது முற்றிலும் சாத்தியமற்றது மற்றும் சந்தேகத்திற்குரியது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "393",
+      "sourceHash": "80481911c1fbd15fa51625e000f4620aafb7907c172f53cc3e99c5086b64269b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வேதம் மற்றும் சங்கோபனிசிதா ஆகிய இரண்டையும் இணைக்கும் வித்யாசுதுரா.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "394",
+      "sourceHash": "9343055627be31d2e3a35e1c93cfe9d3dab9433f058a2aa243e055e46529006b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "புத்திசாலித்தனமான அறிவாற்றல் மட்டுமல்ல.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "395",
+      "sourceHash": "c2d26822adee777dad10784f94c8a2ee57ac7244c5da74dde428538fc92dc946",
+      "targetLanguage": "ta",
+      "translatedMeaning": "வேதத்தை வரலாற்றுப் புராணங்கள் மூலம் பெறலாம்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "396",
+      "sourceHash": "ce395ece233527f01a975f68e0c9ada3835555c72d6ec0ac1442975ad03a1f6f",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒரு வித்தியாசமான புராணக்கதை ஒரு மாமாவைப் பிரதிபலிக்கும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "397",
+      "sourceHash": "ef42026a8c4123a23d2240e7cbe9fe4bb2e0685b3e44493ed0b34baca65e8ed4",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இந்த உரையாடல் உண்மையில் தன்னைப் பற்றியது என்று கூறுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "398",
+      "sourceHash": "e6c74d1a84b3e4a76b1d3df58de72fd060b3d427e4d7ff23eb91fd48fb909768",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஆபத்தில் சிக்கிய பிறகு, நீங்கள் அதை அழிக்க போதுமான அளவு பெற வேண்டும்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "399",
+      "sourceHash": "4ca9b5e863bd014ebe5facd0da0505e2ce04c34cc9ce669813743cc598fe5ea6",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அந்த பழைய புராணத்தை அவர் நினைவு கூர்ந்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "400",
+      "sourceHash": "d210d1f299eb0991ce1bcd39154c32f0ab452aa0bac56e0de766bcece8e23c7b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நிருத்தம் என்ற வேதத்தில் அனைத்து பாவங்களும் உள்ளன.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "401",
+      "sourceHash": "8fa1d76dd5d7a9c0bf55dc428005b07ef1835e01afd4f473ab598c9793de721e",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நாராயணன் உலகம் முழுவதையும் சுற்றி வருகிறார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "402",
+      "sourceHash": "5ea2fa522d4ffb3759ab99bdf6306ef4926db5ed8ab1b01ab7fec77e52cfe3fe",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எந்தவொரு உலகத்தையும் உருவாக்கியவர் தேவர் மகேஷ்வர்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "403",
+      "sourceHash": "63e2280c98ee79be14bf8a3c43b44d35db0ebc6b78b0610e4c8759d05c1b5d88",
+      "targetLanguage": "ta",
+      "translatedMeaning": "எனவே, மகேஷ்வரின் இந்த புராணம் அனைத்தையும் சுருக்கமாகக் கூறுங்கள்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "404",
+      "sourceHash": "a07642f553023586bb093275e7ee58c3b4e45935a6bba3216c67276951bbbc45",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர் சொர்க்கத்திலும் வானத்திலும் செய்வதைச் செய்து, சொர்க்கங்களை அழிப்பின் போது மீண்டும் அழைத்தார்.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "405",
+      "sourceHash": "22ba071879dc5b894c2248d1d8b14aa53a3bc1b6d532dce35ede6d69c1ce398b",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஸ்ரீமாஹபுரானில் காற்றின் உமிழ்வுக்கான குறியீடு முதலாம் முதலாம் என்று அழைக்கப்படுகிறது.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
