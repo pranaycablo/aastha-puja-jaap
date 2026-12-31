@@ -1,0 +1,934 @@
+{
+  "schemaVersion": 1,
+  "bookId": "vayu_purana",
+  "chapterId": "chapter_2",
+  "targetLanguage": "mai",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "630cd4071dbb868dd7cfec2983a1543b40b4be9af6e06778ffc83e9bd8e123ca",
+  "verseCount": 92,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T12:56:05.549122Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "4b1d5ed4c1648c4d985d16315527d64d80fc97057c5b10f33975cddce7f5a018",
+      "targetLanguage": "mai",
+      "translatedMeaning": "प्रत्येक बेर फेरसँ सूती खेती पर जोर देल गेल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "69684b94c3e9a46f14107a57fbaa61f753cba092a5d2cd81330bf01b6722c1bd",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओ सभ अद्भुत काज कयलनि जतऽ सत्र भेल छल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a4ec7cc42a030f53dd618e397c149aa32df5782780c17f985ec97408f2c523f9",
+      "targetLanguage": "mai",
+      "translatedMeaning": "कतेक शाकाहारी तत्काल आ कोना समाप्त भऽ गेल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "a581ab4a908848acf31052659201ba7016395e5e82983230f55aa15da27b240f",
+      "targetLanguage": "mai",
+      "translatedMeaning": "अचचका आ पुराण हुनका सभ पर कोना प्रहार करैत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b25a5556f85f49669988e7e1350bb8b7617f7879629c2112a6ba5a8bb431ea30",
+      "targetLanguage": "mai",
+      "translatedMeaning": "विचित्र विस्तारक अतिरिक्त जिज्ञासा ई अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "dc1bb3e81924d68cea3d1b0ed4a15c186875239a313464cbb494bf9782eaf7b6",
+      "targetLanguage": "mai",
+      "translatedMeaning": "एकर बदला एकटा शुभ वचन देल जाइत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "9e831b208ee2f26061f9b6e5b4c5da3a637bf857558c4a61701c3586ad26423e",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओहि ठाम जाउ जतऽ ओ सभ मिस्रमे स्थिर रहैत छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "807ecd6dfbebe6515e1e537c417544897e3ee41935d3b410346fdeaf94a7662e",
+      "targetLanguage": "mai",
+      "translatedMeaning": "जेना-जेना समय चलि रहल छल, जेना-जेना समय चलि रहल छल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "f60b789a61f600b65257c291c3d657fca794b7c67308a6fda8ae31172bafb3d1",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ई एहन संसार अछि जतय ब्रह्माण्डक निर्माण भेल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "753e002e3fe78694bf0f47b6971955908ea4e828e8d413f34df397ac2f63aafc",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ई सत्र मिस्रमे पवित्रता आ हजारो चक्रक लेल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "e8231fdfe72631d2fddabff515fac6033de8b9c7e1b843bc621c7fe5a8c83c44",
+      "targetLanguage": "mai",
+      "translatedMeaning": "तपो के गृहस्थ ब्रह्मा स्वयं ब्रह्मा बनि गेलाह।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "8e9062c2e63067f3da85944a4404ff6a2f0943b094c14253b9edace4ee6a717f",
+      "targetLanguage": "mai",
+      "translatedMeaning": "इलाया जतय स्त्रीत्व सममित अछि जतऽ बुद्धिमान छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "18fc8a04a0f2b2a78e482b6b4d00121cccbff4d9291691703fd6f00968d55087",
+      "targetLanguage": "mai",
+      "translatedMeaning": "महामहीम सत्रमे महात्मा गाँधीक मृत्यु भऽ गेल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "bb8a9217c277adad04356e2a1af234426d8824ac6be15e975cdf21b204c3d4da",
+      "targetLanguage": "mai",
+      "translatedMeaning": "मिस्रमे हजारो प्रति वर्ष।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "b7d6c364032699d564ca14508e2dd1a38fc1c99aa1562c8685203f218d170f45",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ई भ्रम अछि जे धर्म चक्रमे कोन नाम राखल गेल छल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "e0ed7145cbd092d448639fe3aac700237f0315a77f1942a18d48e2a1b192a392",
+      "targetLanguage": "mai",
+      "translatedMeaning": "कर्म द्वारा हुनका द्वारा जानल जायवला क्षणक पूजा कयल जाइत छल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "21d5a89a1f8af917ca22cfd626f5f52679c792d196412ec42902d5ed69b534df",
+      "targetLanguage": "mai",
+      "translatedMeaning": "जतय ओ गोमती पुणेमे सिद्धचरणक सेवा कयलनि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "6fd54f0ee622df8ecada03ee89b4a86bcc7de48f15937bf7558402f47ef42bd3",
+      "targetLanguage": "mai",
+      "translatedMeaning": "रोहिणी ओतऽ सुतैत अछि आ फेर सौम्य भऽ जाइत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "a80721fc905601bed4e235ec6512d1fb362260abbce78978f8c6da5be4819484",
+      "targetLanguage": "mai",
+      "translatedMeaning": "शक्तिशाली, समभावद्विशतक महात्मा।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "9ef8314447f3d6abe3f753a70547c629157507179ba8d7250b9489b0ef6fc5f3",
+      "targetLanguage": "mai",
+      "translatedMeaning": "जहाँ सबसँ नीक होइत अछि, ओ अछि अरुन्धतीमे सुतब।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "6ddedf5be34e97d69ae650bdeaee77e818b6875441a051b9e925e9234f1c33ff",
+      "targetLanguage": "mai",
+      "translatedMeaning": "कलमाशापदो राजकुमारक शक्ति सँ अभिषिक्त छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "324272ba6669fb2b59342eb3aee9b3d5d99a447ebd1941d939a9af98008a331c",
+      "targetLanguage": "mai",
+      "translatedMeaning": "जतऽ समभाव आ विश्व मित्रक बीच झगड़ा होइत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "481811aa0ed13ec5caa337f1c0bb92e8bb92dd78f77685437b253aea84d76415",
+      "targetLanguage": "mai",
+      "translatedMeaning": "अदृश्यमे सँ तीनटा समभावनक मूर्ति अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6af36f19c27aab0b98967d94b278c327b0ab3e2d1bfca0ee261a4de8838e0417",
+      "targetLanguage": "mai",
+      "translatedMeaning": "वशिष्ठकेँ एहि वंशमे पराजित कयल गेल जे आगू बढ़ि गेल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "2d23b14fdd348b52da1a2f4b8b4bebe3334b117da0c5673dd707465abc397f9c",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओतऽ ओ सभ मिस्रमे सत्र बितयबाक लेल ब्रह्मचारी छलाह।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "e0d25792b74c694ba50a754e045904059e29f803c87342c7ad344f0bddd25011",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हम सभ मिस्र मे ओहि समय याद कयलहुँ जतऽ हम सभ ओहि समय याद कयलहुँ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "9762b44f5e76dc9f9bac13c3b464260918df41858a1305a90b47ded1efa80ea3",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओहि तीन गोटाक समय बारह गोट छल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "d32dde6cbe2364eeaa9e1deb6d3e6bae29607ae7acac0656128bc41614db15bc",
+      "targetLanguage": "mai",
+      "translatedMeaning": "पुरूरवासी वसुंधरमकेँ विक्रांतमे शासन करैत छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e5e0f49541ec03c5361a6df35a6f5502b1e60169918bab1d8ba81fb77975d920",
+      "targetLanguage": "mai",
+      "translatedMeaning": "अठार समुद्रक द्वीप समूह पूरा भऽ गेल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "55c8c5e9757629e316cc213704d2caaca9df4d826dc86cb3369fecde35b798f1",
+      "targetLanguage": "mai",
+      "translatedMeaning": "अहाँ सुन सकैत छी जे तूतुन कोनो रत्नक शौकीन नहि अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "80fd412b524b9e303399bbdef314079b9e91d9c0bcc74bfaf56341ab30ca5d8a",
+      "targetLanguage": "mai",
+      "translatedMeaning": "उर्वशी चकमे छथि जकरा देवहुती प्रेरित कयने छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "6200a0706b226c5b40ac63e64d32910b127cd44dfa9a80998cf11f33fb2b0981",
+      "targetLanguage": "mai",
+      "translatedMeaning": "अजहर आ स्वरेश्वक सङ्ग।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "788552ea394a810b4c628bfecd0f9e33896c7470ab7fe81aad30c23d5bcf605c",
+      "targetLanguage": "mai",
+      "translatedMeaning": "बारहमासे धरि सुनहरा मौसम चलैत रहैत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "111d0e3a06d5dd8869646f9209e9107e93d77faf948f04c12e42588a65d31eee",
+      "targetLanguage": "mai",
+      "translatedMeaning": "एहि गर्भमे गंगाक गर्भगृहमे दीप प्रज्जवलित भऽ जाइत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "2defa270f3cb0cdfd1600128f1f8d523335c98f7c09d80251a3c496603a3bdb5",
+      "targetLanguage": "mai",
+      "translatedMeaning": "एहि तरहेँ ओ हिरणकेँ पहाड़ी पर छोड़ि देलक।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "05764b1e440b934029f5d99ef872a109542284d7f5aa8068f5bce0cdf1d52b34",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हाथीक संग-संग महात्मा के वेदी सेहो।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "adcaae81a2c4439a714dcfcd622d0d669ff091e87f6a3a9adeb7e4e723de8910",
+      "targetLanguage": "mai",
+      "translatedMeaning": "विश्वकर्मा स्वयंकेँ देव मानैत लोक भावना छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "cc1d589c8d033f6fec731e5e5b33150da6bd6e8f02b3d599046c57ec55ef78a1",
+      "targetLanguage": "mai",
+      "translatedMeaning": "बृहस्पति हुनका सभसँ प्रेम करैत छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "40e8122f3e7ca6892837cfaba7e017031305ffa3af4f13049d72801b579bb47a",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओ सभ ओहि देशक शिकार करबाक लेल दूर-दूर धरि दौड़लथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "41d072f1e321668978d0b2a49e5240a868cf040fe1d005342969bf6ed1656bd1",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हुनका देखि बड्ड आश्चर्य भेल जे ओ यज्ञवेदिका पर चढ़लथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "248ab12cb44ab62dc2cd68286ba54f785a9d02e29ef8c6f9412fcab8c90fce18",
+      "targetLanguage": "mai",
+      "translatedMeaning": "लालायित भऽ कऽ विज्ञानक अध्ययन करबाक लेल आगू बढ़ैत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "e740bb9649551e307c7a8826372d4f5d9cae61f6fa41d03dad1d81f6a18a06d8",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हम सभ एक गोट चूड़ीदार सरीसृप जकाँ छी।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "46c3986ee00dfc6325956958b5abaab231d552f7b1a85c9673883283b98c73a6",
+      "targetLanguage": "mai",
+      "translatedMeaning": "कुश्बा रोग विशेषज्ञसभकेँ सेहो संक्रमित कयल गेल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "e600175055b7a1647fa885954ee7e4484ba1f0af9611c5a1416398f7746cba0d",
+      "targetLanguage": "mai",
+      "translatedMeaning": "तखन राजा केँ शान्तिपूर्वक आशीर्वाद देल गेल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "2bd6ec4b46f37dd775cc4649f817a33662c52e41dbb8dfd531f44b57017217e9",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओ राजा वजयतनक लेल प्रार्थना करैत छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "d7267c93d76948a505bb7564179c852afe8401d719b0c5a816fe4e5fac288797",
+      "targetLanguage": "mai",
+      "translatedMeaning": "आ आब ओ अपन पुत्र पुत्रकेँ जन्म देने छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "ebae98c81111743e37467b3a190c3510f7be26d1b96ad5762f02e99e5f9a91bd",
+      "targetLanguage": "mai",
+      "translatedMeaning": "नन्हक आत्मा पितासँ प्रेम करैत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "2b0451bbf1f2b8f051a0c0ebfe17f234e2100fb65fdfcbece458b589502e3905",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओ हुनका सभक संग गपशप करैत छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "45fc577652590e44c63634b71d405056de0d1d1654db8ff7e4859e161a0e9b28",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओ अपन जीवनकालक लेल एकटा स्वस्थ बीमारीक इलाज कऽ रहल छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "c2199297f7fd06fd0c31c9b07ee146287da02deb6e368cffad528e688184c62c",
+      "targetLanguage": "mai",
+      "translatedMeaning": "राजा के सांत्वना आ आशीर्वाद दऽ कऽ हुनका ब्रह्मविद्या दियौक।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "92938290ff4c586e4a7736c430d1cbe6ef2203a9e0e94b8da457cf216e1b29d7",
+      "targetLanguage": "mai",
+      "translatedMeaning": "सत्रक भीतर करबाक लेल नीक जकाँ तैयार रहू।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "cd45547a06e71e70a6564828c1d99fe3c4d580f910a610b5f38dcb18f83e0317",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ई सत्र हुनका सभकेँ बहुत आश्चर्यचकित कयलक।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "9e46b163a37787d70a6e7659ff74e9bf0aac2aef94b47837fe54ccf642e2439f",
+      "targetLanguage": "mai",
+      "translatedMeaning": "संसार ओहि लोकसभक सम्पूर्ण ब्रह्माण्डक निर्माता अछि जे क्षय कऽ रहल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "79ec09301505e647b2691380526aaf56d08f9eb3a37654e04f87337b74a2dff6",
+      "targetLanguage": "mai",
+      "translatedMeaning": "वाइखानसाईः प्रिय खैररवालः हमरासभ द्वारा प्रस्तुत कयल गेल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "bd14fa5b8a3c7f448a2b587ff42c009ac87df66a726c84f160d5975f3eb6bb1e",
+      "targetLanguage": "mai",
+      "translatedMeaning": "अन्य मुनिसभकेँ सूर्यवैश्वरक प्रभुक अधीन कयल गेल छल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "6c26f5abba2b9803c826d62f425091030a6b1d4ea5b38b6cd82203cfbf0a4e8b",
+      "targetLanguage": "mai",
+      "translatedMeaning": "पितृदेव प्रसादः सिद्धीरंगन्धर्वोर चरण।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "04a6bfe2ae2dcc3904e8301f6d3ecb187ec7751d0d78319dee1859cca8aaf8f6",
+      "targetLanguage": "mai",
+      "translatedMeaning": "समवरायस्तु सुबायरजुष्ठ, जेना तिरेवेन्द्र सदू।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "c35a851d5d42276fdf4e5de54e5a8feb44166568ccd3d986f1c78b3446f73866",
+      "targetLanguage": "mai",
+      "translatedMeaning": "पिता आ पिता द्वारा कयल गेल काजसँ भगवानक स्तुति कयल जाइत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "bcebceb25102e41ebd0a3f7e881dbbc954f518585cb4226445de15918f345d1e",
+      "targetLanguage": "mai",
+      "translatedMeaning": "जेना आ जेना गंधर्वदीनक संग होइत अछि, अनारस सेहो होइत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "c94cd21d21ccf88ff1b49df9aaef8211d7631b053b103aab275f32d50352a27c",
+      "targetLanguage": "mai",
+      "translatedMeaning": "पूजा कयल जायवला परम भक्त कर्मोत्तर अश्वथ छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "3de71a21964ebacc45b6751130d95a99a2212c387a6db66a8ff567f748ce3e86",
+      "targetLanguage": "mai",
+      "translatedMeaning": "घासक सामान, गन्धरक सामान, आ मादक पदार्थक सामान।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "19299559258addd10f099971663ed060a41dd16e8e439984ba710e014173c327",
+      "targetLanguage": "mai",
+      "translatedMeaning": "नीक देखाइत अछि कि अहाँ नीक जकाँ देख सकैत छी।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "d70c0af9b0a51ee0c1d7c1d3fa961f26b6e69b9f7bb9a77089be5c6a2809f42d",
+      "targetLanguage": "mai",
+      "translatedMeaning": "जादू-टोना आ दुनिया दुनू एक दोसराक संग।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "54d5500078cafc0847d512a527194bf0d7829ef367d5ce778254dae2c1de51ec",
+      "targetLanguage": "mai",
+      "translatedMeaning": "विवादमे स्वयं प्रतिवादी।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "5b56d6c010276929d64fc48778621369d7af28f09e638ea77671f8b3650912a3",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ऋषयरावड़क विद्वानकेँ सांख्यिकीय न्यायक दर्जा देल गेल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "68f2ad2b7e19c514ddc339aa66def209951d337bad9c5a4700b2a302d2017a3a",
+      "targetLanguage": "mai",
+      "translatedMeaning": "कोनो दू टा दिव्य राक्षस नहि अछि जे ओतऽ नहि आयल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "85dcc4f0a4147c6a58633d8fbfdeaf41652b0730e9de76cd150153cae5ee8615",
+      "targetLanguage": "mai",
+      "translatedMeaning": "न बलि दऽ कऽ आ न बलि दऽ कऽ, आ न बलि दऽ कऽ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "9c14caff4f181a3f68ab57a0712e82f06d262075d701949c25d10f5f190391f8",
+      "targetLanguage": "mai",
+      "translatedMeaning": "एकर अर्थ छल कि प्रायश्चित कठिन अछि वा नहि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "8a69c1157b6b31c09f81e929916b49b508bf1f81e4a35a08430b0d9e801727eb",
+      "targetLanguage": "mai",
+      "translatedMeaning": "शक्ति प्रज्ञाकेँ क्रियायोगायर विधिरासी द्वारा स्थापित कयल गेल छल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "5e9df5455be4efe0f8e7b749283837fffbe9ab48c61bb36a8a153034589de71f",
+      "targetLanguage": "mai",
+      "translatedMeaning": "एहि तरहेँ बारह वर्षक वर्ष पूरा भऽ गेल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "e9bb1d66e84f7b17ab19d530e0c5e1ca1a7f53c5968f98ccb41b7bd343f4480f",
+      "targetLanguage": "mai",
+      "translatedMeaning": "भृगवाद्या ऋषिसभकेँ धीर ज्योतिषक रूपमे अलग करैत छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "5ae9d5ad20b166f3c1473f56183101b80636dff7432f0a43bcfff5c926f3bf27",
+      "targetLanguage": "mai",
+      "translatedMeaning": "चक्र पर पीछे हटब सब सँ नीक दायाँ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "f05b7192c2c3897c0bedbfc92ed58354d402589b69ad3be1e822af89298e7b83",
+      "targetLanguage": "mai",
+      "translatedMeaning": "पूरा कयल गेल बलिदान पर सभ हवाक संग महाशक्ति।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "05e4796f6313cc50a39b5e03b78dd4f653fa8c65a9ccc3050608e8375630bee7",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हम अहाँ सभ सँ प्रेम करैत छी आ अहाँ सभ सँ डरैत छी।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "b3ff7e8712879d7fad22a72aa25e6f16cf36ee2fd851fa2dfc55cd9c617e699d",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओ तानाब्रवीक प्रभु छलाह, जे प्रेरित आ वंशपरायण छलाह।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "78b8c91b80664ac1e2238a82aa70720e34070e9d660b5182465785e83a0ebe37",
+      "targetLanguage": "mai",
+      "translatedMeaning": "शिष्य स्वयं भगवान छथि, जे सभ प्रत्यक्ष छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "2569a7d6d319775edeb2c914418972cd7a2c8888470387dc28c8d7de8ec18d21",
+      "targetLanguage": "mai",
+      "translatedMeaning": "अनिमादिविर्ष्टा विराइश्वर्यकेँ सङ्गठित कयल गेल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "a353938ada169904bf585a88bfa4ec1e2aefdd163e600e037320b315e8fbd474",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओ सभ लोक सभ पर विजय प्राप्त करैत छथि, आ ओ सभ पर विजय प्राप्त करैत छथि, आ ओ सभ पर विजय प्राप्त करैत छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "d9098026ca62271f2be9aff11f785657ed13c45c7503e99f19fb6c37ec456752",
+      "targetLanguage": "mai",
+      "translatedMeaning": "सात गोटाक बीच सात गोटाक बीच बाढ़क योजना बनाओल गेल छल।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "9324709da566b6830e977749f07159650a5c8cb65dee0f5a913d8c3e02c8af4f",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ओहि मामलाक लेल नियत जकर संगठन सात गुना अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "14dcc03c03cd5a921254d5a2e87877c5e0a043b77bdd1747a153b60682907bb8",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ई विशाल अछि जे राक्षसक संग हाथ मिला रहल अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "9b74d4ab82539b9031dbcdd8c5b54344c81122d01bf9255fc517cea1a23c9c23",
+      "targetLanguage": "mai",
+      "translatedMeaning": "तेजास शिष्य आनन्दम शरीर अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "05c97fd88a6a8721cee6f133552aefaf9b5b01fe17b80c9cb38767e85a0f858f",
+      "targetLanguage": "mai",
+      "translatedMeaning": "प्राणघातक व्यवसाय आ पाँच काजसँ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "3670a4e902929392b672893810cee111994574f87f1717b38728e84b7d0c4d82",
+      "targetLanguage": "mai",
+      "translatedMeaning": "शरीरकेँ प्रेरित करबाक लेल यॉस्ट पहिरब।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "ba6c98012f8abdf1e508911adfb440a34a2f815279ad6f234a454e00a5951d9b",
+      "targetLanguage": "mai",
+      "translatedMeaning": "आकाशसँ सम्बन्धित गुणः ध्वनि स्पर्शकेँ समायोजित करैत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "8ee2445b867b82fcdd4503346d4a08c96bb3d6ca4cceddcfcae1d63c6c26b5ee",
+      "targetLanguage": "mai",
+      "translatedMeaning": "प्रकृति एहि बात पर जोर दैत अछि जे ई मनुष्यसभ द्वारा अनुभव कयल जाइत अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "d250283514936e02953229a9eea4747115130e71a749b0b3b69283effde42eb8",
+      "targetLanguage": "mai",
+      "translatedMeaning": "एतऽ धरि कि भगवान वायु-पर्यावरणवादी छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "e62a6cae5d45ca8764d1215a7757f00b322b6d5b36e172d201f2ee01d338f189",
+      "targetLanguage": "mai",
+      "translatedMeaning": "वातायन-समापित शब्दशास्त्री।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "e8c96a42d5cd7e3fb2263e1e0f11cec9a92225e4af9f7bf75fd762c2b51b660e",
+      "targetLanguage": "mai",
+      "translatedMeaning": "भारतीय विनम्रता सँ सभ केँ प्रसन्न करैत छथि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "8e82cb471999800f354191436bac143694caab1273637b5b87c25f860fbffa58",
+      "targetLanguage": "mai",
+      "translatedMeaning": "पौराणिक कथा सुनमन एकटा पुरान आश्रय अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "e182a4fb83cfff4059935f3f79b7d0c7da40354c3f0e62dd38ebc88350c3db1c",
+      "targetLanguage": "mai",
+      "translatedMeaning": "श्री वायुमह पुरनामे बारह वर्षक सातकेँ हवाक प्रवाहक रूपमे परिभाषित कयल गेल ई नाम दोसर अछि।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "c5fb12f76472e181bb05bac30428ce1efab9c516370f1c4832aef4ec4eb06729",
+      "targetLanguage": "mai",
+      "translatedMeaning": "। * 1.2.6 तपो गृहस्थ-- पी. डी. पँचिश ब्राह्मण 25.18",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
