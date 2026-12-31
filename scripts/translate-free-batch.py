@@ -177,6 +177,7 @@ def main() -> None:
     parser.add_argument("--book", default="", help="Optional single bookId (e.g. vayu_purana)")
     parser.add_argument("--max-chapters", type=int, default=3, help="Max chapters to process in one free run")
     parser.add_argument("--batch-size", type=int, default=8, help="Inference batch size")
+    parser.add_argument("--exclude-file", default="", help="Optional newline-delimited list of relative pack paths to skip (e.g. from prior review branches)")
     parser.add_argument("--dry-run", action="store_true", help="List candidate chapters without loading model")
     args = parser.parse_args()
 
@@ -186,6 +187,13 @@ def main() -> None:
     if target_lang == "sa" or target_lang not in lang_map:
         raise SystemExit(f"Unsupported target language '{target_lang}'. Choose from: {sorted(k for k in lang_map if k != 'sa')}")
     target_flores = lang_map[target_lang]
+
+    excluded_paths: set[str] = set()
+    if args.exclude_file and Path(args.exclude_file).exists():
+        for line in Path(args.exclude_file).read_text(encoding="utf-8").splitlines():
+            p = line.strip().replace("\\", "/")
+            if p:
+                excluded_paths.add(p)
 
     candidates: list[tuple[str, int, Path]] = []
     book_dirs = [SCRIPTURES_DIR / args.book] if args.book else sorted(p for p in SCRIPTURES_DIR.iterdir() if p.is_dir())
@@ -199,8 +207,9 @@ def main() -> None:
         )
         for ch_path in ch_files:
             ch_num = int(re.search(r"(\d+)", ch_path.name).group(1))
+            rel_pack = f"public/data/translations/{target_lang}/{book_id}/chapter_{ch_num}.json"
             out_path = TRANSLATIONS_DIR / target_lang / book_id / f"chapter_{ch_num}.json"
-            if out_path.exists():
+            if out_path.exists() or rel_pack in excluded_paths:
                 continue
             candidates.append((book_id, ch_num, ch_path))
             if len(candidates) >= args.max_chapters:

@@ -1,6 +1,9 @@
 name: Free Open-Source Batch Translation (IndicTrans2)
 
 on:
+  schedule:
+    # Free cursor-based background batches (every 4 hours, alternates hi/en, $0 FREE_ONLY_MODE)
+    - cron: '0 */4 * * *'
   workflow_dispatch:
     inputs:
       target_lang:
@@ -79,10 +82,31 @@ jobs:
             echo "::error::Missing HF_TOKEN secret. Accept the free MIT license on https://huggingface.co/ai4bharat/indictrans2-indic-indic-dist-320M (and indictrans2-indic-en-dist-200M), create a free read-only Hugging Face token, and add it as GitHub Secret HF_TOKEN."
             exit 1
           fi
+          if [ -z "$TARGET_LANG" ]; then
+            HOUR=$(date -u +%H)
+            if [ $((10#$HOUR % 8)) -eq 0 ]; then
+              TARGET_LANG="hi"
+            else
+              TARGET_LANG="en"
+            fi
+          fi
+          if [ -z "$MAX_CHAPTERS" ]; then
+            MAX_CHAPTERS="5"
+          fi
+          echo "TARGET_LANG=$TARGET_LANG" >> "$GITHUB_ENV"
           [[ "$MAX_CHAPTERS" =~ ^([1-9]|10)$ ]] || exit 1
           [[ "$BOOK_ID" =~ ^[a-zA-Z0-9_-]*$ ]] || exit 1
+          # Collect already-drafted pack paths from prior review branches so scheduled runs never redo finished chapters
+          EXCLUDE_FILE="/tmp/already_drafted.txt"
+          : > "$EXCLUDE_FILE"
+          git fetch origin "+refs/heads/review/indictrans2-${TARGET_LANG}-*:refs/remotes/origin/review/indictrans2-${TARGET_LANG}-*" --depth=1 || true
+          for ref in $(git for-each-ref --format='%(refname)' "refs/remotes/origin/review/indictrans2-${TARGET_LANG}-*"); do
+            git ls-tree -r --name-only "$ref" "public/data/translations/${TARGET_LANG}/" >> "$EXCLUDE_FILE" || true
+          done
+          sort -u "$EXCLUDE_FILE" -o "$EXCLUDE_FILE"
+          echo "Skipping $(wc -l < "$EXCLUDE_FILE") already-drafted pack path(s) from prior review branches."
           python scripts/translate-free-batch.py \
-            --lang "$TARGET_LANG" --book "$BOOK_ID" --max-chapters "$MAX_CHAPTERS"
+            --lang "$TARGET_LANG" --book "$BOOK_ID" --max-chapters "$MAX_CHAPTERS" --exclude-file "$EXCLUDE_FILE"
 
       - name: Regenerate catalogs and verify integrity
         run: |
@@ -99,5 +123,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data/translations public/data/content-manifest.json public/data/content-version.json
-          git commit -m "review(translations): unverified IndicTrans2 draft for ${{ inputs.target_lang }}"
-          git push origin "HEAD:refs/heads/review/indictrans2-${{ inputs.target_lang }}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git commit -m "review(translations): unverified IndicTrans2 draft for ${TARGET_LANG}"
+          git push origin "HEAD:refs/heads/review/indictrans2-${TARGET_LANG}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
