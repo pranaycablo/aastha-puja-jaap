@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_9",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "cfc29722e39f065c5d84ee1d519db1543f16fda171db41ce13021db9e57614e1",
+  "verseCount": 32,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T21:42:44.612203Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c9ec454675b70a3ddeb8523bcc503b35de5711cf16eeaad17aa20de636f7d2f0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada said, \"When he heard about the wealth, he prayed to Hanuman.\" When he saw it, he said, \"No one should live without it.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "fb56c3494f63084db8a7e52d0efc312fc4b8687586167c692f5f8fb9b2a2ff91",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rama's work was famous for the life of the copyists. He killed hundreds of thousands of people.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3186c456efa10a73116dc5d5a77ae5c0b109325d59c81bcdd559f069169d7a47",
+      "targetLanguage": "en",
+      "translatedMeaning": "On seeing Lanka, the houses of the demons were turned into women's houses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "38f74444e1614aec5007d16bccad6917401de587419354927825523b171b5af8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dasagriva protected the Kumbh and the Kumbhakarna. Vibhishana protected more than one person in the center and in the house.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "406c2cfa947c688bc0e2d034cc539cc434e5b6146d4bd0215e00cad96daba99b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sita was worried about the land she was drinking. She went to Ashoka's house and saw the waterfall.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "761af44dd1a4f211ef1e35bbbe471fe37d5018ff0d1b69fafcd9da168800d473",
+      "targetLanguage": "en",
+      "translatedMeaning": "The demon-protected Sita played the harp.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "feb28a8488159a562b199bdaa012942d8c8132576513dbd02601c9cfc8a1656e",
+      "targetLanguage": "en",
+      "translatedMeaning": "You are the wife of Ravana's demon-blessed son.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "a0b7656a3774225354fe23694bb3130b94befc391c47457a3ee9c65a02ac9bad",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rama and his two sons, Lakshma and Janaki, the wives of Rama, went into exile.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "083611749627f46508e4602797f8d629aafe0ea5180f646fc35e38667943298e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rama asked me to take Ram Datta along with his brothers and sisters.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "1ce1cf203a9d55933853b6bdc12f849493db566da474b66da4612a6b571c0b60",
+      "targetLanguage": "en",
+      "translatedMeaning": "If you live, you will live; if you live, you will live; if you live, you will live, and if you live, you will live. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "e8bd14ddeda639bb61c9273b0bb48af06ffb8c193b29ce09717a0ebb1c758b85",
+      "targetLanguage": "en",
+      "translatedMeaning": "I was afraid that Rama would not let me go, and I asked him, \"Ram will not let you go, for he knows that Sita does not know him.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "f9f170b2e4966d04ce39a65c6d3c905dc716ab47355affcc6074a7a3d0cf1630",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ravana killed the demon and defiled the mighty goddess.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "bd309dead898740712f77db36a0552feb3a7f992fed29353769af32b6e03be8d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Make me like Rama, the new tiger.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "2dbb153a25abc10ea34feddc63bd135a1d05b8217a951261d29b7dd9b2404124",
+      "targetLanguage": "en",
+      "translatedMeaning": "The husband who takes away my words will be pleased with me, or they will follow you.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "254e97f4e3f8c8a1c1470a28624344bf5a42f5b67ae7ef08b81b4ef66a580f64",
+      "targetLanguage": "en",
+      "translatedMeaning": "Today I will show you the good news and the good news.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "4c23e464c36f11e788d52cfc0a1dec4171b181f34151cc3b2ca01e1fa7bf6ade",
+      "targetLanguage": "en",
+      "translatedMeaning": "He gave ten sermons to Hanuman.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "644c355f214018ec38b2cb3561f99ced31b52e73a6753cc6882671b990d3db6a",
+      "targetLanguage": "en",
+      "translatedMeaning": "But if you kill all the sparrows, you will give them seven angels, and the son and the daughter will bind you. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "ad2abd7277c279eb05362e4172389d21471042095e271fed25b1da1ef601e936",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ravana looked at the dragon and saw the dragon. As Ravana did, so did Maruti.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "bc93b44c4a4e0a1c5aa5ead27a73539d9ff1d75e3267ed097053527acb7ee24c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The body of Sita will die in the presence of Rama's messenger Raghava.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "19c31e2f63430771d5a43fe280d73bd6b4fc0995e6929c65b4c19b3fc9c34a5d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ravana was moved by the sound of the wind.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "71676da966032c78e5da280083cffef7e1788f0d4b1dbefd1f2a41fd25bd69d4",
+      "targetLanguage": "en",
+      "translatedMeaning": "When he saw the burnt offering and the demons, he bowed down and worshiped Sita.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "d61e6cb47fa0311fc1456e4e6c74dee820d42430f35635882901dcf18c0eb63f",
+      "targetLanguage": "en",
+      "translatedMeaning": "When they saw that the body was swallowed, and that it was drunk, and that it was drunk with honey, and that it was drunk with wine, and that it was drunk with wine, they fell down.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "509ad5c50a649b2fa9165fb6c33d0aeaf234057af2556043b62d2a87a349cd4b",
+      "targetLanguage": "en",
+      "translatedMeaning": "When he saw Sita's face, he was very happy and asked Maruthi, \"How did you see that Sita was talking to me?\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "946a213c2bab24e4e46888833cf352e02c589ab8d8819c4564bdaf63e3e2a5a5",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when He had sent Me forth, He loved Me, and was moved with compassion.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "0eed30357e7ea5da1cb79c4e356246e68d7d95d7c8ef876abd381b90fb8e6a54",
+      "targetLanguage": "en",
+      "translatedMeaning": "When you see Sita, burn Puri and take Sita. So don't tell Rama when you come to Ravana and Sita.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "cbb929fd5de489a40d197e8d7d8e3d1419cf978a04e76af030743d6e21019aaf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ramo Rurhoda took hold of the bead and broke it. Janaki saw the bead and asked Sita to come to her.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "f0c737c18c79b723505c7846ded4938583ee1e3282cc2428e9d258a646c0cb4c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Without it, I would not have lived. I was moved by the sound of good tidings. I went to the sea shore, and there Rama was terrified.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "093bcc095b89db2989436874c1bfd20981fa951592573e90daa0ddf22b64b2a8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The spirit of Ravana, his brother, who had just passed away, helped Sita, the body of Rama, to come to you.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "b7689fa91c43d5b993984ea7db88d96fbe2b89f66220483e7540fd0535357e97",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ramo sent a frightened friend to Lanka. When the sea gave way to the cities, he prayed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "8da587747babdf2dae348909e774317835de943e81b35856f57923803c7e1034",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhedyama and Rama came together for a long time.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "725889d3971cda4d99ec81da555a595ee7ec01226f84fd6ebe04cff5b71015f4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Before I did what you did, Ram also went through the canal.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "bdeacd01a6f77f69cb1071ea5d3766379f9e75211c18db22c6f0ca3c0842d2b7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name Sundara Kanda Varna is not mentioned in the Puranas, nor in the Ramayana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

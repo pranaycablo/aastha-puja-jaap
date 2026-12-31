@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_10",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "db0c59dd4e9027b8c36c5d518d14956609e4ae788c79dce7ccdc89cc9d2ed04f",
+  "verseCount": 34,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T21:43:32.365431Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "0f70e3ef52a26f5c0e477003ccba1877336c8b1722a6aa0012199e59a8464bff",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada said, \"Go to Rama's temple and tell Ravana,'Give it to Raghava or you will die.'\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "0ea51b4a169a664f8fe68c4ee0f3425c38b66e7907899d085592143aae1bb385",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ravana was a fierce warrior. Ramiah is considered to be one of the Ten Graves.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "b1c8ffc2c7bd57d5b844356fff8b90c86a66b61c92eb4a3e240b21a2af05da68",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rama rose to war and invaded Lanka.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e44c0e3649d85fc62d87d899fb22482deeecbbdb5349b0b52f5db85b507b6fe2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The blue-brown and the brown-haired, the saffron-haired, the golden-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, the white-haired, and the white-haired.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "f9761621b6d80ec1e1be70c9fc64314029d1e3a07e621a2174a0e968e7624608",
+      "targetLanguage": "en",
+      "translatedMeaning": "The cow and the sheep and the oxen and the oxen and the oxen and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks and the bullocks.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "8670c52920c33a171b06a8a00613c0130038b737d12151e57204fdd5717c1df0",
+      "targetLanguage": "en",
+      "translatedMeaning": "The battle between the Rakshas and the Vanaras was fought by Sankulambhau.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "e304227c8708a264947c192a1a66569c3c813681261af9b4cc4de91d46ff4898",
+      "targetLanguage": "en",
+      "translatedMeaning": "The monkeys killed the monsters with sharp-edged weapons.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "42898d923261b981252d37e51795c70c2b59e93b2266ba65cc0b66ffcc943626",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hanuman was struck by a blue cloud of smoke from the mountain range. He fought with his hands and hands.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "c91e85f3be4e665920d95371c7dd39315f7d89c10b8a061badebd4987a8129a6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Indra and Jichar were free and Ramlaksmana was free.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "a01f0c88a5752b7709fbd7d0c29e15f5b063039d8ce9a487b9254fc05c75b7f7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rama was deeply moved by Ravana's anger. Ravana and Kumbakarna were grieved.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "fff293d2a73b4a454cd36e7bfdaffcc39a31ff0f1c9d9aa6721259875e7e4b52",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kumbhakarna is enlightened, and he drinks and drinks, and Ravana is the one who eats wine and buffaloes.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "7513c0cebc58a8005391174e4c3c2226b12278ea6e956fb6e9455fcd60b7b518",
+      "targetLanguage": "en",
+      "translatedMeaning": "All those who had sinned against Sita had sinned. So I went and killed Rama in battle.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "bb6ba559a256f6488b56c0867721a9c7ae7d2cb5d4b46da4a0a4a6c37e4a87cd",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the monkeys were killed by the Kumbhakarna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "b128932e07a24fea5a395174acbd94cddd168aed350905dc321da42653ddc19b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The monkeys were devoured, and the monkeys were devils, and the Lamb, and the Lamb, and the Lamb.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "481033c45bbb5e0eb7e9a3fe741586adccf746ea11ae5aaa00c2a6ed5416ebed",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the head fell to the ground on his feet. The demons were Kumbha, Nikumbha, and Makaraksha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "9811ea8841ad0408061f4e9b897365370ad58dddc194829e7070d5af9d133ba6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Madam Mahaparashwa and Nattattara Rakshasa. Pragha and Bhaskara and Virupaksha together. 16. Devanta and Naranta and Trishira are the same.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "fbad72e5a81f5f435a74ccc9908e21b0a5c863cbaefb7fd88933078859108728",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rama threatened Lakshmana with monkeys. [17] The two fighting monsters were killed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "d4dafedb9bfd5c2ff0d245f703a6c65a72a5fb7d0151ac7846302d9d4f22d4b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ramadin's relationship with Indra, who was fighting for the life of Indra, ended when the two were furious at the fire of Varadattirana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "eb9cb1cee03103c92c17aa62b25cce12cc5c944697cbb660d14203724bd2caa7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hanuman is believed to have gone to the place where he was buried. Lakshmana is the one who performed the homam at Nikumavila.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "96520490b0a479a1926c518cc0a1605ffa7b9488f21d565009422cf1cd1957a8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sharairindrajit engaged him in a heroic battle. Ravana was distraught and tried to kill Sita.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "801f18d482e550f70888691a8037c36c6b8ccf996488ee168a26c6d44d4a774a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The chariots of the king's people became strong, and Indra drove them away in a drunken chariot.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "8c26797d3d4af29e03787de63c40d849fb5f4bdc67311f59d94eb144a3527fe4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ramravanayor also fought against Ramravanayor. Ravana killed monkeys and killed Ravana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "999e2deade8bc60b135c5679c9f590ce280fe1fe523d86ef4901d435356bb182",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rama took up arms and weapons, and a year and a half later, he broke his flag and led a chariot and two horsemen.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "dfb5826c36463e11e3c40993997f4c5d1657681a137699c663255be60b0e9546",
+      "targetLanguage": "en",
+      "translatedMeaning": "The bow and arrow go up to the king, and the head goes up to him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "9d906bdad2dd06280c52e3743eaa59d95dff6a3303eaf5fd0e42b93cb13d268a",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the demons who were in the underworld became women.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "54be6449c78e2bfb0dac98d9b38c80ab73324ab71f0c4d0b32067e970960bcf4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hanurmata took Sita clean. Ramu praised the pure men who had entered the river.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "c9ac714221a683a05542436adcf721d78f1def5c3c001469e106f284e3a29dd9",
+      "targetLanguage": "en",
+      "translatedMeaning": "With Brahma's Dasharatha, you have defeated the demon Vishnu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "83f0ec3d111806ccb9f0b382752e2d940d8a932b5eae7bd49e30d0ed4ba383ae",
+      "targetLanguage": "en",
+      "translatedMeaning": "They saw the battle of Jagmuru, worshipped by Rama.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "42ca8685d8d59cdcac12e2d179c7c89e156c3834e50cc20b3282658f9230c489",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sitting on the flowerbed, Saseeta went on the way. The forest forts looked at her in amazement. 30.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "46a658517c06a92636646d13e45f05d40cbadecef36bfd5015b80dcbc61851c1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bharadwaja worshiped and came to the village of Nandi.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "5e9fe2c0ed36a31da8b3d2559efb1d4e95669d53d55ff7326da1ccfbb139d7ef",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vashishta worshipped Dinah and Kausalya, and the king who had received Sumitra worshipped Dwijadin.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "e33d912090a1742d17f267e11eb9f12189c20539f592bfffd7e76ad865630430",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vasudeva died in his own spirit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "2feb889a9b2b33569dcc7c133c66b3d4ee006be0651c2e114f0b5139921f0b3a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The son of Vādhvādharmāma died in the wrath of the wicked. All religions, all people, and all crops, are in Medina.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "d40f19883b561eb52debece3e23c5d00926ae7ed6fe884faa021222b36de2f3a",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Mahabharata, the name of the battle scene in the fiery Ramayana is known as Dasa.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

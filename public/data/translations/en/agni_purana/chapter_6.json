@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_6",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "b0f65b171dddb4717a10d2e285b0c7e91b47a5a9edf108cb440367e837aeb87b",
+  "verseCount": 50,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T21:42:15.770810Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "ce450883466c879fff67bd7e7658678fdfa5a4cba4264c9a78b889c5ea799359",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada said that Rama was worshipped since his father's day.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "84acb83b0ce3d1eabf38e8ffd00df9a8021d8bda1f36177d3081bfede145a32f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Raja Dasharatha Ramamu was born in Raghava. 6.001 In the kingdom of Gunanuragada, you became a people's god.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "1c064171b8d96ba9c18d33c7c296f9be3f65882a50c31cb949a28f76e18acac3",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the morning I will give them their kingdom. \"6.002 At night you will sleep peacefully with Sita.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "13f46e8353bae6240c12c19e2d3ff630f318ac593bb12545dc34925cf5790e4a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The king and his ministers were the greatest of all. 6.003 The victory that was created was Siddhartha and Rashtravardhana (1).",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "df53c6aaaaee6e0514e1b3cdff3107fb8bae57953238f31ad2c8e32e26f2b3e1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ashoka, Dharmapala, and Sumantra were well versed (2).",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "5fa8976f95db4ab6d90df24152ee01eda66f777534aa42b9abb5124913131373",
+      "targetLanguage": "en",
+      "translatedMeaning": "Describe the situation and offer it to Kaushalya. 6.005 King Vasisthadevi invited Rama to the throne. < / ID1 >",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "4989bbe455e3d3b4de4a74e48ad737c62eb7cdfc3098eea7ad56db4bf7f33ad8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sambharas were probably from Kaikeyingam. 6.006 When Rama saw the architecture of Ayodhya, he believed it.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "5239b3483a7c13daa4c30bdf1ee7ac83156a4b623d55d41f2a74eeb45a7d5ad3",
+      "targetLanguage": "en",
+      "translatedMeaning": "In a vision of the future, some manthra sakhi (3), holding his feet, was caught by Rama.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "a24b04b555135d9e896d223d81f9fe981a62802e113cd86d51d49c94639b468e",
+      "targetLanguage": "en",
+      "translatedMeaning": "With this, she asks Rama to go to exile. \"6.008 Why do you want Ram to be the king of Samvat?",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "aa103b9f01e87bd8dc36a4adf20b6ee0e9aedf67e226e09f068cc1622e2cf0e8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Death is my only doubt about your son. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "72399247ad380f4c3ea03532733d0ed82a00a18f4dc25384e3401cbe00076fb5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Just as I slept in Rama's house, so I slept in Bharat's house. 6.010 Try not to look at Bharat's state language.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "313b20281b9d22287c64373f857a9bb970a43c5b61d434280746fb06862fde7b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ma ̄ n ̣ t ̣ ha ̄ r ̣ a left the garland against Ka ̄ ya ̄ yima ̄. 6.011 Save the child and keep the spirit of Bharat ̣ a ̄ n ̣ a alive.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "d2ed36643a36321d4d4ed0ee1d4a0563e47483fd4e6d7fcd9e41b24e61f4f928",
+      "targetLanguage": "en",
+      "translatedMeaning": "Your Raghava then sleeps with Raja Raghava. 6.012 Some of the dynasties are celebrated in India.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "fbbf2370d99232bc8474ab6d049e016c100a041595e6fa223b315cd20a9e4d8a",
+      "targetLanguage": "en",
+      "translatedMeaning": "In Devasura, the whole battle was fought with the sword. \"6.013 You were saved by the sword that fell in the night.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "54f901e0762df6f5c42751bbd244ba62e0c747f64e4f8b5a365b97b0b2c8beac",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the bridegroom was two years old, she gave birth to a son. 6.014 Rama and his wife lived for nine and a half years.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "11fdb7eeb45c26dbc7258e75e9471b7a791a87531ce66ccebd6f37e7d503ffb0",
+      "targetLanguage": "en",
+      "translatedMeaning": "The young kingdom is filled with youth and is provided with time. 6.015 With encouraged dwarfism, she becomes a visionary.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "c501be2de606e33b849ff7becf5b145d41feed60a8bf9511bcdba3c53374a91c",
+      "targetLanguage": "en",
+      "translatedMeaning": "This good thing I will do. \"6.016 When I entered the wrathful hall, I fell down and was dumbfounded.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "c037483855ed6992bbc0f3e09f15013bea3de49970f2dba723f1685ff4d6a4da",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the second day of the festival, King Dasharatha said, \"I am pleased to see you.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "551ed77819abec620ca7b18f7d7be6d9b1d43c20442a60f26688928a889ecc6e",
+      "targetLanguage": "en",
+      "translatedMeaning": "I want to know what has happened to Rama so that I cannot live without him. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "1a0fcb203a13bf5a346b87739ca169c865537a59484572ada6885cc065efa262",
+      "targetLanguage": "en",
+      "translatedMeaning": "Cursed be thy beauty, which I desired of him, as he did of bread. 6.019 If thou wilt not give me that which is true,",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "ab2575d785deb4f291825e984649e99f18470449c6d758602dcd381301d6f415",
+      "targetLanguage": "en",
+      "translatedMeaning": "The bridegroom and the bridegroom's two first-fruits were given to him in the body. 6.020 On the fourteenth day, Ramu dwelt in the forest.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "103f74c5bdf4a9f37bf18169111de8a797b4f17ad8a3e3f3c4d80cc205754aa3",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am going to kill you by drinking poison, and you are not going to die. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "c83654d4844e02ead9bdc6fcd93b18f2f527d352129e0ac1a3b5893c49e31f18",
+      "targetLanguage": "en",
+      "translatedMeaning": "He fell to the ground in a trance and prayed to Kaikeyimidam.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "ff5d5e1d5fecb656bc472d8db81e0f3dee73dbdc1f4306d07b7dc81b37cfc089",
+      "targetLanguage": "en",
+      "translatedMeaning": "What have you done, Ram or I have sinned? \"6.023 If you believe me, you will be loved by all.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "978e9d2a926bee1ee74bb7db66a725b936dc86ea5fdedcdb556fe9ddf9ed1f7c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Only after you have done this will I hear you again. \"6.024 If you do not sleep well with your wife (5) tomorrow night.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "421dd1e2d1e9b7481054d502bd9500ae62a89a3e545094f28e48bdcc658f2c5f",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the widow died, the king slept with me. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "2f0b24925254b2ec8a7480f56341070ce2fc24642c8ebec687abb1efae184f4b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Take care of Rama, who has deceived you, and rule over me. 6.026 You have given me all the things you need in the forest. 6.027 Peter also bowed down to someone and went around the world. 6.027 He was able to guide the whole world with skill. 6.026",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "7d456020e51b41986fe5722f2418d2d700fe6c0dd612c2078d017059270c1085",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sita went to her husband's house and begged for help.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "7f0d0bed3a7f72862bed965183a876f0d255018644cd0fba35b581f55933510c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people of the motherland mourned for the loss of their lives. 6.029 They stayed there all night, except for the citizens. < / ID1 >",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "74aac38792ae147f0e9ad1fdf64e62d294f3162b20c464745508755bf5542e2e",
+      "targetLanguage": "en",
+      "translatedMeaning": "When they saw him in the morning, they returned again. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "29bcb1035cd32a655b7700d77efd97c28f711d301d296597f1cc322332b5a905",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the women of Paura accompanied the king. 6.031 The chariots of Ramo and the horsemen went to Sringeri.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "072a4e6b4c82c993a494ef918cb75cc507530a395e832a99b6af210b559b39a6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The cave is dedicated to Pujitharavadi Ingudimula (6). 6.032 Lakshmana entered the cave at night as a chakraturjagar.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "6f70106bc79eef00d5e697a86807d2c704225db6dc236d874f3d83a5ee144e76",
+      "targetLanguage": "en",
+      "translatedMeaning": "Let's leave Sumantra alone and go to the morning. 6.033 Ram Lakshmana and Sita are your prayers. < / ID1 >",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "6e811c3cf8a0fa9978da0117df9d807727bc0c04bf471bd74da588056a58dd5b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Worship Bharadwaja and go down to Chitrakoot.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "ed7ff61ebbd8faba66049a96c9d690ee229061f2b77cf3a565ae6131121e02ef",
+      "targetLanguage": "en",
+      "translatedMeaning": "Chitrakoot and Raghava showed Sita. 6.035 Kakuntala, who had come to Nakhirvidara, threw stones at her.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "719f0ad552e77aa5072ac9d348430e5bc91883459448ef264452c297f9bf8881",
+      "targetLanguage": "en",
+      "translatedMeaning": "He left the gods who had taken refuge in the rainbow. 6.036 When Rama went to the forest, King VI rebuked him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "2b29a4f67f59e2a466e552feb202a7126bca6876838bf7d54ab8828c5a54befe",
+      "targetLanguage": "en",
+      "translatedMeaning": "These words of wisdom were fulfilled in the past (v. 7). 6.037 There was a man who offered sacrifices to the dead. < / ID1 >",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "f62e01daee7cdfdb686be1d6ae74f86bb82c319c2eb04d38d97a00d918df0b5c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sound of the sound of the cauldron and the sound of the cauldron was loud. 6.038 The crow wept bitterly and wept bitterly. < / ID1 >",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "aed4d74d9e1cde10ec8457bb03c71ecdb5093788a56e858ab775257fe9c1910d",
+      "targetLanguage": "en",
+      "translatedMeaning": "For as you will die without the Son, you will also mourn; and as you remember the Son, you will also die without the Son. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "b31c1624e5907f6c36ed811f8a5fde84a76eae10631b2e58d472203140a7b267",
+      "targetLanguage": "en",
+      "translatedMeaning": "The story is about Ram Mukt and the king's death. 6.040 She is mourning the loss of her sleep. < / ID1 >",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "cad6c5fcdb5a805f07a57c22927f9fdb5bb7e4bf3933384f7e4267993fff7e66",
+      "targetLanguage": "en",
+      "translatedMeaning": "Good morning and singing and singing. 6.041 The preacher neither taught nor understood and died (8).",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "8e62658c670e234fbf106c2321d58e23eeeb1b4c07908c6950283b8ebdb24a79",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Kaushalya found him dead, she killed him (9).",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "37d9d1cfcb2b00475dcc7a70463f116ffdc1e4f81dfbf0e9338f9f16ee8097a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Vashishtha saw that the armed men were soon approaching the royal palace, he was sad to see them crying out in grief.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "746f76d2ab3fb04f2aafa97446d45592669d26b29122dab155a90a30c6d105cd",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was a man of great stature and skill. 6.044 He was a man of many talents. < / ID1 > He was a man of many talents. < / ID1 > He was a man of many talents.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "a4f438d03cc7c21fa58e91209c44e595799d687c6375154a248508adacaa2463",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vashishta prayed that he would reign over all the kings of the earth. 6.045 Vrajami sacrificed himself to Ram, and Rama became king (10).",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "50f6010a84b69675e10c6f2dd7a53a5c8ee5ed9b8586677815919aa04fea1648",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sringeware and Prayag were eaten by Bharadwaja. 6.046 After offering prayers, Bharadwaja went to Rama and Lakshmana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "5e561fb23851aa44a444d554a33faee6ef4979553998535b69720de781557acd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Father, go to heaven and pray for Ram in Ayodhya. 6.047 I will wait for your land. < / ID1 >",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "814d21c15484fd63849c34d1b647d47b86933c8491aae640a0a5e95cd9072199",
+      "targetLanguage": "en",
+      "translatedMeaning": "Listen to Rama, give me water and drink it. 6.048 I will give you the kingdom. < 11 > Satyachirajatadhara",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "e4487045a4010713617337fa7c56c117411d8f2fac353475465450c8fbe3dee7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ramokta Bharata, a warrior from the village of Nandi, ruled over the revered kingdom in a sacrificial procession. 6.049 In the epic Ramayana, the warrior was named Kanda Varnana VI. 6.049",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "44a6e9be76f7f79b1e0721fb5292c361574d0fc2cc3de6b188be5127697670f1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Note 1 Rajyavardhana b, c, d, marked book three lessons 2 Sumantra and Vashishtika b, c, d, marked book four lessons 3 Manthrasati b, e, marked book two lessons 3 Manthara Sati c, marked book four said b, marked book two lessons 5 no you are the husband c, d, g, marked book three lessons 6 combined c, d, marked book two lessons 7 prefix c, e, marked book two 8 nripe e, marked book nine pressed e, marked book ten because bali b, marked book two lessons gata bali b, marked book two lessons 11 no state effort b, marked book four no state effort b, marked book four no state effort b, marked book six no state effort b, marked book six, marked book six no state effort b, and marked book six.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
