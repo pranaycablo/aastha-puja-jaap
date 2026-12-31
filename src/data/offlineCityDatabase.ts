@@ -140,6 +140,16 @@ export function resolveOfflineCity(query: string): OfflineCityEntry | null {
       (c.aliases || []).some((a) => a.toLowerCase() === q || a === query.trim())
   );
   if (exact) return exact;
+  // Older profiles stored "Patna Bihar" without a comma. Require the full
+  // known region so a similarly named town in another state cannot match.
+  if (!q.includes(',')) {
+    const normalized = q.replace(/\s+/g, ' ');
+    return OFFLINE_CITY_DATABASE.find(c =>
+      [c.nameEn, c.nameHi, ...(c.aliases || [])].some(name =>
+        (name + ' ' + c.stateOrRegion).toLowerCase() === normalized
+      )
+    ) || null;
+  }
   // Accept a city followed by its region/country, never a substring of another name.
   const [city,...parts] = q.split(',').map(v => v.trim());
   if (!city || !parts.length) return null;
