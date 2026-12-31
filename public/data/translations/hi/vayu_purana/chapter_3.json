@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "bookId": "vayu_purana",
+  "chapterId": "chapter_3",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c591956fb859e9557559839f624845ea1cbc4ddcfbd5105cea8a2355672768bc",
+  "verseCount": 48,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:26:45.428782Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "81c3f2fc7fbf1c2be47d7c7c99f7399cccbd506a454d5232f83743d476e1980e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महेश्वर सर्वोत्तम वीरता कर्म में, सूरशाभया में बुद्ध की भावना से।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "a1679817eb7a26d0cd6bdbd8f2b35a914d24f3eab3a724d620e6ca41c524c822",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सहस्र सूर्यनाला वर्चा से नमस्त्रीलोक ग्रहण की रोशनी में नमन।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "75573bc5ba5fd85fda300394bde3476ac073b0308f5610844b98469f832e6b82",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रजापतियों ने अपने स्वयं के प्रभु, भगवान महेश्वर के रूप में विश्व संस्कृतियों का अनुसरण किया।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "c846990a409a57edf3b1c20f155bc10228fc3fc54e490dbf8f0f19e3559ee2ea",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भौंहें और काली मिर्च के साथ, कश्यप को राजस्तमोधर्म के रूप में जाना जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "857674a7112ba4d7a3973420397a1f69f2a58d35dabdbd6423450a2f7738d887",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वशिष्ठ दीक्षित मंदिर में रुचि रखने वाले लोगों को अलग-अलग तरीके से खरीदारी करने के लिए कहें।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "8c387d92ca10a0e13735e603457e74a133c432fb8c7e3b9df62d581e2d8b8fe8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मूनी, वास्तव में, तितलियों से प्यार करता है और एक मुर्गा और एक पुलम महसूस करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "dd099cc6e78680627475f98567b105bb23b6dfc1902c67c1868c3c9880f6cbba",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसी तरह, बीस लोगों द्वारा समर्पित एक कार्यकारी शासन।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "866a4482e48453e77bec5a6315396f05ab1d253495a8815c8d921db000cb52d4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दोनों पुराने और बारहमासी लोगों की गिनती हमेशा के लिए होती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "d188f8181833b47e23aae478735f2885047cb84a151fcfee7ed06dbe6ba04ceb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसी तरह, किसी भी व्यक्ति ने भी धैर्य दिखाया और बृहस्पति की पूजा की।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "623e89288a25f5a9331d364117d794cf345c21b8b2c3d18678df9b3e1f0e6173",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तपः शुभचार ऋषियों को आशीर्वाद देने के अवसर पर कालीपपनशिनी।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "5b090bc744aadbaaca33ad47dd015c806aef060a920386dc75311021d56cecf9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रकाश की रचना सुरेश देवर्षि द्वारा की गई थी।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "90f36517eade7a9482996fe85675ac4a499000ed19e41b3441ff0f934409cb39",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रजापती भी चोलों से ताल्लुक रखते थे, जिन्हें शुबमतुलैयाम्नाघम में खेती करना पसंद था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "8b5e568f213a29a910163d77c4b282d071c0a71eeb1a9e726fd85f49473de6c0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तपस्वी ब्रह्म दिवस पर सबसे अधिक पाया जाने वाला पुरुष आश्रय है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "e27365ff309fe2e919a2513b99adde027e92974efe57ce2475f3d1f015c28335",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सुनने और याद करने के माध्यम से प्रसारित होने वाले रहस्यों के अलावा, यह एक परायणता का प्रतीक था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "f96d983dc06df574d38b9eaee77c67e94d54c7f02f2cd32e9784ccce16b30427",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक साथ काम करने के बारे में बात करने के लिए, यह भी ध्यान आकर्षित करने वाला है कि आप क्या समझते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "e125a814f07fe69db06e49c078419fb02fd7e3d86a80b58ae02cd81d24ae70f1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ऐसा करने की पहली प्रवृत्ति प्राथमिकता और आध्यात्मिकता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "a2044814a4dc0ad7b94c6cbaca0778d3cb8af237945f3bdac7db9032b550cdf4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यही कारण है कि ब्रह्म मुख्य रूप से प्रकृति की उत्पत्ति है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "cb9a0805a5d4a4e7e0e0c8f39a4395f42d32b73671821ba1168395cf558c02c8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आत्मा गुहाओं को खोलती है, लेकिन आँखों का क्षेत्र और स्याही से भरा अक्षर।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "3df5a9587542d892bcb0ac1ec99a9b84ec1cee54dea1f869fb2c8629dd010250",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शुक्र की तपस्या शाश्वत मनुष्य के रूप में आत्मा की रोशनी के समान है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "baa3a73c9a5b9238f4efba48b376c953cc0732d4fa331443cdcadc4db93df287",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने प्रिय पुरुष के साथ, भगवान दुनिया के पिता हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "1f54b5f6070004905afdfcbdf88e132db88deab8740b00635ac713fb5c74b22e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अधिकांश उत्पादकता समय और अवधि के संयोजन के बीच होती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "90ca5c8f7ea04ce880be179e2db7d517f3270e3832050759ecc83dfff92720d7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "क्षेत्रविदों के साथ तानाशाह दुनिया के बच्चों का पालन-पोषण करेंगे।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "b18e395ec6db0fe49f0b753e53ed3a9db2862efd75a9b76ec212b9f1818eeaa2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्होंने कहा, \"भगवान की प्रकृति और दृढ़ संकल्प के साथ, महेश्वर।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "61bcdd210047895c93ed1acdaece12d26c554cdde8114374fb1d374ddb12cd82",
+      "targetLanguage": "hi",
+      "translatedMeaning": "देव और शराब के समुद्रों के स्वामी को धन्यवाद।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "90571605da696fa2d916f9b1d147f3ed22c424358ac900c3e8458b5f7a1a8022",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राक्षसी राक्षसों के तारों और राक्षसों की रक्षा करते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "88723ff7eae17efdca117062149f21052da8a617d250ef3eba8036b4daeb9c38",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वर्ष की रातों-रातों के दौरान योगों का आयोजन करना।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "6e3dde9fb7355a3e83b0efdb4bf9999df9f874ffeb9010fe6b971eab918aac7c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जड़ी-बूटियों और बीरूओं के नाम से जाने जाने वाले जलोढ़ जैसे जानवर।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "d02f4af1c35a3ce7a59cd48555a4d04af6ba118436abbadbb6b33cbf302a474b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बिजली के माध्यम से चलने वाली बाधाओं का एक छोटा सा टुकड़ा जो अभी भी मौजूद है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e3890d6788787d2d90d1481a407ef3ebe3c5cb1699a481997c1d5efc727dc50e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जहाँ भी हो, हर चीज के लिए अपनी गतिहीनता।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "6ff53c8fccd5eaedff1836acdb5062ec784c78cdf36fbcfc86171a15ac009a7b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "छंदों और वेदों का निर्माण करते हुए, वे समान रूप से बलिदान करते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "f1913f4357ac48e2be88be8f11a917df7a364b8f584f1c758442c9ef1104d1b9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जीवन में जो कुछ भी होता है, वह भगवान और उनके जैसे ही तितलियों से डरता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "cb34b4968c91b36048c9528d38703d87e82bbbced2158a1aec0556582f56f80f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्हें भगवान के दिल से जन्म दिया गया था और उन्हें जन्म दिया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "2107673dc26b29965364d5353c7d73b9af7244271177bf38ef224d531f83c4fa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिन लोगों ने उन्हें पवित्र जन्म दिया, वे तीन लोगों के हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "84f117c54f00c565178aa5e8a60d104b813e00f8bef31ace9791c89152ad39dc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सुरेश देवरशी को पुरस्कार से सम्मानित किया गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "6b5b823d17d85b2d9247ffedbc5d7ad31adf94c970bfb672f17000e7501b3c55",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रुद्र के श्राप से पुनर्जीवित और एक कुशल व्यक्ति के रूप में मानव जगत में।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "b99411296ca9b1fbbd264140371efc777a3b1951fa8cc8e06752f55e49e17da8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जीवित रहने या खराब होने के लिए, एक नियमित लाभ और एक कुशलता के लिए लाभ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "e0c7c36b978a609c8909b1dc673f9c87867eb6952dea7c27e1bae9b94dfc5821",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मनंतरों के परिवर्तन और युगों के साथ सामाजिक परिवर्तन।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "c4dd3b795f6b660be94990d52f0e0300a3338aaba7ea334f4485d3758516420d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ऋषियों और ऋषियों के विकास की कहानियों को युगों-युगों तक जारी रखा गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "d3b841c409a68ab4bf6715c3e771a9d01f8ff2b87a196832a24c837347d79346",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे वेद और व्यास को क्रमबद्ध करते हैं, जो द्विपद का अभ्यास करते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "49327b3f757c9cfea2ed976703b0cbb3163c3e242b477ab79380a9dcd7d0f61a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्पना की संख्या भुवन की संख्या ब्रह्मा की तीन दिन की संख्या है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "9305f2e1132a33631d88487bcc0bcb0b40c05ae6962c95e0f8ec4b2364e8d63d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अंडा वयस्कों, धार्मिक आत्माओं या स्वर्ग के निवासियों के लिए है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "bba885ba93be4029855ffcedc589dfc6a2318347b5c4cac1016ded13edb5cea9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह उन लोगों के लिए भी प्रमाण है जो यातना और जीवन के लिए जिम्मेदार हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "701f9790196fb9dcb23b8ecf67a83d29d6bfb95e08a48fcb7ee5966698cd8f5a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अंतिम और प्राकृतिक जो एक आकस्मिक और प्रतिक्रियावादी कारण है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "e4ff0a3c436958f8063b09b0e0fb991a7f99c406ba1ce1307b76f23a2190132e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बंधन और मोक्ष, विशेष रूप से वहाँ और दुनिया की गति से परे।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "df5222808f0e1b115f9fbe1c288b344f04922ea6358541a31268fd1a6f3da8cb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रकृति और परिस्थितियों के कारणों और स्थितियों के साथ पुनः प्रवृत्ति।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "e89ae4c90c1acdbc813b3c8e29fd153bc19f08c47a88cb2b2a05e9375e470710",
+      "targetLanguage": "hi",
+      "translatedMeaning": "किसी भी हथियार के साथ अपनी सहमति के प्रयास से सभी खोज किए गए हथियारों के लिए।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "a6e2af13001e7316cf0bf5eefae4da0f00e024e09edb3a59fc55c73bb4957380",
+      "targetLanguage": "hi",
+      "translatedMeaning": "किसी भी तरह की चिंताओं के बावजूद, विप्रा को ऋषियों के साथ साझा किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "1938e2ac212651192e8ed6bd12fb7d1da6fed51c6d036d9c53f040a7def242da",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रीमाहपुराना में हवा के प्रवाह से उत्पन्न होने वाला यह तीसरा संस्करण है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

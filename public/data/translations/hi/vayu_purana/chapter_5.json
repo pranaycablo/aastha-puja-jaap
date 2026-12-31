@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": 1,
+  "bookId": "vayu_purana",
+  "chapterId": "chapter_5",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "6eedc0c7683b208cea4add501932625024d50ba83e2e7494cb4e233d06c36e52",
+  "verseCount": 109,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:28:40.789243Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "54a0c0818fbbe5ed3af065c76b19bb803029bccb1ced51ee4d5a0795b0b831ba",
+      "targetLanguage": "hi",
+      "translatedMeaning": ".. लोहा जोर से चिल्लाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "fefa890a7a056672b8bac3e930bb6cd50038aa7f9777aa19a7d728f70ec231e7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं जो कुछ भी पैदा कर सकता हूँ, वह समय के बाद मैं हूँ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "80d0ab91610e4725203d9787e20ea34ee5c924e170baa0cef369eaa25a6b06fb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह कालांतर से जाने जाने वाले महान व्यक्ति परमेश्वर हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "985c9656ebc43f281b26c206526ed04e55af7e30182208abc7bdbbd8e1322c8d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रात की देवताओं को जानने से भगवान की सृष्टि होती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "dc73ea3390ea49d75579ae17b35552a193b3c733b00598f9f51cecbc6f9b6fc6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हालाँकि, यह वह सृष्टि है जो बाढ़ की रात होती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "eefc078f601eab863902b333e091cfa7734fe0e4a9e8f45d404cff3a5219c4b8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ कोई रात का विचार नहीं है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "fc7f9ea0a253e504f6a073d1172744bd00d9226aa9792dc0099ca3f62425e510",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उपचार लोगों की भलाई के लिए किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "a33dc51bb05409f99e8f697f074c3b0ff038e8d728bdfff8dbfd7a024688bfc8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लोग ऋषि और संतों के साथ रहते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "f0c85bbc452de33bcf12e7f227334024ed96c7ef9127aac3d3c312d92d217bf5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्राह्मण योद्धाओं के साथ ऋषि सनतकुमार।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "6507c902f20b757283aeb85425a4fcf9ebe1f8ecde6dcbfc83da8100d4c20b26",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इंद्रियों और इंद्रियों के अर्थ महान और पाँच हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "3c91e9e0c5e35613df13b1a26d0b2d3fbeb54548a5c80c9bd4de5bdb4baae57e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तनमत्रा इंद्रियों और बुद्धि के साथ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "960f892da2c9a7d68fc08706b6cf5201b10ccd5578c72316c35bcbf5bc70d989",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे सभी भगवान की कृपा से झुकते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "1e1afc134e9242369cdabaf5c7d11094655295cb72da5c1fc7c4c58a701af719",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दुनिया रातोंरात घूमती रहती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "588a592fe4e9be37c0757912bcaa0edda47ff91208f9063523bcf07403db04c2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आप में जो कुछ भी है, वह एक विकार में वापस आ जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "0f2abbb4b4921dc22150d27eef04053ec8e8b10262c535c01b6ba96b551c27e3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आदर्श में प्रमुख व्यक्ति प्रभु होता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "1f6f53d575fd26e41439db1fc8bb85c1f7cfb172036085ade9aab22c455e8176",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे सद्गुणों में समान रूप से स्थापित थे।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "4a7dd21d77e152b3fa98305d5217c1be5de79a4af80fae76eeb21fd4d3944cdb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यहाँ वे और एक-दूसरे को जन्म दिया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "fc9dde37e7ba2150dca8f9a232cbd025861c7287d381f6e07447e8c2095160dd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गुण समानताओं में लय के रूप में जाना जाता है और भिन्नताओं में उत्पन्न होता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "1052480b6828998e83fcfa3f9102f68ab929088d00bfcb8e4cbc6ffd78b278dc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तलहटी में स्थित है, जैसे कि तैरता है या पैसा।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "68aac1b3b8324b23a35731a5357339ba6ca8cd38edba3d2207f4352b00703649",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और आप और आप दोनों राजाओं पर निर्भर हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "e1264faa7e4d57229ec8accdc8d8c42ac3237f8f40b5a5320434ceb45a9bdac3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पूजा करने के बाद, माहेश्वरी ने रानी की रचना की।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "3d16b4c8637b6537b9ab58234ea51406cc9db7406cf4e12d69644d7f3f4db743",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह जो अहर्मुख है और प्रकृति की ओर बढ़ रहा है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "0652bf0d800a9d462d85619484a040e16a9b2afe74ff0c666642a1be59af4506",
+      "targetLanguage": "hi",
+      "translatedMeaning": "क्रोधित भगवान योग से परे चले गए।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "e92b506bed42b81028316cb6b95194d6d84ac2473d7dcb5b2594f09c44935354",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मुख्य पुरुष प्रवेश द्वार महेश्वर है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "abbe5074962cf79812ab1528ea7f1fb3d3cb3ef978e58e179b7e7b1ae1dc370e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रधान को क्रोधित करते हुए, रजो ने कहा कि वह समाप्त हो गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "60b9dcfe1da1fb738c5a20ef0a52d9f9df99de263c23e2d2bec9fde9772945b6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पानी की तरह ही रेत भी वहाँ से निकलती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "015eb6e56f55138f4c7df856a66f5f5cdd53eab9deacd579263b3bc92534563f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आज के महीने में जन्म लेने वाले माता-पिता",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "e163bec13119aa80bca4ee9d58d52cf0c2605338970543a39c8c9750c3bd61fe",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गुणों के लिए क्रोधित होने के बाद, भगवान एक पोशाक को समझते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "f568a052e0000ffc897aad26151da434c6c71dacfc1a852c35309963e775d770",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे परमा गुफा के सभी आत्माओं के शरीर पर निर्भर हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "c478c98cb7ab4e569ab5da61f62b82a4af7a3f32a5cd59c886992dff754249a9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राजा ब्रह्मा ने भगवान विष्णु को जन्म दिया था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "a99143aff4a40970910a6a01984caabf88f4d1aa028078778107bf1b32ffcbcc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राजा के प्रकाश की व्यवस्था ब्रह्मा द्वारा की गई थी।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "d083b20347262aaa08d595a4b3980046c815715c63de4a96ba6766450f9db456",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने प्रकाश को एक काल के रूप में व्यवस्थित किया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "3085454b0469b2ce9dfb6322b78f16434e76ee879ba2bd8600941f175d26072e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सात्व प्रकाश को विष्णु के रूप में व्यवस्थित किया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "c832e73e644b056c263fe78868fa9330b490a1324daacb19fe846d6dcdef14a9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये तीन देवता हैं, ये तीन देवता हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "0e24eeb5afc228e18c11a6913f6a6cf76f6711656535d261a5de8b48ce131d84",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक-दूसरे पर निर्भर होना एक-दूसरे पर निर्भर करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "5ae5818d3be87e1e3f12e2edaed307e17c9937fa982822186815d055cdfed8f4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक-दूसरे से बात करते हैं और एक-दूसरे को पकड़ते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "270f4e347cca1ee0f7857af5dbb941efa2771f92e49a7a37ff543e3dd96743b7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक परस्पर विरोधी हैनोनिओम जीव।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "dd2f64d3631261fef4f7a1d2c278bbec016d24478f4717228736d48e165767d7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक पल के लिए एक-दूसरे को याद न करें और एक-दूसरे को याद न करें।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "2ef8c90d71ac49f00397c812b4e154280e2caeb3cbb602d045150d6184184369",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान भगवान विष्णु को महान मानते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "03d30c03a47491669e8a6c3f877462b374d1f9e9195af1bb36501732f2185bbf",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्रह्मा, हालांकि, इंद्रधनुष के साथ, सरगायेह की ओर बढ़ रहे हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "826b01c5dc379695cf0c96d1b4eb7051bf93e8da70fc4032e41f6019a5e34012",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लेकिन यह आदमी था जो जानता था और प्रकृति के बारे में याद करता था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "ab5f9539d97a0a907710bbc3386e3d3999730e53582ae4f9fed9f77a7bb1dec1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह पूछते हुए कि क्या भगवान आगे बढ़ रहे हैं, उसने आदेश दिया।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "bc7c62856bf9bc4ce5e38287563a49ba0f9be43e139ed503f6d62a0446be1780",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आप को इस विषय से प्यार करने के कारण वे हमेशा मेरे साथ बने रहते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "d3941ce51eb3538e454f30d6b9354aba179efe6ec21036014f73639c45ca6d13",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मुख्य गुण अंतर के दौरान आगे बढ़ते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "4e8270a4298c576c96bc8ece5582443b5226e753a497d462253c80c146617c92",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान पर निर्भर होने से पहले एक सांसद",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "a88e61f94cb291e107501278ef57a3a7d107f790031d12cc7583499355e74ea9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्रह्मा बुद्धि और मिथुन को एक साथ आने दें।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "577b2cc8c2c2a29d3d9f85175f424ce41a152df0d66f3a2400d4e5a8424f86ac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यही वह क्षेत्र है जो ब्रह्म को समझता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "3075f2c6c31a5cfbb67d9258b084d972f108a8e0d4c45a6c4faca596f2717c46",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सिद्ध करनायर ब्रह्माग्रे में चले गए।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "c9fbb06c3aa3daca510a3d8387baa0e76389df4b656145a200832e8561b68d51",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तेजसा प्रथम का मंद भाव प्रकट होता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "ba9e608bba0cfb637a641b2d15a5b8f7668653487e48b3b14fbb2108f09631d4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह शारीरिक रूप से पहले कारण से व्यवस्थित था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "09f5ff67a9535251121af6a6b85f0548abcb62ec6a6031807e52f46aa925109e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह ज्ञान और समृद्धि से अभिभूत था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "a5996d97e0b3e99408d437081782bd8ae87262fb4417a5176de2f776b15e0671",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धर्म और चपा ने प्रतिद्वंद्विता के साथ समन्वय किया।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "3e9162637ddec7ef6f2ade5e0454661206c596bc82610ec582680eea505ac992",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान के बारे में उनका ज्ञान शत्रुता की विशेषता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "a8e5c6707aa039f19e21bc1f9a2564b59c5bde146b3d21cbd15d9b8223cd4171",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक धर्मपरायण बुद्धिजीवी जो ज्ञान के लिए अभिमानी है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "fb5cd91f2719f186dd94f59200a778fe85e973a76383d4648eb237487c5b0ee3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह अव्यक्त हो जाता है और मन की बात आती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "2413f8efb665fd96e35781340221c5c857324f117e29d2b3145378097d72dbd2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दो गुणों को वश में करने में सक्षम होना स्वाभाविक है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "563c06ccf69ecbe8f410652933e1514eb8080b38357fa4f4ad8c7571966262eb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चतुर्मुख ब्रह्म में कालांतर से शांत हो गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "00a44cc43d82207d80ebe101d84dc2a55c62e45fc7abf35876a3c416a0272f87",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक हजार से अधिक पुरुषों की मांसपेशियों की व्यवस्था अपने आप में होती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "9532ccac5d4e9db59ea7f14ef5cba06132ed2cb4a7545a70ea59640efb4f809d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सात्व और राज ब्रह्म और काल दोनों में निहित हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "1f0a09f11d6dec4d974c24bc8edaffe0605e0772ac283293e4a13b683dd71f09",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्रह्मांड में समय के साथ दुनिया का निर्माण भी होता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "2711d84497558ba74b21549ad9f930f0f8c70db5d00782f37d9442b641bd8679",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पुरुष में, ह्यूडेसिन स्ट्रेस सिस्टम चमकता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "197df8ae67e6dada9bda7920637ef675de7848b9587591aec9e575e9b363fc07",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्रह्मा कमल गर्भगृह के कृष्ण अवतार हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "19269d1fbd0e826c6e1d74818204d01c7d82b2de502d2575cb05c380ac309f56",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक व्यक्ति जो पुण्ड्रिक का रूप लेता है, वह है चिंतनशील होना।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "1942f4746ec7f51b3d223cd11392b466cdd3c4534e3f88473d196c8c93993e25",
+      "targetLanguage": "hi",
+      "translatedMeaning": "योगेश्वर शरीर बनाते हैं और बेचते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "3ca20d162bb50d700062c085f77497238e1c716008b606f6c76808b9a2d7199f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक गैर-प्राकृतिक रूप स्वरलिपि नाम वृत्ति है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "d42cbdc1af3fed44a25670b029968c25b9ab0d7c171a8fb2c0489d05c06cb224",
+      "targetLanguage": "hi",
+      "translatedMeaning": "त्रिधा में, लोगों को सही गुण कहा जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "231def0076257f26423ed19fd0d07c2faacd8669bc8def65a254f4f0b714fa85",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चारों ने प्रवेश किया और एक जोड़े की प्रशंसा की।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "372975730a118cf56545ddf19bfd3f14a8e008b900141a009ddacfc4a7710682",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जब आप इस विषय पर पहुँच जाते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "b86b7213b806406a210e1d824fa33cd60e485f11e2b98d59a19e723f208d5144",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह निरंतर भावनात्मक भावना को परिभाषित करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "67e16a4e671eed18dd3628b9374efc1a0591d0ddf6530220dc32e5d08e5c95db",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह प्रभु है जो प्रभु है जो उसे देह देता है और वह सर्वशक्तिमान है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "74000366a1cb344bac19c3e40e6552c7f2b7e2f39fa8d15cdf1e195c665eb41c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान विष्णु की सभी प्रविष्टियों से।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "5f05ebc7fd766c7a74fdec098837e876b951a45dd2f3b64ff9b086c45ed523e4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान भगसदभवद्राग राग के शासन से।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "0867f025bf1f6aabbc8cf6a75907c05f087683d35a20bfdd3a0277575c80c1c3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लेकिन प्रकृति को याद रखें।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "5ae0dbdd4a7c069e67274141e19caaefda1f950cd5995e06327c5cbf1c3c5481",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सर्वज्ञानी हर ज्ञान से सब कुछ प्राप्त करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "fadfc948da3a1dac3bd90feeb602fb22814354866a19fad17196ce0ff9450c0f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नारायण को याद करने के लिए नारायण को याद किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "94979879ee0c4873bc446e356a6c2f30db13621254d41dfdabff8ec734f8b253",
+      "targetLanguage": "hi",
+      "translatedMeaning": "त्रिधा अपने आप को त्रि-विश्व में विभाजित करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "a53614e8a3a3c00f1a6ace78101f80657ff9ec7976635f8171c87fc6f250d097",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह त्रिविधता है जो शैव द्वारा बनाई जाती है और देखी जाती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "7d8226394f3f0bd2a0ef4c0d291c63d307efab44458758eb6170d3a0374fd5ed",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आगे, हिरण्य गर्भा उभरे और आगे बढ़े।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "99084122ca9f7710b154c130ad04ca8733588bbc9069fc74885cac53c24a99a6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आदि और जन्म के बाद याद किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "7fa6f8b5f8159c6f564c38bc55ec6b6f76eca707a9bedd80f12b1bcd6a593d94",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप सभी को याद रखें क्योंकि आप सभी को याद है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "b07459cabcc973bd4393c424c9edfa4c029353fb77f8eb68a8c324c11c855f51",
+      "targetLanguage": "hi",
+      "translatedMeaning": "देवताओं और महानतम देवताओं में से एक, महादेव की याद में।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "9259bdb5f0dc6715388c1595edb272d9218bae0c7660113e92606c61c9c9793e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह परमेश्वर जो मनुष्यों को चाहता है, वह सर्वशक्तिमान है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "393bfb1fc60e816d4c0ae586d77c52dec66c88794b443b972962f6050fea7c16",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सबसे बड़े को याद है कि ब्रह्मा को भूत अवतार कहा जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "1cf6d2274111b597030db8e748a9c2e66601fd567dc323573f957055f8c9fc3f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह इस तथ्य के कारण है कि एक क्षेत्र विज्ञानी, एक क्षेत्र विज्ञानी, सब कुछ कर सकता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "d686d9a5edb2b1a692a94c01d2be1c358417a5a8c39aa1bc2b8ba2398266edb3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिसे पुरुष कहा जाता है, वह वह है जो प्राचीन है और जिसे मनुष्य कहा जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "109cc887fa77e31c4bf6a13d493e4064ccf3850cac1026f751a154c8c19c7f23",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे याद है कि वह पैदा होने से पहले से ही खुद को पूरा कर चुका है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "4c00c2d39124ae7e27738218c4350d9e2380a2d29376e4a591a2975d10e70c1c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विजयत्व का अर्थ है कविता के विक्रांत दर्शन से किया गया बलिदान।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "45dc16802e277e3870c46e2387fa74194afe6b94829d4ab15fdf5b8ae1b2795e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दो रंगीन पतंगों के संरक्षण से क्रमबद्ध करना।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "f3435a64109f633112bd3eb7ce69d7f55c55ddf504bff0156892cd063948d0e5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आदित्य संजना ने कपिल कृष्ण की मूर्ति को याद किया।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "bcfee82c66c8b10ed4c1b59cd831e26a4aa0ffcb3b01fd0fc9b7b1d011b57fbe",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हिरण्यक्याम का गर्भ किसी भी स्त्री के गर्भ में है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "15d5158bccee0e307b5b9de02848a8e32f95aad3b26c447a07aba9c8e34e1b1d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसी आधार पर, इसे पुराणों में शामिल किया गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "c5cf4c3d4af211d4e0df5e520be47a43f192c4b1c011bcc31f5f456eb6d2c897",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आप को सेवानिवृत्त होने के बाद काली बारिश का सामना करना पड़ता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "4ba79a8d96fe282772fc4f6cd06ff2af0a289d70ca9497bdfea6d96a6c8bf181",
+      "targetLanguage": "hi",
+      "translatedMeaning": "न ही संभव संख्याएँ और न ही वर्षों में।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "12c7cdd6dc8cd646aeb933097fd3552273992dcb0576e489fb2e444adc44cc2d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्पना संख्या की तुलना में भगवान ब्रह्म की स्मृति से करें।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "7c2dc8a539fbaeb1b1de82d2bd35f6fff9aaf036bf7afb4bbe62212d2e4f9bf2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आज के समय को किसी और के अंत में वापस कर दिया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "687232380cbaf8d965f90f7856932e4f2fa7f6ba56fab2189b7ac55ff11c4f9d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसमें लाखों शामिल हैं जो वाई हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "0dbb11c4822c7c7066442219446e0bdb84637ccce95fd4a92aef500b9e56120e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन सभी कल्पनाओं को दूर करें जो समान हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "5e18bc3492f5e62e7adfd45b8531e8696c3f6dd7f65a06e505996d09b8c713ca",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप जिस पर चलते हैं, कल्पना बार-बार आती है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "22bf7a9b08db8db1d26be29a291de0b77e0c4bcefe8d6d41bd9136abcad8f488",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पहले संप्रदायों की कल्पना यह है कि वे दो हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "654950e193050fc77d50e99524438ee1524e62dcfa9bec63107b583ffb597f08",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक व्यक्ति जो स्वतंत्र रूप से काम करता है, वह सही है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "da11e61c6ebbc98b4cbe45ddc6cb4b7f66adad34450f531940290d30ad3ebfca",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अतीत और भविष्य फिर से वही हैं जो आगे बढ़ रहे हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "dc9afec27b4f78d2d76dcb272fd5b14b34d072fd8c0777b9dd02af9e2d255805",
+      "targetLanguage": "hi",
+      "translatedMeaning": "साहसपूर्ण पृथ्वी सभी सात द्वीपों को समेटेगी।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "8c942a61f391a4fb9b6baf14f2425adef9df113d7839e796cc49e878dfc10f24",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पूरे सहस्राब्दी की देखभाल करने वाले परमेश्वर।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "20cd6512c7d4eb768017f80f5f88fb29e226bd65e09a177aa76de3091e1577a7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सार्वजनिक स्तूप उनकी श्रृंखला में फैला हुआ था।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "e97fd675dd84fbbe16c5bd8469043e14c5d16a1b530194f2ee1494e2f642e80c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह सब एक चेक के माध्यम से किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "cb28a263db8895b99b214801392269d628b1aed1f2fcbe6515bcba6ab5d1eb8a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भविष्य और भविष्य की कल्पना करना।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "a3da99b10097ba3bdd5c7e215dfd319ba23dfbdf88e61c7358c2fe3a90e03898",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अतीत और कल्पनाओं के खोजकर्ता सहिष्णु हैं",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "86b45e8acf4cf722624b885aac653880c2dbb28cb4acc3ab56c6ceb5ad4b38d9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गैरहाजिर लोगों के विपरीत, तर्क कार्य में विफल हो जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "2025918642a85ee7fe470dbceb9d0a19f5260fc4533d0d497e9e195e554b27c5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रीमाहपुराना में, पवन के प्रवाह से उत्पन्न होने वाली घटना को पाँचमोगाया कहा जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
