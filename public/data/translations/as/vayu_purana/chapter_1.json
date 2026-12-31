@@ -1,0 +1,4064 @@
+{
+  "schemaVersion": 1,
+  "bookId": "vayu_purana",
+  "chapterId": "chapter_1",
+  "targetLanguage": "as",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "25d64875e8705aced34278aa7a6ab658cf6e4160ea178434124716236c1f9119",
+  "verseCount": 405,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T12:53:10.971853Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "f983ef3aa0d280f2f535462c7e6a857a426a6bf6f5a6c49dd76a0002fb6ed015",
+      "targetLanguage": "as",
+      "translatedMeaning": "শ্ৰীগ্নেশ্য নাম।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6f86ab36104e1ba0ea67b95b4022d678dfc45f0a43e5d50d367258dd8beb8025",
+      "targetLanguage": "as",
+      "translatedMeaning": "নাৰাঞ্চাইৱা নাৰোত্তম, নাৰায়ণক অভিবাদন জনোৱাৰ পিছত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a5a6754dee4da42ebd5c2e0f58c5f4a390da757a1274275cc06ea0d2617233d4",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱী সৰস্বতীৰ বাবে শৈৱক জয়মুদীৰ হিচাপে ব্যৱহাৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "0b56cbd396d06e31d0099d3af66164bcda6255930e11ccb12996a31fc8ff93a5",
+      "targetLanguage": "as",
+      "translatedMeaning": "জয়তী পাৰাছাৰাসুৰ প্ৰকৃত হৃদয়ৰ আনন্দৰ ব্যাস।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1b1c1b9c4389b33971534b58a17663871532b53faf3eee1c56170a7109016c86",
+      "targetLanguage": "as",
+      "translatedMeaning": "যিজনৰ সম্পূৰ্ণৰূপে পৰিষ্কাৰ সাহিত্যই পৃথিৱীখনৰ প্ৰতি আকৰ্ষিত কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "2fc7516ef68cef8f1f7ac9e978292170e2d801ea9e2a4bab9a54f8b57e3d62ec",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰাপ্তবয়স্ক দেৱমীশাক চিৰস্থায়ী ধৰ্ম হিচাপে গণ্য কৰা হ'ব।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "6e86663a488efaa02783727fd2cbebf793dc7459bb9563f2443571bd2e1499be",
+      "targetLanguage": "as",
+      "translatedMeaning": "মহাদেৱে মোৰ আৰু সকলোৰে পৃথিৱীৰ স্বামী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "c0f4772dff514d8cd7847757df9da5dde4edd1dcc98ca4a6c098d00f5b581058",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিশ্বব্ৰহ্মাণ্ডক সৰ্বজ্ঞ প্ৰভুৰ দ্বাৰা জয় কৰা হৈছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "3998a70bd5634dbd05e48eafe5e779ac0c8c855e5d240d56e4005a37e4f3ffd1",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভগৱান আৰু ভৱিষ্যতৰ সম্প্ৰদায়ৰ প্ৰতি সতৰ্ক হওক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "fa3c827b28eba7086c1104825d7e463c476a4b82334fd8c116af01b4eec5befb",
+      "targetLanguage": "as",
+      "translatedMeaning": "জ্ঞানমৰ প্ৰতিমূৰ্তি যাৰ শত্ৰুতা আৰু শত্ৰুতা হৈছে জগতপতিৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "4a03a457da26384fc96095269f4a3181fe73492344b695ff069d2f23c0906a85",
+      "targetLanguage": "as",
+      "translatedMeaning": "ঐশ্বৰ্য আৰু ধৰ্ম একেধৰণৰ পৰিপূৰক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "221041bf9d6a017fb8c9894e00c5e398ecb60628a359c016eb7dcb5ddc03c81b",
+      "targetLanguage": "as",
+      "translatedMeaning": "যিজনে অনুভৱ কৰে তেওঁ অনুভৱ কৰিব পাৰে যে আৱেগবোৰ সামঞ্জস্যপূৰ্ণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "5679528b6ccf6c958d1fd2a4818c27ec47acdb9250c829faa595379fe995714e",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁলোকে পুনৰ একে কাৰ্য্যৰ অৰ্থ ঈশ্বৰ বুলি অনুভৱ কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "ca3e2c0acee8f403a5fa681281fdc9db704b8698fb6851526a09e2078610dcb2",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰাজহুৱা কৰ্মৰ দৰ্শনবিদসকলে যোগৰ অৱস্থাৰ উপাদানসমূহৰ ওপৰত গুৰুত্ব আৰোপ কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "0147d56e523a8dc6af9b1be6dfe552dd8d74821d7a33ec9dce2dc159f213ff74",
+      "targetLanguage": "as",
+      "translatedMeaning": "সৰ্বশ্ৰেষ্ঠ অৱতৰণ কৰা চৰাই আৰু চৰাইবোৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "a177d1d959b049584769b3d188e36f83d5a9397d8284e526d968e375a788a0e6",
+      "targetLanguage": "as",
+      "translatedMeaning": "আপোনাৰ পৃথিৱীৰ কৰ্মৰ ওপৰত জনসাধাৰণৰ অধিকাৰ নিৰ্ধাৰণ কৰক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "a6b7f58f03f547aa96088811aa8a781652a9f465b3d9d1124e96b2c30855df66",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুৰাণৰ কিংবদন্তি অনুসৰি, প্ৰভুৰ ওপৰত নিৰ্ভৰ কৰক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "9418e82d739db642ed7a845fa4ad6b3b39adbce4551bdff6ada036f39dadbd8d",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰহ্ম বায়ু মন্দিৰলৈ প্ৰাৰ্থনা কৰি সমাধিস্থ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "7e52f1f9df910c5904604c68fa4f1badab89c5b4935c7676124c573a3b04da95",
+      "targetLanguage": "as",
+      "translatedMeaning": "ঋষিগৰাকী আৰু জ্যেষ্ঠ ঋষি বশিষ্ঠাই মহাত্মা গ্ৰহণ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "3eb29c7b796f60255b34a638bf6a675e96eaa507297401a1e6dbbace60e6209e",
+      "targetLanguage": "as",
+      "translatedMeaning": "তান্নাপ্ত্ৰত চতুৰ্দশ ৰাতিৰ বাবে ৰঙীন ৰঙৰ প্ৰতি আকৰ্ষিত হোৱাৰ প্ৰৱণতা থাকে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "e770fad1844a98c25ecc365d94664abc22054c0bf381861f2829149e06a1ce02",
+      "targetLanguage": "as",
+      "translatedMeaning": "বশিষ্ঠ আৰু কৃষ্ণ দ্বয়পানে পৱিত্ৰতা লাভ কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "67a1b217e558613ca1e185008a61cb6867e1f24f4c0f5e05252f76608b6864d5",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুৰাণ হৈছে সৰ্বশক্তিমানৰ বাবে ব্ৰহ্মাৰ দৰে বেদৰ সন্মতি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "dd71b4c76f475e0595dfc7da6f3a7be031ad301160d2245dc76fc10f25376b39",
+      "targetLanguage": "as",
+      "translatedMeaning": "দাতব্য আদালতৰ সমাৱেশৰ দ্বাৰা সমৃদ্ধ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "1d1c25a01051ab087b6355f20bc984a3bbae4194e9856488deed219ca38a0228",
+      "targetLanguage": "as",
+      "translatedMeaning": "অসীমকৃষ্ণে বিক্ৰান্ত ৰজাৰ দৰে ৰাজত্ব কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "f62d0650695b9fc00b5ed06a05972bbda88709d3953cba4e017916ae94988992",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশাসনিক ধৰ্মৰ দ্বাৰা ভূমি দখল কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "2ccb5def9e12e84f7d0f9c444c8aeba3cc6f01f67eb9cd6fca518bed0e577536",
+      "targetLanguage": "as",
+      "translatedMeaning": "ঋষি সন্ত আত্মঃ সত্যবৰত পৰায়ণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "27afb35fec8ec34431516bec0a7a6057ee665cd876f0139bdcf94242c63a4cce",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰিজভো নাষ্টাৰ ৰাজাঃ শান্তা দান্তা জিতেন্দ্ৰিয়া।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "2b0c8d090b723416a3da40d037d49d588bc7a7c6a57ecd1daf8c4965b96cb16b",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধৰ্মক্ষেত্ৰত কুৰুৰ ক্ষেত্ৰত ইজিপ্তলৈ দীঘলীয়া আশ্ৰয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "a07cba6b15b873bd7544177dbb619547cf30a3ed900fb15e17bc4c769bce52b4",
+      "targetLanguage": "as",
+      "translatedMeaning": "নদীৰ তলৰ দুটা দৃশ্যৰ পৰা আৰু পৱিত্ৰতাৰ পৰা পৰিষ্কাৰ পোহৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "2c349fcf7c88c39df879032b2523384a57e1cc5a63436e0862c6eb2a44a35f3a",
+      "targetLanguage": "as",
+      "translatedMeaning": "দীক্ষিতৰ দৰে শাস্ত্ৰবোৰ নিৰ্ধাৰণ কৰা হৈছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "bd84715d104352f9a954878f5fd745a8c93d1a8422491d11db0ef99c54bfd91b",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁলোকক চাবলৈ মহান যুদ্ধৰ সৈতে খাপ খোৱাটো এক মহান কিংবদন্তি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "a07834324b42a5ead4165ea2ce3d763e5a6002f86d59e09975b81b9e30160fa7",
+      "targetLanguage": "as",
+      "translatedMeaning": "শ্ৰোতাসকলৰ প্ৰচাৰিত প্ৰদৰ্শনৰ প্ৰতি শ্ৰদ্ধাৰ প্ৰশংসা কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "5a7369f976dbfd6ab78fda3e90c7211702dce582ad67cfd51dc417783dd2192e",
+      "targetLanguage": "as",
+      "translatedMeaning": "কৰ্মৰ দ্বাৰা প্ৰচাৰিত লোকসকলক হত্যা কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "e382058f11e60ef794f57a35667653ad0baa3d42e24166559a391961d1e1ef0c",
+      "targetLanguage": "as",
+      "translatedMeaning": "তপঃ শ্ৰুত আৰু নিৰীক্ষণৰ অভ্যাস মন্থৰ কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "7a1c8b31f874ba5c367a33a1532d680c7f246842044f39d1061b4267ca905219",
+      "targetLanguage": "as",
+      "translatedMeaning": "শিষ্যজনে প্ৰতিভাশালী তিনিজন লোকৰ ওপৰত নিৰ্ভৰ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "5ffc009b35cd2a3a52bd397cfd07a8e2c211fa461442a99a3fec714357dcad1a",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুৰাণ বেদ য'ত সঠিকভাৱে প্ৰতিষ্ঠা কৰা হৈছে",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "d34045a5e67a7e847a95462f735256c5bcfe4a2db503cf1d56699e73b8c4d371",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভাৰতীয় শৈৱ বিপুলা মহাভাৰতবৰ্ধিনী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "c43b8a46babd149ee1401ab5a7077db5c65a920297ee5b7bbd2cc4d8a26fbea1",
+      "targetLanguage": "as",
+      "translatedMeaning": "দাতব্য কামৰ পৰা মুক্তি পোৱা কাহিনীবোৰ কোনটোত গুৰুত্ব আৰোপ কৰা হয়",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "fbfeae626e64517beb113a3b9582fca6234ae7a3ed58e032d2d34da9ff6a8bb7",
+      "targetLanguage": "as",
+      "translatedMeaning": "সুৰক্ষিত আৰু সুৰীয়া ভাষাৰ দৰে ভূমি ঋণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "19dc179142bf7052df397eb2dffede110eacf7db65c24f6b69fa0aa37a16b011",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁ তেওঁলোকক ন্যায়ৰ দ্বাৰা বিচাৰ কৰিছিল আৰু ন্যায়ৰ দ্বাৰা বিচাৰ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "b3b7389922b9119ac0bad4dd495bc0a7e8d05328fb59fa53083d2bf613a035c3",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰৱেশাধিকাৰ অনুসৰি অভিবাদন জনাই শ্ৰদ্ধাঞ্জলি জ্ঞাপন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "6a9bbc02ea4f78f8cbc2ca818d9d1265bbe62c7598babcba7ea854b68c960792",
+      "targetLanguage": "as",
+      "translatedMeaning": "আপুনি প্ৰতিভাশালী প্ৰাৰ্থনাৰে প্ৰেৰিত হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "48cddbf642181c047bcbcee1994f4de5047a483ba8ebdb384603d9283abd031a",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁলোকে প্ৰেম কৰে আৰু সংসদৰ সদস্যসকলৰ প্ৰেমত পৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "e1cfbc29862fce0aa8a603918a946d99491d21dd2b0e458b2c647528ec34d722",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁ আৰু তেওঁৰ পূজাৰ প্ৰতি একেধৰণৰ প্ৰতিশোধ লোৱা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "f168838f08bfe44594f3bfa5d9e17730bd6c9ede0bf78d9c66ebbb38857c5ac1",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াৰ ফলত তেওঁলোকৰ পুৰাণৰ পৰম্পৰা আৰম্ভ হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "429151bf72f0c2e11a5a9ff8425b66b321adcebbc160bcfa03486e107f7b39f5",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰ্যবেক্ষণ কৰাৰ সময়ত বিশ্বাস কৰা পণ্ডিত ল'মাহৰ্ষন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "fe9001cad766a52b466db0fe2f46199382bf8454b290bb56c5b9e0f1ee5a76bd",
+      "targetLanguage": "as",
+      "translatedMeaning": "সেই অধিৱেশনত গৃহকৰ্মী আছিল সৰ্ব-বিজ্ঞান বিশেষজ্ঞ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "b5ae45e998c741d8204ad77bc5e21a224e2aaf5bf5b27ab6ceb77368aa3ef6c4",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁ তেওঁলোকৰ সূৰ্য্যবোৰত চকু ফুৰোৱাৰ দৰে আচৰিত হৈ পৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "0e0b304bb7939ccac62c590a69fc6804fde2ec05c975953b708bc004a36845c0",
+      "targetLanguage": "as",
+      "translatedMeaning": "আপুনি সম্ভ্ৰান্তভাৱে মহাৱদ্ধৰ্য্যৰ দ্বাৰা গ্ৰহণ কৰা ব্ৰহ্ম বিনীত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "9ab65d569a821b225a25334532a5e0af088d9e4cee5d11b0f3ac100584c0e36d",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইতিহাস পুৰাণৰ বাবে ব্যাসে ছায়ামগুপ্তৰ দ্বাৰা পৰিচিত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "31c4b8ee27536e12f55b14e49ae7d385a0f583dd16ec29eb0236566dbe52fa4e",
+      "targetLanguage": "as",
+      "translatedMeaning": "এইটো এনেকুৱা যেন লাগে যেন আপুনি ইয়াক পুৰণি আশ্ৰয় বুলি ক'ব পাৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "1f0e56e5ccf2bf6347e57d793823fabb22d7b2008ef18c7f7182a31956bfc014",
+      "targetLanguage": "as",
+      "translatedMeaning": "এইবোৰ ঋষি মুখৰ পুৰাণলৈ স্থানান্তৰিত কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "26d80bcb4f11548e24295adc4f6483728ebc76898f78b19bd68ecb4cfdf6e141",
+      "targetLanguage": "as",
+      "translatedMeaning": "আপুনি নাৰ্ছিংৰ বাবে হোৱা এক বৃহৎ যুদ্ধত বিদ্ৰোহৰ সৃষ্টি কৰিব পাৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "086a0ac52918774d722e64a479bbfb115dedcff65c8976fcd375e9ec2c4597e6",
+      "targetLanguage": "as",
+      "translatedMeaning": "সকলোৱে এই সময়ত মহানসকলৰ বিভিন্ন জনজাতিক একত্ৰিত কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "861664e00f142852e1b6cf667b0e06f9ed0f14642fcd863130506e052166179d",
+      "targetLanguage": "as",
+      "translatedMeaning": "যুৱ ব্ৰাহ্মণসকলে তেওঁলোকৰ নিজ নিজ বংশধৰক পুৰাণবাদী বুলি অভিহিত কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "b8a6eddf04684af3bf8cc76f8e354fecaf04325d742bcc454bb89889cb351e15",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুত্ৰসকলক দীঘলীয়া স্তৰত প্ৰেৰণ কৰা হ \"লঃ শ্ৰীমতী মুনিনাথ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "6948ce9935eb9bce7581811351e2379ff336bc99671317ff5adc70efa9864042",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেখা পোৱা সকলো ভাইৰাছ প্ৰাগাৰত স্মৰণ কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "2b0685a2d7be65f5c0451f9e4f590e77379d72fe7278656470016eb0466c5e35",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুৰুষসকলৰ দ্বাৰা প্ৰণয়ন কৰা সূত্ৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "776125a4b632c92f3080412830b6f1b39302a6e7e79757d8129cb62e19819dd2",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুৰাণৰ বাবে পুৰাণবিদসকলৰ দ্বাৰা সত্যবৰত পৰায়ণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "56c472d33ea0d49a09b62dbc126dc4ace03d898a12cec4ba038988aed5e01253",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুৰণি পুৰুষসকলে তেওঁলোকৰ ধৰ্মৰ এই সূতাৰ বাবে গৌৰৱান্বিত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "64ddf01594e7a3da5f0e2031cc89dcff1748954d877e952b0a0cf38d278381b7",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতা আৰু জন্তুবোৰে ৰজাৰ দৰে প্ৰেমত পৰিব।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "47f92953f37be5a8376bc5b66739a7027fca7e5c851216c2a3b0dbf7bfbaef79",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰাজবংশবোৰ ধৰি ৰখা আৰু কাম কৰা মহাত্মাৰ কথা শুনি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "55e60d2b97a5f57be829858cc296bc530ad4e2962d71f7679140ae979b426d88",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইতিহাস ব্ৰাহ্মণসকলৰ পৰা পোৱা পুৰাণত পোৱা যায়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "9d25afce7f95dceea5d59c4cd48f8417002006c10a5bcf219b9f1ebb7dfc5a38",
+      "targetLanguage": "as",
+      "translatedMeaning": "কোনো বেদৰ অধিকাৰ কোনো সূতাৰ দৰে দেখা নাযায়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "39e855ac8503ab3ee00d586ba1a3911af3803fc0042c152fe7b390dd5948deff",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্যৱহাৰ কৰাৰ ক্ষেত্ৰত এই মহান ব্যক্তি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "29cec43c51b86b942b1d0dd4d4c7e20081c77acee6f688eb24ff63eff77ba469",
+      "targetLanguage": "as",
+      "translatedMeaning": "সুতিয়াত হোৱা সূতাটো প্ৰথমে ৰং কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "72819845635702cbaa9f68a02c9081fac8efdba3b7d28ed48ded3968997f1056",
+      "targetLanguage": "as",
+      "translatedMeaning": "অন্ধসকলে তাত উপস্থিত হ'ব পাৰে আৰু বৃহস্পতিৰ দৰে হ'ব পাৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "0cdef1fa26f0c17904c65d47078fc8b48babf80a77728b0f1abcbe8fd13ab37a",
+      "targetLanguage": "as",
+      "translatedMeaning": "জুৱেন্দ্ৰাই দেৱক আৰু তাৰ পিছত চুতা পিন্ধিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "6920833f6996dd0a97e96f7380a32378e0e5f2dff58dea4cd5f50cfc9b1449d7",
+      "targetLanguage": "as",
+      "translatedMeaning": "অপৰিহাৰ্য আৰু প্ৰতিশোধমূলক কাৰ্য্যৰ ক্ষেত্ৰত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "a4e962d57640ceceddf801d686ffdff5acdaf41c2b0f7a27e5a1bc6b42f75894",
+      "targetLanguage": "as",
+      "translatedMeaning": "শিষ্যৰ দ্বাৰা গ্ৰহণ কৰা গুৰোহৱী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "92988a8c73aac11493a1fa0e519bc5659c4af1a12dcc554ea1ee40cae4c3e257",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰিৱৰ্তনশীল পৰম্পৰাৰ দ্বাৰা জ্ঞানই ইয়াৰ পৰিৱৰ্তন কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "74b2b251f309c2a1bc986cf54c0eee7dd553c8c044264791b2d21f27ae1e937a",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াক সত্ৰসকলৰ পৰা সম্ভৱদ্ৰহ্মাৰ ওচৰলৈ স্থানান্তৰিত কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "898266d81a36d7dddf65a388cbbafb56dfb37e8b4ab5d5278e29104727ac8a81",
+      "targetLanguage": "as",
+      "translatedMeaning": "তাৰ পিছত প্ৰাৰম্ভিক সময়ত সাধৰ্ম্য আৰু অতুল্য ধৰ্মৰ প্ৰচাৰ কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "b3173d8b994d16ac75f78bd8b4bd7bc56fbd1138565c33b737cd904b1c001bc1",
+      "targetLanguage": "as",
+      "translatedMeaning": "মধ্যৱৰ্তী হৈছে সূতাৰ ধৰ্মঃ ক্ষত্রপ জীৱন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "5bc0be118ee8f43f5aafa8b59dc261bcc54412fd158150ee7f183c91658f254d",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰথনাগাছৰ চিকিৎসা কৰা হৈছিল আৰু ইয়াৰ অপৰাধমূলক চিকিৎসা কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "4fb178dece1dd32752536e9764593647d16494bf15fabe884ec0bd8bcc3dc0f4",
+      "targetLanguage": "as",
+      "translatedMeaning": "মোক আপোনাৰ ধৰ্মৰ বিষয়ে কওক, আপুনি ভগৱানসকলৰ দ্বাৰা প্ৰশ্ন কৰক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "0e6c469398fa0537bcab65b064c2d36990efc1125b17233a775db5dcfbc51844",
+      "targetLanguage": "as",
+      "translatedMeaning": "কোনবোৰ প্ৰাচীন প্ৰাণীৰ পূজা কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "4b67af051801149552f7a3b23248a63516e084078972cf5487ca4e054ccc729b",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিতৃসকলৰ মানসিক কন্যা বাসৱীৰ দৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "e76392414768b226f04635620d0fa7c86516dcc935f220e5705790d97a7141f6",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁ এগৰাকী দুৰ্নীতিগ্ৰস্ত আৰু অপৰাধী পিতৃ মাছমৰীয়া আছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "365dfa2d8333d95875d27055f679dbac470d7006f2edf913b883fe9d43c4fc31",
+      "targetLanguage": "as",
+      "translatedMeaning": "জন্মগ্ৰহণ কৰাৰ বাবে অৰনীব হুটাছ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "bbf86922a7674014b139cd47a2d9c18b5619ee104088596db70c78f68c54a561",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁৰ বংশধৰ আছিল মহাযোগী ব্যাসৌ এজন বেদবাদী বংশধৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "d6d5711de09974768937742e38421e59c8d95d77beecf0c9f0b016e188db3e09",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁক ভগৱান কৰি নমোৱে ব্যাসৰ ওচৰলৈ গৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "83b4d2d8612f255ec3fa0bdb4f793e3ef48c3b2d5880619f0f95289d7df2811e",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুৰাণলৈ ভৰিগুৱাক্য প্ৰেৰণ কৰা পুৰুষৰ বাবে",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "55539ca01c8c76eb53be7fa83f6c7044b3a3ca00b61a2360a7649529e071941a",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰভু বিষ্ণুৱে মানুহৰ ৰূপত বিষ্ণুৰ প্ৰতি আকৰ্ষিত হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "ddeeb9e34c7417eb5633fc59380dd7ea1a6523fdb9eeb93992915eab6e36f632",
+      "targetLanguage": "as",
+      "translatedMeaning": "কেৱল যি হৈছে বেদৰ ওপৰত থকা সংগ্ৰহ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "db20d5349b6a20c997f8602a99b65fad4f8397ebc2e32eefd83806c13d82f44c",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধৰ্মৰ প্ৰতি সন্মান জনোৱা আৰু জাতিৰ প্ৰতি বিদ্বেষ প্ৰদৰ্শন কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "d093f20b32086577540127027129a87a6f2cdada36cda47ce6b589894703c4a2",
+      "targetLanguage": "as",
+      "translatedMeaning": "শ্ৰুতি সাগৰৰ পৰা যিকোনো ধৰণে মন কৰিব পাৰি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "560fd0080d102328b1bf41f7df5768658cb40028e65cd6a2f671813d76044e88",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰকাশৰ দ্বাৰা জন্মগ্ৰহণ কৰা লোকসকল হ \"ল মহাভাৰত চন্দ্ৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "17fd31f210693908e3f93cd7b6ca758600f28e01ab45db06c6afe7b6957f7e47",
+      "targetLanguage": "as",
+      "translatedMeaning": "বেদ দ্ৰুম আৰু তেওঁৰ ওচৰলৈ যোৱাৰ পিছত শশা একে হৈ পৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "088438a61d5e99060062c2646bbbffd13fd0e75d1e5b23a1c99949719ae32d8e",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৃথিৱীৰ মানদণ্ড অনুসৰণ কৰি দ্ৰুমৰ দৰে বহুতো শাখা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "97c78a3f9287cddcf5b59c77c50eb0eba7608174bb03b386769415c8ab2724de",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াৰ পৰা আমি ব্ৰহ্মবাদী বুলি অনুভৱ কৰোঁ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "9fe240ede71e40f14512ef68a2d4ac5232080a7489174fe5496251ba98a6506a",
+      "targetLanguage": "as",
+      "translatedMeaning": "সৰ্বজ্ঞ সকলো বেদত পূজা কৰা উজ্জ্বল উজ্জ্বলতা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "25656dea8469b4233858441bc613c19cccd14522c0e4f42a7f42b937b341a710",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুৰাণত পিতৃৰ দ্বাৰা সম্ভৱপৰ হোৱাৰ সম্ভাৱনা আছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "5e9fe242405b28469a8c0c1afb1cef77f0814a595114ebc4ed11c5108d6b5016",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশ্ন কৰা সন্ন্যাসীসকলৰ আগত নাইমিছিয়াৰ আত্মাৰ দ্বাৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "c837750f23ad453570b35480a8364f58e6922ccb3d59edcb1c3da5bfc1b8aa45",
+      "targetLanguage": "as",
+      "translatedMeaning": "মহেশ্বৰ কিন্তু এই ব্যক্তিগৰাকী চতুৰ্থ ব্যক্তি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "c99f3f1fd9031a1e005590f6d5d6e2ab5f2405f57581728f49717c17b66efc78",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৱিষ্কাৰ আৰু প্ৰতিশ্ৰুতিপূৰ্ণ ঈশ্বৰ হৈছে ভগৱান।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "d8d0fd9914ac882419b107f1251b877e61464bd5e718edf35365f8760a06eb09",
+      "targetLanguage": "as",
+      "translatedMeaning": "অস্পষ্ট কাৰণটো যিয়েই নহওঁক সৰ্বশ্ৰেষ্ঠ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "bf3905a1677ca024e643cc1e70a7ab4cb3e12220be369b47050bb4820048ffd1",
+      "targetLanguage": "as",
+      "translatedMeaning": "এটা ডাঙৰ বিশেষত্ব সৃষ্টি কৰাৰ সিদ্ধান্ত লোৱা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "43da8a1b3429ad75609842fd0ff248e55c7948148db6ee204370fee6c5d2fafa",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াৰ পিছত কণী আৰু গাহৰিৰ প্ৰতিলিপি তৈয়াৰ কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "e62d3277c81acf8051e38de237a6670c485375badf141aa5f8588b90929d787a",
+      "targetLanguage": "as",
+      "translatedMeaning": "কণীৰ আৱৰণ আৰু আৱৰণ উজ্জ্বল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "e99e1bb2a6560868bfe1b017a7ddb23f8a9bfe233f3be77d9e5b3138e0c5eba5",
+      "targetLanguage": "as",
+      "translatedMeaning": "বতাহৰ দ্বাৰা তেওঁৰ প্ৰাণ হেৰুৱাই পেলাইছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "612a7edde2ac672d4d2ce9cd25b61d63ae5f90c05f49d911eb9e9fc34e1d6078",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভূত-প্রেত আৰু শৈৱ অদৃশ্য হৈ যোৱাৰ দৰে মহান।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "8c04dadf484c2a9ee981f3f18c22f2d14d4a31690d0fb537a0fc856f8944c8b9",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেতিয়া পৃথিৱীৰ ঈশ্বৰক প্ৰাণীৰ বিষয়ে বৰ্ণনা কৰা হ'ব।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "7cdebab741999b618a4dffd53f140952127c7de24b020769afbcf00e058a7f64",
+      "targetLanguage": "as",
+      "translatedMeaning": "নদী আৰু পৰ্বতমালাৰ প্ৰাদুৰ্ভাৱ এনেদৰে বৃদ্ধি পায়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "a7629869b090d7328ca6a2d91cab3e0bbe4a1a2d616aecef20e6e1c64f2918e5",
+      "targetLanguage": "as",
+      "translatedMeaning": "মানৱন্তৰসকলৰ সকলো কল্পকাহিনীৰ বৰ্ণনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "aec645de42365bec51093bc7905c4cf1fdb1af1c56371971e3b0fb605afa0f1f",
+      "targetLanguage": "as",
+      "translatedMeaning": "কীৰ্তনে ব্ৰহ্মক্ষত্ৰ আৰু ব্ৰহ্মৰ জন্মৰ প্ৰশংসা কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "14227556e8a3c8b4ed762668c8270e637361cd4f97e242921412866585c7fb9f",
+      "targetLanguage": "as",
+      "translatedMeaning": "অৱশ্যে, ব্ৰাহ্মণ সৃষ্টিৰ ৰাজহুৱা বৰ্ণনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "d82ee518775b1c7bf3d2b1dac0522e421f9d505658bb1b5dfc7db034687471f0",
+      "targetLanguage": "as",
+      "translatedMeaning": "অৱস্থাৰ পিছত ব্ৰহ্মাণ্ডৰ প্ৰকৃত জন্মৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "9f5fdd83a536fb722f3a6cf3016d2ae2143a9893d5faad009035e8bb181b1e84",
+      "targetLanguage": "as",
+      "translatedMeaning": "কল্পনাবোৰৰ ভিতৰত বাস কৰা লোকসকলে পৃথিৱীখন স্থাপন কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "298d5e332d7f0e844e6898b5da8cf69aafbbbc6516ad1347709fc80414aaacf4",
+      "targetLanguage": "as",
+      "translatedMeaning": "শোৱাৰ সময়ত আৰু প্ৰতিটো ঠাইতে পৃথিৱীখন ভাঙি পৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "8b12c551659d8e2e4aaf77ff09c25e5fbfa998fdfffc875b95c9a2d47ec900d3",
+      "targetLanguage": "as",
+      "translatedMeaning": "দৃশ্যঃ পুৰা আৰু বৰ্ণা আশ্ৰম বিভাগ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "dd981e076a8f7581c9dbd1964ee4d967ad7350891b19cce3ef42f586a55d50fd",
+      "targetLanguage": "as",
+      "translatedMeaning": "গছ-গছনিৰ ঘৰুৱা প্ৰতিষ্ঠানসমূহ ধ্বংস কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "04893172e789a26da50c102a2feabdb79e616a71353f3a41baad07bba428e8c9",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰিকল্পনাৰ ক্ষেত্ৰতে পৰিৱৰ্তন বহু পৰ্যায়ৰ হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "111542ac507e4a2fc1921ac7294b206383c85b48e95eea24498d39e96dcfab56",
+      "targetLanguage": "as",
+      "translatedMeaning": "স্বৰ্গ আৰু স্থানৰ বিভাজন হৈছে মৰ্তীসকলৰ পৃথিৱী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "7f3a8fa7e93355be055565668ba91c8b656cfa23f236b58c9d08d73a8d3f45ab",
+      "targetLanguage": "as",
+      "translatedMeaning": "গছ-গছনি আৰু বীৰুদাহৰ প্ৰশংসা কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "164d6beca3b43a6c7f2656e441a56bd4df149d8c0ac2e4b969f3be5e90beb749",
+      "targetLanguage": "as",
+      "translatedMeaning": "গছৰ পোক-পতংগবোৰে মৰ্তীসকলক আগুৰি ধৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "578d3b27406b436267b3389ae89fee60c220bbad69da0be42fb0cc696889faa8",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতা আৰু শৰীৰক দুটা শাৰীৰে আগুৰি আছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "83acb76c421ecdc693f59bb9dfe5af1a783dbf1eab27421a70fd00105a207d39",
+      "targetLanguage": "as",
+      "translatedMeaning": "আন্নাদিন আৰু তনু এজন শল্যচিকিৎসক আছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "0d14093498395c1a546a568a1ea0dc32301206720002da06e816b59134f1fc56",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰথমে সকলো শাস্ত্ৰৰ পুৰাণ ব্ৰহ্মই স্মৰণ কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "c3c589e53444796f622a6aaaffecc77cf01de10d0372812e7ca9008ebe5375fa",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰৱৰ্তী সময়ত, বেদবোৰ বক্ৰসকলৰ ওচৰলৈ স্থানান্তৰিত কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "17762146d15f509a7fe72b0e98ec1bd840ba24aa2f287c9c71f2fdea4bc54296",
+      "targetLanguage": "as",
+      "translatedMeaning": "অঙ্গ আৰু ধৰ্মশাস্ত্ৰত উপবাসৰ নিয়ম আছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "281856b737d27100540d5c894e666073b859a29e52f2791949bc7e661817c5d2",
+      "targetLanguage": "as",
+      "translatedMeaning": "জীৱ-জন্তু আৰু পুৰুষসকলে সম্ভৱপৰ বুলি বিশ্বাস কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "ea79ff98b1f675f0a87f91ccbbee9917b73b3992a4e1d6d041aebee110575f03",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৰু সংজ্ঞাটো হ'ল কল্পনা আৰু কল্পনাৰ অনুগ্ৰহ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "6c3c4e8d8c94a7060a38a77361f468a09eb1fd8f6dceb2e0b0fc068cec770815",
+      "targetLanguage": "as",
+      "translatedMeaning": "নটা স্বৰ্গ পুনৰ সৃষ্টি কৰা ব্ৰাহ্মণৰ বাবে বুদ্ধিমান।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "ee0b0c37db3032ce23480f286e4cb02e29f93ded311ec348ba0fdc1a32f3acd6",
+      "targetLanguage": "as",
+      "translatedMeaning": "তিনিজনতকৈও অধিক লোকে তেওঁক বুদ্ধিমানৰে কল্পনা কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "4c7b431fe50e9eb9acc0eb30273a3b41b98097316f73e426199a24ebac673433",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰাহ্মণ আৰু ধৰ্ম আদিৰ এক সংমিশ্ৰণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "bad9949fb078953c556f04fd190bd133c0b609cd7f9d5f68173b2e82517606fc",
+      "targetLanguage": "as",
+      "translatedMeaning": "বাৰজন সন্তান জন্ম দিয়া প্ৰজাসকলে পুনৰাবৃত্তি কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "83133afc87effb601b3b98afcb700b242e13bd26990c956318d0075184af0409",
+      "targetLanguage": "as",
+      "translatedMeaning": "কল্পনা কৰাৰ আগতে কোৱা হৈছিল যে দুৰ্দশা আৰু দুৰ্দশা আছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "d62810d50b66025a19fa4ffa254bc9504d127d8d430e7dd85b0b64dc690c4bc7",
+      "targetLanguage": "as",
+      "translatedMeaning": "তামামাত্ৰাৰ পৰা ব্ৰহ্মৰ ধৰ্ম সম্ভৱ হ \"ব পাৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "e4b2909418c4e9688e47af066cf2797582b662a5a8474c34611255323c16f9f6",
+      "targetLanguage": "as",
+      "translatedMeaning": "একেদৰে, দবাৰ সম্ভাৱনা আৰু তাৰ পিছত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "423130fbbbc571f3264e22f11d6c57d06c59fde458a923fb9a81503fc670cdea",
+      "targetLanguage": "as",
+      "translatedMeaning": "মৰমৰ ভৰোট্টানা ভৰি আৰু প্ৰসৱ কৰক",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "44352313e509e707448bf87c3e28cf118e3f65b547d3c0eb47d569f2c1d8742c",
+      "targetLanguage": "as",
+      "translatedMeaning": "জনসাধাৰণৰ প্ৰতি সন্মান জনোৱা ধৌত পাপৰ প্ৰচাৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "97a1b7d647f19cb8435a15f83e1f1458411026b198ed0aa158a1514af4c11cd5",
+      "targetLanguage": "as",
+      "translatedMeaning": "সোৱাদপূৰ্ণ পখিলাৰ দাঁতবোৰত কোমলতা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "7a9497c64fae45c61b62f1d1990a911ffb348bcb5a1ec57c348df4f6c954f9fc",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰসৱৰ সময়তও এগৰাকী দক্ষ ছোৱালীৰ প্ৰভাৱ পৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "4812bb46148ffd7f811a352566cd3863f548ede03791afbd0edcad5be484d9cc",
+      "targetLanguage": "as",
+      "translatedMeaning": "দাক্ষিণাত্যৰ ওপৰত আক্ৰমণ আৰম্ভ হোৱা মহাত্মাৰ প্ৰতি শ্ৰদ্ধাঞ্জলি জ্ঞাপন কৰে",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "2c29f802a15e76ebaa442486d184999b1f0e1bc92ca160023de22bcbc7c58beb",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধৰ্মৰ প্ৰশংসা কৰা স্বৰ্গ হৈছে সাত্বিকৰ আনন্দ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "84755ecc0cda76e8bf81adb7cff11b7af4d8ae2783eaa5e2e93e02c13c4788b3",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৰু ধৰ্মৰ হিংসাৰ এক শুভ লক্ষণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "992304ede07b17c6e89e5c077b32c58bf608cadd9b54846ec07def93f469c814",
+      "targetLanguage": "as",
+      "translatedMeaning": "মহেশ্বৰ আৰু সত্যই জনসাধাৰণৰ প্ৰশংসা লাভ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "877db37d607437f1cff68add3fef5f091cf89bbb6a5d9552529fa1685b16d7ce",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিফল বিশ্বব্ৰহ্মাণ্ডই পুনৰ একেধৰণৰ প্ৰশংসা লাভ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "68b8e712ce57e939edef8e8d803ac3988593a8f9c0a4449eb95ceec43ba8245b",
+      "targetLanguage": "as",
+      "translatedMeaning": "যোগ যোগ নিধিঃ প্ৰহ দ্বৈতৰ মুক্তিৰ বাবে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "d4d40f792a54eb60c5d77239a3f2c70ffba03ab82ca025f6753cef142a8d659f",
+      "targetLanguage": "as",
+      "translatedMeaning": "অৱতাৰ আৰু ৰুদ্ৰৰ মহান ভাগ্য একেই।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "5d4cb83e276a70075d1165d1bc01257902ef6403d0f687bbbf720a623ff58914",
+      "targetLanguage": "as",
+      "translatedMeaning": "ত্ৰিবেদিক কাহিনী আৰু সংলাপ দুয়োটাই সৰ্বশ্ৰেষ্ঠ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "efe7c2def72ac91519f4ef675ad4de3f1243a0ab848f01bba95ad29d889e9bb0",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰহ্মনাৰায়ণত য'ত স্তুতিগীতৰ প্ৰচাৰ কৰা হৈছিল",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "53152980552bcc25d9790877e4be4b598d51437c57b7fdaa4ed28bb8354da1ef",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশংসা কৰা দেৱতা ভগৱান শিৱ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "1253dc1ad8202eb2ff4094c5e621f205f237968652b006ec58b02c077d604c15",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰুদ্ৰাৰ ব্ৰাহ্মণ ৰত্নত মহাত্মাৰ আবিৰ্ভাৱ ঘটিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "146",
+      "sourceHash": "e2216238efd8d113c83335295925a40077bb2027f418e48100ff69bb0ff5d56e",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰাতিৰ আহাৰৰ দৰে ৰচনা আৰু নাম আৰু উদ্দেশ্য।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "147",
+      "sourceHash": "51cd8a3e62d5b19d59c967bde8cd97ec255655ab0c5dd6a487d09b43cc517db8",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰুদ্ৰাদেনীয়ে নিজৰ নাম হেষ্টত ৰখাৰ দৰে স্বতঃস্ফূৰ্ত হৈ পৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "148",
+      "sourceHash": "f8c482539f4808a6f853418fb49018ac3b5c29d4516fe12de83e566c1a9b4aea",
+      "targetLanguage": "as",
+      "translatedMeaning": "থায়াৰ্ব্যৰ প্ৰতিলিপিৰ দৰে, ত্ৰি-পৃথিৱী সাধাৰণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "149",
+      "sourceHash": "aaae86261083485d9ab86f40aca7f07013000ce740d905884e2e7df96db6fb40",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভৰিগুৱাৰী আৰু বনৰীয়া প্ৰজাতিৰ বৰ্ণনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "150",
+      "sourceHash": "5193df9e045a3dafa4507a675f4a11d2472b5d26438fd1ac772a9ca3d9a6b340",
+      "targetLanguage": "as",
+      "translatedMeaning": "বশিষ্ঠ আৰু ব্ৰহ্মৰেশ্বৰ্যৰ গোত্ৰা নিৰ্মাণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "151",
+      "sourceHash": "2d95b4caa42da323a7ee5cfac7626f3eae794c0485475a2fcfbe3ecfaf5d1ef3",
+      "targetLanguage": "as",
+      "translatedMeaning": "অগ্নিকুণ্ডৰ জনসাধাৰণৰ প্ৰতি শ্ৰদ্ধাঞ্জলি স্বাহাত উদযাপন কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "152",
+      "sourceHash": "0260a11a779f271585a33e40039f96fde6cd4d794724e33d492415f09bdfe0ee",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিতৃসকলে তেওঁলোকৰ দুটা প্ৰকাৰৰ আত্মপ্ৰকাশ কৰাৰ পিছত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "153",
+      "sourceHash": "28a9900d1320c343206dc1cf269349d2adfe8d1053e7402e19cd90c6bda29136",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিতৃবংশৰ প্ৰাৰ্থনা আৰু প্ৰশংসা মহেশ্বৰৰ পৰা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "154",
+      "sourceHash": "94927ea1fc13fb83144bfa53e36cc1319f5e45b6114b12d9c6a140133bbe6fe9",
+      "targetLanguage": "as",
+      "translatedMeaning": "দক্ষজনৰ অভিশাপ সত্য আৰু ভগৱানৰ ওপৰত নিৰ্ভৰ কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "155",
+      "sourceHash": "669854b76491d4c555df68fc3760ff9d6e3d18d3301d3fd84a51513b60390114",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰতিশপ্ত হৈছে ৰুদ্ৰৰৰ প্ৰতিভাশালী কৰ্ম।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "156",
+      "sourceHash": "f5aac1d538c0581fc8e46616490c2c1f29c3e1340afae4055cca2a107154e26a",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰতিৰোধ আৰু শত্ৰুতাৰ প্ৰশংসা কৰা হয় য'ত ই সম্প্ৰসাৰিত হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "157",
+      "sourceHash": "536225376d031d476b03adb25b06357226699d0fafbdbd53654632588607aa26",
+      "targetLanguage": "as",
+      "translatedMeaning": "সেইবোৰ নিওগো দ্বীপ আৰু দেশসমূহৰ পৰা পৃথক কৰা হৈছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "158",
+      "sourceHash": "69e4f52a82e2e56be44fba8214db3bace72f339cb47f4dc9667ad7afbac79130",
+      "targetLanguage": "as",
+      "translatedMeaning": "স্বৰ্গীয় স্বৰ্গৰ পৰা আৰম্ভ কৰি স্বৰ্গীয় স্বৰ্গীয় স্বৰ্গীয় স্বৰ্গীয় স্বৰ্গীয় স্বৰ্গীয় স্বৰ্গীয় স্বৰ্গীয় স্বৰ্গ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "159",
+      "sourceHash": "49f0294cf98220dbeb7e8d82b8d4f0ec7ac3b4ac3e4807d38490da3d34e8240f",
+      "targetLanguage": "as",
+      "translatedMeaning": "কোৱা হ \"ল নাভেৰিন আৰু ৰাজমিস্ত্ৰ মহান।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "160",
+      "sourceHash": "6e477f6ba5ecef54a011520a8b4dc361afe353af969d46a9cb289029069a9952",
+      "targetLanguage": "as",
+      "translatedMeaning": "দ্বীপ আৰু সাগৰ আৰু পৰ্বতৰ প্ৰশংসা কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "161",
+      "sourceHash": "d9770c5abed1b1d60db6eea10965f367191964cefc74f3043cdd7378b23bfdc3",
+      "targetLanguage": "as",
+      "translatedMeaning": "বৰষুণ, নদী আৰু ইয়াৰ পাৰ্থক্য সকলো।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "162",
+      "sourceHash": "8259d562650e4cd3349c753b32b20222b058d0ff9d16a6afb4a9ad7864a52347",
+      "targetLanguage": "as",
+      "translatedMeaning": "দ্বীপসমূহৰ মাজত থকা পাৰ্থক্যসমূহ হ \"ল হাজাৰ আৰু সাতটা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "163",
+      "sourceHash": "113c8528d98eeb23e26eeee9a4a48c501c3bd2ac327d4e737ed4779e3f185a29",
+      "targetLanguage": "as",
+      "translatedMeaning": "জাম্বু দ্বীপপুঞ্জৰ সাগৰৰ লগতে সম্প্ৰসাৰিত মণ্ডলসমূহ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "164",
+      "sourceHash": "921cf67d300d0595793692b55ff5a691c936739fd7e0f3a1ac595ea26da1f137",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰমাণটো পৰ্বতমালাৰ সৈতে পৰিকল্পনাৰ দ্বাৰা প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "165",
+      "sourceHash": "c6d037f5d485253bddb4aa64e02af46ce38c44ddb8329f8d26a823f6793f8f88",
+      "targetLanguage": "as",
+      "translatedMeaning": "বৰফৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিমবাহৰ পৰা ওলোৱা হিম",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "166",
+      "sourceHash": "c6b7b7aff0a9b00d82e12ef48d2d7e2b0786eac6cf0c4ff885f72cf0a9b9e177",
+      "targetLanguage": "as",
+      "translatedMeaning": "নীলা, বগা আৰু শৃংগবোৰে বছৰৰ পৰ্বতমালাৰ প্ৰশংসা কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "167",
+      "sourceHash": "0eeddb7334652bee06a8950012752bf99e34f23825dd03bbb8b4aeae746e805d",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁলোকৰ পিছৰ দুৱাৰবোৰ ওপৰলৈ উঠাৰ সময়ত বহল হৈ পৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "168",
+      "sourceHash": "2b58033d189c3465558780e8f3459175996012410513dae0e3e3619721239808",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াত বাস কৰা লোকসকল আৰু পৰিকল্পনা গ্ৰাহকসকলৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "169",
+      "sourceHash": "cd2f0ceb23eec47970edee1480d97c03ab8bcc1ef100b1b43157ff419cbddc16",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভাৰতৰ বছৰবোৰ নদীৰ দ্বাৰা পাহাৰলৈ বৈ গৈছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "170",
+      "sourceHash": "6322265eac03f2da11e806747913af022f7744d65a660d4f7884d4c79616e143",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভৱিষ্যতৰ পৰা আহৰণ কৰা গতিবিধিৰ পৰিৱৰ্তন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "171",
+      "sourceHash": "7adf6b22964a847969e687ce25fc3cf01f0424e3f70dc2300457b5d63ff16e60",
+      "targetLanguage": "as",
+      "translatedMeaning": "জাম্বু দ্বীপপুঞ্জ সাগৰৰ দ্বাৰা সাতটা ভাগত বিভক্ত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "172",
+      "sourceHash": "373d722a093edd289934a20a719250b90376070079edd54c1b2e3d80cb221073",
+      "targetLanguage": "as",
+      "translatedMeaning": "তাৰ পিছত, পৃথিৱী আৰু পৃথিৱীৰ প্ৰায় সকলো ঠাইতে প্ৰদৰ্শন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "173",
+      "sourceHash": "7bc78d6b9af4ce0de0572778ab587192ff827efaeb48a75d0ab59f467ab93871",
+      "targetLanguage": "as",
+      "translatedMeaning": "কণীৰ ভিতৰত থকা লোকসকল আৰু সাতটা দ্বীপৰ মেদিনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "174",
+      "sourceHash": "5131ee29dbaf05bba5c0cf88e75bab2a3eab0657555ab6b6d3cd9ba830c3c9ed",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভাৰণ আৰু প্ৰাকৃতৰ সৈতে ভূৰ্দয় আৰু কীর্তন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "175",
+      "sourceHash": "fca2182f7fd6289d790b9acbfea576ff87df7d6c7f2518c1289e60794f0e2e14",
+      "targetLanguage": "as",
+      "translatedMeaning": "এই সকলোবোৰৰ প্ৰাথমিকতা হ \"ল পৰিমাণৰ এক নিৰ্দিষ্টতা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "176",
+      "sourceHash": "ea69fc5f73fb33776d017b71eeff71ca7ff28d043b28b57fb5c68a18ac50fea5",
+      "targetLanguage": "as",
+      "translatedMeaning": "সৰু আৰু সৰু শব্দৰে প্ৰদৰ্শন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "177",
+      "sourceHash": "824c9f84acf76c4f15cbebbba0aaafa79ca65b0402115d16c6668e7dc2e379ee",
+      "targetLanguage": "as",
+      "translatedMeaning": "সূৰ্যৰ চন্দ্ৰত বাস কৰা লোকসকল পৃথিৱীৰ ওচৰলৈ যোৱাৰ পিছত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "178",
+      "sourceHash": "8f25a147eff170789717320c81d6ae9f25ef4c7e93a6f439fae6110820618463",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰমাণ পৰিকল্পনা আৰু সম্প্ৰদায়ৰ অনুৰাগীসকলৰ দ্বাৰা",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "179",
+      "sourceHash": "0fea88f59283e4e59c48d42e7cc4e4a76c352ac6b19bbf8f4cd80e1b39e9c69a",
+      "targetLanguage": "as",
+      "translatedMeaning": "মহেন্দ্ৰদেৱীৰ সমাৱেশ পুৱাত মানসোত্ৰত অনুষ্ঠিত হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "180",
+      "sourceHash": "7e35be3622eb6a78aacc63fee4cd1753288c80f41ac06d25bb92b66cc69a2caa",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৰু ইমান ওপৰলৈ যোৱাটো স্বৰ্গৰ সময়ত হোৱাৰ দৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "181",
+      "sourceHash": "3d4196dcf9f5ad47ca9bd821089c03d0de6b077f8c6acef6e5b2e2297cfd649b",
+      "targetLanguage": "as",
+      "translatedMeaning": "নাগবীথ আৰু জীৱ-জন্তুৰ বৈশিষ্ট্যবোৰ পুনৰুদ্ধাৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "182",
+      "sourceHash": "8e75ac1a1f62143814a441876eed0a1fc075359b2f266010894da32631322818",
+      "targetLanguage": "as",
+      "translatedMeaning": "কাঠ আৰু জিলাসমূহত বাস কৰা লোকসকলৰ পৰিকল্পনাৰ দ্বাৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "183",
+      "sourceHash": "8f3f7a2e44d1863b609c552a03672d96750d59937915796a9a9f5a0867ef46a8",
+      "targetLanguage": "as",
+      "translatedMeaning": "স্থানীয় পৃথিৱীৰ সন্ধিয়া বিষুৱ হৈ পৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "184",
+      "sourceHash": "263ac96a60c62334ed0fed33614ebbece33528cd122379ecb8d083649e8c7312",
+      "targetLanguage": "as",
+      "translatedMeaning": "চতুৰ্থাংশত থকা লোকপালসকলৰ প্ৰাৰ্থনা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "185",
+      "sourceHash": "2a9b4abcf00c9682df473aba0624acccdad44d0a2e3b62ac719ea4de7fd2d5f7",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিতৃ-মাতৃ আৰু দেৱতাসকলৰ পৰম্পৰা দক্ষিণ আৰু উত্তৰ দিশৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "186",
+      "sourceHash": "b9ad16d23c7250f3e0f1d4c27c1c81ce56362d6aeed39d171d442f9b60a9425a",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰিয়ালৰ পৰ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "187",
+      "sourceHash": "770b138850892eab078fe179e190eb0eb7aaa028e93ef610606665e28aea5e0e",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিষ্ণুধৰ্মদেৱে উল্লেখ কৰা আৰু পৰিৱেশন কৰা শব্দটো।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "188",
+      "sourceHash": "282a0e551a478ca136c6ddc73c788472a583f79bda2067f8d6a4707abaf01188",
+      "targetLanguage": "as",
+      "translatedMeaning": "সূৰ্যৰ চন্দ্ৰ আৰু গ্ৰহসমূহৰ পোহৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "189",
+      "sourceHash": "527df330a23a4cbb38cf468994a7bb959b79db834a8d23f8e785ee5410a525ef",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধৰ্মশক্তি আৰু জনসাধাৰণৰ শুভেচ্ছাৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "190",
+      "sourceHash": "df7ad287e6da557f0c209b275f0c7a84a736818c38d1fa334c130ffa5f7f0df6",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰাহ্মণৰ দ্বাৰা সৃষ্টি কৰা সূৰ্যটোৱেই অৰ্থগত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "191",
+      "sourceHash": "18aed684edd17c5b7e7e2ed6f221732f70419e3ada08a88fc595eb106b13089f",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভগৱানৰ প্ৰশংসা কৰা হয় যাৰ দ্বাৰা প্ৰসাৰিত হোৱা দেৱী নিজেই হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "192",
+      "sourceHash": "2513df2c1d5779cfe7f7d48752609b97b60d90881e1b47e98b704da886338ecd",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰথৰ ওপৰত থকা দেৱায়ৰাদিত্যৰ ঋষিৰ দ্বাৰা তেওঁৰ প্ৰশংসা কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "193",
+      "sourceHash": "b405ede07af879bb0003fecee570cd29ee55b5761d9fb06637a7c2df5c764980",
+      "targetLanguage": "as",
+      "translatedMeaning": "গ্ৰাম্য চৰকাৰসমূহৰ ভিতৰত আছিল গণ্ডাৰভাৰাইপাৰা আৰু গ্ৰাম্য চৰকাৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "194",
+      "sourceHash": "4617e0eaf25578e5c4f3118464e56580d5f1baeee2ec140bc191f3c24a5393df",
+      "targetLanguage": "as",
+      "translatedMeaning": "আপোনাৰ সৰ্বশ্ৰেষ্ঠ শ্ৰেণী আৰু প্ৰশংসা কৰা ৰথবাদ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "195",
+      "sourceHash": "beffd0c135f98de511b4571b66ff0ff5a86971ab39b8ca84954b83f30b14b707",
+      "targetLanguage": "as",
+      "translatedMeaning": "বৃদ্ধি আৰু হ্ৰাসৰ সৈতে, সুন্দৰ প্ৰদৰ্শনত সূৰ্য্যৰ পোহৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "196",
+      "sourceHash": "436b88142c942616c94ec84360804c5465d5a37dbf834d139a2d2eb86c1a29f7",
+      "targetLanguage": "as",
+      "translatedMeaning": "সূৰ্যৰ পোহৰত হোৱা প্ৰদৰ্শনৰ প্ৰদৰ্শন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "197",
+      "sourceHash": "f17620daecff2a34e89137c4c77dd62fc71054381b433af3329e0f9be667f43c",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশংসা কৰা হয় শিশু আৰু পুত্ৰ, যাৰ মুখত এটা খুঁটা থাকে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "198",
+      "sourceHash": "016d5211c7b9a223886008d05d727604160feb519eed9d548b1ca6dfc199a50c",
+      "targetLanguage": "as",
+      "translatedMeaning": "তৰাৰ ৰূপবোৰ সকলো তৰাৰ সৈতে গ্ৰহ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "199",
+      "sourceHash": "d3002b0169967230f16e8305c562b777da3f7e22805920518710dea25329d479",
+      "targetLanguage": "as",
+      "translatedMeaning": "মন্দিৰ য'ত দেৱতাসকলৰ পুণ্যকৰ্মীসকলৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "200",
+      "sourceHash": "2f8e1efdb4befade9481ef16a159a997cfb2592bc31ce7a35014e08ae6256880",
+      "targetLanguage": "as",
+      "translatedMeaning": "সূৰ্য আৰু সূৰ্যৰ পোহৰত বছৰটো ঠাণ্ডা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "201",
+      "sourceHash": "1d9adf9784fda512697e628fdff62a150bb9e35fb162641963dc731a63dbadd7",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰৱেশ আৰু প্ৰৱেশৰ অৰ্থ হৈছে ৰশ্মিৰ নামেৰে কৰ্ম।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "202",
+      "sourceHash": "8ccd8643a62686c911dff660b2be904eef52560ab6bc86e800a096b2e7e24e75",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰিমাণগত গতি চক্ৰত গ্ৰহবোৰৰ সূৰ্য্যৰ সংৰক্ষণৰ পৰা",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "203",
+      "sourceHash": "739d436540e19345fde78dcfb37d017c30c8e44f5f46d51e30d7c5b773147bc5",
+      "targetLanguage": "as",
+      "translatedMeaning": "যেনে চাশুৰ বিষৰ পৰা লাভ কৰা সাঁভোৰ ডিঙি নীলা হৈ পৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "204",
+      "sourceHash": "508341f87975a30bc5726ac4b0435aa01100aadd6d3d236485ab22d16d532510",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰহ্মপ্ৰসাদৰ পৰা অহা জন্তুবোৰে দুখ অনুভৱ কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "205",
+      "sourceHash": "1fc94f0373846188d1e6e4dbdad20ca706f7b81bb4a326417fa5b303f58c4638",
+      "targetLanguage": "as",
+      "translatedMeaning": "সুৰাইৰিষ্ণুৰ প্ৰশংসা কৰা দেৱতা মহেশ্বৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "206",
+      "sourceHash": "c231fb8c6a01a2f325e147146e7c1a5274620f44ead19d998f241915508a78a5",
+      "targetLanguage": "as",
+      "translatedMeaning": "যৌন কাহিনী পুৱে সৰ্ব পাপপ্ৰণশীনী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "207",
+      "sourceHash": "f0f64e5de27cf02926d23f2f99140463df722abc64ba1ae92dc7777faf25bc56",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৃথিৱীৰ ৰূপৰ পৰা প্ৰধান হোৱাৰ পৰিণামটো আচৰিত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "208",
+      "sourceHash": "1bdfc564fc552fbf5b4f3e156a886bf948a9d62fb1c9cba54b5a2fd1f2d43548",
+      "targetLanguage": "as",
+      "translatedMeaning": "পূৰ্বৰ দ্বীপটোৰ মহান প্ৰদৰ্শন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "209",
+      "sourceHash": "d8a6d458e2a425baf7e74e023debe6c24e9ad773e54e6e4283e21bf7198627e9",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিতৃসকলে চামৰাৰ দৰে দুই প্ৰকাৰৰ তৰোৱাল ব্যৱহাৰ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "210",
+      "sourceHash": "7f97156a8d29a06f28d5c618995653964dfbbc05a718408d2f679630f413cd61",
+      "targetLanguage": "as",
+      "translatedMeaning": "তাৰ পিছত, উৎসৱবোৰ উদযাপন কৰা হয়, আৰু সেই সকলোবোৰ পৰিৱেশন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "211",
+      "sourceHash": "fcbcccffea3a9bcf96673411a9a90604ebbc9ce1c52d546e9e9a25892837eaae",
+      "targetLanguage": "as",
+      "translatedMeaning": "স্বৰ্গই পৃথিৱী আৰু পৃথিৱীৰ পৰা আহৰণ কৰিব পাৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "212",
+      "sourceHash": "35ef0b0d28935f61d064633188b43041add5f6555c35094519896ae615211a04",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিতৃসকলৰ দ্বাৰা দুটা ধৰণৰ শ্ৰদ্ধাৰ দ্বাৰা গ্ৰহণ কৰা অনুগ্ৰহ মহান।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "213",
+      "sourceHash": "aa9c5e7c824149eded0af8223dbee77a2db9414c457014d40bf544cfd9af592f",
+      "targetLanguage": "as",
+      "translatedMeaning": "যুগৰ সংখ্যা আৰু প্ৰমাণ আৰু প্ৰশংসাৰ বাবে যুগ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "214",
+      "sourceHash": "a589a7c66f7539d6b4d168c88ab2ef86bb12de724d753b9702bdfb90d45465b4",
+      "targetLanguage": "as",
+      "translatedMeaning": "ত্ৰয়োদশ যুগত চাপৰ চাপৰ দ্বাৰা প্ৰসাৰিত কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "215",
+      "sourceHash": "2864fe440b7cb02ffd57334829613c7e56baf32e42606712063f2269c8f9ad23",
+      "targetLanguage": "as",
+      "translatedMeaning": "বৰ্ণনা আৰু সংখ্যা আৰম্ভ কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "216",
+      "sourceHash": "f8fa16b5fe112c7cb303339063f22d7a6ae94a12455ce55bc01ad544ea643a20",
+      "targetLanguage": "as",
+      "translatedMeaning": "বৰ্ণনা আৰু পৰামৰ্শসমূহৰ প্ৰতিষ্ঠানিক পৰিৱৰ্তন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "217",
+      "sourceHash": "0704d27f11195da2118fb92fbea4c6c7b3d20f968957affa83c3ad9c8f3e50de",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশংসা কৰা প্ৰাৰ্থনা আৰু কথোপকথন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "218",
+      "sourceHash": "1a46e558bce813973cdf1cc2247f44387daf2d96b27693b38aef967748efe7fd",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰসীসকলৰ সৈতে সম্পৰ্ক পুনৰ গঠন কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "219",
+      "sourceHash": "20d8e95ffb35de9a26c2e48cddfca1bc9438222b42694d5d6b3b39e4f93efd94",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশ্ন আৰু অপব্যৱহাৰক আত্ম-নিৰ্ভৰশীল বুলি গণ্য কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "220",
+      "sourceHash": "ea3e6b0fc47775037c8d60d48a3a9d3bc79ef7a9be4a80dbfbd5c886895b8575",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশংসা অনুগ্ৰহ আৰু যুগৰ সৃষ্টি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "221",
+      "sourceHash": "0ab5c772d41ce22f0b776d28acad1eaa22cae94b752b2a8b45246bc571f9f304",
+      "targetLanguage": "as",
+      "translatedMeaning": "দুৱাৰৰ কলাৰ ওপৰত এক চমু বিৱৰণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "222",
+      "sourceHash": "a35863ba09e61b9dabd4e74db168d975c1bf5b6b7bfbe1500d7b80726e5c471f",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতা আৰু দেৱতাৰ প্ৰমাণ যুগ যুগ ধৰি আছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "223",
+      "sourceHash": "4712a3f35b907540796f0b08c617b620beb51935c8c9b6510cf7e6b1eb625337",
+      "targetLanguage": "as",
+      "translatedMeaning": "যুগ যুগৰ সামৰ্থ্যৰ পৰা বিপ্লৱী যুৱক-যুৱতীসকলৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "224",
+      "sourceHash": "4b7f26227d923fcc3d58f6801a299e28f278dc38123fb341aa8d6275c6f32095",
+      "targetLanguage": "as",
+      "translatedMeaning": "শালীনতা আৰু পৰামৰ্শ আৰু প্ৰচলনৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "225",
+      "sourceHash": "f6c0be060393cd2bb2b6a82c502a28a51ef5d8948a9dbdb847bfdb90db0e6775",
+      "targetLanguage": "as",
+      "translatedMeaning": "বেদ আৰু অন্যান্য মন্ত্ৰৰ প্ৰশংসা কৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "226",
+      "sourceHash": "a652095b33b9d48b5d74a7fb43811da3d65b039b387fd9e165fdc7c7a2f44ef5",
+      "targetLanguage": "as",
+      "translatedMeaning": "শাখা আৰু আয়তন বেদ ব্যাসৰ শব্দ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "227",
+      "sourceHash": "14f5510a02a4b54bed051950ca218571d226e99b15c5114ba1e619181db45d92",
+      "targetLanguage": "as",
+      "translatedMeaning": "মানৱন্তৰসকলক ধ্বংস কৰা আৰু ধ্বংস কৰাটো সম্ভৱ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "228",
+      "sourceHash": "d34c6d47cd9dbca7dc6c7e614309c16acdf58191c347255f72b3940b79640fb1",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতা আৰু প্ৰাণীৰ হৃদয় আৰু পিতৃসকলৰ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "229",
+      "sourceHash": "571e27ea0d7998e9269333e20167128f0a355d1278002d71e3bf28452a0ceec4",
+      "targetLanguage": "as",
+      "translatedMeaning": "কোনো সম্প্ৰসাৰিত আৰু ব্যতিক্ৰমী সংমিশ্ৰণ কৰিব নোৱাৰি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "230",
+      "sourceHash": "8325b246ba8982ed76353c106251403fcf534be93009d5665c9bf8c8c050e537",
+      "targetLanguage": "as",
+      "translatedMeaning": "মানৱতাৰ আৰু সংখ্যাবোৰ মানুহে প্ৰশংসা কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "231",
+      "sourceHash": "7e8b14f8415ab1592d4820f470b2618ff70abbab3f141687007c64fa62d9c5f5",
+      "targetLanguage": "as",
+      "translatedMeaning": "মানৱন্তৰ আৰু আমাৰ সকলোৰে ঈশ্বৰৰ বৈশিষ্ট্য।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "232",
+      "sourceHash": "d2bca6291a0b00a5a77b9d0b2c3f2a9083fe84b3b427b45be93addab3aa87eab",
+      "targetLanguage": "as",
+      "translatedMeaning": "অতীত আৰু বৰ্তমানৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "233",
+      "sourceHash": "787497b9a54cddd615003508518b37a458dd34f5b97dec6494edaffe7b810f52",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৰু মানৱ আৰু অন্তৰৰ প্ৰতিৰোধৰ বৈশিষ্ট্য।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "234",
+      "sourceHash": "d215b77a3de09b19f260a4217f72cc340eca570e45e31e23ace7563ffb276b93",
+      "targetLanguage": "as",
+      "translatedMeaning": "অতীত আৰু অতীতৰ লোকসকলৰ মতে তেওঁলোক নিজৰ ভিতৰত আছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "235",
+      "sourceHash": "0bb940d5f9f56a5fb3490d7308cbe92cf54927d59f52d5fba7161b34c5b4daf9",
+      "targetLanguage": "as",
+      "translatedMeaning": "তিনিটা মানৱন্তৰ আৰু শৈৱ কালৰ জ্ঞানৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "236",
+      "sourceHash": "acbf9c1216c76d07ca31b3c7009935383abd1e32d7a8a2d6e0948b419e83c1b1",
+      "targetLanguage": "as",
+      "translatedMeaning": "মানৱন্তৰত দেৱতা আৰু প্ৰজেশৰ কিৰ্তন",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "237",
+      "sourceHash": "de4f36f104b83f44c00429b1cd7dbb01ec82bda33e5b08b06ef488c51c21e2ba",
+      "targetLanguage": "as",
+      "translatedMeaning": "দক্ষৰ দুগৰাকী প্ৰিয় দুগৰাকীৰ সন্তান আছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "238",
+      "sourceHash": "486b7e23af105bd7d6cd0b1411c8e56fc088aaf5bb1bfe05d22363aa2bba25a9",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰহ্মৰ জন্ম আৰু সোঁফালে মন্থৰতা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "239",
+      "sourceHash": "7ae99f73105da0578b51ce97c318997e375653a3f5f906ecd62465ce7df710cb",
+      "targetLanguage": "as",
+      "translatedMeaning": "স্বৰ্ণ আৰু ৰাতিৰ প্ৰতি শ্ৰদ্ধাঞ্জলি জ্ঞাপন কৰা হয় আৰু মন আৰু মেৰুদণ্ডৰ ওপৰত নিৰ্ভৰ কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "240",
+      "sourceHash": "87889fae146841466c7447565900b567dcfa0f0080627dff601480c2c005a7bb",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধূসৰ সৰিয়হৰ ভৰিৰ ৰাজহুৱা বৰ্ণনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "241",
+      "sourceHash": "767d16dd252b63fcb515bd502badb2a66644d285133b42195fc8d752109798ad",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰব্ৰজনকাৰী আৰু প্ৰব্ৰজনকাৰীৰ দ্বাৰা ভূমিৰ ওপৰেৰে প্ৰচাৰ কৰা",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "242",
+      "sourceHash": "5313a562d613c7b936f3e2562b31cf06697986f37b578f3f63093e3b0fed7e63",
+      "targetLanguage": "as",
+      "translatedMeaning": "চৰিত্ৰৰ ধন আৰু শৈৱ বংশৰ বিশেষণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "243",
+      "sourceHash": "31b16ffdf51cce3e9ecbcad92a8d6de26d1303c55aa7dcf81835f771ae8afff1",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰাহ্মণসকলৰ পূৰ্বৰে পৰাই বসুন্দ্ৰাই গাখীৰ খাইছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "244",
+      "sourceHash": "f63bca5b735df1495808b6360f0f6787ce2e68c3094d2fa42d574853c4ef215f",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰায় দহজন প্ৰব্ৰজনকাৰীৰ বাবে মৰিছাৰ প্রজাপতি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "245",
+      "sourceHash": "b0d896ed61a1e8a034e56357165752a19848a39fc0740ddd38fb82989619468c",
+      "targetLanguage": "as",
+      "translatedMeaning": "দক্ষৰ প্ৰশংসা কৰা হয় আৰু সোমসংশৰ দ্বাৰা জন্ম হ্ৰাস কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "246",
+      "sourceHash": "f4374b47dc2abb23eec517652e92e1dddb8f715b859ac69e9cd6d60efb383ad4",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভূত আৰু মহেন্দ্ৰৰ প্ৰতিভাৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "247",
+      "sourceHash": "06b917399eb9956e1d964aa15b0de53071f9b4bf1f3ef2bfeedd2bd1f89214ee",
+      "targetLanguage": "as",
+      "translatedMeaning": "মনোৰঞ্জনবোৰে কাহিনীবোৰৰ ওপৰত গুৰুত্ব আৰোপ কৰিব।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "248",
+      "sourceHash": "968e867bd20b5b33f4bca8e4c6cade8f76edc300f6191dcae6f4bf63994cf0e7",
+      "targetLanguage": "as",
+      "translatedMeaning": "বৈচিত্ৰ্য আৰু মনোভাৱৰ প্ৰতি শ্ৰদ্ধাঞ্জলি জ্ঞাপন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "249",
+      "sourceHash": "039798daa49e3639844120aacb91c92be27b2dbdd8e31f4c9c0bafe5feef6148",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতাৰ মহাশয়ক উৎসৰ্গা কৰাৰ বাবে ভৰিৰে ভৰি ফুৰোৱা",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "250",
+      "sourceHash": "50c1fca0457e38bcb5751d83882cb5d3530cf770e010cd15be50b2b113eeb999",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰহ্মাণ্ড আৰু ব্ৰহ্মাণ্ড আদিৰ দ্বাৰা প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "251",
+      "sourceHash": "91231fd8c62a68493619204a7dbfc075c2117029f118061ecf3e3b6ebd8bdc01",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰত্যাৱৰ্তনৰ সময়ত জনসাধাৰণৰ বাবে শুভ কামনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "252",
+      "sourceHash": "ff7eb41f882ed9ba56657ae97e2ed1839398df9d840ea7e18c63af974ef40fe0",
+      "targetLanguage": "as",
+      "translatedMeaning": "দক্ষক দুটা ধ্যানৰ মাজত প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "253",
+      "sourceHash": "bc441f9adb86fae29860ea2b23128657677d4f724d2ea9ef4d6fc10dab24759a",
+      "targetLanguage": "as",
+      "translatedMeaning": "নৰদাৰ প্ৰিয় সন্তসকল হৈছে দক্ষ পুত্ৰসকল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "254",
+      "sourceHash": "4c1da4fc4a4a165614c2cf9709ddf17e11895cb50d757c61bcda170859d8a98e",
+      "targetLanguage": "as",
+      "translatedMeaning": "নশ্বয়ৰ অভিশাপৰ বাবে আত্মাটোৱে ব্ৰহ্মক শুবলৈ দিয়ে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "255",
+      "sourceHash": "4e149649c186cc6c6179778bd319baca026eeba61bd834d6e393d4f3c672d008",
+      "targetLanguage": "as",
+      "translatedMeaning": "এই ছোৱালীকেইগৰাকী অতি দক্ষ আৰু তেওঁলোকৰ ওপৰত নিৰ্ভৰশীল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "256",
+      "sourceHash": "2714be24535a544e7751da831f371a91d26999be82e89ffac45e1eb67a70bd57",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধৰ্ম সৰ্গ আৰু কাশ্যপৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "257",
+      "sourceHash": "06236d44c5a3b78a34df0cf415871d68d661ff07f6ea614a6088f24117084b77",
+      "targetLanguage": "as",
+      "translatedMeaning": "সেয়েহে, ব্ৰহ্ম আৰু বিষ্ণুৰ ওপৰত নিৰ্ভৰ কৰা লোকসকল আৰু আপোনাৰ ওপৰত নিৰ্ভৰ কৰা লোকসকল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "258",
+      "sourceHash": "0ad7676444efdac72bebd1c788a698f4a1361079cd152089ff028ef2ffb6d97b",
+      "targetLanguage": "as",
+      "translatedMeaning": "একতা আৰু পৃথকীকৰণ আৰু বিশেষত্বৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "259",
+      "sourceHash": "de708cec9c8b9e3aee6c63a8a8d962bc94913bd3cc1ab3088c6c2000b08b36ac",
+      "targetLanguage": "as",
+      "translatedMeaning": "ঈশ্বৰে নিজকে শাপিত কৰাৰ দৰে ঈশ্বৰে নিজকে শাপিত কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "260",
+      "sourceHash": "56037f9780185402567b3c088e1be9794819034f41a56a7c0f34b87f5ff81ba5",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতাসকলক মৰিবলৈ দিয়া হ \"ব পাৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "261",
+      "sourceHash": "ae515b406ca1f34840179d99deb96f7ffd1b2b9f7c5abedf06e9fe0ad95fecd2",
+      "targetLanguage": "as",
+      "translatedMeaning": "মাৰুথাঞ্চত সাত সপ্তাহ উদযাপন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "262",
+      "sourceHash": "d2dcac779b889e87df161a4fef4bee40a546c1aeb8b1d737b7806b160c1c6989",
+      "targetLanguage": "as",
+      "translatedMeaning": "ঈশ্বৰক পিতৃৰ বাক্যৰ দ্বাৰা বায়ুৰ চাপৰ দ্বাৰা পৰিপূৰক কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "263",
+      "sourceHash": "48b37f6b829073f7909e97a8e64aad74525c97ce27a766b0df7352d6ccb49ab5",
+      "targetLanguage": "as",
+      "translatedMeaning": "দৈত্য আৰু দানৱ গণ্ডাৰভৰোৰা ৰক্ষা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "264",
+      "sourceHash": "7d7559858a32b331a69f8807e8d06b1a84d62310b5fadfdbb805c3765d89dae7",
+      "targetLanguage": "as",
+      "translatedMeaning": "সৰ্বশ্ৰেষ্ঠ ভেঁকুৰৰ জীৱ-জন্তুৰ চৰাই।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "265",
+      "sourceHash": "997e05d7e2ba765998a0222f91f486f9abae2463a1121ae4466d6f906b6f3b36",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰাৰম্ভিক আৰু পিছৰ স্তৰবোৰ বহু স্তৰত প্ৰদৰ্শন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "266",
+      "sourceHash": "82b1231fbd4d08720b3b75b290d7779d2d9ab1b75a84c168cbfff5d1d9cedb37",
+      "targetLanguage": "as",
+      "translatedMeaning": "সাগৰৰ সৈতে সংযুক্ত এটা জন্মগ্ৰহণ কৰা হাতী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "267",
+      "sourceHash": "c6c458f92cc52e65a6705ecb7c1a20fc912445521f3882ce057b5cb11de964af",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰস্তুত কৰা সামগ্ৰী আৰু প্ৰস্তুত কৰা সামগ্ৰী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "268",
+      "sourceHash": "4bf67ad8dbbb319f4ba62adad35e25dbc37198960704b0fbd3f34b9f7f0a5b5f",
+      "targetLanguage": "as",
+      "translatedMeaning": "চাঙ্গিৰেও ভৃংগৰ সম্প্ৰসাৰণ ব্যাখ্যা কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "269",
+      "sourceHash": "3e633f70075f182ed8211c3359b83e3866c58a8fceda289ab6356e6c53e1a0c5",
+      "targetLanguage": "as",
+      "translatedMeaning": "কাশ্যপৰ প্ৰকৃতিৰ প্ৰতি সহানুভূতিশীল হোৱাৰ প্ৰৱণতা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "270",
+      "sourceHash": "817a390c5d386324f4ab093caee99c4ce35e7fa459fcd198781d032e5093c062",
+      "targetLanguage": "as",
+      "translatedMeaning": "পাৰাছাৰ আৰু প্ৰজাৰ সম্প্ৰসাৰণৰ ক্ষেত্ৰত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "271",
+      "sourceHash": "5e96dc277aa21cb4b01507200ddfce9adde588e013a0810918d051b67b0e9944",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতা আৰু প্ৰাণীৰ জন্মৰ পিছত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "272",
+      "sourceHash": "74f551808c8d72c6042ba89ab45909aae03f6a5fe4fd6b999c07e7f9d7515624",
+      "targetLanguage": "as",
+      "translatedMeaning": "তিনিজন ছোৱালীৰ প্ৰশংসা কৰা হয় যাৰ মাজত মানুহক পবিত্ৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "273",
+      "sourceHash": "f2a38d1fa0e548b67a1ee59716fc82f48cc67c6117457c93edcef63506a3555e",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিতৃদুহিতৰ নিৰ্দেশক দেৱতাসকলৰ জন্ম বুলি কোৱা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "274",
+      "sourceHash": "ef149baf155494a4b745142e5e38e73cbe113278e0bd09cfc342d791dc49f1d7",
+      "targetLanguage": "as",
+      "translatedMeaning": "সম্প্ৰসাৰিত ভগৱান পাঁচ আত্মাৰ সু-আত্মা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "275",
+      "sourceHash": "cd93048ff891ed4c0921c27ec560c2710114afb455e75d0a1dc5c308836c2fc0",
+      "targetLanguage": "as",
+      "translatedMeaning": "আদিত্যৰ পিছত ইলায়ে সম্প্ৰসাৰণ কৰাৰ সিদ্ধান্ত লয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "276",
+      "sourceHash": "650683507f40f63c0d89b557503296b6899bb7d26c215b11d8f3490f1089c095",
+      "targetLanguage": "as",
+      "translatedMeaning": "দুৰ্গম অৱস্থাত বাস কৰা লোকসকল নিৰন্তৰভাৱে নিৰন্তৰ হৈ আছে বুলি কোৱা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "277",
+      "sourceHash": "6330e84cb952d5fba90b0a87942937850c303633a2698b83f7f792404419ce93",
+      "targetLanguage": "as",
+      "translatedMeaning": "ডাঙৰ শক্তিৰ সংমিশ্ৰণৰ দ্বাৰা প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "278",
+      "sourceHash": "42b96f2ec95f31249f80b97f97ed59ef48819b5942a9c6e42bdcb43c74edd06c",
+      "targetLanguage": "as",
+      "translatedMeaning": "সময়সীমা আৰু ত্ৰিশতমৰ বাবে গণনাকাৰী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "279",
+      "sourceHash": "06d0b31986a6e6a4e2955fe52b8e2b4bb3f94e8a8552994f6ff2e7a7e0987488",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশংসা কৰা হয়, যি যি নহওক কিয়, পৃথিৱীৰ পৰা সম্প্ৰসাৰিত কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "280",
+      "sourceHash": "8b5cd0e6e3ba25ae9c879d79d760137aca12e01b353b4d9fea4a44f66d952ef3",
+      "targetLanguage": "as",
+      "translatedMeaning": "য়দুৱান সম্প্ৰদায় আৰু হাইহাইৰ সম্প্ৰসাৰণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "281",
+      "sourceHash": "09251a54a749bb3bc75ae7fc9e79e367dba89d45ba42b247b3600cfc06ad1b4f",
+      "targetLanguage": "as",
+      "translatedMeaning": "ক্ৰ'ষ্ট'ৰৰ পিছত চোক্টায়া বংশৰ সম্প্ৰসাৰণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "282",
+      "sourceHash": "610eb7af02733cd4ddf43faa8d484b095ee24aed985ed101e234ae6428c94b0d",
+      "targetLanguage": "as",
+      "translatedMeaning": "জামঘ আৰু গণৰাজ্যৰ মহানতাৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "283",
+      "sourceHash": "47c54da4727e8bd8c536f4472fb49c3926a3ab39f1ef524b7a2c2b81e4c9e359",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱবৰ্ধৰ দ্ৰুত বৰষুণৰ সময়ত বাস কৰা মহাত্মা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "284",
+      "sourceHash": "d6f2283364501868681261d84e95a6aaedccfc483598d9991f919e7a5349d002",
+      "targetLanguage": "as",
+      "translatedMeaning": "অথৰিমিত্ৰত বাস কৰা লোকসকলৰ ভিতৰত বিষ্ণুৰ্দিৱ্য অভিষিক্ত আছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "285",
+      "sourceHash": "0529427eb43bb48679a44d029917317c8b33f16f2fd14febeca9d597409e4f37",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্যক্তিগতভাৱে প্ৰতিপালক ৰত্নৰ পৰা আঁতৰাই ৰাখক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "286",
+      "sourceHash": "ca2f045806c0755b07edf56589f1de0e9fd6d1677c887a1ad0e7be1eec06ed65",
+      "targetLanguage": "as",
+      "translatedMeaning": "যুদ্ধ বিজয়ঃ গণ আৰু প্ৰশংসা কৰা মহাত্মা",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "287",
+      "sourceHash": "994b6829d5776f7e111925897518883126e0c8107b6813f4bca9e19e60d57d2b",
+      "targetLanguage": "as",
+      "translatedMeaning": "শ্ৰীযুত ৰাজাৰশ্ৰেদেৱ মিধুছে প্ৰশংসা লাভ কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "288",
+      "sourceHash": "3c402f0ff8e470f0098def7798151ba843499d8202e5a40e843d8b24f6de9478",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুনৰ জন্মগ্ৰহণ কৰা পৰিত্যক্ত মহাত্মা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "289",
+      "sourceHash": "6e6f4682b9de96247170f9a09b8a022169d242fd9aab953028427385c546511b",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াৰ উপৰিও, দুৰত্ব্যই এক সুন্দৰতাৰে ভৰি পৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "290",
+      "sourceHash": "bee0bb413068c87e75f4d9564b840f9312150795b61abd01cc6119c59bf448fe",
+      "targetLanguage": "as",
+      "translatedMeaning": "বাসুদেৱৰ দেৱক্যাত বিষ্ণুৰ জন্মগ্ৰহণ কৰা প্রজাপতি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "291",
+      "sourceHash": "e198b775d82f04c726e1920372b098656defafa851a86c7a2ba3d8a92a7f92e4",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিষ্ণু আৰু তাৰ পিছত ৰাজহুৱা ৰূপৰ বৰ্ণনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "292",
+      "sourceHash": "59f879d27b04973c5383391c36302f2d2907473b77c25e8b2408e7e0ee5fcf7d",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভগৱানৰ দ্বাৰা সৃষ্টি কৰা বিষ্ণুৰ দ্বাৰা মহিলাৰ বাবে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "293",
+      "sourceHash": "4b61c690a8468f0ef61d08e4ec6be8fdc49b55e5998eb74c13d10db389a3b33d",
+      "targetLanguage": "as",
+      "translatedMeaning": "সুৰক্ষিত কৰি ৰখাৰ বাবে অভিশাপ পোৱা গোটেই গাহৰিটো।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "294",
+      "sourceHash": "2bdd6be1897375cd86972d4ed9f7290b9e629e7c5f3c10bac2c2d1f8b2bf7a01",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভগৱানে সূৰ্যৰ মাতাক লৈ পোহৰলৈ আহিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "295",
+      "sourceHash": "db9d1d216151714d59acbeda635c3979927940a32603fae24260af599ad51ff1",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতা আৰু সূৰ্যৰ সংগ্ৰামৰ পৰা বাৰ বছৰ বাকী আছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "296",
+      "sourceHash": "bb9bb345406f56e91a3b059dd4b6f5914c5e78d8695e34844b11798977e33e0d",
+      "targetLanguage": "as",
+      "translatedMeaning": "নাৰসিংহৰ দৰে লোকৰ মৃত্যুৰ প্ৰচাৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "297",
+      "sourceHash": "7f60859f2ff17d13302e6eaf5b3b9dbd58a0a911fca5a56a0687632847d0fd34",
+      "targetLanguage": "as",
+      "translatedMeaning": "কৃতজ্ঞতাৰ ধন স্থায়ীভাৱে পৰীক্ষা কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "298",
+      "sourceHash": "171171f0d618ef0314599fbf3e93cbb2e9a3fc8aa86bb57a68fb5f384ba606d5",
+      "targetLanguage": "as",
+      "translatedMeaning": "আশীৰ্বাদৰ প্ৰলোভনৰ দ্বাৰা য'ত সৰ্বশ্ৰেষ্ঠ বস্তুবোৰ কৰা হৈছিল",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "299",
+      "sourceHash": "d03174bd7b8c944d51c5d07b5266f04bdee5750cfb8ad075f45a6a324f178306",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিছত নিৰ্ধাৰিত দেৱসৰুৰ প্ৰচেষ্টা চলোৱা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "300",
+      "sourceHash": "9c0c0849216583d74ecd00f78ed126a661a00db1523051cce1eb7045e1406fa1",
+      "targetLanguage": "as",
+      "translatedMeaning": "জয়ন্তীত আপুনি য'তেই হ'ব পাৰে, মহাত্মাৰ প্ৰতি কৃতজ্ঞ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "301",
+      "sourceHash": "4c84949422fab7bb9fc3288d9dfc24efa4b0d19aa2498d6b2cdec7da9fb60a77",
+      "targetLanguage": "as",
+      "translatedMeaning": "অনুগ্ৰহ কৰি অনুগ্ৰহ কৰাৰ দৰে অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি অনুগ্ৰহ কৰি",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "302",
+      "sourceHash": "ef86a54b709e4e8f91bb9bc49553e27629f58e34e99de1d262ed4a088a30c56d",
+      "targetLanguage": "as",
+      "translatedMeaning": "বৃহস্পতিবাৰে তেওঁলোকক ধন্যবাদ, শশাপ্প সুমহাদুতি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "303",
+      "sourceHash": "2866636793947ca3ee3862003ffbb8e9fca6e921ceb6b28e132d6c077f4bbaf6",
+      "targetLanguage": "as",
+      "translatedMeaning": "কোৱা হয় আৰু কোৱা হয় যে বিষ্ণুৰ আত্মা হৈছে বিষ্ণুৰ জন্মদাতা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "304",
+      "sourceHash": "405948c3ab7ac52a6110f58b3cc966ae234d491cb400a6ca2cd072cb14ee65dd",
+      "targetLanguage": "as",
+      "translatedMeaning": "তুৰ্বসকলৰ শুকৰাই দেৱযানৰ ওচৰত উপস্থিত হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "305",
+      "sourceHash": "edc46a737bda1f904d67922d221af7e37387b07e51ad94a7318b2a3c29ff8ea7",
+      "targetLanguage": "as",
+      "translatedMeaning": "অনুৰ্দুহুয়েয়া পুৰুৰ্য যাত্ৰাৰ দ্বাৰা নৃত্য কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "306",
+      "sourceHash": "8077141147e955f932f5885188b097dc90c883998781a4f6ccc27e64e49e30b7",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াত বংশধৰ আৰু মহানসকলৰ পৃথিৱীৰ সম্পত্তি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "307",
+      "sourceHash": "25d3d7d11492e844593599ad555caf3a11fc0af8fd00816e5b8b207f335c8374",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশংসা কৰা হয় আৰু দীৰ্ঘায়ু আৰু যথেষ্ট পাতল হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "308",
+      "sourceHash": "34587c93127146552ddcf8e398cbefc94b43e45a6aa51397613a7e14566ec6ec",
+      "targetLanguage": "as",
+      "translatedMeaning": "কোষ আৰু বৰ্ধিত ৰীতি-নীতিৰ সৈতে সম্পৰ্কিত ধৰ্মৰ সংমিশ্ৰণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "309",
+      "sourceHash": "ac83e0ca3545f0fa5ae0f2b871932b356db5edbba562a55c2d949edec20cb3d6",
+      "targetLanguage": "as",
+      "translatedMeaning": "স্পষ্ট কৰি দিয়ক আৰু প্ৰাৰম্ভিকভাৱে অভিশাপ দিয়ক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "310",
+      "sourceHash": "05459a6210803722bf86a8173bd16244b9bf1b7e3e5208ea67378ab66a790e7d",
+      "targetLanguage": "as",
+      "translatedMeaning": "কীৰ্তন হৈছে জনবৰ্ষৰ শান্তিপূৰ্ণ শব্দ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "311",
+      "sourceHash": "48c090c2182ccba371efd8a6ebda882588a15b28094c1826e78c85679b4d441e",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভৱিষ্যত আৰু ৰজাৰ সমাপ্তি শব্দ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "312",
+      "sourceHash": "54cc4dbc4f9192085ff14e3435e6227806a12ff433d299b6430639bee0b88a67",
+      "targetLanguage": "as",
+      "translatedMeaning": "নৱজাতকসকলৰ সাতটা মনৰ বৰ্ণনা",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "313",
+      "sourceHash": "ede17d865b8a16de2727fbddc60bcfbcfa5402917ce7c8b995d97e00ea49f71d",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৃথিৱীৰ শেষত কলিযুগত ক্ষয়িষ্ণু ধ্বংসৰ বৰ্ণনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "314",
+      "sourceHash": "54c8fc69829cd02495d3d94075f3c698b1051bf7ed14d85eeb17b92ea7be35f1",
+      "targetLanguage": "as",
+      "translatedMeaning": "বাকী অৰ্ধাংশত বাস কৰা লোকসকলৰ বৈশিষ্ট্যবোৰ পুনৰুদ্ধাৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "315",
+      "sourceHash": "7f2fed7164d58adcf440acd3746bb7f395e058ff4537ff8e2dfeb714acbba99e",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰাহ্মণ পৰিকল্পনাৰ জৰিয়তে পৰিমাণৰ সিদ্ধান্ত লোৱা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "316",
+      "sourceHash": "7c2ee044a3815e231f19905984b92de1733da7c579e801992fb066d50e72ade1",
+      "targetLanguage": "as",
+      "translatedMeaning": "স্বাভাৱিক পৰিৱেশৰ স্মৃতি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "317",
+      "sourceHash": "f34a8b2c1e7e4c1d1e38431264e9411331d5f9e2777b9d1da64699a23f04c1b5",
+      "targetLanguage": "as",
+      "translatedMeaning": "তিনিটা ধৰণে সকলো ভূতৰ প্ৰতিধ্বনি কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "318",
+      "sourceHash": "16dae56d62ca705d6abb7a7bd5c58dd18fd99d45a01b2f5e43c513119b459ff9",
+      "targetLanguage": "as",
+      "translatedMeaning": "দুৰ্ভিক্ষৰ ফলত হোৱা দুৰ্ভিক্ষৰ ফলত হোৱা দুৰ্ভিক্ষৰ ফলত হোৱা দুৰ্ভিক্ষৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ ফলত হোৱা দুৰ্যোগৰ সৃষ্টি হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "319",
+      "sourceHash": "f8328485ede063aa34e61360c13167a8f74c5ff75e811e6a4ebc3939eabb5907",
+      "targetLanguage": "as",
+      "translatedMeaning": "মেঘ হ \"ব পাৰে, বায়ু হ\" ব পাৰে, নিশাৰ মনোভাৱ হ \"ব পাৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "320",
+      "sourceHash": "bfad74062962620b20883cef847665a2d4aaeade8f310efee584b5019851b459",
+      "targetLanguage": "as",
+      "translatedMeaning": "সংখ্যালঘু সংখ্যাগৰিষ্ঠতাৰ বিপৰীতে ব্ৰাহ্মণসকল বিশেষভাৱে",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "321",
+      "sourceHash": "2e9ef43be65d415c14b1afe48900c0990759ca27be409e0702572b9794781ab3",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৃথিৱী আৰু পৃথিৱীৰ সাতটা বৰ্ণনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "322",
+      "sourceHash": "7d0db14ca47c45fe908fd31e1cf5428d8566ed6ecae69bfa6835146f6e574609",
+      "targetLanguage": "as",
+      "translatedMeaning": "চৰিত্ৰবোৰত প্ৰদৰ্শন কৰা পাপৰ ৰোমাঞ্চকৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "323",
+      "sourceHash": "46dff2c3efba5a83a42cd2ff4d55659db22ccdd2973c448342d1fb341fbb95e9",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰহ্মলোকৰ প্ৰাৰ্থনা কৰা হয় আৰু শিৱৰ স্থান নিৰ্ধাৰণ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "324",
+      "sourceHash": "4356e3aaaa1568a8eba6615fd9e089b9d82eee8d6ebad5372da3f2ecfbea6bbe",
+      "targetLanguage": "as",
+      "translatedMeaning": "য'ত ধ্বংসৰ পৰিণতি হৈছে সকলো ধ্বংসৰ পৰিণতি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "325",
+      "sourceHash": "faeedaf83208c8cb86d3ab83554d6bf727c2a0d2b31afd2a5aec31240401fc21",
+      "targetLanguage": "as",
+      "translatedMeaning": "সকলো শাৰীৰিক গুণৰ ফলাফলৰ সিদ্ধান্ত লোৱা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "326",
+      "sourceHash": "4bcf8e5728888467275c29ce8b7b5616c5b6d81b62425f64716f08ab5fa2d73f",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰহ্মাণ্ডৰ প্ৰতিসংবাদত সম্পূৰ্ণ সমাপ্তিৰ বৰ্ণনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "327",
+      "sourceHash": "522c3bc9d77406658d7b91adf2044adcd8364c9ecd21f0fd1113146c5fe50d0f",
+      "targetLanguage": "as",
+      "translatedMeaning": "আঠটা ৰূপঃ জীৱন আৰু মাংসৰ দৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "328",
+      "sourceHash": "499d2ff2ae3c8ce7a32c90e213e384e4e90bb2715d05d46a03abfe8ec13c08c8",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধৰ্ম ধৰ্মৰ পৃষ্ঠপোষকতাত গতিৰ পৰা আৰম্ভ কৰি ধৰ্ম ধৰ্মৰ পৰা ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম ধৰ্ম",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "329",
+      "sourceHash": "1abeca256ae4618eef4524684a4d3f1517243dc326747f5cc480a933e532096f",
+      "targetLanguage": "as",
+      "translatedMeaning": "কল্পনা আৰু কল্পনাত ভূতৰ আটাইতকৈ ডাঙৰ ক্ষয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "330",
+      "sourceHash": "b9b356061e0c60558ffd389b0e909d5e012124abed00080c43b82c9fff4734d7",
+      "targetLanguage": "as",
+      "translatedMeaning": "সংখ্যাগৰিষ্ঠতা আৰু দুখবোৰ ব্ৰাহ্মণৰ দ্বাৰা অতিক্ৰম কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "331",
+      "sourceHash": "8a8a508b47151294c0714db705695cc7d9ca5d44a30e24c3840773c6fef203d4",
+      "targetLanguage": "as",
+      "translatedMeaning": "আধ্যাত্মিক নিৰামিষ ব্যঞ্জনৰ পৰিণাম নিৰ্ণয় কৰা",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "332",
+      "sourceHash": "33f821de9cc6feb7c4a832891b8d252420a5f1f74c4be6128a584e876f1f9fe3",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিৰলতা আৰু মোক্ষৰ প্ৰতি বিদ্বেষপূৰ্ণ দৃষ্টিভংগী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "333",
+      "sourceHash": "05cf18ae2d2cac8f3a7d39addeabbf69f010626eaf82bee04bbeea1e65cc42ee",
+      "targetLanguage": "as",
+      "translatedMeaning": "আত্মাটোৱে নিজৰ আত্মা ত্যাগ কৰাৰ পিছত ব্ৰহ্মৰ অস্তিত্ব লাভ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "334",
+      "sourceHash": "be4a48412ac7404ac071b608d0f7daf3c7019b961aa7dd883fe37aed760bd8f2",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিভিন্ন মতবাদৰ বিৰুদ্ধে যুঁজখন একেধৰণে বিকশিত কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "335",
+      "sourceHash": "15fcc2da501e6f45b255b36cee3bb45f3c6af6d93df6cba173769607c23d8c44",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰামৰ্শদাতাৰ দ্বাৰা প্ৰস্তুত কৰা পৰামৰ্শসমূহৰ পৰিৱৰ্তন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "336",
+      "sourceHash": "2074246df79a8972185ab10d6d18b30c666861e3db843518706569829ffbe760",
+      "targetLanguage": "as",
+      "translatedMeaning": "আনন্দে ব্ৰহ্মৰ প্ৰস্তাৱটোৰ ওপৰত গুৰুত্ব নিদিব।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "337",
+      "sourceHash": "7503fb751b1b0e60bae314653af37ba250695eb648aec7e3f7b88d644eac61d7",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰশংসা কৰা হয় আৰু পুনৰ ব্ৰাহ্মণতকৈ সৰ্বশ্ৰেষ্ঠ হোৱাৰ দৰে কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "338",
+      "sourceHash": "d8c80d11f3d13381317dfc6948a8d555608e8f2676b81409c15aa585dfb1c157",
+      "targetLanguage": "as",
+      "translatedMeaning": "ঋষি বৰ্ষ আৰু সকলো পাপৰ প্ৰাৰ্থনাৰ প্ৰশংসা কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "339",
+      "sourceHash": "2e4a44515a941f07ef20dcf460f8cea9d93a600d74f7227aeb060e7fc346f3b0",
+      "targetLanguage": "as",
+      "translatedMeaning": "এই কাৰ্য্যৰ উদ্দেশ্য পুৰাণত বৰ্ণনা কৰা হৈছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "340",
+      "sourceHash": "f40a0a809965d82a15db7aefb84bad6bfbdf11cfa9f568947bd6f377d2d232cb",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিখ্যাত পৃথিৱীত এতিয়ালৈকে হোৱা সকলো প্ৰচণ্ড প্ৰাদুৰ্ভাৱ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "341",
+      "sourceHash": "0accf873b57f2607e841b50bf486bee95fcadf1c284696162d9d93efe0aee30c",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভৱিষ্যত আৰু ভূতৰ অৱসৰৰ ফল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "342",
+      "sourceHash": "5e2e4ee3c724a551229b6b0692b94ee0651770e044d95612db5f107278cae13c",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৰম্ভ হোৱাৰ লগে লগে বশিষ্ঠৰ শক্তিৰ জন্ম হৈছিল আৰু",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "343",
+      "sourceHash": "68f7af627fb203c453f0a1af9cd2c2abd6a8ce4071afb5d0d970d0bbdb5939d3",
+      "targetLanguage": "as",
+      "translatedMeaning": "সৌদাস গ্ৰহ আৰু বিশ্বমব্ৰহ্মাণ্ডৰ দ্বাৰা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "344",
+      "sourceHash": "88c804499c342ea486560b9e3477c32bd45895bb0da2d30e7bc1760c80e7c5bb",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰিৱেশৰ পৃষ্ঠৰ দৃশ্যমানতা যেনেকৈ বিভক্ত কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "345",
+      "sourceHash": "49f078ee3b985ef8afb00729bd3a9cd2726de2b0773543ca655489a36539b254",
+      "targetLanguage": "as",
+      "translatedMeaning": "সন্ন্যাসীসকলৰ দৰে পিতৃ আৰু কন্যাৰ মাজত ব্যাস।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "346",
+      "sourceHash": "5ad159ed29ead7a4f83721c13e19edd01e07bdf1dfd625b431470ef652d2f90e",
+      "targetLanguage": "as",
+      "translatedMeaning": "গাহৰি আৰু জন্মৰ সৈতে পুত্ৰৰ মন্থৰতা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "347",
+      "sourceHash": "d94c4aa588d2bb794157f0aeb3480d7f6437cc5c6709784d66e1968a5ad66e7f",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰশৰৰ পৰা প্ৰাৰ্থনা কৰা বিশ্বমিতৰাই কৰাৰ দৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "348",
+      "sourceHash": "792675653cc11c85671b6bc22070ab5c2d6cd95a2b038350d0ffdb684314bbfe",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিশ্বমিত্রা জিঘানৰ দ্বাৰা বশিষ্ঠ সম্ভুৰ্ত চক্ৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "349",
+      "sourceHash": "45c37f9e2eff5fa262c78c288fea5d2332bc55eece817491c5abe5d097be93e4",
+      "targetLanguage": "as",
+      "translatedMeaning": "সন্তানৰ সৈতে সম্পৰ্কৰ দ্বাৰা ছিদ্ৰবোৰ স্কানৰ দ্বাৰা মন্থৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "350",
+      "sourceHash": "1c7b3bd694e1e48b6c2d07fd51d3b394cd810021e53c44d350545e47251cb683",
+      "targetLanguage": "as",
+      "translatedMeaning": "দেৱতাৰ নিয়ম অনুসৰি, বিপ্ৰা বিশ্বমস্বৰ্যমিতাইশিনা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "351",
+      "sourceHash": "0e7913b8917c2e8096c241ed8ae8321869543c2c0cfa8df526af508a0af337f4",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰতিদ্বন্দিতা কৰক আৰু ভগৱানৰ ওচৰলৈ ঘূৰি যাওক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "352",
+      "sourceHash": "aa2c38479bec54f8ea137b81e854a98b64ef37c6a6b9294bab72da7b12cf0422",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিতৰ্ক ভগৱান ব্যাসৰ দৰে সকলোৱে নিজৰ জ্ঞান লাভ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "353",
+      "sourceHash": "61b96dcdc48edf447cee1e4beb9ff9c73f80693c7b6c07a9cf631718d51e1004",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁৰ শিষ্য আৰু প্ৰশিক্ষাৰ্থীসকলৰ মাজত শাখাৰ পাৰ্থক্য পুনৰ সৃষ্টি কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "354",
+      "sourceHash": "3f3114e7c7756525b169493e3d1d5516e0d5fdf675b1522f82caec2e86ae9d0f",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰীক্ষা-নিৰীক্ষা আৰু ছয়গুণৰ দ্বাৰা প্ৰশ্ন কৰাৰ দৰে আত্মবিশ্বাসী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "355",
+      "sourceHash": "30223ae8b84308b9aab5287bee0619db2917621cda6d668c7cb69ebae0243fb4",
+      "targetLanguage": "as",
+      "translatedMeaning": "অনুগ্ৰহ কৰি কোৱা অনুসৰি ধৰ্মৰ প্ৰতি আগ্ৰহী হওক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "356",
+      "sourceHash": "d30b6e2f6e02682440ad8a1a91165cbbaaad819521e172fe9311f0572f2c371e",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰাষ্ট্ৰখন পবিত্ৰ আৰু পৱিত্ৰ সন্তানৰ দ্বাৰা পৰিপূৰ্ণ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "357",
+      "sourceHash": "9835231b9e1897fa76360a146c6078e0fa8fd46fd6c8f1b871da90e03b9501a0",
+      "targetLanguage": "as",
+      "translatedMeaning": "স্বৰ্গীয় ৰূপৰ প্ৰতি সত্যৰ প্ৰতি শ্ৰদ্ধাঞ্জলি জ্ঞাপন কৰক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "358",
+      "sourceHash": "6fe40610d31697513d622477607df03c97f6ec8017672265aa1508c0719a8040",
+      "targetLanguage": "as",
+      "translatedMeaning": "অস্বাভাৱিক চক্ৰটোৱে বৰ্তমানৰ ধৰ্মীয় কেন্দ্ৰসমূহৰ ওপৰত গুৰুত্ব আৰোপ কৰিছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "359",
+      "sourceHash": "a8b34bc2b0e6d4e612860041aedad5d4b3c39bc761f158fec466fe34d02a9947",
+      "targetLanguage": "as",
+      "translatedMeaning": "পিছফালে, আপুনি নিৰ্ধাৰিত পৰিস্থিতিৰ পৰা আঁতৰি যাব লাগিব।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "360",
+      "sourceHash": "c497ff2236829e542c23b9678c8ac9bca0b17af51fb709cfcdd6723d04bf80c0",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধৰ্ম চক্ৰৰ মাজেৰে যাওক য'ত নিৰ্ভৰ কৰিব পাৰি",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "361",
+      "sourceHash": "7f0351277cac7f620f81bebfadc9281a0557d4927872c2d87e51282158063931",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৰু সেই দেশৰ প্ৰতি দয়া কৰক, আৰু ক'ব, প্ৰভু।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "362",
+      "sourceHash": "7058f91cd8b448f1ae10dfb710fbc71496a155d680d10cdd2a4129193a72e1a4",
+      "targetLanguage": "as",
+      "translatedMeaning": "এইটো কোৱাৰ পিছত, নিৰামিষ জীৱ-জন্তুবোৰে ব্ৰহ্মক দেখা পাইছিল আৰু নিজকে জয় কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "363",
+      "sourceHash": "6ce23e1a9de3602ab7507f37737867d537275a718b23063a2fce70090ed2cbff",
+      "targetLanguage": "as",
+      "translatedMeaning": "গংগা গ্ৰহৰ সংগ্ৰহ আৰু নৈমিত্তিকতা",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "364",
+      "sourceHash": "c6100a915a2ca8b4158b9166948cad12d2b67d5cf90fdc7834824a18c38af728",
+      "targetLanguage": "as",
+      "translatedMeaning": "সেই সময়ত ইজিপ্তত শাৰীৰিক অধিৱেশনৰ দ্বাৰা প্ৰসৱ কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "365",
+      "sourceHash": "dfcff223cad04c696b4dfe25be56cb5638a154e365371132979076b8613b88b0",
+      "targetLanguage": "as",
+      "translatedMeaning": "মৃত্যু হোৱাৰ পিছত শৰদ্ৰাৱতী আৰু তেওঁৰ চোতাল কাটি দিয়া হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "366",
+      "sourceHash": "f2cef671f009535f5b2679c3a2a827e245c6ffd3e817c6210385437fe2e679b2",
+      "targetLanguage": "as",
+      "translatedMeaning": "পুনৰ ঋষি নাইমিশেইস্তুৰ ওপৰত নিৰ্ভৰ কৰি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "367",
+      "sourceHash": "9d914a9156509955d9b405697b7a169fbd9f8bd2869fb2405aeed97f85332081",
+      "targetLanguage": "as",
+      "translatedMeaning": "সৰু সৰু গাঁৱবোৰ সৃষ্টি কৰি ৰাজমাহাৰ কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "368",
+      "sourceHash": "da6499b88fc0b361a4e6bf14bd4771bbc75c7d6f59c3fe484e365361361331ff",
+      "targetLanguage": "as",
+      "translatedMeaning": "নিয়ম অনুসৰি শাস্ত্ৰই তেওঁলোকক পূজা কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "369",
+      "sourceHash": "2e94d5b1d5a8b19f6f6af71cb5b18cec11827ce2e1b101a75febfb2147d14ca8",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰেম আৰু পৰিৱেশনই ৰজাক বৈধ কৰি তোলে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "370",
+      "sourceHash": "81ab092aa0d60e1a4f2b1ec7c33eb131423e9449f034eac6832d2433c01af7ec",
+      "targetLanguage": "as",
+      "translatedMeaning": "অন্তৰ্নিহিতভাৱে নিষ্ঠুৰ স্বৰভানুৰে প্ৰহাৰ কৰিছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "371",
+      "sourceHash": "5e051dd2ff2adc4e3d53152ca843b9eeb58b26cc8275773ef0d3439660342970",
+      "targetLanguage": "as",
+      "translatedMeaning": "পৰম্পৰাগতভাৱে, পুৰাৰ দৰে নৃপ্ৰাইমাইদৰ অনুসৰণ কৰা হৈছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "372",
+      "sourceHash": "44306094a8d34e637c6ca9b9d95bfe3d5f6e1181b67b1ab59c91253a348c6127",
+      "targetLanguage": "as",
+      "translatedMeaning": "গণ্ডাৰভাৰক লক্ষ্য কৰি কালাপা গাওঁবাসী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "373",
+      "sourceHash": "ca1d44d5f06fc081cd9dc6d00f26dc37df0d854a8deeef8dff299c9abd6e06f6",
+      "targetLanguage": "as",
+      "translatedMeaning": "ঋষিগৰাকীয়ে পুনৰ বলিদান কৰাৰ দৰে প্ৰপাত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "374",
+      "sourceHash": "96af45340afde3e5c938af0487fdb0fedbfa79c798b306fa796dc72dc552aa25",
+      "targetLanguage": "as",
+      "translatedMeaning": "হাতীবোৰক দেখি আৰু সকলো ত্যাগ কৰি মহাত্মাৰ ওচৰত বস্তুবোৰ নিক্ষেপ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "375",
+      "sourceHash": "772f9d9fdf2bab2a8850e25a46a05770240e09e4f92fc90668fb67134bfb5778",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেতিয়া তেওঁ নাইমিছেইছৰ অধিৱেশনত বাৰ বছৰীয়া আছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "376",
+      "sourceHash": "bf192b5593cd7cdfadc8f805e41d325c86cdb28fee048a0d1241d8ab3dadaad7",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁলোকৰ দ্বাৰা ব্যৱহাৰ কৰিব পৰাকৈ এটা আইডি স্থাপন কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "377",
+      "sourceHash": "2db240d239a862b701d60a5a8c4c138b21db5a0f226fcf180d34e804a246a41e",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰসৱ আৰু ত্বৰান্বিত হোৱাৰ সময়ত এটা সৰু ল \"ৰা-ছোৱালী পোৱাটো উপযুক্ত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "378",
+      "sourceHash": "ccfb48d25938cc0499294684344c031d88549b04adc1b26e2dcbdf14198ece56",
+      "targetLanguage": "as",
+      "translatedMeaning": "সম্পূৰ্ণ হোৱাৰ পিছত একেধৰণৰ তিনি বছৰ পাৰ হৈ যায়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "379",
+      "sourceHash": "051f85c35f66efda0bce918e98ec1fcfd34e2b9ed02b8be350647ce6942ad8ac",
+      "targetLanguage": "as",
+      "translatedMeaning": "এই সকলোবোৰ এনেদৰে ব্যাখ্যা কৰা হৈছেঃ দ্বৈত সত্তা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "380",
+      "sourceHash": "f99e12142e44d7d8783f1fb1f5ee235e94c1325af1659ac4ce3ba057bfd477f6",
+      "targetLanguage": "as",
+      "translatedMeaning": "ধনীসকলৰ বাবে সৰ্বশ্ৰেষ্ঠ হ \"ল গণতন্ত্ৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "381",
+      "sourceHash": "7b90b8d46591d194f7a26dbe15dd56ed9aae3f3a16852268de0089d4ae4893ac",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰাহ্মণসকলে কৈছে যে পুৰাণ হৈছে জ্ঞান।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "382",
+      "sourceHash": "5e28fd2d295633c0a114815072ad123e09ab3bae5eaeaf305f3cb0b4d76af090",
+      "targetLanguage": "as",
+      "translatedMeaning": "অৱতাৰ আৰু ৰুদ্ৰৰ দ্বৈত গ্ৰহণৰ বাবে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "383",
+      "sourceHash": "e97bcebc15c402f756df303e71eec5c4327fada3d7deeecbb03e80e747642f57",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৰু পাশ্বুপতা যোগ আৰু স্থানসমূহৰ কিৰ্তন।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "384",
+      "sourceHash": "37662a1776a3d2c015e1417d707cbf0bc2fdf49a57d85740a138743a2ad2b60d",
+      "targetLanguage": "as",
+      "translatedMeaning": "লিংগ আৰু দেৱতাৰ নীলা চকুৰ দৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "385",
+      "sourceHash": "9c644e2521b429a3cc4b32b698a329579d73b22a3d8ae43dc7a64a31e344c1b9",
+      "targetLanguage": "as",
+      "translatedMeaning": "কোৱা হয় য'ত ভাইপ্ৰাৰ বায়ুৰ দ্বাৰা ব্ৰহ্মবাদী।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "386",
+      "sourceHash": "6d5739f47705256bdae53b2cb6cb71a4a835e33c353a07737253277ade7ddbab",
+      "targetLanguage": "as",
+      "translatedMeaning": "আশীৰ্বাদ লাভ কৰক আৰু সফলতা লাভ কৰক আৰু পাপৰ প্ৰতিৰোধ কৰক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "387",
+      "sourceHash": "2682ec4e26b1586009d6508de4c1cff9564f9a9207e8c94f04a4bd2c79fc8f31",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিশেষকৈ কীৰ্তন শুনা আৰু ধৰি ৰখা।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "388",
+      "sourceHash": "01bf87424a7e9591f28b4a1a8b209a4be48a0039feba05ad38dd8087ec4d3f7f",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াৰ দ্বাৰা এই ধাৰাবাহিক পৌৰাণিক কাহিনীবোৰ প্ৰচাৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "389",
+      "sourceHash": "2e1cb9e51054ea6a0f73d4797b45ee396200bfca1d15e5066de3ef894d635f06",
+      "targetLanguage": "as",
+      "translatedMeaning": "সুখমাৰ্থৰ সৈতে মহানপুপিক ব্যৱহাৰ কৰা হয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "390",
+      "sourceHash": "11e4f379e9c239c38a3b65f92b16597d3072b61ba7b7cc63e505c8f4747831c7",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াৰ পৰা অলপ ওপৰলৈ আৰু পিছফালৰ দুটা ভৰি বহল কৰক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "391",
+      "sourceHash": "f4ad02ee2baf7903aa302a60369f58584eb83f80851397ba905b29ac0d4b8e06",
+      "targetLanguage": "as",
+      "translatedMeaning": "এই পাদপ উদ্ভিদটো সঠিকভাৱে বৈজ্ঞানিকভাৱে ব্যৱহাৰ কৰিব পৰা উদ্ভিদসমূহৰ ভিতৰত অন্যতম।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "392",
+      "sourceHash": "8d7c6885a3d6bb2a34593d384f023ee6004d1b13cf46258bb0f6cb19682b6da5",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াৰ উপৰিও, পুৰাণটোৱে এই সকলোবোৰক সন্দেহহীন কৰি তোলে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "393",
+      "sourceHash": "80481911c1fbd15fa51625e000f4620aafb7907c172f53cc3e99c5086b64269b",
+      "targetLanguage": "as",
+      "translatedMeaning": "যি বিদ্যাচাট্টুৱে বেদবোৰক সঙ্গোপনাছিদলৈ ৰূপান্তৰিত কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "394",
+      "sourceHash": "9343055627be31d2e3a35e1c93cfe9d3dab9433f058a2aa243e055e46529006b",
+      "targetLanguage": "as",
+      "translatedMeaning": "এইটো পুৰণি জ্ঞানৰ দৰে স্পষ্ট লক্ষণ নহয়।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "395",
+      "sourceHash": "c2d26822adee777dad10784f94c8a2ee57ac7244c5da74dde428538fc92dc946",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইতিহাসৰ পুৰাণসমূহৰ পৰা বেদসমূহ আহৰণ কৰিব পাৰি।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "396",
+      "sourceHash": "ce395ece233527f01a975f68e0c9ada3835555c72d6ec0ac1442975ad03a1f6f",
+      "targetLanguage": "as",
+      "translatedMeaning": "কোনো বিচিত্ৰ পৰিচিত ব্যক্তিয়ে মাকক প্ৰতিধ্বনিত কৰিব।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "397",
+      "sourceHash": "ef42026a8c4123a23d2240e7cbe9fe4bb2e0685b3e44493ed0b34baca65e8ed4",
+      "targetLanguage": "as",
+      "translatedMeaning": "প্ৰকৃততে, মই নিজকে প্ৰভু বুলি কওঁ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "398",
+      "sourceHash": "e6c74d1a84b3e4a76b1d3df58de72fd060b3d427e4d7ff23eb91fd48fb909768",
+      "targetLanguage": "as",
+      "translatedMeaning": "বিপদাশংকাৰ সন্মুখীন হোৱাৰ পিছত মই পৰিষ্কাৰ কৰিব পৰাকৈ যথেষ্ট পাইছো।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "399",
+      "sourceHash": "4ca9b5e863bd014ebe5facd0da0505e2ce04c34cc9ce669813743cc598fe5ea6",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁ সেই পুৰণি পুৰাণটোৰ কথা মনত পেলাইছিল।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "400",
+      "sourceHash": "d210d1f299eb0991ce1bcd39154c32f0ab452aa0bac56e0de766bcece8e23c7b",
+      "targetLanguage": "as",
+      "translatedMeaning": "নিৰুক্তমৰ এই বেদটো সকলো পাপৰ দ্বাৰা প্ৰভাৱিত।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "401",
+      "sourceHash": "8fa1d76dd5d7a9c0bf55dc428005b07ef1835e01afd4f473ab598c9793de721e",
+      "targetLanguage": "as",
+      "translatedMeaning": "নাৰায়ণই এই সকলোবোৰ পৃথিৱীৰ ওপৰত বিস্তাৰিত কৰিছে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "402",
+      "sourceHash": "5ea2fa522d4ffb3759ab99bdf6306ef4926db5ed8ab1b01ab7fec77e52cfe3fe",
+      "targetLanguage": "as",
+      "translatedMeaning": "যিকোনো পৃথিৱীৰ সৃষ্টিকৰ্তা হৈছে দেৱ মহেশ্বৰ।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "403",
+      "sourceHash": "63e2280c98ee79be14bf8a3c43b44d35db0ebc6b78b0610e4c8759d05c1b5d88",
+      "targetLanguage": "as",
+      "translatedMeaning": "সেয়েহে, এই সকলোবোৰ পুৰাণ মহেশ্বৰৰ দ্বাৰা সংক্ষিপ্তভাৱে অনুসৰণ কৰক।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "404",
+      "sourceHash": "a07642f553023586bb093275e7ee58c3b4e45935a6bba3216c67276951bbbc45",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁ সৰ্গ আৰু সৰ্গৰ সময়ত যি কৰে তাক ধ্বংসৰ সময়ত পুনৰ প্ৰদান কৰে।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "405",
+      "sourceHash": "22ba071879dc5b894c2248d1d8b14aa53a3bc1b6d532dce35ede6d69c1ce398b",
+      "targetLanguage": "as",
+      "translatedMeaning": "শ্ৰীমাহপুৰণৰ বায়ু প্ৰবাহৰ সূচক নাম হৈছে প্ৰথম এডিথিয়া।",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
