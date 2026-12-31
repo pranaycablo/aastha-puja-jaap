@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ganesh_purana",
+  "chapterId": "chapter_7",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "7718a8e8a7f3ad7a12b3737aae2cb6c9ad59f7e12240a70779534e92e3c707af",
+  "verseCount": 85,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:22:34.628332Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "105772079b77256a035ca6db0f44fa68ece5c3c15d306819be71e57821bb2a1b",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are seven of them.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "991403d138e2dd3c167abfb81e8ca3486c6b508b242ec23175529d02bfc9af77",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no such thing as a \"good\" or \"bad\" thing.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "e50c378b601f3462e1d69542dd15ec0f00a170e528d2d67c9a75242d42b07476",
+      "targetLanguage": "en",
+      "translatedMeaning": "Remedy: The said ko or bhriguna is sarvavedina.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "137c3fb0e71699c131d01b693cd0d5b7bc71cc9c76080402d2cb25fc7ebbcc38",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is better not to listen to what you have to say. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "705746e3cb66f5c466d514b4946055df42078bfe4d8df142ceff1b942861ed06",
+      "targetLanguage": "en",
+      "translatedMeaning": "Drinking the unsaturated wine, the skin turned pale.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "9e0a238de3dc3f66aebbf9afe3df1c06d188cbea13aecb95691b007fc354b756",
+      "targetLanguage": "en",
+      "translatedMeaning": "You are the ocean of knowledge. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "9c65790ff03eb1e1eeb7db550f4045b5d80321d821bd54a0d0021276d2cf89e1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who do not listen to him do not listen to him.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "6fa5fc8b27dc1dd63af7dbf3e0ab7186c9852637d722fdda55a27acfd74d8c4d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do you miss reading books when you're writing?",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "627bf127b67dd37ec1ca481421be293e868f163515247138f9be1277c9ec66ea",
+      "targetLanguage": "en",
+      "translatedMeaning": "The disciples did not listen to the teacher.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "7b2107a4b1e4461d2e00bd2b820eb46b8e569c05d500b5c6151b62a9dd966f81",
+      "targetLanguage": "en",
+      "translatedMeaning": "Both of them were deaf and mute and had double vision.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "c5235a4f8e81fc29d39c7209c87d25068dcb0592c24aa1455acd6058c3bd8b85",
+      "targetLanguage": "en",
+      "translatedMeaning": "Listen to me and I will tell you. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "462362dc7bdd57083f931de29d09f755caa9110d2c03ed1c69cbcfa94e0887cb",
+      "targetLanguage": "en",
+      "translatedMeaning": "He spent the night there and spent the day there.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "e786f1af366bd303e2c2eb69483e96a0efba6405809b32d1d7de234cf56726bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "After bathing and chanting in the evening, he fell asleep.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "8b8078a6e8d915c70bca5b95764fb9ab80446e8d8881b352f15c76c12e717bdd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Married to a natural wife.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "713f086347fed8d7224b0c2a991e141f5db8f9563ed964e8d25b10b99193b3e0",
+      "targetLanguage": "en",
+      "translatedMeaning": "An earlier birth story was narrated to him by the king.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "4e608bae5fc487d35a0b7b0a108cd12c36e8686330f469419bae8276c3bd1ac4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ramya in Kolhar near Vindhyachal.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "c04860ccd03e2432d2d487362b6d7be0123782562467e1adf27e978693bcbf31",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will have a lot of money in the form of what is known as chidrup.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "90b64f7a0ff1e246d1f23e81eab3f55d933bc2003001c3191981f155ff56aeea",
+      "targetLanguage": "en",
+      "translatedMeaning": "His wife was Sulochana, who was called Subhaga.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "459e8fbd60012ec884756b15636dd2c7fa33e261281d6e5e2d8360a0a44ed3ee",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sushila Danashila and Pati Patwari.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "8ce32ff3de3321b0ce6b27c93878eea2d3c40982c825c99d0bead33a42664ff4",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is better for him not to have a daughter than to have one. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "473fc79e1d753e62389e807d0dae0ac9f97d07997adecfc209ef657736922872",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name Kamanda was twinned with Chakrata.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "9ff038c650dd08bf6dd3b7c41363d7dbd4b7edc691cff287fdc71dbf29aefc6f",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am going to spend the night and the day. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "71fffa924c27e739e7dbbdaccfa64e6399d38bffbaf93f3e9d18f4b24c6a90ce",
+      "targetLanguage": "en",
+      "translatedMeaning": "When you reach old age, your parents will forget about you.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "bcadb745de6ecfc52ac93a8039f67f832d248f265cecfe870c086dffde511d1c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Marriage is a cycle of wealth and fortune.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "19b6a997293ce592d8fdb87ee7288df53ff7097888e461c868043210801259da",
+      "targetLanguage": "en",
+      "translatedMeaning": "The family name of the deer is Sukumarangi.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "f61753f8c234f82b64c4e11fc51dced201770d25b23910ae104ff0ce821162e0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pray that you will always be blessed with two gods. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "127165319d337c35d1cb3b078dea259d5ede78efd434cf8eedbb67b40b3bf715",
+      "targetLanguage": "en",
+      "translatedMeaning": "Today's women are very beautiful.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "aa98901d70b8c7c5a217fd1c531a62ec0efe04a3b9d1b3c8064e2269f3188211",
+      "targetLanguage": "en",
+      "translatedMeaning": "The family's name is meaningful in itself.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "6e34c270e1b60cf657ec55389a101ee7c9cac7a8f1f8fdf7b8695594816cb65f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Seven sons, five daughters, and five daughters.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "b69e5a977c9670c5e82432c0533aae6d79e797f27915fecc1427e61819999d12",
+      "targetLanguage": "en",
+      "translatedMeaning": "He won the fifth prize in as many days.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "5015e6aab1891727153c08f88c06f53918ac3722e801ede2252b6c4aabaa5757",
+      "targetLanguage": "en",
+      "translatedMeaning": "Your mother-in-law died with him.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "109d5ba72a4ac742a9bb4ff9913304f64213b971e973ded9d53697ddcb659d8e",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will not lose your faith and your righteousness. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "8016a5e3d797ee34c49a11d41cb8655dd6d9b8a0b9acf8d743dd8bc6d65e7d63",
+      "targetLanguage": "en",
+      "translatedMeaning": "Loss of life, loss of food, and destruction.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "d8925cebfdaad6a00b068c92f3a6ef59270a59e8781de428cbed99c32ef89e24",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wife of the righteous woman rejected you because of your anxiety. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "93b39d52845f561c27cc766ece6a717fc1ee96f6e183a242bd5e13180b3f715d",
+      "targetLanguage": "en",
+      "translatedMeaning": "He did not take it, but instead sold it.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "ff238f13875b3327da1c0d73952295ecd1d8b6a6618f379ff0cfc04ecd117565",
+      "targetLanguage": "en",
+      "translatedMeaning": "Now she went to her father's house, which was known to the children.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "c43b0bd64c4b5b83fc841f57bfd2ccd6b3e2ae366b2627f09c30522e36de2211",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is a matter of family history that nurtures children.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "915047e26ac2822d799e89e984ea76074b55571a224ae5248bb74e06713f21ad",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was drunk like a maniac.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "0625ceed00bbd6a2b8829a56b365ff9406d7419b235e22f788abb815b05075f5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The island is like going to an unjust city.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "a96563c9b441cf0959e2e445de4649207d0420631bf32190da60de5940816643",
+      "targetLanguage": "en",
+      "translatedMeaning": "A woman who is married to a man who is married to a man who is married to a woman who is married to a woman who is married to a man who is married to a woman who is married to a woman who is married to a man who is married to a woman who is married to a man who is married to a woman who is married to a man who is married to a woman.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "3fc86e116ae4bba912ca4bab8142e9a8d59bba01800428788bad896fa1e5ce15",
+      "targetLanguage": "en",
+      "translatedMeaning": "The swordsmen, the mighty men, and the violent men, were weak and valiant.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "3f40ff6d19b97d2cde40a69077a0e5eda5490c329b68138b51dbb04662462015",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who are happy and contented are the ones who have been taken away and made rich. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "0d93ecc78a24e83c0c0123777e7e81a2bb416c8c26b1a5a9a645fefde990d8ee",
+      "targetLanguage": "en",
+      "translatedMeaning": "From their father and mother and from their friends and from their relatives and from their towns.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "fba2fdaff2e9769d56b02efdf5f7438ea722d343222ff300356a52feee6cf4cf",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two oaths are witnesses of the wrong-doers and of the wrong-doers. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "862178a4d90cd24bbcd57a69ab49ca649ea890832c6fcc4a38eff9eca06999c0",
+      "targetLanguage": "en",
+      "translatedMeaning": "May all these people be blessed with the bliss of righteousness.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "366cf11915b43f7a706ddf7c806211147d54942811ee9d20bb9ec2eabbcb3af5",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is an abomination that a cow should be eaten by her people. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "0379ade07b586e0b2eea8c4cc24abacd4e968b0b6de34174cf93da77a91efe85",
+      "targetLanguage": "en",
+      "translatedMeaning": "The king's permission to enter the palace was not granted.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "91657f6cb2e1ad311b750082d99237b531ed759426ed255d2bc670ba740b416f",
+      "targetLanguage": "en",
+      "translatedMeaning": "As many as are in the wilderness, and as many as are in the wilderness, and as many as are young, and as many as are old, behold, I live forever. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "bad3c6a107d1e681ec1b68244dcef182bc57d8b4df6ab2c6c2561fed417ac12a",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the dragon sees the lion, he flees, and behold the beast.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "b5d88ec445d26cccc5f9a18c6644b2ddebb443bab31a2e9618f9a8245d821b19",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are two types of fish: fish, fish, and fish.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "d0db8c2b876db7d78d88aa534e4d1e8e9a6098727199f6cd46b86250406df726",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two tribes of the Hittites and the Gentiles ruled over the land.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "c3a09a5be4ae870a89f6735963667c003a443d8a333991398242004e0a2057ce",
+      "targetLanguage": "en",
+      "translatedMeaning": "The lion's den and the lion's den went up and down the hill.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "94b8db324358a282d845eb88576ddc019260af719bb34d427ca8b1633f88a50a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Make sure to mix different ingredients and mix well.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "4d545764825fac76e2b5386bee2db2f011a8854424c43ca828138fccd3a65205",
+      "targetLanguage": "en",
+      "translatedMeaning": "The house is made of wood, wood, and stone.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "4cfe1bf9f62d27181ad7cffe7b0e04660e4a9b4d90fcf5d704e2e059efe96e59",
+      "targetLanguage": "en",
+      "translatedMeaning": "A large cross-section of the area was covered.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "1fbf31d92654554be5ed5e2814256ae4619a9de47ef05799196bd3ebdc8fff92",
+      "targetLanguage": "en",
+      "translatedMeaning": "A father-fearing wife, she was given to him along with her children. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "a67786ab7b352d6461fb9b581dd4223705ffd96206ffa13b9a33b843beb0dee4",
+      "targetLanguage": "en",
+      "translatedMeaning": "When they reached the cave, they gathered the house and made plans for the king.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "2f67012b2da0e2b8f30d6acc813ed369e62698ea12dcbed99942d69afad65e62",
+      "targetLanguage": "en",
+      "translatedMeaning": "The children of Nana Kalakar are also bright.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "efd359b31d5a8cd70c4fcaf8753be8d2e332435e8406fc0d7af89d95a4721817",
+      "targetLanguage": "en",
+      "translatedMeaning": "May God bless you and make you happy.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "147e6e9c6b59bd3504b35661741abd35671c75a1dfdf5e968b8f5095b27b88ce",
+      "targetLanguage": "en",
+      "translatedMeaning": "You killed people on the way and went to the cave. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "d0b43cb5f890d12f640c1683a420a8da7624efa364241e386240a23133abec7b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thieves broke into Sabalayoshidbhirbhasa's house.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "f0088a22c6c1248a46596e47dfee3d7062e581e1d5848cdfac544f0c74b9d984",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sometimes a Brahmin scholar is known as Gunavardhana.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "f00dc5863a9fdbcaa3fd1c0022169bae2519aca29f828410d5ef8db6b5fafea8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The one you see on the way in the afternoon is the unit.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "21c895d392e4637afdd1223276248f6b9e9a6a83b50e9cb689269c73510dc333",
+      "targetLanguage": "en",
+      "translatedMeaning": "Take the water from the south and wash it with water.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "478b42db021313983db7549f1acc50534061799181cad66aeb742621ed632642",
+      "targetLanguage": "en",
+      "translatedMeaning": "He did not know the wisdom of the devil.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "8a1fd449703f30e9a7d0d07890308f0634be41702ddfbf387b5920a5cdb2fe2d",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will not live on your own, but on your own, and you will live on your own. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "efebecf5cb78e77ec13effc6855a75273905d6609695c63c098cfefe0f676119",
+      "targetLanguage": "en",
+      "translatedMeaning": "Be very compassionate and considerate of your own interests.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "5c62ce91c3fec4861aa3f65acfc6baa2b8410538535064d72c9ddc9bca9d8bf7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Quality enhancement.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "9d0e71cb56b12923051717fdac36bffe6b3a1733c6a103f9e719da67a029f2a9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rich will know how you want to treat me. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "88648d667b5a77505ec05e19757c640ccbff2abaa3c372a7a41cf3f06b13b988",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two of them sat down in a quiet place, filled with fresh water.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "48b51508e4bbba61f20f6cbd67472508b4e1a2eacf010a8415429f062d8a1850",
+      "targetLanguage": "en",
+      "translatedMeaning": "Forget foolishness and believe in righteousness. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "4b59e451713fc94c1493fffd31b2caf0b6b1697573cf13196bb14e83e02ff354",
+      "targetLanguage": "en",
+      "translatedMeaning": "The first kanta to be found was the kantatarapara.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "caa5699253720a5219bb50eb6874e7617ed3f5f68e3a0451cb3a0bc7e13f50fe",
+      "targetLanguage": "en",
+      "translatedMeaning": "Swachchara Paramodara Sadhvi Sarvagunakara.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "7f599d53665d8083639a3edd17667f215d303812443249071d07e6019ed79fb2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The children of righteousness should grow up for the sake of the Father and for the sake of the Father.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "344a29bdc7fb9955b0e31783a3fd547f048cbf06455aeb2b5acc090a8166da88",
+      "targetLanguage": "en",
+      "translatedMeaning": "With every effort of yours, there is a desire for the Dharma of the country.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "da661e7630a305fe66e4bced4a493fef394d19caa3a485c071adf8f3e9b967e5",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is a waste for you to give birth to two children in marriage.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "086b10bbb6658b1a55a057fe6d98eabafa4e543096f3c9c7849168c51f99047a",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am your Father, and your Mother, and your Son. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "a2cff1388cc1fe7f0651f6ea25bb4a020a3b629fc3dd218d10096fe2e2a78faf",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fear of the living God is in the Father's law.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "2a9d057c712f6f1f6312879dd59c18d424ccd6ebd501bcfc90eac2240408515b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The robbers save the robbers, and the robbers surrender. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "17b148b95e41e5aeabf79cabbd777c1d652330f22f9cb74c2a0b7ee28ef4cf76",
+      "targetLanguage": "en",
+      "translatedMeaning": "Both are worthy and ought to be sheltered, just as I am worthy. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "1931e24e14e4646aa41979b62ae25f49ff72319cb8922c638f1aeab7be3e62db",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are thousands and thousands of you who have died. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "b3e946bee2caa96bdaa2b5658e2f4bba50488a289a9505a97aa5c5a8730966b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The consumers are all women and children.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "ef8a1d2cce7f3051dd242f7588e5252fd7123ac638193ef45a431edf4565430d",
+      "targetLanguage": "en",
+      "translatedMeaning": "They do not share in sins, but they are rejoicing over them. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "9f7f2e55569d20b94920e0a21036a04d28161ee22d04c61b2cd54df63b7e590b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do not be deceived by sin and do not sin.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "617256ae4d77f0c40fce50949ecb95c803fb015cd0172e4112217fda5dd706d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Shree Ganesh Purana, there are seven names for Somakanta's previous birth.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

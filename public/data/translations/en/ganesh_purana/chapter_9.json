@@ -1,0 +1,814 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ganesh_purana",
+  "chapterId": "chapter_9",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "f6196a9d2573c673a500a06f230814616b17a2706f376d433f50f9354ee6b503",
+  "verseCount": 80,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:23:08.536945Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "f469ce5878cf5b4f8c08c72b0704b9063578bc110f1739721edc1228e5541618",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is not new.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "b339849b4c5532625ea11a56c0e1421e72ec402c1cbeee4edcbefb71638b11b0",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when he had finished listening to the voice, he fell down again. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "58a3ac2a59d0eb3af2f15073dc24d77743f592c3db13621f54a84b3381dbacec",
+      "targetLanguage": "en",
+      "translatedMeaning": "Behold, I work before I see great sorrow.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "02a6f50382777d6e949f3474084d2a7d37208b8bdec4934b75f9c408542e2e02",
+      "targetLanguage": "en",
+      "translatedMeaning": "I said to you, \"No sin is committed.\"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "0eb1772a5743225155af9241dd30d000965ea48943d81609114f056649a9a8b1",
+      "targetLanguage": "en",
+      "translatedMeaning": "And then there is the destruction of the spirit and the destruction of the spirit.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "24a7c68f6624f00a2c9a9db82fafa07db1b7360048104b09a90191e629b12e64",
+      "targetLanguage": "en",
+      "translatedMeaning": "If you listen to the Puranas of Ganesha, stay tuned.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "e9af4b7aaa7b778fb9b63565f0ee615ba2e45c9a18d7fd1569262ad9ba5836bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is the One who sent me out into the sea of compassion.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "2bd81b9b66de252edfb30e14e4517959b3aa8506f10fa2f68c3beb2b4a33bcf3",
+      "targetLanguage": "en",
+      "translatedMeaning": "That is, the name of Ganesha is Shatashtamutham.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "17d2913b9c02a9adcf446fb7d23de428cc50204b3a41067156ff8247a5cfc157",
+      "targetLanguage": "en",
+      "translatedMeaning": "When he had seized the water, he did not drink it.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "78f470567b40ca26ebc85ad886a7018048011d7810fa4d7df1984f60da38129e",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the water that is boiled, the water that is poured out of it is small.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "7d5ab43d3f1a69224f494050123fb9930de88ebc06e6faaac85663e2e3ecb568",
+      "targetLanguage": "en",
+      "translatedMeaning": "Krishna immediately left the land he had acquired and went to Vruddha.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "f110ad1c346e786db7f47fa0e90a82a4ae0f81edc0b7452b08e8151229c3ec9d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seven pillars of the heavens and the earth are terrible. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "9832be41e4af4d7c35e764c8f0721e0cdbd8ce288196d43f1b5f0b7fe748a3d4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Karalji was a long-suffering warrior.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "fa6c2eb431074e5936e20c70a57b2df13b4f628bc8d9a3d81bfb94aa5e581eb0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mukhadurvamanna is worshipped for a long time.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "e4f82c67a642d7d59dd82dbc025097f00067b336942ff41c82ae01c1ad97689c",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is the one who makes the eye contact.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "c85ea2cedf92ec6edd43c20da392e7605f9770ebeaf4194f9cf0ece567bc57f2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Alokya Dudruva: All of them are residents of Tadashram.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "344973af7983efb2df66c72d1a1efcd315bd49d6ae47d6337885fcc6ceb411a4",
+      "targetLanguage": "en",
+      "translatedMeaning": "It was wonderful to be able to complete the entire day of the festival.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "272d32945e8433dc7ee6a65034baf311e5c5e4c17e091b99f8bb0506f37cc02d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The person who is naked is twice as much as the person who is naked. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "07dd8400f39eeee901d788297f59f60288fc880b5da5596e8bf381b5f30a19d5",
+      "targetLanguage": "en",
+      "translatedMeaning": "What do they call scholarly scholarship?",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "f1c3a3312d05d75803d763b2bd2a8feb6c9d6c13d236c23f65dc90d5288845ad",
+      "targetLanguage": "en",
+      "translatedMeaning": "I said to him, \"You are two generations old and well-pleased.\"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "076cf70d8d8523eb63cc075ca0634c49be754850574f370659cf48e61b58cb65",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am a sinful man in the name of the flesh only.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "258dc61a03cdbd76b9592dda1a447d214c308db2058efcf1b7b22f8d856a06c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The water that flows from your mouth is royal. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "0771e16e3b6983b3ea4e756375b7732eb2275d1e1bf0e8111c51faa4976de27b",
+      "targetLanguage": "en",
+      "translatedMeaning": "If I am hungry or thirsty, I will not want to eat.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "a94a162c6caecd0e4d67fd803b7bc360d8386bde47c61b2520a851a26ef777c1",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will eat and drink, and you will eat and drink. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "1ad1a8a131266da53aa80cd6cfad9a08ef5273bfa3514cb4fa44974cc6cf1eb9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Tell me what you want to do with your house and what you want to do with it.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "591346f1aac536827a3e83c72a204952008f40fc4001c419e3a65c687a0b1b48",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the outside world came to you again. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "08ebfa52ad9b470377540a57a0e880c97404a299c1f67d5dcd9bfbdd5c6d55b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "In this rasa, the simple heirlooms are stored in a container.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "de26065cbdd328e975d9ee164efc7be3200c33af05d4de344b95308ae11c7bbc",
+      "targetLanguage": "en",
+      "translatedMeaning": "I command you to eat the fruit of the vine and the leaf of the vine. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "3fc1ee8ddc64316c3993a990d81fa70f8cc2762efbc239645737f7ab1dd51f14",
+      "targetLanguage": "en",
+      "translatedMeaning": "But I did not eat the fruit of the vine, nor did I drink the fruit of the vine.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "9a6e56537237c867d63e13b0bf53e51181958f465454de53229118e41dd65291",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then he looked at the tree, which was dry.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "57768788aa03889caad99281300d77bb2c82fd605bd3bbe8565e134e9ed0ea38",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhasma-sada-bhava is only the touch of two trees.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "600a74a1f7e9b746bf647e0614e88104a94d806c01d9672169326782059ce1f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "When he saw it, he was afraid and burned with fire. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "a47dd137e51d1671003ceede5b9728bdc5a7cd32f9b4c869150d06dafd2b2dfe",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sage Somakanta was reincarnated in that villain.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "dd9dbcd94983ad65dc2788a9a657abecddf942602d360389d6d77f27dba346b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Puranas, it is said, \"Righteousness is not good, but righteousness is good.\"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "25d7361d8b13220e9d5a06ddcc30316e19d4c01fd16abafefe7a6a371bbf28af",
+      "targetLanguage": "en",
+      "translatedMeaning": "It will be repeated every time.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "66f8089383159aa2cae74ee91d0a44e40f338a86e27981e26612cfbd0801833e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Temperature rises on the day of Samvat.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "bb4b2e0b625d0c781f2bae67e3fc20301f11f2131699df933d2f9866e77ce1a8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The future is the same as the future.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "02cf81ad76979e3c40d990ccbda9237a9485af1dfd889036cdbc74d7454ba90b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Puranas of Ganesha are not seen or heard by anyone.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "b318f1c8868927beb2b71394f2fb91413b946ef180a1dc24adbfdc4f4c465b31",
+      "targetLanguage": "en",
+      "translatedMeaning": "Where does the brahmanavya ̄ ca ̄ rya take place before him or her?",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "a8fa97f3bbc48d69a89301f864965615c27ea9a6ba89a562d198617113ed68cc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahman said that the Vedas were slow in practice.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "ace13ed01992b9078327c282e4d95573dc3133d436f6c31a4a79674d49763421",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vyas said, \"I am aware of the Puranas and Papanasana.\"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "314d17bf407fc854b2e7e2b940f564b58a766c67e223896700f391f84305d7c7",
+      "targetLanguage": "en",
+      "translatedMeaning": "And I will make known to them the footstool of their feet. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "2ad81f16a6c2dffe41b3f33f00ae8d53e2841010b79ff686c9746472db70774b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Conceptualize the listener and the Puranas.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "8630235456fdfaec9a8945e5d39ae6014e78a45672435843fe4ab738737a3f3d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhrigunanodita was baptized with water, and Bhrigutirthi was baptized with water.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "e64af0a9889b108f3e7779f3a10bbb959f61ef02fc1a610535d8ade7ed733757",
+      "targetLanguage": "en",
+      "translatedMeaning": "The resolution was adopted by the Somakant community.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "77552f95aa7a41b91b9dcdfe01a90d70b3aa1fc2c11d14ae8d3bf2f84aa1494f",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have seen the Purana of Ganesha. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "d28e96cedae9a963b8dd7c5f550415be4344c0b70d94df36fc9226881425a8c6",
+      "targetLanguage": "en",
+      "translatedMeaning": "In Sankalpa, however, the king was healed.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "f75750ac729c80ee7f908f265e4c0d0fe82e0bd9a77eb100328772b250dfe269",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhrigu Prasad's blood is made up of worms.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "4bfcd7ba6d0f6727632a1f596fe0e9fb857d6a0e5564c682620e2534ce25ce8a",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was caught by Bhriguragada, who was overjoyed and elated.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "f259802cb042fd837d973a4cdb4126fd80e58fc7295f0a85120b8cb379153bf2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The one who sits down and does not want to sit down, the one who sits down and does not want to sit down. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "051c40e964175d38a9e7e3008149cc8dd435cea3bd1eb0b93806b82f1d09cef6",
+      "targetLanguage": "en",
+      "translatedMeaning": "It was better for him to have a divine conscience than to sit and talk.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "8ba971bdd29efc3dc01e179f8a2778a3592f3d503f2ee813860b084d59f3d459",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am grieving for you because of the greatness of your heart and the love you have for your mother. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "faebc4f1930ce1fdf1cffbaf178c1f24919fdfd3b89ad5cef2cbd9bb11cfa843",
+      "targetLanguage": "en",
+      "translatedMeaning": "Tell me all the amazing things about double donation in the Puranas.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "916f7f6c8d248136a61a91b533a5d0cab3fd203efdaab0c20c971c6ee1f7dbe9",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will speak to you in this way, as I have heard you speak to me. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "0412ffdda55e111db367b2e7f60efdd2a53e145154a409d8b955e3d3d6c1b6ac",
+      "targetLanguage": "en",
+      "translatedMeaning": "Listen to the everlasting beauty.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "0a85a8f4077e4511ae7e685e5b152721a59be561e62c7a2cacc4eb14134a63bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no sin, nor sin, but sin. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "278edc79876ddd86ba29d05862875dd56cc95f6dc36058df64bd220d6042578c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Even if he earns seven births through Yashyakarna.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "e39a52d3a2977e6dbdcc3e0bfdf4bdaded27dbe08b25052131b275d3ef0b81be",
+      "targetLanguage": "en",
+      "translatedMeaning": "The small things and the small sins and the great things will be forgiven you. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "f899b3a9b0e6f6d735564f31a109b8d5b833664eb5b67fb6b5aae8b4c17bafcc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Immediately, the two places where Ganesha's offerings were made.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "ab26e4095f4643d16dda3818ee7dca5113a060a65ece5aaf38cc9df04537ab4f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Abyssalism is the denial of the truth and the negation of the truth. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "e30c3817f08fa1b228bc51596898fa3dfb0d10e3743ed56625e498ded4e5211e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kewalananda is the form of Manavāgāda.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "5f5454a51556dc14c8d881355c44b17f0f46138e697f47c5321719f3446dce18",
+      "targetLanguage": "en",
+      "translatedMeaning": "The form of which is called Navidurbrahmeshana.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "0d5a13ad63ae5457f969bc70444962418f3be18ec7a961ff32911f23519a4348",
+      "targetLanguage": "en",
+      "translatedMeaning": "Say a thousand words of which there is no glory.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "2eca61f1608ee4aa338ac1c6570e7cf1929b64366a94a3196f8825da358e6146",
+      "targetLanguage": "en",
+      "translatedMeaning": "Any other scholar is better than a prophet. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "40274daafda2e10016669fbb68f8808958755130570ee52ac1c24f10f186f3e1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Before I hear it, I'm fine with it.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "e9f8623f0391e2886f7684f74ca89de2fc0eedafdcbe249a1cc90200ea40632c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Transcendentalism and Vyasachamittejas.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "6e8a04ca3d8791993ff321358bafb5c963564658d8a372b5bbfa58889ce597ea",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sacrifice of the bridegroom and the bridegroom of the bridegroom began with a loud voice.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "34a53c4e1e69bc1aca72370f688166edfaeb5774885b787aba1c70d34fffeedb",
+      "targetLanguage": "en",
+      "translatedMeaning": "His devotee, the king Ganesha, was all-successful.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "511255dcc261dc453acf64c792d569d98e63979254fc26894e4462c61bc7d391",
+      "targetLanguage": "en",
+      "translatedMeaning": "He did not ask for it, nor did he ask for it.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "13010bf6f2d0e937e334b28baedc3292287b84c0584c5f99e1c51be7fd96a135",
+      "targetLanguage": "en",
+      "translatedMeaning": "If everyone else is doing it, eat it. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "0d270567f192d8f573e721757da3b6068b5ff618cb68aeb1fd3b3c88fd46413b",
+      "targetLanguage": "en",
+      "translatedMeaning": "One of them said, \"Look, you are walking in the middle of a storm.\"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "105a096694fb1b1da7ef45d904aa12f6cd0d312706659ddb9e17ca489f936e71",
+      "targetLanguage": "en",
+      "translatedMeaning": "Feel the pain: Canaanite is alive and well.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "a428cf6daccb03d877ec986687d6536a2c910eaf44091cf130f7c118f328d987",
+      "targetLanguage": "en",
+      "translatedMeaning": "The whole of the day will be haunted.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "90056272ca6eb64cead35a3cc9f81157aa8ee009e6676e7c21964567ad3e13da",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who do not know the Vedas are excluded from the study of the Vedas.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "c20a767e380a4177210d9d45e10afb82e620a6921a301517052a407d1ceb5dc5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Varna is a non-invasive species hybridizer.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "4890e003e0f8286aad503cce8c7271e067c9712d15d88424e0c0a373bb585d90",
+      "targetLanguage": "en",
+      "translatedMeaning": "When you look at the arts, you will see that people are crooked and sinful. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "66bd96e25b59caae4e29e0ae8be3efa00c9a28cf945b521c5656c82036420ad5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dharmagupta made eighteen Puranas.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "eddb6c0f105b229890dfc14801b3e8f4cda4ca89309f2ec3437b0c67e82b65f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will understand the meaning of the Puranas. \"",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "86a4d5d5c4614a1a86f5f5a8f859e46188b9a99fc25fef6a8676758bb53df0b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "That is how we know the form of Ganesha.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "277444be648bf7b3b85cd9c960f406ecc704b06a8505b4f7bbb5144b7661170e",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Shree Ganesh Purana, the name of the king's preacher is not mentioned in the liturgy.",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
