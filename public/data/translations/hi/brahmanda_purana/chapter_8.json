@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_8",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "752e38962cb1b83fc7640826e9627a2dc4d6225c8c4816e93490474bf4ed38f7",
+  "verseCount": 67,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:33:23.545093Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "4151997c98f03d22f6ac98a992588724d55f5713e05e8efb10b713d2578c394e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस तरह के शरीर से उत्पन्न होने वाले कार्यों के कारणों के साथ, यह उस व्यक्ति के बारे में है जो उसके शरीर के बारे में जानता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "5d730a8ddd47451bc6f8be1bf9628e839027b641e8d213f7d4b8e7e76756a82c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिस क्षेत्र में वे चले गए थे, उस क्षेत्र में वे धैर्य रखेंगे। फिर वे भगवान और उनके पिता और मनुष्यों को पकड़ लेंगे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "ecfe14b98e8bb73d82d48aa7f3cb8ca44e0cfb86eb8f3683b732fdd1b021b1b6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीतर में तीतर का मिश्रण होता है। ठीक है, वह लाल रंग का होता है और वह लाल रंग का होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "2c9e562dc890b5ea7330e1b1ff0be98ac9fc00aafb23333c4c34e11c29b01f82",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसके बाद से, उसने प्रार्थना की। उसके छोटे भाई की मृत्यु हो गई।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "6f0ce5453b214b13c815c6d5456d82666a0c49835c9f4855bd3b56e57cbb847f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपनी आत्मा को याद करते हुए, वह एक वैज्ञानिक व्यक्ति था जिसने उसे मृत घोषित कर दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "731dddfc3f8ba2aedccc5c564de24bdcf850757e31818b3f67becdf679f29006",
+      "targetLanguage": "hi",
+      "translatedMeaning": "साँप के बारे में बात करते हुए, वह बस रात में बाहर निकल गया। वह एक भेड़िया बन गई क्योंकि वह रात में एक महिला थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "b6947242a018ad0ac188234b344730978e5334bedf072f4b242234032442ede9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रातोंरात लोगों ने खुद को फिर से गले लगा लिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "d7e984b2524830101f49909361a7ae70a3353182fbe8ef27a5fcf7777e990494",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह वह है जो अपने आप में एक गुप्त आत्मा है और उसके साथ एक महान आत्मा है। उसे अपने मनुष्य से प्यार करने वाले प्रभु को मारने के लिए कहता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "dd252de78521de18c260ab0b2ab31db60615c013843ce5de53f11e4673e5ccf6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और जिन देवताओं को उनके मुँह से दिया गया था, वे उन देवताओं की स्तुति करते हैं जो आपको दिए गए थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "b353270bb2c72ae350f8a33b33a537631bf1482a77c54f9546cfa2d7d3d294bb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिस खेल को धातु की रोशनी कहा जाता है, वह खेल में कल्पना की जाती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "56763ea1072210e1d10a11a61a332c9832e8c939e73d0f9b0487c6641c6282c4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हम ने देवताओं को बनाया और फिर उन्हें भगवान के रूप में स्वीकार कर लिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "db6f3ff213784f73734a6ae7f2f3f06f93170bdd60b39ae86ae16889c700f6bb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन में काम करने वाले देवताओं को देखा जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "701770498ed8c3e418f87928b5d63c6b97daaaa72a80b634e6c6c748c816ddf2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "केवल आत्मा ही वह है जो उससे कहीं अधिक है। प्रभु वह पुत्र है जिसके बारे में वह विश्वास करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "3b7a13e7f32c594ad36df8787a9da980adf9fed757a539d8f7e825843b88353a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पिता ने आज रात और रात को अलग-थलग कर दिया। इस प्रकार, उनके बीच पिता और भगवान की पितृसत्ता को याद किया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "3ef8fda4e8a289785d0ef2b1ea496638f41bfc1d9c112cc4962b8b77a87be2f8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिस तरह से उसने पीटर से बात की। सांप ने देर शाम दम तोड़ दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "47a0617a62c4cb1306b8a03edeaa443d3c47cf25ec3bbe0e93d5f42921068f16",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ से, देवी-देवताओं की रात के बारे में बहुत कुछ याद आता है। उनके बीच, वह एक बेटी है जिसे वह गोद लेती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "c693ff6cf1254f2d427cca9fd8ac34a532af2c834284f39becb4437b65a935b3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अगर देवताओं के साथ रहने वाले लोग उन ऋषियों को मनुष्य के रूप में स्वीकार करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "ce52ad0511c4609a8647437671e3ce1553f0105fd5fca972ad3e42e028ec933f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस तरह की रातों और रातों के बीच एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "b7788bfeac78d40a607d28581a373387828c5b91f90a04d6f1a8474f2ffa49a7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राजा एकमात्र आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है जो एक आत्मा है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "947e2e704db2806cc07ec9b9ccb014ffa3f747a24378ec8c805d674d42f3df69",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मनुष्यों के रूप में मनुष्यों के रूप में मनुष्यों के रूप में मनुष्यों के रूप में मनुष्यों के रूप में मनुष्यों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में जनों के रूप में",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "ba66800ddc68487999bec441b87625f7488a5d3efcb289fbfff2aa9b1df905f4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक सांप ने जल्दबाजी में एक प्रकाश के साथ जन्म लिया। हो सकता है कि लोग एक प्रकाश के साथ प्रकट होते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "93c75b5bb187e15ec8eb52bacb37bdc67e5be0b1d1b16cbccc25d168ac9bb626",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस पोशाक के साथ, महात्मा को याद किया गया। आज रात को, शिव और ज्योति की पूजा की जा रही है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "fcba321f14d5eec80f2e4fc50e98f031272ba094ed6cdc0e7231d568037d3b1c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ज्योत्सना संध्या एक शाकाहारी आध्यात्मिक तिकड़ी है। यह वह है जो तस्मानियामिका है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "ae37b2f8ce97fc08004338f8a497c7bd8e8c4b578a48190e81036c72a15d5c7b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अगर आप ऐसा करते हैं, तो भगवान भगवान को खुश करके बनाया जाता है, क्योंकि उन्हें जन्म देने के लिए जन्म देने के लिए उन्हें दिया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "fe9613753c3c4e5dce834aa9e0360a6048eacdb3890fab004ad383b5bd904fcd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रभु ने आत्माओं और रातों को जन्म देने के लिए आत्माओं के साथ क्रूरता पैदा की।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "cb5e0e1422e5d5b760f1af48d7bcf4a9a9a28e10881e9eb61c494062b0323073",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भविष्य के देवताओं के साथ। पिताओं और मनुष्यों के अतीत के साथ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "3230824ec90fb15b48d928bfce5bafd21cde63ddb254faf73edfcdc05c6ab628",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रविवार को सभी बहाने होते हैं। रोशनी रात और शाम के चार दिन होते हैं या नहीं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "ddd1f1db0f3faf92e5009818edd1e07c939ff1fe2c53bf3816f9044cc75a0785",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान के देवताओं को भगवान के देवताओं को भगवान के देवताओं को भगवान के देवताओं को भगवान के देवताओं को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को भगवान को",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "7512e95736fbce44e028d075082f1eba50f00fb2c637a3381daa2c5f257c874d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने पिताओं के साथ रहने वाले और इस तरह से पैदा हुए लोगों के साथ। यह प्रभु है जो अपने आप को प्रेरित करता है और उन लोगों की तुलना में अधिक प्राप्त करता है जो उसे चुनते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "20fae9ed33fe327f962605a6ac569e1521541143a4d6d2731cf61e1f8b4eb707",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह मूर्ति रेशम से बनी हुई थी और यह एक ऐसे व्यक्ति के रूप में उभरी जो भूखे लोगों को पैदा करने के लिए तैयार था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "34e12eb3b2ccef63e5d40e928fcd548842d0c5618d819415158332f61b4e589e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और वे जो सृष्टि कर रहे थे, वे भूखे भोजन कर रहे थे। और उन लोगों में से जो हमें बचाने के लिए कह रहे थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "901b5776b9c3c71a98813ce3a597c604e42b10be2e5cd50ca3240b0f2d85de6e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक राक्षस के रूप में याद किए गए आत्मा में रात के बादल। हम एक-दूसरे को देखते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "e3623f38d128e804e28f8a81c4be44e5defe78ec8157fa653d3f0172587cc2f6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार वे हाथियों और कुत्तों के साथ क्रूर व्यवहार करते हैं। उन्हें एक धातु के तार के रूप में देखा जा सकता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "487c7619e137f347cb7be244411108e379d83cb46447558ad0cad91c100d4114",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार के चाकू को फेंकने से मना कर दिया जाता है। इसे सुरक्षात्मक कवच के साथ एक चाकू के डिब्बे के रूप में संदर्भित किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "e7954a0ee9af27983d966513f0e25e0cf6c1e4bb4faad033787af4b0d81d4038",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह देखने के बाद, वह त्वचा से प्यार कर रहा था और अपने बालों और सिरों को शांत कर रहा था। वे सिर पर उठ रहे थे और बार-बार हाथ हिलाते थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "fd6fe19855fc73a75a6840fde25977dbbb339d7a9fec185e3f6a459125cbe09a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिन बच्चों के सिर पर पलक झपकती है, वे बच्चे की आत्मा से मुस्कुराते हैं और उन हीनताओं को याद करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "3b2a35c58395b9085881b58337c25d41fc84a7ac395c4a7bdd7dfa88b8e65ed7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बारहमासी और बारहमासी भी सरीसृपों से भरे हुए हैं। उनकी लय पृथ्वी पर है जो सूर्य के चंद्रमाओं को घिसाती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "1797f72df506e4db650d252e01f3a9517d5b1aecb85e517bb7249e251f7570f8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनका क्रोध और उनकी आत्माओं में सुधार हुआ है। वे जो निवेश करते हैं वह विषैला होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "e3c92261d0eaef55ee7c97f7df43da493a56f4a1cc5b9eeb574033155d887c90",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सरीसृपों को काट दिया जाता है और फिर क्रोधित आत्माओं का निर्माण किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "9e7a0288670030e31774dc18dceab6b068045519d35b481178b212708b11e54d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भूत से मोहित होकर, भूतों ने एक आदमी को खा लिया। एक गाय उसके गांधार में सोती थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "ee6a3e3ccd2c980a7e6059d7a11dfd18cf6f01d25dba175275ebe264ebaf9d6a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चावल की धातु को कवियों द्वारा पीने के लिए पैक किया जाता है। उन्हें पीने और पीने के लिए गंधर्वस्त से याद दिलाया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "a79b309bada9c851a3dee80e12a03c65d48ae8e8ca9e91993f8d1e6a676d9ce8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह उन देवताओं में से एक है जिन्होंने आठ सातों को बनाया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "630beb14a5731822bf83b24fe701b0f20929caeb4bbf4de05d0690896d725835",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक पक्षी को बनाएँ और फिर एक जानवर को बनाएँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "f72a58171b336d110bcde933206b76d0af6382dfc1f72d03a63d5d4c72ea6955",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गायों को दोनों किनारों और किनारों से बनाया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "b9a5bda2dd41b86d5722a1317d8bc17cafef75ec0804e125f93017e9e159b3aa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ऊँट में रहने वाले और सुनने वाले लोगों की संख्या से अधिक लोग एक राष्ट्र थे। जड़ी-बूटियों के फलों की कीमत चुकाने के लिए और उन पर खरोंच करने के लिए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "c90c11cf725f994c6a560c4a3b8f46f59d8adf4dc5f7697666180981cda99c51",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार, पाँच जड़ी-बूटियों का निर्माण किया जाता है और उन्हें झाड़ियों में डाला जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "9a4b9de1020bce29d3fbcd04e115e3bcd1a7ad83e26a83755ca360dc3491f7c3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गौरवान्वित पुरुष ने भगवान से हाथ मिलाया। इन गाँव के लोगों ने सात अरानियों में से सात पर कब्जा कर लिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "4dda956a1c84264fbfbabff42de9788af60f6db980d60a0413ce304edfb96392",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक बंदर या एक द्वीप हाथी, एक बंदर, एक पक्षी है। ये जानवर छहवें और सातवें स्तनधारी सरीसृप हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "7a39e4b8de09fea7dbfa223fd1e2bd8ddd7dad4f642438b24c07828e8373456a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक भेड़ और एक भेड़ के बच्चे के साथ दो-हाथ, और एक-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ दो-हाथ",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "892fcc8945aa9534edf588e4c5dd78c23659d726c87c9e26dd852195f6028848",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गायत्रियों और शिवों को तीन पत्थरों से सजाया गया था। वे यज्ञों को बनाने में पहले स्थान पर थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "59c645a4eedfbd36ed7297d86ebf941ca01a1caa447881b3a83799349fa1802b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जुन्निस त्रिस्तम्भम तालम में पाँचवीं और बड़ी और दक्षिणी तालम में से एक की उत्पत्ति होती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "d46658e620732f7623a5e08059a42ff977e6e2c292d29a3c7c711b25ac64c171",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दुनिया की सातवीं और वैरूप्य रात का शाकाहारी समूह पश्चिम से उत्पन्न होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "a9601d0e9392c73e6952de7af86ea192dce8db62de309daf03785eb28ee9a23e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक वंश के साथ-साथ एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ, एक वंश के साथ",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "469126507be85a5b98bc91dca61cb91e62bfddc837d01c480156e2d7d8de3b11",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बिजली के बादल और रोहित और इंद्रधनुषी। भगवान भगवान को सृष्टि में वर्षा के रूप में जाना जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "da5f6efcfce4851b90038e4d5dee5d10771481124f22d12e5a0a38ca6e2c4c1b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चूँकि उसने अपने सामान बनाए हैं, इसलिए उसे बलिदान दिया जाता है। ऊँचे राक्षसों को गले लगाने के बाद उसे याद किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "d1a423fc63997ed7d4cc9bded4bb832b74d4238a9172c916593924a622f8675c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह वह तितली है जिसने ब्रह्मपुत्रा की प्रजा को जन्म दिया था। उसने इसे बनाने से चार दिन पहले भगवान की पूजा की थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "1dc72870b5ccd84a2eb45e12db8b47f2445ae05f4592b3adc791d93556ed4d0d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसके बाद राक्षसों को चरवाहे और चरवाहे के रूप में बनाया गया। इसके बाद यक्ष पक्षियों को गंधर्व सर्पों के रूप में बनाया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "8c03e6db4cb5359ef924b1f50b78c239f856a76b5ee4adbff5f28660d5373ca2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नरवानर की रक्षा करने वाले पशुओं के साथ.........................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "a7a0439231d328a5da7a587d8258b48083616293e5e346ec9cff958251604e4f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन लोगों की कृतियाँ जो उत्पन्न हुई हैं। उन्हें फिर से बनाई गई कृतियों के रूप में संदर्भित किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "ad1ae1e4dfcc642d4900ddc910a6a51b2976e401ed652558456c2aaa1f5e18a7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हिंसक हिंसा और क्रूरता के कारण धर्म का पालन करना सबसे अच्छा है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "865e05b1413492047f782e4672fbc10129eab9a808edf67d1291ee4265b94ca9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मूर्तियों में महान देवताओं की विभिन्न आकृतियाँ। उपयोग में भूतों की धातु शामिल है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "f9967b5b09c8b990ebe6e33b1da9139e5386e6c9fa642f978b9b36e700de39f6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मनुष्यों में से कुछ मनुष्यों के पास काम करने और करने की प्रवृत्ति होती है। वे भगवान के लिए भूत-प्रेत की भावना रखते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "892018146bf67289ff735ad9c8ae41ac790d3831f75c1f6b3e4ffde6dfcf9125",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मनुष्य और कर्म भगवान के लिए फलदायी होते हैं। न तो शाकाहार और न ही अलग-थलगपन।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "5f93946182330becdd2a730c46ad9f06590b25baee552e54b8d1c610157ae7c9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "न तो भगवान और न ही भगवान को चूसने दें और न ही आप अपने काम के बारे में अच्छी तरह से जानते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "135f3007efb84007708ca119039a51a09eb0ac5c6b05b4e15a90f32869b33f23",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विभिन्न रूपों और राक्षसों के बारे में जानते हैं। वे थे महेश्वर, जिन्होंने वेदों के माध्यम से एक शब्द बनाया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "859d42bf261d9f7537be1b3b34b2855ba9ed91bc41244931371a148715bc4bd2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बोर और शिव नाम जो देवताओं में देखे गए थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "d2ec847908010ba38becc75ad741327b074412723c58bc562891f4976e5de06e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह कहा जाता है कि श्री ब्रह्माण्ड में महान वायु-प्रवाह के पूर्व भाग में दूसरे शपथ पत्र में मनुष्य-रचना का वर्णन किया गया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

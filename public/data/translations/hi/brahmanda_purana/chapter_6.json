@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_6",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "b17ab2e672def3ad9ac98ebed54a4720ab6d5211f55a5483f8b7aeaf13f584fd",
+  "verseCount": 78,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:24:09.765755Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "f0500b39af9592d396583dfb2eafcb6547eaefd190f9d5e39bf0b83cb3c9678f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पहले पैर की प्रकृति के लिए प्रशंसा की जाती है। सुनने के बाद, सिर के कप में संदेह हो जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "dafee3d81c5a702fedbd1072bcc28d01ead2c053c85017269c9e67967ac1db8d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्यार करने के लिए कपड़े पहनें और इसका मतलब है त्वचा से बात करें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "1b56ba3d352338d9a13ada5664c23a8886df61f7e033096aa20ae5eaca52cfbb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक समान कल्पना और एक वर्तमान। कल्पना के बाद, जहाँ भी हो और जहाँ भी हो। यह वही है जो मैं चाहता हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "ed35794dfcc0998472fc3bea874fa96071580d4ff0af932684c5a00a6dfacc81",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कपड़ों के बिना सूती कपड़े पहनने वाला दूल्हा। त्रि-विश्व की उत्पत्ति को एक कृत्रिम रूप से पहचाने जाने वाले मूप चक्र में।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "35549044e119d9cb66a605dddff0045adeba48d3436e684c445fc8de61979ee1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं यहाँ धागे का वर्णन करूँगा कि वे वास्तव में कैसे सोते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "47c354f07a6b23aa753e827cfb83f65d54607917a3856167472f537e82641fb1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन सभी कल्पनाओं में जो कभी और कभी डूबती हैं। यह वही है जो कल्पना करता है और हमेशा अच्छा रहता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "5719aff0362c79416770bcc75dfa53bd9c6cd55e0d199896ddd6519b825411b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जो पहले से कल्पना करता था और हमेशा से करता था, उसे कल्पना और उसके बीच की स्थिति का एहसास हुआ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "3b81fc83b4c695b911a47623af3b20874ea5b4c72d447f0a503ac54b0affa1f2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हर बार बिना किसी बाधा के लौटता है। दूसरा फिर से चलता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "cbafb67ed7319bc600262a0b30989d2db49773d8179c495573737145d6400906",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक-दूसरे के बारे में अलग-अलग काल्पनिक कथाएँ। अलग-अलग लोगों के बारे में एक-दूसरे के बारे में अलग-अलग कथाएँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "0006074cbd87d1e106a2c72e7725a1cea9a639ad727a0830471802b11c2c4e1f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यही बात कल्पना के साथ जुड़ी हुई है। अब एक जोड़ी के साथ एक अलग संबंध है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "6c758c3ebb2bcfbebfe7ded84291609bd21cae996b3fd3a4af9e3100dc9b4d81",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक-दूसरे को एक-दूसरे के साथ रखें और एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-दूसरे के साथ एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "69b3e4fea2fb99c95e66c8118672549cc3c572ef3fdaf8d70b065e9e4d6fd940",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनके बाद के विचारों से पहले जो कुछ भी करता है। जो कुछ भी करता है, वह उस पर हावी हो जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "11de8a096a1f98909d3542acd31ac7dea2cf936f4982e9bd09b4e826f5b114fa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्पनाओं के साथ भविष्य जो कल आधे गुना हो गए थे। पहले लोगों के लिए कल्पना जो दो है",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "185105322434ba0f9797c634d657476526de5bda91cd6a3482817a9f909bef35",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस पूर्वार्द्ध को दूसरा कहा जाता है। यह उस समय की याद दिलाता है जब यह वापस आ गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "0a60d2b5d4dea9d2ee6e1a5f18f013ba73b71154ed3e796a27335e1664915453",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपनी कल्पना से पहले की कल्पना इतनी पुरानी थी। चार हजार युगों के साथ मनांतरा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "f352b995c18042204c495b8b7b842740a64401f789bb6ce577dd3d03d1670fba",
+      "targetLanguage": "hi",
+      "translatedMeaning": "क्षीण कल्पना में आग का समय आ गया था। उस समय भगवान वे थे जो योद्धा थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "b8a551abb1b1fbcb3bbae4e19e02b2d53b110bfa93feafa530a553781dbe3108",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये तारामंडल और तारामंडल हैं जो चंद्रमा और सूर्य को देखते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "206a674558101997ac8a182a8504d480641e598485770c2e1fd02e703bb40b9d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मंगलवार को लगभग चार महीने और तीन करोड़ से अधिक की अवधि थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "1fb9ea694158852f8d98ecf8aa59e133c00271d70bd9975910d43a871f300c30",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीन हज़ारों के बारे में याद करते हुए, बस इतना ही देर हो गई। भगवान की कल्पनाओं को याद करते हुए, बस इतना ही।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "478e18a2fba897a9255dba179aef0460b55fc8e14d2ed74d8e00e3799d2f3663",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और मैं उसे अगले सात दिनों में दूंगा। भगवान और पीटर, जो लोग रहते थे, वे मर गए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "4e1e4e891337e9482875f0cabdf7ddcc65e83e6255e35915abdde31cdded2eb6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनके बेटे रहते थे और वे पत्नियों और बेटों के साथ रहते थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "45448a5327fad777131593aa8c73d9cadbebaa5722fb6b03814ad16f7be4d6ad",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और जब वे लड़ते हैं और हाथ पकड़ते हैं, तो वे बेहतर प्रदर्शन करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "b1e84eefc37d0e4cf5d5a93f141cb5d2b052d068545599d93d79841455e7d5b6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार, यह ज्ञान के लिए पर्याप्त ज्ञान है। यह त्रिलोक्यों का भगवान है जो अहंकारी है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "0c591a5959e0bc93ca8c6140008b5ff298686bbe152b80d578eb4d39b89325d9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "स्थिति के दौरान पूरी तरह से पश्चिम-उत्तर में। कल्पवासनिका देवस्त के पास एक हूपप्लाव है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "c360614e3c22a3e50cbada31ea24257dd74d756a73e1debf9e5e03b802d0a042",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आप को उदास करने के लिए छोड़ दिए गए स्थानों में से कुछ भाग। महान व्यक्ति के लिए खड़े रहने का मन।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "129eecb934e29b2b09a9e0b187b7e3f9ce09eea9eef93241f98c99aeaeb30ba9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे पूर्ण और बड़े शरीर में होते हैं। सभी शुद्ध शरीर मनुष्य के लिए सिद्ध होते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "0ed4e60add6e128bbfc4be58ecc704811417d97e2da3c8ca5052b5950a2f8472",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्होंने कल्पनावासियों के साथ महान शासन किया। ब्राह्मणों के साथ-साथ क्षत्रियों के साथ-साथ मूर्तिपूजकों के साथ भी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "8a3848360c15300f951d737250be50571e23a8594e93d21ca6559b1a07711651",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जाओ, वे दुनिया को भगवान के साथ जोड़ते हैं। अपने प्रियजनों के लिए प्रार्थना करने के लिए तैयार रहें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e1cae15c9612763e600108f5c4f0318ebbd9ad17ea7728e57aaf5bb27ce882f9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस क्रम के साथ, जो युवा कल्पवासी हैं। इस प्रकार, देव युगों के हजारों लोग एक-दूसरे के साथ हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "a2825b966acd04f2112624dcdb2b1456d15226360f00ea85fe513308aeea2c4b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शुद्ध पति और पत्नी सभी मनुष्यों के लिए सिद्ध हो गए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "d867a3b786705df8a64aaaeee087494c6a1874e0bca7502af3b36e8ae75462b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे वहाँ रहते हैं और सच की ओर मुड़ते हैं। वहाँ जाते हैं और ब्रह्म जगत की ओर मुड़ते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "8d5e51f6ade5550c8da60ac9b13c5bc82e616425ba55eddb0e7060b7fc05493f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रभुत्व के साथ-साथ धन के साथ भी ऐसा ही होता है। यह ब्रह्म के साथ समान रूप से होता है और इसके साथ भी ऐसा ही होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "8fde1a08312431bdc805d6f405e6afa89aa034c171c767310d96859675ace0f4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ वे शांत और शांत हो जाते हैं। आनंद ब्रह्म को प्राप्त होता है और ब्रह्म के साथ समाप्त हो जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "89ffdd02f515265d4a38985dc5399a0317560b15de226b6aa38d74f3b0e6186a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "स्वाभाविक रूप से वे स्वयं ही थे। मानार्थ कृतियों से संबंधित तथ्यों को तुरंत महसूस किया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "5456ec5b76c89a96b1a050f62d2472e1ac192a67dda046351b14f1e7eb45c628",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने पति को चतुराई से समझते हैं। वास्तव में, जो सेवा की उम्मीद की जाती है वह आनंद की बात है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "950831d3ca9c92180af9614677940b1a40e3de10d248dde2844bcfbed4fbe945",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अलग-अलग शिष्यों के लिए जो अलग-अलग प्रकार के होते हैं, और उनके कार्यों को पूरा करने के लिए जो वे करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "700db67a81beab5e61a53725010d79da6eed9b364b758c478963622018829005",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने स्वयं के भविष्यवक्ताओं के साथ ब्रह्म जगत में रहने के लिए। अपने स्वयं के धर्म के साथ रहने के लिए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "e271845824c397d067aee24724bea73e519dab939388e19227734f2eaccbb4dc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे समान रूप से सिद्ध हुए और शुद्ध आत्मा को नष्ट कर दिया। प्रकृति ने जो कुछ भी किया है, वे अपने स्वयं को व्यवस्थित कर रहे हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "5000022b2759f84b836b5036db2a68692c55443ce3fc901d14514f90155419b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह घोषणा करने के बाद कि वह खुद प्रकृति से संबंधित है। पुरुष बहुलता के साथ भावना आगे बढ़ती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "b1cb0db1756aee4987f517bbaa4fb58d0480b41e6c43d8fc2fa918cf796d4616",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आत्माओं को फिर से स्वर्ग में प्रकट करना। एक साथ प्रकृति का ज्ञान या खुले दर्शन।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "ea759b3267619dbc63d83ea14c3dbe7065000319f8910011be2b101c9c708c51",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनमें से कोई भी फिर से आने वाला नहीं है। उनकी कमी फिर से शांत हो गई है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "c6a07c4f5c14db3946451248ebd233c529e5aa7986b1541180b6cf84dd7f202a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनमें से पिछले तीन वर्षों में महात्माओं को सम्मानित किया गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "c6396ea5299fa87ee1bf62cb767cacdbfa7d51558cd17211d52b1c2f0a7a8695",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कुछ लोग ऐसे ही होंगे जैसे कल्पना की आग लग रही हो। गंधर्वादी और दुष्ट मनुष्य जैसे ब्राह्मण।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "e02efcc44dd2819af7175c13425ebbb32a505c660c21d929beedf1c8a239bafa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जानवर पक्षियों के अलावा स्थायी सरीसृप भी हैं। वे उन लोगों में रहते हैं जो तुरंत पृथ्वी पर रहते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "923bbd0478a7e52b0bdac752cf23d0cd3cff3e6d62ff7ad158f341a0457d9ed7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक हजार जो अपने आप में रश्मि के रूप में कल्पना की जाती है। इसके बाद एक ही रात आती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "d02e13c3008eb2839911f8d07d73a94d2bbcb06c81d8bb695fdce13e63018e72",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक के बाद एक तीन पहाड़ों में बाढ़ आ गई। सभी पहाड़ जंगलों और पहाड़ों से ढके हुए थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "dc383dadbf1aeaa9429c39569c7acd83b4edad02462341e118af704b943d4fc0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तूफानी और पूर्व मानसून और सूर्य के साथ, सभी तब धुँधले हो गए जब सूरज चमक रहा था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "398bd406fa3eca9e71760ab4ee24dfbf67523535c7e8b43d683ac224536bef04",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जीवित रहने वाले लोग धार्मिक रूप से पवित्र हैं। उन्हें जला दिया जाता है और वे पाप में डूब जाते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "b3ad4c995ea9c6d632584d57fa6eedceafb01a9e863794e98e6fdaa482e0cb8a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अच्छी तरह से तैयार किए गए कुल्हाड़ी के बांधों के साथ। इसके परिणामस्वरूप समान रूप से सजाया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "c9e156f65c6824c7b978d2c21a2d14d57e41d19f9ad0aa709db5cb6550e98260",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तब रानी को वहाँ एक ब्राह्मण के रूप में जन्म दिया गया था। फिर से स्वर्ग में रहने वाले मानस को एक ब्राह्मण के रूप में जन्म दिया गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "b42b227d0a0eecfae0eae4a8d11105e2ec5fae30960ed504542ce7ba416a492b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन सभी पेड़ों में, जो इस्राएल में रहते हैं, और उन लोगों में जो निर्दयी हैं, तब सूर्य सात पर होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "2c0801e5a5428f70eaad5ae2e91986691e17fda061ba9aecae678ee21979c58c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बारिश के कारण बाढ़ आ बाढ़ आ बाढ़ आ गई। समुद्र में रहने वाले लोग और बादल सभी में डूब गए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "d44a48de14a7df9f9e4d2b9545a738d11a6668a88152340bb91baf70c759c6e3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक शरमिंदगी के रूप में, आप एक साल की नींद ले सकते हैं। जब आप बहुत खुश होते हैं तो आप एक साल की नींद ले सकते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "80b9250e29bc42a1a6759781d62f246190cf6ed9d47c6c71f078ff619ae4a689",
+      "targetLanguage": "hi",
+      "translatedMeaning": "छाया में भगदड़ मच गई। ऐसा लगता है कि उनके शब्दों पर प्रकाश पड़ रहा है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "c4882b9a153848beef78923308517bedcb88f3e7184f3645ecef56e955e63cd5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सभी ग्रहों को प्राप्त करने के बाद, वे सभी ग्रहों को प्राप्त करने के लिए पूरी तरह से तैयार हो जाते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "9368151115b7d728bfad0113aff898f2bbdc4a0580e0362270dcb39bda4bce7d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धातु की मुद्राओं का विस्तार नहीं किया जाता है, उन्हें याद किया जाता है। धातुओं के शीर्ष पर गैर-अर्थ धातु होती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "756d746393c6f8bbac088c0fcb505aa9bf52c709d4f47de86b71fe6f3e359f22",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक सहस्राब्दी के अंत में स्थापित एक ब्राह्मण के रूप में, वे आपको जल्दी नहीं छोड़ेंगे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "44923504bd7f6dd430e59b6737106d44bb99853ac19690477f89679c86cd3ead",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने समय के दौरान और राजनीति के दौरान विनम्रता के साथ। इतनी ही विनम्रता के साथ, तस्मान शहर को अलग कर दिया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "7e6892507255c7fa4e179af31a550a06bea43553362a1356e28983c846b982a6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शांत हवा में वह पूरी तरह से शांत हो गया। इस पर निर्भर करता है ब्रह्मा, एक आदमी प्रभु है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "2d794d8cadd54033a688e8104460eb3005ade4ac8cc27f480d38cd2eecd94b43",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विभाग को जनता को बाहर निकालने के लिए फिर से तैयार किया गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "e1cc89a5ca01d640088552968747980ee692b78757f06e7a1c1ffd447dfdec3b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह तब होता है जब ब्रह्मा सहस्राब्दी से सहस्राब्दी तक पहुँच जाते हैं। एक सहस्राब्दी से अधिक उम्र के पुरुष, रुक्मवर्णा जितेंद्रिया, उन्हें नारायण की ओर आकर्षित करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "0e626ecbec30aecbc1f4a0dba7c5c1d187c53bd0be2fdd3629ed8db50bc547f6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आप को शांत करने के लिए चुप रहें। उन्होंने नारायण को याद करते हुए कहा कि वे क्या कर रहे थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "9f4998eb8cfe46c3ff32dd8e86989a9b6d5634468431ed8e7dc53408d3ec0562",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक हजार सिर और एक हजार खरपतवार की तुलना में एक हजार खरपतवार। एक हजार बाहों की पहली तितली को अब एक आदमी के रूप में परिभाषित किया गया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "7d3618cf9c486072a47b63a0fe5efb37589df4fef1a51e79bc78a54642720ed2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आदित्य के रूप में, भगवान का एक गुप्त अवतार, विराट से एक था। हिरण्य के गर्भ में एक आदमी था जो महात्मा की प्राप्ति के साथ अपने मन में आता था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "1e901a7edaaef8cb8a23617775ade2a6d82e9280ae9838310fe265db9046f5a5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान ब्रह्मा, जो कल्पना में रजत ग्रहण करते थे, पृथ्वी से उत्पन्न हुए थे। कल्पना में, वह काला ग्रहण करते थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "7145242eafa1a85f2b9186705239666593a094571ac8a62d03ea4b72fd6021d5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह एक सत्य-केंद्रित जलाशय में नारायण बन जाता है। त्रिधा विभाजित हो जाता है और त्रिगुणित हो जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "4fac300c30c4d26777e52ab00af9c3d242afd534a0769680c059bc9168af53b3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह तीन लोग हैं जो खुद को बनाते हैं और पकड़ते हैं और देखते हैं कि शिव..............................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "fd43a292309009c82a917f8e1afcaee8b42208862f4a5f4b74de2fc29735a361",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चार युगों के अंत में वह पूरी तरह से जल गया था। ब्रह्मा को नारायण के रूप में खुद को चुनना चाहिए था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "df49c9ec2160da1fac008d2a75b51e7b1a8181695e14e280fcfd813d1530ad89",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चारों प्रजा ब्रह्म शक्ति से लथपथ हैं। वे उसे विशाल भूमि में एक समय के लिए सोते हुए एक राक्षस के रूप में देखते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "836d3f7ef8766627176809316573e5f6f1527cf02abc88f25d41025b1002fd1d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिस समय बजाया गया था, उस समय वह भारी पड़ गया था। सत्यनिष्ठा की भावना में वह भारी पड़ गया था। उसके बाद वह भारी पड़ गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "d8c209443a05f83a78263987c921475e68ff75e8ef5996a078b860c605dddfca",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृषि फसल की फसल का नाम आर्द्रता के रूप में रखा गया है, क्योंकि यह कृषि के लिए एक प्रमुख फसल है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "cd6a9609223fdff1c570ad376ab29eba6b6e1f1c3b7776dffc29d9cf629c8d5a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे लोग जो महान दुनिया की स्थिति को देख रहे थे और समय और नींद में थे। सात ऐसी शक्तियाँ जो आपके लिए कल्पना करने के लिए इतनी महान थीं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "58a39ef9935095d6e508f3cda016e8062bf7eaf8780eede23c1e77087d7eb6f3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार ब्रह्मा और उनकी रानी में हजारों लोग। उन्होंने जो समय दिया था, वह एक सुप्त महाशक्ति थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "7a6482ffa992bf8ee64955faf3d8e62acb704fdbe40e3f72f12deed0846e4c86",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्प्यासिया में सुबुला, जिसकी स्थापना बारहवीं है, को ब्रह्म के महीने के रूप में परिभाषित किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "faee0cc46805a2d4f1e0d9b03e027b57f44c605c94869a99e325ebf7d08d7830",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह सभी आत्माओं की कल्पनाओं को बार-बार पैदा करता है। व्यक्तिगत रूप से, महादेव की पूरी दुनिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "76669ed41852ca5a361c0713795c9a86677c9ef488d43ba50891b46502ec1d68",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दोनों लोगों के बीच संबंधों को मान्यता दी गई है। इन दोनों के बीच आम तौर पर संबंध विकसित हुए हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "9d91ddf5c1baa13a225b3b8414b76ba6573d4ce46d430a6211005f532feb252d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जैसा कि पहले की कल्पना में किया गया था, जैसा कि पहले की कल्पना में किया गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "47fed558ca691138456ffe6a2a379c3b46d1a035318f1d2ec7e1713c5397687e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्री ब्रह्माण्ड में महान हवा के प्रवाह के पूर्व में दूसरे उपाख्यान में कल्पनमंतरा कथा का वर्णन किया गया है, जिसका नाम छठवाँ ई. वी. है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

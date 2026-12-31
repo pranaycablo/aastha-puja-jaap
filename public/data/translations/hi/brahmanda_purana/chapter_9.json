@@ -1,0 +1,944 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_9",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "dff23db03df125d935aa6b606ff4253e7b20a2b4f1440f5712abde6f4ca97ed8",
+  "verseCount": 93,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:37:12.488697Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "edc676fa6136817f7734b1c31819fc2d181289906518a20a2f0d9364113ce4d6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह कहा गया था कि जो लोग धर्म में रुचि रखते हैं, वे रुद्र की पसंद के रूप में काम करते हैं, और पाँच लोगों के लिए, वह भगवान थे जिन्होंने तब मन बनाया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "d866cffe789d78b29215321905b8a36fd04e835eac54dd9be60c2d4e2d8d180e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन महाधनेशों ने सभी लोगों की स्थिति को ठीक कर दिया। रुद्र बार-बार दवाई के साथ लड़ता रहा और थकता रहा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a751e94df29c8eebf20486135928f0767296bdec39236f34ec22c0f2c0ac94eb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्राप्त जड़ी-बूटियों से प्राप्त परिणाम ठीक हैं। त्रिभिरेव कपलायस्तु त्रिभिरेव औषधि उपचार में।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e1ce6a5c92512dca79b33ad619ba9bb5adf740968b3125795460a92d3b5ef72f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसे मुनिवीर्या से त्रयंबक कहा जाता है। गायत्री शैव को त्रिस्तुप्च जगती शैव के रूप में याद किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "3949943c2cb97ab786e5014a334257793827d5484169a809c8f3823afe93278b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं जिनों को जन्म देता हूँ, वे मांसाहारी होते हैं। वे विभिन्न तरीकों से अपनी शक्ति का प्रयोग करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "bd65e400024ba9a091e17b84bcb0585b87e869d462966bc6999eecc9225299fc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीन व्यंजनों में से एक का पालन-पोषण करना याद किया जाता है। त्रिम्बक ने एक के बाद एक तीन शब्दों का पालन करना याद किया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "454cf52d64fae415dd99d8c5dba538b9aac2d37746746dddd8226d7fa64bba7c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धत्ते धर्मः लोगों को सभी मानसिक रूप से बुद्धिमान लोगों को याद है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "0011ccab95fc33291d66b3041f5509838baf5677b71fdeceacc2aae9ed70067d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार, झुनझुनी ने लोगों का स्थान लिया, और सृष्ट स्वर्ग ने लोगों को समृद्ध किया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "c75fd092898866d96ace25bd4c88dac7f2b3e37934c247995341830480127800",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन लोगों का निर्माण किसी के लिए नहीं किया गया था। फिर वह एक बुद्धिमान व्यक्ति बन गई।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "ca7e85342ca6690bb7374e6f75f212cb223278dc1f4601ac87b2ab08d8142f9c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आत्माओं को वह मात्रा चराई जाती है जो समुद्र में पाई जाती है। राजा अपनी आत्मा को त्याग देता है और अपने काम से गुजरता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "fb75cc0306ae93ae797cbb40acc6c84aba4f98111df910cdd954d1aa4e83940a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और वह उसे दुखी करके संसार को साफ कर देता है। और वह तुम दोनों को शराब से भर देता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "09579c35a9c50d88902836b2f92e9cf54d5c18b9f8c2af6a5b8ef7ad26539c9c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह हर दिन मिथुन को जन्म देती है। अनैतिकता की हिंसा शोक की बात है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "59a9cae9e3fd0abd3459a89c3e9b67325a3dbbf3e02e2d809bdb3b375eb3fca9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे भगवान ने झूठ कहा था, और वह भगवान से प्यार करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "6fe8242d6cd8640c17e44e741d7dfd61e96e853357f1fa37fd159d88997ec140",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और प्रेम आत्मा ने अपने शरीर को आधा कर दिया। महिला सबसे सुंदर है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "b9056ac242141fd26ed3c8467b08cb720960f0d481915cafd90e8e6cc6d570bc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह वह प्रकृति है जो कामुकता से उत्पन्न होती है। वह खुद को बार-बार बताती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "fbd5a2e76cf77dea9bcd78265cc51a650fccc7c2093ddaea6a95c5c044c114ef",
+      "targetLanguage": "hi",
+      "translatedMeaning": "फिर लोग ऐसे बन जाते हैं जैसे मैंने निर्माता को पूरा किया है। प्रक्रिया में आपके पास एक महान व्यक्ति होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "0f76b2acb359d8c9d213e89dea702a4ac6b30a547374c994618815b8326e7e18",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जब लोग विकसित नहीं हुए थे, तब वे धीरे हो गए थे। और इतने सारे लोग अपने पुत्रों के ज्ञान की तरह पैदा हुए थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "0e8b1801bda593eb97cece60a794985641dfcba028e7f96f7fa6474761637699",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भृगुनिगिरी और काली मिर्च का एक पुल खरीदें। वे तीन कुशल और वशिष्ठ बनाने में सफल रहे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "810ed3278296e9d8db4429e2cd26f635b24189668f654e7266280695db91e4a7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पुराणों में नव ब्रह्माण्डों की पुष्टि की गई है। ब्रह्मा सभी आत्माओं के हैं, बल्कि सभी आत्माओं के हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "66500bc275439e9b8051c7f36b7175721bc83010defe51f803235ebaae128a4c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "फिर ब्राह्मण धर्म को भूतिया बना दिया गया। प्रजापति की रुचि शैव पूर्व में ही थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "bf03dc4de5e1f35c0ca02a97bbd40d70f700760af387627c86ab1b617f054cd8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ज्ञान के साथ बनाया गया धर्म सर्वोपरी है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "87342df9f0029d91c8dad7777699cb80c6ca4d12e2577cb44a6557cab935775f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान की कृपा से ऋषि लाल हो गए। भगवान की आत्मा में दर्द पैदा हो गया, लेकिन भगवान की आँखों में काली मिर्च हो गई।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "c3087ea87d6119dddb5ee5209289f6f51581b4542bf6b05f77f153b397c966a5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गौरवशाली रुद्र के निर्माण में नीला रंग। सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के सिर के",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "03161a460a2934ee97cb81705e8bbec6882343c2ed5735caee3b9619639c3efe",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक पुल और दो पतवारों के साथ एक पुल फिर से। एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस और एक ही बस।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "eb02521c0e8bd5744e850cc5ff792830d57f76777087465c1afafbf6ac54c08e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये ब्राह्मणों के पुत्रों के बाद बारह लोगों को याद करते हैं। वे धर्मियों के पहले देवताओं को याद करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "5aeae3c50e137a0f7aff552fb30ef2f5d92aed0032079c4be1baa6f2752d7186",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान ब्रह्म ऋषियों को याद करते हैं, जिन्होंने इसे बनाया था। गृहमेध पुराण में धर्मशास्त्र से पहले शुरू किया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "882947e2478a60626aaa377e4dc1b3e3e0924cd0528719e68646e86566439fb5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बारहवीं शताब्दी में जन्म लेने वाले लोग बार-बार कल्पना करते हैं। उनकी बारहवीं पीढ़ी दिव्य रूप से धन्य थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "07d9dd1c9701b9f1e912e3a05e6e854f307c8cd8d1b51e4fcab09ee739a03fc3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सक्रिय लोगों को महर्षियों द्वारा चित्रित किया गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "b6196afcd2dd9c36958c15b6dedae8e87faf71d40786350e6a0f3d9d3c4ea973",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जो लोग सृष्टि कर रहे थे, वे बड़े नहीं हुए हैं और न ही धैर्य रख रहे हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "10f2e57fdc43cf204cb3d3ae60156a383628f1e2a62b2815d2e3a4f807134bc1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जैसा कि माना जाता है, वह फिर से ब्रह्मा की माँ थी। वह अपने बेटों और बेटों की माँ से अलग हो गई।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "8c987cabfccd45027a7ea8949c82be6cdf89a7f50ed57273671df841a55ab087",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हिंसा को प्रतिध्वनि के रूप में स्वीकार किया जाता है। फिर इसका विरोध किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "89ada2f506d121fe5bbf3c4f874e6cfcbc56db148ae60b474f79bbcc947e6404",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और फिर वह ब्रह्मा के पास गया। वह अपने शरीर से ऊँचा आदमी बन गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "7f3bc8b488c6b5678eaf79ea42034a76f4175dd375d85cc73f1d0afdefa79cbb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आधी महिला, उसने अपना शतरंज पहना। वह भगवान की है, जो प्रकृति से बाहर काम करके पैदा होती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "368cd9fd7472ed23ec78ce6f277eadb2d149e115068170d21b925f3599067fe9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उस दिन पृथ्वी पर शाकाहार की भव्यता फैल गई और वह ठीक हो गई। ब्रह्मा ने उसे अपनी माँ की पूजा करने के लिए मजबूर कर दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "e10ec0f7775ace560f8b5169796f54a5a440f609c1abe2b30fc02da2bd26ab71",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह महिला जो शतरंज पहनती है, वह एक लाख की देवी को पकड़ लेती है और वह सबसे बुरा होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "24f3ec35aed7d145b7447faa74974c110a346e61e7cccdd4ad0aca2fa9146129",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पति एक ऐसे व्यक्ति के रूप में प्रकट होता है जिसके साथ वह गर्भवती हो जाती है। उसे एक ऐसे व्यक्ति के रूप में संदर्भित किया जाता है जिसके रूप में वह स्वतंत्र होने से पहले एक पुरुष बन जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "a4a751dd1b723673cde4c1d4d2c8e678b2a92e9f409b5f4b6c4d21c7540ad173",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसे एक सप्तकीय काल माना जाता है। इसलिए, एक पुरुष अपनी पत्नी के साथ शतरंज करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "c1b405726c41f1b3643dfddfc8e51b3ae28756ec705cc9bd049a82ea566f75d9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह उससे प्यार करती है और उससे प्यार करती है। पहला प्रयोग उसके साथ हुआ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "7c0fe5e55a210270d1baaf4656db6acd90ce279e6773aa7e3fba7db1eabdd6bd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विराट, सम्राट ब्रह्म अवतार और सम्राट के रूप में सम्राट मनु को याद करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "c7c2e95a57455b02664c88af0f4b8c08f1ffd2fca40ad16ff9646121a1bee79a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह एक आदमी था जो राजा के सामने खड़ा था। उसने दोनों राजाओं के बीच शतरंज खेला।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "3d711b2256a5d1d0fb67452a5276d8b23262faec137212537ae28cda3cc97e17",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने प्रिय पुत्रों और पुत्रों को जन्म देने वाले पुत्रों के रूप में, यह वे लोग हैं जो एक बेटी के रूप में पैदा हुए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "fa750233b984cde2d789b0f0e6f62effd3859f7828e097dc9b58d56550d1b56e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जो लोग देवी के नाम पर जन्म लेते हैं और माताओं को जन्म देते हैं, वे शुभ हैं। भगवान, जो अपने बच्चे को जन्म देने के लिए तैयार होते हैं, वे सक्षम होते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "618fbe16cf32eefa39c8b181f94847b8e65897a734a1e230208b4a2295b9ea7e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जो लोग स्वाद के साथ तितलियों में डूबे हुए थे, उन्होंने चूत पर हमला किया। चूत में चूत को जानने से मन को खुशी हुई।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "1ac46014e0a7db1fb998f8ed88f3cac34c672b210b8bd758b18713a6721a99de",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे यज्ञ और दक्षिण में पवित्र हुए। यज्ञ और दक्षिण में पुत्र बारह यज्ञों में था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "12604e0a8eecda781c2e3185cce61e17a03f137e3d57f8a359f3256c0dd5f6b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यामा के नाम से मान्यता प्राप्त देवताओं ने अपने आप को समर्पित कर दिया। वे यमु के पुत्र के बलिदान के बारे में याद करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "25ebde6c1bc2c8c7250333439ae446643e2d8d7a375cc87b8e80b775af089982",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आज जो लोग रहते हैं, वे शुक्र और दो पुत्रों को भगवान ब्रह्मा की याद में रखते हैं। जो पहले घूमते हैं, उन्हें भगवान कहा जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "5b60dd4e7e92e3ccd8bcdfa2c668947218e4d218c2fe824f8ee11b8a43f0b79b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपनी माँ के साथ जन्म लेने वाली दुनिया की माँ। उनकी बेटी प्रभु की जन्म लेने वाली बारहवीं संतान थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "3f3c2f2faa0b9d173425ded8bb36900529ddc92a72ddbedc0d6b11887e389b71",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सभी और सभी बड़े भाग कमल के हैं। योग की पत्नी और वे सभी योग की माँ हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "a3c5f1f412e153bc27e5572b7714c4e8f8e18a0a9934f7ac849032e9968f8486",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सभी ब्रह्मचारिणी सभी ब्रह्मांड की माता हैं। श्रद्धा लक्ष्मी कृत्रिष्ठा पुष्टि कर्म और क्रिया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "b28fe2fcebd781a6550efb8d6fc6eb7f39545513093e6efa0ec80e01a37c1996",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बुद्ध और शांति से रहने का श्रेय उन्हें दिया जाता है। पति और पत्नी के प्रति वफादार रहने वाले दख्खण के प्रभु।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "2789626b43678948378df858652dc24b087d6fdc2ecea69d71941c0248f87447",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रभु, जो द्वार पर बैठे थे और उन्हें नियुक्त किया गया था। येदिय्याह की ग्यारह आज्ञाएँ, जो उनके शिष्य थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "716f625866b0aae47c3ee5cacfd57c23ba1330323e487b587447f9affd896444",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सती की प्रसिद्धि और स्मृति, प्रेम, क्षमा और................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "f19b3fe9dda973f78e82ab17be1ebb801d8f2cc2d25bdf9f7ffd4ae40769f37d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे वापस कर दिया गया था और उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था। उसे वापस कर दिया गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "ff97a3827ed125ad7baf53314e48dcf927b869814ed2204cab5b9e8362950baa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने पिता और पिता के साथ भी। सती और उनकी निकटता और प्रतिष्ठा के साथ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "baa5acd0b73d5968f63b34093b4202e92fa3b5ea6a8cd5066ab6f8dabbb64007",
+      "targetLanguage": "hi",
+      "translatedMeaning": "काली मिर्च के साथ, आप उसे स्मृति में डाल देते हैं। प्रेम और शैव को क्षमा करें और उसे आशीर्वाद दें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "ccd9997a7cabb5e4a97d8ba8b7c88bbcfab8168ef7381789332a98dc7add4194",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह तथ्य कि सबसे पहले संतान का नाम नहीं लिया गया था। अपनी ऊर्जा देने के लिए, बसिस्ता को अपने आप को चायवा में दें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "7ffccb54a879cb177aa15e87549ee1a97c05a69c5800b2aefa0fca1f6db36968",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने माता-पिता के साथ-साथ अपने परिवार को भी जानते हैं। ये सभी बड़े भाग लोगों के अनुसार थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "061123f05b015af823c935c4b7fc3a3baddecde34e02ef37e00905ba5b2561d8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हर चीज के बारे में बहुत कुछ................................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "e3d626811127c7631e60aed7027ca16d4516d87cd5bb6e214a94a61255a5e2f4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ध्रियास्तू नियम को पुत्र-पुष्टी की संतुष्टि कहा जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "ac5ed28194d6a4425a6bfead2c6b9709b3e08a2db95bc7d145cadf822902834d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "क्रियाओं में दम और शाम शामिल हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "498e039d6ebb2b510b6c04a8da84b37f1b8e342961a760b76e69ff1ded836492",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शर्मिंदा होकर, बेटा व्यवसाय में बस गया। उसने शांति और समृद्धि हासिल की।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "a082a7215ac16326a688b9305c2a059f71ebeb2597045b3f1afaaf4e7ab8a2f8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यश और कीर्ति दोनों ही धार्मिक थे। हालाँकि, काम का सूत्र हर्ष को सीधे देवी के लिए समर्पित किया गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "248f046aa1acf76fb250f935e2fd1cff194e2a56cfdb850ba129e2779dbeadc6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे स्वर्ग के धर्म के सद्गुणी हैं। वे जो हिंसा करते हैं और आपके दोनों धर्मों को रोकते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "dd796e930c0b332ddac831db8fcb7246123b69b34252cc1a7dea7c79f5e66368",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नरक और क्रूरता का डर है। माया और मिथुन दोनों के बीच दर्द है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "5c2c6f7216afdeb9e8fcaad572a433f856cfea272998e4266689e32684850f1e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "माया, जैसा कि वह मानती है, मृत्यु के लिए भूत है। दर्द के बावजूद, वह दर्द सहन करती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "85a767a1a31c3d4e85f9a469296b2203bf696e8b713c85e158b71d7fb842ee6e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शोकाकुल और क्रोधित लोगों को याद करते हुए मृत्यु की कामना की जाती है। शोकाकुल लोगों को याद करना सभी धार्मिक संकेतों में से एक है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "bc54bf3bd254de65d0206842138003ea6d710d6b0d7a837f36bd463f31b650a1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनकी पत्नी या बेटों सभी को याद है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "20b677d117ba25a8c3c16d6409f9eb17bc640b4f1cef8a31aca9e77c2864a691",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मनुष्यों को बनाने के लिए भगवान ब्रह्मा ने नील रंग धारण किया है। मैं अपनी सती और अपनी पत्नी को बनाने के लिए आध्यात्मिक रूप से सक्षम हूं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "687f25d6b6e697277e4cbc9ed71d90d4904bda4331c9468e22dcaaf3962ceabd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नर और नर नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर और नर",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "c2dedaf403f9157aa4ccfd3aded4cee8a6e808f4868c5b81c268dc7ee069eda6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तुलना के रूप में सभी लोगों को यह सुनने के लिए प्रेरित किया जाता है कि वे एक-दूसरे को धोखा दे रहे हैं और एक-दूसरे को धोखा दे रहे हैं और एक-दूसरे को धोखा दे रहे हैं और एक-दूसरे को धोखा दे रहे हैं और एक-दूसरे को धोखा दे रहे हैं और एक-दूसरे को धोखा दे रहे हैं और एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक-एक",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "5865c24dd40b092e64fafa7f7e5e6557af5e3de49e0a2eefe2907862b32ec9db",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बिना बालों के और दृष्टिहीन रूपों के साथ। महान रूप और विश्व रूपों के साथ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "fe34bf21b730b5e2a63185f3081f57557a4555fd8ba79519448bd3cdd80e8ab2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रथियों और वर्माओं के साथ रहने वाले लोग एक लाख और सौ हाथ के दिव्य खगोलीय आकाश हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "611bfc1250792d87aa40b73fbfdd80a4a45bb6d26a26df604bc29ba03c3ec1c3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मोटे शीर्ष छह राज्यों में दो-तीन उपखंड होते हैं। एक-दूसरे में दो-दो उपखंड होते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "ca4ab0e3401d07ece0569a3efa74209f5407060454e885078e0b987809198d60",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बहुत अधिक और अधिक मध्यम आकार के शिशुओं में सिरदर्द कम हो जाता है। धीरे-धीरे और धीरे-धीरे सिरदर्द कम हो जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "9a952544f1984cd54efd7d17fa74bc28ca576183b6889cd9541623467919dd15",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे बैठे और दौड़ते रहे, फिर भी खड़े हो गए और ध्यान करते रहे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "1901266155842412070a2243238d5a01fd43d5b8f0f9e2f35902950846a0bec2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आग की लपटों में जलने वाले लोगों की आत्माओं से मृत्यु हो गई। बुद्ध के साथ सबसे अधिक जलने वाले लोग ब्रह्म-देवता थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "927ef48c600c75e8df72ee94f98c9b8686d62abacfb77eea35e58c28a1963636",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नीलगिरियों और हजारों लोगों ने क्षमा की कामना की। सभी अदृश्य लोगों के साथ एक महान मिलन की कामना की।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "8b7f32d7997e687c1831c85c99f31681a8574b054e5b93935aca9a0ee80520b5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे लोग जो रो रहे थे, वे ऐसे ही लोग थे। वे लोग जिन्हें रुद्र ने बनाया था, वे भी ऐसे ही लोग थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "0e44d7f57b93a61f842032f86a9653270fa268eb8c9477e746879fdbde5ff8b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह देखने के बाद कि ब्रह्मा ने 13 तारीख को मासराक्षिरी को देखा था। न ही सृष्टि की गई भूमि पर लोगों को उपहार दिया गया था और न ही।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "b688d18fbec0b471394f8e561aa8c52a4f99f1cc1f6d4754c2e7a5ecd26855d9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और वे मनुष्यों को जन्म देते हैं और उन्हें मौत के घाट उतारते हैं। वे लोग जो काम करते हैं, वे पहले मर चुके होते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "dff0ada2559545fd962f22ddd6adc8cffa3f3ca4aa6901f570af77bdf4dd1352",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और अब तक कोई मृत्यु नहीं हुई है। वे लोगों के सामने खड़े हैं, और मैं आपको पैदा करने वाला हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "0cd94fc58aa994620d55b62e318ccdd4f6fb03f1b3130e73b821fe654f9a6fa4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं जिन लोगों को बनाया है, वे घृणित नीले रंग के हो गए हैं। हजारों आत्माओं ने मुझे छोड़ दिया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "748c566fc638cb69228852ff605e79a9f64c21dc9f99b0036e6eec3044592deb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये देवता रुद्र होंगे, जिन्हें महाबला कहा जाता है। पृथ्वी और स्वर्ग में रुद्रयानियों ने कड़ी मेहनत की है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "8d369d98781ab97d7231e47ed019ae51bcc9450969ca4f1d4daa6e5cf1b4d6da",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये यज्ञोपवीत धूप में समान होंगे। यज्ञोपवीत सभी देवताओं के साथ होंगे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "3abc8be65d4882f26c9cef100e8467cb221fb043cd09ae49f07fee1a7c3d5ddd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जो लोग भविष्य में परमेश्वर बनेंगे, वे वे लोग होंगे, और वे रहेंगे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "1b0bd6641923c00c0aadc80d62bb7a18c3ab23a6f3042fe3a19b937f344eb606",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान ब्रह्मा, जो मुक्त हो गए हैं, भगवान हैं। एक तितली, जो भगवान से प्यार करती है और भीम से प्यार करती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "1fabee9686dbf58006d8483c05c3cb6a1f6c7fae46c4fab5e62607e4338f63d7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रभु, उन्हें जिस तरह से परेशान किया गया है, उसे वैसे ही आशीर्वाद दें। भगवान को समझ में आता है और वे सब कुछ खो देते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "de85b9393a62f57403e5a7644a88f3f470a51021ca69623a23d07e6758549076",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और फिर भगवान ने उस तरह की प्रजा की पूजा नहीं की। वे ऊपर की पहाड़ियों में खड़े थे और वे बस गए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "2ae2f691d50e7afa33d11077bce8a612aa90306881e92324b8ef668c1b34f6a1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आप को इस प्रकार बनाए रखें कि हम वहाँ हैं, क्योंकि हम उन कीटाणुओं को याद करते हैं। ज्ञान और सत्य एक दिव्यता है और एक धार्मिकता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "57c4c6694ee6d25f9cfee78de0fa8730ebbcc2e4f2b651279e34b3711b1641c8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शत्रुता और आत्मा की भावनाओं को मूर्त रूप दिया जा सकता है। सभी देवताओं के साथ-साथ किसानों के साथ रहने वाले लोग भी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "5bb5e3faba0c8301e8ea20b401ee3d5f19c9871b4ee28c6e029a30446affa0b8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महान देवता को याद करते हुए, महान देवता को याद करते हुए, महान देवता को याद करते हुए, महान भगवान को याद करते हुए, महान भगवान को याद करते हुए, महान भगवान को याद करते हुए, महान भगवान को याद करते हुए, महान भगवान को याद करते हुए, महान भगवान को याद करते हुए, महान भगवान को याद करते हुए, महान भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए, भगवान को याद करते हुए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "105ccd59dd13271311ff3e18e146edc8493f0d14ceeb14a3e0b6c6dff4d5d068",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह सब ज्ञान और ज्ञान से प्राप्त हुआ है। यही कारण है कि महादेव सभी देवताओं के रूप में पैदा हुआ था। यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह ज्ञान और ज्ञान के रूप में, यह",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "9d954949618352f137689747bcc2af4977eedcb48a7bd570dcc706cd1bfa2a05",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह कहा जाता है कि श्री ब्रह्माण्ड में महान वायु प्रवाह के पूर्व भाग में दूसरे खंड में रुद्र प्रसवन का वर्णन किया गया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
