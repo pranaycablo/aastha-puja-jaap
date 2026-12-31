@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "bookId": "shrimad_bhagavata_purana",
+  "chapterId": "chapter_8",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "ca55c9ec3e7ecebe18c92f06eacbf407c61a536ca6d556c6421117cbf7e0c2ff",
+  "verseCount": 46,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:25:37.867448Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "3292f81648536950fab973ef5683c8ce8146d58a3fc754d050b1f5bbb58812dd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सूत्र ने कहा। (अनुष्ठान) और उन लोगों को अपने आप को गंगा में चढ़ाने के लिए कहा जाएगा। 1) वे सभी गुस्से में थे और रोए और फिर से गुस्से में आ गए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "52d14be70973d7d818870e6363d0eb30f7549256d0aadc90a6d02d04774e31ac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मेरी माँ को मत तोड़ दो। मेरी माँ को मत तोड़ दो। मेरी माँ को मत तोड़ दो।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "34b173f672a0d9129223a667621b4e726419566819d10ecfa76f9c248d5e5eb1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सूत्र ने कहा। भगवान भक्त के रूप में बस गए। आप यह करने के लिए एक दरार को समझते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "85c8f642b9614233b6f2b1d602a7d46c62f25b22fc903a10f9ad6369da7e6e57",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महानतम पांडव पाँच साइकॉन हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "0e745328d5c7606f383a5b99cbfd60519202de9e7b31fe9aaa88012baef40708",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लत को अपनी विशेष भावनाओं के रूप में देखें। अपने स्वयं के हथियार से खुद को सुरक्षित रखें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "d4d8e9fba833b04c14affc7e20b8f6103ae8ace5981c45b2f9c03abe6e1f6a76",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हर एक आत्मा जो अंदर है, योग भगवान है। अपनी माँ को अपने पेट में दुश्मनी पैदा करने के लिए मजबूर करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "72c8a1acedeb2bb209b7783444f9945c60d80eefb1826927bf7a8b201f960b6d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अगर कपड़े में ब्रह्मास्त्र होता है, तो वह अपने चेहरे को छू लेता है। वैष्णव आत्मा में चमक होती है और उसके साथ भी भृकुटी होती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "42eed86471f94e394febf453f598d051e9220f091067c9bd742fb241fe549011",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह वह है जो भगवान के द्वारा बनाया गया है, जो भगवान को आश्चर्यचकित करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "220a147963322eb8cdc3e7511b4fe70ce2a6b11dac989d10b8c579d60a90bf6c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्रह्मदेव द्वारा बनाए गए आत्माओं के साथ कृष्ण।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "d8f6c6170df2d3383dae922998491272b1194c8b8215f9a84418d9d11f0614fd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसने कहा, \"मैं प्रार्थना करता हूँ कि तुम परमेश्वर से दूर हो जाओ।\" उसने कहा, \"मैं हर चीज़ के भीतर से बाहर निकलता हूँ।\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "12e1185dbd071315d563063214eb2ea0797895c33aea2a187f82067ce5e2c55b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जादू-टोना करते हुए, मूर्खतापूर्ण नृत्य करें। न तो एक मूर्खतापूर्ण दृश्य और न ही एक नाट्य मंदिर।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "1d45753fe2d53c252c17c54a2f499177e551f690ba42577f90371c9d8b72f81f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और भगवान के देवताओं और आत्माओं को भक्ति योग की विधि के लिए कैसे देखें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "813f53d4f01ccfa1371c098d31a9bdc4d9168f3abc380ddff5430df60c56616c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण और वासुदेव और देवकिनंदन। नंदगोपकुमार और गोविंदा नमो नामा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "5f330e65f735a34f881a9dd7001552d234ad0f06598dc45e3c2efede4b43f829",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नममा पंकजनभाया नममा पंकजामलिने। नममा पंकजनत्राया नमस्ते पंकजंग्रेये",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "49badf6bcfb0ab12709745daece453740303a668b8bebbec0be5d929317e95ad",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(वंशावली) जैसे-जैसे एक आदमी एक आदमी के साथ खिलवाड़ कर रहा था और एक आदमी के साथ खिलवाड़ कर रहा था, वैसे-वैसे देवी ने उसे साफ कर दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "5183247458120261b9197ff8ed087b8fc968617517c69d84a03362cb8ccdd3aa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक उदास आदमी के रूप में, निर्वासन में भाग गया। कई नरवानर और हथ्यारों के साथ-साथ हरे रंग के हथियार भी पकड़े गए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "925f3692127ae365ce57a63d43a737442c7e73bbbc58844ac205b92aae68dfcc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(अनुष्ठान) वे भूल जाते हैं और वहाँ जागते हैं। आप एक ऐसी दृष्टि रखते हैं जो एक अभूतपूर्व दृष्टि है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "527e226c1dddeccf939e20a38dc5cc3303618519e6d3db83dcad3786c5f748da",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान के पुत्रों के साथ प्रेम में पड़ना। आप नहीं चाहते थे कि आप हत्या कर दें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "1748237938d22b43e805f91e2b99831085aaaa9a26fa6c3cb606912a2cacadf2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पैसे कमाने के लिए सेवानिवृत्त होना। आत्मा को शांत करने के लिए कैवल्यपतियाय नमस्कार।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "0456473074782632023fa283cf8c54482f9e8d454f5b86dcd27d48df0a86ff18",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप अपने समय को प्राचीन धन में विभाजित करना चाहते हैं। साथ ही साथ हर जगह राक्षसों की काली मिर्च भी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "a2aff494f4502d3c92b7a1570af9f10e345ad5b8224ef6ceba3d39ceb7316bb7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(वंशानुगत) वेद किसी भी भगवान को दिए गए पैग़म्बरों की नसों का खंडन नहीं करता है। न ही कोई ऐसा व्यक्ति जिसे वह आशीर्वाद देता है, वह उसे घृणा करता है और जिस विष से वह अभिभूत होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "acd2a117761dd87eed14cc81ea41e67eae9321a80f162f629049cfba1600d0c6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(अनुष्ठान) जन्म और कर्म के साथ-साथ आत्माओं को भी प्रेरित करता है। यह मनुष्यों में सबसे महत्वपूर्ण है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "4ce77dcb2a5fa5bc118fc1f7b3ffac51ba12128e1c46030ffdada9bbc87c1d55",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(वसंत तालिका) आप जो कुछ भी सुन रहे हैं, उससे आश्चर्यचकित हो जाओ, अंजना..................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "16cf91bcdf77936ea51c28a0547ab3c4c02c9e1f057a9a4e7239138a3dc6f11b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(अनुष्ठान) केचिड आहू को पुण्य की स्तुति से सम्मानित किया जाता है। जो कोई भी प्रियजन से प्यार करता है, उसके लिए चंदन।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "aba661567461cdd029a23947e6de5540e9f03239689b823dbd07e446fc62db0b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और अब आप भगवान वासुदेवन से प्रार्थना करेंगे कि वह आप सभी को आशीर्वाद दे और उनकी हत्या कर दे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "6f0f0c88e5a7366f7d68d22435e42ee00174a73dad0f6620812db483e8497046",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भारोत्तोलन के दौरान, नाव की गति धीमी हो जाती है। यह स्पष्ट है कि यह बहुत अच्छी तरह से चलती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "1d6c602db0ca8ed7bad4220f1f924ce8e3b9a91295fb2752f809d83c1c977fc4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हो सकता है कि आप बिना सोचे समझे काम कर रहे हों। कुछ लोग सुनना याद रखेंगे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "a199f1f766722bcb642e06452511ea9bb137d4bb3ad2e65bb9f8d4a32fdf9fe0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(वंशावली) घर के भूखे लोगों को याद करते हुए गाते हैं। यही वह जगह है जहाँ आप अपनी आँखों को नीचे खींचते हुए देखते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "810b3767025753d0adbf52782e1bb36b0605f7ce1c7d5e9076ea83b68ab32f7b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "न तो आप प्रभु के रूप में अभिषिक्त हो सकते हैं, जिन्होंने अपना काम नहीं किया है, और न ही आप अपने मित्र के रूप में अभिषिक्त हो सकते हैं, और न ही आप उन राजाओं में शामिल हो सकते हैं जो आपके पदचिह्न से दूर चले गए हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "b28a638bc1d47d388a90fc29bad6f56dcc378480d9b5e56e14b13673b84e1844",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(अनुष्ठान) क्या हम नामों और नामों के रूप में उन लोगों के साथ पांड्य हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "c243dac2342e45951cd26a1333c1f8296f8d0c041939dafce33317a3a83bb442",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गुड़िया को तब सजाया जाता है जब वह अपनी विशेषताओं को याद करते हुए अपनी त्वचा से उभरा होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "9a7b13c4e77cb4767c83dd614a7a5d52da634785c44fbb40bd0ec6d27fea6543",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह जिला अपने समृद्ध जड़ी-बूटियों से भरा हुआ है। आपने वनद्री नदी को देखा होगा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "d597b7fab1585b6e24ce06848d8828d6c55b562c83dce3569b601837b254670f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और विश्व आत्माओं को विश्व मूर्ति में विश्वास दिलाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "709e686d7f52fdaa22c4ede6b03efd7708f41a5c1e283221acdf2f6955c4038b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप जिस चीज के बारे में बात कर रहे हैं, वह यह है कि आप पागल हो जाते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "bc414bbd025981b59a5f6a3f964973462a915a7d1d7759c89dcf144deab4665f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(वसंत तिलक) कृष्ण पक्ष का वृष ऋषभवनिद्रुग राजन्यवंश का अनाकर्षक शुक्र। गोविंद गोद्विजासुररथीरावतार योगेश्वर खिलीगुरु भगवान नमस्ते।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "1d1ed9be01687b689d31b04b7a5c0cf2e737221c99ca509210f0be8d5cc7707a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सूत्र। (अनुष्ठान) का अर्थ है अलग होने का मतलब होता है एक अलग कलबंद। मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद मंद",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "f6c98e6da255609a8a55e83d03af29fd3c68a5542a01d5c8885ac4bbce25e8d5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे बाढ़ के रूप में पुकारते हुए, वह हाथी के पास गया। राजा ने उसे और उसके घर की महिला को रोक दिया, क्योंकि वह उससे प्यार करती थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "84324c2444acd874fa7bb7418751ebed46fcd64d371aab90b5660addfc80259e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ज्ञान और कृष्ण के अद्भुत कार्यों के कारण व्यासदैयारी ईश्वर। ज्ञान और इतिहास से परिचित होने के बावजूद, उन्हें शुद्ध किया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "f3e48322f579c8683189c3e98493e27e677a285ce91c4f9b683fef7b9d95fbe3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आह, राजा ने एक दोस्त की हत्या कर दी, जो एक पवित्र आत्मा के बारे में सोच रहा था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "57539b08ef8db15f081fa756d5c54f9d20d33133a24ad130dcb93f6405837744",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ओह, मैं अपने ज्ञान और हृदय के साथ एक दुर्भावना देख रहा हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "3289f2620db18a46de74a3bb1a17f3889c8188f35e154b3acd1f5f3c181a597c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दो बच्चों के लिए एक दोस्त, दादा-दादी, गुरु द्रुहा। हो सकता है कि मैं इसे आज ही के दिन हथियारों से नहीं छोड़ूं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "1ba398c1b9ce8859867aad32880c2d6779dc2c5654179e840f29669c7ed2a047",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नानू राजा की प्रजा की पत्नी ने युद्ध में दो लोगों को मार डाला। मुझे यह समझ में नहीं आता कि शासन की शपथ है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "37b791fb7cd2f6b555f9396157f1a22bd6f215918a192443c7b04ac742c4901f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और उसने कहा कि वह महिलाओं और उसके रिश्तेदारों के साथ विश्वासघात नहीं करेगी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "6d16eae3b07f8f1c685451bc614be6ff35169702fd7e3b7ec785fbfb9fb10d48",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिस तरह से एक बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार बार",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "94be8ed8eafa2a3d209a500a74f2dc2eb37690648dced6723e3924c4c255068c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह श्रीमद भागवत महान पुराण में परमहंस संहिता के पहले खंड में कहा गया है कि कुंती स्थितिरयुधालिता रनुतापो नाम आठ है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "90810454270d4bd44ff9debf2be15b9f4d2719452d18f4f95146081bdadfcdf9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हरिः ओह, यह भगवान कृष्ण की प्रार्थना है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "bookId": "shrimad_bhagavata_purana",
+  "chapterId": "chapter_6",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "f631c57aa4c054cca0f29bdf33718bf9b75d54e68eb74fb67f802a8477de3f4b",
+  "verseCount": 32,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:22:49.272269Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "8acca5ee32f20b6b9c4903eace568c1fcbace25a0a345c6394347d4db16d5c60",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सूत्र ने कहा। (अनुष्ठान) इस तरह भगवान भगवान के सृजन और कर्म के बारे में बात करते हुए, भगवान ने उससे कहा, \"भगवान ब्रह्मन व्यास ने सत्यवती को जन्म दिया।\" 1। व्यास ने कहा, \"भगवान ब्रह्मन ने भगवान ब्रह्मन को जन्म दिया।\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "3af3673b3dd769fe26b13383e6c8dbd6359da039981efaab5b7f05a5fd4aad87",
+      "targetLanguage": "hi",
+      "translatedMeaning": "फिर वह अपने भक्तों की शाम की ओर झुक गया। अनुग्रह की प्रार्थना करते हुए, आगे की ओर मुड़ गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "73a0cc1e664512eaa997ab7243ab5b196dc6785d8e844cf5136f95647c43b990",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तेजी से बढ़ते हुए, उपनगरों में रहने वाले लोग। खेत में रहने वाली झाड़ियाँ और वन क्षेत्र।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "2e7b2bb5e40fdfa26e203e4077175f4246f37c719c9b86d469622b3dca28c788",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मिट्टी के बर्तनों के साथ कई अलग-अलग जलाशय। जलाशयों को सिंचाई के लिए सीवन जल से भरा जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "61a80a66dcea9110ca3ff83e7bb02588f76916d3bdbd82dfe1f1a05542664589",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हाथ हिलाते हुए, पत्थर की पतवारों से घिरा हुआ। नल के ऊपर एक खंभा था जो हिल रहा था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "99f4cf201bc7b585f5440aa368beb71ce7dfa63afc11c775bdf979304b28b9b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक और बात यह है कि मैं अंधेरों को दुनिया में सबसे बड़ा समझता हूँ। बहुत प्रतिभाशाली व्यालुलुक शिवराजम।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "6fcbf3b224aa586c03db2033928144090a7679271c0ac06ab31c6a83fc4b430b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक मेहनती और क्रोधित आत्मा के रूप में, वह स्नान करने और पीने के बाद झील में एक नदी से टकराने के लिए मजबूर हो गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "687ed2e2efc5fa58c1e248913bbf18f9203a07dc2a06f93ef382a144c33079c5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक बच्चे को जन्म देने के लिए, वह अपने आप को आत्मा से अलग करने के बारे में सोचता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "c60ff693a45c85dd677f34038c818762bf2d43c7fba7806668f1ca5f7c29455a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ध्यान के साथ भोजन करना एक भावुक भावना है। अपने दिल की धड़कन के दौरान, सिर हिलाना और सिर हिलाना।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "05d154bda3e29f4b0187a2872d2a30d77cc856cd6407d78dde6b7f859c262297",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्यार की रोशनी में अलग-अलग पुलिंग होती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "50a2e9ce29c024a03a196ea885bbf345cb139a23c8bfd72c648fe6057e13c951",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं भगवान के रूप में अपनी आत्माओं को साफ करता हूँ। यह देखने के लिए कि वह अपने साथ एक दुष्ट व्यक्ति की तरह है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "f31ee399f0cacbfdde2b8b5bbe5c1bc958e6c68f436c4f753c7f3fa605deeb12",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं देख रहा था कि मेरा दिल हिल गया है। मैं नहीं देख रहा था कि मैं खुश नहीं था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "fbf192b288a69a14f046516c774ec4818d342e3398ab996d1837f8e652b7463c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार, जब तक आप अपनी माँ को पकड़ते हैं, तब तक आप एक गंभीर समझौते पर सहमत नहीं होते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "591d41d28a067936f6143520c2ea2542e802fb108ac0ec954e6b7cd29d0faed2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तू मुझे जन्म के समय नहीं देखता। मैं अपरिपक्व फसलों की दयनीय स्थिति के बारे में गलत हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "2dc75a26c829703c951b67ff28999645f66adea0f9c1157dcbdb02770d5902b7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस उद्देश्य के लिए जिस तरह का प्रदर्शन किया गया है, उसे बनाए रखें। हम सभी शावक और साधुओं को हर चीज़ से नफरत करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "01cb739e0896a2c6978e6c7dbe9db800049633072a50d25a643878f67b9b1ae7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे मेरी सेवा में इतने लंबे समय तक बने रहे। अब तुम मेरी दुनिया से गुजरे जाओ और खुश रहो।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "bba71d01e3fbfb88174e01c13b7f4196d04313a7837c14ddbb2edd5d2d06744f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कभी भी आपतकालीन स्थिति का सामना नहीं करना पड़ा। जनता की भीड़ और स्मृति पर अंकुश लगाना।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "ef8aef1a38e44d46f6a714b5acb20e861cf4152d1c90578746007f42d9b3f82d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(इंद्र राजवंश) अब तक, भगवान राम की आत्मा नबोलिंगमलिंगमेश्वर थी। और मैंने उसे एक महान महान नाम दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "c20c689e0ef3d07056f2a6e589551d553b00d633bb811bf48103dd786fd723c6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रसिद्ध व्यक्ति की हत्याओं को पढ़ते हुए गुफाओं और गड्ढों को याद करते हुए................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "d6bf19f030eefcfd3326a1a32c824640868f42c9fa58cbd22d9bd9ddda3ad05a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(अनुष्ठान) इस प्रकार कृष्णमाता ब्रह्मन अक्षतसामयज्ञान। काल के उदय के समय ताडिट्सौदामनी की तरह।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "54e49efb4e863e39006f7b0404e24bc7ec5f97d00ce0164dbe2459374533dfe1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मुझे उसे शुद्ध भाग्यवती बनाने के लिए काम करने के लिए कहा गया। शुरू करने के लिए मुझे पाँच भौतिक चीजों को चुनने के लिए कहा गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "a2e1c1808cff69f0992f108d53a5a637ea330483c3771c241ace0aa15beb873f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्पना में, यह बिस्तर पर उतरने के लिए है। बच्चे की आत्मा को अलग करने के बाद मुझे विभाजित कर दें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "fbe7988f19cde01b66cd8e9270700ec6ca282959732fceed1637215c0d107a18",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सहस्राब्दी में पुनरुत्थान हुआ है। मैं मरीच के ऋषियों और प्राणियों को क्षमा करता हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "4b1ff58f0efd530713758caa110b7dbd872e1deb52349ac0d5be81347d055686",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अंदर और अंदर तीन लोगों को परेशान किया गया। अनुग्रह से, विशालकाय की निरंतर गति बहुत कम है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "c2f54939e521bf5f59b99af92fd0bd6eb5860a274977640d0a9a02e402b7471c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "देवतामिम ने वीणा के स्वर को ब्रह्मा के रूप में सजाया। मैं चुप रहने के बाद हरिकथा गाना शुरू कर दूंगा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "fc6de30753134ed88379db8b62775076cb0231102faae393b0bdf1bce5b689c1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आगे बढ़िए और अपने वीरतापूर्ण तीर्थयात्रियों से प्यार करें। मुझे जल्द ही मिलने के लिए आमंत्रित किया गया था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "60ef14d31232ad8c1e9a97ef6662a575fd6b73a8dcb2e6272c4ba069a5cff373",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन शांत आत्माओं को स्पर्श करने के लिए केवल एक क्षण। आप एक इंद्रधनुष देख रहे हैं और आप एक इंद्रधनुष का वर्णन कर रहे हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "0b5123ee9cf5075740d8f4ada241389b87419d0f5cef7f8a8499b126c95d6d82",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आप को अलग-अलग मार्गों से प्यार करने के लिए प्रेरित करता है। मुकुंद की सेवा वास्तव में इस तथ्य को सहन नहीं करती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "556788fab51dcf9d3cc501c9010d904a35e20927c22c89a07e7614de8183e547",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सब कुछ इसलिए कहा गया है कि मैं आपको छोड़ दूंगा। मैं जन्म से ही अपने आप को खुश कर लूंगा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "af69b0beb0210d0bfd81db8adde306f6ad1759d6a42765f24378b6740c9e7d3f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सूत्र ने कहा। इस प्रकार, भगवान ने कहा कि वह नरक में बसेंगे। वे आमंत्रित होंगे और वे एक संत के रूप में खड़े होंगे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "d83c617c725004f8b98540d0504d44b76e711d6e33cec207ecd637bb60eb148b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे भगवान, मैं जो कुछ भी करने जा रहा हूँ, वह यह है कि मैं अपने संगीत के माध्यम से दुनिया को खुश कर रहा हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "101eb42338a9ce66ccb149f1831f1c322a8d46f716063d1bd6922b03e2b3ec00",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह श्रीमद भागवत महान में परमहंस संहिता के पहले खंड में व्यासनाद्रद संवाद में छठवाँ श्लोक है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "bookId": "shrimad_bhagavata_purana",
+  "chapterId": "chapter_10",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "4e910cb7ac23f2e6f24f7b7034dc292bee7a460103c4a664654512c61daf74b9",
+  "verseCount": 38,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:28:33.371312Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "df39335f57b107a6aa3d5f6cfa0ec0087e98e0ad54ede198c054e1037125fc79",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शौनक ने कहा, \"(वंशज) की हत्या कर दिया गया और उसे मार डाला गया, युधिष्ठिर धर्म के सबसे वरिष्ठ व्यक्ति थे। सहानुभूति रखने वालों ने भोजन पर आपत्ति कैसे जताई?\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "ef36f0e008278736a4d42d2cc3b230c3a3ac88024e9e770ce250f229befb509e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सूत्र में कहा गया है, \"वंश ने अपने वंश का पालन किया और आप पर विश्वास किया। अपना राज्य स्थापित करने के बाद भगवान युधिष्ठिर से प्यार कर लिया।\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "04ae6a08cff41479451dd52e1c4ee8525eb38d1bd03f9851631bef602c3b9e66",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धीरे-धीरे, यह विश्वास किया जाता है कि वह प्रचलित विज्ञान में उलझन में पड़ गया है। शासक ग्रामेंद्र के संरक्षण का सामना करना पड़ रहा है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "4d506c39709492c7df9668f23eb52bb770095d50e985893ec20cb44e643463b5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(अनुष्ठान) वर्ष-दर-वर्ष वर्षा होती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1d56b294929790a8e61cc1ae32036f2f3c401131ff25deb7d1cda2161f31bbf5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नदियों और समुद्रों में पेड़ों की कटाई करें। सभी प्रकार की जड़ी-बूटियों की खोज करें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "a2a20fd431ef6442a82c4fb9ff0e2feb68627515d2b4703b1c3978385cf4bd12",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नदी की बीमारियों के कारण, वह भगवान के रूप में प्रकट हुआ। उसने एक दुश्मन के रूप में प्रकट होकर जानवरों की रानी के रूप में काम किया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "96915987ab756ed9bcd6b21b469891541ac86ffd696c98ccf06a29493b96c3c7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उशीता ने कई महीने हस्तिनापुर में बिताए। दोस्त और विशोक अपनी प्रिय प्रेमिका के साथ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "23ae6f9c7bb71ff03276343b2324eb5140315fafbc94172d4df275dc2d35d4e4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आमंत्रित किया गया और आमंत्रित किया गया, उसने परिषद को बधाई दी। अरूहा रथ को किसी ने परिषद में स्वागत किया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "339d8a24818504703001d266aafa503efe832c510aa6d03b8a8ae03141e7d4df",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सुभद्रा द्रौपदी और गांधारी, धृतराष्ट्र, दोनों एक-दूसरे के छोटे बेटे हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "7262a9dd5dd46bf06a0826dd9407818f9ed5e07a5596aecc600931528b2a548c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मादाएँ मछली पकड़ती हैं और चूमती हैं। न ही मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मैं मां मां मां मां मां मां मां मां मां मां मां मां मां मैं मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मैं मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां मां",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "4b90b01cd70660d4e2aaf34afdc47dd6a7a78067c4f0c7b0aab2dc0510826d9e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बुध एक ऐसे व्यक्ति को गले लगाने की कोशिश करता है जो अपनी बात से मुक्त हो। यश की स्तुति करता है, जिसकी शक्ति को आकर्षित करता है और उसे खुश करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "61c30062abcb16abc9cfa19e42950d7b3caad4d4b8bff2f3cad14998cd73b4a0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उस पर परोसे गए पार्थे को कैसे दूर ले जाया जाए। बिस्तर पर भोजन के साथ बातचीत करें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "d6c0e75fcd75fd1b0614bf72706339e60fe7158a2092dbe78c3544e98f12db09",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हर कोई उस पर एक पल के लिए चिल्लाया। प्यार के बारे में एक विचलुआराव ने देखा कि वह वहाँ है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "a12bb08618f6230d2ad5f1d80df3adfd0e58a9841ab50576a7066fbf8edbcc5f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तूफानी भाप निकलती है और देवी को बाहर ले जाती है। निर्यातक से बाहर निकलने वाली कोई भी महिला गर्भवती नहीं हो सकती थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "cdb9248bfd32a064eb7a97ba9e2f0c862187b0e9ae9631f794469a65abd8190e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मूँगफली और वीणाओं के साथ गायों के चेहरे। धुँधली घंटी बजने से कोई डर नहीं था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "279d759163c54d3e7e5cc186c2c52c2318f8d75995982007ca6a689c1710a0a2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महल की छत से टकराते हुए, कुरुनारायण ने देखा। भेड़ के बाल और काले रंग के प्रेम प्रसंगों के साथ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "0dc8b23b50c55556bce664c6a41fffe498e27281b378007abea293b7fc8eefb9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सीता की चादर को धोया जाता है और उसे खुले चश्मे से सजाया जाता है। गहने की छड़ी, गुडेकेश, प्रिय प्रियजन की है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "b0029b62027f006ae750a9493c9613949839bb140e85a2801c9fcca7a9abbb41",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उथ्वा और सात्यकी के रहने वाले लोगों को खुशी और खुशी का एहसास होता है। बिकने वाली कुसुम में शहद निकलती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "2be3fd78ddd95e2aef584a7fa728c4486a84e7a4a726910c0d01555f10ac46f2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आँसू बहाते हुए, वे वहाँ और वहाँ दोहरे हो जाते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "dff97544e01ebe6110446c1a0b0fe2f0e04142f6b8d600b74421b6abd5b46b38",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक-दूसरे को अच्छी तरह से आशीर्वाद दें। कौरवेंद्र महिला की सर्वशक्तिमान आत्मा हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "94cca53b89dc219c4d21f06a1b126cafefa73f401fbd0423409fb02403734c37",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(वंश का) वह आदमी पुराना है जो एक विशिष्ट आत्मा है। आगे के गुणों के साथ-साथ दुनिया की आत्माओं में निहित आत्माओं के साथ भी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "1d4d134d8099a5f56a347c6086df9c6671d778b66ff8fe9d37e606e797a58e58",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्होंने अपने जीवन में प्रकृति की खोज की और अपने स्वयं के विश्वास को खो दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "b8a3bcfaac5f0171a638ea28cf3ef416569331f584eaa96a55e203e1cc448373",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह यह भी कहता है कि सूर्य और जितेंद्र एक निर्जंतुक माँ हैं। वे देखते हैं कि भक्ति उस आत्मा के बजाय आत्मा को समृद्ध कर सकती है जो उसे उत्तेजित करती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6b5f08e8958c0dc7bf928c79160465028ab022a9ffd8136d479e24d92131c764",
+      "targetLanguage": "hi",
+      "translatedMeaning": "या यह गीत वेदों और गुफाओं में सत्यवादी लोगों द्वारा तैयार किया जाता है, जो एक ऐसे व्यक्ति के रूप में नहीं है जिसे भगवान ने जगदमिली से बनाया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "84f66bdc89dff0d3699474c23fa75c519ef98d1fc1ba158ceaf3ab1b4220e573",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह तब होता है जब आप धर्म के साथ जीवित रहते हैं, तब यह आत्मा को मार देता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "a6c2e62cad7d2dfc9d6c15f3baa4c1e3adc6ae6d1d50b01429af7e27a4cdbb99",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे भगवान की सबसे अधिक प्रशंसा की जाती है, हे भगवान के सबसे पवित्र भगवान! इस तरह ऋषभ और श्रिया के पति अपने जन्म से ही अपने जीवन को समाप्त कर देते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "5c2d9bb7af93758b907e11609066691f796eea9d1e1fe54da9ff1f8372a2e8af",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हे भगवान की आत्मा को नापसंद करने वाले शुभ आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की आत्माओं की",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "ab5b3920b402ba795743c45acb5197e2840f9922c553e61a25191a58cdea82f7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल पकडल गए पानी के साथ भगवान को नमकीन का उपवास करने के लिए समर्पित किया गया था। जिन लोगों ने शादी की है, वे गर्भवती महिलाओं से प्यार कर सकते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "40b6f9c5c8b3aa70e78e7649cca558f65bf56424720babe564a73f9d2fae840a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शुक्राणु शुल्क के तहत आत्महत्या करने वाले प्रमुख व्यक्ति शुष्मी हैं। जो लोग चाहते हैं वे हजारों की संख्या में शुक्राणुओं के साथ सोते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "b284cb8a4ee3a49ca609929f8672846bdcca935c2ff3f99d4faef1019fea66c6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन सब के बाद, एक महिला अपने शरीर को एक मांसपेशियों के साथ बंद कर देती है। उसके पति, जिसे घर से बाहर निकाल दिया गया था, किसी भी दुर्घटना से अपने दिल को नहीं छूता था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "2c935ca5b8f65da624b75be1374068d7b9d176f9434fb1efdee903ac92384342",
+      "targetLanguage": "hi",
+      "translatedMeaning": "(अनुश्ठाप) और इस तरह की गदियाँ गिर की पूजा करती हैं। देखने के बाद, अभिनंदन ने मुस्कुराते हुए जवाब दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "bfacdc5f56d89154f0a7ab08eb8a3031a8fcdb8d8ad86a6dea87cdfaeac11b58",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अजातशत्रू की गोद में एक मोती था। एक चतुरंगी, जो दूसरों के लिए एक संदिग्ध प्यार के साथ प्रयोग करती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "5d7b3a15c4585d2c4b8127738decfa71edc9fac97ea6cd469039399dffb8d7f4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और दूर की ओर जाते हुए, शूरवीरों ने कहा, \"बहादुरों, एक मजबूत, मजबूत, अपने शहर से प्यार करते हैं।\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "87adcaa06be916c42bf741f515b61634aa6eac43e37be08d2c0fdcc0fa96bf27",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कुरुजंगल पांचालों ने शूर सेनाओं को शांत किया। ब्रह्मावर्त ने कुरुक्षेत्र को मत्स्य सरस्वती के रूप में संदर्भित किया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "daf56d28b30f9d6c97755897722328e24ab3384e853326bc6a4d0ab838c08bd9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मारूधनव से हारने के बाद, दोनों सौवीरवीरों की शादी हो गई। अंत में, वे भाग गए और उन्हें मना लिया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "6d71e33159dcfb4b98db2857a5d94df0c6c5fedfb7865364309f15a017055269",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ से उतरते हुए, वहाँ से उतरते हुए, शाम के आसपास, और बाद में, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से, वहाँ से",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "3a8b146f88124dfc0faa6d62e40b980440825fe35c06024e40d8f5f51ac1ba64",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह श्रीमद भागवत महान पुराण में परमहंस संहिता के पहले खंड में कहा गया है कि कृष्ण द्वार का आगमन दस है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "90810454270d4bd44ff9debf2be15b9f4d2719452d18f4f95146081bdadfcdf9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हरिः ओह, यह भगवान कृष्ण की प्रार्थना है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
