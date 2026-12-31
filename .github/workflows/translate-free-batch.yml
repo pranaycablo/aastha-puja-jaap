@@ -90,7 +90,7 @@ jobs:
           node scripts/check-book-sync.mjs
           npm test
 
-      - name: Commit and push verified translation packs
+      - name: Save machine translations to a review branch only
         run: |
           if [ -z "$(git status --porcelain public/data/translations public/data/content-manifest.json public/data/content-version.json)" ]; then
             echo "No new translation packs generated."
@@ -99,5 +99,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data/translations public/data/content-manifest.json public/data/content-version.json
-          git commit -m "chore(translations): add free IndicTrans2 batch for ${{ inputs.target_lang }}"
-          git push
+          git commit -m "review(translations): unverified IndicTrans2 draft for ${{ inputs.target_lang }}"
+          git push origin "HEAD:refs/heads/review/indictrans2-${{ inputs.target_lang }}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
