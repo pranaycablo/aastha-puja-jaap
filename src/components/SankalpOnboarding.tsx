@@ -1,4 +1,4 @@
-import { OFFLINE_CITY_DATABASE } from '../data/offlineCityDatabase';
+import { OFFLINE_CITY_DATABASE, resolveOfflineCity } from '../data/offlineCityDatabase';
 import { parseValidatedBirthDate } from '../utils/birthInputValidator';
 import { isCityInDatabase } from '../utils/kundaliEngine';
 import React, { useState } from 'react';
@@ -516,27 +516,8 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
                 </div>
               </div>
 
-              {/* 8. Location (City / Place) */}
-              <div className="relative">
-                <label className="text-xs font-bold text-gray-700 mb-1 block">
-                  {language === 'hi' ? 'जन्म स्थान / शहर' : 'City / Place'}
-                </label>
-                <input type="text" list="aastha-birth-cities" value={birthPlace}
-                  aria-label={language === 'hi' ? 'जन्म स्थान' : 'Birth city'}
-                  onChange={e => setBirthPlace(e.target.value)}
-                  className="w-full px-3 py-3 rounded-xl border bg-gray-50" />
-                <datalist id="aastha-birth-cities">
-                  {OFFLINE_CITY_DATABASE.map(c => <option key={c.id} value={language === 'hi' ? c.nameHi : c.nameEn}>{c.nameEn} · {c.stateOrRegion}</option>)}
-                </datalist>
-              </div>
-              <label className="block text-sm font-bold text-gray-800">
-                {language === 'hi' ? 'पंचांग के लिए वर्तमान शहर' : 'Current city for Panchang'}
-                <select value={panchangCity} onChange={e => setPanchangCity(e.target.value)}
-                  className="mt-1 w-full rounded-xl border bg-white px-3 py-3">
-                  <option value="">{language === 'hi' ? 'शहर चुनें (वैकल्पिक)' : 'Choose city (optional)'}</option>
-                  {OFFLINE_CITY_DATABASE.map(c => <option key={c.id} value={c.nameEn}>{language === 'hi' ? c.nameHi : c.nameEn} · {c.stateOrRegion}</option>)}
-                </select>
-              </label>
+              <CityPicker hi={language === 'hi'} birth value={birthPlace} onChange={setBirthPlace} />
+              <CityPicker hi={language === 'hi'} value={panchangCity} onChange={setPanchangCity} />
             </div>
 
             {/* Bottom Actions */}
@@ -566,3 +547,62 @@ export const SankalpOnboarding: React.FC<SankalpOnboardingProps> = ({
     </div>
   );
 };
+
+function CityPicker({ hi, birth, value, onChange }: {
+  hi: boolean; birth?: boolean; value: string; onChange: (city: string) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState('');
+  const trigger = React.useRef<HTMLButtonElement>(null);
+  const label = birth ? (hi ? 'जन्म स्थान / शहर' : 'Birth city') :
+    (hi ? 'पंचांग के लिए वर्तमान शहर' : 'Current city for Panchang');
+  const selected = resolveOfflineCity(value);
+  const term = query.trim().toLowerCase();
+  const cities = OFFLINE_CITY_DATABASE.filter(c =>
+    [c.nameHi, c.nameEn, c.stateOrRegion, c.country, ...(c.aliases || [])]
+      .some(name => name.toLowerCase().includes(term)));
+  function close() {
+    setOpen(false);
+    setQuery('');
+    trigger.current?.focus({ preventScroll: true });
+  }
+  return <div className="text-sm font-bold text-gray-800" onBlur={e => {
+    if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget as Node)) {
+      setOpen(false);
+      setQuery('');
+    }
+  }} onKeyDown={e => {
+    if (open && e.key === 'Escape') { e.stopPropagation(); close(); }
+  }}>
+    <span>{label}</span>
+    <button ref={trigger} type="button" aria-expanded={open}
+      aria-label={label + ' ' + value}
+      onClick={() => open ? close() : setOpen(true)}
+      className="mt-1 flex w-full justify-between rounded-xl border bg-white px-3 py-3 text-left">
+      {selected ? (hi ? selected.nameHi : selected.nameEn) : value || (hi ? 'शहर चुनें (वैकल्पिक)' : 'Choose city (optional)')}
+      <span aria-hidden="true">{open ? '▲' : '▼'}</span>
+    </button>
+    {open && <div ref={revealCityPicker} className="rounded-xl border border-orange-300 bg-white p-1">
+      <input type="search" value={query} aria-label={label + (hi ? ' खोजें' : ' search')}
+        placeholder={hi ? 'शहर खोजें • हिंदी / English' : 'Search city • English / हिंदी'}
+        onChange={e => setQuery(e.target.value)}
+        className="w-full rounded-lg bg-gray-100 p-3 text-base text-gray-900" />
+      <div key={term} className="max-h-[22dvh] overflow-y-auto overscroll-contain" data-no-translit="true">
+        {cities.map(c => <button type="button" key={c.id}
+          aria-pressed={selected?.id === c.id}
+          className="block w-full border-b px-2 py-3 text-left text-gray-900 aria-pressed:bg-orange-100"
+          onClick={() => { onChange(birth && hi ? c.nameHi : c.nameEn); close(); }}>
+          {hi ? c.nameHi : c.nameEn} · {c.stateOrRegion}
+        </button>)}
+        {!cities.length && <p role="status" className="p-2">{hi ? 'यह शहर सूची में नहीं है। वर्तनी जाँचें या खाली छोड़ें।' : 'City not listed. Check spelling or leave blank.'}</p>}
+      </div>
+      <button type="button" className="w-full p-2 text-orange-800" onClick={() => { onChange(''); close(); }}>
+        {hi ? 'खाली छोड़ें' : 'Leave blank'}
+      </button>
+    </div>}
+  </div>;
+}
+
+function revealCityPicker(node: HTMLDivElement | null) {
+  if (node) requestAnimationFrame(() => node.scrollIntoView({ block: 'nearest' }));
+}
