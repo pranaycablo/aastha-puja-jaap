@@ -1,0 +1,1464 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmavaivarta_purana",
+  "chapterId": "chapter_6",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "4823fed57b2fe6bc67c78bd142c2dec6ab074d7e2ed3d55d1b24d8b364f857f6",
+  "verseCount": 145,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:23:00.834911Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "f983ef3aa0d280f2f535462c7e6a857a426a6bf6f5a6c49dd76a0002fb6ed015",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sri Ganeshaya Namah.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "4f0b7a4d4df491c46f1bdb5baea18fea965658f3b19761d46af535b07cdbc3c6",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the Brahma-Vaivarta, the Brahma-Khandam.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "c755084a546aa0045f192bb628eda025a1386a05644c43f9604f232308ed7343",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ganesha, Brahma, Suresha, Sura, and all the Manavas are Munindra.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "b5a31e644605e1dc9915a2e61d7968ebef71d8603e079b4babd7c43614c73215",
+      "targetLanguage": "en",
+      "translatedMeaning": "I bow down to the Goddess Saraswati and bow down to her.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "2c4c49e671fb9748ab5c75df3f6e9afd023e2a86a57d33857c7ee2e6cf9c307d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The world is the largest in terms of population, with three times the mass of the Earth's crust.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "ddaecbe17f7638bbe58b00779f2d5609f7c14dc59334c5dc8fb14066447fc49e",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will always cherish the subtleties of creation and my art, and I will always cherish it with all my heart.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "b927671339f46f7ecd0c2d233e63755d53e0077120e89a4c21feab9f9f2986a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Meditating, meditative, or yogic sages do not see the reality of a saint's fate even in a dream.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "37749fd8d08b7bd946a41d0da02670de9f08e193765ea6c8b579f23a2542713e",
+      "targetLanguage": "en",
+      "translatedMeaning": "In meditation, I spontaneously looked at him in threefold silence and thought of him as a reflection of reverence and meditation.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "5e8c0d2445376a6ca1474f3f658b8f0030f096cd00e7fb8cc4ff5f3740e3ae7e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vande Kr ̣ s ̣ n ̣ a has vanished from Brahma ̄ after being multiplied.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "3c1a8a5b6229cf6a3ac8514aea908e6a9ddfef524df577e628a2bc7e4e1b359f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Avirbhuva: Prakr ̣ ti ̄ brahma ̄ vishnu ̄ s ́ iva.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "851eb19cec40e49443b77eef222e991537949eca4b87dc3bb37522ab4e488bbb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Om Namo Bhagavata Vasudeva.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "23dda283804bcb1adfa6a02c3cde86e6cbcf54bd5a18d0084a6ac718e85a5850",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narottama is the male and female deity worshipped by Narayan.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "41565461bcf595f6a88d97865bcacc9824f0c7985cd23d9aecc5d77f0da1cd5f",
+      "targetLanguage": "en",
+      "translatedMeaning": "May the Goddess Saraswati be glorified by Vyasa.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "eddaf835a8a5b74ac08cbe9db82bcc6ec169bc2fbf126af8751d9a13ef8495ec",
+      "targetLanguage": "en",
+      "translatedMeaning": "Before Amritaparam, Vyas Dev was the milkman, as is enumerated in Bhartiya Kama.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "13fa6d623af4b66f3c4f28a9eabeb42d2a729da980c30f7205adb7ac3de2f184",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Atiruchira Purana was written by Brahma, and when he drank it, he mixed it with milk.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "aeab9e45dfcf4783d644e70d4ca509f55cbbbb9388f320c1d3877f27d63dfff5",
+      "targetLanguage": "en",
+      "translatedMeaning": "In India, the sages of Naimisharan are Shonak.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "9437633fac9cba0ccc61274713c657418ddd707fb4407ed2ca3b69128efc63a6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Follow a regular routine and follow the rules of the day.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "6513386036de17322578b468ee79a4c5b15a2c9cc81a5dce09ed2d95152465dd",
+      "targetLanguage": "en",
+      "translatedMeaning": "This day is also known as the Sautami festival.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "91cf2f7eb74ffa7082e36f8ee905182d4d193156f9f4dfc9cd4cf9b3a34422f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "When he heard it, he looked at him and said, \"Dadurasana!\"",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "ad5d8352c2fb9250b47d381b179d39aa4c8d60a12ce4f280cd46ba6e5f6dc1d9",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was completely devout and devout.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "0693e8cc9a9dbec44150a391a7f2f68a130ca49e8eb32710e04945f343ee4575",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pappu is a mythological figure of skill, serenity, and serenity.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "7a450bc7cc627131da0b7ae341f9aae355a9d9866a8c9e5dce2fd38b49ee50de",
+      "targetLanguage": "en",
+      "translatedMeaning": "The current spring season is characterized by a stable state of mind.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "034ad440fb0eb5ad55c82450da8b887a20b0809ecdfe650f560b8682a86694ff",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sasmita is the author of the Puranas, the universal knowledge of all things.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "84275e889508933cff29a5a1e709a201c1f4684ff7959d7e2c86df858a05a94f",
+      "targetLanguage": "en",
+      "translatedMeaning": "However, Sruthi agreed with the Puranas of Krishna Katha.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "86d113f13ed104cf753b0f77550c116c24da48821236140acbaea8c7a9bb0c00",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mangalyaan and Mangalyaan.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "ce5ce02341bf2ede5f421f3a856e0c9c127559f51f9c073109ca373aecb3d3c1",
+      "targetLanguage": "en",
+      "translatedMeaning": "May all the blessings and blessings always be with you.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "5a14a8dc822bf7f78314d367d9ef3f20ccee4ad7ba3145386087a23c679bd345",
+      "targetLanguage": "en",
+      "translatedMeaning": "All things are lawless and above all things.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "91a505f487abe7dafd5b5ab71be2fc4c6668323a1bbee7be5eb64938af316a2b",
+      "targetLanguage": "en",
+      "translatedMeaning": "May you be blessed with eternal bliss and bliss.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "b79fed7fb9f8f6f3124a2a012bfa57ad85ffcce1edbaa3d8dc2d840d69890775",
+      "targetLanguage": "en",
+      "translatedMeaning": "Enrichment of philosophized sons and daughters.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "dbfcc68d60aae930b3cad853d3e38b395ddfe8ccf3b34f769c8e170c15305571",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was a great scholar and a great scholar.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "3a9bcd5e479cf057c20d853cc519ad028aae1c8ce42eea78b29759d47b043977",
+      "targetLanguage": "en",
+      "translatedMeaning": "As the sun shines, the second wave of stars appears.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "f2582a22160d2fa1bf4d1a97db392ab3f7f7ba29801d421a1691a5fbd12e6b9f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shonak said.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "2144af9b3d07c66d5a16eb093e5a4201a01585b8168d8e5c09b13c170146cd3d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Where did you come from when you left, that was Shiva.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "389f855b9d523c79aac9cbaeddde772982c1cd13cfd347f4915075eb26ad6a04",
+      "targetLanguage": "en",
+      "translatedMeaning": "What to do on your auspicious day and what to look out for.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "a46c94d56d3c6025a78caaf699ebc4c5d38bc51a2505cda355bf115c312b9aaa",
+      "targetLanguage": "en",
+      "translatedMeaning": "We are the ones who are afraid of the arts and are devoid of special knowledge.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "6d328c9637229d80d3e2bc49bba0abf1d8922ec16cc6206ae605dbfd99f0ab08",
+      "targetLanguage": "en",
+      "translatedMeaning": "If you want me to come to you, I will come to you. \"1.1.10",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "de81e53cdfe1df8d5638450eb480490ce7b928510005ac42d9cb98adbf5f1489",
+      "targetLanguage": "en",
+      "translatedMeaning": "You are a part of the Puranas.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "5e17b2c1516fe6af801a4a744ca30c4aee8a20328703ac3b1b6871b2c38efa33",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the Puranas are expertly written.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "5a4b363ccf0f060b70ea07eb68c85f1bdc0feb0edafc1394056ea8ae71b16c2c",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is a constant devotion to Lord Krishna and there is eternity.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "2230280706a1fa78ae3f908a510ae3cff465a06864605d077fcf144901ac5ff5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Mahabhaga Purana of that time was an enrichment of knowledge.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "bac91243ccedacd6cb27a5784b7b02bd1b14921af3df960b9ddb9e9289e3c7bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gratuity or direct action is the root cause of death.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "6b4ed3fb2520c932e9ef1fedd4ab817d3c52d46fc1e64e4c72c14aa6d53deea0",
+      "targetLanguage": "en",
+      "translatedMeaning": "The destroyer of the worlds.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "168db0dc101b0337cdf0143f6ec66394f0dc0857905fc0751382221c2642eab8",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is raining heavily in your area.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "26c76dafb0c5d0af94c4fe172bfafd795285104df02619951f8eef6be14ec77c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Happiness and joy are in the breath and in the spirit.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "b22b9b7420a48c7c22507d2b12b50e9abd7bc00892a5350197f3ac7066e401bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Where in the beginning was all seed and then was the form of Brahman.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "68eadf38bf3e6a1ce6ccc256225eecd0533a7b90ca210009cc58edcc22290f04",
+      "targetLanguage": "en",
+      "translatedMeaning": "His creation is above all creation.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "2e609b0341177550503edb8dfe58676e81da845515adcbbb9a0fac8b3f7d6bcc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The real or the formless is the embodiment of the Supreme Personality of Godhead.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "fc99724f408d6ae0e8a95d335b53f2c7a7f79c7c51528a094ae6ceb577c4ada2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Some people have some sense of the same thing as the other person.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "b177de1e309e6b03dc80538743c3ae4aaeba859d0a459d2a9160c4bd0b9cc39c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Meditation is practiced by Vaishnavites or Shanta yogis.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "6cd78c0283eafac66671542e66bcb6d5075ba8facda45f8bf0988aa268535afc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Some of the major mysteries of religion are described in the Vedas.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "e7e9b1e77e1ba275d02352ba62c42096519fb2807b5d2c80a0218624d555f054",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nature and the forms in which the Vatsa is defined.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "30a3a7badc1b7a7cb60a64f4ffefc9bebd927d19e9b811a00aa45677396bb429",
+      "targetLanguage": "en",
+      "translatedMeaning": "Symptoms of the disease include severe headache and nausea.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "5c520785e1000d8edbde1c7469a44ff939bde3ec07b57d859163637c5cedc18f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Goloka varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, where Vaikuntha varnam, etc.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "127ffaee5d8e3e6cbdf436a19635469cecaa0dd897cd66034a97723031e329bc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Description describes Shiva's world as heaven.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "7cd96ae2434d8d27dcac156d4282e31585abf2855ebb3359452cc95c14de3e8a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Depictions of passages and arts where they occur.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "02fea746774ab3569b83a30036541a26ded380ca9a09ce5291d88a04f18e3ef0",
+      "targetLanguage": "en",
+      "translatedMeaning": "What is nature, what is nature, what is spirit nature. 1.1.20",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "0bcae44bfa7a4971168df1f67d86f4a7db0a272c68a55cf56c25a2ab19b5b082",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mysterious births were performed by the gods or goddesses.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "4e200312947d1e97d2e8d4d4deac5a04cfd0eb48642ea55e797dfb86b64bf080",
+      "targetLanguage": "en",
+      "translatedMeaning": "The etymology is also similar to that of the rocks of the seas.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "c810d0a2a022938f93983a63b1e434b2b2e9fa714da912a1cfe9c0d1d4dac5a9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whether it is nature or art or art.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "0a681299e4c60e38b83a19effc8656f40dfca469e62b8f97100b56e9b047aa35",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the people of the land will be blessed if they pay attention to each other.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "876333a44e9964927a0371081ea324151344be2749ed89db042179a3d0a4024d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Description of Durga Saraswati and Lakshmi Savitri.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "5fff23cf38dd30ca8f07838ed76f481274c884744289c217785e0638bc565806",
+      "targetLanguage": "en",
+      "translatedMeaning": "Wherever you go, I will heal you before you die.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "94eef027b71503cc3096e16ac69587486719faab396c5e1f5ca9718a53a9f88d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Description of the living and the dead.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "7a703af1eb34f67416cac870eaeea95ad832bfe2c45d296a7c2c3b77c4651786",
+      "targetLanguage": "en",
+      "translatedMeaning": "The breakdown of karmas is the release of them wherever they are.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "d918c37b20128a0a0b8bde952c47db98189c818d2a1103d32a81038e78b3e3dd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Wherever there is a place for these creatures, there is good fortune.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "e83e26cb3a32033e4f024ca60e8db9b8ccb3db3badd1be620c347e963cdb6a97",
+      "targetLanguage": "en",
+      "translatedMeaning": "For the work of living creatures is in the womb and in the womb.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "907d0031fe087b01dcb8a13271957e65b78e6d3b2be19ba87c79128bbebf5069",
+      "targetLanguage": "en",
+      "translatedMeaning": "For there is a disease in the work of living creatures.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "1103e454024c8b846077dfe142bb12ac5dc750862ef0f2eca99d0721bf947b2c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do what is free and do what is right.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "011d0ab4b970ed78a0e13c03d8fa5a660296160a47b4951b086565568720032e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mansa Tulsi Kali Ganga Prithvi Vasundhara.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "2140e264b6284e527f75a3dab4c48713ca2f028243f935e31484aac674ad090a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Good news and good news wherever you are.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "06bef7c4a38e8bca57e600325a3caf6a429a47fae1437174812f5b1a4215b6aa",
+      "targetLanguage": "en",
+      "translatedMeaning": "Description of Shaligram rocks and grains.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "6cb8df337567869529fdf3524c8fda1ee7baa150824ed1f52b639291dbe737a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Apoorva where or south is the definition of dharma dharma.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "a15e0535b16bc7c02849feb364b185f20c5a8cdb7e59381cd13f76179c56b089",
+      "targetLanguage": "en",
+      "translatedMeaning": "Charitra of Lord Ganesha where Tajjana and Karma are performed.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "8f7c5b27956b6b6d7faeb275212560c980eaa8b3c0bdd4533323a64d2458c57a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Where to describe the mysteries of Kavach Stotra Mantras.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "6d388c7b8e38c4cdcbd7a9a8c4890deab4ee061ace5bf73fe6353f28ca9ca962",
+      "targetLanguage": "en",
+      "translatedMeaning": "If the former were true, the latter would be wonderful.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "d5d9bfabf148840d4818cf49751ee3bf6f39ae920c896815f6c598f035d60c3e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then you can say the same thing in your mind. 1.1.30",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "7367ef1cd8670b13bc23c8e1224e10ac33cfbc4df08a4a9cd2e78d19461ea007",
+      "targetLanguage": "en",
+      "translatedMeaning": "Where to be born and where to live in the world and in India.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "f0a9fac433cdce05080e8bd7ff08e1363c9d8edd16137db86cf043e6cc5cede7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Supreme Personality of Godhead is Kr ̣ s ̣ n ̣ a.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "2ab97f3cb80b11395c23220f9caf3f40d57f598c244c7b54af103e3db46d61d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "One who is born in a house is blessed with purity.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "91451a4024a0523827bbd4e2b8914f8a24a39501631269be2899c1b5b2dd7a16",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sati was blessed with a daughter who gave birth to cotton.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "7590824b8e6ac9ba0eda32cb1d6dbfcc657fb6c88f178d79cbd04b827cbfdef2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Why do you want to see it and why do you want to see it?",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "60bd48772461fbc3bd6a3c04f3377afc1b00cded06639589a15b2a1fc813236c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Go back to what you did or where you came from.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "03384bee66164be7aefb1ea2d6a83ff815adc5f270185b0f4d7525c0b5659e45",
+      "targetLanguage": "en",
+      "translatedMeaning": "He asked why the burden was on him.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "14a5ee92d55a7ebae1a7acc8d112b138e70d43ac3b0b6ed68582d028cb86fe17",
+      "targetLanguage": "en",
+      "translatedMeaning": "Take a walk or walk around the golok.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "6c3baacaf5f34c1c970296bde0d04c2a03d56cec3f3761f039ddcac697bf5778",
+      "targetLanguage": "en",
+      "translatedMeaning": "This mythological Purana is Shruti Durlabham.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "b28c7935b1187b9690cd57fca48f4148f05315e218ff361e24a67ce278a419ce",
+      "targetLanguage": "en",
+      "translatedMeaning": "The mind of the wicked and the foolish is the cause of evil.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "f7801f78f30f1cbd08866f5be6a8a123712cee5d145f7039192c05e9715db204",
+      "targetLanguage": "en",
+      "translatedMeaning": "Blessed is the one who gives birth to his knowledge, or the one who brings it forth.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "0b26399a4da85c0d1089adf45fd6d96bef650a075407785bad5074219812c3de",
+      "targetLanguage": "en",
+      "translatedMeaning": "At present, Vairagya jnana can be described in terms of itself.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "499c86bc1a8c701ffaf55846164ef9adcac4ea082ab5ed30cd8aa4685f9b26a8",
+      "targetLanguage": "en",
+      "translatedMeaning": "A disciple is someone who gives a lecture or lecture.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "0a97e7b0c72c174aa70c20bcbc4e7e21c777d62c5a792e51ebc5ecada269a5dd",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is the Sadguru, the seven greatest and most worthy yogis, who are the same.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "27df113a15c558ff718bea7b7dbb4909d20420cd07c80ba5fd2ae45be1d625d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the best from your own personal experience.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "5b73af1c3dc0ca0ef3dbf8c0de392191e4a21aaabdecbbd89dfcc7fe7075c425",
+      "targetLanguage": "en",
+      "translatedMeaning": "When I came to the perfect place, I came to Narayanashrama.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "9ff2d181770f7c7729c5dc1497290fc84356510266d1a3e9e0457ed7eb554ef3",
+      "targetLanguage": "en",
+      "translatedMeaning": "On seeing this, the Wipro group came to greet him.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "b0432e388343f1b9b0866695666e9c52b9fd673ff1fae061e67d29c7e80a002a",
+      "targetLanguage": "en",
+      "translatedMeaning": "To see and emulate the virtues of life in India.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "c692d39c4912b4d5503c1ba202934c69a98bd6b2278897a8666dfd2ac3c579b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Dev saw the great teacher, he did not hesitate.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "24df61d5b35d08b2903a511470cb4ca87d7edd5646e39513008feeaaafa898bc",
+      "targetLanguage": "en",
+      "translatedMeaning": "He recites the Kalasutra on the day of Yavachandra. 1.1.40",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "ba43a8b84287e30a740a06c92f95b72653fef3e68d4dd9aaccdaf640b1ac6436",
+      "targetLanguage": "en",
+      "translatedMeaning": "Seeing the form of Harirbrahman, Shashvada was astounded.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "c41f400779272ea3bdfd362ca41f0f5d101c9bf4a6a067fba6a8584052a41dd9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahman is the form of the green, and Brahman is the form of the green.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "c09cea7cc916ba6dac19d18cfacca5726f7d70c3e900e707c3345745be079f8f",
+      "targetLanguage": "en",
+      "translatedMeaning": "All who knew God were filled with fear.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "bbf687adbfba7739561881059f77f1ef39a4c728d789dc345706840c04301bf3",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Puranas, Brahma is the Supreme Personality of Godhead.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "4491c2274c4311905b983bcd0ca1498e27c2e561b4e80cf66b24cb85b13a85d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The confusion of the Puranas and the Vedas.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "8dacb02aaae777add56017f5ae330c5c8a0e584ba3ec828e682b6f00fad87bd4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Haribhakti is the promotion of all knowledge.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "5fc1573ccf8017cb48a52186e1b9fe9e6b7630d85211f468f396e13642280c6a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kami's kama ̄ n ̣ a and mu ̄ mukṣu ̄ n ̣ a's moksha ̄ n ̣ a.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "0bd1d963f114007f5f40e2fd44dc8aeb4daa83792542b1ce7431a89b9d5e89e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhakti is the form of the Kalpavriksha of the Vaishnavas.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "028a648de4d621bfd0fb9895c0efa9f2c2c3cf80b768d3d51306cdc89d4a1a48",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Brahma-khand is defined as the omnipresent Supreme Brahman.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "a2c06d277425868382702d58157fb89ce28313a86220d299a02a308e76af1e80",
+      "targetLanguage": "en",
+      "translatedMeaning": "The yogis meditate and pay obeisance to the saint Vaishnava.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "4f7c0efd0327f424ff207008e831069e86b39c15d577ebeb16d283bc999598b2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vaishnava yogis are not saints or seers.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "fba9e9e3c1adb7de8d9fbed447f4a7e3780ffa551826247bb9d8ae8374965306",
+      "targetLanguage": "en",
+      "translatedMeaning": "By the perfection of one's knowledge, one becomes a living being in order. \"",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "7ca0377406d4447cc5e52bf6d71d42de77d6026b22273d3ae90fada607d32432",
+      "targetLanguage": "en",
+      "translatedMeaning": "The saints are yogis in union with the truth.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "7579d924979548b98e29116136f23d3cf84aaead3f1a28fc42910c7ed282577d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vaishnavism was followed by a series of devotional songs.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "730d3445f9da6eb6a6a1f5f5ca5c65f55a1243dc87710f3ed4cd3655f9e8c024",
+      "targetLanguage": "en",
+      "translatedMeaning": "Wherever there are gods and goddesses, there are all living beings.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "053e15f1bbba50e27437010db3bfc112e7a9a14121bf26a9f39911ef63b20a50",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then good luck to nature and the goddesses.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "d6cd2f2a6d50e0dfa39ee56e81bab63794e414beacbeaa445d638889f8bf9b55",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jivakarmavipaka and Shaligramam form.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "faae4b4c4be951ffc393af6acb382603e830b4b35948c50869e68af0afe9dd4e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ghantas and Kavach Stotras form the Mantra Puja.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "c9e24e6ae4f72c1be4e17215ab41819690c166d446788f7f31956056b21612f5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nature's vision is the representation of the elements therein.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "e89b5baf03217a10a0e02b20bbe653a59c89b1b530027fbaeabaaf5de80d816e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Keywords and effects are defined. 1.1.50",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "f7248dcd5c4263d8fc0b49ffcb8719fef9a209a3a6da645c855be4b59aad08bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Blessed are the doers of good and the evildoers of evil.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "a463b65b7ece49fe162c14153737d978b16efe266e935e3da2911eb17f26af2b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Description and Prevention of Hell and Disease.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "ceb9981aff9b8e4c09285beef5de0787a6f4bc7fec41e4e3514dce4b74d29c48",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hence, Tajjanam was celebrated in Ganeshkhand.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "06dcd4f0802b61d7640c9bcbc50e1c692c06fa88d5eba028a023d70937c0e3d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is also very difficult to hear the sound of the very foretold.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "6a725cf2c3ca4e7a2ec47b203cc5ae539ad81953684fd09821fb5ef8748cefcb",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the elements are defined in Ganesha Bhrigu Samvad.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "efa54c9da79ed20f48e400f93bf7591410797555f1f95292f1aa6fc0e8c6fb15",
+      "targetLanguage": "en",
+      "translatedMeaning": "Definition of occultism and occultism.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "0e9eef5da652796aef6264cd3c023c50fe8eed1679bd8b4a4b2595a97d1fe758",
+      "targetLanguage": "en",
+      "translatedMeaning": "Krishna's birth and fame followed.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "09f9b1a50ef45c188837ce1031cfc7aa692dc27d7c758d523988e9abfd691594",
+      "targetLanguage": "en",
+      "translatedMeaning": "Punya Kshetra and Sri Krishna's birth karma in India.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "37dc6f196f58b2ac89320c7cc6bd79aea380e9317d578f6d6df01c8a07216fe6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhuj is a weightlifting tournament.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "4367669fff95329887573493bc073b4ddeadb24b7f664107a9dff6f6fe95a8d2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seven bridges are defined in the horoscope.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "be6676ada4c0b7cfcfa59bc477bbe1d0458aa4af8c305f081ab9a11241d1534a",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is what they said after the Wipro Purana.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "bfa670e2ccf1a31a726cd1e7523a5ff41e60c211752923ab742ed3147a95df98",
+      "targetLanguage": "en",
+      "translatedMeaning": "All religions are defined in four parts.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "971ca173e4588240a708a9c4c2cbc7821e7efff4582f5ec534ecc10d1de2990c",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who is near to all things is near to all things.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "5a78ec567b7ac443e289b7d23f5989f14f858dbb5a9e674fdbde13cc66606576",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name Brahma Vaivartaka is the most fruitful of all.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "5c92e187822c2e6ac7cbf4b69e4fb62f3eb5e3c158ad2bb708570e7448fe3bfc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The main Puranas contain only the Vedas.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "e02960a76db3f6780d83ffc63e5813a89ffb4cb8d7e1b7ab17122466191a5ab7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Take a deep breath and listen to the Brahma Kartikeya with Krishna.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "ea0e66df480d4e49bbe20f4580b60e858949344e1f18ebb436bb8250ec3a4230",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma Vaivartak is the Puranic scholar who is said to have descended from him.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "2eb3fcb0a401101ce87e0831373d3cdf59bfb19a43e1b389b2358befaeae4504",
+      "targetLanguage": "en",
+      "translatedMeaning": "This Purana Sutra and the Puranas are given in Brahman.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "973165c464a8b5bb6d04b51a8e152c16ba2ffbf4a04166eb05482e2dce7acdc6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Krishna is the god of healing and healing.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "0c0bdc595cc8a88db0971137917ae235e7aa54be7124806ec3db763a6481fa67",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahman for Dharma given in Mahatirtha and Pushkar. 1.1.60",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "f00e2469e5a74a71c18b0fdbb68de0d893930a82b1bb6f750d4c5f4d9870d85f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dharma gave his son to Preeti and Narayan.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "b188966e55dcba57f6c949a4aaf7e058e7e7a87f373f3b00d7e462cde1ff6c68",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narado Vyas Devayee offered jhanavitta.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "34029f167130f80cb9527ebb192b41e4ded4557cccc939fbe490bdf3915e5944",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vyasa's Purana Sutras are very important in this regard.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "060ff63b4b96d4494a98607e378f291a91f709d0b9e745a072f42be56ad0f73c",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am very happy to be in the holy land of Dadu Siddha.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "7c692e287c1434a8886a8181aaf6f1febafcaf8a5876644b90f810a6241e70fb",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have said that Brahman has created all things.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "3124ca3d8fcf8abf1a1effe3a454173f9782e85823321f7e390b55b0da281ede",
+      "targetLanguage": "en",
+      "translatedMeaning": "Eighteen thousand is Vyaseneda Purana.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "3075db685ef1b0707aa711134f49107882df5638750b667c56a3e1dba867dc6c",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Puranas, there is no one who gets the fruits of the sun.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "a8efb6790c0a0aedff8c8e5e19aa17664ae6591101e0d7fa6a29fde281ac2b32",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fruit is obtained from salt and mustard seeds.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "6ba57be9b6014f517a459f8b52348440a03aa208150b248d8851c6f826ff1e84",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name Brahmakhandi Kramanika was first mentioned in the Mahaprabha Vaivarta Mahaprabhuana Sautishavana Samvad.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

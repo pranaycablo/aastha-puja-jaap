@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmavaivarta_purana",
+  "chapterId": "chapter_9",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a926bc769d3954d3dfdd8fe3793ddf8af0dc65e1c1a6f9ed859ff258b4e67309",
+  "verseCount": 60,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:25:03.216708Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "5b6b6aee5ef5fa3be792a1fee75e584925d6c5d1e0f9131f62816b6807dd35ac",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when he had come, he was filled with the fruit of the fruit of the vine.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6cf841e9434f7c53308246cc0fcc3255bdcd16009f658cfb740134fc2eaf31e1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pure crystalline Sankasha Devi Chaika Manohara.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d8db8a34284802e79b21490a5d9ef17475cefcf1f425da0d973159a3a8ff7e46",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shukla Vastra Paridhana was dressed in all colours.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8d2be153d62d604b118582564f9c24f2198a8bb3282c93d60840d9ef4a83f743",
+      "targetLanguage": "en",
+      "translatedMeaning": "She scatters Savitri in confused and japamala.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "f20a75d0993729b63bcdf4f3f9f6702512634f89613e9694caa612bda91fa438",
+      "targetLanguage": "en",
+      "translatedMeaning": "She settled in Tupa-pur and then Brahma became Sanatana.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "0f71164a539763b7762c4c9e9550cb89411257132826b466bdaf46c2b9e18d9c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Putanjali Pura Sadhvi is a devotional saint.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "c5cbd084690c9a1c7fd164db6373502dc4ecade46b85b6355e9844b78f12f385",
+      "targetLanguage": "en",
+      "translatedMeaning": "Savitribai.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "8f599dd07abca3cc279daff00b4a1b56dba4d157bebf509d179769ed101aca68",
+      "targetLanguage": "en",
+      "translatedMeaning": "Namaskar, all the seeds of your Brahma-jyotim are eternal.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "05c8b257e2c87494053d3073f8ae40080cfbc7d31fc2f27de644928d35050e54",
+      "targetLanguage": "en",
+      "translatedMeaning": "The darkest and the most beautiful are the darkest and the most beautiful.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "8d87477a9e6e90e876d1b92f89dc14e180275fd80899a256f9d6a4a46da52f18",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus Sasmita Devi came to the Ratna Throne.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "bc4f1d9154004c9e72372907f3397c36eda6f41aa0449f3200f2cb7ac9eecbb4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Uvas returned to Srutiprasudha with the name Srihari.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "e2beef940f885a90b2709536754efc705deb49d2cbc179f6cb43deee44158254",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the Lord was the God of Christ, and of Christ was the God of heaven.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "0a1be5213cb322e3ebc672dca281e3be6cd144acac92c8c16f3c093124bcfd1b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Manascha Puma is also known by the name of Puma.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "ac3fff56e33962e6c9dbc439f79a772ba55854d680915ff6c83c5c3b86f25e3c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mano Maathnati is all five-tiered.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "d8d71d7a4fd3cab70cdee80295841cbd51a9e076463db87ca5c9319c2a571f83",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is said by Manishi that it is called Tanam.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "959ef17303271fddb531f5644e4d4891898ef47f825c0526fffc444ef48ee948",
+      "targetLanguage": "en",
+      "translatedMeaning": "His son-in-law is Kamini, a labourer on the left.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "5d4f9d233c23d43af7fc6d8d4d509ab3357c6a3bcdd2640a75870ba3d7299e81",
+      "targetLanguage": "en",
+      "translatedMeaning": "All are enchanted by the beauty of Lalita.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "e1fe25de26bb3c5f0f2eeba8c61668994b484ef32cf968f7ba73d5ae29d5ef9a",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Ratheeb saw her, they all fell in love with her.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "df000494257f55e04dc3d45a9481204e7b8f85f733abf46c63f08d4944feef34",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is a man's word that goes out to him.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "09236130d4c876b60d5698e025b6f40cc3a97f3a81174de53642c72303b5b9d8",
+      "targetLanguage": "en",
+      "translatedMeaning": "He praised Hari and went with him.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "40c3e43c87c9f6ee9f52851bed1f239c2e8acd092fb72f4dba111a14445f46e1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Four to five archers on the jewel throne. 1.4.10",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "d7867b3bcda8477da3297ee41ff3d30b05e36f218ed7729c9adcaabf5e8c941e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill, kill.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "7096088ae339fff421d2cbb386eaeea332a883818a9ea2f46b966cdb4489c53c",
+      "targetLanguage": "en",
+      "translatedMeaning": "He described the madness as five times five.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "1e6ca92409b6b40dbba310a81caae863ba37e52fd94c58690b59abbde837a2df",
+      "targetLanguage": "en",
+      "translatedMeaning": "The arrow and the arrow do all the work of the arrow.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "9c02315d057cbe808f0785e8122adf968c322957094038efed6da87d87c8a3c8",
+      "targetLanguage": "en",
+      "translatedMeaning": "At present, everything is possible because of God's grace.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "9366f4bcacdb0a49e4c4d7c9af9f9dfc97c65ef4a106f6d9aac1c3af0c923ba9",
+      "targetLanguage": "en",
+      "translatedMeaning": "On seeing the Rati, Brahma and his disciples fell from the sand.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "ae409dff3e9ddf0aaee686c029e88875c92971558b1763b8b05fa1ccdbf82f4a",
+      "targetLanguage": "en",
+      "translatedMeaning": "While there, the high priest was ashamed to wear a robe.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "9a4f675de2eb5f01ae4ef61b06635fb7e9ce03a1de41cb01d1373670a91ef21d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The burning of the garments and the burning of the lamps was the Lord's.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e35e753e0b3eca07ac3cc8ad515d626fd4d031c93c31b7118093290c54235152",
+      "targetLanguage": "en",
+      "translatedMeaning": "Crores and crores of rupees were collected.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "efb296d3a5b8d9496cf46b17a2bd55b4693b15c0f7b616d5c9569d97ccffa81f",
+      "targetLanguage": "en",
+      "translatedMeaning": "On seeing Krishna's fight, Sasarajap became self-righteous.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "65f9686ca1aca48df658f0c2cb3d2cd25ac9d2e21ae3ff8d63a29bef0520bc04",
+      "targetLanguage": "en",
+      "translatedMeaning": "The mouth was blown with the breathable air.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "e0f9d04aae8879a616cb51e8f3c6dc19ff3a38d2d2f4335f8e7f6ec8b89eb3cb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Visva-Ugha flows through the mouth of the water.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "f6b29c35bd831b3d9fbc0a7ade228384602e86f6b4c7c83c410cfe66ccf2748c",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is some light that can be woken up and calmed down.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "010f63e4f400502998be7ca1a984ecf3a8d1d559cfca1846516f02a1f88f5d87",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fire was then extinguished by the fire department.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "ddf70f0d0242cad2c0be1786134a5e23d5bc6a2f754f2b4f87e6b6a751d77a88",
+      "targetLanguage": "en",
+      "translatedMeaning": "The incarnate Puma is the supreme deity.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "d7ec6307137abb275770b1e243f0ec147becfb9a6b4c41ee4f93942b533738e5",
+      "targetLanguage": "en",
+      "translatedMeaning": "I remember Varun, the young man who was on the verge of death.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "821ce38a226f659bb64232618aae4df7960c4ab53031cf8745eafdb3dee4fa4b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Water-based gods and goddesses are the treasures of all memories.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "ad73584ed00cd6ddb9000347e32fa7623babe27318f1d4b101ccd59d6c092e0c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The bridegroom came to the bridegroom's side.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "6698facbac161c8ff617e428928514959231c83cb33ad223c9623645ee0a7e63",
+      "targetLanguage": "en",
+      "translatedMeaning": "The woman came to him with a sweet heart.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "daa1360f5e5f647d90bb73304b40f5d166d513f299559d062746ef51bbaf1704",
+      "targetLanguage": "en",
+      "translatedMeaning": "She is the daughter of Jalesh's left-hand side.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "157007f17a019fcbd308a8daa008578daae69e1f20ee55d527a24a9aae2eb1ea",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sati, Varun's favourite, explains Varun's policy. 1.4.20",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "3020635df2b71cdd36e1989eb2303d3d68d79a3e45d2c8fad4b75368b342b7d4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Today's wind is Mr. Vibhorni Vayu.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "7d941023b9a7de3dd8c92d74ff29fc66172794cdd416be704167dd10308ea978",
+      "targetLanguage": "en",
+      "translatedMeaning": "He and Prana were all breath-taking.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "7e737c7e9f140a79ba20ac083948b61b09cda60d6194b7076ed6aa022f687893",
+      "targetLanguage": "en",
+      "translatedMeaning": "His eldest daughter is a chaika.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "20e1cd7fb143ad91022807d88bf556c4c5b6b154690c762157a05c0155b3c966",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vayu and his wife were worshipped by the goddess Vayavi.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "5ab1c2ac28c463c53dd2ee6147c3b00613d1346e9f2b325bf39b5c22e107d2a0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Krishna's Kambana produced sand.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "f6ced9133b22c4f91190c4b9298778e30ffccf536904c1732cf3846766143274",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shame on the water and the noise of the parliament.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "71397588e582aa2b7b7aae3a94e599e18a4cf836c97212bec0e90fc168079106",
+      "targetLanguage": "en",
+      "translatedMeaning": "At the end of millennia, the tadimbhu form has been formed.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "7e3cfc2ab812275d61ddd8247d14a6743fc4d9ad3612ace9eaec0512999fdba7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus, he was the foundation of the Vishwa-Yuddha in the great literature.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "074da358a448a61f8bd6ae81f570c3a9df2e6087dec99de94764f1cb927c509a",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is a universal system of things.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "232f7cb41c54d8b96c6f4b083a786fa4a28d86ba9c557b810ffe2b16de9a42c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "From the gross to the gross, from the gross to the gross.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "e3261112b894f119fb9a92500c68afa832e596121e884043a3887cf1ae82df88",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is the sixteenth and also the Supreme Personality of Godhead of Kr ̣ s ̣ n ̣ a.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "2d442d6af75097b05a359470250e8a0554560e1ba8fc581c2c17d70a23a3f546",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mahavishnu was a scientist and an orator.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "2f1c272d1bcbc95c7686012a86fb35346c67ae1ab0f2dcc7ff697e703bc0dd0e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Maharnavee bed is as hot as a lotus leaf.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "a2d2eae33a29f6bbd8f3fe9d25e51d320f56c4b1b684d223f7436bc6056d352f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two demons that were present made his ears growl.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "b386e0246dce7b3e0260c7522013fbf37bc842518c845039b6d148caedb23eaf",
+      "targetLanguage": "en",
+      "translatedMeaning": "And they rose up from the waters, and were filled with the smoke of the heavens.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "0b4ac606cf12ab4ec9c1b1701d0b783ce999c43aa060263f3fb62340c40c01db",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narayan and Bhagwan Jhanjahan are the main characters of the film.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "1b859fafc83b57524338ed111a37bd47e06af83a312d2f33cd337e288809d083",
+      "targetLanguage": "en",
+      "translatedMeaning": "Today Medina has become Medasa with the creation of Kartsnya.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "294363ce6982534530cbe6193680c457b7529f3aa1c56222651b330319927e68",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are worlds and that goddess is Vasundhara.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "175ec71f6decb4315bd8aa8533bf64f3524510ed16e08d3598dd34045aa048cd",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the fourth day of the Mahaprabha Vaivarta, the great Brahma-khandi creation in the Sauti-Sauna dialogue.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
