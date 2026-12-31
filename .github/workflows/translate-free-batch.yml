@@ -40,6 +40,7 @@ permissions:
 
 jobs:
   translate-batch:
+    if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -56,6 +57,11 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install locked dependencies for catalog checks and tests
+        run: |
+          npm ci --no-audit --no-fund
+          node -e "require('fs').cpSync('node_modules/@mediapipe/hands','public/mediapipe/hands',{recursive:true})"
+
       - name: Install MIT-licensed AI4Bharat IndicTrans2 dependencies (CPU, $0)
         run: |
           pip install --upgrade pip
@@ -65,15 +71,18 @@ jobs:
       - name: Run FREE_ONLY_MODE batch translation
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          TARGET_LANG: ${{ inputs.target_lang }}
+          BOOK_ID: ${{ inputs.book_id }}
+          MAX_CHAPTERS: ${{ inputs.max_chapters }}
         run: |
           if [ -z "${HF_TOKEN:-}" ]; then
             echo "::error::Missing HF_TOKEN secret. Accept the free MIT license on https://huggingface.co/ai4bharat/indictrans2-indic-indic-dist-320M (and indictrans2-indic-en-dist-200M), create a free read-only Hugging Face token, and add it as GitHub Secret HF_TOKEN."
             exit 1
           fi
+          [[ "$MAX_CHAPTERS" =~ ^([1-9]|10)$ ]] || exit 1
+          [[ "$BOOK_ID" =~ ^[a-zA-Z0-9_-]*$ ]] || exit 1
           python scripts/translate-free-batch.py \
-            --lang "${{ inputs.target_lang }}" \
-            --book "${{ inputs.book_id }}" \
-            --max-chapters "${{ inputs.max_chapters }}"
+            --lang "$TARGET_LANG" --book "$BOOK_ID" --max-chapters "$MAX_CHAPTERS"
 
       - name: Regenerate catalogs and verify integrity
         run: |

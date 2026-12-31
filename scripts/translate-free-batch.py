@@ -103,6 +103,12 @@ def is_valid_script(text: str, lang: str) -> bool:
     return bool(re.search(pat, text)) if pat else True
 
 
+MODEL_REVISIONS = {
+    "ai4bharat/indictrans2-indic-en-dist-200M": "d66a2122ad6d28184f3dc3797b652bd80ae3f65f",
+    "ai4bharat/indictrans2-indic-indic-dist-320M": "ffb7582b6d43791f1fb26b2153fc065f2e9ea575",
+}
+
+
 def load_indictrans_model(target_lang: str):
     import torch
     from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
@@ -116,8 +122,10 @@ def load_indictrans_model(target_lang: str):
     device = "cuda" if torch.cuda.is_available() else "cpu"
     hf_token = os.environ.get("HF_TOKEN") or None
     print(f"Loading MIT model {model_id} on {device}...")
-    tokenizer = AutoTokenizer.from_pretrained(model_id, trust_remote_code=True, token=hf_token)
-    model = AutoModelForSeq2SeqLM.from_pretrained(model_id, trust_remote_code=True, token=hf_token).to(device)
+    revision = MODEL_REVISIONS[model_id]
+    opts = dict(revision=revision, code_revision=revision, trust_remote_code=True, token=hf_token)
+    tokenizer = AutoTokenizer.from_pretrained(model_id, **opts)
+    model = AutoModelForSeq2SeqLM.from_pretrained(model_id, **opts).to(device)
     model.eval()
     processor = IndicProcessor(inference=True)
     return model_id, device, tokenizer, model, processor
@@ -235,7 +243,7 @@ def main() -> None:
         for idx, v in enumerate(verses):
             sk = sanskrits[idx]
             tr = translated_map.get(idx, "")
-            if not is_valid_script(tr, target_lang):
+            if not is_valid_script(tr, target_lang) or tr.strip() == sk.strip():
                 tr = ""
                 missing_count += 1
             records.append(
@@ -251,6 +259,8 @@ def main() -> None:
                 }
             )
 
+        if not records or missing_count:
+            raise SystemExit(f"Incomplete translation for {book_id}/{ch_num}: {missing_count} missing of {len(records)}")
         out_dir = TRANSLATIONS_DIR / target_lang / book_id
         out_dir.mkdir(parents=True, exist_ok=True)
         out_path = out_dir / f"chapter_{ch_num}.json"
@@ -264,7 +274,7 @@ def main() -> None:
             "verseCount": len(records),
             "missingCount": missing_count,
             "generatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
-            "provenance": f"open_source_indictrans2_free_only ({model_id})",
+            "provenance": f"open_source_indictrans2_free_only ({model_id}@{MODEL_REVISIONS[model_id]})",
             "records": records,
         }
         out_json = json.dumps(pack, ensure_ascii=False, indent=2) + "\n"
