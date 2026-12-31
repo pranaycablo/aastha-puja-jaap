@@ -1,0 +1,3944 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_7",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "4cc03f0980d16bf323eec9345b2d8b0e94a07ea07af01d35c535698047727604",
+  "verseCount": 393,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:25:28.059760Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "94429f55f0e6581a96486f8cd0586b15708f529900109ee409f8c75ea1bdc8db",
+      "targetLanguage": "en",
+      "translatedMeaning": "He will be like a thousand generations and a thousand generations. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "7f4b588344b8317526052dad4d8d7af8a6f9d01cee4483b582b7c4e75f5c7aab",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma is the creator of the universe.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "e009259061163e807b1a3036860ca8afbbfb6f342c5dce518e058ac5f235800d",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Brahma was asleep, the wind blew in.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "c5aa51b1860a1b3091712e37932b45e28b1bf31317ebfd9a8ddbce8532340430",
+      "targetLanguage": "en",
+      "translatedMeaning": "Darkness and immortality 2.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b4bf8f56c69c227ad92bd35e44b1d288096c069d729830741f11e43081e04db3",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the earth is covered with water.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "2f14c85be09ad6a1f4eed1c04e4245d932c9ec1ead1eced13f9c8f2a23b71425",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whether they are spirits or spirits, or whether they are truths, 3.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "c2554eca8f701b507131c09889bce60c4a989c02ccc1f970382f7dc17dea57f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nishiyami also used to eat and drink at night.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "e3c7292b5f8d34f74c135b017fa300f3c59a66aa7eaf68ed9add852cfbd3689a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then Kamen Tharsa Maniyaman said to himself, \"Dhya 4.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "6317361f640338cfd708d48aff5cde998373b96731b0eec19a10ef74c7132238",
+      "targetLanguage": "en",
+      "translatedMeaning": "Soap is the foundation of the path of the earth.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "21d4b3e9f6a734a2bcc11da89a28e78030d1ee08ebab66053efbf2eadb9fb8db",
+      "targetLanguage": "en",
+      "translatedMeaning": "When he found out about it, he went away in a hurry.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "28d5a7e01240be9197c8f76475ef125162ff4fc3f5fe270567e3371cbe94ac8c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The blindest Buddha is capable of touching the earth.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "157ed1d62e685d25a3ec5f20be83e6102b7b3a6325f75e417c39ea2dba7102ff",
+      "targetLanguage": "en",
+      "translatedMeaning": "Remember that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God, and that you are God.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "bd07fda65e40926a8bc8ed981c9b818d635adf36506b2ff56b87e8d576ceaf3e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The truth is not in the works of the bridegroom, but in the works of the bridegroom. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "9e25e4de78e80015f54bb1952cd98a451583ca7a10986869e2340dc51f09fa4a",
+      "targetLanguage": "en",
+      "translatedMeaning": "They covered the earth, and the earth was full of butterflies.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "63336b6ba763c54d84073f7c5b46368e644f2ec22cc96dbf5dbaf049e68241b7",
+      "targetLanguage": "en",
+      "translatedMeaning": "But he said, \"I have come to you, and you are not able to come to me.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "ffd901c0694328dfbb47b50a594dfa66f8edb2b55fcd2df5bd149b1a7123ad95",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sea, the sea, the rivers, and the rivers.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "d3c0d09d23e52192ca300292c26d38976f24fbedc26a9f800b073797bab6853c",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have come to the earth as one flesh, and I have come to the earth as one flesh. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "d5950ac26b7423112e2bd0c40990a69e7c218852798a4ceeb8e71e18b57db250",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the 10th of Praxar, the whole variable is 9.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "35b68b5853395eb829d6d7e6bbbb1503c2cb9150da2fbdf0c21cf33d4839fa5b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mount Tenajini is the highest mountain in the world.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "3ced48640f0d54c508f52243f54eb423af7bd459ced37325f6f7697e540d6756",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wind that blows in the sky is 10.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "0f8c885aad95f0877a7012db32a6c63b924186da6878195688e7da2c2727ac80",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nishiqat was killed in a clash with the police.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "1bdd29c6ed37ed30344afb0ef08e7baed218066a83695813440c283e30321e49",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Skandhachalatawala festival commemorates the mountains 11.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "d24f206a403e32d392e5f451018f19e9f6d5c79416e95237744a0db601bf7122",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fall was the result of a strong and determined struggle.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6c9789230804874b77fe37e5d64acbc423206c5a30231e53c44a9c364ec1d348",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the Lord appeared to him in the morning, saying, \"12.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "229087e44824b643efd099f2bf012af1c60351ed750e8ce6dabf325a184da527",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is seven weeks and seven days on the islands.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "be21cf3d6a80c906642958274d6e11acbeb103cd32a3e095c90963911a013e4b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhishma and Shilabhirbhito fell on the same day, 13.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "6809f3045b05154b62ed30a1b526485f06af66e94ede3b5d744f8e68de2a0ce4",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the islands, they have forty-four years.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "6039a3f5ce0734d056e5e4f431dc3811b7365ad79abfcb7c045f291c95a0787b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of the hill country were scattered throughout the year.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "9edc455db1b6cb2d92bf3b78efe22ef27190b17e4f857f2f86e6c83895f13cf6",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the beginning of the heavens is light, and in the beginning of the heavens is light. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "886aedb89fbe144ef649530ef00e6a192984d3afce33dbbfcfc37beb8ab3f6b5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seven islands of the sea and each other are 15.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "fd2d48a8e5c83178e4ed33b9986bf5dbfa0df3a61c807ecf1ba866263c96acd6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Included are the individual parts of each other.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "cc3558d50665fab144cf344e72c080fd62063b35e17ddafb5e59309271e256a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earth and the people gave birth to the moon and the planets.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "83c2299f2447f2eb068797a58f8e06e7f8c2f3aed681b5b044e5acd06ffd53d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the former world, Brahma was the standing queen, and she was all-pervading.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "99c901b2ea9ed04279fbe1939e859fcaed054d2b502a9ae74da00d521be7781e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kalpa is surrounded by Brahma and the local suras are 17.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "1e31995f4b9c9e0c76dce3fb042553800c218a15ab85ac671bdd63720c8cfa8f",
+      "targetLanguage": "en",
+      "translatedMeaning": "You give the earth's atmosphere and space.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "db3e3dc4b6b156eeb4e0578108470f5a954e13669e25cd70780fc1f448c655b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sky is the sea, and the rivers are the mountains.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "0873755fe2449e1730d61eb9610249ac5e7764fde4ac2da4ba4d9fb8790e2b18",
+      "targetLanguage": "en",
+      "translatedMeaning": "The herb is the spirit, and the spirit is the tree of life.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "3fefbb4fb33d792bad2e3c8193a43dbd5a3c0c1c75441830966186adaa58bcf5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who live in the valley of the Red Sea are living in the waters of the Red Sea. \"- John 19: 19",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "1e4260d8d943bba672ef4ba38c1d7e31e7ec395222d0a125b107c89c21115466",
+      "targetLanguage": "en",
+      "translatedMeaning": "Half a month and two months and two seasons.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "28365cb6adb068cf689d783da09f0bed81593e3857da42fc97206aa004839737",
+      "targetLanguage": "en",
+      "translatedMeaning": "Places of worship and places of worship are 20 separate pages.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "ce242283c04f84289dcb4d7a7621eed02fc124ec2778cd255f62c8c24e41a987",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the creation of space and in the creation of the epoch.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "79a8e1e09195b271002ad1aa2897b17749b6cd5a25b7fe387f1d0bd8e9ba6254",
+      "targetLanguage": "en",
+      "translatedMeaning": "Karma Tritiya and Dwipara Tritiya and Yuga 21.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "1f114eca957e76d046fada41004d8efa7eaecfa5878ebb927defd0cee66f7665",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the age that Kalpasya did for me, there were first-born sons. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "dde246d8c6d752f2e308c7cd93ddcecaec9fe25608b13da808554597a8766ecf",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who have come before you and I have formed before you are 22. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "a4f100113145c3e5ee48bc5880a4c5ae3740f55c46bfcc5a622c4a277675802b",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the end, you will be burned with fire. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "75cfcecfdbe1fd01ad76e644f0c5394597802aa9ff97496854534e87d0472194",
+      "targetLanguage": "en",
+      "translatedMeaning": "The world that does not exist on earth is 23.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "1120421a584154fcfe4fc16e075e82e45975c3587c4f32362c98bf1c0ed12e82",
+      "targetLanguage": "en",
+      "translatedMeaning": "They come again and again to see the heavens. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "8d31db5146d355719a1a1ce67cfbc4170cf7c28a911e5d9545fcf696448b3e66",
+      "targetLanguage": "en",
+      "translatedMeaning": "They are there to be seen, and again, because of heaven.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "56b9bd25917603d66641f589fbcaf872919ac9621007d5906e1d892644fe36f8",
+      "targetLanguage": "en",
+      "translatedMeaning": "They are created for the children of men. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "c98df715591042c3e9df386d1b8707082db4c89d71b05618fca00f5d9fa16c76",
+      "targetLanguage": "en",
+      "translatedMeaning": "He remembered that he had done these things in the name of righteousness.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "2bb56f93c3ce51e17ac6a7b657c64120b3262aedd628110119e7d50dc1571bb9",
+      "targetLanguage": "en",
+      "translatedMeaning": "God and His Father were living creatures, and each one of them was a human being. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "f3df5bedaa561404080bafad52dbf5b41555a58a729c2af23d0b9aff1183699a",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are also places with penance such as Niyapurayanapura 26.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "9ea8429705d25e1c2402839e1223e138fa0c1680610c61128f96652c6770a389",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Brahmanas are the same as the Siddhas.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "0bbea661c127db403489398814268d73bd37813b2ca1737b19168bcb91f46aba",
+      "targetLanguage": "en",
+      "translatedMeaning": "They went away 27 days after they had committed the crime of adultery.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "302f9fda632e0617c07074db032358b2c1f5076fd818430b8c860c7683931461",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is possible for the body to go on repeating itself for ever and ever.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "24084e840b206cfd437657b1655a5d12d10b9d6e65350ee47c54919c3b39d8a5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who live by the fruit of their labor are the Spirit. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "2f5946e7e54ef14b0739574bb4b269d866a6e231a09d3bf5fe946679a5c80de2",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is possible that people are clueless.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "7b39b4da2065bbd978c0e666ad3ac19cbf81708da8d98e4a46c4825f91e030d4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The one who makes you understand them is 29.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "08de03d23f54963d60c52f5f0b2ade81e88106f35ad9ba9e16ea0608ee36ac64",
+      "targetLanguage": "en",
+      "translatedMeaning": "All that is in the work, goes out to the windows, and the windows are open. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "0b4774ec3785c2ec3ea52a196579c8e498f2ba21101b3b833cbdeea467308049",
+      "targetLanguage": "en",
+      "translatedMeaning": "They take different forms of the body, 30 in the vagina.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "8b9fb0176464297972d25b8a5db4e43699ff6e21ea096806000c4fc5d3becfd4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The gods and goddesses are in constant contact with each other.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "27ae44092c7b624663a83428fe3fa1c00db5591386ce5e3d09799215a523e8f1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Their actions are often counterproductive.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "d9d859006a6e8137abc7e85150ed4f2d46f9e6a39139b5a6ab3743aba1528a06",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the forms of life, and they are the fruits of life. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "97737f2502896f508062387db6604b8d298ead98976512f636f4d82a7fa6e902",
+      "targetLanguage": "en",
+      "translatedMeaning": "Repeatedly, the names of the Kalpas are given as 32.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "1d5d230b4025a86b473744127afa204781c1274a8398ce4c6648134063dd06ef",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the creation of heaven and hell is like the creation of Brahman. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "461f8c2666c99284763499c0181c6695a8d4ac12386ece82ba33222eb0ee77e2",
+      "targetLanguage": "en",
+      "translatedMeaning": "These people are aware of the fact that 33.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "6ec3a6c462ab446a115d3177d59e07572fcb2f2ec789b7108d7b593b97ad2d26",
+      "targetLanguage": "en",
+      "translatedMeaning": "A thousand of Mithun's faces were covered.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "df5e128cfd73021f48cc0b17764461fbcbf864bbcbbfc054049ebe56280b18b6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people were filled with joy and joy, and the people were filled with joy and gladness, and they were filled with joy and gladness.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "13e14e1e05906385039aa34373642bdeece7fd99b8e01773e14be65be492df2c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The eyes are not the same as the eyes, but the eyes are the same.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "f862c7b8d25fb994102c482b4dbc25c2c87acb9785b1201635f385c8704c8535",
+      "targetLanguage": "en",
+      "translatedMeaning": "All of them were clothed with silver and silver, and all of them were clothed with white wine.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "950cd3abe12ac58c278bd5454978e3736e5817963ac24d3c977700d87f63f428",
+      "targetLanguage": "en",
+      "translatedMeaning": "One thousand and twenty-two thousand thousand thousand and twenty-two thousand again. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "39b187286d5dde78ec820ea09ea02ea807cfd20dab4e699912916a0f7ab81e9e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The king remembered what he had done at home.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "4254f167da9cb55f47ba722a119fb04ddd282889b271e40439abb5f8609b2666",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mithun was born at the beginning of life.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "07ce42e634bb4e5b5524264e866e17f866eab579fb43c6972141d8995b3cc7c5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of Kuttakutka rose up from the dead.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "aec989309b0b645714a82efd35bdbdc783f1249a22c846858b97337b3e794552",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, the bodies of those who produce kulmutha are fat.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "825b2f73962d80ac4ef8fad65d2822b9176f5367c8c461e3302435f7081251e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then there is the possibility of other imaginations and myths: 38.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "cc55bd0b69a29366386772fb2cbb35b0db56ca3075527be28e10aaab1badfea4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Meditation is the mind of many people.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "63b60fc85d18edbc254c72e6867aa8b8ef2ea6cdb14ce64fa4ae5f8adf23dcb4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The subject matter of the words is pure: each of the five signs is 39.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "70ac209669c793c54c2957fd0b9faee21f9513cf79279d1ba63b30cd5f991f65",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the kinds of animals that live on the surface of human beings.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "6c36dc1551ef12207ac5860bdbf1be9e5ec4abc73737c2ac2d91dacc0fb1a731",
+      "targetLanguage": "en",
+      "translatedMeaning": "The world is now 40 years old.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "44035eee27c3efbf7c50c5c777fa8138e88df44c81e0382aab8267ebfe2711a4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sarisara: The sea and the mountains.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "c20e330dc025dda4674ee557508720180aeeaa283e6f05c1508c18d28e3689a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then he decided to fight the battle for peace.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "a58b15b7bb97d0b325463d7e570eb36e9c95d4cd16e8deb28fe6c35e2cc7fce6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the earth is Rasvati, which means food and drink.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "4335d1f16f7c1e36e98cea177c040c2665e4826869949722bcca8887cdb4841e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those people who work hard and want to achieve the goal are 42.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "335e72231fab3a2b2f387b2236d759fafe5d4c1b2a3f3a49f9f94b6813025b11",
+      "targetLanguage": "en",
+      "translatedMeaning": "Simultaneously, the form of happiness is the same as the form of happiness.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "c2cc14540ecae989f85b53505f09e0d671582edb6cb81fa6a1acc62dbdac6721",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are no religions at that time, except in the first age of creation.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "f8739c28550bc740c21c446c83df6d95de13b4ec0826a0dbe78a86ffbc73b800",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will live forever in the spirit of self-reliance. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "90838c50311ac5a6ae3adc17f04c289cfc90bf9a943c2f5b1fd22684e5a39f3e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Divine Number of the Four Thousand Years is 44.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "0cac813df753302916d3fc070076750282de8deb3b23aa683a30d28857491ed1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The total number of days and evenings is forty-four.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "839133c383f5c0e79ca441fafdaf7ddbac8e357e28968e9520ba8f25ed00484f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then there were a thousand and twenty-five tribes.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "a8401d4a9d376043fe696ea27a85e00c6145fdba07cbb764e94e8f016af567a5",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no contradiction, no conflict, no order.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "4587620f8894bffc5d744c5200753228afc06c49a78c135d0f62e847fad0fa26",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of people living in the mountains is 46.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "df09555eae8be6f9bd6f70102112fa679e62ec8047210bdce38f41f03a7df104",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishwakarma was a very lonely people.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "99b0dbf34258ecb164dee3df7a695051cb110f9b146b381d89467c40889b667a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Tashishta and Kamakhya lived forever and ever.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "5336361d49f73863f5e77f0dac15cf273faa31d048d68e4717b2e5f76295bf43",
+      "targetLanguage": "en",
+      "translatedMeaning": "Animals and birds do not live there, nor do animals live there. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "e7738270e81b2ee80e40fd9a61ce3f1743a259c451781ef53b6b81a8ca29fbcd",
+      "targetLanguage": "en",
+      "translatedMeaning": "The religion of the inhabitants of Nodvija and Nottakata was 48.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "5efe8d5766cd274663db0c035f89d0660b5c9b159f36dedff3be7f37dec9c57a",
+      "targetLanguage": "en",
+      "translatedMeaning": "All fruits are essential for the flower business.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "7a1c52a2f8434be9435f1768b4e98d0895ab433f407d817492c532bf72eb4c78",
+      "targetLanguage": "en",
+      "translatedMeaning": "Happiness is all-encompassing and peace is all-encompassing.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "c1a86f34f5bac13009eff78537052ad0a95cedc872ccf3b1b5892579b9a7272e",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is always a desire for happiness.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "f867e5dece98925f2a802f9c7170b66fff5f4d727dcadee41615deb2a30a0967",
+      "targetLanguage": "en",
+      "translatedMeaning": "50 And the earth was filled with them, and they were filled with the Spirit.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "eff129a851639932baa1d0264bb05a5d72c433f44ad796d4bb3e48697a5ba3ef",
+      "targetLanguage": "en",
+      "translatedMeaning": "Strength is their primary source of disease.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "c092de8015c209af0122c036f084c4ce778654508b3656c60e3353f6c8c562be",
+      "targetLanguage": "en",
+      "translatedMeaning": "The non-cultivated species are stable young, 51.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "d014a5732f67a8aad4c3a023487b88910d345e35f47b6a38b2e3a14e81064829",
+      "targetLanguage": "en",
+      "translatedMeaning": "Without the hour, the resolution is achieved by the people of Sithunath.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "afe1f8f329b36c22d66088f0d596a8f465704ecb4ea1032cd6845a3c02c70d46",
+      "targetLanguage": "en",
+      "translatedMeaning": "The same birth and form and love are the same time: 52.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "109be0b5663638476c192df671151609f52dacd5faea01b38ecc74430acfd2c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then there will be true love, contentment, and joy.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "b3532406de22b4df43bc21a22b3f819a450b172ea97038d23432d599ec29228e",
+      "targetLanguage": "en",
+      "translatedMeaning": "All of them are unique and all of them are silver age crafts.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "ef66f4b54546fda709eac86e54e6645ff6f42913915a42983a10a18a23fcd84b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The pre-eminent occupation is that of the species itself.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "c003feba8647277889ff33bf2c8c8ca8907297b37abc64160c2ab58cc4385479",
+      "targetLanguage": "en",
+      "translatedMeaning": "Good and evil are done through unrighteousness.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "b920cf9f531e6b072e80abff17aabf5adacf12816cac031f5d28fc62b74e1e95",
+      "targetLanguage": "en",
+      "translatedMeaning": "Varna shram system is not the same as it used to be.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "d3d4018d50aa16e90c2e4a2e334886396bf04a015eb0d66bed7e42e2a9ddbf34",
+      "targetLanguage": "en",
+      "translatedMeaning": "They trade with each other in a non-negotiable way.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "89e5f63ee6b17a7a1677dbf27f2822ccc748912f614bcedb143f22b616120dfc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The same kind of life is forbidden to all the worst. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "323dab9eb3ab59adf86f2103033bc4f2b6b3cd076dd835848668a8a66e675306",
+      "targetLanguage": "en",
+      "translatedMeaning": "The age of happiness and prosperity is 56 years.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "59941fc12861f2b4edccc8db7eb200c551be44ffd5cc65a8349c1188f3a662fe",
+      "targetLanguage": "en",
+      "translatedMeaning": "Love, love, and friendship.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "5ad2449152a0a3f648a11353f13a052980dcf423a1bfb4996a181ec8df09eed3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The mind is the subject of innocuous things 57.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "e58bebc3a75ca7c12abfa7f20b1aa2aa9bd1857bd06b9804519acb9d12ea3bad",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the grandmother is angry and refuses to accept the marriage, she is 58.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "9de2e4b42d061a9e228e02c487289edc6202addf6da83585bafa446d4c020c89",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yajna is said to be a sacrifice in the Treta in the age of knowledge and action.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "b9ee3cb505d9fc4022942cdfc2e65531b16ba546b96a9fe93ed374b3936e2747",
+      "targetLanguage": "en",
+      "translatedMeaning": "The war in the present day is the same as in the age of Kalau 59.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "fb4ff72a49f15bc970ae15c6486d263d0780551f19d770e96d12e82d25699fad",
+      "targetLanguage": "en",
+      "translatedMeaning": "The one who has done Sattva is Rajastram, and the other is Rajastram. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "0f78130ee281e295792e6a7cbcf1c09bab700bcab38ba5068b6ec13cc18eaead",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Kalistam text, the scientific formula is 60.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "bf0f0b4ecd15781b6ab6aebea1e20b29d26641ff26d26504fc8482168fa5f42e",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the age of the dead, you will see his evening. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "978ac4efd9b83da1ffc7d2565157d5a966104a68a66f615188f5913539c5fcc3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The immediate age of four and a half thousand years is 61.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "4432b5e9def26dd79484bfc3524d65d6dd1cbd058afb924268f1c54747d5f770",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of his divinities is one hundred and fifty. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "0ae6bb8e7aaabf1c6fced91aeb014072fab868c0a5ebbdd69082c11e2f2a3f9d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people of four thousand and twenty-two years.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "efd69c76f5867db8b40f81e12ea960787c62c7408d4039eeeb8eb5665f7bf2d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then you will not be able to do anything else. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "6abdcf81d6f01474df9c5ddd61b09ef4240eb450ca8f490ec17669cef5964b03",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then it was 63 in the evening.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "4b4ba91fc7fc5f254b372f97c298bae00dc8f63c2279ecfd45939c6f5236b525",
+      "targetLanguage": "en",
+      "translatedMeaning": "The footstool is the same as the footstool, and the footstool is the same as the footstool.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "fac437c8611015e95137b4244fbc1a859eef31ed8f3ab4ec1f3f49f8878c48c1",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was 64 at the end of the dark ages.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "2a6b1b827528dc9db17dc2a663064ed1d3813a1d831deb8b20e9200f13b879e9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Repeat in the evening dharma with the sandalwood residue.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "ff473b687305fb44c9f9c73402feeff0219ffe0c737fbcf4c28d53818b4b5a77",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was 65 at the time of his death.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "b72ba4a65ce069f2881255f59f49727d2c21821171ec763a46497bee0824123b",
+      "targetLanguage": "en",
+      "translatedMeaning": "He and his companions were destroyed by the destruction of Manasseh's house.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "87caf004fad0ffbb394c382b4890b01fa588c6737aa9a3070f9a32fac811b6b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Siddhirnya Yuga, it was written in the form of a scripture, 66.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "ed7f66ef6c227402e50bf0d07794fcef4a0ad4a6f468f854e11554312e1375be",
+      "targetLanguage": "en",
+      "translatedMeaning": "The things that are in the heavens are as clear as the things that are in men. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "b5dab1ada31f5639d863f2b07bb3bf41b91e189adbd8e0d010abb76f9f7f0b17",
+      "targetLanguage": "en",
+      "translatedMeaning": "The eight were accomplished by successive yogas, with the sum being 67.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "5be61ac2e09ccc522382e3ebf55c7cedf701960958deb9e33c76b589948784fa",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kalpadeva is the person whose mind is made perfect for him. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "f63304e7d3b41ebf6c54d36dd68ab5de5c5689fcc018cd9b58fa2b8e9a542750",
+      "targetLanguage": "en",
+      "translatedMeaning": "All Chaturayuga divisions in Manvantara are 68.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "e5ee9b57992df98b03257437642f4b413655bbe4f9057c96b0f262f0230998f5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Varna Ashram did the same thing.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "47147536ae932ad79db9c0bebd33b20115d7cc2550dcc70ee9670cc1b12963e7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sandhya's feet were briefly covered by 69.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "8af0f2f8c9999e9c3d401b6d1058241c704adb13a14a499885da001d62341e2b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of hours worked is three times one another.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "4d9db4dfe362b60939205b747e33b93eb778eade43a65195597d52fe57902d8e",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the same as yuga dharma, tapas: shrutavaliyusha: 70.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "4bfa4473d66db09fee10f3ef5f673c188c04ea820372364c31dde5ae311aec9e",
+      "targetLanguage": "en",
+      "translatedMeaning": "If you are thankful, you will be thankful. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "866470330a9f2dfffec15db2e95e7c85d59b660cd66de585f214901444aae83b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Treta Yuga and Sansha and Rishisattva: 71.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "36e14e1cf68ec896cef575149a814571c0116641f240785e6112ff8fb7566fd2",
+      "targetLanguage": "en",
+      "translatedMeaning": "There were seven of them who did the same thing as he did at that time. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "52517974998e45618e67419b08e2967f95d83f90c7fa1b8d0c8c0c435cc3e1de",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kalpada was at the peak of classical learning when he was 72.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "18990a23363ad7f6463cb07dc42a504134800952e25ab0ddb4f7a70ab17649b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "When it comes to pranayama, siddhi is not done by kalayoga.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "6bf0eb8621b6000acf64098f424ec0eecbc20f19fa1a934ea3fd3fdb9b786dc6",
+      "targetLanguage": "en",
+      "translatedMeaning": "His accomplishment was accomplished by his perseverance and perseverance, 73.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "146",
+      "sourceHash": "a6232561f53469e63ab6bda9a38c2bc9619fb22127f0cc7ae7b937eff01b152f",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when they had returned, they were in the clouds. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "147",
+      "sourceHash": "6ea11b07590c7549c0a5b62bcf8a30e5a4bf1b0a07d49e5500ba0d3be264c5c8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rainfall caused by clouds and mammals is 74.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "148",
+      "sourceHash": "8f5a92e05788ba7538b8d206e10932b06e8fc0d5d2eefa3297b48f7a762cbc0f",
+      "targetLanguage": "en",
+      "translatedMeaning": "May the rain of the sun shine on the earth.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "149",
+      "sourceHash": "1b7828535d0e2add6e22ba3ec2709fb90637b092e294defdd21577f1fb27a254",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people knew their houses, their trees, and their houses.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "150",
+      "sourceHash": "24a366a31ea07246d44b539c416ed628eabcee63966d72179277be3f8335c81d",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the people ate and drank, and they were filled with it. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "151",
+      "sourceHash": "2a0a1473a3b2bf13198d0dc5668b37181359354e04aa8bd9f6c570c6349542f1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people were divided into seventy-six tribes.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "152",
+      "sourceHash": "4f871b3527354606dae6652d8b2f4f85b609a52708930f859e145bc738510960",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then you will be able to turn the big hours into days. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "153",
+      "sourceHash": "4d10556d0a9c2ed5a692b5091101004af81f90fdb1acdf54e339f39a360bf975",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the spirit of Sangalatmya, the Haksamic happened 77.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "154",
+      "sourceHash": "203a8aa39adbc1c7c0039806a8072810045a58f3522c1fd6415f9b2489d7f0b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is how women's lives are looked after.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "155",
+      "sourceHash": "ca7461b850ff6a2e711cd879705d31dc3419accb475636c6b18bcd8f63fc6e6f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the opposite will not happen with the regeneration force, which is 78.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "156",
+      "sourceHash": "78ff90c7a08f6faec9c6a9275e61ecda93d1d0e62e956fc1f45b955a03e0c0ad",
+      "targetLanguage": "en",
+      "translatedMeaning": "The clock struck again, and the clock struck again.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "157",
+      "sourceHash": "ae03bb208f3ff9f1caef4c4c131d6d5a21c67f6bb28903333d59f332f6bd31ac",
+      "targetLanguage": "en",
+      "translatedMeaning": "In this case, yoga is followed by sex, which is 79.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "158",
+      "sourceHash": "f4d91ba26adb897bd03184b0bba7637cd420eab33e3a91159a6540b0eefd4ae1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Go to their immediate future.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "159",
+      "sourceHash": "0bde20120a612dcb594dd83ab3cafb23c6338096dc1607a74a2a8e594384be9d",
+      "targetLanguage": "en",
+      "translatedMeaning": "There were 80 pregnancies due to premature ejaculation.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "160",
+      "sourceHash": "6c33b802e05f19e427aa3cc66005429797570137eae593909ea8669cb2d1cbb8",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the contrary, they were immediately touched by him. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "161",
+      "sourceHash": "503c5f346ff623476ee9abb6aa4f6dc72140599074939f9382d4982d1b93eb48",
+      "targetLanguage": "en",
+      "translatedMeaning": "When they had finished, all the houses were found to be like trees.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "162",
+      "sourceHash": "349dae97edf498d183de4c8d60252e35cff11453acfe55e0307e377b6a4cf9fd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Some of these problems include confusion, confusion, and confusion.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "163",
+      "sourceHash": "43cd789af2225fe8209ef7eceb6eb63ed7bfb1d8aa8869fc39aa3fa9db4d5a96",
+      "targetLanguage": "en",
+      "translatedMeaning": "Abhidhayanti and Siddhi in Satyabhidyan are 82.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "164",
+      "sourceHash": "0bb287ba57d4103a26ca1e3acd91183a7e0dfec9976e6b0778cbf737b8bf7b65",
+      "targetLanguage": "en",
+      "translatedMeaning": "The trees are the houses of those who dwell on the earth.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "165",
+      "sourceHash": "808c9b8c5627cad586a4b56981a02a10c806a2eba61f03ac110cf9017879e132",
+      "targetLanguage": "en",
+      "translatedMeaning": "Clothes and Fruits and Vegetables 83.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "166",
+      "sourceHash": "63845c5afa38976293bcacb9e0865e047d518f72821bbe8df5534050102dbf80",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is how their Gandharvas were created.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "167",
+      "sourceHash": "4cef7ee588e5a9701fee00d4656cba1e94ebddcd45a93fcec4516c38fb234ad1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Anvishika Mahavir was born with a baby boy named Madhu 84.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "168",
+      "sourceHash": "9c781684616d344224a7e4df2ac329660d1a429d370aaa2bca47da625e3481db",
+      "targetLanguage": "en",
+      "translatedMeaning": "They used to trade it in their mouths as if it were the third age. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "169",
+      "sourceHash": "550b4e7917bf6c8d500ecb0d81fff4e5288b344bd6563a5e1d84cb3015154336",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the past, there have been 85.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "170",
+      "sourceHash": "1c0194d5ecad6652d0746ab9f250654e9fa45e6f7f45fa2ccef83447ce1f9f60",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then, in due course of time, there will be a people who will be redeemed. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "171",
+      "sourceHash": "fceb5d1f7c6f1267c06d498cad881a4ec75319ecbcaa0fcdbe586f42be6a47a8",
+      "targetLanguage": "en",
+      "translatedMeaning": "A tree can produce honey or honey, and a fly can grow up to 86.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "172",
+      "sourceHash": "26ab0c90b105a3436225812391305901578994a8e5ee2c5af7ef3f251dc41b18",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is not enough to be blind, it is enough to be blind. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "173",
+      "sourceHash": "1511a7e91313a9523977be0aa46e26bfbd4ad7b4d304773812904b96fcdec926",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Kalpavriksha with the pruning lord is at least 87.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "174",
+      "sourceHash": "1ec0324c29b5d9f76eb32f970c2e5770abb39a295e8128cc5a3907e89c34636b",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is time to go straight to his grave. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "175",
+      "sourceHash": "88e5c6d88f80eaf8341160dbdf3a1bd3166dbb6ef9d09884ce89df1984aa3891",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of hours spent on tea has been doubled to 88.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "176",
+      "sourceHash": "29db9912252c70e47561ccbe20019f5c75716565cf2c28481a4d5b03c44db4fa",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the cold wind, I felt sad and sad.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "177",
+      "sourceHash": "87312a027b178c17b7840411ccb6d6031a9c51065ddabe3bbd7274ad80ef332c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who are suffering from duality or are suffering from paralysis or leprosy are 89.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "178",
+      "sourceHash": "813e33a9abc60cdca3b07726dffbae82e23aed3d0f237ac2c0be3ae11acd1629",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then you will find out how to deal with conflict. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "179",
+      "sourceHash": "e637240df606886cbefbf3c6be781e5e44b80b0b3352f4321b9634364c49627b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Today, as in the past, it is 90.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "180",
+      "sourceHash": "7ce84d7a959e41adbf3ee3730527766376c0ab68cebebcd93c166f229d9c1380",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is as good as love, and it is as good as good luck. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "181",
+      "sourceHash": "ae6053bff12aec370b5959b9894ad3d16ddf7b8fa985b1b89404bc6f62889e8e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Honeymoon in the mountains and rivers 91.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "182",
+      "sourceHash": "0be84fd14d44ab505bbc695bc768d90e0702d382068eeb9eb2dd596f68f5e0d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fortifications and fortifications are rich and rich.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "183",
+      "sourceHash": "0cd661da2820851ee7e8feaa6d7dedbdf84b27aeaa30f4799d82324231606640",
+      "targetLanguage": "en",
+      "translatedMeaning": "As many as 92, as many as are equal and as many as are equal.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "184",
+      "sourceHash": "5447580a14841a5129d20e8b09481fd3590479a2d544d396c649f0ddb276635a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Let's start by warming them up to make them look good.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "185",
+      "sourceHash": "52a9b52a9aa54c70e141a88bcdeaef70a7adc2411eb863f39e89f3c0980e667b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The buildings and the fields and the old buildings are 93.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "186",
+      "sourceHash": "e0fd51e97daa403c5aff1c143f08a196b4dddd1222822a5d37351bfd3fb68d03",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rural population is as much as the urban population.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "187",
+      "sourceHash": "cc34dd6617b0f04d5a00824a6e15fd2414fb6f481ea62ae3bbdbc89a1fd841fa",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are 94 signs and wonders in all of them.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "188",
+      "sourceHash": "fadccf219193f06d7e4798dd72bec3ee229051a856be418921c1419787ff3626",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Chakra, the knowledge is given by the Spirit of Meethvamitva.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "189",
+      "sourceHash": "a46d725c42a3daa4682860e23d08e18d9dd63cef72ee611cedd077678ed97c06",
+      "targetLanguage": "en",
+      "translatedMeaning": "The standard proofs are then given in cycles such as ninety-five.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "190",
+      "sourceHash": "cfb64195ee263a640363035787900f0949c8118315cbb1e8060fcdca92e09d32",
+      "targetLanguage": "en",
+      "translatedMeaning": "The women of Jangul, Kishkah, and Dhanusi.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "191",
+      "sourceHash": "1f3aba92b80016aef710de6a404ce609189d1f66b9bdda9e8db7e38c3f56046c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dasa Tungulaparvani Province is known as 96.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "192",
+      "sourceHash": "863fab4e7ef717e71d160601580f6edcbe96e647aa95f43082e0239941dac394",
+      "targetLanguage": "en",
+      "translatedMeaning": "The area of the thumb is called the diameter.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "193",
+      "sourceHash": "0d591c85e904bbb5319c5f46a912c41770254860e16df34fa3472d3d90f9a60d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Tala: Madhyamaya Gokarnasvapyanama 97.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "194",
+      "sourceHash": "515c39031d6611f71ccdad3bf3658a4edf065a37d24774c302190d35c88578bc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The lower extremity is called the twelfth limb.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "195",
+      "sourceHash": "ebf2b2b45e23ba9b6347a114210fb9b9330d013e13453aabfa8ced30916de04e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ratnirangulaparvani number is twenty-nine: 98.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "196",
+      "sourceHash": "2ddeeb70f67360f4719f3cb1c4ed8b15e0b6c6880a56376488f09d352ceadb05",
+      "targetLanguage": "en",
+      "translatedMeaning": "The hands of the four and twenty-somethings are the fingers of the hands.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "197",
+      "sourceHash": "50c6dbc1b50d837f68b76885d30e14acd8a25661550ee26e3af600843cf31343",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kishkiah remembered that there were two jewels, and that there were twenty-four rings.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "198",
+      "sourceHash": "1635bf551c291d703e1de83833d016b32b36ff33343c1014dae7d95e5260a699",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fourth is the arrow and the canal.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "199",
+      "sourceHash": "6b1728699808ddd48af081558c2a14206f592a47784e756f0de5ef36f986ef6f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sagittarius was two hundred and ninety-two years old when it was sung there.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "200",
+      "sourceHash": "b88861032f7d90bd80781fb2378a2c74d79865b320bc3da4abd54c8cc696f7b5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Eight Sagittarians devised a thousand plans.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "201",
+      "sourceHash": "60d697a736fec53c271966e6f8ea949d0af00e046787314d3a628f2830125707",
+      "targetLanguage": "en",
+      "translatedMeaning": "This plan is based on Scenario 101.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "202",
+      "sourceHash": "45d3f49a2be28681df5bcf13d28b9c240d601911260d292590dfb2001fbc7610",
+      "targetLanguage": "en",
+      "translatedMeaning": "Three of the four forts are self-contained.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "203",
+      "sourceHash": "45d153c48d0e3059fddfcfc50600e1dc908f3d2ec4c75851a13aa97c2f000547",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fourth artificial fortress is the one that speaks of it, Decision 102.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "204",
+      "sourceHash": "16c169b0a59f4ca972a0b61c3437c3a67ac479caad19f53125815591b781b2cf",
+      "targetLanguage": "en",
+      "translatedMeaning": "The entire structure of Sotshedharandhra is covered with mud.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "205",
+      "sourceHash": "0b3719256514ce35ccd413ec175a0bea7f2f75a49f77cbb5e65d292c45ec3a45",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rakshasa: Pratidwaram and Kumaripuram itself 103.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "206",
+      "sourceHash": "b3be3e0382f968de8cd6c29ab28af646011f9f9f83103369b6bf5fa245fd338d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two hands are the source and the best of virgins.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "207",
+      "sourceHash": "8cb215500883a410a991fa5eb1ca93d4c2aceac1454cc2d42c82287c62f16550",
+      "targetLanguage": "en",
+      "translatedMeaning": "The hand-source is the ten best Navahastoshta and 104.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "208",
+      "sourceHash": "690c35460d536a27c7ba6d23620ac668458b4f9da24da6b8a72df73d37fc5b07",
+      "targetLanguage": "en",
+      "translatedMeaning": "Khetas and Puranas are the main sources of food for the villagers.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "209",
+      "sourceHash": "f5cbac30d1c0a94b2dfa07417878e753e4a437c005ff2cf9334be853f7eb6ed4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The three types of forts and hill stations are 105.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "210",
+      "sourceHash": "79b4cb16d923139fc5734e8eeb25018bc031126c099c3d694fc25c65955332c4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The artificial and artificial fortifications and the Vishkambham.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "211",
+      "sourceHash": "4f2395dab23c5e30ef46029840645be85384d59845df2b51c785b65cd449569e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The total number of seats is 106.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "212",
+      "sourceHash": "0f4263093f5d6b8a0923a697262319c1f87b9fe296bf92cec879fa4848251abd",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the last half of the year, there was a great flood.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "213",
+      "sourceHash": "c721533e050a9520c7946c2a7872acf7deb322b0bcc964eb02bfa3d25fd7acc1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Chickenpox and Psoriasis 107.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "214",
+      "sourceHash": "a13da2ab9d72518d4f4532e150d6642b325db6879f985605fcef2b0d3a6e70ad",
+      "targetLanguage": "en",
+      "translatedMeaning": "A circle, a diamond, and a long city do not prosper.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "215",
+      "sourceHash": "d0ea159b4c5067b509d41342d84aa63c160b626effccf3ff7cb3b191fa4d32e8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The four hundred and eighty-four divinities were enriched by them, and they were filled with 108.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "216",
+      "sourceHash": "39288ab7f99e265e96dccd5f6dd8dc9ff7f8789b5f070ab7126cf62526c7b11d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Four hundred and fifty-two is a short Vastu Vastu.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "217",
+      "sourceHash": "697784dad18ee3d9fcee14c2c6f6a63fd1f0159379af2c60edfb99a1dd173437",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is a small woodcut in the middle praise 109.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "218",
+      "sourceHash": "0bd688e32a1dd8ee3267c7b77a09be2e140a4c29a0cc6597c96d4d40ff196cc0",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is how you should approach the Lord. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "219",
+      "sourceHash": "6f122f1f316bdebdec87c3358e2d689ce484645648dd96e718885b2015599b12",
+      "targetLanguage": "en",
+      "translatedMeaning": "The city's main square is 110 feet above the ground.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "220",
+      "sourceHash": "c37523d1bb1df5fc2178f1e32b13136735a5acdfec26a6196d40e22403e9f317",
+      "targetLanguage": "en",
+      "translatedMeaning": "Town planning and village planning.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "221",
+      "sourceHash": "8c74053fba88c39300afbeb08dbe2a916f132292d61cb3e7248cc7ecac3e7f90",
+      "targetLanguage": "en",
+      "translatedMeaning": "The cross-border boundary boundary is 111.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "222",
+      "sourceHash": "89aa56181828ef05fb6146a0a1cc6621d8de7c83d35b541dec18a62a301c3927",
+      "targetLanguage": "en",
+      "translatedMeaning": "They led the 20 men in a broad direction.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "223",
+      "sourceHash": "c9dc967d5f116df6346a1cfe9a8c6bc29d913a86694bcf9cb60d64061e3af34b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Visshadhunagaram Road: The border road is 112 km long.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "224",
+      "sourceHash": "464e311e006e1d2b0fd6a15ad402f94e1900102f1a47229ae0f0ab910ec7a516",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhanuni built the ten-tiered Shriman Rajpath.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "225",
+      "sourceHash": "7500c07e9c04f9900b4502e43c02445f375b6d36de3e22c52c1cc09421824bf0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nuruvajirathana Gana Samvidha: 113.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "226",
+      "sourceHash": "1e39462876267368cd3e53e64cb7dbaf7e0da57a737a360da49caf38596714d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The dhanushis are made of four branches.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "227",
+      "sourceHash": "007ccad7dff26e96b70514df6c90db9c355d30862829c41a729ccc74af1fa966",
+      "targetLanguage": "en",
+      "translatedMeaning": "The three chariots, the chariots, and the sunspots, were 114 feet long.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "228",
+      "sourceHash": "fe73a84ea7d250da818403c778f76393fea6380f7d1f510eded4f1f1f73c479d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jangapath, a textile factory, and a house.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "229",
+      "sourceHash": "3fd6cbc5ca727c1b1b487f8f3f0df1fdf11946a5ad0fe52364b51e3fa2f276f7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Dhrittimargam is about fifty-seven feet long and has a memory of 115.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "230",
+      "sourceHash": "3689250011b4ed40de2acd78caa926f8815fbd20a3a923d9577e81050c5ecb59",
+      "targetLanguage": "en",
+      "translatedMeaning": "Avaskar's family: Only the feet are equal.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "231",
+      "sourceHash": "2043a729333c10acde0273b7f4e296ca4e742a6f28ee1debab3fd6523c461bfa",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are 116 rest houses in these places.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "232",
+      "sourceHash": "799a192188336c20d3e72ff1c8896ac33fd2bd3a5460e0559d86397c4a8007c1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Just like they did in the previous months, the trees and shrubs are home-made.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "233",
+      "sourceHash": "b6c5abe9c834b268b90e5f93c9a559a6662e5387aa1321029004bfd93ef89a39",
+      "targetLanguage": "en",
+      "translatedMeaning": "And after making a commitment to do so, repeat 117.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "234",
+      "sourceHash": "bfc2c621b3907f64e578f0efc3fd0062e61bdb4322657f7c558fa0c813354dc8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The branches of the trees and the branches of the trees have been cut down.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "235",
+      "sourceHash": "adc532720eb718c4445c1e2efc1b595afa46ccb13c36f8338775594229679d37",
+      "targetLanguage": "en",
+      "translatedMeaning": "So the steps up and down, and the curves up and down, are 118.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "236",
+      "sourceHash": "ff5d47c19b499c4e800eb3e191b1a6799e6e4bb98d31e2b9d6e0129b1f77e729",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wise man goes as a tree branch.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "237",
+      "sourceHash": "1dd5ffeffece0973a2c087665c138555d0d2cc09d200fb382ecc974c62f8ed4e",
+      "targetLanguage": "en",
+      "translatedMeaning": "As we have done, so have our children remembered them. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "238",
+      "sourceHash": "3d71759b4c3fb6d38e0b939b07b3cd940ff383a1f046f3b885d5642401df4558",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the famous branches and houses of the people living in the schools.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "239",
+      "sourceHash": "43c7fd229eea23951f262b770c2606b5eade7b72b46ed2511ddceb09800597f9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The school and the school that remembered these things were 120 years old.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "240",
+      "sourceHash": "12d2c6798d21fe1371ec9fa91b8954c8d3cc6958dfa994982536fcbb8737e497",
+      "targetLanguage": "en",
+      "translatedMeaning": "The palace was then known as Prasidh.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "241",
+      "sourceHash": "3e35d3a18ea4ccfd918c790912703db40ed0c2c9e0fc354205bb4b86bc0791ae",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of the houses, schools, and palaces were numbered 121.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "242",
+      "sourceHash": "c6aa16875217c2889774b072eaf02b7cad8a5799099fa869dd10b568a7037231",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, do not be afraid to do what is right and wrong, but keep doing what is right and right. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "243",
+      "sourceHash": "a26ef018bf5a90b5eebf1963ad7f89b99acba3a9548ae12a88dfb8e4b04ba293",
+      "targetLanguage": "en",
+      "translatedMeaning": "Among the trees that were destroyed were the Kalpavriksha, along with the honey.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "244",
+      "sourceHash": "133d09ed6be9ce57ea603b6bbe89544a48510506d11ebfee9a51d69970349ac1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people were shown the creation, just as the sorrows and sorrows were.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "245",
+      "sourceHash": "8f57218c9a8ff3bb145425f5335c8458f4bb9af89312e9fa64b63a3290baeb56",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then came the dawn of Siddhistra, when it was 123.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "246",
+      "sourceHash": "c515fa11e0e67c3d6c1157e0fa12bb95971e97bed4f6f9b63b8c7d3819577c0a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rain is not good for everyone.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "247",
+      "sourceHash": "b86f88c0a59cd98e69c4b0b05ca1f3a78977d8cb8945866073dc9439a8cf4fe2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The hours of rain and sleet are 124.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "248",
+      "sourceHash": "4c5260d79343b694cca86cce9d5bcc97fa3b8e9c23e2da8daf9670bc719df0d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the new trend is the second generation of rain.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "249",
+      "sourceHash": "8a90928deface929204fe1d3a62bc14879533fe0c8ad15282afffae8d1668cb7",
+      "targetLanguage": "en",
+      "translatedMeaning": "These hymns and hymns are found in the Book of Revelation 125.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "250",
+      "sourceHash": "c219d2f432cb5b33be31011d8e6dbf05915b354fbb9058e9d8542eb1adce95c7",
+      "targetLanguage": "en",
+      "translatedMeaning": "We are living in harmony with the law of the earth. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "251",
+      "sourceHash": "5108cc849484bb6ae151b5ad431d43ab884c70c926e5784d43386ed063e26e8e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Floriculture is the branch of medicinal plants in the genus 126.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "252",
+      "sourceHash": "94cc34dd62c926b4df7388de2c760fabce6f2d508a2e8a930c4193aa61a2efc1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The proportion of hailstorms and hailstorms in rural areas is eighty-four.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "253",
+      "sourceHash": "44adb9418b080441502b52bccefd1ec522c7ff0bdf64eb69804129058aa82983",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are 127 trees and shrubs in the forest.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "254",
+      "sourceHash": "d000a768500c98b1dbe3ae7a0ba823a641394e7766095274babd36dd35089fbc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whether it is a curse or a curse, or a curse or a curse. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "255",
+      "sourceHash": "0ed68985bda6d9cbcadc3c94649ee94c9f3246d0f90858e08331bd6808803eea",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of people who were exposed to the drug was 128.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "256",
+      "sourceHash": "cd1139a7aaa588d2181272bc056dd8ce6a4c6c5029c8b49836d8cd8c53ea1829",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then again, anger is always greedy. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "257",
+      "sourceHash": "f6c62cca49c4c337c5282380c10550ae65ec42866444101461f6498be284f761",
+      "targetLanguage": "en",
+      "translatedMeaning": "Of course, the Treta Yuga and 129.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "258",
+      "sourceHash": "35b0647ca2bf580e9439d94c7b9eb390ba9f7b0e0c6e0ce7184fbb59a22c1880",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then there are the rivers and the mountains.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "259",
+      "sourceHash": "8b20ca1c0f3e1ea46531ab1d1e6a8eea0b75edade9acfb8ec309547dd170322e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The total number of people living on the tree is 130.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "260",
+      "sourceHash": "a6a9e1a91cd4febbe400c753cdeeb8f19ad8381fc67fe270126e37c3d2304093",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am ready for those who have spoken before and for those who have spoken before. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "261",
+      "sourceHash": "6f074ea9f11b7c91ac0de944c44a572274a125ff848cb8b5089832c918b8dbb8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahman was born in the same way as Manas, that is, in 131 days.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "262",
+      "sourceHash": "61bb71899cfc069087e635dd9c3796a749748aae96f38f883ec8edecb897eea4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Peace be upon those who dwell in peace, and sorrow upon those who work. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "263",
+      "sourceHash": "eb8d1d96a3f4f51d86d4f10fa23279accaa9c5f0636b6f51ab72d5c568b4ecbb",
+      "targetLanguage": "en",
+      "translatedMeaning": "At present, there are 132 in Treta-Janjira.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "264",
+      "sourceHash": "0b4a93510e6a8760e4492e01afe66f8b449aaa69d91115cf6655f102c87a66b1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Brahmana Kshatriya Vaishya Shudra Dro Hajanaya.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "265",
+      "sourceHash": "eae3d8d58f5ee8d64dec064a084809555588be47ea0277bfaf9ad045980b2d88",
+      "targetLanguage": "en",
+      "translatedMeaning": "The future is known to the ancients for good and sin.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "266",
+      "sourceHash": "2c2404b0baeb552105cf7489e4d8f5cd82109524f095fee0c5e6f90f3998d585",
+      "targetLanguage": "en",
+      "translatedMeaning": "So strong are those who are true non-violent. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "267",
+      "sourceHash": "c0e8211e760d3518eaa4a27b42113dbb7926fa2f06c2d52bb95e9ef9a201038b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vetlobha is known to have won 134 times.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "268",
+      "sourceHash": "a6d47e9abf4b37a7592b9729bec8d4de4f9023d100290ae172d312b0173005d5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Speeches that do not comprehend are presented. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "269",
+      "sourceHash": "6f0f1670f3fbf330b823a9f23cf84f92eb44003c0a11ae709dcf41f5309ed624",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who live there and do their work are 135.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "270",
+      "sourceHash": "109db4be248a2e4fa007571f5248fd3ec23bb1fd1aefc5bafd4633dcf4616d33",
+      "targetLanguage": "en",
+      "translatedMeaning": "They are the servants of the law, and they are the servants of the law. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "271",
+      "sourceHash": "72ecb8de7ae0f0e55ebccc322464eace285180e642f15236910413eeb5a878ba",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the opposite is true for each other.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "272",
+      "sourceHash": "1b20bfc45f4889f34aa1ae0acc068a160e79f6b6ade035f6e1e0e79a6fcbb41e",
+      "targetLanguage": "en",
+      "translatedMeaning": "When he was guilty of the crime, he took the medicine of peace. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "273",
+      "sourceHash": "39b51afd168e56e972e691bb13010d91e788be59acccac63aa3315c9af51aa59",
+      "targetLanguage": "en",
+      "translatedMeaning": "One can learn by using one's fist, as in 137.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "274",
+      "sourceHash": "682e2b3031bdeb1fd800305308732460e8412a70ac4f4f21d7f923ee1db8a3dd",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is where the village of Yugabalad is located.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "275",
+      "sourceHash": "57d03553058a821d3b9fa8c69fc53f473681aa9a848b8ea4a4020f0f28279228",
+      "targetLanguage": "en",
+      "translatedMeaning": "Flora, flowers, and roots are again 138.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "276",
+      "sourceHash": "c1292b15001e358130f4215f2ba796c1ff980978a0d60e8f84b6f8b567f77296",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the people were perplexed and perplexed. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "277",
+      "sourceHash": "120b04af5bb5fa67a2bd0e662c31ac2c68bc61ce841e0b1657d4eed02dc6300e",
+      "targetLanguage": "en",
+      "translatedMeaning": "When you are hungry, you are in the world, and the world is in you. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "278",
+      "sourceHash": "9f16b8d587875061f1d7c7ee82ef47b4f81187cb16b39b6940f5a02529f421de",
+      "targetLanguage": "en",
+      "translatedMeaning": "According to the legend, there were three periods of time.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "279",
+      "sourceHash": "c6c295572d986844ec756f51b766e4d895441ac9f2979ecf8b64c13b0c0ad8a8",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Brahma realized that he had become self-sufficient, he believed in 140.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "280",
+      "sourceHash": "4804e5169b27048c913221eaf062b85af2addda675f21f1fba640fa0d39a76e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "He thinks with a clear vision.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "281",
+      "sourceHash": "dffca65817c9d323a95fdf08abd4d7a3f58b0b542375d80f2d1bf91ed609c26f",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the dragon saw that the earth was full of you, he returned 141.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "282",
+      "sourceHash": "5fc054e9ab1431bd551b721893ed21294db2dc23510b7f3baaf676b948825bdf",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when you have done this, you shall eat bread and drink wine and drink wine and drink wine, and you shall eat bread and drink wine and drink wine. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "283",
+      "sourceHash": "eead195f426629c2f8cda814b5fb375d85ccb674e46be1e4cca3a97550c60e33",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seeds of the milk are extracted from the cow's milk, and the seeds are extracted from the cow's milk.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "284",
+      "sourceHash": "ae52a27dfa47520a647d61338989c4334449b842dcba845f2f9ecdcb4a9294c7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seed that is in the field is the seed of the village; it is the Lord's. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "285",
+      "sourceHash": "11312453f2b09f7e4c477a9059c7607a6d3cd72698549d930ef602d51e272494",
+      "targetLanguage": "en",
+      "translatedMeaning": "Medicinal and Fruit-Bearing Scriptures: 143.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "286",
+      "sourceHash": "aa7805b26e6d37489c2311a0c429534ea9507ffc15ba8a166c0eb87888514691",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people of Wiraihah and Joab did not eat any wheat. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "287",
+      "sourceHash": "c608279e791e7ab6faefb2494c8cb5b857341334e03b266218d8cc1146ba3e58",
+      "targetLanguage": "en",
+      "translatedMeaning": "By the grace of God, the servants of the dead are 144.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "288",
+      "sourceHash": "0b3b733ce226e7d95953ad90fe362a6db0623a1a2bbc21ccf34f2bcd6620ceb9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Fish and lentils are the main sources of nutrition.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "289",
+      "sourceHash": "51e1cf878e94bb8f1fc76d4711f09fc32c5a7d3991e1c4e604d285226457efff",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of Harikasraka numbered seventy-seven and were 145.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "290",
+      "sourceHash": "ef787707e084508549a573ab42d13b92167a27fc65140f197cc72c2492487c54",
+      "targetLanguage": "en",
+      "translatedMeaning": "Such medicines were also remembered by the rural castes.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "291",
+      "sourceHash": "6b6495f1a33475c62da1b8a2ff2b370251933e8b404a78e7f0e9b8aa48fa0dde",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of Shyama were as follows: 146.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "292",
+      "sourceHash": "809acd43f146b48fffe28e49436c8d2408ca01ef45d4b388c0ea0250c0abf6fa",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do not forget to eat bread and drink wine. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "293",
+      "sourceHash": "7372bbcad3564e5ecedc112f9c686ce6bdce211b27d9e8dc2fbaff8ac93720d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gramarana remembered the medicine of the fourteenth day of the month 147.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "294",
+      "sourceHash": "2e6b70fc669d23551fd66faee4b76869ffceabb3276b4f851cd747d520b17a86",
+      "targetLanguage": "en",
+      "translatedMeaning": "The first generation was of the Treta Yuga.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "295",
+      "sourceHash": "f44189d46d7b3319d5f1ee4e660bdc1f5ef5a47440744bcce856f3b3374ad458",
+      "targetLanguage": "en",
+      "translatedMeaning": "The total number of villages is 148.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "296",
+      "sourceHash": "a15713f8fbf34d45a83cafb5273d8627d6ec9f3488e13cfba3925e8d0ccc0b19",
+      "targetLanguage": "en",
+      "translatedMeaning": "Trees and shrubs are a rare species of weed.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "297",
+      "sourceHash": "39d6ee3fece8bf36f5c9e5edfb910f2326f258c8c3b32f921f4f9a36b1f58d27",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fruit of the root and of the root and of the root and of the root is 149.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "298",
+      "sourceHash": "b2f0bfc3444f639432f33715745f9c03f80bf14921d5e850ae8efeb66470a6c3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The milk of the earth is the seed, which was formerly the Lord's.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "299",
+      "sourceHash": "6f79c17109dd84bb20ad5d089c42d417a809976a6ca7a05f002674390e7077c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are about 150 species of flowering plants and medicinal plants in the world.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "300",
+      "sourceHash": "e46f105278d45f225536b4a2eb6a9441317d8a631eee38d51db95a19812a8459",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the medicine is not used, the first one is taken again.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "301",
+      "sourceHash": "e5a32d01425d9445761553b96e34309102349ec0408a9393dc28c5f08c154deb",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was also a professional journalist.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "302",
+      "sourceHash": "c241e46c5a7558475f800d7e7036ced9ddc380c21d16ddb985d5215a4053eb70",
+      "targetLanguage": "en",
+      "translatedMeaning": "He gave Himself up for His own sake, and His own hands did their work. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "303",
+      "sourceHash": "ce8ca6bb5a33fecde77a8032371c4a6e962a045b8d1e9239523daa745ef3803a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then, in the fourth day of the month, Jesus Christ appeared to the disciples, 152.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "304",
+      "sourceHash": "8f08d2fafb74e2782021a681703889db1b90e0b6bd20ce5e7ef852abf8b9db0c",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Suddha-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka-Ka.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "305",
+      "sourceHash": "881f7ab18e206b20acf1f7f73b302348036a7165fadf643c7a2630648748b007",
+      "targetLanguage": "en",
+      "translatedMeaning": "Establish boundaries that protect each other 153.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "306",
+      "sourceHash": "463275b1d877c9202b6abf05e26174dbbdcd1efabf34b9e82a22ba00f2aa97f0",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the seers, and these are the seers. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "307",
+      "sourceHash": "3bef5ed81c6de49e5d41db3ae11a2d029977621cb91313e60c4192e9210f6d3f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Kshatriyas established the Kshatriya order of 154.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "308",
+      "sourceHash": "edac28080edc36d1c3869344fcac308690ceab455514366bee80e0d3d8f2b37b",
+      "targetLanguage": "en",
+      "translatedMeaning": "You are what you were created to be. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "309",
+      "sourceHash": "b33374344f291986bada7a400144d5c8019db8cbf03f56fadf7457205b3ffc93",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Dhruva, as true as the Buddha, were Brahmins, 155.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "310",
+      "sourceHash": "4b1dc91e682a9a8b6d39920773ff2fc0110b67c5ffe4a0bdf3d50da9328e0889",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are protective measures in place for those who fail to do so.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "311",
+      "sourceHash": "5a8579102dd2a7b05b9bbae51b55caa12f1da334dc0799433bfbad973ae6387a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The slaves were destroyed, and the earth provided for them 156.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "312",
+      "sourceHash": "e822c6979878df82d80012b20930723655954cec2f1281f78e263c3c5d0a3b41",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vaishnavi and Tanahu are the masters of the art of kinship.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "313",
+      "sourceHash": "248d667809bcc1219703e0c883cb938dc25f56a661f34a621eea5e526b91e6d0",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the seven, and the fluid, and the attendant: 157.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "314",
+      "sourceHash": "c6605b75f46b02e9a042b3c15c3925a7b638dfda82b4b55f8f317f15d1042dcd",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was a Shudra, who had little courage and was a Shudra. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "315",
+      "sourceHash": "9bc4ff461089b71fc43581631169a3f44786c95c002001859fa6d4d60fb2e0be",
+      "targetLanguage": "en",
+      "translatedMeaning": "Their deeds and their religions were revealed to Brahma by the Lord in 158.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "316",
+      "sourceHash": "85f78badbb9022cce88bc18d9b2093697daf1a346ebfbc1c03e35a1f762349c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is the same for the journey that is done in the situation.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "317",
+      "sourceHash": "1b09fb5bb0e40ab86a57282798bc1ca368dc7390fefe1880640a5684f288c080",
+      "targetLanguage": "en",
+      "translatedMeaning": "159 Again, the people rejected him because of his religion.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "318",
+      "sourceHash": "924751bdb69c1dd4c97820714c6cad713cb5b688d4ec5d343612c4b29ef8d0ab",
+      "targetLanguage": "en",
+      "translatedMeaning": "Varna-dharma and jiva-dharma are inseparable from each other.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "319",
+      "sourceHash": "d07e9e846c41c019f28d202a2f133b3a8ff7f2723f449d1d74527fd9054152e8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma Buddha is the same as the Lord 160.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "320",
+      "sourceHash": "41abfd0335f5a2dcba48dd1ae8ff154b3cd5aefff0b364325f5069478089a161",
+      "targetLanguage": "en",
+      "translatedMeaning": "The strength of the Kshatriyas was the strength of the battle.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "321",
+      "sourceHash": "b3feb1a3f03ea476c534d6b1295cfe08e8bdfc48d4d9ae92dcdb6a43386bae3f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma and Danapratigraha in Yajnadhyapana 161.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "322",
+      "sourceHash": "ac2edd6a9e57d042e0e33e8164dcbc3a7d5a2503f334ef6f7971bfd8a4c926d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "He directed the work of the Brahmins.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "323",
+      "sourceHash": "1b3562a77a89283e306328f1124e0f717ebe0f6a822f30a38ef8138038c5b1a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Animal husbandry and trade, agriculture and horticulture 162.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "324",
+      "sourceHash": "e7b56c7a05a00e54b78288da3a919d97627d9e16916fbfcbdc87aaa7a6f10b95",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shilp won the prize of Shaivite Shudra for his lifetime.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "325",
+      "sourceHash": "62d0bf600a08ead341cd5de71589eb28f1fc69576607af51af16f563e67243ea",
+      "targetLanguage": "en",
+      "translatedMeaning": "The common and common karmic Brahma Kshatriya is again 163.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "326",
+      "sourceHash": "02015ef3714e31d2d2c773c0e859d31a3a6b7e132c692c48b731fd71a7877dbe",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yajnadhipada and general principles of charity.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "327",
+      "sourceHash": "ffda8d8283248ff4aeaaae43c521b81982b00299dd98fad7fd669ce9f544d0d9",
+      "targetLanguage": "en",
+      "translatedMeaning": "They gave their lives to each other, 164.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "328",
+      "sourceHash": "48e478c4174c37628490f2bbd334fdf795bf409b308270dab7a97cf01293f516",
+      "targetLanguage": "en",
+      "translatedMeaning": "They have lost their place in the world.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "329",
+      "sourceHash": "d19b715e8b4870ac6a0cf0beb6c6144ea26e264ab4a1ff17b2ba506a592cb786",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the place of remembrance of the two tribes of Prajapati is 165.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "330",
+      "sourceHash": "3d7a81bdd09b32d48eb3a1d787db0369c6bacc1629285e3cdaa92198178d582d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Sthanamandira is the site of the struggle of the Kshatriyas.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "331",
+      "sourceHash": "6f4c734263d02526e3840dc38f2fa95dfc4b60469d6a0f235f52ae0b01e257d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The highest rank of the Vaishyas is 166 for their self-employed.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "332",
+      "sourceHash": "fb0decbb5d1df518e49732b779513142c2f7143eb6cb7679c08f304da384ab07",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gandharva remained in the service of the Shudra caste.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "333",
+      "sourceHash": "c2112734f373537d8532031724c5840d805e950733e597662477b8535fef0cf7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of local characters is 167.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "334",
+      "sourceHash": "2f92ee9c7fd38741b300bd2756d66380fbe25282ef5e6ad070581e7b86d2dfa8",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was of good character and of good character. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "335",
+      "sourceHash": "c5815511d9c8eed90fc8b08e80befaf603a48ec3482239f30f1f03684447c360",
+      "targetLanguage": "en",
+      "translatedMeaning": "The varnas themselves were punished for fear of punishment.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "336",
+      "sourceHash": "7b60a9eb131bc453d583473d196f6dd0e66d9c4e141f4a91ef14972db4e26ace",
+      "targetLanguage": "en",
+      "translatedMeaning": "He then placed the hashramas in the following characters: 168.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "337",
+      "sourceHash": "872d29809d493a7d54660beb852fff5cae002ebc5cd4165a117011fa4b26e030",
+      "targetLanguage": "en",
+      "translatedMeaning": "Homesteaders, Brahmacharis and Vanaprasthas were also present.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "338",
+      "sourceHash": "f3faac56796185dc82944c49938a974b1bd2c58c04587c0f30d8a81aa5ba82d2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The LORD has set up the tabernacles and the tombs as they were before, 169.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "339",
+      "sourceHash": "7b6ce2ebd947a655e80f6bae85b76d5447a84cb4a88756075cfa44aee910b828",
+      "targetLanguage": "en",
+      "translatedMeaning": "Varnakarmas are some of the four elements.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "340",
+      "sourceHash": "6b7a5bb170319f628c887037b763578badc9730d7e7af94bd3d2cf1d0e71f67e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Krittakarma Krittavasa Ashramadubhunjaya 170.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "341",
+      "sourceHash": "f589632ea2dd596daa1d1a1be929a498b1129bf6c5ab6480e7e6cdfd8f7f707b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma founded the ashrams of Bhramatama.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "342",
+      "sourceHash": "65124588037839a30c5eedc84ddfa51d569fa6e36b58c9db75cbbeaaa64f2255",
+      "targetLanguage": "en",
+      "translatedMeaning": "In particular, their Brahma Dharma is spoken in 171.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "343",
+      "sourceHash": "4fff10c0d0f6703352be393cbd22857c62329f4bd1b18dde80bb87ecdd36f91a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The exodus and their journey into Yemen. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "344",
+      "sourceHash": "59a04fcb1a3c0a23798c7e2358af0bb382d4ad3d9dbcd8f053abc681bcd41627",
+      "targetLanguage": "en",
+      "translatedMeaning": "Chaturvarnika: Formerly Grihasya Ashram is located at 172.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "345",
+      "sourceHash": "a09c7b8419309e2e8010fba41c8af8ea92340d83de91039bac19c54df247431e",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are three types of labor and professionalism.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "346",
+      "sourceHash": "02d43efa8f6b81e1f8feaaca29a6dc3722345abd773aeba5a72e3055a1b7d39b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rules of speech and fasting are 173.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "347",
+      "sourceHash": "d45b2a4150a5da66b5427476dcd3a175da85596baa8f8c12e0ac132ecc5870be",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people of Darragnaya and Jathis are the people of Shraddha. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "348",
+      "sourceHash": "6aee7b5fc5d8917579c88462392687b3de805cf5674ba91cdb3a3ac25a0363eb",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the Samasad Dharma Samagraha of the Household: 174.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "349",
+      "sourceHash": "7c3859a663e87a538ea83283386f69940f278470af52c55df9fe4918c0b01e5d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dandi and Mekhli are vegetarian and non-vegetarian.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "350",
+      "sourceHash": "a2222d333a5ca3e6da652f06d388122034559438a603c063d469d09b32996393",
+      "targetLanguage": "en",
+      "translatedMeaning": "Guru Shushushu Bhakishya student Brahmacharin 175.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "351",
+      "sourceHash": "919832682fa133ca8cba37a4b038ef9e9d1dc8737e56908df9cb4277acdddeeb",
+      "targetLanguage": "en",
+      "translatedMeaning": "The leaves of the chirp are the main fruit of the sorghum.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "352",
+      "sourceHash": "262e74a2327180733652eabcf376485e8bad8154bc2a80d518d0d8099cf612a8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Standing and walking in the evening, and the inhabitants of the homelands, 176.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "353",
+      "sourceHash": "a9472801d754f88b974432dcfcf39f931382225f441e6e045b35d8cddf90abe9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Poor people are afraid and defecate.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "354",
+      "sourceHash": "b14cc656f19f1d189aee9f60a698fba43bbe387a8cd84abf75fe6b9e22e726c4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Forgiveness for the unrighteous, for the pitiful, and for the unrighteous.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "355",
+      "sourceHash": "d189cca408afe339c4e1e6ea0774daec19639238bc6c2d9bf12647879aa15ae5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Listening to the Guru, listening to the truth, and remembering the tenth.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "356",
+      "sourceHash": "083450f06104332fa3b2cad6843b8f0479da5e9698280d54784844986be24e22",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhamma of the Millions: Proto: Swayambhuva 178.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "357",
+      "sourceHash": "d6d81371cf55bab23cbeb046e9da7be2583ad708bea62ef09c94fa333492ee59",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhiksha-vratas and Panchatra-bhaktas and Veda-vratas.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "358",
+      "sourceHash": "8636ee991994376fcb6002fc7dc3174409be4fcac197c12fdf2173dc54d4a70b",
+      "targetLanguage": "en",
+      "translatedMeaning": "He established them in their place and in their stead in 179.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "359",
+      "sourceHash": "77b2f905eba366a0181ad7cedaa3a79aeb13da3967d1bf8c68ae56293d1af3c8",
+      "targetLanguage": "en",
+      "translatedMeaning": "There were eighty-eight hundred sages and eighty-two seers.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "360",
+      "sourceHash": "9fd291c13738b7e1bb83333c0825617261d1541fbd45734c482d3c699a913276",
+      "targetLanguage": "en",
+      "translatedMeaning": "Remember that the place where they stayed was Guruvayur 180.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "361",
+      "sourceHash": "ada7a67bc0f80f5f23134e8de1dc83fa3d0a73c531f9a0df43516e95616ac584",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seven years are the same as the days of remembrance.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "362",
+      "sourceHash": "74983ea0b34b2be060b6e58553762b2e8ae5bfe6ddac3003ebbb9ae053c38c8d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Brahmins of the Trustees of the House of Prajapati lost 181.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "363",
+      "sourceHash": "ffbf49f36027d39414462cae8200f5e504e653dfd58d6209c4c43f62df1e6707",
+      "targetLanguage": "en",
+      "translatedMeaning": "The place of yoginam does not exist without tanajit.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "364",
+      "sourceHash": "cc3990b36d0de94aa2bd7eb252e179585913ae310a443a5f4f5322a0cc6017c3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Brahma Sthanas are located at Sthanayashrama 182.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "365",
+      "sourceHash": "31aba1fa528f2738659c977cfa895edce8b730988008eb7a9d9e79f351b31556",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the four sects were made into gods.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "366",
+      "sourceHash": "46eca3d5d8d79e2cb9d61897c5600772fa52a8ba71e8753a5c1d65d2f4bb1665",
+      "targetLanguage": "en",
+      "translatedMeaning": "Panthana: Fathers are remembered and remembered, and they are 183.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "367",
+      "sourceHash": "46501b60bba023280f09d15560b183528546b004bf17944274b1859363bb13d2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahmanism was the beginning and the end of democracy.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "368",
+      "sourceHash": "ef335c712775fdf8b1813dcbeaa3dadd728d8715dd3c10a8b0c403835e3778f6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Devotees remember their doors and windows.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "369",
+      "sourceHash": "f1c4d60e30c31406357c4c64ca6dc1c54bc9a24e91442d09f99cac73a1cbd7ad",
+      "targetLanguage": "en",
+      "translatedMeaning": "Similarly, the Moon Gate of Pitruyana is 184.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "370",
+      "sourceHash": "3ac811194f3bf1ee42fdffcd66b178974e234c9e18a4587fea7a2a663ff230ea",
+      "targetLanguage": "en",
+      "translatedMeaning": "And then for the entry of the varnas and the ashrams. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "371",
+      "sourceHash": "89bdf341c5fdb43a491e688948dd28de18c0cc2f3e4dc6136fdab3ed4bf9edb3",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the population did not increase, the Varna Dharmasikas were 185.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "372",
+      "sourceHash": "bb06fb34b95a6677bf136149d42c8a4ff51d817f208bdec06f0fade35c62ecdb",
+      "targetLanguage": "en",
+      "translatedMeaning": "More than this, men are creatures created in their own righteousness. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "373",
+      "sourceHash": "0fe2d09f19a1c4d0d737b88e126f29fb4fffe0a9ac485833755b1837170416d5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Spirit dwells in the body and the Spirit dwells in the body.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "374",
+      "sourceHash": "bed765cd885bc17a97d17875ea4d836c769eddd4a95d9f93ed33b998a6ab02d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "In this age of wisdom, you will have the middle of the world. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "375",
+      "sourceHash": "ee28f6426e25fafe05a3ef89b082c025413336fe9b9aeced0cc301c34c6a9e94",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are more than that, and there are 187 nations to be created. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "376",
+      "sourceHash": "c13237ceebd41b2a5c3477a22e50c56ace7ef7a885c1b887331631c2e62403cb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the people who were born of the seed of Satan suffered, and the LORD created them. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "377",
+      "sourceHash": "2f921f9f11eb60dc4833c8ea7bbb7151554a5d286f7a1936b18140efea2b2537",
+      "targetLanguage": "en",
+      "translatedMeaning": "Charitable Endowments and Words and Words: 188.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "378",
+      "sourceHash": "a1d425f9454e0290e907d2b1b30a80a62031e78819742919f2351a767e6a3cff",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Lord and the people living in His Father's house believed in Him. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "379",
+      "sourceHash": "565bcc1fbb388e138ca8686073a4269b8bf26533a80fca1523e7fcacab09b4bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of people who grew up in Jeremiah by religion according to the times was 189.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "380",
+      "sourceHash": "a15756b283047e377b2fa2552195749992bc9a91337700a91873648a815397d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "When it appears, it is the Lord Himself in the creation. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "381",
+      "sourceHash": "1823b6f19081cf50b36855f372744cbe4475ebd8a620f98c1c6c4134109b8a52",
+      "targetLanguage": "en",
+      "translatedMeaning": "Abhidhya Praja Brahma Nanavira: Self-Help 190.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "382",
+      "sourceHash": "3e832eaa7790390c7ee3786caf6f09de14fbe8a7bc3e655d559ff746a7dbcafe",
+      "targetLanguage": "en",
+      "translatedMeaning": "The former thing I told you about was that I had married a woman. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "383",
+      "sourceHash": "d118be67a99d949a6c8f02cf29a4dd5507cf96d9c4296353fb7a7bcf6da899d9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kalpathy is a mythological people who lived to be 191 years old.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "384",
+      "sourceHash": "fdd9dc927a622ae4742f3a4372dc68a8e31312e3a6206e66eb8b9691125c6e66",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is possible for the mind to be connected to the mind. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "385",
+      "sourceHash": "f6070d0a9688d183ad8ae63188f48a4654ffbc4af101bd062dd1720cbcc1f7d5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The youngest with the highest rank is 192.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "386",
+      "sourceHash": "9c91d88342bf1e5c36eb3b6b62c42162408ffe8775ac39fa6204a014341672d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the generations that were known, and the generations that were before them. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "387",
+      "sourceHash": "4ed9a41eaba84131567565124d8d6f6bfa5cdd9026950ab7c85b90ca79ea76bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Skilled in the field of kandairaksha: 193.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "388",
+      "sourceHash": "51c194d3d0221274534c7cf443b20cddee265a173e960502cf491ad818d54073",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fruit of that fruit was evil, and the fruit of that fruit was evil. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "389",
+      "sourceHash": "4f142d5f5555f0ca7ffd8e023a5087937ee5ee2240f0d2439d7eb6bd8fdafe05",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who lived in Devasura's father's house were the people of Yakshagirgandhar, 194.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "390",
+      "sourceHash": "eac5382cd201b779ac7b0ebc2846390fb84946d5a43ef7ea314eeb6076443906",
+      "targetLanguage": "en",
+      "translatedMeaning": "The demons are animals and birds, just like the devil.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "391",
+      "sourceHash": "ee07ec271e1a98ed80dc3a4be56685c52aae979ef9f1bad8360b822eab681e93",
+      "targetLanguage": "en",
+      "translatedMeaning": "All things are made perfect, just as the trees are made perfect. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "392",
+      "sourceHash": "cb52a113a51a95c8ad2e3889ffbe5410653bd64373788c08914bce3897c197a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The production of species and information for food is 195.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "393",
+      "sourceHash": "ea93aa17f451c67dbd831ef75ade89b1539f4cb6cedd32db2370ba1ace79c46b",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the description of the people's wisdom in the Second Covenant on the east of the great wind that blew in Sri Brahma 7.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

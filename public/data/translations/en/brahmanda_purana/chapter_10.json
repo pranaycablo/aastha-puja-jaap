@@ -1,0 +1,1794 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_10",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "e807a4658664496a9515682f9b6040d45e16598ee96fc1a1688ea4a21128042f",
+  "verseCount": 178,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:28:58.983988Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c9ec7fdc3eaf73b8c0789674c4da08d26128e9c7193d162b75f639b16a7a7cdd",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is a great thing that you did not ask for this.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "9a7ed90d31c6d4b55bc6382bac4613f662d0dddb1b7503293f0e572a5061e571",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mahadev with the sages seeking Rudra.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2b47033d60d86a0b593c5bbc9250c3b875553e4df492aabce4da92d2b2b71242",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am the Creator of the universe.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "bcfed11c2ef92aa0ac29d118cbed229bb379fb68b30586c63336eb16572319cc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The names of the feet that are extended are the same as the names of the feet.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "e82982fe689c4804d03d210154e1bd21399884b52c88b6e2002d695713ad154e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wives were born to Mahadeva from Sutanba.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "a7175adebf1931cb672d4637e12139b5c78e6b199bbf61197a55924927ba94b5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ask what you want, and what you want. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "5b62c8ded921c0c5b13f05cf3675981ec3cd0601eded0668e3d476e3c99b118a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Lord is the Creator and the Spirit is the source of all good.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "c9bbb3ca68dbc931cd2a2a55d75dea7df442152ce1b61044d63b4ea9d7de0e5f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pradura Sittatanka's son was blue-haired.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "b001f0b793449e5a8cf02974850c71ed89ca7efeefcea75f3fde209dbe9e1d3d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sound of the roar was loud and uncontrollable.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "24542aa6e44c3fffa0ac8b71b321b66ea586d44d890d7e5af1769fc3fc835e2f",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Kumar saw her crying, he suddenly turned blue.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "2d81b234a7e13133b052942e9fba93829ff4b5beef3b5ae3d15381748a1a1a50",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the sun came up, Brahma answered him.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "3d63d179a50848c1e091394baff6bd3313d3fe45424d430b950112a714e802fb",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am your father, and you are my first name.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "8d0620a826066a77f548153e54aaa3aa563aad00c274cd7cdb66d3735c0f1efb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rudrasam is the name of the god Rudrasam.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "2d81b234a7e13133b052942e9fba93829ff4b5beef3b5ae3d15381748a1a1a50",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the sun came up, Brahma answered him.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "e9879efbd9fc312159b6a106168bf6c1c7f14c3ee69eea80ca6031f37370b95b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nam Dehi II is thus Swayambhu.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "dd3f03cd1db26fef958b98c6d344856e74c7da71fcf9f11b577c91a1e9949874",
+      "targetLanguage": "en",
+      "translatedMeaning": "For as you are, you are the name of God; you are the name of the Son of God. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "b3fa7747b2289ed23ae4f6166adb16fec8e39e6c7bbd7c819e46c14739c53555",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Brahma heard her cry, he replied, \"Yes.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "1ddeef65a175b4b2740904e944c388c8e86af0cc559b95c157feeefb07b25b56",
+      "targetLanguage": "en",
+      "translatedMeaning": "The third is the name of the body.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "4c6df4a314874636268c6b3d993a9031abaabd58a30e1d8440a68185c95fd0f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "As for me, I am called by the name of God, and I am called by the name of God. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "b3fa7747b2289ed23ae4f6166adb16fec8e39e6c7bbd7c819e46c14739c53555",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Brahma heard her cry, he replied, \"Yes.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "7718b2e70f3f32d1090601df4789f10c89673bd46fa72fa792742d6faf62479b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fourth is the name of the body.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "c1f232981603672c6b138e3ffbcf6a8752bb7bce1e1b5566ec287ec75fd08046",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jesus is the name of God, which is the Son of God.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "0069153686810a95d7e9d93485b3261403636112b855fdda19a7529735b3d0f0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma cried and asked her again.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "2e5f7c0957c94464a676274fa77609c1287371bcfa646ef944faaaa0b5df8c84",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fifth name says, \"Every man his own name.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "94649b7420c43d462f050dd941d4ef09979df7af6947f6a2cab01076c84ea018",
+      "targetLanguage": "en",
+      "translatedMeaning": "For the animals, you are the guardian, and you are the guardian.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "0069153686810a95d7e9d93485b3261403636112b855fdda19a7529735b3d0f0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma cried and asked her again.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "3c616c7fc777557acb57921d693bf013401ae05fd3e90b4d86ec84d871193901",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sixth is the name of the body, which is the answer to it.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "e4ecee5cab98e181d51e236d541a17abfcd9ae986daeb7ec1a58bc334c300df5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhima is the name of the god, which is called Rudra.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "0069153686810a95d7e9d93485b3261403636112b855fdda19a7529735b3d0f0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma cried and asked her again.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "f4bcc7d01b020d961c22c7b6f1498c613a367e7b5ea7d092d6c068f6d3e00918",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the seventh Dehi, the name is Pratyusha.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "911494de87bc7b8b0691ba84d7aa9761f8cd08371257b50c2d93da30e7162e4e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Every one who is sick is called by the name of God, which is called the Son of God.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "f696c7baeae2e072c9ff74815e794eab9bf4f318098c58e729924507679664e5",
+      "targetLanguage": "en",
+      "translatedMeaning": "He cried and said to him, \"I am the son of Marodirita.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "1ccf651a018e79a8a7524974690db6df9e22fd1a784315ec72ee8bbbba21b4e0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Give me your name, and I will give you your name again. \"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "d66e2aecc8f4aaf48ebe5805d465ff5396d1d5565c0afbfd94c9fde1a942aed6",
+      "targetLanguage": "en",
+      "translatedMeaning": "You are Mahadevan, that is, Viram.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "e00f715b2fa930f49f2c2d5c97dbe0f1770a24638ae46f2e80d4f56a46d8785b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, the names of the four worlds are blue.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "86ae45c5f99a6c3bc8f12bad9e974df58b03ba8bc44330eeadb0aa53edbfd2f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "These places are referred to by the name of Prova.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "eb5d74f627ce2e5b571fc62c4e27344301cf7474c5fa682fafe845a6310edc14",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when he had said this, he called them by their names, \"Lord.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "52524cf41bc5ef1f97d3ca872dbb30964aa9b88f6893d42cab27e8f6ea5d4dd5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sun, the water, the air, and the sky.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "30e594929286023c9c684758a4754a24907b39c2a6221fa0d265123478998de6",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was followed by Deekshita Brahmana Chandra.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "29e35b0528ab0dac10a5c235beb52359ac7ef14f5399b121d40bef5f0879dc5e",
+      "targetLanguage": "en",
+      "translatedMeaning": "They worshiped and saluted and saluted him.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "07c963f3bbd49f48bba662a3c094ea7c7dd9fbab7f2a45862d9cb338c0063f60",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was then rediscovered by Brahma Kumar.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "74353dd393c07cf0f5c4bc8300e8ede5141b02ee139a5ea67c36ae9a8a74a75a",
+      "targetLanguage": "en",
+      "translatedMeaning": "If they say the same thing as I said before.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "156ee1e98ff98c259b0cdf17f79296a652850f02e541d8bf3f9e7a97d6748e77",
+      "targetLanguage": "en",
+      "translatedMeaning": "They were the first to be named by the same name.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "8cdda9063871822c11240cebef0aeb6e35cc09dbe693945405f8dc5fc06ed7f1",
+      "targetLanguage": "en",
+      "translatedMeaning": "That is, what he said and what he said will be revealed to you.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "57311118346aedaed4f6fd8c5e6c5580c436704480348afd13ef317c9325151e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vivesh remembered that day and that day.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "a7e1a046a84a97140a1caab099b7abedf24054f75c97f68118bfb81904e28a32",
+      "targetLanguage": "en",
+      "translatedMeaning": "The next day and the next day, the ban was lifted.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "0c60e8728a1e941eb6b6de94e16b472eb4fa54fa59dddb9bd8e6bccae1eda78b",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is hope, and there is hope.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "d27847cce0e09aafb4c49782770686ad66c6078a9ad61209381e0d7913dda14b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, do not spend your days in the sun, but be clean always.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "4c6ef55f605cfe1fcb5f1f67f13d1d45812409046f609b11e737d0abff85547c",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the past, Rudra is suspected by Vipra.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "d5a5856a13835f47ce938f30d591e71eb346507d7082b5a1d255052105d2788a",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the middle of the night, Hupasina was taken by the Samaritans.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "552f93fa7452cf5c72bd6c2ab4a548acfc46643b08bac8700456a01e0382c655",
+      "targetLanguage": "en",
+      "translatedMeaning": "Udyans stand in the middle of the day and Yajuswatha in the afternoon.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "e65c3a67ce9144c35b5291e0dec0c9162c3e84ce9cb7201925b28bfddcbaf9fb",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the evening of Samvatapara, Rudra thinks in order.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "05385e3cb6c17f65bdf6740a52043cc855c50089d665b15b2d735ccd703f9fa1",
+      "targetLanguage": "en",
+      "translatedMeaning": "From there, it is both external and external.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "1bfb43f335030b7cfd1ee1eeeac7317e1f5f529fde13b9478890de414828ef32",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rudra did not tell me everything.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "c27339b0772db5df3a79548fe8ba5df23fbd0d07685e8f0762104c0a466210ea",
+      "targetLanguage": "en",
+      "translatedMeaning": "Similarly, the two deities involved are Rudrasthana.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "dd1e9c4781e82de6170b46bd83887bc559444e1edc4c0b479a15849d6b41e06a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then he said to him, \"Behold, Brahma has made him a blue God.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "6684ce35b470591df95a8db0117ccd386e55103413b2154603987026badf2c6c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Secondly, I must say that they are.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "472b654e44e09dc4347d9ae03cc25b148a752d9229ce4128b5d7385c112bc686",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, the second one will be called Tanur.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "a3ac8c0a9966359f6736961b7515d01eac6591bce0d73e96636cd44135c61f30",
+      "targetLanguage": "en",
+      "translatedMeaning": "That's why you're the funniest person in his / her life.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "ad67ca84c416c6898222d9dd21c321c280882600943374becd379bfd3cbaf026",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will remember everything that happened to you.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "3c43377f8a2fb3bcf9d689e94c30cb027eb0518f667c0fe6c758a834171398b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Because the demons are afraid of you.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "f81b81141983055df7c2fa58f3bb17d4958fcbafdebef20e5cf0bc258e420627",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will feel like a ghost when you feel like it.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "58b0115a671e57ff3849bf0edffd9c04d0d3b53fa16e64a05e2dca719f784065",
+      "targetLanguage": "en",
+      "translatedMeaning": "There was no one who could see the man or the woman.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "0609a378cdaac77c82d352246a9caf23f3f12977d7a76468e46eaf4c0fbed12a",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no sexual intercourse between two people.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "557af57611277774091ae16122c18d4d4edd60519d5fa54eea6378990cc05c95",
+      "targetLanguage": "en",
+      "translatedMeaning": "Neither have they been identified, carried, or located.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "fe8ff635e57194fca05cfa2057a319a77f16d8e1054643e2c7d3473fd791ff33",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the middle of the meal he was drunk, and the elders remembered him.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "69df18ca99278666b5fa1eb22cc6d80fe50c9298551c49b7d17200b4e1d693e4",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is a great deal of confusion, and a great deal of confusion, and a great deal of confusion.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "bcbc7b69c4b10412cd63668ebe70ca22171e0da57d764baacce6a65eba2dc003",
+      "targetLanguage": "en",
+      "translatedMeaning": "Your vagina does the same thing as the ocean.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "2cac1f7636881790d38beebd3d10c4a5a9c8c22abbc6efad6c8c87b9207f42b7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who live in the middle of the country will come to you and take refuge in the sea.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "f667d4a069f459749c2a59c2728b54c5c4d8a72290e1c14b3ddffbc928c6a840",
+      "targetLanguage": "en",
+      "translatedMeaning": "They do not go out to the sea, but they go out to the sea.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "e7e2a4b2cbc30a001bd0ff406554b68c9182848e8720b752a43e5507c9cf0f96",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no such thing as bhavo devo, which is like that.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "86d10b28ba8a44e533a336bd20b885cea255719eed29c431ba96f1052cd6fe52",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then, after this, Brahma Kumar was made blue.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "46176388da3b50ab0a041e85dabb987cab718148bdd657482c0dc350b68ed231",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sharvati said to him, \"I am afraid.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "285f4716732454a10e526fbd3b31c15b25aac01d1c4d934c71123e2c4d57f2a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "You should name it after its topography.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "0fb9676f50835f85d214925d299e9647cd4af54c6ef4643c3a8214a3c4ed7b4c",
+      "targetLanguage": "en",
+      "translatedMeaning": "That is, whatever position was found in his body.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "e15ea1e75ed14c1323f9540630ae7179c13acb718d418cb4d63d428e900f99a1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vivaśa then called the earth Sharva.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "92f2a07bf8831ced06cede2c907d6313ff05e284c47de02ef3ba0c2df20bfaee",
+      "targetLanguage": "en",
+      "translatedMeaning": "The best way to do this is with urine and urine.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "07edc106a890240bcd786c5eeb5cb7cdbe7c9e86c0a3b45981c52ae295bcb192",
+      "targetLanguage": "en",
+      "translatedMeaning": "Don't go to the toilet or clean the road.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "367c32e4511e6ee540dd85a6c38add94f7150a0d6656cdcc560fb0eaebbc5323",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the head is turned, the innermost part is covered with grass.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "a6d6c7322c695cecd90e2ebe58c02c53dbb483661a337f4304afa4a8775cf057",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus, what is left is not the same as what is left of the earth.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "86d10b28ba8a44e533a336bd20b885cea255719eed29c431ba96f1052cd6fe52",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then, after this, Brahma Kumar was made blue.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "f85854f9150589c72b91c10bdbec0711019c0da130bf6a6f7d4c28f2b9823040",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fourth name of the prophet Jesus is called me.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "5164a51937aa0693ea24df92bda1e761a07d772b1935f7f66aa2e1e5a0b727c9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fourth quarter is called Vayu.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "e474e84d7a03482edbf4561553c1b7a57d81595e4bf07bebbfba0a520014a4b3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Five people were killed in the incident.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "8dafa971135e97cfe914ce3d3604f4e610ce9cd895e124ef9c52f67f289666f7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vivesh was killed by his fellow soldiers.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "308522bd3929500171a5b2351b52b0f3c30860abc8a11c360a8d5cb9367442d4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sky is the sky, and the sky is the sky.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "7c43ee7c35ade6ac4dc32e1311247554b6fd5b8db2ffe2814f7a1f3e03688eec",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yajn ̣ a ̄ ya ̄ rva ̄ ya ̄ rya ̄ ya ̄ rya ̄ ya ̄ rya ̄ ya ̄ rya ̄ ya ̄ rya ̄ ya ̄ rya ̄ rya ̄ ya ̄ rya ̄ ya ̄ rya ̄ rya ̄ ya ̄ rya ̄ rya ̄ ya ̄ rya ̄ rya ̄ ya ̄ rya ̄ rya ̄ rya ̄ rya ̄ rya ̄ rya ̄ rya ̄ rya ̄ rya ̄ rya ̄ rya ̄.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "7e899e251af44d699e489b836933c21ee04073b92613f9cb5992cb0f10855c8e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The same Mahesh is called Naivadeva.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "f2f336207e48545f270d985b2255610fbf514ccc77ec6234e2c99c2301d28915",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then Brahma called him Dhumramisvara, his god.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "4a8b711f58b0d58feffe52656f63d7e1a7c85fdca7a9757074cb3ceae559bc99",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am the fifth among the beasts of the field.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "1c8354c01ebee0ede0bba6dfca3eac682beb011ef6027fed506f43e8f3d528d5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Panchami is the fifth month of the year when Tanurnam was burnt to death.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "147fa2a28b618dedaa303edf8af78df3b9439e29663408cbdb349cfaac4ecc91",
+      "targetLanguage": "en",
+      "translatedMeaning": "It was a very hot day.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "e78932a88c08c6c37cd4ad7292467b788b2d2385c4414b473323e4d37eb059ae",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Vivais arrived, the priest gave him the certificate of victory.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "a03fd229ee03719261a80ad8a006657abf86317a462e5c66001a45caf8991801",
+      "targetLanguage": "en",
+      "translatedMeaning": "For he is the fire, and the beast, and the beast that overcomes.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "ec9bda4cf7dfccbf9091060240303ed44075ed4b79c33e7ace95633ed28bd31d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The result is called a tanur.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "1090a5b8f3e7aa20a6fc7ed7fdece97379ec5e38daf15315243ff6c384408167",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no need to worry or worry about it.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "5a72605bd6ea839b2fcdcb42b5491a4ca1b2dea45810838c1f25ddadad7cf5a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do not disturb the peace between the two.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "33387462beec6c28b2aef99dbc6008b5afe33e6401f84c8688b180aaf5a619c0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nainam is Pashupatinath Dev and Yuddha.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "d7f276750fb78d12e00d1d29203a7e2ca2500fdc249eab1c19b39dfd8cb3faf4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then he said, \"Then Abraham called his god White Pingal.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "f4849ea4056734e45079061fc2b49e9135f92aeb4020c36296535645f776960d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sixth name I have given to you, because I am afraid of you, says the Lord.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "8e9c52f83048c38602a190021ba7bc4b027b1b9d07ce4c6811baeaacbcd01c19",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sky will be the sixth from His Name.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "e6baee07b5269886e723b3757d6463f6d76d41d40638ff7ec98c60fc1cca3012",
+      "targetLanguage": "en",
+      "translatedMeaning": "It seems that the hole is in his body.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "4ce5cd8f76da30c2f73f859fb0029c0d49a393876b316a150e67d129bb2a178e",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Vivesh gave him the space, Bhima asked him to leave.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "c11fd5776e9051719ba8b3129ad3e4abce0f02f19edafd00b999b2d87d4acaea",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sometimes the sky is filled with the presence of gods.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "bcdc6f32e07df63b23ae4f4a6a767aae23423a3f5cd5661b9f72c2d92c34f67f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do not eat or drink alcohol.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "3a15e6139d1ec686d73742dcbb3b28b0f22d5d9432186c21a09828eeeebca4f1",
+      "targetLanguage": "en",
+      "translatedMeaning": "There was no sexual intercourse or sexual intercourse.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "267d34d00297c5119873986cc873de79e1f5d96c6cf43bbdda4b8d0417783be1",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no god like Him who died in Bhima.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "6a311edd667caeffc4f1a2892af58d120116f25381d4e77a841f1f23c9b7cb36",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then he said to him, \"Behold, the Lord is my God and my strength.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "5a9be34e496aba34178ae3851303224258b567c62b07825982e39358f54a235e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seventh is this: \"I am your Lord.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "1e93a3e16816f4d53675dc239bb9d01db1c457c6187bc08f629204ab07309b37",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is called by the name of the Son of Man, and is called by the name of the Son of Man.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "07d1c166d6b9261cec9cf564c02cb20495d2ab72e7d55942ce8f013ac7a9444a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The body is the same as the consciousness, which is free.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "97e3cd25c5364c6d1503f9dc0236950e2d1a97721351d5c8a2f0629250b4097b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Brahmin was Somayaji, as was Vivesh Dixit.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "a1e97d268b5575ea9e4875ce7a33019805ae30aefaf29cfe17ed84ccd4b12276",
+      "targetLanguage": "en",
+      "translatedMeaning": "At that time, Vipra Ugro Devastu Dikshita was remembered.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "4831cc66d5e1af5e088492c48a6ffa01761c86dec941a61f4347d4047f45ccec",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will give thanks to him who sent me.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "db74d834d3b054d5bb963b6824c07c138383d454ea477b9aeaf03e176f5f0c86",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whoever commits the sin of righteousness, it is he who commits it.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "f1bc93b03493671f4d3e1244afb13b9c71204c79f7716aede2b8990e279e9cba",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the same as the two-faced Devasthanam.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "fb1efea8e546b8289a50aea9ecd831ee9f4290cf1e6c59bf8f4a77879101b808",
+      "targetLanguage": "en",
+      "translatedMeaning": "After this, Brahma gave him the god Bhaskara.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "6005b7bb08dd530fbf2c357ccf731ff3a6a64682a346545996cdde679251b394",
+      "targetLanguage": "en",
+      "translatedMeaning": "The eighth name is that which says, \"I am the Lord.\"",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "1b89ce9efbbdc03a387851281bccade658bb007dfd6cf03485f23f4af56ab3d0",
+      "targetLanguage": "en",
+      "translatedMeaning": "In His name are the heavens and the earth, and the moon is His.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "02b86788d4c8e487ea367b8cf1b10a6a3fbd4b8a62dcac48476158bbed784629",
+      "targetLanguage": "en",
+      "translatedMeaning": "That is why he was a great leader.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "6f8dbae42578fa1c5de739bc85e9933a5dd9b4ed09b2f2dcf0b0b271e4300e12",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vivesh Thachandram was born to Mahadev and Shashi.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "b1f712ef10337d38d924eb06695b9411de2eb0cf69c26f222d47e6b71c733ee5",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is believed that Mahadev was the moon.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "dcd204bac1868bc739b552a6df1a3c44d9379e013ebdc1711439ccc9390c223f",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the new moon, there are no trees or shrubs, nor are there any herbs or herbs.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "2e584c0ae0f236fd00d0f7b012f2b631f1f722c605dc09ce60f0e58f7e82f7d6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mahadev remembered the spirit of Soma.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "4ea297eccd4bb6d2bc3b7b56fdbb6f3bd38176a4dbbac35696024d1d15d71390",
+      "targetLanguage": "en",
+      "translatedMeaning": "And it goes on and on and on and on and on and on and on and on and on.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "87283471f15feb11fac73178bd32b8168d009796a59c778e70bc63fb5d2be860",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is not that the Mahadev and the Vedas should come to the Lord.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "00e012c8b556661c129af200cd14767fbb68b1b5e018f13497edc289e4e2d44e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people are not gods but the moon.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "8c8ac970df7d63a374a0f6b783717327b64a8ad7f08f0127ef9839135cefb965",
+      "targetLanguage": "en",
+      "translatedMeaning": "At the end of one night, the sun shines with the moon.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "956bb1ee50da966f5c4a167a448992489f13354e3f35445a55dfbc506fa23f40",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the new moon, it should always be there.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "7ec45b4ec563a4b1366eafe3119fafd9598557e466803a54f60f1b062e279862",
+      "targetLanguage": "en",
+      "translatedMeaning": "All of Rudra's works are in Tanubirnam.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "f3137441c68d6991bb94f03a66a100990539af161693330437e505e41f6db37a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rudra is the sunrise of the sun alone.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "537dc7c747dd1af781281c3b90cdf735e62c0bbbe852672c0cb3d65e72f03679",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who have eyes are those who see through the light of the sun.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "626eff05fba2f680e30ce6e352c2c38d88256207ab3fa6d57d7ef497b0af2ff9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rudra, who had a free spirit, drank and began to drink.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "13ee952e0ae967dcc9e6604bd094e4c523b28837a973c0c7367c65c802234fb2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Today's drink is vegetarian and non-vegetarian.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "679650dce1abc39c00d2affd10a2de57b824bc74ebf5cc9ad598dc28220206ec",
+      "targetLanguage": "en",
+      "translatedMeaning": "When she is naked, she is seen by the whole body.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "76c8e4ef2d90ca808075f184ac9f5a9bbd3a21720623bc3853e22d5711d1c1c4",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the people were filled with the glory of God.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "22af27ae49d39db4f3f616f81acb01f4078f30d74856d9488d41ac23f28d8958",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earthly people are the same as the earthly people.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "41b29b13d6f242d108103a108685dded01415b7b1bd246131427fa6b837216b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Which are located in the bodies of the living entities of the demons.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "20c065eaad2dda8873bc8536cc7bb3eb63c002ea44600510f27bac9f905fa841",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vatatma ̄ mi ̄ means spirit soul, that life is called jiva ̄ n ̣ i ̄.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "3e75232f816f7b8cbe256eef608481a579afcd7e5426189c8bea4e8e6c5662d9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Drinks are digested by the stomach of ghosts.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "b6384a1f95cb91289833917745b30d1dd009497ea55558407e8bbe364c47337a",
+      "targetLanguage": "en",
+      "translatedMeaning": "For Tanu, Pasupati is his cook's fire.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "41c1adf0f550ded8251d122c99a5239b478a1449b333621f1af2e1b6ac32c67a",
+      "targetLanguage": "en",
+      "translatedMeaning": "That is, it is as if the sun were within the sun.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "66ebce76274a8debfc1555f612ba6df9a8cac9ed15226319b933bea1177ffafd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhima is also known as Bhima for the transmission of air.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "18b6519f082f3f0854bea0895493416f949106c152cf4645f5020a3e4917602e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The position of the Vaithana is that of the Brahmanical.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "1ce519a05db374b0ce120fabea57f90779edfb68963db4f59890a6642bb73d2b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Tanurugratmika remembers Tenogro Dikshita.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "146",
+      "sourceHash": "6c23bf03e3a6a245f6ed6505a5076345a582366b5592a1fde3203cc1ae30c4e5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The resolution was adopted by his republican assembly.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "147",
+      "sourceHash": "25e92510e037954b11118eadddea8e3de6c3c9e9ff126869feeb81efcda03c16",
+      "targetLanguage": "en",
+      "translatedMeaning": "That Tanurmanasi was among his lunar creatures.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "148",
+      "sourceHash": "32dafb4c90d12f04be96308a4c70bbb7be0fc748ffd4545d5b085dc0402926fb",
+      "targetLanguage": "en",
+      "translatedMeaning": "What happens next is what happens again and again.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "149",
+      "sourceHash": "f7c9f8a0ac9c13d3676f0b9130143eaf37a3be52bff693099c9cfceefdefbbaf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Drink, and be wise, and with your fathers as you go.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "150",
+      "sourceHash": "9d6d063ae7a4fd2e1f5be333a5696bc69e86872ae04fc611d439dbe2c8da29c3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mahadev remembered the deceased's mother, the moon.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "151",
+      "sourceHash": "9d05d14cc0b04432d10bb5ffbe1593c1e5b7ef78788ad800d53b79d4098f559e",
+      "targetLanguage": "en",
+      "translatedMeaning": "His first name was Tanu Roudri.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "152",
+      "sourceHash": "1b9aa29271c63a15f3f7409d07323f2d6b0f652d80bbd799d9ab515075969e9d",
+      "targetLanguage": "en",
+      "translatedMeaning": "His wife Suvarchala bore him a son and a daughter.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "153",
+      "sourceHash": "9f240dc1f2664d472aed070afc3eec0f9e608d88ec16b832641372b2dcdf9b61",
+      "targetLanguage": "en",
+      "translatedMeaning": "The second thing you remember is your name.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "154",
+      "sourceHash": "44db981f5c78a8d9295fc8d84298e45fc573580740a591512b7cc6bb4e6dcf72",
+      "targetLanguage": "en",
+      "translatedMeaning": "He remembered his mother-in-law, his wife, and his sons.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "155",
+      "sourceHash": "0497c2acbeb263a05e083d741d465164d5140a171ad6e3de196cea9dbf19f362",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earth remembered the name of the third, which was Sharva.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "156",
+      "sourceHash": "1f4178bdd1642202835365036988020b85f716502b98d84b51cfb3e2dd39bd9d",
+      "targetLanguage": "en",
+      "translatedMeaning": "His wife, Vikashi, is the mother of a son.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "157",
+      "sourceHash": "a40a9be85b199aa21900f552e0a43a592d5318b56901c68e6048995d77379003",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is named after the fourth in the north-east.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "158",
+      "sourceHash": "4d298c1c89dda6a56eed11853aaf004c6f25670c163085fe6074acee75168f3d",
+      "targetLanguage": "en",
+      "translatedMeaning": "She is survived by her husband, Shiva, and a son, Manoj.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "159",
+      "sourceHash": "20365e0d0f9d7523ae85a522ebaae93c0d6cc685200857d3e282921f56dd9458",
+      "targetLanguage": "en",
+      "translatedMeaning": "He had two sons who lived in unknown places.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "160",
+      "sourceHash": "adb316c33e458edffafc99178389998f5fe1c2f29832470f8e9785835fcb3512",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the animal was remembered by the people of Tanur.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "161",
+      "sourceHash": "5e46c289a42872f954410519edc0a4af24edc787e96a34da343181b9f596cb0c",
+      "targetLanguage": "en",
+      "translatedMeaning": "His wife, Smrita Swaha, recalled sleeping in the skyscraper.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "162",
+      "sourceHash": "92a22d98188d371f2bc9224f96822b2c590203a171b956c38bfd2fbd6c067c7f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sixth in the name is Bhima Tanuraka.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "163",
+      "sourceHash": "dc4f82bcd5d4dcfc9d7e9c103da375c5bbec9674bee370e5b63bc325c3a19119",
+      "targetLanguage": "en",
+      "translatedMeaning": "Disha also remembered her wives and her heavenly abode.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "164",
+      "sourceHash": "f52ee28e49939ceded989ec0a7276d64149febd3722abd6c501c54a1b0a7ab87",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ugra Tanu is the seventh or Deekshito Brahmin Smriti.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "165",
+      "sourceHash": "e9b71a32eeb4161fd3d3a6a7f56e388863297b85e5bb2af0a37f2d8cff025285",
+      "targetLanguage": "en",
+      "translatedMeaning": "Deeksha's wife Smriti calls her child a son.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "166",
+      "sourceHash": "8159178fa06826618309f129668ba71af2dfb4b328870f8e5c1c9e611d5f9e56",
+      "targetLanguage": "en",
+      "translatedMeaning": "Remember the great moon and the great moon.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "167",
+      "sourceHash": "e663f77fcb20ee08d81ba3fd9bfcae00b4a4e15a381741f2710053cc961c3252",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is survived by his wife Rohini and a son, Budha.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "168",
+      "sourceHash": "11cc34315fd89e22b80f5bb48aaa4e2a782539b51f1304f2f05e00c02169ed99",
+      "targetLanguage": "en",
+      "translatedMeaning": "These were credited with the names of the objects.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "169",
+      "sourceHash": "16099fa083749e4efd0d976d9efe26a3f0097c01075ea0a7ccca2f8fc47f0124",
+      "targetLanguage": "en",
+      "translatedMeaning": "They are called by the name of Salutations and Salutations.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "170",
+      "sourceHash": "c65478cd11650eee456b341bd75334d51fe3b1505e698393eacdb8e7b1e66094",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sun rises in the morning and sets in the evening.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "171",
+      "sourceHash": "1dea930b5cc6e49066bf38e981ade931324cef9cd88e9f5479609e76843b63df",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhakta ̄ ya ̄ is the name of the moon, Bhakta ̄ ya ̄ is the name of the devotee.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "172",
+      "sourceHash": "8a156b893d0a88d5d146601adf275d3cecac9a134a245c1d30fe1536af545619",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus, the Vetti is also the name of the god Tanubir.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "173",
+      "sourceHash": "31309b86ef7546e0d93cc8a1471d6a950c54b8dc33eb687b23a620936d8fcd09",
+      "targetLanguage": "en",
+      "translatedMeaning": "He belongs to the people's religion, Saiyujyamishwar.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "174",
+      "sourceHash": "06919a0aa940307eeba087b419ad128a182d1bad2346ba4dbdd7e5a4121b6209",
+      "targetLanguage": "en",
+      "translatedMeaning": "I also said that I am the Lord of Bhima.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "175",
+      "sourceHash": "03627b5c7b13881437fb13d548873cd16e1f95a271e3fade9ae119f3d8292e7c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Shannoastu couplets are Wipro and Shannoastu.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "176",
+      "sourceHash": "5f7cf875f908258de40cf02c959c3f1ed33129034c878a2e43293f48b15123e2",
+      "targetLanguage": "en",
+      "translatedMeaning": "With the names of the following characters and characters.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "177",
+      "sourceHash": "18b880dfbda2252f044661f793becc27d6933c9feb7f5f8ad4d0c99626dcdde0",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people of Bhrigostu, the god of Mahadev.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "178",
+      "sourceHash": "aba034640bd284b04876fdb25e0707e9e517deda3215ef3e47f64f8aeebdef50",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the tenth description of Mahadeva Vibhuti in the second chapter of the Second Covenant on the East of the Great Wind in the universe.",
+      "sourceEdition": "Sanskrit Wikisource (Purvabhaga)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

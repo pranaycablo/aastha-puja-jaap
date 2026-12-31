@@ -1,0 +1,944 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_9",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "dff23db03df125d935aa6b606ff4253e7b20a2b4f1440f5712abde6f4ca97ed8",
+  "verseCount": 93,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:27:50.377695Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "edc676fa6136817f7734b1c31819fc2d181289906518a20a2f0d9364113ce4d6",
+      "targetLanguage": "en",
+      "translatedMeaning": "He said, \"Rudra is a man of righteousness and a man of good will.\" He said, \"There are five things that you must do.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "d866cffe789d78b29215321905b8a36fd04e835eac54dd9be60c2d4e2d8d180e",
+      "targetLanguage": "en",
+      "translatedMeaning": "These mahabhusas destroyed the condition of all the species. Rudra, who was resistant to medicine, became weak again and again.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a751e94df29c8eebf20486135928f0767296bdec39236f34ec22c0f2c0ac94eb",
+      "targetLanguage": "en",
+      "translatedMeaning": "The medicine obtained is effective only when administered intravenously.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e1ce6a5c92512dca79b33ad619ba9bb5adf740968b3125795460a92d3b5ef72f",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is called Trimbaka from Munivirya Samatta. Gayatri Saiva remembered the Trishtupacha Jagati Saiva.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "3949943c2cb97ab786e5014a334257793827d5484169a809c8f3823afe93278b",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have given to you the fruit of the vine, and you have given me the fruit of the vine.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "bd65e400024ba9a091e17b84bcb0585b87e869d462966bc6999eecc9225299fc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The trinity is the memory of the Supreme Personality of Godhead. Trimbak is the memory of the Supreme Personality of Godhead and Trimbak is the memory of the Supreme Personality of Godhead.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "454cf52d64fae415dd99d8c5dba538b9aac2d37746746dddd8226d7fa64bba7c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Righteousness is the remembrance of all men of good conscience.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "0011ccab95fc33291d66b3041f5509838baf5677b71fdeceacc2aae9ed70067d",
+      "targetLanguage": "en",
+      "translatedMeaning": "In this the flood brought forth the nations, so that the heavens might abound with the nations.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "c75fd092898866d96ace25bd4c88dac7f2b3e37934c247995341830480127800",
+      "targetLanguage": "en",
+      "translatedMeaning": "They were not created for any purpose, but for one purpose.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "ca7e85342ca6690bb7374e6f75f212cb223278dc1f4601ac87b2ab08d8142f9c",
+      "targetLanguage": "en",
+      "translatedMeaning": "That which is in the Spirit and in the sea is the same, and that which is in the Spirit is the same.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "fb75cc0306ae93ae797cbb40acc6c84aba4f98111df910cdd954d1aa4e83940a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then he washed the world clean from its pains, and filled it with water.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "09579c35a9c50d88902836b2f92e9cf54d5c18b9f8c2af6a5b8ef7ad26539c9c",
+      "targetLanguage": "en",
+      "translatedMeaning": "And every day he went out to meet Mithun. The violence of his iniquity was great.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "59a9cae9e3fd0abd3459a89c3e9b67325a3dbbf3e02e2d809bdb3b375eb3fca9",
+      "targetLanguage": "en",
+      "translatedMeaning": "He said to them, \"I believe in God, and he is a disciple of God and of the love he has for me.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "6fe8242d6cd8640c17e44e741d7dfd61e96e853357f1fa37fd159d88997ec140",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the Spirit of love dwelt within her, and she became the firstborn over all.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "b9056ac242141fd26ed3c8467b08cb720960f0d481915cafd90e8e6cc6d570bc",
+      "targetLanguage": "en",
+      "translatedMeaning": "She is Surupani, the nature created by this spirit. In Shatrupa, she is the creator, and then again and again.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "fbd5a2e76cf77dea9bcd78265cc51a650fccc7c2093ddaea6a95c5c044c114ef",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the people will be satisfied, just as I was satisfied with the provider. In the process, just as you were pleased with the three.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "0f76b2acb359d8c9d213e89dea702a4ac6b30a547374c994618815b8326e7e18",
+      "targetLanguage": "en",
+      "translatedMeaning": "When people were not created, they became lenient, and yet more than that, sons and daughters were created.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "0e8b1801bda593eb97cece60a794985641dfcba028e7f96f7fa6474761637699",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhrigavangiromari and Pushpathai, and the Daksha and the Vashishta, and they agreed to build it.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "810ed3278296e9d8db4429e2cd26f635b24189668f654e7266280695db91e4a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The nine Brahmanas have certainly passed into the Puranas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "66500bc275439e9b8051c7f36b7175721bc83010defe51f803235ebaae128a4c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, I created the Brahma Dharma, and I am pleased with it.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "bf03dc4de5e1f35c0ca02a97bbd40d70f700760af387627c86ab1b617f054cd8",
+      "targetLanguage": "en",
+      "translatedMeaning": "All things are lawful and right in their own eyes.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "87342df9f0029d91c8dad7777699cb80c6ca4d12e2577cb44a6557cab935775f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhrigu ̄ ta ̄ was a sage in the presence of His mercy, and He died in the presence of the eyes of Brahma ̄, the Creator of life.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "c3087ea87d6119dddb5ee5209289f6f51581b4542bf6b05f77f153b397c966a5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The proud Rudra was made of indigo.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "03161a460a2934ee97cb81705e8bbec6882343c2ed5735caee3b9619639c3efe",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then I will draw again with my own hands, and with my own hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands, and with my hands.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "eb02521c0e8bd5744e850cc5ff792830d57f76777087465c1afafbf6ac54c08e",
+      "targetLanguage": "en",
+      "translatedMeaning": "These twelve are remembered in the beginning as the sons of Brahma. The first of them is the remembrance of the gods.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "5aeae3c50e137a0f7aff552fb30ef2f5d92aed0032079c4be1baa6f2752d7186",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Brahmas remembered the same creation as Bhrigavada.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "882947e2478a60626aaa377e4dc1b3e3e0924cd0528719e68646e86566439fb5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people were born in the twelfth century, and again and again in the twelfth generation.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "07d9dd1c9701b9f1e912e3a05e6e854f307c8cd8d1b51e4fcab09ee739a03fc3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people in action were enchanted by the Maharshi. When he was ready, the creation and the worship were done by the Maharshi.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "b6196afcd2dd9c36958c15b6dedae8e87faf71d40786350e6a0f3d9d3c4ea973",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who dwell among these nations have not grown weary, but have persevered.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "10f2e57fdc43cf204cb3d3ae60156a383628f1e2a62b2815d2e3a4f807134bc1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Just as it was said that Brahma was the mother of Tamotra, she was again the mother of Tamotra, the son of Tamotra.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "8c987cabfccd45027a7ea8949c82be6cdf89a7f50ed57273671df841a55ab087",
+      "targetLanguage": "en",
+      "translatedMeaning": "Any religious violence in response is pure spirituality. Then the person who resists it will feel spirituality in him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "89ada2f506d121fe5bbf3c4f874e6cfcbc56db148ae60b474f79bbcc947e6404",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then he was taken up by Brahma, and became a dead man.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "7f3bc8b488c6b5678eaf79ea42034a76f4175dd375d85cc73f1d0afdefa79cbb",
+      "targetLanguage": "en",
+      "translatedMeaning": "She was half a woman, and she was wearing his shirt. She was born of two lusts, which are not of the nature.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "368cd9fd7472ed23ec78ce6f277eadb2d149e115068170d21b925f3599067fe9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The day was overshadowed by the earth, and it was settled.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "e10ec0f7775ace560f8b5169796f54a5a440f609c1abe2b30fc02da2bd26ab71",
+      "targetLanguage": "en",
+      "translatedMeaning": "The woman who created the sword was wearing a piece of chess. The goddess took the sword, and the tapas were very evil.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "24f3ec35aed7d145b7447faa74974c110a346e61e7cccdd4ad0aca2fa9146129",
+      "targetLanguage": "en",
+      "translatedMeaning": "The bridegroom was given to the bridegroom, who was called the bridegroom, and the bridegroom to the bridegroom.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "a4a751dd1b723673cde4c1d4d2c8e678b2a92e9f409b5f4b6c4d21c7540ad173",
+      "targetLanguage": "en",
+      "translatedMeaning": "His marriage is called Manvantara. Thus, the man's wife is called Shatrupama.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "c1b405726c41f1b3643dfddfc8e51b3ae28756ec705cc9bd049a82ea566f75d9",
+      "targetLanguage": "en",
+      "translatedMeaning": "She is pleased with him, and he is pleased with her.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "7c0fe5e55a210270d1baaf4656db6acd90ce279e6773aa7e3fba7db1eabdd6bd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Viraja is the embodiment of Brahma, the Supreme Personality of Godhead.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "c7c2e95a57455b02664c88af0f4b8c08f1ffd2fca40ad16ff9646121a1bee79a",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was the king of the people, and the king of the people, and the king of the people, and the king of the two kingdoms, and the king of the two kingdoms, and the king of the two kingdoms, and the king of the two kingdoms, and the king of the two kingdoms, and the king of the two kingdoms, and the king of the two kingdoms, and the king of the two kingdoms, and the king of the two kingdoms.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "3d711b2256a5d1d0fb67452a5276d8b23262faec137212537ae28cda3cc97e17",
+      "targetLanguage": "en",
+      "translatedMeaning": "Beloved, they have two sons and two daughters, and they are one people.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "fa750233b984cde2d789b0f0e6f62effd3859f7828e097dc9b58d56550d1b56e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Blessed are those who dwell in the name of the goddess and in the name of the Lamb.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "618fbe16cf32eefa39c8b181f94847b8e65897a734a1e230208b4a2295b9ea7e",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the people who were eating the fruit of the vine were eating the fruit of the vine. It is good for the heart to eat the fruit of the vine.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "1ac46014e0a7db1fb998f8ed88f3cac34c672b210b8bd758b18713a6721a99de",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sacrifices shall be in the south and in the west, and the sons of the sacrifice in the south and in the twelve corners.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "12604e0a8eecda781c2e3185cce61e17a03f137e3d57f8a359f3256c0dd5f6b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the gods that called him Jamaah remembered the sacrifice of his son.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "25ebde6c1bc2c8c7250333439ae446643e2d8d7a375cc87b8e80b775af089982",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people of Ajita and Shukra remembered the two tribes of Brahma, who used to go around before them, and they called them Divyauksha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "5b60dd4e7e92e3ccd8bcdfa2c668947218e4d218c2fe824f8ee11b8a43f0b79b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The mother of the world was born in her womb, and her daughter was born in her womb to the twenty-fourth day of the LORD.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "3f3c2f2faa0b9d173425ded8bb36900529ddc92a72ddbedc0d6b11887e389b71",
+      "targetLanguage": "en",
+      "translatedMeaning": "All things are lawful and great, and all things are lawful, and all things are lawful and lawful.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "a3c5f1f412e153bc27e5572b7714c4e8f8e18a0a9934f7ac849032e9968f8486",
+      "targetLanguage": "en",
+      "translatedMeaning": "All Brahmavadis are the mother of the entire universe.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "b28fe2fcebd781a6550efb8d6fc6eb7f39545513093e6efa0ec80e01a37c1996",
+      "targetLanguage": "en",
+      "translatedMeaning": "Budhirlajja lived in peace and prosperity.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "2789626b43678948378df858652dc24b087d6fdc2ecea69d71941c0248f87447",
+      "targetLanguage": "en",
+      "translatedMeaning": "The things that are in the gates are the commandments of the Lord Himself. These are the eleven commandments of Yahweh, who was a disciple of Yahweh.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "716f625866b0aae47c3ee5cacfd57c23ba1330323e487b587447f9affd896444",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sati is the epitome of fame and understanding, memory, love, forgiveness, and compassion.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "f19b3fe9dda973f78e82ab17be1ebb801d8f2cc2d25bdf9f7ffd4ae40769f37d",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when they had returned, they began to cry out, and to cry out, and to cry out, and to cry out, and to cry out, and to cry out, and to cry out, and to cry out, and to cry out, and to cry out, and to cry out, and to cry out.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "ff97a3827ed125ad7baf53314e48dcf927b869814ed2204cab5b9e8362950baa",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are three gods and three goddesses, Peter and Eve, and Sati and Bhairav, and many other gods and goddesses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "baa5acd0b73d5968f63b34093b4202e92fa3b5ea6a8cd5066ab6f8dabbb64007",
+      "targetLanguage": "en",
+      "translatedMeaning": "Forgiveness and forgiveness are the keys to love and forgiveness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "ccd9997a7cabb5e4a97d8ba8b7c88bbcfab8168ef7381789332a98dc7add4194",
+      "targetLanguage": "en",
+      "translatedMeaning": "At the same time, the name of the saint is also mentioned.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "7ffccb54a879cb177aa15e87549ee1a97c05a69c5800b2aefa0fca1f6db36968",
+      "targetLanguage": "en",
+      "translatedMeaning": "All these great things were done according to their families, according to their fathers'houses and according to their fathers'houses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "061123f05b015af823c935c4b7fc3a3baddecde34e02ef37e00905ba5b2561d8",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the people of Manavantara were filled with joy.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "e3d626811127c7631e60aed7027ca16d4516d87cd5bb6e214a94a61255a5e2f4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The law of righteousness is called the contentment of the son of righteousness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "ac5ed28194d6a4425a6bfead2c6b9709b3e08a2db95bc7d145cadf822902834d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kriya is the same as prakriti, dham and shama.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "498e039d6ebb2b510b6c04a8da84b37f1b8e342961a760b76e69ff1ded836492",
+      "targetLanguage": "en",
+      "translatedMeaning": "The son, who was ashamed and humble, slept on his business. May peace and prosperity prevail over him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "a082a7215ac16326a688b9305c2a059f71ebeb2597045b3f1afaaf4e7ab8a2f8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yash and Kirti and Sutta were also religious. The Sutra of Kama was applied directly to the goddess Harsha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "248f046aa1acf76fb250f935e2fd1cff194e2a56cfdb850ba129e2779dbeadc6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who are righteous in the heavens are righteous in righteousness, and those who practice righteousness and violence are the same as those who practice righteousness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "dd796e930c0b332ddac831db8fcb7246123b69b34252cc1a7dea7c79f5e66368",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fear of evil and evil is hell, and the pain of maya is between the two Geminis.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "5c2c6f7216afdeb9e8fcaad572a433f856cfea272998e4266689e32684850f1e",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the same way as in magic, love is a demon to the point of death.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "85a767a1a31c3d4e85f9a469296b2203bf696e8b713c85e158b71d7fb842ee6e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Death is a sign of wrath, and sorrow is a sign of sorrow.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "bc54bf3bd254de65d0206842138003ea6d710d6b0d7a837f36bd463f31b650a1",
+      "targetLanguage": "en",
+      "translatedMeaning": "They remembered all their debts, whether they were wives or sons.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "20b677d117ba25a8c3c16d6409f9eb17bc640b4f1cef8a31aca9e77c2864a691",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people are made by Brahman, who is blue in colour.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "687f25d6b6e697277e4cbc9ed71d90d4904bda4331c9468e22dcaaf3962ceabd",
+      "targetLanguage": "en",
+      "translatedMeaning": "The poor and the needy are filled with the Spirit of righteousness, and a thousand and a thousand are filled with the Spirit of righteousness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "c2dedaf403f9157aa4ccfd3aded4cee8a6e808f4868c5b81c268dc7ee069eda6",
+      "targetLanguage": "en",
+      "translatedMeaning": "In comparison, the spirit of the Lord appeared to all men, and they heard the sound of it.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "5865c24dd40b092e64fafa7f7e5e6557af5e3de49e0a2eefe2907862b32ec9db",
+      "targetLanguage": "en",
+      "translatedMeaning": "The unkempt and the sightless are the same as the blind. The great and the great are the two forms of the world.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "fe34bf21b730b5e2a63185f3081f57557a4555fd8ba79519448bd3cdd80e8ab2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who lived in Chariot and Worms were rich and prosperous, and there were thousands upon thousands of thousands of people in the heavenly places of God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "611bfc1250792d87aa40b73fbfdd80a4a45bb6d26a26df604bc29ba03c3ec1c3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The gross top-five teams are divided into two groups of three.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "ca4ab0e3401d07ece0569a3efa74209f5407060454e885078e0b987809198d60",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rich and the poor, the poor and the needy, the poor and the needy, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, the afflicted, and the afflicted.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "9a952544f1984cd54efd7d17fa74bc28ca576183b6889cd9541623467919dd15",
+      "targetLanguage": "en",
+      "translatedMeaning": "They sat down and ran, and began to walk, and to walk, and to meditate on them.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "1901266155842412070a2243238d5a01fd43d5b8f0f9e2f35902950846a0bec2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who lived in the fire and the rain fell on their faces. The people who lived in the battle with the Buddha saw Brahma himself.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "927ef48c600c75e8df72ee94f98c9b8686d62abacfb77eea35e58c28a1963636",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the inhabitants of the land were forgiven, and all the inhabitants of the land were forgiven.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "8b7f32d7997e687c1831c85c99f31681a8574b054e5b93935aca9a0ee80520b5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who lived in the land of the weeping and the crying and the crying and the crying were all together.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "0e44d7f57b93a61f842032f86a9653270fa268eb8c9477e746879fdbde5ff8b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Brahma saw it, he saw the people offering meat and water, and the people were offering food and drink in the place where the Creator was.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "b688d18fbec0b471394f8e561aa8c52a4f99f1cc1f6d4754c2e7a5ecd26855d9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people that were created are dead, and the people that were created are dead.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "dff0ada2559545fd962f22ddd6adc8cffa3f3ca4aa6901f570af77bdf4dd1352",
+      "targetLanguage": "en",
+      "translatedMeaning": "Now therefore, I say unto you, I am not unto death; but the people are under the footstool of the earth, and I am the LORD that created you.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "0cd94fc58aa994620d55b62e318ccdd4f6fb03f1b3130e73b821fe654f9a6fa4",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the roses that I have made: a thousand and a thousand souls have come out of me.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "748c566fc638cb69228852ff605e79a9f64c21dc9f99b0036e6eec3044592deb",
+      "targetLanguage": "en",
+      "translatedMeaning": "These gods will be called Rudra, the Great One. They will work hard for Rudra in the earth and the earth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "8d369d98781ab97d7231e47ed019ae51bcc9450969ca4f1d4daa6e5cf1b4d6da",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sacrifices will be made in peace, and the sacrifices will be made with all the gods.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "3abc8be65d4882f26c9cef100e8467cb221fb043cd09ae49f07fee1a7c3d5ddd",
+      "targetLanguage": "en",
+      "translatedMeaning": "May the gods that are to come be found in the midst of the earth, and may remain with them as they are.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "1b0bd6641923c00c0aadc80d62bb7a18c3ab23a6f3042fe3a19b937f344eb606",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is the Lord through Brahma Mahadeva, who is free, and the Prajapati who looks at Bhima.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "1fabee9686dbf58006d8483c05c3cb6a1f6c7fae46c4fab5e62607e4338f63d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "So be it well with them, as they pray to the Lord.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "de85b9393a62f57403e5a7644a88f3f470a51021ca69623a23d07e6758549076",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the other gods became a people, just as he had not begotten. They stood on the high places and were filled.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "2ae2f691d50e7afa33d11077bce8a612aa90306881e92324b8ef668c1b34f6a1",
+      "targetLanguage": "en",
+      "translatedMeaning": "For I am what I am, and I am what I am, and I am what I remember with my lips: wisdom, and the truth, and the righteousness of God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "57c4c6694ee6d25f9cfee78de0fa8730ebbcc2e4f2b651279e34b3711b1641c8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The spirit of enmity is the same as that of sin. All the gods and all the inhabitants of the earth live together in harmony with one another.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "5bb5e3faba0c8301e8ea20b401ee3d5f19c9871b4ee28c6e029a30446affa0b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Remembering the great God, the Most High; and remembering the great God, the Most High, and the Most High.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "105ccd59dd13271311ff3e18e146edc8493f0d14ceeb14a3e0b6c6dff4d5d068",
+      "targetLanguage": "en",
+      "translatedMeaning": "All things have been created through knowledge and wisdom, and all things have been created through God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "9d954949618352f137689747bcc2af4977eedcb48a7bd570dcc706cd1bfa2a05",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the name given to Rudraprasavarana in the second chapter of the Sangapada, which deals with the great vayu-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava-prabhava.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

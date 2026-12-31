@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmanda_purana",
+  "chapterId": "chapter_8",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "752e38962cb1b83fc7640826e9627a2dc4d6225c8c4816e93490474bf4ed38f7",
+  "verseCount": 67,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:26:21.917732Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "4151997c98f03d22f6ac98a992588724d55f5713e05e8efb10b713d2578c394e",
+      "targetLanguage": "en",
+      "translatedMeaning": "He said, \"The people are the knowledge of man, and the works of the flesh are the cause of them.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "5d730a8ddd47451bc6f8be1bf9628e839027b641e8d213f7d4b8e7e76756a82c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wise men of the field were patient with the people of the field. So I went to the gods and the fathers and the men of the field.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "ecfe14b98e8bb73d82d48aa7f3cb8ca44e0cfb86eb8f3683b732fdd1b021b1b6",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was filled with the Spirit, and was filled with the Spirit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "2c9e562dc890b5ea7330e1b1ff0be98ac9fc00aafb23333c4c34e11c29b01f82",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the heavens began to tremble, and there was no sign of him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "6f0ce5453b214b13c815c6d5456d82666a0c49835c9f4855bd3b56e57cbb847f",
+      "targetLanguage": "en",
+      "translatedMeaning": "And he remembered that he was alive and that he was alive and that he was alive and that he was alive and that he was alive and that he was alive and that he died.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "731dddfc3f8ba2aedccc5c564de24bdcf850757e31818b3f67becdf679f29006",
+      "targetLanguage": "en",
+      "translatedMeaning": "The serpent rose again in the night, and dwelt therein: for the serpent dwelt in the night.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "b6947242a018ad0ac188234b344730978e5334bedf072f4b242234032442ede9",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the people rose up again in the night, and were filled with the Spirit of creation, and I was filled with the Spirit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "d7e984b2524830101f49909361a7ae70a3353182fbe8ef27a5fcf7777e990494",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who is invisible is greater than he who is powerful, and he who is strong than you is greater than he who is loved by man. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "dd252de78521de18c260ab0b2ab31db60615c013843ce5de53f11e4673e5ccf6",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the gods that came out of his mouth gave praise to him, and the gods that came out of his mouth gave praise to him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "b353270bb2c72ae350f8a33b33a537631bf1482a77c54f9546cfa2d7d3d294bb",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Dhaturdivedivya, which is seen in the game, is the same as the Divine One who is worshipped by him in the Jnana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "56763ea1072210e1d10a11a61a332c9832e8c939e73d0f9b0487c6641c6282c4",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have created gods, and since then I have become his God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "db6f3ff213784f73734a6ae7f2f3f06f93170bdd60b39ae86ae16889c700f6bb",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are gods who work, and there are gods who work.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "701770498ed8c3e418f87928b5d63c6b97daaaa72a80b634e6c6c748c816ddf2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Spirit alone is greater than these. The Father is the Father, and the Son is the Lord.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "3b7a13e7f32c594ad36df8787a9da980adf9fed757a539d8f7e825843b88353a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Peter was separated from Eve and Eve by night and night, and they remembered the fatherhood of the gods.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "3ef8fda4e8a289785d0ef2b1ea496638f41bfc1d9c112cc4962b8b77a87be2f8",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who was born of Peter died, and the serpent died in the evening.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "47a0617a62c4cb1306b8a03edeaa443d3c47cf25ec3bbe0e93d5f42921068f16",
+      "targetLanguage": "en",
+      "translatedMeaning": "And they remembered the sound of every god in the night. In the middle of the night was the bridegroom, whom she had given birth to.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "c693ff6cf1254f2d427cca9fd8ac34a532af2c834284f39becb4437b65a935b3",
+      "targetLanguage": "en",
+      "translatedMeaning": "If any of the gods and all the inhabitants of the world were men, the sage would be dead.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "ce52ad0511c4609a8647437671e3ce1553f0105fd5fca972ad3e42e028ec933f",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the same way, the two are joined together, and the other two are joined together.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "b7788bfeac78d40a607d28581a373387828c5b91f90a04d6f1a8474f2ffa49a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The king is but a spirit, and the mind is the Lord's; and the mind is his people, and the people are his people.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "947e2e704db2806cc07ec9b9ccb014ffa3f747a24378ec8c805d674d42f3df69",
+      "targetLanguage": "en",
+      "translatedMeaning": "A nation is made up of people, just as man is made up of people; again, a people is a people, and each one of them is his own.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "ba66800ddc68487999bec441b87625f7488a5d3efcb289fbfff2aa9b1df905f4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The serpent was born to the flame of the sun. The people were born to the flame of the sun.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "93c75b5bb187e15ec8eb52bacb37bdc67e5be0b1d1b16cbccc25d168ac9bb626",
+      "targetLanguage": "en",
+      "translatedMeaning": "With this, the disciple became a Mahatama. Now, at night, on the day of Shaivism, and on the day of Jyotsna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "fcba321f14d5eec80f2e4fc50e98f031272ba094ed6cdc0e7231d568037d3b1c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jyotsna's evening and evening are the three elements of the divine essence.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "ae37b2f8ce97fc08004338f8a497c7bd8e8c4b578a48190e81036c72a15d5c7b",
+      "targetLanguage": "en",
+      "translatedMeaning": "If God is pleased with the Divine Spirit, he will be happy in the creation.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "fe9613753c3c4e5dce834aa9e0360a6048eacdb3890fab004ad383b5bd904fcd",
+      "targetLanguage": "en",
+      "translatedMeaning": "If you make a noise in the night, it is because of the LORD. They live and the night is not because of him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "cb5e0e1422e5d5b760f1af48d7bcf4a9a9a28e10881e9eb61c494062b0323073",
+      "targetLanguage": "en",
+      "translatedMeaning": "And so it is with the gods of the future, and with the gods of the past, of the fathers and of the men.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "3230824ec90fb15b48d928bfce5bafd21cde63ddb254faf73edfcdc05c6ab628",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the days and nights are for good, and the nights and the evenings are for evil.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "ddd1f1db0f3faf92e5009818edd1e07c939ff1fe2c53bf3816f9044cc75a0785",
+      "targetLanguage": "en",
+      "translatedMeaning": "Because the heavens and the earth are full of light, and they are gods and goddesses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "7512e95736fbce44e028d075082f1eba50f00fb2c637a3381daa2c5f257c874d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who live in the Father and who live in the Father's house have been created like nothing else; the Lord is the One who sent them out and found them beyond what they could possibly imagine.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "20fae9ed33fe327f962605a6ac569e1521541143a4d6d2731cf61e1f8b4eb707",
+      "targetLanguage": "en",
+      "translatedMeaning": "The image was made from silver, and has come into being. He created a people hungry for power and good fortune.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "34e12eb3b2ccef63e5d40e928fcd548842d0c5618d819415158332f61b4e589e",
+      "targetLanguage": "en",
+      "translatedMeaning": "They were hungry and gave up their food and drink, and they were the ones who said, \"Save us!\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "901b5776b9c3c71a98813ce3a597c604e42b10be2e5cd50ca3240b0f2d85de6e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The spirits of those who remember him as a demon are silent, and we who hear him are in awe of one another.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "e3623f38d128e804e28f8a81c4be44e5defe78ec8157fa653d3f0172587cc2f6",
+      "targetLanguage": "en",
+      "translatedMeaning": "By doing this, the criminals will become cruel. They will be caught in the line of duty.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "487c7619e137f347cb7be244411108e379d83cb46447558ad0cad91c100d4114",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is forbidden to wear clothes that are worn by the wearer. The wearer's room is equipped with a protective shield.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "e7954a0ee9af27983d966513f0e25e0cf6c1e4bb4faad033787af4b0d81d4038",
+      "targetLanguage": "en",
+      "translatedMeaning": "When you see them, you will love them, and their hair will grow back. They will grow back and kill them again and again.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "fd6fe19855fc73a75a6840fde25977dbbb339d7a9fec185e3f6a459125cbe09a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The head and the head of the child were five and a half serpents. The spirit of the child remembered the wicked and the lowly.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "3b2a35c58395b9085881b58337c25d41fc84a7ac395c4a7bdd7dfa88b8e65ed7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The grass and the fruit of the vine and all the creeping things that creep on the earth are snakes.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "1797f72df506e4db650d252e01f3a9517d5b1aecb85e517bb7249e251f7570f8",
+      "targetLanguage": "en",
+      "translatedMeaning": "His fury, his anger, and his fury, were strong. He was poisonous with his fury.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "e3c92261d0eaef55ee7c97f7df43da493a56f4a1cc5b9eeb574033155d887c90",
+      "targetLanguage": "en",
+      "translatedMeaning": "The serpents were created, and then the spirits of wrath were formed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "9e7a0288670030e31774dc18dceab6b068045519d35b481178b212708b11e54d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The ghosts that were in the ghosts were filled with the ashes of the devil. The cow that was singing fell into the fire of the Gandharva.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "ee6a3e3ccd2c980a7e6059d7a11dfd18cf6f01d25dba175275ebe264ebaf9d6a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The metal of the dhaasa is used by poets for drinking. They are remembered by the Gandharva jatha in the drink or in the janji.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "a79b309bada9c851a3dee80e12a03c65d48ae8e8ca9e91993f8d1e6a676d9ce8",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is the Lord of all the gods that were created in the eight heavens.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "630beb14a5731822bf83b24fe701b0f20929caeb4bbf4de05d0690896d725835",
+      "targetLanguage": "en",
+      "translatedMeaning": "The bird was created by him, and the beast was created by him; in him was created the beast, and the beast the beast.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "f72a58171b336d110bcde933206b76d0af6382dfc1f72d03a63d5d4c72ea6955",
+      "targetLanguage": "en",
+      "translatedMeaning": "The cow was made for the sheep and the sheep for the sheep, and the sheep for the sheep.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "b9a5bda2dd41b86d5722a1317d8bc17cafef75ec0804e125f93017e9e159b3aa",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who lived in Ustra, and the people who lived in Ustra, and the people who lived in Ustra, and those who lived in Ustra, and those who lived in Ustra, and those who lived in Ustra, and those who lived in Ustra, and those who lived in Ustra, and those who lived in Ustra, and those who lived in Ustrach, and those who lived in Ustrach, and those who lived in Ustrach, and those who lived in Ustrach, and those who lived in Ustrach, and those who lived in Ustrach, and those who lived in Ustrach, and those who lived in Ustrach, and those who did not eat, and those who did not eat, and those who did not eat.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "c90c11cf725f994c6a560c4a3b8f46f59d8adf4dc5f7697666180981cda99c51",
+      "targetLanguage": "en",
+      "translatedMeaning": "In this way, the five herbs were created and distributed among the tribes.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "9a4b9de1020bce29d3fbcd04e115e3bcd1a7ad83e26a83755ca360dc3491f7c3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gauraj, the male, and Ithai, the male, and Ithai, the female, and Ithai, the male, and Ithai, the male, and Ithai, the female, and Ithai, the male, and Ithai, the female, and Ithai, the male, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai, and Ithai.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "4dda956a1c84264fbfbabff42de9788af60f6db980d60a0413ce304edfb96392",
+      "targetLanguage": "en",
+      "translatedMeaning": "The elephant and the monkey are the birds of the sea, and the beast and the beast are the sixth and the seventh living creature.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "7a39e4b8de09fea7dbfa223fd1e2bd8ddd7dad4f642438b24c07828e8373456a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sheep and the goats were two-footed, and the ox and the ram were two-footed. Markat was the seventh.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "892fcc8945aa9534edf588e4c5dd78c23659d726c87c9e26dd852195f6028848",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gayatri and Richa were married within three months. The Agni Stoma was the first to be built by Yajna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "59c645a4eedfbd36ed7297d86ebf941ca01a1caa447881b3a83799349fa1802b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The third verse is the fifth verse, and the third verse is the fifth verse, and the third verse is the third verse.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "d46658e620732f7623a5e08059a42ff977e6e2c292d29a3c7c711b25ac64c171",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the same world, the seven pillars of the sky are the seven pillars, and in the opposite direction, the night and the night, and in the west, they are the pillars of the universe.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "a9601d0e9392c73e6952de7af86ea192dce8db62de309daf03785eb28ee9a23e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The same thing happened to the fourth king, who was born of the fourth generation.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "469126507be85a5b98bc91dca61cb91e62bfddc837d01c480156e2d7d8de3b11",
+      "targetLanguage": "en",
+      "translatedMeaning": "The clouds of lightning and the waves of lightning and the waves of rain. The Lord God of the heavens is known as the rainbow.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "da5f6efcfce4851b90038e4d5dee5d10771481124f22d12e5a0a38ca6e2c4c1b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rich man made the vessels, and offered sacrifices; and the high spirits were cast out of his womb.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "d1a423fc63997ed7d4cc9bded4bb832b74d4238a9172c916593924a622f8675c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Brahmanas created the Republic of Bengal, a butterfly.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "1dc72870b5ccd84a2eb45e12db8b47f2445ae05f4592b3adc791d93556ed4d0d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus were created the ghosts and the birds and the beasts.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "8c03e6db4cb5359ef924b1f50b78c239f856a76b5ee4adbff5f28660d5373ca2",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are two kinds of immovable animals, one for the protection of the dead and the other for the expenses of the dead.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "a7a0439231d328a5da7a587d8258b48083616293e5e346ec9cff958251604e4f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The works of them that were created are manifested in the world, and the things that are created are repeated.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "ad1ae1e4dfcc642d4900ddc910a6a51b2976e401ed652558456c2aaa1f5e18a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Creation in violent violence is followed by religion in the cruel.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "865e05b1413492047f782e4672fbc10129eab9a808edf67d1291ee4265b94ca9",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are many gods and goddesses, and there are many gods and goddesses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "f9967b5b09c8b990ebe6e33b1da9139e5386e6c9fa642f978b9b36e700de39f6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Some men are men of good deeds, and others of evil deeds.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "892018146bf67289ff735ad9c8ae41ac790d3831f75c1f6b3e4ffde6dfcf9125",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is the nature of man and of God to work and to bear fruit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "5f93946182330becdd2a730c46ad9f06590b25baee552e54b8d1c610157ae7c9",
+      "targetLanguage": "en",
+      "translatedMeaning": "This God, and this woman, is not deceived or deceived, but is wise and insightful in what they do. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "135f3007efb84007708ca119039a51a09eb0ac5c6b05b4e15a90f32869b33f23",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are various forms and manifestations of the demons and their deeds. He is Maheshwara, who was created from the words of the Vedas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "859d42bf261d9f7537be1b3b34b2855ba9ed91bc41244931371a148715bc4bd2",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the names of the saints, which are seen of the gods: the Son of Man is born again, and the Son of Man is born again.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "d2ec847908010ba38becc75ad741327b074412723c58bc562891f4976e5de06e",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is said to be the description of the creation of the mind by the second prophet in the former part of the great wind blowing in the universe.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
