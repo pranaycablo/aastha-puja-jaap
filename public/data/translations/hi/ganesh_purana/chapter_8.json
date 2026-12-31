@@ -1,0 +1,854 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ganesh_purana",
+  "chapterId": "chapter_8",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9ec97c854afefbbe7bc73c5e3068f7abf9771c5d6ec41270d8f3cbca9e66488f",
+  "verseCount": 84,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:26:31.623287Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "9330d1254d5c2058fe17366fa8b31003d7bca45c2fafc5614aff7884a57fabf1",
+      "targetLanguage": "hi",
+      "translatedMeaning": ".. इतने सारे लोग।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "497f5a653d0150ab588347f8e22569d7e75d1eec2bb6b5b32120c668d8364760",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रेरित शब्द ने एक कड़वाहट पैदा कर दी।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d0970b3851cafdde4c804e029c3ce8dc483f8c75496678cde4c6483de3e0a86d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप दयालु हैं और आपका अलग दिल है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "c75aa954e810373f1e08217902b1f0d8ef5358d199324d83527fd17b16e6b9da",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हीरे से अधिक क्या ब्रह्मा द्वारा बनाया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "31781ae70733829664bbcedbdc4facaa354de21501158596ccdb17132163e36a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हिंसा में हजारों जानवर और मनुष्य शामिल हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "c2c1a399ed65e8ae325c3fee2ce44e001bbfe7f074f5d2f8425d7d79b2dad60f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक ऐसा व्यक्ति जिसका मन अत्यधिक विनम्रता से भरा हुआ है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "ff300dc57d0ee26f3ac42d50c404ed4adf56b6aef54c9a6de1ee3bb0c3beea89",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह उतना ही क्रूर है जितना कि उसने किया था।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "a2d0db481ec2826995c653d84a31c02231807fc7722978c73a3c48b459a6b86c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "क्या वे वाक्य चयन को बर्बाद कर रहे हैं?",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "54b4e8a0db1faecac8d373c9041b77147bdc29ef368d3fe8420367643f905ad9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अश्रोचरिता पंडित एक कुआँ है जो पानी की तरह है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "67510b6ae167d7375478b76428beba999c9ee02f899aa224c3748d065a4fd7c6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं अपने दिमाग में प्रार्थना करता हूँ।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "483a98d9cb059001d2c0962d09998bb0d22b1504f3d59871eb1ebefc22477ca2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं तत्व चिंते और मधुपे संप्रदाय को पसंद नहीं करता।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "818ed8d72da2acb8935fc83cb6ca914df0ba6daf425f8f541d9466629ccb0f20",
+      "targetLanguage": "hi",
+      "translatedMeaning": "न ही पितृसत्तात्मक विचार।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "ba55f0d925a7a57467d9936ad77b2a36b02dbd339429944b05ea12cbcd1fd91b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जिस तरह कामुकता और डर नहीं है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "3e386a0ae60f0ea7903759c0e0f4e80b2c8af2c6c66f687c68d6a94df7ad89b9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शुद्धः वास्तव में जुआ खेलने वाले को हिम्मत नहीं होती।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "65628edc4f6f3f09e26f968305c000acf9259ac3f4241b9923450e2db64363ed",
+      "targetLanguage": "hi",
+      "translatedMeaning": "क्या आप कामुक महिलाओं को सांप में क्षमा करते हुए नहीं देखते हैं?",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "047ee1743c1575d87781ebfc56158c756873957f22bd6b588d905eadaefe1abe",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आखिरकार, आप बिना किसी व्यवसाय के रह गए हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "5b2b97b539eb67d6fbf0e04f9f0bc43ad154ff0b52d35d9820980f95b2a664ac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आपको भगवान की कृपा से नहीं, आप से कोई नफरत नहीं है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "45588a3aadd2b72b2b3d56c2820930e748080eb34cdbdee9a90a63b1830c35ce",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसका मतलब है कि तलवार का हाथ दक्षिण की ओर धकेल दिया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "9386520a1ead08f868fc927af7ffc8d64aa122742ae0dd3e61b32d30018dbbe8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चक्कर में एक बिल्ली की तरह एक बिल्ली का सिर होता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "06a983443fc0f9b31e04f867cc7e1a51b6175eac00211714b4f26f4289547782",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस तरह से वे कई हत्याओं की गिनती नहीं कर सकते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "f79406224ad3df97b3b033579aea5e1280df512b81c0bc062f71765d2a422849",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विशेष रूप से महिलाओं और बच्चों की उम्रदराज़ जानवरों की हत्या।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "86b5ec97fcad49f3f9f30082eea3c48f82b91fc8b40c36e45eea908d397d56cd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पापों को संख्या के आधार पर विभाजित किया जाता है क्योंकि",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "70920bacc4f401c392e41b70f4754709f0cb77fa57e90f079c411850fa30baae",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह जोड़ी बहुत देर तक चलती है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "fe65bc261f66d47cbaf0bd113b28d75b6b5ebedd98a7d090356ca4da5b1877e1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आगे बढ़िएः स्वेदेहोहिक्काथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथवेथ",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "7b0b403214b625cb708342485de897b9b3a4e5d23f08d8d8da1bef4a9a09e644",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह अपरिपक्व और शांत हो जाएगी।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "b5c5d8e9e26d24d370262ac2778110da683da259e10030717537b25c2b0f7125",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अनादर और क्रोधित पुत्र दास्योत के सेवक।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "68ab5782f0abb379ed5781660409a42b7622c66411e42ea89d38a4ea007ffba6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त, दोस्त",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "fed52a2c3dc1ecb7ffd1c9ad687c88ae02ea47540b83f18febf81d2d312303d9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक आदमी ने देखा कि वह खुद को छिपा रहा था।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "2cd6cb56e1f1adb5323ea91bf7c2d85cf30ba3b76dd39d29785e43ebd0bcd90a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक अनिवार्य चाल के माध्यम से, आप उसे वापस भेज सकते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "cdbb69b5c75af7886546335ed17ecc4b870f802d416cfc4bbcfb8b46af51fc2f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आकार देने के लिए सब कुछ मुनिन वनवासी है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "d635178843971ad820093cbd4bd5d7bb7ab6549346222027701656ac273a9223",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे आपके डर से दो वाक्यों से मिलते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "0ce1de4bab9221fe105744cccf3d7740613031b135dae30897c44e82c6141194",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अब्रवी भोजन बनाएँ और दान प्राप्त करें।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "ab9c4d21e5d77aa07eba43356afa9e6e748f3074ec6c004fa68b9f2df38e6713",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्हें और ब्रुवाना को उपहारों से सम्मानित किया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "040c75b55277ff787517c0dd460d6e879db1249ef94e761cd2fe6fa33b106b0c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यजनाध्यापम के बारे में भी बात करते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "33ec83ca3b37dd10f4238acbc1c4f00f4a4a631b52a4f29c15ffe95bdf0e39c1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लेकिन पाप के साथ विनाश के माध्यम से संचारित किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "f4b013aa956793d9fc02d8865bc336e1b80aa424db742d1aa698d221957ac88d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे बोलते हैं और जाते हैं और अपना आराम करते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "a236eb763b46c3086341b68eaa78d3a9d29066f50a331e5027440af3f3544859",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सासों ने सचिल सर्वेक्षण में भी पावमनी धर्म का जाप किया।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "d2b63151ea3fc3212c0010996ee1a584367dd9a89ff309c2406bb71ac43eec60",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसके बाद यह मन में आ गया कि वह क्या चाहता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "942445aa1c9fa6f352dcdb3df5428670b0e75730e7fb16e3e12814816965ed6c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मां ने अपनी नसों को बहितरीन खून से भर दिया।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "4a9d4cb3583fe0458b1a71d1b487adbaac1475459cd87b58fe024c3293973a99",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जीर्ण-शीर्ण दीवार युद्ध में आपको क्रोधित होना",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "627bbf5b907a42fd9dce8c215763a51e938c7b00144e5aff55c64fdaab7b2ce5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धन को अपने आप में प्रचुरता में पाता है और अपने आप को समृद्ध करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "39626e7659ebdaa29f616d8513db2213ec76e20cd5c0d2b3d25161bc88f6a713",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "dc8f5e13be89b10ec677c042ddd81b17b6eae2a6b466112c50c84b6f109b53d7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्होंने कहा कि वे एक जीर्ण-शीर्ण मंदिर में गड्ढों में खड़े थे।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "195190733a2302fd8b0eed9ed105a07d4b63c80f4d25e5bb4d5f45830b48fae7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक विस्तृत और लंबे चार मंजिला समूह।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "b6b10bcaccba1824d6acff2930532cc4b3080e9ee0b278ccf9168406a567926b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चार दरवाजों को चार छतों से सजाया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "a273944cfb4990568fe64d7032c61d5ccf74b03ade8014c6ace9ac51fb88f4a1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विभिन्न मंचों से घिरा हुआ।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "7d80a62eb8ae68385e831019e5e7a7c4bc113e6cc5bd6541daa006c58d3e9e4b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मुक्तप्रवलरत्नादों द्वारा रचित रुचिराङ्गम।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "6a0a258c919ea63109037a2d69dc7004110b50a6c8e43a368bd95d5d784bf552",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नानापूजी तरलता के साथ नानापूजी तरलता",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "1154432f8641affb2f7ba3ac6043ff7ce96c476f6f9ad5b956f8f467684d77c8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह चार-तरफा अभियानों के रूप में उभरा है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "f272f94d7cac5dc4e5568f35a8840b3e459d382941c3753a7fb19bdc060b0eb4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्हें महल बनाने में खर्च करना पड़ा।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "f1fa50d5f7670af85c99c43da1a0d59982eadcdf4a9ba3ea6d7dd83dee182731",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक महिला और एक बेटे के बीच दोस्ती हो गई।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "d5aa1d275ea0fdb5df4cdbfc73b2d4c22e7905b048129ab2bda5550b2cca57df",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तब आप अपने छोटे बेटे को मुस्कुराते हुए और पांचवें स्थान पर छोड़ देते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "0ac2c69e88c6ac23716c9bca601e6c52bf1a29b52a59eec12d47c6ea53019085",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यमई दूतों द्वारा कसाई से मारा गया, बच्चे को गले लगा लिया गया।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "b682411774a6e1207e6b8eb98dcdbb923f6e2547cf687c39aabb0764d2674b20",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कांताकिरविधा सरवनः पत्थर और पत्थरें पर।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "a85573734fec1a9b1488d7a24705218e6580ed7a2048934e0ba5ac075cfda188",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मरूद्यान से घिरा हुआ और सूजन से घिरा हुआ गर्भाशय ग्रीवा।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "0810f6e95cdf117db48db59c4d870367d6ea30711f88d0127c483700dde6052b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार, प्रेरितों और गुरुओं को प्रेरित किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "374a29b7c06b5a1cbe8fd7bdfee577dc7a2d66d5b70591126cd4ac494c1739e9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह पूछे जाने पर कि क्या आप पवित्र हैं?",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "2b1b9329e5464e381018b4b1e7a7af59abf021dfa937afe18c85af0c7be4c2b8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मेरी दृष्टि से पहले सूर्य की दृष्टि से धन्यवाद।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "a32ffc91d43a712dd09e54c8690602d00f9987aa3184977cbf2078efad5bea5e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तब आपको सौराष्ट्र में राजा बनाया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "de0b1130a3b8d73b249c16a6b67335719daa56d838f1e413a8c99aacbe50cae6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्होंने कहा कि मैं पूर्वजन्म का पापी हूँ।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "91cdbd2dbb9ac4b3773f8c700d28cc7b897fc8a65bc29a358318b64874e5afcc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आत्मसमर्पण करने के लिए दयालु होने के कारण एक ठोस समाधान।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "0fd5ebed2041045099840c9e6ff114eb78e455043912a7ce3b5bb49c07b4e7c3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक भव्य महल के निर्माण के बारे में बहुत कुछ।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "c1fd13438c19aac1afbae54e290883058881b6390c6ada3e67679fdf69862f34",
+      "targetLanguage": "hi",
+      "translatedMeaning": "काश, काश, काश, काश, काश, काश, काश, काश, काश, काश, काश, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी, कभी,",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "56cd08f453bd44b7782744a0a87a1d02e4754509c22b700ea7619ff6487030a3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भृगुना को सुनने के बाद सोमकांतो क्रोधित हो गया।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "3b466ef3447cee09b991119b69aa7b4f26114cd4e6e4936c395b4d2b2787795b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसके विपरीत, एक संदिग्ध के रूप में निष्क्रिय हो जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "d5a4dbb3691798624112759ee3bde25a702482b2513a59cebb060e6e4eb478f0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वेदशास्त्र का अर्थ है भूत-भाव भावद्विद।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "31a5415d5fe4b8d0ccdd2427de5dd8c8d65337196456ea27fdd5be61deac2d33",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तपस्वी को डर लगता है क्योंकि वह डरता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "177073045aebb146606e790ff8b1f0c9064bcf9767d254de78812dc3d19a82c9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक निर्दयता के साथ, उसने अपने प्रतिद्वंद्वी को मार डाला।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "92381f5928b0d886ea12acb6f3153513ed3c9e0315145b2e9f0c33fff4ea3489",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तब विभिन्न रंगों की आकृतियों से भरा हुआ था।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "672b8f6298897877f84ea7d7744425735a22f26e56b5e878170d495a40e07be8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कूदना और दौड़ना, एक छोटे से सरीसृप को मजबूत करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "3c37daf6c4f64ea260002cd95a3e031e08253f923ce5a49b3e1a87c42391e5b5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मांस की अपनी खुद की खराब उपस्थिति में।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "6a53fc1dfd4b456f385d3ae6dd56665e2a4b54e507a19780e6b76be72537c517",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इतना दुखी, तनु शरण लौट आई।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "48ef25836f8184ed9f5b3898a06a53d357999263895111a4835922509b08f41d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अवधद्दीन ने वाचा पूरी कर ली और उसे समझ लिया।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "99485c9ba058374b3c83ca212ae833c87866ea8c11024026cb00242bdbf49d79",
+      "targetLanguage": "hi",
+      "translatedMeaning": "त्वचा पर नस्ल के दुश्मनों से कोई डर नहीं है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "40e167d9a2046d17f38fad8fb3e721b7af28d7f0cf819aea3e53a4194571a02d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "त्वचा के सामने, मैं मर जाता हूँ और मुझे मार देता हूँ।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "f80a5fb24a55f06d241b89695e04e2cef26675dd772c3ac7c48353804643b942",
+      "targetLanguage": "hi",
+      "translatedMeaning": "त्वचा के उत्पादन के लिए झुकने के लिए सही तरीके से आत्मसमर्पण करें।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "99ef9e204c4bd52a7c895a1b00b0489bc94c3e63078cba643356c39041532c02",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अब सब कुछ भयानक है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "19f7a07c841334cfaff9e44c77c6df6c396ae2e7e8dab21398b36c8cb330bc45",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसका अर्थ है पुनरावर्तित भृगुष्ट दीनवत्सल।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "170ab1f9dd849e0f395b457f875d83b33058c99d556cd36874d7248dda1741c2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मद्धवाक्या का अर्थ होता है राजा का जन्म।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "15a4070cafa263ace94b51455a505065f8bfcdc7c8f73742f3c3b3e26c327b67",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं बदला लेने जा रहा हूँ, ठीक हो जाओ!",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "9e1a05e56dec3788836469ddc9037b0d49236816a997c8f8f9409520c49bacaf",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मेरी चीखने-चिल्लाने वाली माँ दूजा के पास जाएगी।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "ad3ebdac7f48f67a7729c2390e465798db9c0da7becf4ab728c1a98a53ec188d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दूजा की आवाज़ सुनकर दोजा हैरान रह गई।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "cfd9c0b32424385d88ea029ffdfbba7b20f6525239a8f78ebf4c0ed884a8ba09",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तूतश और राजपूत दोनों को अपनी पत्नियों के साथ जोड़ा गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "964202118291acd8a4ed4a82e166c9b1e77b14919954fdb105aa8e7443b00d28",
+      "targetLanguage": "hi",
+      "translatedMeaning": ".. श्री गणेश पुराण में पूजा के क्षेत्र में विभिन्न पक्षीय पूजा को संदर्भित किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Upasanakhanda)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
