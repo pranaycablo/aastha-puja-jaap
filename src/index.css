@@ -541,4 +541,12 @@ html.large-text-mode {
   .aastha-canvas-bg > main > div[aria-hidden] {
     background-color: #fffbf5;
   }
+  /* Keep each scrolling surface independent of its neighbouring tabs. */
+  .aastha-canvas-bg > main > div[aria-hidden] {
+    will-change: scroll-position, opacity;
+    isolation: isolate;
+  }
+  .aastha-canvas-bg > main > div[aria-hidden] .aastha-deferred-card {
+    contain: layout paint style;
+  }
 }

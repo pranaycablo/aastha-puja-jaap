@@ -1,4 +1,4 @@
-import { OFFLINE_CITY_DATABASE } from '../data/offlineCityDatabase';
+import { CityPicker } from './CityPicker';
 import { isCityInDatabase } from '../utils/kundaliEngine';
 import { parseValidatedBirthDate, parseValidatedBirthTime } from '../utils/birthInputValidator';
 ﻿import React, { useState, useMemo } from 'react';
@@ -693,24 +693,10 @@ export const KundaliSamadhanModal: React.FC<KundaliSamadhanModalProps> = ({
 
                     <div className="grid grid-cols-2 gap-2">
                       <div>
-                        <label className="text-[11px] font-bold text-orange-950 block mb-0.5">
-                          {isHi ? 'जन्म स्थान' : 'Birth Place'}
-                        </label>
-                        <input
-                          type="text"
-                          list="quick-city-list" value={quickPlace}
-                          onChange={(e) => {
-                            setQuickPlace(e.target.value);
-                            if (quickErrors.place) setQuickErrors(prev => ({ ...prev, place: false }));
-                          }}
-                          placeholder={isHi ? 'उदा. वाराणसी' : 'e.g. Varanasi'}
-                          className={`w-full px-2.5 py-1.5 text-xs rounded-xl border transition-all ${
-                            quickErrors.place
-                              ? 'border-red-500 ring-2 ring-red-400 bg-red-50/70 text-red-950 placeholder-red-400'
-                              : 'border-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-500 bg-white'
-                          }`}
-                        />
-                        <datalist id="quick-city-list">{OFFLINE_CITY_DATABASE.map(c => <option key={c.id} value={isHi ? c.nameHi : c.nameEn}>{c.nameEn}</option>)}</datalist>
+                        <CityPicker hi={isHi} value={quickPlace} onChange={place => {
+                          setQuickPlace(place);
+                          setQuickErrors(prev => ({ ...prev, place: false }));
+                        }} />
                         {quickErrors.place && <p role="alert">{isHi ? 'सूची से जन्म शहर चुनें।' : 'Choose a supported birth city.'}</p>}
                       </div>
 

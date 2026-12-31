@@ -1,0 +1,7 @@
+# Offline India place directory
+
+GeoNames geographical data © GeoNames contributors, https://www.geonames.org/ , CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Extracted from IN.zip, cities500.zip, admin1CodesASCII.txt and admin2Codes.txt at https://download.geonames.org/export/dump/ on 31 December 2026. Filtered populated features excluding abandoned, historical and destroyed entries, reduced fields, selected available Devanagari aliases and grouped by ASCII prefix. Includes villages and localities. Coordinates are locality points. Administrative names reflect GeoNames and may differ from current district boundaries.
+
+District reference list from Ministry of Panchayati Raj Local Government Directory via https://github.com/shrinivas-sn/india-lgd-index-api/tree/main/backend/data , source date 08 December 2026. State and district names and district codes retained. Districts are reference entries only. No geocoding by district centroid.
+
+The Android package includes the index and 380 local shards. English prefix search uses the first two letters. Search can be narrowed with a comma and region. Selected location records are cached on this device. Missing cache after a profile transfer requires reselection. Run node scripts/check-india-places.mjs after updates.

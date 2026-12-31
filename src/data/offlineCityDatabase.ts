@@ -119,6 +119,17 @@ export function searchOfflineCities(query: string, limit = 15): OfflineCityEntry
 }
 
 export function resolveOfflineCity(query: string): OfflineCityEntry | null {
+  const match = /\[(\d+)\]$/.exec(query.trim());
+  if (match) {
+    try {
+      const city = JSON.parse(localStorage.getItem('aastha.geo.' + match[1]) || 'null');
+      if (city?.id !== 'gn' + match[1] || city.ianaTimezone !== 'Asia/Kolkata' ||
+          !Number.isFinite(city.latitude) || !Number.isFinite(city.longitude) ||
+          city.latitude < 6 || city.latitude > 38 || city.longitude < 68 || city.longitude > 98 ||
+          query.trim() !== city.nameEn + ', ' + city.stateOrRegion + ' [' + match[1] + ']') return null;
+      return city;
+    } catch { return null; }
+  }
   const q = query.trim().toLowerCase();
   if (!q) return null;
   // Exact match first
