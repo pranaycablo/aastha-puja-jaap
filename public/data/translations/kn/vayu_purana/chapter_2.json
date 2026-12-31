@@ -1,0 +1,934 @@
+{
+  "schemaVersion": 1,
+  "bookId": "vayu_purana",
+  "chapterId": "chapter_2",
+  "targetLanguage": "kn",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "630cd4071dbb868dd7cfec2983a1543b40b4be9af6e06778ffc83e9bd8e123ca",
+  "verseCount": 92,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T12:53:02.582099Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "4b1d5ed4c1648c4d985d16315527d64d80fc97057c5b10f33975cddce7f5a018",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಪ್ರತಿ ಬಾರಿಯೂ ಸುಣ್ಣದ ಕೃಷಿಯಲ್ಲಿ ಪುನರಾವರ್ತಿಸಿ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "69684b94c3e9a46f14107a57fbaa61f753cba092a5d2cd81330bf01b6722c1bd",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈ ಋತುವು ಎಲ್ಲಿ ಕೊನೆಗೊಂಡಿತು ಎಂಬುದರ ಬಗ್ಗೆ ಅವರ ಅದ್ಭುತ ಕಾರ್ಯಗಳು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a4ec7cc42a030f53dd618e397c149aa32df5782780c17f985ec97408f2c523f9",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಎಷ್ಟು ಸವಿಯಾ ತ್ವರಿತವಾಗಿ ಮತ್ತು ಹೇಗೆ ಕೊನೆಗೊಂಡಿತು?",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "a581ab4a908848acf31052659201ba7016395e5e82983230f55aa15da27b240f",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅಚಚಕ್ ಮತ್ತು ಪುರಾಣಗಳು ಅವರಿಗೆ ಹೇಗೆ ಆಘಾತವನ್ನುಂಟುಮಾಡುತ್ತವೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b25a5556f85f49669988e7e1350bb8b7617f7879629c2112a6ba5a8bb431ea30",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ವಿಚಿತ್ರವಾದ ವಿಸ್ತರಣೆಯ ಹೊರತಾಗಿ ಕುತೂಹಲಗಳು ಹೀಗಿವೆಃ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "dc1bb3e81924d68cea3d1b0ed4a15c186875239a313464cbb494bf9782eaf7b6",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಸುಣ್ಣವು ಪ್ರತಿ ಪದಕ್ಕೂ ಒಳ್ಳೆಯದನ್ನೇ ಹೇಳುತ್ತದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "9e831b208ee2f26061f9b6e5b4c5da3a637bf857558c4a61701c3586ad26423e",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈಜಿಪ್ಟಿನಲ್ಲಿ ಅವರು ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತಾರೆ ಎಂಬುದನ್ನು ಅನುಸರಿಸಿ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "807ecd6dfbebe6515e1e537c417544897e3ee41935d3b410346fdeaf94a7662e",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಕಾಲವು ಇಷ್ಟವಾದಷ್ಟು ಬದಲಾಗುತ್ತಾ ಹೋಯಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "f60b789a61f600b65257c291c3d657fca794b7c67308a6fda8ae31172bafb3d1",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಪ್ರಪಂಚವು ಸೃಷ್ಟಿಯಾದ ಜಗತ್ತು ಹೀಗೆಯೇ ಇದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "753e002e3fe78694bf0f47b6971955908ea4e828e8d413f34df397ac2f63aafc",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈಜಿಪ್ಟಿನಲ್ಲಿ ಈ ಋತುವು ಒಂದು ಸಾವಿರ ಚಕ್ರಗಳ ಪುಣ್ಯವಾಗಿದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "e8231fdfe72631d2fddabff515fac6033de8b9c7e1b843bc621c7fe5a8c83c44",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ತಪೋ ಗೃಹಪತಿಯಾಗಿದ್ದ ಬ್ರಹ್ಮನು ಸ್ವತಃ ಬ್ರಹ್ಮನಾದನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "8e9062c2e63067f3da85944a4404ff6a2f0943b094c14253b9edace4ee6a717f",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಇಲ್ಲಿ ಹೆಂಡತಿಯು ಬುದ್ಧಿವಂತಳಾಗಿರುತ್ತಾಳೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "18fc8a04a0f2b2a78e482b6b4d00121cccbff4d9291691703fd6f00968d55087",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಮಹಾತ್ಮರನ್ನು ಅವರ ಮರಣದ ನಂತರದ ಅಧಿವೇಶನದಲ್ಲಿ ಗೌರವಿಸಲಾಯಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "bb8a9217c277adad04356e2a1af234426d8824ac6be15e975cdf21b204c3d4da",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈಜಿಪ್ಟಿನಲ್ಲಿ ಪ್ರತಿ ಸಾವಿರ ವರ್ಷಗಳಿಗೊಮ್ಮೆ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "b7d6c364032699d564ca14508e2dd1a38fc1c99aa1562c8685203f218d170f45",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಧರ್ಮ ಚಕ್ರದಲ್ಲಿ ನಿಮಿರನು ಎಲ್ಲಿ ಬಿದ್ದನು ಎಂಬುದರ ಬಗ್ಗೆ ಗೊಂದಲವಿದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "e0ed7145cbd092d448639fe3aac700237f0315a77f1942a18d48e2a1b192a392",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಕರ್ಮನು ಅವನ ಪ್ರಸಿದ್ಧ ನಿಮಿಷದ ಮುನಿಗಳನ್ನು ಪೂಜಿಸಿದನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "21d5a89a1f8af917ca22cfd626f5f52679c792d196412ec42902d5ed69b534df",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅಲ್ಲಿ ಅವರು ಗೋಮತಿ ಪುಣೆಯಲ್ಲಿ ಸಿದ್ಧಚರಣೆಗೆ ಸೇವೆ ಸಲ್ಲಿಸಿದರು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "6fd54f0ee622df8ecada03ee89b4a86bcc7de48f15937bf7558402f47ef42bd3",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ರೋಹಿಣಿ ಅಲ್ಲಿ ಮಲಗಿ ನಂತರ ಸೌಮ್ಯಳಾದಳು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "a80721fc905601bed4e235ec6512d1fb362260abbce78978f8c6da5be4819484",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಶಕ್ತಿಯುತನಾದ ಇವನು ಸಮಭಾವದ್ವಿಶತ್ನ ಮಹಾತ್ಮನಾಗಿದ್ದನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "9ef8314447f3d6abe3f753a70547c629157507179ba8d7250b9489b0ef6fc5f3",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಆರುಂಡತಿಗೆ ಮಲಗುವಾಗ, ಅದು ಅತ್ಯುತ್ತಮವಾದದ್ದನ್ನು ಹೊಂದಿರುತ್ತದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "6ddedf5be34e97d69ae650bdeaee77e818b6875441a051b9e925e9234f1c33ff",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಕಲ್ಮಾಷಪದನು ರಾಜನಿಗೆ ಮತ್ತು ಅವನ ಶಕ್ತಿಗೆ ಶಪಿಸಲ್ಪಟ್ಟಿದ್ದಾನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "324272ba6669fb2b59342eb3aee9b3d5d99a447ebd1941d939a9af98008a331c",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅಲ್ಲಿ ಸಾಮಭವದ್ವಿಶವ ಮಿತ್ರ ಮತ್ತು ಶಿಷ್ಯರ ನಡುವಿನ ವೈಷಮ್ಯವಿದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "481811aa0ed13ec5caa337f1c0bb92e8bb92dd78f77685437b253aea84d76415",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಕಾಣದ ಸಮಭವನ್ ಚಂದ್ರನ ಮೂರು ಪರಗಣಗಳು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6af36f19c27aab0b98967d94b278c327b0ab3e2d1bfca0ee261a4de8838e0417",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ವಶಿಷ್ಠನು ಆ ಜಾತಿಯ ಮೇಲೆ ಆಳ್ವಿಕೆ ನಡೆಸಿದಾಗ ಅವನನ್ನು ಸೋಲಿಸಲಾಯಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "2d23b14fdd348b52da1a2f4b8b4bebe3334b117da0c5673dd707465abc397f9c",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅಲ್ಲಿ ಅವರು ಈಜಿಪ್ಟಿನಲ್ಲಿ ಒಂದು ಅಧಿವೇಶನವನ್ನು ಕಳೆಯುವ ಬ್ರಹ್ಮಚಾರಿಗಳಾಗಿದ್ದರು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "e0d25792b74c694ba50a754e045904059e29f803c87342c7ad344f0bddd25011",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈಜಿಪ್ಟಿನಲ್ಲಿ, ಅಲ್ಲಿ ನೈಮೀಷಿಯು ತನ್ನ ಆತ್ಮವನ್ನು ನೆನಪಿಸಿಕೊಂಡನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "9762b44f5e76dc9f9bac13c3b464260918df41858a1305a90b47ded1efa80ea3",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಆ ಮೂರರಲ್ಲಿ ಹನ್ನೆರಡು ಮಂದವಾಗಿರುತ್ತವೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "d32dde6cbe2364eeaa9e1deb6d3e6bae29607ae7acac0656128bc41614db15bc",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಪುರೂರುಸಿಯು ವಸುಂಧರನನ್ನು ವಿಕ್ರಾಂತದಲ್ಲಿ ಆಳುತ್ತಾನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e5e0f49541ec03c5361a6df35a6f5502b1e60169918bab1d8ba81fb77975d920",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಹದಿನೆಂಟನೇ ಸಮುದ್ರದ ದ್ವೀಪಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "55c8c5e9757629e316cc213704d2caaca9df4d826dc86cb3369fecde35b798f1",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ತೂತುವನು ಆಭರಣಗಳನ್ನು ಕೊಳ್ಳೆ ಹೊಡೆಯುವವನಲ್ಲ ಎಂದು ಕೇಳುತ್ತಾನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "80fd412b524b9e303399bbdef314079b9e91d9c0bcc74bfaf56341ab30ca5d8a",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಉರ್ವಶಿ ಮತ್ತು ದೇವಹುತಿ ಪ್ರಚೋದಿಸಿದ ಚಕಮಕಿ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "6200a0706b226c5b40ac63e64d32910b127cd44dfa9a80998cf11f33fb2b0981",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅಜರ್ ಮತ್ತು ಅದೇ ಸ್ವರವರ್ಗವು ಒಟ್ಟಿಗೆ ಸೇರುತ್ತವೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "788552ea394a810b4c628bfecd0f9e33896c7470ab7fe81aad30c23d5bcf605c",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈ ಋತುವಿನಲ್ಲಿ ರಾತ್ರಿಯಿಡೀ ಚಾಲ್ತಿಯಲ್ಲಿರುತ್ತದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "111d0e3a06d5dd8869646f9209e9107e93d77faf948f04c12e42588a65d31eee",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈ ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಗಂಗಾ ನದಿಯು ಗರ್ಭದ ಮೇಲೆ ಹೊಳೆಯುತ್ತದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "2defa270f3cb0cdfd1600128f1f8d523335c98f7c09d80251a3c496603a3bdb5",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ನಂತರ, ಆ ಜಿಂಕೆಯನ್ನು ಬೆಟ್ಟದ ಮೇಲೆ ಬಿಡಲಾಯಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "05764b1e440b934029f5d99ef872a109542284d7f5aa8068f5bce0cdf1d52b34",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಜಿಂಕೆಗಳು ಮತ್ತು ನಂತರ ಮಹಾತ್ಮರ ಯಜ್ಞದ ಮೈದಾನಗಳು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "adcaae81a2c4439a714dcfcd622d0d669ff091e87f6a3a9adeb7e4e723de8910",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ವಿಶ್ವಕರ್ಮಾ ತನ್ನನ್ನು ತಾನು ದೇವರೆಂದು ಭಾವಿಸುವ ಲೋಕಭಾವನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "cc1d589c8d033f6fec731e5e5b33150da6bd6e8f02b3d599046c57ec55ef78a1",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಗುರುಗ್ರಹದಲ್ಲಿ ಅವರ ಆತ್ಮಸ್ಥಾಪಕತ್ವ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "40e8122f3e7ca6892837cfaba7e017031305ffa3af4f13049d72801b579bb47a",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಗಾಳಿಯು ತನ್ನ ದೇಶವನ್ನು ಬೇಟೆಯಾಡಲು ಓಡಿಹೋಯಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "41d072f1e321668978d0b2a49e5240a868cf040fe1d005342969bf6ed1656bd1",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅವನನ್ನು ನೋಡಿದಾಗ ದೊಡ್ಡ ಆಶ್ಚರ್ಯವಾಯಿತು, ಯಜ್ಞದ ಬಾಗಿಲನ್ನು ಅಳಿಸಿಹಾಕಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "248ab12cb44ab62dc2cd68286ba54f785a9d02e29ef8c6f9412fcab8c90fce18",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಭಯಭೀತರಾಗಿ ವಿಜ್ಞಾನವನ್ನು ಖರೀದಿಸಲು ಮುಂದಾದರು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "e740bb9649551e307c7a8826372d4f5d9cae61f6fa41d03dad1d81f6a18a06d8",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಒಂದು ಕ್ಷಣದಲ್ಲಿ, ಅದು ಒಂದು ದೊಡ್ಡ ಸರೀಸೃಪದಂತೆ ಕಾಣುತ್ತದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "46c3986ee00dfc6325956958b5abaab231d552f7b1a85c9673883283b98c73a6",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಸ್ವತಃ ಸೋಂಕಿಗೆ ಒಳಗಾದ ಕುಶ್-ವರ್ಜಿನ್ ವೈದ್ಯರು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "e600175055b7a1647fa885954ee7e4484ba1f0af9611c5a1416398f7746cba0d",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಆ ಕ್ಷಣದಲ್ಲಿ, ರಾಜನನ್ನು ಪ್ರಾರ್ಥಿಸಲಾಯಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "2bd6ec4b46f37dd775cc4649f817a33662c52e41dbb8dfd531f44b57017217e9",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಕುಷವಜರಾಯನು ರಾಜನಾದ ವ್ಯಾಜತನನ್ನು ಉಲ್ಲೇಖಿಸುತ್ತಾನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "d7267c93d76948a505bb7564179c852afe8401d719b0c5a816fe4e5fac288797",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅಂತಿಮವಾಗಿ, ಅವನು ತನ್ನ ಮಗ ಮತ್ತು ಸಹೋದರನನ್ನು ಬಿಟ್ಟುಹೋದನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "ebae98c81111743e37467b3a190c3510f7be26d1b96ad5762f02e99e5f9a91bd",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅವನು ತನ್ನ ತಂದೆಯನ್ನೇ ಅಗೆಯುತ್ತಾನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "2b0451bbf1f2b8f051a0c0ebfe17f234e2100fb65fdfcbece458b589502e3905",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಆತನು ಅವರಲ್ಲಿ ವ್ಯಾಪಿಸಿಕೊಂಡಿದ್ದನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "45fc577652590e44c63634b71d405056de0d1d1654db8ff7e4859e161a0e9b28",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅವರು ಆರೋಗ್ಯ ಮತ್ತು ಯೋಗಕ್ಷೇಮವನ್ನು ಕಾಪಾಡಿಕೊಂಡರು ಮತ್ತು ಅಲ್ಲಿ ನಿಧನರಾದರು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "c2199297f7fd06fd0c31c9b07ee146287da02deb6e368cffad528e688184c62c",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಸಾಂತ್ವನ ನೀಡಿ ಮತ್ತು ರಾಜನಿಗೆ ಬ್ರಹ್ಮಧರ್ಮವನ್ನು ಕಲಿಸಿ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "92938290ff4c586e4a7736c430d1cbe6ef2203a9e0e94b8da457cf216e1b29d7",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಒಂದು ಋತುವಿನೊಳಗೆ ಅದನ್ನು ಮಾಡಲು ನೀವು ಸಿದ್ಧರಾಗಿರಬೇಕು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "cd45547a06e71e70a6564828c1d99fe3c4d580f910a610b5f38dcb18f83e0317",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈ ಅಧಿವೇಶನವು ಮಹಾತ್ಮರಿಗೆ ಬಹಳ ಆಶ್ಚರ್ಯವನ್ನುಂಟುಮಾಡಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "9e46b163a37787d70a6e7659ff74e9bf0aac2aef94b47837fe54ccf642e2439f",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಜಗತ್ತು ನಾಶವಾಗುತ್ತಿರುವವರ ಸಂಪೂರ್ಣ ಜಗತ್ತನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "79ec09301505e647b2691380526aaf56d08f9eb3a37654e04f87337b74a2dff6",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ವೈಖನ್ಸಾಯಿಃ ಪ್ರಿಯ ಖೈರ್ವಾಲ್ ಅವರು ಈ ಹಿಂದೆ ಬರೆದದ್ದನ್ನು ಬರೆದಿದ್ದಾರೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "bd14fa5b8a3c7f448a2b587ff42c009ac87df66a726c84f160d5975f3eb6bb1e",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಇತರ ಮುನಿಗಳು ಸೂರ್ಯವೈಶ್ವರನ ಪ್ರಭುವಿನಿಂದ ಗುರುತಿಸಲ್ಪಟ್ಟಿದ್ದಾರೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "6c26f5abba2b9803c826d62f425091030a6b1d4ea5b38b6cd82203cfbf0a4e8b",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಪಿತೃದೇವದಾಸರು ಸಿದ್ಧೀರಂಗಧರ್ವರ್ ಅವರ ಚಾರಣಗಳು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "04a6bfe2ae2dcc3904e8301f6d3ecb187ec7751d0d78319dee1859cca8aaf8f6",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಸಮರಾಯಿಸತ್ತು ಸುಬಾಯರ್ ಜುಷ್ಠ್, ಉದಾಹರಣೆಗೆ, ತೈರೇವೇಂದ್ರ ಸದರ್.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "c35a851d5d42276fdf4e5de54e5a8feb44166568ccd3d986f1c78b3446f73866",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ದೇವರುಗಳು ತಮ್ಮ ತಂದೆ ಮತ್ತು ಪೋಷಕರ ಕ್ರಿಯೆಗಳಿಂದ ಸ್ತೋತ್ರವನ್ನು ಸ್ವೀಕರಿಸುತ್ತಾರೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "bcebceb25102e41ebd0a3f7e881dbbc954f518585cb4226445de15918f345d1e",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಗಂಧರ್ವದಿನ್ಗಳಂತೆಯೇ ಅರ್ಚುಗಳು ಸಹ ಇವೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "c94cd21d21ccf88ff1b49df9aaef8211d7631b053b103aab275f32d50352a27c",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಪ್ರಾರ್ಥನೆ ಸಲ್ಲಿಸುವ ಪರಮ ಭಕ್ತನಾದ ಕರ್ಮಂತರಶೈವತ್.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "3de71a21964ebacc45b6751130d95a99a2212c387a6db66a8ff567f748ce3e86",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಗಿಡಮೂಲಿಕೆಗಳು, ಗಂಧಕಗಳು ಮತ್ತು ಇತರ ರೋಗಗಳು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "19299559258addd10f099971663ed060a41dd16e8e439984ba710e014173c327",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಬಡ್ಡಿ ದರದಲ್ಲಿ ವೀಕ್ಷಿಸಿ...............................................................................................................................................................................................................",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "d70c0af9b0a51ee0c1d7c1d3fa961f26b6e69b9f7bb9a77089be5c6a2809f42d",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಮಾಂತ್ರಿಕ ತತ್ವಜ್ಞಾನಿಗಳು ಮತ್ತು ಜಗತ್ತು ಪರಸ್ಪರ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "54d5500078cafc0847d512a527194bf0d7829ef367d5ce778254dae2c1de51ec",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ವಿವಾದಾತ್ಮಕವಾಗಿ, ಪ್ರತಿವಾದಿಯು ತನ್ನದೇ ಆದ ಹಕ್ಕನ್ನು ಹೊಂದಿರುತ್ತಾನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "5b56d6c010276929d64fc48778621369d7af28f09e638ea77671f8b3650912a3",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಋಷಯರಾವುಡ್ ವಿದ್ವಾಂಸರು ಸಂಖ್ಯಾಶಾಸ್ತ್ರೀಯ ನ್ಯಾಯವನ್ನು ಹೊಂದಿದ್ದಾರೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "68f2ad2b7e19c514ddc339aa66def209951d337bad9c5a4700b2a302d2017a3a",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅಲ್ಲಿರುವ ಇಬ್ಬರು ದೈವಿಕ ರಾಕ್ಷಸರು ಇಲ್ಲ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "85dcc4f0a4147c6a58633d8fbfdeaf41652b0730e9de76cd150153cae5ee8615",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಯಜ್ಞವನ್ನು ಮಾಡುವ ಅಥವಾ ನೀಡುವ ಅಥವಾ ಯಜ್ಞವನ್ನು ಮಾಡುವ ಯಾವುದೇ ಮಾಂಸವು ಯೋಗ್ಯವಾಗಿಲ್ಲ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "9c14caff4f181a3f68ab57a0712e82f06d262075d701949c25d10f5f190391f8",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಪ್ರಾಯಶ್ಚಿತ್ತವು ಕಠಿಣವಾಗಿದೆಯೇ ಅಥವಾ ಇಲ್ಲವೇ ಎಂಬುದನ್ನು ಅಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲಾಗಿದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "8a69c1157b6b31c09f81e929916b49b508bf1f81e4a35a08430b0d9e801727eb",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಶಕ್ತಿ ಪ್ರಜ್ಞೆಯು ಕ್ರಿಯಾಯೋಗೈರ್ ವಿಧಿರಾಸಿಯಿಂದ ತನ್ನನ್ನು ತಾನು ಸ್ಥಾಪಿಸಿಕೊಂಡಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "5e9df5455be4efe0f8e7b749283837fffbe9ab48c61bb36a8a153034589de71f",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಹೀಗಾಗಿ, ಹನ್ನೆರಡು ವರ್ಷಗಳು ಕಳೆದ ಋತುವಿನಲ್ಲಿ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "e9bb1d66e84f7b17ab19d530e0c5e1ca1a7f53c5968f98ccb41b7bd343f4480f",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಋಷಿಮುನಿಗಳು ಧೀರ ಜ್ಯೋತಿಷಿಗಳನ್ನು ಪ್ರತ್ಯೇಕಿಸುತ್ತಾರೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "5ae9d5ad20b166f3c1473f56183101b80636dff7432f0a43bcfff5c926f3bf27",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಚಕ್ರದಲ್ಲಿ ಹಿಂತಿರುಗುವ ಎಲ್ಲಾ ಬಲ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "f05b7192c2c3897c0bedbfc92ed58354d402589b69ad3be1e822af89298e7b83",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಕೊನೆಗೊಂಡ ಯಜ್ಞದಲ್ಲಿ, ಎಲ್ಲಾ ಗಾಳಿಯು ಮಹಾಶಕ್ತಿಯಾಗಿರುತ್ತದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "05e4796f6313cc50a39b5e03b78dd4f653fa8c65a9ccc3050608e8375630bee7",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ನನ್ನ ಆತ್ಮಸ್ಥಾಪಕತ್ವದಿಂದ, ನಾನು ನೀವಿಬ್ಬರಿಗೂ ಹೆಮ್ಮೆಪಡುತ್ತೇನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "b3ff7e8712879d7fad22a72aa25e6f16cf36ee2fd851fa2dfc55cd9c617e699d",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಪ್ರೇರೇಪಿಸಲ್ಪಟ್ಟ ಮತ್ತು ವಂಶಸ್ಥರಾಗಿದ್ದ ಆತನು ತಾನ್ಬ್ರಾವಿಯ ಒಡೆಯನಾಗಿದ್ದನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "78b8c91b80664ac1e2238a82aa70720e34070e9d660b5182465785e83a0ebe37",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಶಿಷ್ಯನು ತನ್ನ ದೇವರಾದ ದೇವರನ್ನು ನೇರವಾಗಿ ನೋಡುತ್ತಾನೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "2569a7d6d319775edeb2c914418972cd7a2c8888470387dc28c8d7de8ec18d21",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅನಿಮದಿವಿರ್ಷ್ತ ವೈರೇಶ್ವರ್ಯವು ಸಮನ್ವಯಗೊಂಡಿತು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "a353938ada169904bf585a88bfa4ec1e2aefdd163e600e037320b315e8fbd474",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ತ್ರಿಯಗ್ನ ಮತ್ತು ಧಾರ್ಮಿಕತೆಗಳಿಂದಾಗಿ ಎಲ್ಲಾ ಜಗತ್ತನ್ನು ತುಂಬಿದವನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "d9098026ca62271f2be9aff11f785657ed13c45c7503e99f19fb6c37ec456752",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಏಳು ಮಂದಿ ಒಡಹುಟ್ಟಿದವರು ಅರ್ಧ ಹಡಗಿನಲ್ಲಿ ಇರಲು ಯೋಜಿಸಿದರು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "9324709da566b6830e977749f07159650a5c8cb65dee0f5a913d8c3e02c8af4f",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಏಳು ಅಂಕಗಳನ್ನು ಹೊಂದಿರುವ ವಿಷಯದ ನಿಯಮ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "14dcc03c03cd5a921254d5a2e87877c5e0a043b77bdd1747a153b60682907bb8",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಶಸ್ತ್ರಾಸ್ತ್ರಗಳನ್ನು ರಾಕ್ಷಸರನ್ನಾಗಿ ಮಾಡುವ ಮಹಾನ್ ವ್ಯಕ್ತಿ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "9b74d4ab82539b9031dbcdd8c5b54344c81122d01bf9255fc517cea1a23c9c23",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ತೇಜಸ್ ಮತ್ತು ಶಿಷ್ಯ ಆನಂದದ ದೇಹ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "05c97fd88a6a8721cee6f133552aefaf9b5b01fe17b80c9cb38767e85a0f858f",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಜೀವವನ್ನು ಉಳಿಸುವ ವೃತ್ತಿಗಳು ಮತ್ತು ಐದು ಕಾರ್ಯಗಳ ವೃತ್ತಿಗಳು",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "3670a4e902929392b672893810cee111994574f87f1717b38728e84b7d0c4d82",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಪ್ರೇರೇಪಿಸುವ ದೇಹಗಳನ್ನು ಧರಿಸುವುದು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "ba6c98012f8abdf1e508911adfb440a34a2f815279ad6f234a454e00a5951d9b",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಆಕಾಶವನ್ನು ಹೊಂದಿರುವ ಗುಣಲಕ್ಷಣಗಳುಃ ಧ್ವನಿಯನ್ನು ಸರಿಹೊಂದಿಸುವುದು",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "8ee2445b867b82fcdd4503346d4a08c96bb3d6ca4cceddcfcae1d63c6c26b5ee",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈ ಪ್ರಕೃತಿಯನ್ನು ಮನುಷ್ಯರು ಅನುಭವಿಸುತ್ತಾರೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "d250283514936e02953229a9eea4747115130e71a749b0b3b69283effde42eb8",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅಲ್ಲಿಯೇ, ದೇವರು ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು-ವಾಯು -",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "e62a6cae5d45ca8764d1215a7757f00b322b6d5b36e172d201f2ee01d338f189",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಗಾಳಿಪಟಗಳನ್ನು ಪರಿಹರಿಸಿದ ಶಬ್ದಾರ್ಥಶಾಸ್ತ್ರಜ್ಞ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "e8c96a42d5cd7e3fb2263e1e0f11cec9a92225e4af9f7bf75fd762c2b51b660e",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಭಾರತೀಯನು ಎಲ್ಲಾ ಮುನಿಗಳನ್ನು ವಿನಮ್ರವಾಗಿ ಪ್ರವರ್ಧಮಾನಕ್ಕೆ ತಂದನು.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "8e82cb471999800f354191436bac143694caab1273637b5b87c25f860fbffa58",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ದಂತಕಥೆಗಾರ ಸುಮನಾಸ್ ಅವರು ಹಳೆಯ ಆಶ್ರಯವನ್ನು ಹೊಂದಿದ್ದಾರೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "e182a4fb83cfff4059935f3f79b7d0c7da40354c3f0e62dd38ebc88350c3db1c",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಶ್ರೀ ವಾಯುಮಹಪುರದಲ್ಲಿ, ಇದು ಹನ್ನೆರಡು ವರ್ಷಗಳ ಅವಧಿಯನ್ನು ಸೂಚಿಸುವ ಎರಡನೇ ವರ್ಷವಾಗಿದೆ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "c5fb12f76472e181bb05bac30428ce1efab9c516370f1c4832aef4ec4eb06729",
+      "targetLanguage": "kn",
+      "translatedMeaning": "| * 1.2.6 ತಪೋ ಗೃಹಪತಿ--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
