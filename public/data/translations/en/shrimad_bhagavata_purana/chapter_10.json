@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "bookId": "shrimad_bhagavata_purana",
+  "chapterId": "chapter_10",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "4e910cb7ac23f2e6f24f7b7034dc292bee7a460103c4a664654512c61daf74b9",
+  "verseCount": 38,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:26:29.587352Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "df39335f57b107a6aa3d5f6cfa0ec0087e98e0ad54ede198c054e1037125fc79",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shaunak said, \"Yudhishthira, the chief of the righteous, who killed his own descendants and killed himself, how did he come to eat the food that was forbidden to him by the sympathizers?\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "ef36f0e008278736a4d42d2cc3b230c3a3ac88024e9e770ce250f229befb509e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Suta said, \"The clan has defeated the oppressed and defeated the oppressed. After investing, the kingdom has become dear to the true God Yudhishthira.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "04ae6a08cff41479451dd52e1c4ee8525eb38d1bd03f9851631bef602c3b9e66",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nishma ̄ ya ̄ said to Bhishma ̄ n ̣ i ̄ that the science that was going on was illusory.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "4d506c39709492c7df9668f23eb52bb770095d50e985893ec20cb44e643463b5",
+      "targetLanguage": "en",
+      "translatedMeaning": "(Anushtupa) The work and the rain of the year are for all the days of the year.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1d56b294929790a8e61cc1ae32036f2f3c401131ff25deb7d1cda2161f31bbf5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rivers, the seas, and the valleys are full of vegetation. Look for all the herbs and herbs.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "a2a20fd431ef6442a82c4fb9ff0e2feb68627515d2b4703b1c3978385cf4bd12",
+      "targetLanguage": "en",
+      "translatedMeaning": "The plague and the pestilence of the river consumed him, and he was put to death.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "96915987ab756ed9bcd6b21b469891541ac86ffd696c98ccf06a29493b96c3c7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ushita spent a few months in Hastinapur.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "23ae6f9c7bb71ff03276343b2324eb5140315fafbc94172d4df275dc2d35d4e4",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when they had asked him, he sent word to the council, saying, \"Come, let us take a chariot, and let us go to the council.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "339d8a24818504703001d266aafa503efe832c510aa6d03b8a8ae03141e7d4df",
+      "targetLanguage": "en",
+      "translatedMeaning": "Subhadra, Draupadi, Kunti, Virata, and Gandhari, Dhritarashtra and Gautama were the young men.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "7262a9dd5dd46bf06a0826dd9407818f9ed5e07a5596aecc600931528b2a548c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Men, women, and sheep, and fish: neither shall they be able to swim in it, nor shall they be able to swim in it.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "4b90b01cd70660d4e2aaf34afdc47dd6a7a78067c4f0c7b0aab2dc0510826d9e",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who is free from the falsehood, does not want to be shaken; but whoever is able to do this, let him be angry with him. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "61c30062abcb16abc9cfa19e42950d7b3caad4d4b8bff2f3cad14998cd73b4a0",
+      "targetLanguage": "en",
+      "translatedMeaning": "When they had entered the city, they said to him, \"Go, eat bread and drink wine.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "d6c0e75fcd75fd1b0614bf72706339e60fe7158a2092dbe78c3544e98f12db09",
+      "targetLanguage": "en",
+      "translatedMeaning": "All of them were in a hurry to see him for a few minutes.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "a12bb08618f6230d2ad5f1d80df3adfd0e58a9841ab50576a7066fbf8edbcc5f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The steam that was spewed out of the wine well came down to Devaki.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "cdb9248bfd32a064eb7a97ba9e2f0c862187b0e9ae9631f794469a65abd8190e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The mridangam and the mridangam and the veena and the goat and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock and the bullock.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "279d759163c54d3e7e5cc186c2c52c2318f8d75995982007ca6a689c1710a0a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The palace was full of flowers and flowers. The trees were full of flowers and flowers.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "0dc8b23b50c55556bce664c6a41fffe498e27281b378007abea293b7fc8eefb9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sheet of linen was set free. The gems of gold were dear to the beloved.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "b0029b62027f006ae750a9493c9613949839bb140e85a2801c9fcca7a9abbb41",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who lived in Udhava satyaki were filled with joy.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "2be3fd78ddd95e2aef584a7fa728c4486a84e7a4a726910c0d01555f10ac46f2",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are two kinds of truth, the truth and the wisdom of the unrighteous.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "dff97544e01ebe6110446c1a0b0fe2f0e04142f6b8d600b74421b6abd5b46b38",
+      "targetLanguage": "en",
+      "translatedMeaning": "Let us consider one another as good friends, for Kauravindra is the wife of all women.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "94cca53b89dc219c4d21f06a1b126cafefa73f401fbd0423409fb02403734c37",
+      "targetLanguage": "en",
+      "translatedMeaning": "The old man is the same as the old man, who was a special spirit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "1d4d134d8099a5f56a347c6086df9c6671d778b66ff8fe9d37e606e797a58e58",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is he who asked his own self, and found nature in his own soul.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "b8a3bcfaac5f0171a638ea28cf3ef416569331f584eaa96a55e203e1cc448373",
+      "targetLanguage": "en",
+      "translatedMeaning": "He said, \"Do not be afraid of the sun, or of the dead, or of the dead.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6b5f08e8958c0dc7bf928c79160465028ab022a9ffd8136d479e24d92131c764",
+      "targetLanguage": "en",
+      "translatedMeaning": "He or she composes this song in the right or in the wrong places in the Vedas and in the caves. He or she is not created by the Spirit of the world but is created by the Spirit of the world.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "84f66bdc89dff0d3699474c23fa75c519ef98d1fc1ba158ceaf3ab1b4220e573",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who lives by righteousness and does not sin and does not die by righteousness and does not die by righteousness and does not die by righteousness, but lives forever and ever.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "a6c2e62cad7d2dfc9d6c15f3baa4c1e3adc6ae6d1d50b01429af7e27a4cdbb99",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ah, praise Allah, the Most Gracious, the Most Gracious, the One who gives birth to a son, Rishabh, Shriya, and his wife, Sankranti.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "5c2d9bb7af93758b907e11609066691f796eea9d1e1fe54da9ff1f8372a2e8af",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ah, the world is a blessed place, a desolate place, a reproachful place, and a loving-kindness, and a loving-kind-kind-kind-kind-kind-kindness, and a loving-kind-kind-kind-kind-kind-kind-kind-kind-kindness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "ab5b3920b402ba795743c45acb5197e2840f9922c553e61a25191a58cdea82f7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The day was dedicated to God through the drinking of the holy water, which He had taken from the dead.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "40b6f9c5c8b3aa70e78e7649cca558f65bf56424720babe564a73f9d2fae840a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The semen that was given to the souls of the dead was also given to the chief priests who were sent to them. Pradyumna Samba sat on the earth for thousands of years.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "b284cb8a4ee3a49ca609929f8672846bdcca935c2ff3f99d4faef1019fea66c6",
+      "targetLanguage": "en",
+      "translatedMeaning": "After this, the woman makes herself a parrot to remove her muscles. The husband, who is being pushed out of the house, does not touch her heart with any kind of complaint.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "2c935ca5b8f65da624b75be1374068d7b9d176f9434fb1efdee903ac92384342",
+      "targetLanguage": "en",
+      "translatedMeaning": "(Anushtupa) And when he had said this, he prayed, and was filled with joy; and when he had seen it, he was filled with joy and gladness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "bfacdc5f56d89154f0a7ab08eb8a3031a8fcdb8d8ad86a6dea87cdfaeac11b58",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ajatashatru believed in the wisdom of the departed gopi.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "5d7b3a15c4585d2c4b8127738decfa71edc9fac97ea6cd469039399dffb8d7f4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The women who came from far away were afraid. They loved the city, because it was strong and well-groomed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "87adcaa06be916c42bf741f515b61634aa6eac43e37be08d2c0fdcc0fa96bf27",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Kurujangal Panchalas defeated the mighty armies. The Brahmavarta and the Kurukshetra Matsya were defeated by the Saraswatas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "daf56d28b30f9d6c97755897722328e24ab3384e853326bc6a4d0ab838c08bd9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two of them fell into a trance, and the two of them fell into a trance.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "6d71e33159dcfb4b98db2857a5d94df0c6c5fedfb7865364309f15a017055269",
+      "targetLanguage": "en",
+      "translatedMeaning": "There they went, and there they came, and there they returned. In the evening they came, and there they went.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "3a8b146f88124dfc0faa6d62e40b980440825fe35c06024e40d8f5f51ac1ba64",
+      "targetLanguage": "en",
+      "translatedMeaning": "In Srimad Bhagavata Mahapurana, the first verse of the Paramahansa Samhita mentions the arrival of Krishna at Dwaraka.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "90810454270d4bd44ff9debf2be15b9f4d2719452d18f4f95146081bdadfcdf9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hari ̄ ma ̄: That is Kr ̣ s ̣ n ̣ a's sacrifice.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
