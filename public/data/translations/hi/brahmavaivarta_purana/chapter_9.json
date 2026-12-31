@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmavaivarta_purana",
+  "chapterId": "chapter_9",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a926bc769d3954d3dfdd8fe3793ddf8af0dc65e1c1a6f9ed859ff258b4e67309",
+  "verseCount": 60,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:28:56.990584Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "5b6b6aee5ef5fa3be792a1fee75e584925d6c5d1e0f9131f62816b6807dd35ac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह सामने आया और उसके बाद कृष्ण का रस ग्रहण किया गया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6cf841e9434f7c53308246cc0fcc3255bdcd16009f658cfb740134fc2eaf31e1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शुद्ध स्फटिका संकशा देवी चैका मनोहरा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d8db8a34284802e79b21490a5d9ef17475cefcf1f425da0d973159a3a8ff7e46",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शुक्ल वस्त्र परिधाना को सभी रंगों में सजाया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8d2be153d62d604b118582564f9c24f2198a8bb3282c93d60840d9ef4a83f743",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्होंने मायावी जपमाला में सावित्री की प्रशंसा की।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "f20a75d0993729b63bcdf4f3f9f6702512634f89613e9694caa612bda91fa438",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह खुश थी और उसके बाद ब्रह्मा सनातन की ओर बढ़ी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "0f71164a539763b7762c4c9e9550cb89411257132826b466bdaf46c2b9e18d9c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पुतांजलिपारा साध्वी भक्ति-स्मारक संध्या।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "c5cbd084690c9a1c7fd164db6373502dc4ecade46b85b6355e9844b78f12f385",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पवित्र घड़ी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "8f599dd07abca3cc279daff00b4a1b56dba4d157bebf509d179769ed101aca68",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं सभी बीजों की पूजा करता हूँ, आपका ब्रह्मज्योति शाश्वत है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "05c8b257e2c87494053d3073f8ae40080cfbc7d31fc2f27de644928d35050e54",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अधिक श्याम और निर्दयी निरजंतन।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "8d87477a9e6e90e876d1b92f89dc14e180275fd80899a256f9d6a4a46da52f18",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसका मतलब है कि सस्मिता देवी रत्न सिंहासन पर विराजमान होती हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "bc4f1d9154004c9e72372907f3397c36eda6f41aa0449f3200f2cb7ac9eecbb4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रुति प्रसून ने उवास श्रीहरी के बिना फिर से प्रदर्शन किया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "e2beef940f885a90b2709536754efc705deb49d2cbc179f6cb43deee44158254",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान कृष्ण प्रकट हुए और उनके बाद आए।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "0a1be5213cb322e3ebc672dca281e3be6cd144acac92c8c16f3c093124bcfd1b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मनचा पुमाने को एक थप्पड़ मारा गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "ac3fff56e33962e6c9dbc439f79a772ba55854d680915ff6c83c5c3b86f25e3c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सभी को पांच बार मनाते हुए।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "d8d71d7a4fd3cab70cdee80295841cbd51a9e076463db87ca5c9319c2a571f83",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे सुनाते हुए तन्नामा मंथम.......................................................................................................................................................................................................",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "959ef17303271fddb531f5644e4d4891898ef47f825c0526fffc444ef48ee948",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसका पति वामपंथी लड़की कामिनी से शादी करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "5d4f9d233c23d43af7fc6d8d4d509ab3357c6a3bcdd2640a75870ba3d7299e81",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप सभी की प्यारी हैं ललिता।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "e1fe25de26bb3c5f0f2eeba8c61668994b484ef32cf968f7ba73d5ae29d5ef9a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हर कोई उसे देख रहा था और वह शांति से मर रहा था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "df000494257f55e04dc3d45a9481204e7b8f85f733abf46c63f08d4944feef34",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह आदमी उसे बताता है कि वह क्या करता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "09236130d4c876b60d5698e025b6f40cc3a97f3a81174de53642c72303b5b9d8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हरे की प्रशंसा करते हुए, वह उसके साथ उमड़ पड़ा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "40c3e43c87c9f6ee9f52851bed1f239c2e8acd092fb72f4dba111a14445f46e1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक रत्न सिंहासन पर पाँच बार धनुष।। 1.4.10",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "d7867b3bcda8477da3297ee41ff3d30b05e36f218ed7729c9adcaabf5e8c941e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मारना, मांसाहार करना और मांस का सेवन करना।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "7096088ae339fff421d2cbb386eaeea332a883818a9ea2f46b966cdb4489c53c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसने पागलपन को पांच-नब्बे के रूप में बदल दिया...",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "1e6ca92409b6b40dbba310a81caae863ba37e52fd94c58690b59abbde837a2df",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीर की जांच के माध्यम से तीर और तीर दोनों का उपयोग किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "9c02315d057cbe808f0785e8122adf968c322957094038efed6da87d87c8a3c8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हाल ही में, सब कुछ भगवान की कृपा से हुआ है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "9366f4bcacdb0a49e4c4d7c9af9f9dfc97c65ef4a106f6d9aac1c3af0c923ba9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रति को देखने के बाद, ब्रह्मा ने रेत को गिरा दिया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "ae409dff3e9ddf0aaee686c029e88875c92971558b1763b8b05fa1ccdbf82f4a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ, महायाजक को कपड़े पहनने में शर्म आती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "9a4f675de2eb5f01ae4ef61b06635fb7e9ce03a1de41cb01d1373670a91ef21d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कपड़े जलाने के बाद, सुरेश ने पूरी तरह से जलकर दम तोड़ दिया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e35e753e0b3eca07ac3cc8ad515d626fd4d031c93c31b7118093290c54235152",
+      "targetLanguage": "hi",
+      "translatedMeaning": "करोड़पतियों और शिष्यों को एक साथ रखा गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "efb296d3a5b8d9496cf46b17a2bd55b4693b15c0f7b616d5c9569d97ccffa81f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सजरजप ने काले रंग की लड़ाई को देखकर खुद को हंसते हुए देखा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "65f9686ca1aca48df658f0c2cb3d2cd25ac9d2e21ae3ff8d63a29bef0520bc04",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सांस की हवा के साथ चेहरे की नोक से टकरा गया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "e0f9d04aae8879a616cb51e8f3c6dc19ff3a38d2d2f4335f8e7f6ec8b89eb3cb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दुनिया भर में पानी की दो लहरें आई हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "f6b29c35bd831b3d9fbc0a7ade228384602e86f6b4c7c83c410cfe66ccf2748c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ एक छोटी सी झपकी ने उसे शांत कर दिया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "010f63e4f400502998be7ca1a984ecf3a8d1d559cfca1846516f02a1f88f5d87",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसके बाद संभावित रूप से नेत्रश्लेष्मलाशोथ हो जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "ddf70f0d0242cad2c0be1786134a5e23d5bc6a2f754f2b4f87e6b6a751d77a88",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रकट होने वाले सबसे महान देवताओं में से एक।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "d7ec6307137abb275770b1e243f0ec147becfb9a6b4c41ee4f93942b533738e5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "खुशियों के साथ, मैं वरुण को याद करता हूं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "821ce38a226f659bb64232618aae4df7960c4ab53031cf8745eafdb3dee4fa4b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पानी के लिए भगवान सभी की याद की संपत्ति हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "ad73584ed00cd6ddb9000347e32fa7623babe27318f1d4b101ccd59d6c092e0c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक लड़की सामने आई और उसके बगल में आई।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "6698facbac161c8ff617e428928514959231c83cb33ad223c9623645ee0a7e63",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसकी पत्नी ने उसे छोड़ दिया और उसे सुना दिया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "daa1360f5e5f647d90bb73304b40f5d166d513f299559d062746ef51bbaf1704",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह जेलेश की बाईं ओर की बेटी थी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "157007f17a019fcbd308a8daa008578daae69e1f20ee55d527a24a9aae2eb1ea",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वरुण की नीति टूट जाती है वरुण की प्यारी सती।। 1.4.20",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "3020635df2b71cdd36e1989eb2303d3d68d79a3e45d2c8fad4b75368b342b7d4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अब पवन ने अपना पूरा दम तोड़ दिया है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "7d941023b9a7de3dd8c92d74ff29fc66172794cdd416be704167dd10308ea978",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह और जीवन सभी के लिए एक सांस का आशीर्वाद है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "7e737c7e9f140a79ba20ac083948b61b09cda60d6194b7076ed6aa022f687893",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनके बगल में एक चेका था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "20e1cd7fb143ad91022807d88bf556c4c5b6b154690c762157a05c0155b3c966",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वायू और उनकी पत्नी को देवी वायवी के रूप में जाना जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "5ab1c2ac28c463c53dd2ee6147c3b00613d1346e9f2b325bf39b5c22e107d2a0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण की तलवार से रेत निकलती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "f6ced9133b22c4f91190c4b9298778e30ffccf536904c1732cf3846766143274",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जल में इसे घुमाते हुए संसद को शर्म आ रही थी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "71397588e582aa2b7b7aae3a94e599e18a4cf836c97212bec0e90fc168079106",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सहस्राब्दी के अंत में तडिम्बम का रूप बदल गया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "7e3cfc2ab812275d61ddd8247d14a6743fc4d9ad3612ace9eaec0512999fdba7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "फिर वह महान वीरद के साथ विश्व युद्ध का आधार बन गया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "074da358a448a61f8bd6ae81f570c3a9df2e6087dec99de94764f1cb927c509a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "किसी को भी विश्व की व्यवस्था करने के लिए।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "232f7cb41c54d8b96c6f4b083a786fa4a28d86ba9c557b810ffe2b16de9a42c2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मोटे से मोटे, लेकिन बड़े स्तर पर।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "e3261112b894f119fb9a92500c68afa832e596121e884043a3887cf1ae82df88",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह सोलहवां भी कृष्ण का देवता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "2d442d6af75097b05a359470250e8a0554560e1ba8fc581c2c17d70a23a3f546",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विष्णु विज्ञान के सर्वशक्तिमान हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "2f1c272d1bcbc95c7686012a86fb35346c67ae1ab0f2dcc7ff697e703bc0dd0e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महर्नवे में सोते हुए, वह पानी में पद्म के पत्ते की तरह है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "a2d2eae33a29f6bbd8f3fe9d25e51d320f56c4b1b684d223f7436bc6056d352f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनके दो राक्षसों ने उनके कानों को हिलाकर रख दिया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "b386e0246dce7b3e0260c7522013fbf37bc842518c845039b6d148caedb23eaf",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे जलने से उबर गए और ब्रह्मांड को मार डाला।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "0b4ac606cf12ab4ec9c1b1701d0b783ce999c43aa060263f3fb62340c40c01db",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नारायण और उनके साथ भगवा रंग की टक्कर होती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "1b859fafc83b57524338ed111a37bd47e06af83a312d2f33cd337e288809d083",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वर्तमान में, मेदीनी ने एक कृत्रिम शिल्प के साथ एक मेदसा बनाया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "294363ce6982534530cbe6193680c457b7529f3aa1c56222651b330319927e68",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ दुनिया है और वह देवी वसुंधरा है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "175ec71f6decb4315bd8aa8533bf64f3524510ed16e08d3598dd34045aa048cd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह श्रीब्राह्मवैब के महान महाकाव्य ब्रह्मखंड में सौतीशौन के संवाद में रचना का वर्णन करने वाले चौथे ए. ई. डी. ए. के रूप में जाना जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,1584 @@
+{
+  "schemaVersion": 1,
+  "bookId": "brahmavaivarta_purana",
+  "chapterId": "chapter_10",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "41e1069ad23a607ee855fc5f8a95db319801dc591d084e30a25f58edcde715b8",
+  "verseCount": 157,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T14:31:06.695418Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "f2582a22160d2fa1bf4d1a97db392ab3f7f7ba29801d421a1691a5fbd12e6b9f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "... शॉन ने कहा...",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "87aa42621ad8100f41cd79460e77350cb855611b7d36c8466bd39f25a45ba4e4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गगोपागोपियो गोलोके ने किस तरह की आदतों की कल्पना की।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "cf9ddaca0d9a9f8bd93b70640406ee9ff0c00ad65ecbf526585bcf58dfb17b38",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप मेरी शंकाओं को समझा सकते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "4ca861804b30d9b26e16fe5b70b800c234b9018d6986b19d5f23199d595709bf",
+      "targetLanguage": "hi",
+      "translatedMeaning": ".. शाम को...",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "e80b9b4fcf428515e66149b14467c14585fdd7d034baa866b125c0750195f57b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे पूरी तरह से जलमग्न हो गए थे और बाढ़ में डूबे हुए थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6f7c86eb811c32734925198172569db2598b794b6a9d50961e73d6c3984e590f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सर्वांगीण कथा यम द्वारा सुनाई गई द्विधा है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "a6e1716712827e0f4f93f2fe8da9260d16900152303047ccf757252d84858be9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नारायण महेश्वर सर्वशक्तिमान और समृद्ध थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "8083ab41753d2169584f8747bb90890eeba3b9395b92d723c091047f7ebef615",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह एक बाढ़ में एक व्यक्ति के रूप में और प्रकृति के रूप में।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "d8e25ab8277e079010573f56b17e26a6db7353af269165a66d1d658b1d2c034f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कहा जाता है कि सभी में से प्रत्येक में ब्रह्मकल्प का वर्णन किया गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "d8bcb5addcf57fd6c656e82b9b6f3dfb1af257924ccf5737ccc927177d8cb543",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं दो बार बात करूँगा और सुनूँगा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "ff7a15ff32eb0401821b2b3b7475d0fed3153389dcdf784f9e1824f2bcf56828",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्रह्मावराहपादम और कल्पना त्रिविधा में।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "c4b8d79a6ff4de37bb8acd01073036b8d79f54547d446c4938b05f7e9cb05620",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उचित रूप से चार को बारी-बारी से कहा गया और कहा गया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "ba317ba9f653913020d5677a103b5d8c2b9931d4e1e551ec29a11cca75b7c7a6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक चतुर युग में सत्य और द्विवार्षिक कलियाँ होती हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "29f74661f89d0d5174e49fc0a8b51ef017b20c2254ae668e0f08be4876eaf85b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीस और साठ से अधिक युगों को याद किया गया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "d9ed28c9e309b4ea39f1487434dfab307a979d300b567e8e61883dc6f02578ed",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक सप्ताह बाद एक जोड़ी रोशनी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "c91a5e3893ffa93f68610ce387a4466eeaa0c8ad3f65b47ad2d36e73ba60973b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्राह्मण का दिन चौदह मनुष्यों में से एक है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "1947d688b6873266448559b90699557ea587ae97b357d0a579887aa1fde69245",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीन सौ और साठ से अधिक वर्षों तक ब्राह्मण।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "5a1849935a735bfddbc605eed92d73f8a1cf2b5943b2ee11819f2edd3424e451",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आठवें वर्ष के बाद, विधेरायुनी का निर्माण किया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "767a97c0ce116a310a7222c857628c66da3b6b6040689967d236dcb343c2b9dd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस क्षण कृष्ण के लिए भगवान।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "875b5a3155b465458dfe3fd656787ac284a5ae448932e7328690d82407bb9f70",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्राह्मण और जीवन की कल्पना कालातीत रूप से बनाई गई थी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "48012dd653a3a1fa854f4c7e91c74221cdc8a24cc4f6a7b79d07547d146255cf",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लघु कल्पनाओं को कई परिवर्तनों के साथ याद किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "c3220001076e8df9a7d908d37079aed9a538de2c0de2d07d2c88b06ec646e659",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सात कल्पित जीवों और मार्कंडे को जन्म दिया।। 1.5.10",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "19e5b2a3b656edd67315c50cb8705efcab26fc6e5c4b26dbb9c101160387de8e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्पना को उसी दिन ब्राह्मण के रूप में वर्णित किया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "be8cfed90c69f1843ce5a63f8a35ab54b5c1288b4aacf5ba759c842ab096f484",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कानून और कानून को सात दिनों में मुनेरायुरु बनाया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "2236d248bfc5aa73b7a1f92b2a712c34aeec1d95202b21b068e478cb2811be1a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्रह्मा और राधा दोनों को तीन कल्पनाओं में वर्णित किया गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "c7f19f24a5b0a6fd91a7589151c63b8abed6a2a20ad480a529d44ba463955c3c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीन कल्पनाओं में, जैसा कि मैं सृजन के बारे में बात करता हूं, निशाम।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "ba7e2175024792ea3f7ea74ac29c7333554b0fd4db6ab98d45288342716e1c5d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्होंने ब्रैम और मैदे को बनाया और निर्माता को बनाया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "fcdf468a6d464a574da702e0ad83648b1362235dd170895e4648cfb495782ec7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शहद के मैदान में रहने वाले लोग मेदसा के आदेश से प्रभु के हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "2028e4dde310fcf37527a6cb68fa8c95caeef16b3bd6500a8cad15a86c71593f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे पिछले कुछ महीनों में खोए हुए आभूषणों से कुचल दिया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "0f8bc5074881b11aee0b4ec86471c1d22d33b5cfeef7a471593bc2bec11a51ca",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विष्णु के अवतार'वराह'के माध्यम से चथी यात्रा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "e2ed66ecf82407ba4e0cea6ef614d00b60e5e6601ec4f925c3e4a5c5e8ed0aa9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विष्णुर्नाभिपद्म में सबसे पहले सृष्टिकर्ता की रचना की जाती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "cf779476e65870135f051b5e9ddf9c9c3c48e47cc76e2398e2477437372fd765",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्रह्म में तीन शाश्वत दुनियाओं के बिना त्रिलोकी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "c115a257bc5a1fcfc27f7a9eea974d51e5846e5fb423f73c8d23f9aa883f4cb4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इतना समय संख्या के बिना सृष्टि को परिभाषित करने में।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "fe939b6a9f723c954d84c81b9352c9d6338c698bdde66bdee7265046febf3cc1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप किस भूत को सुनना चाहते हैं जो एक छोटी सी आकृति बनाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "f2582a22160d2fa1bf4d1a97db392ab3f7f7ba29801d421a1691a5fbd12e6b9f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "... शॉन ने कहा...",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "e8c201a0a0ba9c83d121cfe049b5506a0ea7c03e5e9075cd3037b7529a2445cc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तो फिर भगवान सामंत ने क्या किया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "b6f7b7c64664c6e897e8d4bd416b3038a6d3fe77d1a48fe53db4d0bb8c9ad3e0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसके बाद आप समझा सकते हैं कि आपने क्या किया है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "4ca861804b30d9b26e16fe5b70b800c234b9018d6986b19d5f23199d595709bf",
+      "targetLanguage": "hi",
+      "translatedMeaning": ".. शाम को...",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "d6ba5f07b6bdef3c76cdceb8ecb716df97ca695d2e0eed456de0902be74fc0ff",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तो फिर गोलोक में गोलोकेशो महान प्रभु हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "8de732df395498666f4354ebb1d562a967771e39b6ae30dc110939665de9ec51",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसके बाद, यह एक सुरम्य रास मंडल है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "eff9fff2139a0d0e805677f5c6eb04c31e4d17fe0ba336aaed661f439ebb6f8b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इनमें से सभी महत्वपूर्ण हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "9f1c533cc3dd24d50d05e8086d25d2d9ebe91f6c8e96155c55d7bf7d330b0c20",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राम की कल्पना के पेड़ों के बीच यह सुंदर है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "29825b27957fd00819e136cdeb9540a13c19e3d16ea07656be8700818de219f9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अच्छी तरह से चौड़ी और अच्छी तरह से चिकनी मण्डली बनाई गई।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "b334fbfb17ae1fb5b5031e7539ea4e07d24eda4093e2bfc44ba7541cb4c8928c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चंदन और बांसुरी को परिष्कृत किया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "711b85083070c9cc4afb0efbabeae483cf621baf18f312fc8630147188954544",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दूध को चावल के रंग में बदल दिया गया। 1.5.20",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "641576be2f087e63a389c3cb5a37a1f9b1f9acf708669873bfa8e9bb80b53337",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पट्टा सूत्र ग्रंथियों के साथ नवचंदन पल्लवों से।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "06bc47f3bb6c69455aa41a7a82293e788d5a4ff72b93d27c298042f9c9752615",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संयुक्त उद्घाटन स्तंभों के समूहों से घिरा हुआ।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "8160243a4f731b1e337411fb4ec8b50928827e754bb54a5cc9576f24b4e48bc2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मंदिरों के तीन त्रिकोणीय समूहों के साथ सुंदर सरसों का निर्माण।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "b250e29ab5703f9d4b139a18b72b7a0dcc487d84c840d0250388ffe2002c26d5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गुलदस्ते की रोशनी के साथ फूलों की रोशनी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "6161c507f8531f62f5de8d0c78494d9061ab08487958b19ab925987c018638fb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कामुक परिधानों के समूह को घेर लिया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "27fa8ee02abb355fd52ec6966f9765480c29959b8eb38d3c07a5bdf1f04e1b4f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसे बहुत ही महीन परतों के साथ सजाया गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "4b87c323e5a3068245d38185264000431bb59f6ab0bee4d9288f159853aab279",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ गए और उनके साथ उनके पति भी थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "3959a36696fd57366affe0f70b682308a14fe5e9c6aab581632c4ae53fe48c25",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रास को देखकर आश्चर्यचकित होना सबसे अच्छा था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "436fa20205f712a7906f57bd017f79fc27530e06251917eaea45c862c7f40ed7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण की बाईं ओर से एक लड़की उभरी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "5a0d54abbd74a73a7f2e1c9686e7bc39227ecd33ae6f2f79ccf3cc04272c5406",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दौड़ें और फूलों को भगवान के लिए समर्पित करें।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "eaa9d33df6ca206aa923c10242d57c1e1a4e4190b41448246c5395f13a14b707",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह एक रसीले रंग से भरी और गोल में हरे रंग की पीठ रख देती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "d91b59c5749d1aea0280e05d251cfb8a9cb6817bba22ff43974faf433a978bdd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इससे राधा की पुष्टि होती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "dfb12f86bff5409d87902453b2a98b8225000c0f6031d6b2cc7a4eed0bb5f4dd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जीवन की देवी, वह कृष्ण की देवता हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "e32c0081b9acc4a7831f3bb150340e3ad8079b34d5720de578c16e33876afa67",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और मैं जीवन और प्राणियों में से किसी एक को भी जन्म देता हूँ।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "7a806c1d6fbfc63816af51f48809cf6c43159a3b35ff5d1329d81e9e945248cd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "देवी ने सोलह साल की उम्र में एक नए युवक से शादी की।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "4bec52749375efc525395264e511b5076bb39571d9448801d0301b56aaa3e128",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कई शुद्ध संस्कार सस्मिता सुमनोहरा हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "5e1c996e1756118b0e283f5a6ba8599e80f49abec2f32c7ef2f38a77b771c9eb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सुकोमलंगी ललिता सबसे सुंदर और सुंदर में से एक है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "7073c211fe9df54df315f3867a4eec1281153f850c030f4fc347d76220928b43",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बृहन्नितंब भारथा एक तेज योद्धा है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "6814a19f4645ccf716c91bcee8b389c84da5f19615a380b1a1cee5b67bb1b9df",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भाई-बहन के जीवन में लाल रंग की सुंदरता।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "b3488c8b6bcccd5fd9c32d70e596d77ed344a7c07c113c66a57329a1938b5baa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मुक्तपंक्तिजिता चारुदंतपंक्तिर्मनोहरा।। 1.5.30",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "baf3ff2293d48a220749f509a7096be365092fbbc3d55598741447430ca9f385",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शरद ऋतु की शुरुआत में, भगवान कृष्ण और भगवान कृष्ण की मृत्यु हो जाती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "0f8cbd9b9550fc644b09e2b780992ff89b4882d4736a0f683a306c0d20d4ad1b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चारूसीमंतिनी चारू शरतपंक जालचना।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "58b9f35ed027450e1d4d31663bf666fd73ba67a4e9cb813965d312038bf4532a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "खगेन्द्र चंचुविजिता चरूनासा मनोहरा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "4deaac42171894be393f517c774dd539f350fc1b288ecc064e5b49e1b333d416",
+      "targetLanguage": "hi",
+      "translatedMeaning": "स्वर्ण गेंडा एक विजयी और मिश्रित गेंदे से भ्रमित हो जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "fce454aa6db5b66ea72b8edd9218dcb737fbbdd04f4f76304a8ce6f03882cad9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रत्नों और रत्नों से सजाया गया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "9dc5f38cc5bda54df73e1534f0c96173adfceb5f7cbb335e575c69b815979139",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चंदन के गुच्छे के साथ मोमबत्तियों के टीलों के साथ।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "6e570963b84ca81b28b90399a7ac6e0401b1ca9fce8abcbcb61627bbe290bca6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सिंदूर बिंदु संयुक्त सुकपोला मनोहरा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "88d995ac6f6a407a244132b71c49c0ebb23afa387fddf26c3df57ba2e3cc93d9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक परिष्कृत बाल बाल मालती द्वारा पहने गए थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "5089213eac56425cd338133b83bca7af4a7fb8b9cfaf87090c531c2572338d9d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सती, जो सुगन्धित पेय के भार को सुंदर बनाती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "91d1194b742440c93b5b12946dc25d39cd494baa0cda9d6cf2f31e336967c510",
+      "targetLanguage": "hi",
+      "translatedMeaning": "स्थलपद्मे के साथ-साथ पैरों की जोड़ी भी भ्रमित हो जाती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "7bdb80a7508f23d5f7503b90abc2022f6cfeae3bfc58eae8f93d3366033b1989",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह चलती है और हंस खिलवाड़ करती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "55ed08e8392ba581d1e2659416fb746d945fd584c559bc5da2748a3a426b3f26",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बढ़िया रेशे की रचना वनमाली सुंदर है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "10308127c8913badc131a2ba770bf700ecb8e8464913e1519cddeb7786fc994c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हारः हीरे का निर्माणः रत्नों का एक टुकड़ा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "136640aeaf5ecc42b6a83f354b3af1a25b216523eb1c0ed964cdc15b25a0f129",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ठोस रेशे का उत्पादन पासा, सुमेहरम है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "fc635524c30a4e20dfdf049d23d0c13dec3b334a5a20921681eb9a5acb5b0049",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अमूल्य रत्न के निर्माण को कुन्नाम बेंत से सजाया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "42e11765fb7b104704e68ffb034163233c14242d25a729d8a22ddde17c420131",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विभिन्न प्रकार के चित्रों को सुंदर तरीके से घेर लिया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "27c2daa1237d359ac8cb790a41187693d0eee218444a78cfeb8f67a8ecf093a9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह और गोविंदा सिंहासन पर बैठेंगे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "2228213d773fff8e64138433104ae737d006bf2d5a79b264be483539dd492278",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पति के चेहरे पर पलक झपकते हुए।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "315da04eb0ade28a016e30da34d17dc0467de5a92b2250499adb7dd2867e105a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसके और उसके लोहे के डिब्बों के बीच से, एक नया गोपांग..............................................................................................................................................................................................",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "58ad6224bde616143251eb459bb82ac48a110294280858e31f18a4a3fbb72ea0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दस लाख से अधिक टिकाऊ युवा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "63eebc5030cc4794a1d242ae98b6bbde36352971aff478515fbc9dda5cae4650",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संख्या के साथ-साथ गिनतरी के साथ-साथ गोल गोल भी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "75fa7807e56104ce799306babe767e43f8f8f28dee9fc89bb91b422d06f49d9e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण के लोहे के डिब्बों से अभी-अभी सोने के लिए बाहर निकलें।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "f13159b0c6d40828b37e927fd902b00e6c29001c609018602b625323beabe766",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक रूप में और एक पोशाक के रूप में भी ऐसा ही है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "8a22be4c8dc0c84466b1d99c77e1bbd76342f6de8fadee786ee552bb3d6f3638",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीस करोड़ की कमियों के साथ, यह सुंदर है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "a933751eb57e3da45561aee4e4c1a4cadef41aa1b6e613467f6ad42a5d29bbac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संख्या के विद्वान भी संख्या में बल्लवों के समूह को सुन सकते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "8ab42f9315b0d80a9dc79ddb0cffb758acb2dfa9ffb1cff6a499a3e8f7d87eff",
+      "targetLanguage": "hi",
+      "translatedMeaning": "काले रंग के लोहे के डिब्बों से अभी-अभी राहत मिली है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "55e94ff4c00423c4e6fd75f3ef81a7863fcd869a7c083d3cfcdec9a565e40615",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नन्हें-नन्हें बच्चे और भेड़िये भी इतने ही युवा होते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "f484bbc01db4da1bee1c4186bedb2901adcba79be58e2059a25714b74daec78b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बलि और साल भर के लिए बहुत-बहुत शुभ कामनाएँ।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "d5fb666f7728ca31f29a1c4ba0c5cdcabf4efc2e36061633b5a77b80e8fc77be",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बहुत लालची श्यामा बहुत से लोगों से प्यार करती है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "b29bab287af4af6080f5b470b59182a135fedbed3c11cbcce567b2974bf9d042",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनके एक बलिदाने ने उन्हें कोट सिंह कहा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "56d3c870fe805e20dfa411a5f9ab61908de25b33e7d25b48f2a79fc3ba4a879d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शिव कृष्ण को गाड़ी के लिए एक सुंदर स्थान प्रदान करते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "fab51a2d459c26aba05c5ea42e805c29eae1e40e19fe1bf6c74cd634b4218199",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण बाघ घाटों से हंसपंकटीर्मनहोहरा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "71f38209da80db22d7fad8b50125bd5a1c3739d062a5b6df9600531f9d614b3b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जन्म के तुरंत बाद, यह एक महिला पूर्णिमा के रूप में सामने आया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "4529f43d97f47650571b43553172117468b48e4b672e29faf9f9a0ac966f24fb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनके राजाओं में से एक, महाबल चक्र।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "26a3a05664d36b742a31ac65d9940dec988c829e8232c8d3aef4458ff19235dc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गाड़ी चलाने के लिए भगवान कृष्ण और भगवान ब्रह्मा की तपस्या करें।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "0a9d078b6a6b220fca471468246224660e1b34890fcc378955db3b527624e4e7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वामन कृष्ण का देवता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "71c408ba9c96c85375de67a3187cfda8838462484cee765d699ffcf1ec1227c9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गैंग एक सफेद तीर पर एक सुंदर रूप से दिखाई देता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "0a45671e8f8e4bd1c4f00d7c2bb05ed36df83748561924ac0740dad016b4bf74",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने और अपने श्वेत आत्माओं को धर्म के लिए ले जाने के लिए।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "b0549883b6b4c70a5bbbf9d42b9c853a8b8950b9b84a62e4ef461f0ee177aa0c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दादू और गोपंक्नेश के बीच सुलह हो गई।। 1.5.50",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "03b61993c75fccdb94a90b689b78cdb35af024f82eac3cec346867a33d1c059e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक कुशल कान और एक विस्तृत परिवार, सुर सं.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "e7675954513490edce98819f38947d3e8b4ce9ff21025137f3bf922c1c95dd13",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उभरते हुए सिंह-पंथीय साम्राज्य ने।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "49701b0d5688aa97b27d73cb2c7f461f120a189a0eb6f52cb3da00f0c8c467f0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्हें कृष्ण ने प्रकृति का सम्मान किया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "144a16259f2d36194f1799ef597df6be7601201f685bd6d4ac1c31a55c15053d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्हें एक अमूल्य रत्न और एक रत्न का आशीर्वाद दिया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "e161ceb57e876bbc86aafe9455aa9e7b51e2cdce3a69adc9b34e46fa7a52f9f1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण योग और योगेंद्र के रूप में रथ पंच।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "a37f2dc1414a2a196e635b3013fc28cca8660cab54d940bc382726c133febe6d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शुद्ध रत्नेंद्र का निर्माण आकर्षक है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "3320b6466a451be82148b907da52888cf5156a639a447f7e6da3cf0141f7627c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लाखों रुपये और सैकड़ों रुपये।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "7e845364526f936af604e2abc2fe1aeeb700038cb5cf7ec706e851e80987e45f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक लाख साइकिलों की हवा ने लाखों स्टेडियमों को कवर किया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "8babb197dad1e126ce3254faf05c4e134588878ed61e22a378e64c39519483b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सजावटी व्यंजनों की संख्या को समायोजित किया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "5362123bc02b55c7a0edccbb7e2157a8784646378c469dd086095f7a34f509da",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह रत्नों के साथ-साथ लाखों रत्नों से भी समृद्ध था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "ca542b65f6ac872d5b13f5637cd029c9c9581e5685e27a8f94ecd3b947dcc658",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विभिन्न चित्रों के साथ, सरद्रत्न कलाशोझवलम।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "38f6d232ef24a38596a1ebb1ebc1b530005d02354662ced937fc7e7188e4982e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गहने की पोशाक को सफेद रंग से सजाया गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "dc1fbcb6085bd57ba1930be05ec886a672922ae780474a25e7e30f336446cddc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अधिकांश शुद्ध जल निकायों में से कुछ जल निकायों में रखे गए थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "7d776ab18434b26a959f3676773736db916c484ec88223884a498aa1958e8de9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मणिंद्र मुक्त की उपाधि, वीरहरराज की उपाधि।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "adbfe5a59544c5fc3b53dc16e0466c205507dafed8c90ed87e27237411dbe9f0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लाल रंग का इंद्रधनुषी रस कृत्रिम रूप से बनाया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "8124df878a44b0e9fefc507fb26eabe4fc07ba52a5c94de142980e95453cc8f0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रंगों और आकृतियों को सुंदर तरीके से सजाया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "d799cb7e60792dbc445b2efabcb1d26d16250639f90be5de91df8e31bf9576e2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनमें से दो सबसे अच्छे नारायण राय थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "5ff532d067620e64346c77e6a9591641f31e0cd5bc4f504c234142e674f4343b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक देने से राधिका को बचा लिया जाता है...",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "bd05ddac4d5266c2b30d6e0852e625ae7ecf9146240437ec8c5fcc5b314d837a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जब वह प्रकट हुआ और उसने कृष्ण की गुहा को सूचित किया।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "0e175cccc7c01258079b9964e3193490ac7aac8f8513c850b9f6f8f5b302e5e2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पिंगल और पुमाने और पिंगल के समूहों के साथ। 1.5.60",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "ec241222694b65eaa783d80db60cf90073dc3590c569e6429e4a1d6172be59b6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह सामने आया क्योंकि गुफा में वे गुफाओं को याद करते थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "3e3d80e0e74929c80004fe3e60de08baddd63fdaadc887063cbb45a4a9eea2f4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान वह हैं जो कुबेर और धन के स्वामी हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "3201896bc34a9c7a2dfd3b4f482a6e2007fedfffb2dec1a030d5d6d77ba5104b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अब बेटी, चैका कुबरे, बाईं ओर से है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "acfa628131ef8eccf2cdfe2d5a31353e5c5d26446d8aef6e2410d53a72b58fbd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कुबेर की पत्नी सुंदरियों की देवी है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "4f1c70378c6262c7dba4a667af83b59140e23783f7ced11d133ee325bab3c058",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भूत-प्रेतों और राक्षसों को खुशमंद ब्रह्मदेव से प्यार किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "b8f15d6ead1b8e4281d680374c78eb733837d4c204fc2388955b414a2b4b1a00",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बेतला मलबे से बाहर निकलता है और गुफा से बाहर निकलता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "45cfb1f5a4afbe5ce810107cdde937bc83fe1346190af6c4a16a272ed72aecad",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शंखचक्रगडा पादप वन के स्वामी हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "a9eaa104af44b041173b49529941a82a8aea87ec5cc0779d98ec011675e9c1c8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पीतल के कपड़े सभी काले रंग के होते हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "94fb52e708267b901b999ce77bc8101297d33dfc36aa930a7baac58d3d36761b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "किर्ती और कुंडली को रत्न भूषण से सम्मानित किया गया था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "9df494a1ce07d32b43a7bd46c87e32e1f211773f7f07826fb62bbaf2f6ca7058",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उपस्थित हुए और पार्षदों ने कृष्ण के चेहरे पर देखा।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "9c39276380fb66fc5ad964a936862745a86cf7a0210bd0142da1bc3033405273",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चार और दो सहायकों में से एक, दादा और नारायण थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "375d6fbadb8901014443befd91e6c39d9c1bfa1ab394bd69f1a7111f31d34e35",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गुफाओं और भूत-प्रेतों के लिए।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "ce541e44a0a9ceca7600bec3d5937ae3aecc3ba046e755bbfaa88173fa2153fb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दोहरे हाथ और काले रंग की जपमाला।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "119faebd4e0e952c76fbdee569b09d1de26b930891c1e5e4f07153dbafae2524",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ध्यान से भोजन करना कृष्ण के लिए एक निरंतरता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "bebd63d2f9c23d1bcd48a2bd316e04e6462403683bbf344cfd6fe0c3b3ff8cb6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दासों को काम पर रखने वाले सभी लोगों ने बहुत मेहनत की।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "66c32149f8954e7c12618918c132c4b2ecd48c6b09d36ae428bcd397e3498c78",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उभरे हुए और वैष्णव सभी कृष्ण परायण हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "7be874bceae3b9e8c9a8da23349c087c6b1c51b04f4cb0da3f7151cc421a9508",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीन फूलों से लथपथ तेंदुए।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "4c415bfddb2ea1aa79ae33243694ba9e5a5f1257a359340f180d6bf58605b4f8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उभरे हुए पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप, पादप,",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "a630dbe16a528503260d3e6904d633e512952a14138161573c9a1cafb75c7429",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उभरी हुई पृथ्वीः कृष्ण के कुशल नेत्र रक्षक।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "6ece0db3b0fd82b38c3b182702c0e3060de04c02e7b6f4b2df739f57009e9cfe",
+      "targetLanguage": "hi",
+      "translatedMeaning": "त्रिशूलपट्टिशाधर शास्त्री..........................................................................................................................................................................................................",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "e256786d6040eeda958d0b19d1cd5b84361b8f2482080206950258f2d78fe1a1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दिगंबर महाकाव्य अग्नि अग्निशिखोपम।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "146",
+      "sourceHash": "5169996367c6d6dfddd2f0da44e9b8232373baecb8a5afb0ab9e93e51cd0367c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे भैरव के महान भाग और शिवतुल्य के तेज हैं।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "147",
+      "sourceHash": "2f97bdcbed54ee391ada4ef213186d5eb86ff0e964dd017ba62a804e43bc5588",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रूरु उन्मूलन काल के दौरान इस तरह के क्रोध के खतरे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "148",
+      "sourceHash": "309e04c38063fd25d58186384730b9b688da4fcb88803d802ecf29e569b3e7f4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भैरवों को महाकाव्य महाभारत में याद किया जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "149",
+      "sourceHash": "dad28d6281cd27c58b68181753730936fd32f8b3401e92ad4d36819d461fdc7b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रकट होते ही, कृष्ण की बाईं आंख में एक भयङ्कर था।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "150",
+      "sourceHash": "bbf1ce943e4c2fa89eb71247c18b611bc29c5efc14932f69ec856f37b8f10fa6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "त्रिशूलपट्टिशा बाघ चर्मम्बरगडाधर।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "151",
+      "sourceHash": "b949f8cec51a8ac1b70f3c29fbc02eafccc216c8bff1e531b4f8aa3feceb2673",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दिगंबर महान क्षत्रिय में तीन चंद्रशेखर।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "152",
+      "sourceHash": "39a47aa01d866e5957976b071136bfafde830fecbb7bbe0ddf8049766b17d391",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह भगवान का महान भाग है, जो दिक्पाल को आशीर्वाद देता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "153",
+      "sourceHash": "c7f7c4d4d8d3be0f09ac5fe0d114394f0fbe3b369983fa72ff85128904d4ebba",
+      "targetLanguage": "hi",
+      "translatedMeaning": "डकीना में रहने वाले हजारों लोग योगियों और क्षेत्रपालों से संबंधित थे।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "154",
+      "sourceHash": "0dda1489f60d3b69669e771824c1f92320ac7d195b3b9164d535bf38b24ccaa8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पृथ्वी कृष्ण की नाक की नोक से उभरी।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "155",
+      "sourceHash": "b7ca90601e298b0a6bbd10162c7de155d3e608193ba5846f3bce4facb355add7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दिव्य मूर्तिधरावरा, सुरास्त्रिकोटी सं.",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "156",
+      "sourceHash": "c4fbce2404b44cbc5f6a385a21b6d174a75c0fe5ea5e1cfc755cbb6208540cdc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अचानक पीछे की ओर झुक जाता है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "157",
+      "sourceHash": "b6aa08ec63a8842f89a6361cb104e2e33f55155b2673b065e9f082041ca11659",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह श्रीब्राह्मण के महान महाकाव्य सौतीशौन में सृष्टि को परिभाषित करने वाले ब्रह्मखंड में पाँच शब्दों में कहा गया है।",
+      "sourceEdition": "Sanskrit Wikisource (Khanda Edition)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
