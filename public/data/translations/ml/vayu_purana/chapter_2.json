@@ -1,0 +1,934 @@
+{
+  "schemaVersion": 1,
+  "bookId": "vayu_purana",
+  "chapterId": "chapter_2",
+  "targetLanguage": "ml",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "630cd4071dbb868dd7cfec2983a1543b40b4be9af6e06778ffc83e9bd8e123ca",
+  "verseCount": 92,
+  "missingCount": 0,
+  "generatedAt": "2026-12-31T12:57:19.621205Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "4b1d5ed4c1648c4d985d16315527d64d80fc97057c5b10f33975cddce7f5a018",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഓരോ തവണയും പരുത്തിക്കൃഷിയിൽ ഉറച്ചുനിൽക്കുക.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "69684b94c3e9a46f14107a57fbaa61f753cba092a5d2cd81330bf01b6722c1bd",
+      "targetLanguage": "ml",
+      "translatedMeaning": "സീസൺ എവിടെയാണ് നടന്നത് എന്നതിൽ അവരുടെ അത്ഭുതകരമായ പ്രവർത്തനങ്ങൾ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a4ec7cc42a030f53dd618e397c149aa32df5782780c17f985ec97408f2c523f9",
+      "targetLanguage": "ml",
+      "translatedMeaning": "എത്ര ചായ്വുള്ളവർ ഉടൻ തന്നെ അതിൽ എത്തിച്ചേരും.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "a581ab4a908848acf31052659201ba7016395e5e82983230f55aa15da27b240f",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അച്ചചക്ഷ പുരാണവും അവർക്ക് എങ്ങനെ ഭീഷണിയായി.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b25a5556f85f49669988e7e1350bb8b7617f7879629c2112a6ba5a8bb431ea30",
+      "targetLanguage": "ml",
+      "translatedMeaning": "വിചിത്രമായ വിപുലീകരണത്തിന് ശേഷമുള്ള കൌതുകങ്ങൾ ഇവയാണ്ഃ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "dc1bb3e81924d68cea3d1b0ed4a15c186875239a313464cbb494bf9782eaf7b6",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അവർക്ക് അനുകൂലമായ ഒരു വാക്ക് നൽകാൻ പ്രതിജ്ഞാബദ്ധമായ ഒരു വാക്ക്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "9e831b208ee2f26061f9b6e5b4c5da3a637bf857558c4a61701c3586ad26423e",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഈജിപ്തിൽ അവർ എത്രയും വേഗം നിലകൊള്ളുന്നു എന്നതിൽ ഉറച്ചുനിൽക്കുക.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "807ecd6dfbebe6515e1e537c417544897e3ee41935d3b410346fdeaf94a7662e",
+      "targetLanguage": "ml",
+      "translatedMeaning": "നിങ്ങൾക്ക് ആവശ്യമുള്ളത്ര കാലം മാറി.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "f60b789a61f600b65257c291c3d657fca794b7c67308a6fda8ae31172bafb3d1",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ലോകത്തിൻറെ സൃഷ്ടി പൂർത്തിയാക്കിയ ഒരു സങ്കീർണ്ണമായ ലോകമാണിത്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "753e002e3fe78694bf0f47b6971955908ea4e828e8d413f34df397ac2f63aafc",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഈജിപ്തിലെ വിശുദ്ധമായ ആയിരക്കണക്കിന് ചക്രങ്ങളുടെ കാലഘട്ടം.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "e8231fdfe72631d2fddabff515fac6033de8b9c7e1b843bc621c7fe5a8c83c44",
+      "targetLanguage": "ml",
+      "translatedMeaning": "തപൂപിൻ്റെ ഗൃഹപതിയായ ബ്രഹ്മാവ് സ്വയം ബ്രഹ്മാവായി മാറി.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "8e9062c2e63067f3da85944a4404ff6a2f0943b094c14253b9edace4ee6a717f",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഭാര്യയായിരിക്കുക എന്നത് ബുദ്ധിയുള്ളവരായിരിക്കുക എന്ന സ്ഥലമാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "18fc8a04a0f2b2a78e482b6b4d00121cccbff4d9291691703fd6f00968d55087",
+      "targetLanguage": "ml",
+      "translatedMeaning": "മരണത്തെത്തുടർന്ന് മഹാത്മാഗാന്ധിയുടെ അടുത്ത സെഷനിൽ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "bb8a9217c277adad04356e2a1af234426d8824ac6be15e975cdf21b204c3d4da",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഈജിപ്തിൽ ആയിരം വർഷത്തിലൊരിക്കൽ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "b7d6c364032699d564ca14508e2dd1a38fc1c99aa1562c8685203f218d170f45",
+      "targetLanguage": "ml",
+      "translatedMeaning": "നാം നിർത്തിയ ധർമ്മചക്രത്തെക്കുറിച്ചുള്ള ആശയക്കുഴപ്പം",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "e0ed7145cbd092d448639fe3aac700237f0315a77f1942a18d48e2a1b192a392",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അദ്ദേഹത്തിൻ്റെ പ്രശസ്തമായ നിമിഷം കർമ്മത്താൽ മുനിപൂജിക്കപ്പെട്ടു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "21d5a89a1f8af917ca22cfd626f5f52679c792d196412ec42902d5ed69b534df",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഗോമതി പൂനെയിൽ വച്ച് അവർ സിദ്ധചർമ്മയെ സേവിച്ചു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "6fd54f0ee622df8ecada03ee89b4a86bcc7de48f15937bf7558402f47ef42bd3",
+      "targetLanguage": "ml",
+      "translatedMeaning": "രോഹിണി ഉറക്കത്തിൽ ഉറങ്ങുന്നു, തുടർന്ന് സൌമ്യ ഉറങ്ങുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "a80721fc905601bed4e235ec6512d1fb362260abbce78978f8c6da5be4819484",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ശക്തനായ സമഭാവദ്വിതീയന്റെ മഹാത്മാവ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "9ef8314447f3d6abe3f753a70547c629157507179ba8d7250b9489b0ef6fc5f3",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർക്ക് ഏറ്റവും മികച്ചവർ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "6ddedf5be34e97d69ae650bdeaee77e818b6875441a051b9e925e9234f1c33ff",
+      "targetLanguage": "ml",
+      "translatedMeaning": "കൽമാസ്പദോ രാജാവിൻ്റെ ശക്തിയിൽ ശപിക്കപ്പെട്ടവനാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "324272ba6669fb2b59342eb3aee9b3d5d99a447ebd1941d939a9af98008a331c",
+      "targetLanguage": "ml",
+      "translatedMeaning": "സമഭവദ്വിശ്വ മിത്രവർഗ്ഗത്തിൻ്റെ ശത്രുത എവിടെയാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "481811aa0ed13ec5caa337f1c0bb92e8bb92dd78f77685437b253aea84d76415",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അദൃശ്യതയിൽ സമഭവൻ്റെ മൂന്ന് പ്രഭുക്കന്മാരുണ്ട്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6af36f19c27aab0b98967d94b278c327b0ab3e2d1bfca0ee261a4de8838e0417",
+      "targetLanguage": "ml",
+      "translatedMeaning": "വംശത്തിൻറെ ആധിപത്യം തുടർന്ന വശിഷ്ഠയെ പരാജയപ്പെടുത്തി.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "2d23b14fdd348b52da1a2f4b8b4bebe3334b117da0c5673dd707465abc397f9c",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അവിടെ അവർ ഈജിപ്തിൽ ഒരു സെഷൻ ചെലവഴിക്കുന്ന ബ്രഹ്മചാരിമാരായിരുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "e0d25792b74c694ba50a754e045904059e29f803c87342c7ad344f0bddd25011",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഈജിപ്തിൽവെച്ച് ഞാൻ എൻറെ ദൈവത്തെ ഓർത്തു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "9762b44f5e76dc9f9bac13c3b464260918df41858a1305a90b47ded1efa80ea3",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആ മൂന്ന് അവസരങ്ങളും പന്ത്രണ്ട് വേഗതയുള്ളവയായിരുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "d32dde6cbe2364eeaa9e1deb6d3e6bae29607ae7acac0656128bc41614db15bc",
+      "targetLanguage": "ml",
+      "translatedMeaning": "പുരൂരാവ്സി വിക്രാന്തയിൽ വസുന്ധരയെ ഭരിക്കുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e5e0f49541ec03c5361a6df35a6f5502b1e60169918bab1d8ba81fb77975d920",
+      "targetLanguage": "ml",
+      "translatedMeaning": "പതിനെട്ടാം സമുദ്രത്തിലെ ദ്വീപുകൾ പൂർത്തിയാക്കുക.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "55c8c5e9757629e316cc213704d2caaca9df4d826dc86cb3369fecde35b798f1",
+      "targetLanguage": "ml",
+      "translatedMeaning": "രത്നങ്ങൾ കൊള്ളയടിക്കുന്നയാളല്ല തുതസ് എന്ന് കേൾക്കുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "80fd412b524b9e303399bbdef314079b9e91d9c0bcc74bfaf56341ab30ca5d8a",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഊർവ്വസിയും ദേവ്ഹുതിയും ചർച്ചയ്ക്ക് പ്രേരിപ്പിച്ചു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "6200a0706b226c5b40ac63e64d32910b127cd44dfa9a80998cf11f33fb2b0981",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അസ്ഹറും സ്വർഭധാരണവും.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "788552ea394a810b4c628bfecd0f9e33896c7470ab7fe81aad30c23d5bcf605c",
+      "targetLanguage": "ml",
+      "translatedMeaning": "സീസണുകൾ മണിക്കൂറുകളോളം നീണ്ടുനിൽക്കും.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "111d0e3a06d5dd8869646f9209e9107e93d77faf948f04c12e42588a65d31eee",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഗർഭപാത്രത്തിൽ ഗംഗയുടെ തിളക്കമാർന്ന തിളക്കം",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "2defa270f3cb0cdfd1600128f1f8d523335c98f7c09d80251a3c496603a3bdb5",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആ മൃഗത്തെ പിന്നീട് പർവ്വതത്തിൽ ഉപേക്ഷിച്ച് തിരിച്ചയച്ചു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "05764b1e440b934029f5d99ef872a109542284d7f5aa8068f5bce0cdf1d52b34",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആനകൾക്ക് ശേഷം മഹാത്മാവിൻറെ യാഗപീഠം.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "adcaae81a2c4439a714dcfcd622d0d669ff091e87f6a3a9adeb7e4e723de8910",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ദൈവമായി കണക്കാക്കപ്പെടുന്ന ലോകബോധമാണ് വിശ്വകര്മാ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "cc1d589c8d033f6fec731e5e5b33150da6bd6e8f02b3d599046c57ec55ef78a1",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ബൃഹസ്പതിയുമായുള്ള ബന്ധത്തിൽ അവർക്ക് മഹത്വം നൽകുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "40e8122f3e7ca6892837cfaba7e017031305ffa3af4f13049d72801b579bb47a",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അയൽക്കാർ അവളെ വേട്ടയാടുന്നതിനായി പൂർണ്ണമായും പുറത്തേക്ക് അയച്ചു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "41d072f1e321668978d0b2a49e5240a868cf040fe1d005342969bf6ed1656bd1",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അവനെ കണ്ടപ്പോൾ ഒരു അത്ഭുതകരമായ ബലിപീഠം വീണു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "248ab12cb44ab62dc2cd68286ba54f785a9d02e29ef8c6f9412fcab8c90fce18",
+      "targetLanguage": "ml",
+      "translatedMeaning": "വിശപ്പോടെ ശാസ്ത്രം പഠിക്കാൻ പോകുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "e740bb9649551e307c7a8826372d4f5d9cae61f6fa41d03dad1d81f6a18a06d8",
+      "targetLanguage": "ml",
+      "translatedMeaning": "രാത്രിയിൽ, ഒരു വൃത്തികെട്ട മൃഗത്തെപ്പോലെയാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "46c3986ee00dfc6325956958b5abaab231d552f7b1a85c9673883283b98c73a6",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഗർഭിണികളാണെങ്കിലും രോഗബാധിതരായ കുഷ്വാ മെഡിക്കൽ വിദഗ്ധർ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "e600175055b7a1647fa885954ee7e4484ba1f0af9611c5a1416398f7746cba0d",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അപ്പോൾ നിശ്ശബ്ദതയോടെ രാജാവിനെ അനുഗ്രഹിച്ചു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "2bd6ec4b46f37dd775cc4649f817a33662c52e41dbb8dfd531f44b57017217e9",
+      "targetLanguage": "ml",
+      "translatedMeaning": "കുഷവർഷർ രാജാവായ വ്യാജാത്തിനെ അനുഗ്രഹിച്ചു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "d7267c93d76948a505bb7564179c852afe8401d719b0c5a816fe4e5fac288797",
+      "targetLanguage": "ml",
+      "translatedMeaning": "തുടർന്ന് അദ്ദേഹത്തിൻ്റെ മകനും സഹോദരനും ജനിച്ചു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "ebae98c81111743e37467b3a190c3510f7be26d1b96ad5762f02e99e5f9a91bd",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആ മനുഷ്യൻ തൻ്റെ പിതാവിൻ്റെ അടുത്തേക്ക് പോകുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "2b0451bbf1f2b8f051a0c0ebfe17f234e2100fb65fdfcbece458b589502e3905",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അവൻ അവയിൽ വ്യാപൃതനാകുന്നുഃ സത്യസന്ധനായ മഹപതി.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "45fc577652590e44c63634b71d405056de0d1d1654db8ff7e4859e161a0e9b28",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആയുർദൈർഘ്യം മെച്ചപ്പെട്ടതിനാൽ അദ്ദേഹം അതിൽ ഉറച്ചുനിൽക്കുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "c2199297f7fd06fd0c31c9b07ee146287da02deb6e368cffad528e688184c62c",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആശ്വാസം നൽകിക്കൊണ്ട് രാജാവിനെ ബ്രഹ്മവിദ്യക്കാരനാക്കുക.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "92938290ff4c586e4a7736c430d1cbe6ef2203a9e0e94b8da457cf216e1b29d7",
+      "targetLanguage": "ml",
+      "translatedMeaning": "സെഷനുകൾക്കുള്ളിൽ അത് ചെയ്യാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "cd45547a06e71e70a6564828c1d99fe3c4d580f910a610b5f38dcb18f83e0317",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഈ സെഷൻ അവരെ വളരെയധികം അത്ഭുതപ്പെടുത്തി.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "9e46b163a37787d70a6e7659ff74e9bf0aac2aef94b47837fe54ccf642e2439f",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ലോകത്തെ നശിപ്പിക്കുന്നവരുടെ പൂർണ്ണമായ സൃഷ്ടിയാണ് ലോകം.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "79ec09301505e647b2691380526aaf56d08f9eb3a37654e04f87337b74a2dff6",
+      "targetLanguage": "ml",
+      "translatedMeaning": "വൈഖാൻസായിഃ പ്രിയ ഖൈർവാൾ, മുൻ സൈനികർ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "bd14fa5b8a3c7f448a2b587ff42c009ac87df66a726c84f160d5975f3eb6bb1e",
+      "targetLanguage": "ml",
+      "translatedMeaning": "മറ്റ് മുനിമാർ സൂര്യവൈശ്വന്റെ പ്രഭുക്കന്മാരാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "6c26f5abba2b9803c826d62f425091030a6b1d4ea5b38b6cd82203cfbf0a4e8b",
+      "targetLanguage": "ml",
+      "translatedMeaning": "പിതാവായ ദേവദാസർഃ സിദ്ധൈർഗന്ധർവർവർ ചർന്നൻ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "04a6bfe2ae2dcc3904e8301f6d3ecb187ec7751d0d78319dee1859cca8aaf8f6",
+      "targetLanguage": "ml",
+      "translatedMeaning": "തിരേവേന്ദ്രസാദനം പോലെ ശംബരായത്തു സുബായർജുഷ്ട.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "c35a851d5d42276fdf4e5de54e5a8feb44166568ccd3d986f1c78b3446f73866",
+      "targetLanguage": "ml",
+      "translatedMeaning": "പിതാക്കന്മാരുടെയും പിതാക്കന്മാരുടെയും പ്രവർത്തനങ്ങളിലൂടെ ദൈവങ്ങളെ സ്തുതിക്കുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "bcebceb25102e41ebd0a3f7e881dbbc954f518585cb4226445de15918f345d1e",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആർച്ചുവും അതുപോലെ തന്നെ ഗന്ധർവാദികളും.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "c94cd21d21ccf88ff1b49df9aaef8211d7631b053b103aab275f32d50352a27c",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആരാധിച്ചിരുന്ന കർമ്മന്തരേശ്വഥൻ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "3de71a21964ebacc45b6751130d95a99a2212c387a6db66a8ff567f748ce3e86",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ചവറ്റുകുട്ടകൾ, ഗന്ധർ അല്ലെങ്കിൽ മറ്റ് രോഗങ്ങൾ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "19299559258addd10f099971663ed060a41dd16e8e439984ba710e014173c327",
+      "targetLanguage": "ml",
+      "translatedMeaning": "നിങ്ങൾക്ക് താൽപ്പര്യമുള്ള ഒരു വാച്ച് പേജ് നൽകുക.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "d70c0af9b0a51ee0c1d7c1d3fa961f26b6e69b9f7bb9a77089be5c6a2809f42d",
+      "targetLanguage": "ml",
+      "translatedMeaning": "മന്ത്രവാദികളും വിശ്വശാസ്ത്രജ്ഞരും പരസ്പരം.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "54d5500078cafc0847d512a527194bf0d7829ef367d5ce778254dae2c1de51ec",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ചോദ്യം ചെയ്യലിൽ സ്വയം പ്രതികരിക്കുന്നവർ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "5b56d6c010276929d64fc48778621369d7af28f09e638ea77671f8b3650912a3",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഋഷയരാവുഡ് പണ്ഡിതൻ ഒരു ഗണിതശാസ്ത്ര കോടതിയാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "68f2ad2b7e19c514ddc339aa66def209951d337bad9c5a4700b2a302d2017a3a",
+      "targetLanguage": "ml",
+      "translatedMeaning": "രണ്ട് ദൈവങ്ങളും അവിടെ കഷ്ടപ്പെടുന്നില്ല.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "85dcc4f0a4147c6a58633d8fbfdeaf41652b0730e9de76cd150153cae5ee8615",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ബലിയർപ്പിക്കുകയോ ബലിയർപ്പിക്കുകയോ ചെയ്യാതെ ബലിയർപ്പിക്കപ്പെടുകയോ ചെയ്യുന്നവർ നീതിമാന്മാരാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "9c14caff4f181a3f68ab57a0712e82f06d262075d701949c25d10f5f190391f8",
+      "targetLanguage": "ml",
+      "translatedMeaning": "പ്രായശ്ചിത്തം ദൈർഘ്യമേറിയതോ അല്ലാത്തതോ ആണെന്ന് ഞാൻ മനസ്സിലാക്കി.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "8a69c1157b6b31c09f81e929916b49b508bf1f81e4a35a08430b0d9e801727eb",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ശക്തിപ്രജ്ഞ ക്രിയായോഗയർ വിധിരാസിയിൽ നിന്ന് സ്വയം സ്ഥാപിക്കപ്പെട്ടു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "5e9df5455be4efe0f8e7b749283837fffbe9ab48c61bb36a8a153034589de71f",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അതിനാൽ, പന്ത്രണ്ടാം വർഷത്തിലെ അവസാന സീസൺ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "e9bb1d66e84f7b17ab19d530e0c5e1ca1a7f53c5968f98ccb41b7bd343f4480f",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഋഷിമാരെ ധീരരായ ജ്യോതിഷികളാൽ ഭിർഗ്വാഡ വേർതിരിച്ചറിയുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "5ae9d5ad20b166f3c1473f56183101b80636dff7432f0a43bcfff5c926f3bf27",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ചുഴലിക്കാറ്റിൽ പിന്നോട്ട് പോകുമ്പോൾ എല്ലാ വലതുവശത്തും.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "f05b7192c2c3897c0bedbfc92ed58354d402589b69ad3be1e822af89298e7b83",
+      "targetLanguage": "ml",
+      "translatedMeaning": "പൂർത്തിയായ യാഗത്തിൽ എല്ലാ കാറ്റും ഒരു മഹാധർമ്മമാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "05e4796f6313cc50a39b5e03b78dd4f653fa8c65a9ccc3050608e8375630bee7",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഞാൻ ദുർബലനാണ്, നിങ്ങൾ ഭയപ്പെടുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "b3ff7e8712879d7fad22a72aa25e6f16cf36ee2fd851fa2dfc55cd9c617e699d",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അവൻ തൻബ്രാവിറ്റെ പ്രഭുവായിരുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "78b8c91b80664ac1e2238a82aa70720e34070e9d660b5182465785e83a0ebe37",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ശിഷ്യൻ തൻ്റെ ദൈവമായ കർത്താവിൻ്റെ കർത്താവിൻ്റെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ കർത്താവിൻറെ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "2569a7d6d319775edeb2c914418972cd7a2c8888470387dc28c8d7de8ec18d21",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അനിമദിവിർഷ്ടവിറൈശ്വര്യർ സംയോജിപ്പിച്ചു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "a353938ada169904bf585a88bfa4ec1e2aefdd163e600e037320b315e8fbd474",
+      "targetLanguage": "ml",
+      "translatedMeaning": "തിര്യഗോണിയയും ഭക്തിയും കൊണ്ട് ലോകമെമ്പാടും നിറയുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "d9098026ca62271f2be9aff11f785657ed13c45c7503e99f19fb6c37ec456752",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഏഴ് ബന്ധുക്കളാണ് വെള്ളപ്പൊക്കത്തിൽ ഏർപ്പെടാൻ പദ്ധതിയിട്ടത്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "9324709da566b6830e977749f07159650a5c8cb65dee0f5a913d8c3e02c8af4f",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഏഴ് ഗുണങ്ങൾ ഉൾക്കൊള്ളുന്ന വിഷയത്തിന്റെ വിധി",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "14dcc03c03cd5a921254d5a2e87877c5e0a043b77bdd1747a153b60682907bb8",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആയുധങ്ങൾ ഉപയോഗിച്ച് ഭൂതങ്ങൾ സൃഷ്ടിക്കുന്ന മഹാശക്തി.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "9b74d4ab82539b9031dbcdd8c5b54344c81122d01bf9255fc517cea1a23c9c23",
+      "targetLanguage": "ml",
+      "translatedMeaning": "തേജസ്, ശിഷ്യ, ആനന്ദം എന്നിവ ശരീരത്തിന്റെ അവിഭാജ്യ ഘടകങ്ങളാണ്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "05c97fd88a6a8721cee6f133552aefaf9b5b01fe17b80c9cb38767e85a0f858f",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ജീവകാരുണ്യ പ്രവർത്തനങ്ങൾ, അഞ്ച് കർമ്മങ്ങൾ എന്നിവയിലൂടെ.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "3670a4e902929392b672893810cee111994574f87f1717b38728e84b7d0c4d82",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഊർജ്ജസ്വലമായ ശരീരങ്ങൾ ധരിച്ച്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "ba6c98012f8abdf1e508911adfb440a34a2f815279ad6f234a454e00a5951d9b",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ആകാശത്തെ സൂചിപ്പിക്കുന്ന ഗുണങ്ങൾഃ വാക്ക് സ്പർശിക്കുന്നത് സംയോജിപ്പിച്ചിരിക്കുന്നു",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "8ee2445b867b82fcdd4503346d4a08c96bb3d6ca4cceddcfcae1d63c6c26b5ee",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഈ സ്വഭാവം മനുഷ്യരിൽ നിന്ന് വളരെ വ്യത്യസ്തമായി കണക്കാക്കപ്പെടുന്നു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "d250283514936e02953229a9eea4747115130e71a749b0b3b69283effde42eb8",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അപ്പോൾ, ദൈവം വായുവിൻറെ പ്രവർത്തനക്ഷമനാണെന്ന് വിശ്വസിക്കുക.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "e62a6cae5d45ca8764d1215a7757f00b322b6d5b36e172d201f2ee01d338f189",
+      "targetLanguage": "ml",
+      "translatedMeaning": "കാറ്റാടിയന്ത്രങ്ങൾഃ പൂർത്തിയാക്കിയ ശബ്ദശാസ്ത്രജ്ഞൻ",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "e8c96a42d5cd7e3fb2263e1e0f11cec9a92225e4af9f7bf75fd762c2b51b660e",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ഇന്ത്യക്കാരൻ എല്ലാ ആത്മാക്കളെയും ശ്രദ്ധാപൂർവ്വം അഭിവാദ്യം ചെയ്തു.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "8e82cb471999800f354191436bac143694caab1273637b5b87c25f860fbffa58",
+      "targetLanguage": "ml",
+      "translatedMeaning": "പുരാണകാരനായ സുമനാസിന് പഴയ പിന്തുണയുണ്ട്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "e182a4fb83cfff4059935f3f79b7d0c7da40354c3f0e62dd38ebc88350c3db1c",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ശ്രീവായുമപുരാണയിലെ പന്ത്രണ്ട് വർഷത്തെ ചക്രവർത്തിയെ സൂചിപ്പിക്കുന്ന രണ്ടാമത്തെ വാർഷികമാണ് ഇത്.",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "c5fb12f76472e181bb05bac30428ce1efab9c516370f1c4832aef4ec4eb06729",
+      "targetLanguage": "ml",
+      "translatedMeaning": "| * 1.2.6 തപോ ഗൃഹപതി--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+      "sourceEdition": "Sanskrit Wikisource (Purvardham)",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
