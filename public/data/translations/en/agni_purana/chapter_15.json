@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_15",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "ec1e12f45396893735d24f29a49d12455fb71b044ab9f90d6aa87e64c609c2b0",
+  "verseCount": 14,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T04:58:39.644763Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "aca4edd7cc004ef6f27983aa7cd64671d81186d7e5825ed6f46e5fd54ad1fcee",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yudhishthira's ashram in the kingdom was converted into a monastery by Agni. Dhritarashtra and Vanamagada and Gandhari were two of them.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "d58f74bd0445b091feadc17cd78d77cd5c7ff36506bcc3054dec67b0b7f3edb3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fire of Vidurastu destroyed the fire of the forest.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "39ab7a0216e92d9b0265a75793a859f453378ab605b2e54ca449a9b8d075274d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Pandavas blamed the destruction of Dharma for the destruction of Dharma.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8d31727256bd63377c3c7684297a061dd79efd678175c83a6b5f033bda2a23c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Yadavas gave the heavy diamond to the kingdom. He left the body in the influence of the gods and killed himself.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b87befcc1b875395e1e44e3c9ef60ff2d3a7b489ef4233a929afb8e90e404ef4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Indraloka is worshipped in Brahma-loka by the heavenly beings. Balabhadra is the incarnate form of the underworld.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "95ea8bfc2f8b1a67dffc8b2857a2d2f8d4564b927e9ad78889475f78abb70511",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is the one who meditates on the imperishable Harirdeva. Without him, the ocean flows to the Dwaraka.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "d4c37ea4798d918ebe0179e6df5fadce63973ef6ee80e5d6f782b4ca5cd3730f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Partho Dattodaka narrated the story of the Yadavas being cremated by a woman named Ustavakrasapa and her consort Vishnu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "95f81b5f2dc326a90f2eb768848b2bd4e21de4c80849ffd524295376ae534a2e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gopalairel, who had been re-clothed with weapons, rebuked Arjuna and mourned.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "39fa0cf02d0b65b8266a8c3d6f8f75d5d7febee46c580e50d0523a81a9053697",
+      "targetLanguage": "en",
+      "translatedMeaning": "When I came back to Hastinapur, Parth gave everything to Krishna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "f773b006c30769bf209ada5b1d4e85ee61018911adf2c10fc41b0d46f970ba1c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yudhishthira was accompanied by his brothers, who played the drums and chariots.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "1065340628808cdf5689b2b52e6a5aea428e3023bb667663d2a6e4f2292ed66f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Without Krishna's intervention, the Dananjay Kshetra, such as the rebellion, was put to the test by the establishment of the Dharma Rashtra in the state.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "2932f332f6600d5d5187fa57bcadd9ef446bd7df72f0a2a08a9553a8fbcdd491",
+      "targetLanguage": "en",
+      "translatedMeaning": "Departure was slow, and he went with his brothers.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "f6652ea0e9415c23e70cd3e72a34ec72659a830b2f6370b59a537d9ade407aee",
+      "targetLanguage": "en",
+      "translatedMeaning": "Draupadi, who had fallen on a great path, was the co-deity. Nakula, Phalguna, and Bhima, the king, were mourning.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "74c5e5b175e357f1c4c8a6e97e08559de02f916faf4ffaa8c238dfec5b603b30",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Sanuja ascended from Indrani, he reached heaven. When he saw Duryodhana and Vasudeva, he rejoiced.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

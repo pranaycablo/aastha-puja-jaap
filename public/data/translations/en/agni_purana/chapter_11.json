@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_11",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "813a56afcec4643831c81e245fbb1be24c9f609412ff90009454d87474275146",
+  "verseCount": 13,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T04:57:26.790844Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "43b212ffe1c400648714516d2db491a37be22933da34f89091c150594fe898a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada said, \"Praise be to Raghava and Jagmurg, who ruled the kingdom.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "e0d5ecbe167dd40eb8689a4df4f52a5f239eb493bafdb432a5f3a3d2efcfae4a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Spirit of Brahma was the first to rise up, and the Spirit of God was the first to rise.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a4874e0c7bb44607228f04d99b847dfc43d713a923d427500b8398116492941e",
+      "targetLanguage": "en",
+      "translatedMeaning": "At the same time, Ravana learned to do penance, and was overcome by the gift of Brahma.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "419d3a2a324573ee368aac8f5c5ec8e0c3de6ae6586f4d5806a52e1b2ed25f0e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kumbhakarna was very strong and fearful. His own master made them fear Ravana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "339f0e266ace003c4f78c404223b89e76bbb6ef7a970f95af76c5f9152ae8d31",
+      "targetLanguage": "en",
+      "translatedMeaning": "Indra sacrificed his life for the sake of Jitwendra, and he prayed for the well-being of the gods with all his heart.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "a8d28d53a0d6d14933fad54f37be503ecf50fb5974fa245851e8e4c294d159d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "When they had gone, they worshiped Agastya.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "66bc42842de9efaf3e53ac3831b1647d4be1ddbc24a27cda08c4257f03e33706",
+      "targetLanguage": "en",
+      "translatedMeaning": "But when he had finished, he trusted in Ramoth-gotha, and in the cities of the sons of Silas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "988d256f56f50017e66ab6b42a80207cb42002c6eaf766033aa2f11c22302005",
+      "targetLanguage": "en",
+      "translatedMeaning": "Silas dwelt on the banks of the Indus, and Takshash, having begotten Pushkar's son, dwelt in the two countries.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "211ede67f52d0dcf5cfeb634a69132c6f093b2c089947d6dddb65441bcec4847",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bharata was worshipped by Satrughna and Raghava. Rama took care of the wicked and the murderers.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "d6ca39f03e6b6347cd697106f12c94d8421b3876606a806ebe4f0963f985b567",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sons were born to Kushal and Valmiki in Valmiki's ashram.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "4200640ed3827c2f011064fe9b88890f3f7ffdf9cd4e113668a5cc5ba244be40",
+      "targetLanguage": "en",
+      "translatedMeaning": "He meditated on the Brahma-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh-samh.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "7b907503be12a7a49f61e499d5da9b7ea513c6b272e18801a31b302e36cd0901",
+      "targetLanguage": "en",
+      "translatedMeaning": "After ruling the kingdom, he prayed to heaven. Sita, the son of Sipaura, was born. Valmiki, who was born in Agni, wrote the Ramayana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "fd3820a2a5b75a9047dace2cd727aaaf698df555a3b8b1e38278f0b62fc11b38",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name Uttara Kanda Varnana in the fire-filled Ramayana in the Mahabharata is called Ekadashi.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

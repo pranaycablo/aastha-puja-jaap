@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_13",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "356c31379a31a8480779ac17e65f7cb53613938ce2df8ec0b97b284775a5b2b5",
+  "verseCount": 30,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T04:58:16.428883Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "6902c34d6a1a84f95bb3afacb3790f1a909873f310ba7065c23f19d1782758ef",
+      "targetLanguage": "en",
+      "translatedMeaning": "By fire I ascended into India, and I became a sign of the greatness of Krishna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "4b1d0a27b7c4033a8175e34bb1fc5909085ef6acf3e2ceb8fbfa6df506d2010e",
+      "targetLanguage": "en",
+      "translatedMeaning": "By the time Brahma, the son of Brahma, had departed from Vishnu, Soma had returned from Soma, the son of Buddha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "27a9febf41869762aae7f82b1d01416720a32068b9b2551d9ea47016d39c5efe",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no longer a king, but you must go, and believe in my family. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "953b414981501fc90e8455afde15d4697e28d1d437942083f21b4416ec0d6710",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the other hand, Shantanu agreed with the Ganges, saying, \"Peace be with the fair and the strange and the true.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "8c5010e3d20cb3d8c333c281e8b298ea6acfc0e75f68641baac9c4bb26dc625e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhishma lost his wife in heaven and peace.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "c1ab436edd5159ad8bf22cfc84f277d1583348eaf5ea53121ea255f5408853ec",
+      "targetLanguage": "en",
+      "translatedMeaning": "Chambika and Ambalika of Kashiraja, two daughters of Chitrangada, are brought to Bhishma by Vijitharina.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "b362b705e69c36c21b331ad7e7dfd25d4525686a5da74ce83a42d005a135bbee",
+      "targetLanguage": "en",
+      "translatedMeaning": "His wife died of tuberculosis.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "8f319d56810f1f615e9524a39fe8fd8c4e3cbff00dba836005ba8db72314f472",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhritarashtra and Ambalika and the Pandavas fell in diameter. Dhritarashtra in Gandhara was preceded by Duryodhana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "f01b224177380daed4e8efe7b00ae1e2c9eac42c9fdc6fbf86ab7332a33d2ce7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Because of his wife's death at Shatrirangashrama, Sage Shapath was raised from righteousness to Pandoriyu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "66c112a1443a4c6d1eff057207009d8658fdf45cdedba764a1603d08c4127e8c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The mother of Vata, and the mother of Arjuna, died, and Nakula, and his companions, and Pandurmadri.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "105d19c22596e765b0cc2a9e758adf1784bb77b9f53def67439a77cfaa2e5969",
+      "targetLanguage": "en",
+      "translatedMeaning": "Karna became a virgin in Kunti and became the patron saint of Duryodhana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "def6e35d7a04a325715f647d0770214ff8fe09a3fe0c87cb9a4aaa13aaece8f2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Duryodhana and the Pandavas broke down in the fire-house.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "b032a9cb2ec7bc83078f60eda9b757847041c51cf0625dc92a1df15526a9a16c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the Brahmin entered in a wheel. All the sages who were present died.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "f18b742f64f0022fa487c61264193e56693661fe0bc3b934f2bb5c8ffcd44931",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yoyu Panchala is related to Draupadi himself. Draupadi is related to the five Pandavas through the tradition of Bahu Vedha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "d4d333fa074a1efdb5a362e85f71fd7a4e33cb33e1cbf509743084561bf7302b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The half-state was then acquired by Duryodhana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "3f1c20e25e32d0750200f85df891b02dcfebfe184638a90bf9eb370da27d1453",
+      "targetLanguage": "en",
+      "translatedMeaning": "Saratincharjuna was accompanied by Krishna Mukshayya, the commander of the Brahmastra, and Dronatasarva, the commander of the armed forces.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "1049ee0cf3483f6ce4f437b998c2aa0b404a17fbd2cde71d9f0fbee784829a99",
+      "targetLanguage": "en",
+      "translatedMeaning": "Krishna sent Arjuna to the cave. The rain of Indra and the waves of the Pandavas fell in the same year.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "2bb12fde519b4d799f7be1ee6dc81c6eab1eb7faed5bcb05d31b45d4b1efa46f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yudhishthira conquered and ruled over the Pandavas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "96e2ab18f8d85a31d5560eb990fd30b7caaae5a4e228ae2c23f8e1bd1a55b8c3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yudhishthira, the brother, was filled with the sound of the sound of the roar.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "b68bdce83887bc26663da90d7a6619cf275ea99e34530c2b03047f0c67b40972",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the kingdom of Ajiathah came to pass in the assembly. He ate eighty-eight loaves of bread and ate two loaves of bread from the east.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "7312406ebcf870c23fd6474fd063a424fb9844d3b1bc96320c68eec942ae91d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The forest ate the promises of twelve years.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "550167ae952f5c93df33ae87d80edf621785b60397d12d979539be174c8e6425",
+      "targetLanguage": "en",
+      "translatedMeaning": "Draupadi was seated on the throne of Sadaum, and the second king, Bhimoth, was seated on the throne.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "ada9dbc4093f36921a4d97945d56f9617f8363932b7e07446ea148a4ab6add8b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brihannalarjuna's wife Sairindri was married to twins and Bhimsen was married to Kichaka.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "5072f79c807e0f83fa48f082185496d1b4a2e6e4ce0b96cd99ac2b6eb43a6c99",
+      "targetLanguage": "en",
+      "translatedMeaning": "Draupadi and Harthukuma were defeated by the Kurunas. The Pandavas, who rode the Gograhadis, were also defeated.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "6e59eda73bffb3cb590b8392efa63c2ce31609af48d2b95c9e185b88ac806552",
+      "targetLanguage": "en",
+      "translatedMeaning": "Subhadra was born to Krishna's sister Arjuna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "15a1f85e4f022513cf9cda40b738b734c621acc98f6ad3bc40839d5a44862796",
+      "targetLanguage": "en",
+      "translatedMeaning": "He went to meet King Asidharma, who was seven months old. Krishna and the angel went to him and killed Duryodhana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "ba3d6fcd6fd2056f9384a32c98a05c6ddb09e1293378c81b04651066924f4a3a",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Duryodhana was eleven months old, Yudhishthira had half the kingdom and five villages.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "30891738b4b2b098e09586a86970d1994e027b8b746e2bee9ae20c2cb4f88025",
+      "targetLanguage": "en",
+      "translatedMeaning": "But when the warrior heard it, he prayed to Krishna, and said, \"I will not give you a scroll of the earth, but I will gather you to myself.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "88b01b33b24863183bf4f28689ea7d26816fc62e0df29b013cb7b35285185fd8",
+      "targetLanguage": "en",
+      "translatedMeaning": "After seeing the world, the dragon was sent away.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "d51d91dcfd07a156232558a5e18d81e5c4773ae6ab3ac23d7628634c03337d3f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the Adi Parva in the fire of this great city is Thirteen Hundred Years Old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

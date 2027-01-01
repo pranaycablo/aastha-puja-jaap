@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_12",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c042fb49200d0a9856dece485ac3728a3fcb11937c9330bde3239a20a7f15856",
+  "verseCount": 55,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T04:58:01.916971Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "f15e594f8509a70ce4bacff2c64491fc0e33e4dfde698ea1144243bb62e4a8ca",
+      "targetLanguage": "en",
+      "translatedMeaning": "Agni came from Harivamsa, and Vishnu was born to him, and Soma was born of Soma, the son of Brahman.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6ee95ea12cbc90f7c4866cd797460895da6729fa6f722f799d567678054fb711",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who is alive and exalted in Him is alive and exalted in Him and is alive and exalted in Him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "16781eabdb814d8958bf3e865dd8c0d7417b166752294ae5e3a70a501b88100e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhruva and Purnima are the most sacred anniversaries.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "54e63460f970f453abb4b1dd8109c5ce842878309e6fcf2e7a1d71aaaef3d149",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhūva lived in Devakaya for the incarnation of Bharāvāra. Hiranyakashipu's son Yoganidra was six-pregnant.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "62ea7b3110930e85b5ecb52fd54e9ffd940be3b886288021f3a83998fb5e38a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Devaki Jathar, who was brought by Vishnu, was completed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "fac5d7df0eb0504f5e75b440feccbcebd574d01bd4129f3b47d1059b9418cc5c",
+      "targetLanguage": "en",
+      "translatedMeaning": "At midnight, there was no sign of the moon, nor of the moon, nor of the moon, but of the four winds.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "f51da048d7ce6226c0afbcaa8a643dbb1f6c979951374eebbea689b73119cc9e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Devakya Vasudeva praised him and said, \"The child is a double bride.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "eb4122cb9232afa1e92c4ee1fb0f3cde3a58c97081e895ae92032abf970c8941",
+      "targetLanguage": "en",
+      "translatedMeaning": "He took Yashoda's wife and called her to Devaki's bed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "28f51f7252b6e647326877c9e24958767593386e3a780bbe969777478b86db17",
+      "targetLanguage": "en",
+      "translatedMeaning": "But when they heard that he was a god, they killed him, both in the body and in the womb.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "b819a5b34af0eef4ad401db9e61a4a96cc309f6e00439aa1909cc77bbe33ecf6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dedicated to God, the marriage was solemnized.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "adb8b7fb2331bba4390a6c680e977088431ec5d97d6284009dc460693adbfde8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Am I angry with the king who is going to kill you?",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "7f76b246c7ae71fd560e4d3c95346faab62bcad6b6c9d21ffc78547df9cca253",
+      "targetLanguage": "en",
+      "translatedMeaning": "However, she was accompanied by Sumbhadeen and Hattendra. Arya Durga was accompanied by Vedgarbha and Ambika Bhadrakali.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "062e339dfc25d92078b11f75c2d83fb5477ab245d3df250ba93a020d9fec199a",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am the one who begs and who begs, the one who begs and the one who begs, the one who begs and the one who begs, the one who begs and the one who begs, the one who begs and the one who begs.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "6a7284407a56102de10574675f2cf458dc07b85b1437081a31fce86de5703dab",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kansa and Putanadi were destroyed by Balanashana. Yashodapatinanda was killed by Vasudeva.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "51bac9f7057d5dcfdbbd8c60b9e47e76057acd0346d7d09fdcd7d75cf139bd70",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was accompanied by Gokul, the Parliamentarian for protection and protection.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "3cf4a69b1bc35490cfcf395344bf64daae799a7a07b7bd0be9dd84a27ec8e4e2",
+      "targetLanguage": "en",
+      "translatedMeaning": "May the whole world be filled with sheep and goats.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "01dd9c485f0f65285ac1f829c96fc3d856302b25033b3259bc268d6bd4026fad",
+      "targetLanguage": "en",
+      "translatedMeaning": "In Yamalarjuna, there are broken and broken Yamalarjuna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "d022e8067cfa9101e2d1f1bcf8c6ee0e397173c7908d4cc3a2c19a794469c7f0",
+      "targetLanguage": "en",
+      "translatedMeaning": "She was beaten to death by the breastfeeding of the child. Krishna, who was on his way to Vrindavan, gave birth to Kali.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "ffd0675356ef2e494c2d245ac5db7dc643ca71c71f2682151652d23ec65ac815",
+      "targetLanguage": "en",
+      "translatedMeaning": "After winning the battle, he brought forth a mighty force.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "2be1e4976bbd6c79691005b10c38ea0f39fb6ec3def8119d9f9a84e4c1c0e6e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "He killed the fig tree and made it into a fruit tree.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "2f6104d1e2e786d5418293dbfa7d1a7dadc8ac72be403902ac4faca43e057602",
+      "targetLanguage": "en",
+      "translatedMeaning": "After cutting down the mountain, the cow was cut down. Mahendra, who was bowing down, and Govinda, who was bowing down, gave birth to a male child.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "83bb6c9e4a6d1da5bf8ea7b5e4bdb3f118945cd1ba876bf9e1108a73165a31c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earth was made of clay by Krishna, who was pleased with the festival of Indra.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "f064d45b17b134c37fda09f2d5405744b30b04f46dd72e8320def2d7d29927e7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gopi Veeran was seen playing with blood. Rajak asked for clothes so that he could wear them.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "f438bab6900c78bf636391c92ddd03e3c04a26778d2cc4254a3aa7fce064e9a1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ram garlanded him with garlands.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "bb40d1392611b7cc4e5042ba541c1e0961585eddcd67c8b6d581d81091291772",
+      "targetLanguage": "en",
+      "translatedMeaning": "Drinking and entering the arena through the Kuvalayapidam.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "354fabfdd7404d3262ba7954f547cfa749932b751cbf0a494ef64ccc54bda71d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The chakra was struck with a fist by Charanur Malla. Chanur Malla and the two of them were killed by Malla.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "6e42c9cfe27c00c07fbd428df2601cda8861601f4ae8bae1515c2b9773a66dc7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sons of Jarasandha were defeated by Jarasandha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "492ebe84f134312b81aab0e520e2b42f361143f161e339772d187a10dc2469b7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ramakrishna left Mathura and returned to Gomanta.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "2b67c263c27d138a6a7d97885634f6c7a25a09dc11bc3001eb1f453b02ce2bcf",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when they had made the door of Puri, they were amazed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "609c07acd39ddbf3f2e93526c10bd2a496374b2e75f4291d831a3fa08c427944",
+      "targetLanguage": "en",
+      "translatedMeaning": "She was the wife of Devagandhara and the wife of Rukmini, and she bore six hundred and sixty-seven female children.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "e316a674b03970c98279230e707c883ee2a4f87447babe79fe98be3c94730c87",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narakardana was performed on an eagle in the month of Satyabhama.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "b26faa7af747155840c5743a912acfc6a5c7839b0f9a8744472cbefdcba71686",
+      "targetLanguage": "en",
+      "translatedMeaning": "Parijata Samaniah sent for Satyabhama. Sandipaneya, knowing the weapon, gave it to the boy.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "903307c7fe1ef3050ce5144ccebb56ecf077a39f6cdb84b0bc237c835721154d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The winner was worshipped by five demons and Yama. Awadhi Kaala was worshipped with a moustache.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "f775d193fc1a2a3edb9dbd84fbfe8f4f471387ecc05d9e98c3c9b64978ccb6ec",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vasudeva, Devaki and Devaki fought each other.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "389352b95d5694a08c12ec25715267d9bb3aecae1bedc1e16b95512e71b419cb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shambhu slept with his daughter-in-law, who was born to Krishna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "f2517b28f29ced140fd5ae940e2b82b1bf030352bb7a0ad04a2e3f8a819277b2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fish that was caught by the Sambar, and the fish that was caught by the Sambar, and the fish that was caught by the Shambar, and the fish that were caught by the Shambar, and the fish that were caught by the Shambar, and the fish that were caught by the Shambar, and the fish that were caught by the Shambar.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "45f8b68e511a581400d7b3eb0506a55d3d9cbe51b3c5ea688a967ee89dd72083",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mayavati looked at the fish and respected her husband.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "a39ece8724c529185c56852183e7459968fd742cff3a52df4d3a4d715bf0c9eb",
+      "targetLanguage": "en",
+      "translatedMeaning": "As for me, I do not hate him, nor do I hate his wife, for she is like my sister. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "c499730c336f2ae3342deb0d7dc1ffe9073c60deb1c349177b0285e6c33b7fa1",
+      "targetLanguage": "en",
+      "translatedMeaning": "He went out and killed Shambara and his wife with Pradyumna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "ce739a86e48ecf5af32116d0ef2e28987aec6d9ee06d0bea810c1d5dd633ac18",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pradyumna's blood was mixed with poison.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "5b070b058cf389465088585f92c1985f8603a39d7ff872f572e7850a3bf7d223",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ascetic Shiva's son, Mayur, threw down the flag.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "4c075d8d2b3cbecf71b110a4a3ebc3b2f00c3a9f5201e723aace18d59943051d",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Shiva saw Gauri playing, he was taken aback.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "4a6f527a42be4e80d10aedd842105c5678a87563c89f1a7828e37c48e4eef796",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the month of Vaishakha, on the twelfth day of the month, the full moon will be filled.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "af301ae64c380524edd28491b3efacec64b8a4237f2ceafec547c14473cced85",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two films were written by the same number of screenwriters.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "73acd05842114efe27796f94b02e6d0aee0f9e3196a4d242d2d32290ea9196ab",
+      "targetLanguage": "en",
+      "translatedMeaning": "Krishna's daughter was an arrow minister at Dwaraka. He was accompanied by Rama Huesa, the king of Kumbha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "2c73b73af1008fe3d65b217a844dcdb4a067f0be056d33e107c74f11295f6f88",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was told by the guards about the arrow's wealth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "b6301e4ce05717428386942ca3b809ab5c3f9ad8a5ca0544c2f7f63eee892905",
+      "targetLanguage": "en",
+      "translatedMeaning": "On hearing this, Narada and Krishna became very strong.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "cb7f02c943d9a2eb9093b0a221b27cf2cee6757990dcc0c104550e7e91b3af50",
+      "targetLanguage": "en",
+      "translatedMeaning": "Harishankar also fought a war of attrition.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "2de2eff96372742115604b59a3af05a95a12d7e8f7d740fdb0993a8ab73a615f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishnu, with the initial scroll destroyed by the incense stick, struck him with a thousand arms.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "c57872d9e67e96bbc5201e635bedb260a50c57d96ffac2b308fa3af1a8614651",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishnu shot the living arrow twice. If you give me fear, I will give you the arrow.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "bec82daaeee6a01802c3483436652806c5f7b3d11dd86b906284dad58a9bb140",
+      "targetLanguage": "en",
+      "translatedMeaning": "You can measure hell by the difference between the two. Vishnu, who is worshipped by the Shivas, is the Son of Ushadiyuk. 52.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "92956486b6030c3d4eef9416023b0ab1191b250476fb036da5ef9230ea7e2e5a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dwarakantu went and gave a fierce army to Reme. The spirit of Aniruddha, Vajro Markandeya, was all right.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "ae8b31fbe5f5b6af1119c14fa07db5ccb93e9c13f1caeab2129ea9671df9e5f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Balabhadra was defeated by Yamuna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "f803c77ff02ba8fd60540d86368fc1a996d71df7c85005ef04be9d9f81a04ab5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hari Remenakamurti gave birth to Rukmini. She gave birth to a son. She sent him to Harivansh, who married Hari, whom she had adopted.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "b6e60698bbfe4d6ab28fa2851bf8f28f35a45b03c756eb8f7381af847aa8af40",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the Harivamsa Varna in the Agni Puranas is Dvadasa Vara.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
