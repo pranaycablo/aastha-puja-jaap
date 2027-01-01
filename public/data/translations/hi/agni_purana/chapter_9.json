@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_9",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "cfc29722e39f065c5d84ee1d519db1543f16fda171db41ce13021db9e57614e1",
+  "verseCount": 32,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T09:07:52.654758Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c9ec454675b70a3ddeb8523bcc503b35de5711cf16eeaad17aa20de636f7d2f0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नारद ने संपत्ति के बारे में सुना और हनुमान को आशीर्वाद दिया। अबद को देखने के बाद किसी को भी जीवित नहीं रहना चाहिए। 1.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "fb56c3494f63084db8a7e52d0efc312fc4b8687586167c692f5f8fb9b2a2ff91",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राम को अपने कपियों के जीवन के लिए जाना जाता है। वह एक सौ चौड़े पप्पु को मारती है। 2",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3186c456efa10a73116dc5d5a77ae5c0b109325d59c81bcdd559f069169d7a47",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक अजगर और एक शेर को गोद लेते हुए देखा गया। श्रीलंका को देखते हुए राक्षसों के घर महिला के घर में चले गए।.. 3",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "38f74444e1614aec5007d16bccad6917401de587419354927825523b171b5af8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दश ग्रीवा के कुंभ और कुंभकर्ण की रक्षा करें। विभीषण और केंद्र की रक्षा करें और घर में उनसे अधिक की रक्षा करें। 4.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "406c2cfa947c688bc0e2d034cc539cc434e5b6146d4bd0215e00cad96daba99b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह सीता को पान के मैदान से परेशान नहीं करती थी। अशोक वनिका को देखने गया।.. 5",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "761af44dd1a4f211ef1e35bbbe471fe37d5018ff0d1b69fafcd9da168800d473",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक राक्षस की रक्षा करने के लिए, आप उसे बजाने जा रहे हैं। रावण एक बच्चे की गोद में है और वह एक औरत है।.. 6",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "feb28a8488159a562b199bdaa012942d8c8132576513dbd02601c9cfc8a1656e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप अपने पति को रावण की राक्षसी कृपा की कामना करते हैं। आखिरकार, रावण को राजा दशरथ बना दिया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "a0b7656a3774225354fe23694bb3130b94befc391c47457a3ee9c65a02ac9bad",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राम और उनके बेटे, लक्ष्मण, निर्वासन में चले गए। राम की पत्नी, जानकी, आपको रावण ने गले लगा लिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "083611749627f46508e4602797f8d629aafe0ea5180f646fc35e38667943298e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राम ने अपने दोस्त के साथ चलते हुए मुझसे पूछा। भगवान राम दत्त को घर ले जाएँ... 9।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "1ce1cf203a9d55933853b6bdc12f849493db566da474b66da4612a6b571c0b60",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अगर आप जीवित रहते हैं तो आप उन्हें देखने के लिए छोड़ दें। 10",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "e8bd14ddeda639bb61c9273b0bb48af06ffb8c193b29ce09717a0ebb1c758b85",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राम को डर था कि वह कैसे नहीं ले जाएगा, मैंने प्रार्थना की। वह आपको यह पता चल जाएगा कि राम सीता को नहीं जानता।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "f9f170b2e4966d04ce39a65c6d3c905dc716ab47355affcc6074a7a3d0cf1630",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रावण ने राक्षस को मार डाला और शक्तिशाली देवी को खा लिया। मुझे याद है कि मैं आपको सीता के पास ले जाऊंगा... 12",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "bd309dead898740712f77db36a0552feb3a7f992fed29353769af32b6e03be8d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और मुझे वैसे ही कहें जैसे मैं नया बाघ हूँ। मेरे चाचा, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता, मेरे पिता,",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "2dbb153a25abc10ea34feddc63bd135a1d05b8217a951261d29b7dd9b2404124",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक आदमी को कहानी सुनाने के लिए उसे पति के रूप में स्वीकार कर लिया जाएगा। या वे आपको किसी के पीछे छोड़ देंगे। 14",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "254e97f4e3f8c8a1c1470a28624344bf5a42f5b67ae7ef08b81b4ef66a580f64",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आज मैं आपको सुन सुनता हूँ और राघव को दिखाता हूँ। मुझे वह राघव दिखाता है जो सीता को बाहर ले जाता है। 15",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "4c23e464c36f11e788d52cfc0a1dec4171b181f34151cc3b2ca01e1fa7bf6ade",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हनुमान को दस बार देखा गया था। जंगल के बाद, उन्होंने अपने पैरों को मार डाला और दाँत काट दिए। 16",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "644c355f214018ec38b2cb3561f99ced31b52e73a6753cc6882671b990d3db6a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और सभी सात मंत्रियों को मारने के लिए, एक पुत्र और एक पुत्र को सौंपने के लिए..............................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "ad2abd7277c279eb05362e4172389d21471042095e271fed25b1da1ef601e936",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रावण को एक नाग के रूप में देखा जा सकता है.........................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "bc93b44c4a4e0a1c5aa5ead27a73539d9ff1d75e3267ed097053527acb7ee24c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान राम के दूत, राघव और सीता की मृत्यु हो जाएगी। भगवान राम बनारघ के साथ-साथ लाल रंग का राक्षस भी........................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "19c31e2f63430771d5a43fe280d73bd6b4fc0995e6929c65b4c19b3fc9c34a5d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रावण ने हाथ हिलाया और उसे परेशान किया। उसने हाथ हिलाते हुए जवाब दिया। 20",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "71676da966032c78e5da280083cffef7e1788f0d4b1dbefd1f2a41fd25bd69d4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जलते हुए और लाल और राक्षसों को देखते हुए, आप सीता से प्यार करते हैं। वह समुद्र के पार लौटती है और उसे देखती है, वह सीता से चूमती है। 21",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "d61e6cb47fa0311fc1456e4e6c74dee820d42430f35635882901dcf18c0eb63f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने अंगों और अंगों से पीते हुए, शहद पीते हुए। जीतते हुए और अपने चेहरे पर देखते हुए, वे चुप हो गए। 22",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "509ad5c50a649b2fa9165fb6c33d0aeaf234057af2556043b62d2a87a349cd4b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सीता को देखने के बाद राम ने भी कहा, \"आप कैसे सीता और सीता को देखते हैं।\"... 23",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "946a213c2bab24e4e46888833cf352e02c589ab8d8819c4564bdaf63e3e2a5a5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सीता की तरह ही उसने भी मुझे प्यार किया। हनुमान ने अपने भाई और बहन को पार कर लिया।.. 24",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "0eed30357e7ea5da1cb79c4e356246e68d7d95d7c8ef876abd381b90fb8e6a54",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सीता को देखते हुए और पुरी को जलाते हुए और सीता को घर ले जाते हुए...............................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "cbb929fd5de489a40d197e8d7d8e3d1419cf978a04e76af030743d6e21019aaf",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसने उसे पकड़ लिया और उसे मार दिया। मणि को देखने के बाद, जानकी ने देखा कि सीता मुझे नहीं ले गई। 26",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "f0c737c18c79b723505c7846ded4938583ee1e3282cc2428e9d258a646c0cb4c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और मैं बिना जीवित नहीं रह सकता था, मुझे अच्छे वाद्ययंत्रों से संबोधित किया गया था। मैं समुद्र तट पर गया और राम को धमकी दी।.. 27",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "093bcc095b89db2989436874c1bfd20981fa951592573e90daa0ddf22b64b2a8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भाई रावण ने गलती की। उसने राम को सीता की मदद करने के लिए प्रेरित किया। 28",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "b7689fa91c43d5b993984ea7db88d96fbe2b89f66220483e7540fd0535357e97",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रामो ने एक डरपोक दोस्त लंकाई को सिखाया। जब शहर नहीं जाते तो समुद्र से प्रार्थना करने का रास्ता।.. 29",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "8da587747babdf2dae348909e774317835de943e81b35856f57923803c7e1034",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भेड्डिया और राम एक साथ इकट्ठा हुए। नल से नहाने के लिए मजबूर हो गए और चिकन को गहरा कर दिया। 30",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "725889d3971cda4d99ec81da555a595ee7ec01226f84fd6ebe04cff5b71015f4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैंने आपके काम करने से पहले राम को भी नल से भर दिया था। मैंने एक छोटी सी रेत के नीचे से गुजरना शुरू कर दिया था। बंदरों ने उसे एक सरसों के साथ चिकन देखा था। 31",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "bdeacd01a6f77f69cb1071ea5d3766379f9e75211c18db22c6f0ca3c0842d2b7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अन्य महान पुराणों के अनुसार, रामायण में सुंदर कंकड़ का वर्णन एक नया नाम है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

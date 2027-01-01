@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_8",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fdb6fdd38582517db6c74f166b639e44f31bf29f6e6426e2d09d865f050580ae",
+  "verseCount": 17,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T09:06:29.872705Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "3662f5a24e70f5be563c88a079b1362314261417de77a86203728a4244e1cc3b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नारद ने कहा कि वह राम को पास करने गया और फिर उसे खुश कर दिया। वह एक शांत मित्र था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "1eb5ce2e5b9d7734769abf1bed6d631a505cbf60c2d6af449957f1d657dfa183",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सात तालों को तोड़ते हुए, वह अपनी पलकों से देखता है। अपने पैरों के साथ, वह दस योगों का उपयोग करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a1cf60b425d3b3ed8699995d374e536450921c9b7dfe9d9a04fe9ef6aff5c786",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसके बाद उसने एक लड़की को मार डाला और अपने भाई को वायरस से संक्रमित कर दिया। उसने उसे एक कमरे में सौंप दिया। 3",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "4c386c187993d4c1909be8c5446309ee1712a111a3590f7fc2e497726a9ac6d7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ऋष्यमुखा की आयु 48 वर्ष है। सीता ने आपको देखा और रामकृमि का आशीर्वाद दिया। 4",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4e0cb04e350c0fef5db6591afbaa9a38e9fd0191dab3d2c9e842a3875a448a72",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जब आप नन्हें को देखते हैं तो आप माल्य की सतह पर चतुर्मास करते हैं। 5.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "eb1a024f4a48f5fe22dc799606a187732e33b39d6a822ae2886cd9868be92c15",
+      "targetLanguage": "hi",
+      "translatedMeaning": "फिर राम ने कहा कि लाखों लोग भाग गए हैं। बाली को हराने के लिए यह एक छोटा रास्ता नहीं था। 6",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "9bf64191004e4c4129c932689c6eda2343fa812af8bb992dc0daa2c549364009",
+      "targetLanguage": "hi",
+      "translatedMeaning": "समय पर न रुकें, बालिपथम नंगा। ठीक है, मुझे याद नहीं है कि क्या समय बीत चुका है।.. 7",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "0d98438c69940e9243f080e0244f2fff2b90295f68210d5bfcd8a7aea55a0a5d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसका मतलब है कि वह चला गया और राम को नहीं, बल्कि भगवान हरिश को, और सभी बंदरों को सीता की तलाश में लाया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "3883f53e6bbb1034feef8f27243b19ec0f618fb53d049bfc21a003f5b83e622e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और तुम मुझे वहाँ से भेजोगे, और देखो, मैं उनसे पहले एक महीने की बात करता हूँ, और मैं उनसे पहले एक महीने की बात करता हूँ, और मैं उन्हें मार देता हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "b5013704e2962bc5c300cec0b40191ba44466857ac02e880e0348d3446c087ac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह वानर पूर्व-उत्तर मार्ग हैं। जगमु राम ससुग्रीव मम्पसियांथु जानकीम। 10।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "91d81b5aa9f7d4c4730a66cb5d0fb6e91e14c282b659f76f545f80e0c27640ad",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रामंगुली को इकट्ठा करते हुए हनुमान को वानरों के साथ। सुप्रभाया ने गुफा में दक्षिण की ओर देखा। 11",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "ca1e36fde8812376133eeabfd7619de90ab03c2144596687135d90f4120856a9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जानकी ने देखा कि वह भारी मात्रा में तलवारों से लैस है। वह जल्द ही... 12 पर चढ़ गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "3b7d12be91245ccd74bc41a6c896432cf143ec78dc1769bea3c4db09cfe5fcf9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सीता की मृत्यु ने उसे अपनी जान से मारने के लिए मजबूर कर दिया। इस प्रकार, आप अपनी संपत्ति पर शादी कर रहे हैं और उसे खा रहे हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "88a419ec84230acc56e38fb31c0ec03ff638705bc930bacdf8c2adbb91a2f5dd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मेरे भाई, मैं मेयोदी का जिला हूँ। मैं ऊष्मा से लथपथ हूँ और जला दिया गया हूँ। 14",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "33c5d69cdc9012cdcd17dc24ce36a38bf8d2191a9d2d4f14bd3108249da6853f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रामावर्त श्रव्य के बाद, पक्षियों ने कहा, \"अब मैं जानकी हूँ। मैं सुनती हूँ कि भगवान की माँ कौन है।\"... 15",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "2b725fbb38756a056c4f3a97abbb35cc6c798668afc510c579293132daf03cf4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीन टुकड़ों में एक सौ चक्का नमक। यह जानते हुए कि राम को सरसों वानर कहें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "a72381bbbf08c3dcc1a2f4afa39cf284a243a5fcc9ab436a927ccc3f20b103c6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अन्य महान पुराणों में, दक्षिण-पूर्वी रामायण में, आठ नाम किष्किन्धकंदनम हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

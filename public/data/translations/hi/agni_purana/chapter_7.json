@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_7",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "774c0f960bc00db94f944f754e200d9675d7d63abfd9d5b6081d328e330a761f",
+  "verseCount": 23,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T09:06:22.040853Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "7604fff302f5b3f5617bd432bf1573a61a4113bb4b762c284bf6e368af4536e4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नारद ने कहा कि वह राम या वशिष्ठ और उनकी माताओं से प्यार करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "b9318e92c2e66cad0b457f3e7528d017f84d128f64d00128510ffa4cdfa1ce41",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अगस्तिया अपने भाई के बिना अगस्त तक चला गया। धनुष और तीर गिर गए और दंड कार्य में वापस आ गया। 2",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "bac30853f2525f148a46898a769f0d6b63cf755bf06e3ceb03232a35a97e7a3f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गाँव के पाँचवें छोर पर, गोदावरी का तट। वहाँ सुर्पना ने उन्हें खाना खाने के लिए डराया। 3",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fcf563ff54dcf9408d67ec20fda413838d5b249166a1f525089e3ab047e06cc7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राम को देखने के बाद, उसने कामिनी के शब्दों को कहा। जैसे ही वह किसी भी समय मेरे लिए प्रार्थना कर रहा था। 4",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "91ebca25c8f6b310bb99688a44e43a42a5a986e34c674e4afc6cbe27106821bc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और मैं इसे खा जाऊंगा, जिसका अर्थ है कि उसने उसे खा लिया। उसके नाक और कानों ने उसे माँगा। 5",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "0aea61aa387cf999def043d22cfcfefba2d5b3cf074fa6f041290a019ae95801",
+      "targetLanguage": "hi",
+      "translatedMeaning": "खून बहाने की कोशिश करते हुए, उसने अपने भाई से प्रार्थना की। मैं मर जाऊंगा और नष्ट हो जाऊंगा, और मैं जीवित रहूंगा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "528d1606425f09837bed6c96850a56ba29d57f50ac20dfd9c63ef539a2b097e4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और राम की पत्नी सीता को उसके छोटे बेटे के साथ न्याय दिलाता है, अगर आप मुझे उनके हाथ से चूसना चाहते हैं तो... 7",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "f7e27747419374416c9a2cf7a2c40066c3d5d44eaec3ec7ede6d9ca3cf88b9c7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने साथ हाथ मिलाते हुए.........................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "3fd0a3298c4826c8dad5ee4074b369d0a5ea00bc385c6b54da2a5e1b2736c012",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीन सीढ़ियों वाला किला एक भीषण लड़ाई के दौरान दूषित हो गया था। जिन लोगों ने आत्मसमर्पण कर दिया था, उन्होंने श्रीलंका को रावण को मार डाला था। 10",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "fc3c753e2a909d6e9aaa2da5009577c733a3732e61ea834b7d987d0f899bede0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अब्रवीद्राव को क्रोधित न करें, आप राजा नहीं हैं, बल्कि रक्षक हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "800c7c5ef20a3c7aea23a4fde79b73cf430160341a95211a6b7173e41e2299f2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रामलक्ष्मी के खून से पनाजीवामी नहीं। फिर विद्रोह हो गया और मार डाला गया। 12",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "944cc81fef5bedb0a23e50903ff8d97d8a8b36db8556b9ec557aa7044cef94d0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राम लक्ष्मण एक सुनहरे चित्र वाले जानवर बन गए हैं। अगर मैं उसे सीता में नहीं मारता तो तुम मर जाओ।... 13",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "9bada5e6ae50ad14d3ec6c538574a38db6965cc9d018ab74bbdb99a56e7afe3a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मारिको रावण और राम मर चुके हैं। रावण को भी मर जाना चाहिए, राघव को भी मर जाना चाहिए। 14",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "92e622ba93f386b87bfb6233e740b52aec7defccbb2844ea08011eb40765af4d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अगर आप निश्चित रूप से मरने वाले हैं, तो राम और रावण नहीं हैं.....................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "44715af8303b3a522345193e85b0b9b4d590375e741a1085dc270d51130c089b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सीता से प्रेरित होकर, राम ने उसे शरण में भेज दिया। मृत मृग, वह सीता है और लक्ष्मण है। 16",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "0577820300e67b64066e59ca855d846e7a5099131031719352b7943e2e171c70",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सौमित्र ने सीता से कहा कि वह राम के खिलाफ वापस आ गई। रावण ने सीता को मार डाला और उसका गला काट दिया। 17",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "9c9f33e759618a81a53acbe1520be9120a2e2457896e60a4136bfa6873a17e52",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जटायुशा ने अलग-अलग आवाजें उठाईं और जानकी से हाथ मिलाया।....................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "153304f604ce7760c3be15206ab93225f13cde8515b34296d3a9f2bfb847a5c7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अगर तुम मेरी पत्नी हो तो तुम शैतान से बचोगे। रामो ने उसे मार डाला और उसे मारते हुए देखा, तो उसने लक्ष्मण से प्रार्थना की।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "0ccc25532e895b76441305aa4bb24b1676776658c85fa9b9bd579d477504e03b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चूँकि आप सौमित्री के पास गए थे, सीता ने अपने दिल में नमक नहीं पाया और वह चली गई। 20",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "a2bcc40ddf58d91fad75a01b87b1fbeae320a9ee2bc9d6363f514b6d6f8e43dd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तुम मुझे छोड़ गए। लक्ष्मी ने सांस ली।.............................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "b729ec9dc56579c34c4a3fc922b544d1e22d070d3566a7168b8be30631102177",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह देखते हुए कि जाटों ने रावण और उसके दिल को छू लिया था। उसे संस्कृत भाषा में पकड़ लिया गया था और उसकी मृत्यु हो गई थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "2956cbbada9fd4d758d9cd7b81cb4247da736f1b0e96b20a2e324c60f830bea8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्राप से मुक्त हो जाओ................................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "0b8ff17791ba6ea7a9836f775eda8c89ae878b7dcfe0677d08235546e5a3373d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अन्य महान पुराणों में अग्नि और रामायण में अरन्यक का सात बार वर्णन किया गया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
