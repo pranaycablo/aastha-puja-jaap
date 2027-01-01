@@ -1,0 +1,1614 @@
+{
+  "schemaVersion": 1,
+  "bookId": "padma_purana",
+  "chapterId": "chapter_6",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "635a90c5b8828a4fb743fd6d017fc003a3eda6815a99776f40411f43d821f3b2",
+  "verseCount": 160,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T09:09:22.557273Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "0eae063ec1a4325ced8399b0d5b128c1277e7981ba89dec35f794927de56e22b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "देवताओं और राक्षसों के लिए गंधर्व का गढ़",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "e72f4a4f2039dda34bc19ac4e2ab6c91d89e68454b389060583fcb4515fac547",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उत्पत्ति का विस्तार करने के लिए गुरुः 1",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "97074416181a38df149a11a157036cb577db1c891878053809cef265654bd904",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संकल्प दर्शन से स्पर्श प्राप्त करने वाले लोगों का निर्माण होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "1b6300c47822f9c7a4dd81e6f1cff737a584fb084570344297513fafa7b547f8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "निपुणता प्राप्त करने से पहले सृष्टि मैथुन 2",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "33a575cc71f1f4ae4ff3e90116c8650b06308a9d227f18c22f2ab1630cb25cfc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जैसा कि सस्सर्ज चिवास कहते हैं, वैसे ही कौरव भी कहते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "16991aa6c77ee0b4cf8e17faf549747c214f32af1be2ad313912eab40c19d8be",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जबकि सृष्टिकर्ताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवताओं के देवता",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "79a802e25cf4be385ff712ae96aee27eed8dfe705c96d8b15de500d3131e9443",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दुनिया में यौन संबंध विकसित नहीं हो रहे हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "22691293bae5e53074c8a550f146064f5c3054b7af398636ef3900567bffc072",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कुशल पुत्रों में से हजारों ताडिसिकन्यामाजी के वंशज थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "a98440de05c1b18c66fc90d5820d13ba4e4ca28016b21dea1be8aaba27cb500d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे देखने के लिए, बड़े भाग्यशाली पेड़ों और विभिन्न लोगों के साथ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "87d7fc2fd94c0584849ed8691b76c67df73a962b6f74abfd309deee09f98e950",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नारद ने हर्यास्वंदक्ष पुत्रों से मुलाकात की।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "e4d594776271ffa4676a4aafc91652760de623aeecda11618e9ba335e5b7874b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भौहें सब कुछ जानते हैं कि क्या यह वयस्कता का प्रमाण है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "7320e4600e3c07d8d3cc804f0514403d83206412a2860727d323cf9516c4b117",
+      "targetLanguage": "hi",
+      "translatedMeaning": "फिर सृष्टि को विशेष रूप से काला मांस 6।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "a649d5093ac259b72f5c6068130b21a5f6f252832da2e194631a06e936e519ac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लेकिन उन्होंने इसे सुनने की पूरी कोशिश की।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "1c74f362a6097c01ee75e04acde29a7501ba41e54c18656f8fadefeb0753696e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "समुद्र के दिन सिंधु 7",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "f9cb738acf593c3eb256dbbeffd2ebbf868bb5643fd5862a9758d6b97b9d5e2f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पृथ्वी की रोशनी में फिर से दिखाई देने वाली तितली",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "e0d1b0dfaa82547526b7e877caddcbdee0d0c74c07eaec310d53068e5e02c9b1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे ही प्रभु हैं जिन्होंने पुत्रों को जन्म दिया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "15fef8b0e71255c0e7a8a1acf2eac970a2d4bab76765e2c8e8d7b033bcc32a6c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सबलाश्व नाम और उन लोगों को शामिल करने वाली सृष्टियाँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "d212d2bf0615142d3063fcad5ff0a06935b7981aec54cc4843ab238334f3c160",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नारद गुणा प्रहारा पुनर्स्थापित करने वाले पूर्ववर्तीः 9",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "e2439cb11e7571dc0bbb2e426c9495c49f8d9037bf990ea9f6215ab42236c3c2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान सब कुछ जानते हैं और भाइयों के पास वापस जाते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "bf006d48c78a751569dc137711c3f3a38cf277351a7332e9c4ae551544f25ff5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आने और फिर से बनाने के लिए, विशेष रूप से 10",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "dfab57acd89e26961a816c60426c6cedf2db3dd7715ca5a99e1f589047c73978",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह भी उसी रास्ते से जगमुरात्र से गुजरता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "54781ba0eeadc63018c5a5ef92742988914cab42dabe2c2e8b056db3913d7084",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और फिर भाई की दुल्हन के लिए रास्ता नहीं है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "a510b9639c0d36ffa09f92d2facf698010d1e3a8d416a946b1426430cfb0d470",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक खोजकर्ता को दर्द का सामना करना पड़ता है और उसे दूर करना पड़ता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6430663d8d76fbf50f2cf5a6f7b635bca64eae1654657b49bbc0baea759b75e9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "फिर भी खोए हुए (यू) में से साठ बेटियाँः प्रजापति 12",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "5e056856ec36929edb7abf3b0e750c92338bfd48fef1704add78d015983c3283",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह मादा एक कुशल वयस्क के रूप में पैदा होती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "0542d0eaf4c89e59849fb55f90d32ed4aa6a9d38b1dec42be0d5c2957d1eb7de",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रदाट्टास दस धर्माय कश्यप तेरहम।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "1dd313d87ba1442c60d5c1fc0af3d3a897253393fa79303b9989f6881bece5ea",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विंशति सप्तक सोम को चार सबसे प्रसिद्ध नामों में से एक के रूप में संदर्भित करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "0f196d78e3acba9f68e7a7941b52f40895b8787936b60b44b33d0f11d2932319",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दो शाकाहारी भृगुप्पियों और दो कृशकायों ने 14 को धीमा कर दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "f222824973e1eefd1fb1879a8c94f4e1169c2dfd440acd8ca880ca370a41345e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन नामों का विस्तार दो शिवांगिरों में किया गया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "4dc7197a647e6bc2ea060d6da8e219aafc7e5d8da44564009eb11b65d72d46dc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप देवताओं की माताओं की प्रजा की पूजा करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "136b20f6dbab95be94176d3bbc67ba24f2703f0a2a9b9d80cbf18b7a02fdfa78",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अरुन्धती वासुरजमिरलम्बा भानुरामरुत्वती।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "2afb6c156f3dc1342b2a2f76c2942913f457ed79569a0279544b0c48b0d3928d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संकल्प और क्षण और सरल विश्वासः भामिनी 16",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "f5e19c5de343e285d96dff8da4af7935d20d62608e92b74f12ca8a30e663a0b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपनी प्रसिद्ध पत्नी का पुत्र, बोध।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "b6192913637bb132b9d837cd9a4e5e4606641d9cbb6dc7aeb4ad8caae01e413f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दुनिया का सबसे सरल भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "27a7330f339edd399a050c68c23b10e1c72ae68b69da302f21c78585b63eaee2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मरूत्य में, मरूत्य में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में, बसस्त में,",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "9cdce012f66c2d4a6887a7c4ecd1359123c7e4649e332cc45bd5ddd5dead9c62",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भानोस्तो भानोवो का जन्म 18वें दिन हुआ था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "8e651c3ad110004cd6ef419ead33bc426fb2d792b78f815ab3e4624b6049701d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लम्बाइ पर नारा लगा रहा है कि नागवेथी तो जामीजा है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "98b121c3c65df3acd06461fd93b7ca710e2d6ba9e0f45b80ba45b8b58fc55149",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पृथ्वी पर सभी के बीच विवाह 19 वर्ष का है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "d588bc5efd25ead30c4a0126b06ed688da73ddcd1672cf45a351bbc5f4096585",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प, संकल्प",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "667d207382af5e42b7f7a0bfa9ef97ac3fcffd0da4bf37137a949c8e911b04bb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ज्योतिष और वे देवता जो सभी दिशाओं में फैले हुए हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "713309592e49f9240cd9fe8529ae9e3e8895117b1daf1812776ba0a32d7ff289",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बसने के बाद, मैं उनके नाम जानता हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "bcf4418c524da14866e0f31ec6bff0bdf1c20daa0ae56d15cde75d9505e67833",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप ध्रुव और सोम पृथ्वी पर हैं। 21",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "4230bc2c12d403906ec6aaa9c34998869b8a4a65794f3d428c2d189f326a66eb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रत्येक व्यक्ति और प्रभास को पूजा-अर्चना के लिए आमंत्रित किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "37a0ddca3da027e696f12e34496492473de4f42d42cc7e1626331e359b5a3523",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आप के पुत्रों ने सुना और वेठा 22",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "66b7e9d9230f0e174c6e0d92961b8254636f5156c2e79c8e786d708cb13b61aa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लेकिन शांत मुनिर्व ब्रह्मचर्य के संरक्षक हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "667510c2a4243fc19f986cf782db3b125f2c8a0b8d059ff81b2d1b5e1c509fb6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ध्रुव का समयः पुत्र वर्च सोमदजयत 23",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "0f72aa9b09239b50f30c915d607bda0d2eb6d857cfc3a10c324395deaf1c3516",
+      "targetLanguage": "hi",
+      "translatedMeaning": "द्रविड़ और हव्वाओं को पकड़ें और पुत्रवधू को याद करें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "e372726eb5905592300e762533b6cc919f5c5b314f2c7b67894573c85077f639",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्पना से प्राण रमण और शिशिरोपी 24",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "2921c7b837d27003514af9efe30fe676f29dad964a9e43cb8fcc205ae4d924ac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शिव को हरे रंग में सोते हुए देखना अच्छा लगता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "5da64129d90f3a22c4b440dd5d4c36fec4baecd597f1f538af22f843b59f56a0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शिव मनोज के बेटे को अज्ञात गति दी गई।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "7f88be78d157bcfbf8361fe465474f97646efe869ff96f6c727b3043c310862b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अप चैनल अपने बेटे को आग लगने के लिए मजबूर करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "a8e36592949e114fd00418d72e15d2524619b28f60c104b8df71818d6eedb78c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वहाँ शाखाएँ और विशाखापत्तनम निगमों में स्वयंभू 26",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "e7bcecc729c44ade11c82525308e2a6bd0e565f064db1af6c46c1405b5599386",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कार्तिक से बच्चों और कृतियों की याद आती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "07f34528701d89ddb4780021d584d15bc5118799ddde6a76bd01d85a0037c670",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रत्युषा के प्रभु के पुत्र मुनिरनामाथ देवाल 27",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "20e1f534fcda6534a5ac8da58507cb9d76108e39c1c611cb0df4e1743d146d36",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विश्वकर्मा प्रभास की बेटी शिल्प प्रजापति।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "4cf0e3c8b3b63ca09feba62aefcb6d78548679b6951adbba95a511ec56adc93c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महल भवन उद्यान प्रतिमा भूषण 28",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "b947d23698276b806e6118889f1af16c7ae6ca253d51c7505dfc449c52b77dff",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तटीय घाटों में तीन गुना वृद्धि",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "60c1fd811b0896fc587bd326800221fa4c9f1773ecaab7e2bf0721979cbe3b10",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रेवतः 29 अज़ैकिक पैर की हड्डी और विद्रुपता का पता चलता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "1054cc1d673a4e1f5a6702b06e959e13dbe3505e08783c5cb9484528b0cc537b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान, सभी रूपों और रूपों के साथ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "5df9a80d16cef344b81df27a41418a4db714c836e95ad6f73c136ceb3a7b1144",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सावित्र और जयंत पिनकी चापराजितः 30",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "2edc857efbe3251bf9cf2e03dc789aa7a11fdfcf9aab9543daa6fc7e6a6a9042",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये रुद्रवंश के साथ ग्यारह गणेश हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "cb995ff4919a4ba908ad3c5a1984dc6d7db9ae6a0f196a966901b9471fd8afcc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन मनुष्यों में से 31 त्रिशूलधारी हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "12fbf96f18ccdd4154b1168c8b6bc267faaa9e83db56274577911ad07fc56c00",
+      "targetLanguage": "hi",
+      "translatedMeaning": "लाखों की ठंडक के साथ, यह एक ऐसा विचार है जिसके बारे में उनकी राय है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "e5f776d14eb631be18d73671bb91f800cc8991b1537fbdb202fad4f2e019970d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान गणेश उन सभी में से हैं जो उनकी रक्षा करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "acddeb0e186ab2b6bb5ec435e00b2caef7f9ca3fe880fb570a18e7ccf398a33d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे अपने पुत्रों और पुत्रों के साथ भी सुंदर होते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "55c19445b8ed3d74c5ddc950ae9241db9f8eb94ecc3d0c15b15e9de34d32a455",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कश्यप के पुत्रों और पत्नियों में से 33।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "64b11d76648e1d6f35a3121a8012ec7c111183f3394add361bde562a1090b0e1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अदितीदीतीर्थन में रहने वाले लोग अरिस्ता सुरसा और...",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "9ca13f05483bd8601782cad285d803d408269d32a907aa3400bb973ed43b6308",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सुरभीर्विनता शैव तामरा क्रोध इरा 34",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "c49f1ef562c46f90c47342f2e6612e3c29cf34d177f0135de788c26a22611ce8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कद्रू खसा ने अपने दो पुत्रों में से बोध को जन्म दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "78abcb4963524e47e438eb4d325935080d7688e9d513f5dd525d51c865b8c0e3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तुषिता नाम जो भगवान की आत्माओं में से एक है 35",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "6dd11ed40b452aebd5f3dde4929560afedbfba90db7a0670f6b0ff5c4fa07d33",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वैस्वत में शैव आदि द्वारा बारह को याद किया जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "5c7fd573912951e9380e7f8739197999d7e6b5441acd92a0ba9ccc8f230a7f8d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उन्होंने कहा, \"इंद्र दत्त को भाग्य के साथ एक दोस्त के रूप में जाना जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "5b7a45fa8155722c1d3c748dc92b743733f4a0c4ae2e3743504d7ef509852292",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विवास्वस्विता पूसा और अंशुमानविष्णु।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "bf7b739b57d51284dff663e38fd67fa0480cb9e37a9cfafab9238c6f86776389",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन हजारों किरणों ने आदिथा दादवास को याद कियाः 37",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "f357ee150abd6c941af8b64727ff291445dc388e75f4c5a443a6538305b3f5cd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मारिता के शिष्य राजाओं के पुत्रों के रूप में उनकी पूजा की जाती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "f2c2798a0d425cfabfda3f969463f353108360721b6dbf0740bdd03e64c14fe4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान की चढ़ाई को याद करते हुए भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र, भगवान का पुत्र",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "3016f8c665934d6591ccaffb567a1ee398e47cae098588d9859651a1406d6578",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये देवताओं के अतीत और भविष्य में हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "686ecca7845dc864fc9d6398de0c11944b601f248e548dcbc164b8d244dc68cb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उत्पन्न होता है और कल्पना में विलय होता है और 39",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "e9254ffe2e2d3f73fe51dd0efe177b6c4315cad97d2ad65a0fe2d1619e74cc80",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सुना जाता है कि दो पुत्रों को ले लिया गया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "2ba1202c1f3595ca53f9cee9844e074c38681c0999330f563ec9ea462841c7c2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हिरण्यकशिप और शैव हिरण इसी तरह 40 हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "b8f077ed2c159f0dc0ce68256432642d7cd3ea2a2aca216e8c99449c93967aad",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हिरण्यकशिपोस्त से उनके चार बेटे हुए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "a69e150c98c264563154437ff707d0ec08ad51197a3cf4cb6dcdc5554011b83c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रहलाद और सल्लल्लाहु अलैहि वसल्लम 41",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "9e0e2c12fb98b28cbce93beb756f68196efc318005517d08320b2c6b8d3e42d6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रहलाद पुत्र और आयुष्मानशीबीर बशकली।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "0496af53d44dbce40411abfaaf9355b64a30e182f850f5c07f024cf6f91ed9fb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विरोध के बाद, उसने बलि के पुत्र को मार डाला। 42",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "b4a5859402bdcec033eea8b202eaff44eaccb07f7e3aadac8f33860b51efc0b8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बल के सौ पुत्रों और उनके सबसे बड़े पुत्रों में से एक राजा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "b6f4e6bd2c678f1d5c47bd39739b52eb59bbf1abad04ec2c8716ed87704fb0a7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धृतराष्ट्र ने कहा, \"आप सभी को साफ-सुथरा रखें।\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "f492e8d5486e9771a0e4b75205ca63fe44b258919fc7f10b8430ebc0e7329a19",
+      "targetLanguage": "hi",
+      "translatedMeaning": "निकुंभनामा गर्भाशय ग्रीवा गंभीर रूप से गंभीर है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "8030444b54a6fb76994f3dbe8cbbfa70ddbe0188fa163a8b3e3e3e9c7610586b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसके अलावा, कुल संख्या 44 की तुलना में अधिक है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "d92256191cd06b55cc8e69c7122ef61f14169b2a2effd065d9ff755ae4d331b7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बाण सहस्रबाहु सर्वशस्त्र गुण संहिता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "fae7789b22ab47d7d18f91ff2bbb8f3447cbc9baa7da8d4ca7bbe5954d97d31c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तपस्या का अभ्यास करें, जिसका पूरा निवास धर्मोपदेश 45 है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "6d36780b3fa9d5058a1042509256a590d4a695985bc49f0c7aa87f01f4edffe1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महाकाव्ये का अर्थ यह है कि वह अपने आप में क्या करता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "0d8cf7bf0f0d0f18e3da26859396f1c6d67eedf35402352c33c960d84b5d78a7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हिरण्यकशा के पुत्र भूदांधको के नाम पर।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "5298e9c68323b17e6ecd998773f215449f7ab532bb1165c3166d70ae2dfc7d70",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे लोग जो भूतिया शांति में रहते हैं और महान यात्रा पर जाते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "baf4f1c4e9d25f332eac02548e1fddb683445f3c9a12e0bf293b3838e41950a1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इन बेटों के लाखों सात सप्ताह 47",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "d24de3fd0b7f23b61f2779cee1eb4fcb8e77bf485c70e9b66eb0695a2689961a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महाबला महाकाव्य नानारूपा महोजस",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "4c436f8a99162c872246ccbaaf74c57478f0d8e416aee2223ea6f1dce4522453",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दानू का पुत्र लेभे कश्यप का पुत्र था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "44705bdfaadee8b043e1eeb9ca6237d75b699c058b0dda5ffc8e3c84cd68c90d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विपुलताः प्रमुख पात्रों में से एक महाबल",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "d4e3bb230c4aa3fa09f665beba5d7bc3760c81e77b6f16b2e07adb291ae23d93",
+      "targetLanguage": "hi",
+      "translatedMeaning": "द्विशताब्दी शकुनिवाद शोंकीशिरोधा 49",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "aa77ebcecbb5352934cf0366b9dc602e0d32ca76738c8888562b792550d0f06c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अयौमुख और शंबर कपिलो वामनवाद।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "b59828b7e6933f3c258658e915da6c5ce67c94d957e934a4d1ddcb1051a4135e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मरीचर्मगढ़ में रहने वाले लोग हरर्गजसिरस्थथा 50 1.6.50 में रहते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "1c2f35ad683fe12d3cfd2f76aff65380ba661af32884ea7aefed09350a1ba5a0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सोते हुए और लेटते हुए, एक आदमी और एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी, एक आदमी",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "99a7c9307381f23bdc51738e4a375ba7eef665c0ab955632aca08e484bb12f7b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इंद्रमित्र ग्रह पर रहने वाले लोगों की संख्या 51 है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "682cdf3629db000d2695672a2cb86ad6866dd448816804e61d2235da736d3098",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक ही वस्त्र के साथ, महाभारत के नक्षत्र।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "4846df9c8c8bb047c29971221a865a1a3781896880d6c283cd0d0dbe07b70641",
+      "targetLanguage": "hi",
+      "translatedMeaning": "असिलोमा और पुलोमा विकुरानो सुपरसौरस 52",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "5df125817d55844178418b016b6a087036da04047a6a853c4d6d33c1a03692ac",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस प्रकार, फसल और फसल की खेती की जाती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "abf08b8de65f6e8c17227d4b576a7965cc966fdceb968fd127dca8f28b8699a3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "स्वर्भनोः सुप्रभा कन्या शची शैव पुलोमजा 53।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "16c14745678df5fc39152170d00519a556801f408b30d583e5ddd5244837598b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उप-देवता मायसित्तथा मंडोडारी कुहू।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "d2793ac0a143544bf2dae428e4ba26d28718bc4d2f58d000cae04a576fb9522a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शर्मसार सुंदर शिव चंदा और वृषभ उत्सव 54",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "ad19f2df2879fa0aba5e1a89b5f8914a6da50f94a584a6c3d8f322cfa4aa28d1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पुलोमा कालका शाकाहारी वैश्विक लोगों में से एक है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "d1815061015d172f654a3543aa8b7ef48c901669731f34059c3ce38513ce4842",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बहुत से द्वीपों और महानताओं में से एक, मरीच की कृपा 55",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "558abda3fada20e29c6713b6f33751c3df50d35025f79f883f1ea4925304b707",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनमें से साठ हजार राक्षसों से पहले थे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "f4de5396a8ba3e05810b0933d5b0813de38a22c421b8d779ee625db59fc879dd",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पौलोमन काल के राजाओं के बीच द्वंद्वयुद्ध, मारिकोना 56 से शुरू होता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "ce40a953b8998abf10db07b5aba4c4e6840db1ff1878b65500c778e5392f1f37",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये पुरुष और पुरुष हिरण्यपुरवासी हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "dd5006f95ffb2c9a966c7f93dbb1faefd5bcf61e01df09ffa4a77a027bebc539",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जीत के साथ वे चार बार विजयी हुए, लेकिन 57।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "d58498d61ebee0324d291bd86d54057a1542acd87920bc61c3f57303f57ff154",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक सिंह के रूप में अपने नौ पुत्रों को जन्म देते हुए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "165af1f95c3459c4cfb02319864e43e103ea17347f644578e383594a2a9a41da",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हिरण्यकशिपोर्येव की भतीजी, शस्त्रयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयुयु",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "12e2c9335c30e43fcd489afb4db70aefeb0c703e42c6298b5b928481af55b4b9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कंस और शंख, राजेंद्र नल और वातापिरेव।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "45a3f7ecb01a890dcc8a531965b30d793fbeb58d4c70224b2980fbb1158c651d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इल्वालो नमची निवासी खरपतवार थे, जिनकी मृत्यु 59 वर्ष की आयु में हुई थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "5687c9fd190a72e5e4bfa4a23af67e2d9b9a6b2f3592fb941db82115c3de966b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "नरक, काल और परमाणु वास्तविकता।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "4bc612c741d6e72e49a8bd4c1107fe0ab123299464bf204cdeb9e805972f0b0e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्पवैद्य और वर्णित बैल की संख्या 60 है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "f8155326d23f5a8745b05b8607d694814cfdfb21ac78b79295f85b118b5eddd6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हालाँकि, संहलद के पास राक्षस की सांस लेने की अलमारी थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "b0b124f7d783e383879159dc9289af5c76f9a99f2d73128da71a5a782c5dd75d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अवधिया के सभी देवताओं के गंधर्वोर नगरकशुम 61।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "767d21aab972bc585592009381e3d89c98e5dc962c9656a89fa1d23d62b49211",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह शक्ति अर्जुन द्वारा रणजी को दी गई थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "e0708abdd43837fe5a8e41a4524d0b8634b5387aba975c80798ad99699954e34",
+      "targetLanguage": "hi",
+      "translatedMeaning": "छठे बच्चे का जन्म तामरा मारिया द्वारा 62 वर्ष की आयु में हुआ था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "e182521a9bccf3d65b55a8739b1cb9493ef7c37ec438fe0a7eb4a0b1f92fd145",
+      "targetLanguage": "hi",
+      "translatedMeaning": "स्याही और शहद की जीभ को पोंछें और ग्रीवा को साफ करें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "f120fc475f7e57bdd21904623978684843fc4d58928b2704de1eef7606d5c1c3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शुकी और सुकुलुक का जन्म धर्मशास्त्र के अनुसार 63 में हुआ था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "c3b0389aad296c917ba446e3ac81642ba80e34aedd5d43258925d45b93be77eb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कुरानपाजी का जन्म कुरानपाजी से हुआ था, जिसमें शैनन और शैनन दोनों भाषाएँ बोली जाती थीं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "8030ca1cbbbda92e8f7a50f66da880416f4872a93debe715d949119048ef596b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महिला और परिवार के सदस्यों ने 64 लोगों को पार किया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "17780459af478a247fe5ac3a7d588c63d538a001ac90806940b6db31ae0e27b5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हंस सारस कारैंड प्लावनशुचिरजी का जन्म हुआ था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "8df2dba640e846e019931f20be1d7d1781d814e3c4199de790facd17f78805aa",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये तांबे के चूरे उत्पादक द्वारा अनुरोध के अनुसार बनाए गए हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "c72867c8e5a3fea9390b418d510654a477f6973891763dc76941e2c21b0d1c82",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मगरमच्छ सबसे महान है और वह तीन पतंगों का मालिक है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "3f6af8a5969ef94566f6fe94bcc2ef89c0cf6e8430d3acfffe16d74338680d2c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सौदामिनी और बेटी को याद करते हुएः विश्राम 66",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "54ee9c5f222933f6ff4863fddaa33432d4fc6c32c4025e59409ee4ca8ab6b001",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राशि और जटायु अरुण के सौतेले भाई हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "487f6bc574c4e07afc6e64aa63adab88b74e8b5466cd9babc065559713832544",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पति और पत्नी जल्द ही 67 साल के हो गए।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "75cef2af45b38d992a2fc9e183374ffe785bef7b8451838280f26bd512578e5d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जटायो, कर्णकार और शताब्दी विश्राम।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "321ebb11275f46a5bc096e0d1620973511a81c99d88975e0e70070deeea28e91",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनकी संख्या सबसे अधिक है और वे 68 पुत्रों को जन्म देते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "81cae071fb564b27f1486cacecaceb71bf7e397007438a6d7b1d79f72869a595",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सूरज में हजारों की संख्या में सर्पों की भरमार",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "1b9613c721b953ca48aac70404a5a5c4af4a6e14a48b30a9bde1c558c2730239",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक हजार सिर काटते हैं और एक हजार प्राप्त करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "d77c5cf2290e7dc8c2f3ccf37a8734731537fd1143d9590dd0f2a05cb6e52b3b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मुख्य सड़कों पर फैला हुआ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "1ba87fc6a013d11698ae82dcce4e7d794fa74c5c5017ee21cd82baf08c86fbc1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शेष निवासी सुकीरकोट शंखिरावता कंबल 70।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "729f4099f2fdf10a9f2b93d6510cebbab1bc5503916b32b71fd100cb79b4304f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धनन्जय महानायका पद्मावर्धरा तक्षका।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "c82ab6ec09e43f9e1930563bf441409acf438c8b2d83897097bc8c7608e9590d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एला पत्र महापद्मा धृतराष्ट्र बलवाहन 71।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "3e1623d65147ca9cb77b22f3e1b0d0870e5b840a681578a2d54d089f74c4475b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शंखपाल विशाल शंख फूलों के बीज को आशीर्वाद देता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "56821dbed0b84f91dca9b389555311a51f634ea103eb7f23bd147518ec80b8c4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शंखोमा और नाहुशो रमण ने 72",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "6275cca38ff8b7c899d6d07612e2316e17fd99dd96fea52c68d3c46157eb609d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कपिल और दुर्मुख दोनों ही पतंजलि के पुत्र हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "146",
+      "sourceHash": "6e3dbc1b4fd0ac6acb336cc7f4adf1bad4b475e5a63086a95e7457b9cd2151d2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एस्सामा के अनंत भाववर्तियों के पुत्र-पुत्र 73।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "147",
+      "sourceHash": "f7904686d7f45667bb0bbce1e85e7c2a3f197280cceba959dca6513c2aebd6b0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रार्थना की जाती है कि वे जन्मजय मंदिर में प्रार्थना करें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "148",
+      "sourceHash": "5f9d6b5aa6bec7133cbeb24b43175af5a71fd22650755cc960467d68d9cc95b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बचाव पक्ष का गुस्सा सुनामन जी को 74 में जन्म देता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "149",
+      "sourceHash": "3accdedc53e19d2c1cdd861b6e67f395d96ed2c0bee5144933a3c46e5b6bfc9e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपनी सेना में लाखों लोगों को खो दिया है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "150",
+      "sourceHash": "748c7c43874454c4dbf16c55644b24ba436e732d7c883689667cf41d76f208a4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "डंस्ट्री गोमायू काकादीनमहिसीरगोवरंगना 75",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "151",
+      "sourceHash": "446fbc91c4c6d53b50a06b40b6286ffd54f6432be69f7e01bd214d8887f12a33",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सूर्यराजन की पत्नी की पूजा की जाती है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "152",
+      "sourceHash": "5a6a514a3c5f34ebca5c276122274549b65ebc7289bc5d9d4a81f6ba87204039",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मुनिर्मुनि और गणमप्रसार और 76 का समूह।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "153",
+      "sourceHash": "5dfe4382d3e3c2c1c5be1058d8586f690845f1fdece22e254541bf5690759fc5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान भगवान",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "154",
+      "sourceHash": "ffc6445872767b99b40879be2c8b179192107c4ba75d275a45b99e1acf9b69f7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "घास के पेड़ गुल्ममिरा की कुल आबादी 77 है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "155",
+      "sourceHash": "1c1049eaafd572a70b9475d5ea02b17167e2a86d8dd04adb4e48e97946dd3672",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हालाँकि, यक्षरक्षसियों का जन्म लाखों में हुआ था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "156",
+      "sourceHash": "0c6bf5105952522c6733fe35b9f214322c03fd8e2115c2fdf7ee47f49dce3a68",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ये कश्यपवादः शतशः सहस्राब्द 78।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "157",
+      "sourceHash": "dbc700edbb82a1b787f93f15e37eed02ca2f78a1b25c2548cb36badf3232e84e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने मन में भीशम स्वर्ग को याद करते हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "158",
+      "sourceHash": "1ef408d4dab074b64071c5478178436c7f7f644d78dab1af6a70cc65edc3de16",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस बीच, किसी भी भुगतान के बाद से।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "159",
+      "sourceHash": "79c470b723a7d7b0337f1de419549bc9e17d0d312b89ba84ccf8a5cdd86c307b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धर्मशास्त्री सर्वनाम वल्लभन 79।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "160",
+      "sourceHash": "cb1a1a4449a5ec5e170c21345f08f5f7a3d7a3af843e85279a51d931af464ba4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "श्रीपादमा पुराण में पहली सृष्टि खंड छठ्योध्या 6 है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
