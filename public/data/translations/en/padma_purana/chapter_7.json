@@ -1,0 +1,2314 @@
+{
+  "schemaVersion": 1,
+  "bookId": "padma_purana",
+  "chapterId": "chapter_7",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "d0c8c9dd945c240fcd29f2e388c1750caafd56a38a8a38d0c341ed97eb73e06a",
+  "verseCount": 230,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T09:05:59.753200Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "62145631c24a83290b9c57da888426fc6532a94a531763496caaab1a30431bb3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Son of God is dead. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "741e00d627585e73ea90e435eada9c5d53b71e7d4967d6eafacf70a6b028f2fe",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is nothing more important than God's grace and mercy. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d7850a9d0b79364d2828331ce58b89c609fd46a5808bde3066fa974a15c8beb5",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the gods and goddesses are at war with each other.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "bb18178c9a4fe65b0cf6c8ead1a677150a8d96dedbf0aee7223e823fba94e406",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sons and daughters mourned and forgave.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "d29410ad1675d16d33e361ebcff84d1bf9ea4e9b6993e19685d5c9781c7ec926",
+      "targetLanguage": "en",
+      "translatedMeaning": "Greetings on the auspicious occasion of Saraswati Jayanti.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6c9fed330ba8470d7f68f3743428541c72df4f962c5288614d11fea9d2a6f589",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhartru Rādhāṇapara Tapa was a fierce chakra.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "890bbdfac0cfe4b88f380b157d11e43c742c7402ebf42d6d3c4a9ba562da53f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Daityamata was born to a sage named Sage Dattatreya.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "71418b5629e388de99107312e18c6b7f68506d5df288b1e3f4b1fa1d660d280c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Falafara is a penitentiary of the Chandradarayanas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "da037a7efa95960eec9d6728180ead8e78f4d7a9c66f21351ddf4d34e0c618eb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Every year the sea is full of greenery.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "cc18712b6e4785e692416df8847b6ee564bbb224d3d38ba611dc28b7d9ebb01e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then she began to do penance.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "45b152eb46e088d7ce3ca64872bb49b3b10d8df027b4e9b32a4910e89459565a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Say, \"I have given you a son, and I will take him away.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "f1b754c566c8ffda48e7e6b79209ee325ad4c18772383e2ed75ec0ce5d0197c8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Fasting is the fruit of good fortune.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "15c765a08c337fbfbcd57b8c45bf6c4384be75815b84bff55fec8f16d95cf3e4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The firstborn is the firstborn, and the firstborn is the firstborn. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "2595f30b6f688acf8293bb2bfc3aa1613db708d22816caa43f3327cba35933e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "whose prasadabha ̄ dvatsu ̄ s ́ okavirjita ̄ 7.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "cd44f53504b2218754c499d216467418824d8754eb29c4cb979d988a99b4c21a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Listen, I wish I had the fullness of the glory of Brahma. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "144425916b409e62a055a05feeacb422830c821e38e352b7e6992d80d8c5c120",
+      "targetLanguage": "en",
+      "translatedMeaning": "Repeat the exercise with the help of a cotton swab: 8.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "c759316e74db217c6266637cb94cc423ceada223386a723bf103514070188bd4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fast was observed by the Yakshagana before the Yakshagana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "a367670bd37211e06f72f75d753bd8c0483668e5268ed6157abeece9b85fff90",
+      "targetLanguage": "en",
+      "translatedMeaning": "Extending the range of the fish is 9.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "037688a491a8e80eaea00559d479edc6be7aed812ca547efe690348db9190aff",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jyeshtha Maa is born on the seventh day of the full moon.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "829e5bd1ffab664fa496fdce12813a9021dc29f47410d5ac32bc5cd5c8cfe02d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Set up the Kumbh Mela with rice 10.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "eae13bf8b1174ec82ffaffb406ebb6dcead00e56ff47c4c7f0813449fbcd2e3d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The penalty is equal to the penalty for non-fructification.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "ad2c6ebf407a04feac215f7c47d82c3441c4548b4ddfaf26dc13e61a40355175",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sitavastram Yugashishtha Chandan was born on 11.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "fc7df3e6d3164a2997b7accacef32e0d8213b339021e225cc71dcd70c98246b3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The light of the city is power over many things. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "8d6fbc8a7579354ff4e2ff291e6e6d908c8ae80bbbe8bf9ee4c9127315ae0e61",
+      "targetLanguage": "en",
+      "translatedMeaning": "The copper vessel should be placed on top of the jar.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "6552c56e2b5a5d21d1a5a49344ada4b8ba8d591f776b9dc4e0e435befd6023b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Apart from that, the universe is golden.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "985487c73cc90e6854f9a303c7c8a1ff15f89023e2a6287055f7f5d39bd58979",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the left side of him is the image of the angel of God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "8664bd98f029409d5120978c8b7b8616f54fc48acc204ca148d6fd0a0d46a267",
+      "targetLanguage": "en",
+      "translatedMeaning": "The smell of ghee should be accompanied by music and musical instruments.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "d6e4fd4f70963db3c493aa05f32966d8aca20dc49c663e880999307b9f776a49",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus, Kuriya is said to have been the father of Padma 14.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "b66b426398da7debc3d676299023ba76598cc5796672e6d55030bbd3a53fe744",
+      "targetLanguage": "en",
+      "translatedMeaning": "Make idols of Brahma and Goddess Durga and bless them with good luck. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "742044b72f6b47fc5fa0a97ea417f71477c8f115dd3e8b51141fb84403ce195f",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is possible to get rid of it in the form of a scrotum.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "ed9db4240ac389f994b6b3f2d9f3527d42160db682f41d569e928acfb4a997b6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma's feet are full of wealth and fortune.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "400458def773f3c177c33b07e3b3b3117ff93d63464225f0ad264c34831e9177",
+      "targetLanguage": "en",
+      "translatedMeaning": "Virinchayor and Yugam and Manmathaiah and Katim 16.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "ac26ff9263a7a2c3a3aa03bc29f8a9f849c2c3c58466f01c1a29d92925d01976",
+      "targetLanguage": "en",
+      "translatedMeaning": "Swachchhodaraya Yudhishthira is a Hindu temple.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "4fa17c6761ee66105a702bc612bc514340c4089b372ec26bc13b97a79064684d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The face is padmukhi, the arms are vedapani, and the face is padmukhi.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "22e7de944942e70f3958c10d4755fffd73ff3b751fa6bd9d9712e7191994976f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Namah is the fullness of all that is in the Spirit. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "677bbd4a9c8f42bba6c17870ec7b8bb04f215d5127c84086f05fceb20361533e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then in the morning, he was to present himself to the Brahmin.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "8365278b2f33f92b8f142d0dcd53d14bf06a2064984f01c33afe598288eca370",
+      "targetLanguage": "en",
+      "translatedMeaning": "A Brahmin is a devotee of food and not of salt.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "f90cb51c5329e57ab9df5ebe54b9a5f83c20beacedd52fbb6d0fe6abc93c9ab1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Devotional circumambulation and chanting of mantras on the day 19.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "0a71e15000ee8238cdfb61998cdddf13987610d8ba1a738b9da6102be63132f8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Beloved God is the Father of all. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "fdf5c3f647afac00c964b017e64a8b3ffc2f43ea887dc2abb74f35ae26438006",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the heart of all men is joy. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "e8634bd5749b41379081872fdf44ed1665c2056f4c5ce0c98cc96fd712de62c5",
+      "targetLanguage": "en",
+      "translatedMeaning": "By this method, all the months of the year were covered.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "622ad555844badd58f7a7a3e09e0d5263607d9fd490f7468ab464ef34f914e12",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the month of Upavasi Purnima, the month of March is celebrated as Ibrahim Samvat 21.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "9783d391e621a0292fcece249dafd27494980888d3045761adbf5da8ed817690",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fruit and the fruit of the fruit fell to the ground and fell on their faces. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "dbc2f97568c9629bb2c9beed30aaff482c00d8688369d19725dbd68b2d0c466f",
+      "targetLanguage": "en",
+      "translatedMeaning": "And on that day I was filled with the fruit of the vine. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "a2194d4f36a9540f21cc71db1f1bb26ae1bc760e830c106c821c4f1a4158b01c",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are two kinds of food, one is good and the other is bad. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "e8e0f31007d6dcad7d98fd7071219875a25dce8817415fcdaa4b8b7dc0f2bd52",
+      "targetLanguage": "en",
+      "translatedMeaning": "The universe was destroyed and Savitri became king on 23.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "8db13d9519eb01add4c60aa55bf54e3056857fe2939c1d24fb26e573e70a290b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Padmaavat is dedicated to Savitri, the creator of the universe.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "aa71b19486d6006579ae700e10c89faef57f0259a359ded332eb2d915fbfa9ab",
+      "targetLanguage": "en",
+      "translatedMeaning": "The bridegroom and the bridegroom were clothed in a robe of fine linen, and the bridegroom was clothed in a robe of fine linen.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "22629d27bf9caaa592e1a859c87803817febb9e070a43161a4a3a7d8573bdf97",
+      "targetLanguage": "en",
+      "translatedMeaning": "The power of the gavadikas is to give victory to the people.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "3df8fedc79763199f6c0dcedd1e6a100dfc301d42bde287254691502f8ec38dc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kuriadbrahman is also known as Kuriadbrahman.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "37bf70a47a139fef721dafc10c4157011eb3c15eb355285e74a247ee937aa504",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gawain was a serpent and a hermit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "c9fee6de073c05df5436d2963a7d816970246fbd906945c66c428626091f45e8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Wealth is given to the poor, and strength is given to the needy. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "6a8789a555819f1576ae50008ef919b2d5586a25b8dc0aa25fbe8b5b1160045c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Who is a woman in the full moon month of Kuriadvina?",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "c7562d553c510429a1e119ac64725e783141c712baf1675c54183413677cc7df",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who is free from all sins attains to Brahmanism.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "775596a162be6d8e0f1c1dbdfc3106e75ac2c6fe506115960c59e7b93b8668de",
+      "targetLanguage": "en",
+      "translatedMeaning": "In this world, the luck of both the sons of the bridegroom is considered to be Dhruva.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "5c7ec99749a1ccaf24b1b30f5d5980f992c1cdbfbd92f6959c1560feed4b1f8b",
+      "targetLanguage": "en",
+      "translatedMeaning": "This Brahma remembered Vishnurananda, the Spirit of Maheswara: 28.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "7baaa36ace71625e00761a8a34b623b6d46a014275daf98fa89c98ab785b2d6f",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will remember the Father as my Savior. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "4121f6f67e678bb8e681292a5edc347e22ebd1f706a46dec20654e21985622ac",
+      "targetLanguage": "en",
+      "translatedMeaning": "And when he had heard this, he said, \"Finally, 29.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "abcd4370ead4fa54a45eb31c056148f8aba2c94ea35e00f93e34c4ed2dc91960",
+      "targetLanguage": "en",
+      "translatedMeaning": "Why do you believe in the Spirit of the Holy Spirit? \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "2f338125c0e096e9454e8bca639c312427bbc28f94d543a8f512ff806ed765cc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The shape of the earth's crust is 30 ° C.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "4aa91c002910f855bd1eab03c4bf8b3ecab2dbd8d355438b6db4b8cbdfd374cb",
+      "targetLanguage": "en",
+      "translatedMeaning": "He said, \"Yes, I am.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "e66cd2d3127374aac335bfc742be8eac1fe73106e224e68a131dbc1c00ab0327",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Son is able to do good and to prosper.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "c0d8303059d8b869a7241db7d9fa97ebf8f43894dd356f7b887ff85ea0ac1cff",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am the Son of Man, and I am the Son of Man, and I am the Son of Man, and I am the Son of Man. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "07d69ed2cc8ca0913b51793428d7977fe4074c7bd0043ef60b46eaee80e0be64",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thus, the word kashipu is translated as 32.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "8e7a0e269e6118bb5935f3f15df07329269d5f27d87b46b70430fec883e5bc4b",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have given to you, and you have given to me; but what you have done to me, I have given to you. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "e721e20e2916fea8529505c3e0c445702984c5b1f5e523637f42863412e68a9e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The daughter of your father's wife, you shall not lie in wait for me. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "879742248b6cd25542945248fc7486064f9ab4d3e4a202a191f61a2e810b11d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will touch the womb and the breasts of those who are with me, and I will bless them. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "40dcae96d1741e7d422acc0ef4aed7d9df4c6722b8662b82aa5e7799e82026ce",
+      "targetLanguage": "en",
+      "translatedMeaning": "May the future be blessed and blessed: 34.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "a3114c65b801518a6ce6ab348191f585ec6bb0e9e4fa281ab0f7532f273309d4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The son of Apasthambi and the daughter of Prakasam was born to Dravidian ancestors.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "6d23a855dcf447f88ea166539641aa8ae08862fb36d1130693dd07e5a9694474",
+      "targetLanguage": "en",
+      "translatedMeaning": "Indrasatru, Bhabha, and Juha, 35.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "d4e7343f88f6498404e9e2f8b0e3ab28f0bdfc667662ec813134f5cbfae7b161",
+      "targetLanguage": "en",
+      "translatedMeaning": "The gods and the demons that dwell in the midst of me are dead. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "ab7e3b2f5e878a8197a61beaae4ceaad77b13fc86544ae1c4b90aad918a5e80c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kashyapa, who was pregnant with the child, returned to her again in 36.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "c27f3ff6e2141ee297f910a83238aec62513cf64947557484db10162f4548f2b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The face and the face of the moon and the breasts and the billet.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "b8695cdcdacd3a05fe5ba0bf801909ee1b8347a3f451f943e1fcc532edcff3ae",
+      "targetLanguage": "en",
+      "translatedMeaning": "Colourful and colorful ornaments: 37.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "99f021eac2d48ec88f48917ba67223bcd518406246558b42c22b3050b1744e98",
+      "targetLanguage": "en",
+      "translatedMeaning": "Forget about what you have seen and what you have seen. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "2bbd8fb963f8f4b6d02acac984a1039d706b6520f817e3757ba7a750e0e4419a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The womb is in the right hand, and the hands are in the right hand.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "d934ccd19a8dbee01507e62f203287021af9eac5624fe141e5992b203ed97416",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whatever you have done, do it in your womb. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "2bc0c2e8d399f4793a524dcf0834e310429003433dd68cfffae8720b7cb1b65e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The year is 39 years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "7323a39808551f11b9e480db89aeacc130c5559b3633e11441e40c2c3a94fc23",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the evening, the woman who is pregnant should not eat.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "35558effe69ffca3ef357511fa734f3a44668d7679cfcafae5f696277964f895",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no place to stay or place to stand in the trees forever.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "b066675980255d4a80f8ea3ddc03d72d74a19758927678c68d93c47eed703bdd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nipaskar and Nibishenmussalolukhdish.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "3bcc2b01be883f0a7c5ac224ea83305149fbce623b3ac84ad963e7c19e554ed5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Water and sewage should be avoided in the boat.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "f16a6fff3179790053029777d355bd6b0a66e9160a0c0cad0852ec96b13b4ed0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Valmiki should neither stand nor lie down.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "edb4cdbcbf9fc5b0412394789c4e4ce470cdef13402a86f83fd94059b6dd0cac",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are no stones, stones, or stones in the earth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "2538b3cf11b26e4ccbfac99a603771dfb8cccf6896c9e7fb05cd3b34c90bbc28",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do not lie down and lie down forever and ever. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "7241b66948c09af99eeee5f3c50a08790ed4198dc7b2f00914a9217316324916",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no thorn in the flesh, nor in the flesh that is on the foreheads. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "33abbb3f41cad3a898fbaba607c85839c92547fd10aa6f94208ea03073601fda",
+      "targetLanguage": "en",
+      "translatedMeaning": "Forbidden is the way people walk, and so on.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "96e1b110d2c8c5e9668b269e4394a35c2211352b49a48a1ae738426e5c62ea1e",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no one who is free and there is no one who is unclean. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "5823801a0c3fc62030623e2a4e52c68b282d2a4428a104ce1c2437f9136e15d3",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are no superficial veins, nor are there any acute veins.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "a4d994ceab945a1c17b8143fe6087e70c2a61bfcd2011a11d405b4f75c98ea58",
+      "targetLanguage": "en",
+      "translatedMeaning": "Neither the naked nor the naked, nor the chariot-carrying Sati45.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "1f99dd4979387df49437a1bb3c91b6c2a5966edf404d455e9cf8d44af3079aaf",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no such thing as a joke or a joke.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "a6e532817ead99b9be99ed3a6fa9223ad77383823f6ac431729ad92687eb6ee2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Kuriya Gurubharnita Puja was performed in 46.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "0b316bfdfc8814e780282e384facb0122554f7a78cb0efa56d0d8855af8f6481",
+      "targetLanguage": "en",
+      "translatedMeaning": "He who was made from every herb bathed in water. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "89c35aa05165b8cf90e21eab30ec860c4d515900117f1bcfe4f9c5e6f4bbd93a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy, stay happy.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "0876aa21f175985cbe78f4298b1cd562510da1193aa2d5b871b730d6d425bc1c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The total number of cases is approximately 48.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "69830b9f4b62d6c031d3208faaade482656ae2c7ee7bfadcfbef57eede58d981",
+      "targetLanguage": "en",
+      "translatedMeaning": "I want to grow old because I am weak and I want to grow old. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "f77bc8f044817c596ed1d067de472c5f744ed52732320e727ad8d309e93caa6b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Breasts move in and out of place, and the tail is long.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "dc5c2b5ba5e4b28cc8d2ebec6aef12a53512561fbf94b8c2e24e11e69fae4ed0",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the same way, you must not say what you want. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "6cadd763f0eb0ee64134f3c775b6ae6b641140029d6eeabe0cf69340a15ca67f",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will go to Swasthya, so I will go back to 50 1.7.50.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "695f60e780ae118ad6ebd6a05eb79cd55ae68178cb27a5cb92287903eb4219fe",
+      "targetLanguage": "en",
+      "translatedMeaning": "Behold, there is an increase in all the heavens. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "2503da8e6c6ba235b324e2353f16d6a514af54300b3563d52b42664907bc4351",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then she was bound by the prescribed law.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "724a5ecced7858cb0e0840e10f32dbc8d5dc7230c663f9af7d2ee0feb0cd0e1a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Knowing this, he also went to the other side.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "5ae57f0fa18f9bbd0578e1110c981bb9a9af3fce8d8573aa299c13e33c0760eb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Except for Devdas, he is in the care of 52.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "fb1dd6cd3677edff2cf7062c65eb09fca9a8510c3ade0822bf81b3a67de2444d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Devashishthirantara Prapsurvaprabhuvatapakasana:",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "27cb4b3562a463046cede765362e8bdd06de2443d8b47260686769f9fa726738",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the other hand, the opposite is true: 53.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "f431d8495ff3ad4d468050aaf67f2e96fd81fb341c9f0406094d9b663ffae368",
+      "targetLanguage": "en",
+      "translatedMeaning": "The unknowing and the doing of these things are clean from the Spirit. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "b94c4c6ef7c23eb90f5cb5aa876f7a8c7b0e208c6ab7e853b0d74e69a50a0673",
+      "targetLanguage": "en",
+      "translatedMeaning": "At the end of the year, she was less than 54 years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "4395ff192a861a5547e562b69f14afd3a0302ba8cef34226e1c0c64b4041c245",
+      "targetLanguage": "en",
+      "translatedMeaning": "I was amazed at the kindness and love I felt.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "c6bef3f12f780bf10c05b398f63b83b7f60af69d895dff91dcc7dcac07f38538",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is a toilet bed at the feet of a free man.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "37d18e23181502a521061c8fcb8d07f13ed07f28e9ff7386dfacd6539125c46f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sleep-wake diets are rare.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "2ee97feb34dcba07c7be6542042dd7307c03158520d1fb2efccaf5061e733f5b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then the scribe came in, and said to him, \"Come in!\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "4e359b549324060e64171c199ced5ff38a7b449d1dc206ef29033e28d917fe7d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vajra took the womb in seven cycles, and she became the head of the trinity.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "e1659200d45464d5c2a674f645b5a11cc3892e95bef45efbc1704c59ace4d02c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then came the seven and they became the sons of Suryavarsha, 57.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "975110b174f9bd33dcc3d874c71a75f28c5807d5a4b74726ae107554cda6fba1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Seven to seven children are prohibited from giving alms.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "676917c8f358d0c47122b9bad32279a7fdec06a09bf8e7c33c1dc3f33e8b38b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the other hand, the number of people living in the country is 58.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "faeea10e5005e98b7ccbb314cfd45f6716e106a381ca45ec859e7a31339e92c3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The pieces are made of diamond and are then re-structured.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "8ec3258f922e42b7fe45489b02c8a8d4ff62d27eadad80c6bebab1b6100615a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "And they were very angry, and they were very angry. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "39a60ea81f8af2f3864708d000d5b9adca79f7cb61fdfde1f701d19360fda34c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Indra said, \"Don't cry again.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "cdc4f2644454e49f5514e4323193e1657e1cfca16acbb60133075048054cf2a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then he discussed the matter with Vritraha 60.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "a923c6a310fd58936817c1840becbeae849a0a56d230ac48d08096e659404f92",
+      "targetLanguage": "en",
+      "translatedMeaning": "Karma is the essence of one's life.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "3944138e189b538a147e07ea3bfa8c3f1e1b20a80d8e86827a1ddb6d3354172a",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will get the full moon with the knowledge of Punya Yoga.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "3c7259803bc148620c8c017eda2e80fba79d31be022dfb7ab2f9b2786e65a652",
+      "targetLanguage": "en",
+      "translatedMeaning": "He worshipped Brahma in the form of salt.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "d8fe098c85e2e61ed36994aa27bf11a334c1dfe8928b3905c324e10ae56abba6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The saints who are struck by the diamond shall not perish.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "fd42e5001311f6649d2373f57750ce737d93d93ea3365691300853f104134cd9",
+      "targetLanguage": "en",
+      "translatedMeaning": "I am not a hypocrite, for it is a secret. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "6510246990f98897604647449d63d0b2114339e9fae672a71af4e96e056c5fa0",
+      "targetLanguage": "en",
+      "translatedMeaning": "God bless you if you eat salt in the morning.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "4d5d75d26bc730356ce15da3b7c3ed45d9a3e1378b0dc51dc9d699ee328d7a9f",
+      "targetLanguage": "en",
+      "translatedMeaning": "If you cry, you will become pregnant. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "fb50d13c5ef32969598f59bc12f131aa7d3d5a33fe763433fb703794b1210bde",
+      "targetLanguage": "en",
+      "translatedMeaning": "May you be blessed with the name Maruto 64.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "f71881607fd03b20535144f4dd337e8c978628a5d72cb8082bcc5c0bcf42a1d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then Prasad Devas again apologized.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "00833209cea02fb9bd8f2a799b50a802e44ac4ada4dcd630798f43fa38b0a636",
+      "targetLanguage": "en",
+      "translatedMeaning": "The economy was consolidated and reformed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "519c071fb5bf825caa69c3135d9b88795cca140dd0f723eb82d9abb3f0ad0ef2",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the wilderness shall be as the gods, and they shall be as our princes. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "669d96b501587c8c2ecfec60708187078ac3aba1e43d30b0adf72b6fab33d483",
+      "targetLanguage": "en",
+      "translatedMeaning": "The current aircraft is the Sasutamagadivam-66.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "ba61261320d73f07b5a20fd0f7fa56fd2ddd34af2e0ac9351861c01f796bd722",
+      "targetLanguage": "en",
+      "translatedMeaning": "The priest of the sacrifice died, and all the dead were healed. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "3864ebe4af32a26b09550be9f75ffcc071bfb91ad65a3d33904c6922616a4da0",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no jagmurekamusuraita survallabha: 67.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "a89764fae80e47cfd9ada510783a4b671b9858a59634701393149d2c60189fcf",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the expansion of the Brahmanical stories of Adi Sargastha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "29c0c68b249ddde6b85422f50a60ad8e023e1ca6dbf224168a92b5350e4cf29a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Repentance and obedience to the Lord Jesus Christ, May 68.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "96fe1027ceb009ad49492f123e5c0f00f9a7e92cb1885cdc8a5b9d08f1d47ea1",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the anointed became the ruler of all the kingdoms, they became the rulers of all the kingdoms.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "60d23805b1672dfbd4189020caaba5dafc0f3108febc703d05249b525678ed7b",
+      "targetLanguage": "en",
+      "translatedMeaning": "He also performed yajna and penance under the name of'Aushadhi'( medicine).",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "0711c2af19405c317d5af5c17f6de1c7aa5af8dd7c52ad98f5fb016ec1023a3d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nakshatra is the sunshine of the sky and the sky and the sky.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "f2ab79ff0084d5a214da6182c23200db5cc90430c7a00b404dfedbfd7f257422",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is the same as paying tribute to the Lord, the King of riches.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "95a934b11f52d31e218cb844ae325da88b27e55fc132b99281ef93c619bdb7bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishnu was made the chief of Ravina and Vasunam the chief of the Pracharis.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "613e9f073e142b6b19d723975079551d6260b013e22476645537fc05d86eaec4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Prajapati, the chief of the tribe, and Daksha, the chief of the tribe of Marutamadheesh, 71.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "47027f7aa5f8875a0459a6393caacc15acd574a510766cf50f7b48c9795869cd",
+      "targetLanguage": "en",
+      "translatedMeaning": "The giants, the demons, and the mighty ones, who belong to the fathers. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "728946d6b692a759727b917d8b3170307bd76bd0ba65c6763f3a84a70bdeff2b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The demon king Shulapani was the king of Shulapani.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "a974357c525f73e6b0b35ef841754ca9eeea9fa194c5edaa9b2e32c77500fc72",
+      "targetLanguage": "en",
+      "translatedMeaning": "The hills and the hills are surrounded by the sea.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "e9f848ae291f0318672fc9ebd25ca61b59df5b80efd67066b95b0143987f6410",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gandharva Vidyarthi recounted the story of Karna in 73.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "146",
+      "sourceHash": "09fdf220160e7cf640014bd3f0968f5e7e474c2f0b858678a44715569da9139d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nagadhipu Vasukimugiru, the serpent king of Takshashmadi.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "147",
+      "sourceHash": "a411f6113dfaba75ae7f9bf11dee222ff239abcfd1e030df6b6b6b7482343f41",
+      "targetLanguage": "en",
+      "translatedMeaning": "Digvarana was succeeded by Gajendra Mairavana, 74.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "148",
+      "sourceHash": "fe1629db2dfafbbe3f879ca642f24c521a30fb42d3fc2def1255c2fe69fd489d",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the king heard that Suparnamis had fallen, he said to him, \"Come!\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "149",
+      "sourceHash": "11d0da121af5ca85e89f010934ee161692680bcf7cacfa0bc2a6a9ca04582da5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The lion, the antelope, the bull, and the goat, and all the vegetation, 75.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "150",
+      "sourceHash": "382f443238c3892df09d248674002d90f7c0c074ccdaafb102be9f3f0300e103",
+      "targetLanguage": "en",
+      "translatedMeaning": "My Father, who spoke in my name before, has given to me, and I will give to you before all men. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "151",
+      "sourceHash": "da09c854708cc2d2448e3de8e203e3f9b4789a001913de49a73b5b5a0f7d892a",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the east, the name of the place is Dikpala and the name of the place is Suvarnamritti.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "152",
+      "sourceHash": "5edca7584fbc507e0b0dd7d425026183e705fa847224bf1d876a3cf8201aa83f",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the southern side of the lake is the Sarisvaram Shankhapadam.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "153",
+      "sourceHash": "8374749b9c88d626e879eeb4cbc533b93ee2053f10932b7c6517b1e608e37c7f",
+      "targetLanguage": "en",
+      "translatedMeaning": "You can go to the top of the horizon and see the sky behind you. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "154",
+      "sourceHash": "b139f4d4cd9396dfb3f5659eb51d3530396ccc3f17f8a9b238e207cfb9647365",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hiranyaram, the magician of the moon, made a cloud.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "155",
+      "sourceHash": "48c00e5d8cd5b870d4b299e7bb35311c7fdaf61e95d1224d036f337d589ce51a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who are still doing this will always carry the light of the earth. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "156",
+      "sourceHash": "cab49f45ef730db09f2e2adbc799878c5a3087d6fced7808867483bcf8f62c7d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earth was the first to be anointed with the name of the earth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "157",
+      "sourceHash": "3bfa3fcd416ba17fbcca04bc52230586878ddf601ca5cd1d674c2fc49e025a40",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the past, there was a Vais ̣ n ̣ ava named Chakra ̄ ri ̄ in the earth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "158",
+      "sourceHash": "43513b17d3ae5ba36b2d9df35b648164aeecfcc897cb13a076032d3df65e4ff9",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the meantime, the vaivasvatakamsa and vaivasvatakamsa are again in vogue.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "159",
+      "sourceHash": "fccab95d631d2b7b73b1e8f2710ae3a621d46beb7275273069121dd3e446ee59",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sunrise sign of the butterfly is 80.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "160",
+      "sourceHash": "0353d99700b43ce88f63ffb605abfd94d9607dd8b027f3f1590d15c1e0fa8a24",
+      "targetLanguage": "en",
+      "translatedMeaning": "All human beings are made up of human beings.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "161",
+      "sourceHash": "6a0cf316d1b45ea9f7ecf9d2cbc89778f4966554661c3b8c2b9a840b6339ce13",
+      "targetLanguage": "en",
+      "translatedMeaning": "Proof of Saiva Kalpa and its Conformity is 81.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "162",
+      "sourceHash": "20244b1e7f125f9aaa20e7cf7211d9e2d6b6ca5182acfece54ac8775003f9ca3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ekkitta: I am happy with Kauravananda.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "163",
+      "sourceHash": "657eb6fd3e87b9249a20797fe65dad1d83cd5dc8c2a23ba87752920c6eb62e71",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yama is the full name of the god Asanswaiyambhuvantara82.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "164",
+      "sourceHash": "e46c058fa4e97657e4200b185e184cf394c5f3c45fe6d13f1daa2dc531ccec2f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seven rishis remembered the chili peppers earlier.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "165",
+      "sourceHash": "646fca04ffd75132bab4b158e4e3215e784c967ccb2272eac2a760334f011332",
+      "targetLanguage": "en",
+      "translatedMeaning": "Agnidhra and Agnibahu and Vibhu: Savan and Ch83.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "166",
+      "sourceHash": "d3b53330391c626b9a3998412f72ce45cc496632bb3ac219f3e80d73591ef9bc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The astrologer is a man of good intellect, and he is a man of good intellect. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "167",
+      "sourceHash": "22f0d6f0b95d930eb036fad84d8a2b9a3839e09a770f9614a7f7f81493f693ce",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was born into a family of eighty-four children.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "168",
+      "sourceHash": "eac12575d2a04f1669110537036e9b79ee549f94042936e731e59d4aa23f7a97",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is the highest point in the universe.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "169",
+      "sourceHash": "e493aed8d4988022fa7b19d0710f02e9fb24ba6da41d477c1aa3d54514fb892a",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the Lord said unto him, According to his own will, he is 85 years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "170",
+      "sourceHash": "f49deda8e7d6dd2a380bb929c1fcc6bb92a0aaf06dab382b4bdce4f24ef8ee35",
+      "targetLanguage": "en",
+      "translatedMeaning": "He is the Son of God, the Son of God, and the Son of Man. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "171",
+      "sourceHash": "a1d6a890cb56188ade7cfa05d7b0dbadd87342249af017b969eeb02f67110417",
+      "targetLanguage": "en",
+      "translatedMeaning": "The origin of Nabonabh was Kirtivarvardhana, 86.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "172",
+      "sourceHash": "c0a946fbe1726ad40b9412cc946d0246ff7b31d8228cc73e5399711d9359669b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dattoganyashvana pillar: Prana and Kashyapa.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "173",
+      "sourceHash": "c86ac5eafa1e4010cac659c8d46c93f4a892509f5337bfa78d1afda9bd3eb5fa",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of Arwa Jupiter lived for seven and a half years.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "174",
+      "sourceHash": "9db84335e57f105b0602043df52538205a41f57c8244351f5471616abe881d1a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then God and His disciples remembered the sound of the voice.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "175",
+      "sourceHash": "db6046ab51da27e039b167345c9df7011b5a53c4bbb6fcc4e8aae7280ee48ac8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jyotiraditya Jyotiraditya Scindia is an Indian politician.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "176",
+      "sourceHash": "44d9c14ff64bf07567c4f27a977a464e9de4c7529d94ea52c509ee4b024efa06",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vasistha's Sutras are the seven types of butterflies.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "177",
+      "sourceHash": "a7a214f20f0191dbbd60ff6639486b84760e90fb6d8f235607b182935204c441",
+      "targetLanguage": "en",
+      "translatedMeaning": "The second story was later retold as 89.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "178",
+      "sourceHash": "e270dcdcc68799638de21e8abcf3bb6786f5c60d3ac1b1439f0797e601c03422",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the best to you and your family. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "179",
+      "sourceHash": "aeaabfe91edd07c0de8c8e692dd70d367d6a219a3bd9dd1fc15ca6d0b591c19d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Manurnam gave birth to ten sons and ninety-nine daughters.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "180",
+      "sourceHash": "542b11efb6952af61bc2dfab48d99da97236400e5c1ff0213321d924a6695733",
+      "targetLanguage": "en",
+      "translatedMeaning": "It's clean and clean, and thank you.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "181",
+      "sourceHash": "7451308474f258e24b5434613bba5d62c8384130bac821f5a53a362046e6286c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of Madhu and Madhava lived in the city of Navsya, and they lived in the city of Navsya.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "182",
+      "sourceHash": "7233e0ceba423decb01d0bae8bc4a752b46579c562f2670c60360e575c8fd463",
+      "targetLanguage": "en",
+      "translatedMeaning": "With him and with him all these things are added to their glory. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "183",
+      "sourceHash": "f479678cde6017ec7689643164e87916e6a6177b3186bb44b3bf8d8e88fcf7a2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The gods of Bhanavastra, Sururja, remembered the seven years of 92.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "184",
+      "sourceHash": "c764aa107d67a9139d82a71051ed34a5fc005fa26661db610a3c3815e6a372ee",
+      "targetLanguage": "en",
+      "translatedMeaning": "The conch shells flowed from Kaukabindi and Kutunda Dal.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "185",
+      "sourceHash": "fe78e55f0181062b75580d51c43dcd55faad3b8d5e8aa642cade77b6e36afd81",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people living in Mitti and Samjhauta practiced yoga for seven days.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "186",
+      "sourceHash": "2068401d46c4c0638a97d6a6f7b3143b39897b3eca805fa884aed30c1738a986",
+      "targetLanguage": "en",
+      "translatedMeaning": "Manvantara IV is the fourth name of Tamas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "187",
+      "sourceHash": "536b42a8e319af1b059f49a8df30fe670ef37d3e2ce665d5bb2bb3e05622b547",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kapi: Prathisthvayavagnikapi Kavirev Ch94.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "188",
+      "sourceHash": "0dc2884ea663722e72c5134633475df1a46cdcdb62d4f566c920da160288c418",
+      "targetLanguage": "en",
+      "translatedMeaning": "Similarly, there are seven names for the names of the saints.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "189",
+      "sourceHash": "151a44690288d9a891d02ca790fb503215e2a3e3480b09b671b6c7ed3efa2d61",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sadha Devgana is said to have been founded in the year 95.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "190",
+      "sourceHash": "2fd83c0816b3073816f37fecc3ed66d9eba8315e3a9dd267001aa7ba8749d4b5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Akalmashastavadhanvi Tapu is the main source of knowledge.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "191",
+      "sourceHash": "c0fb47fd17dcc681e8d55c4f7d5e18512fdbc55c814b3cf8b7fc6fdc0662472a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The tapestry and the carpets are 96 feet long.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "192",
+      "sourceHash": "8d0341f7ce191aa8b8e4d50e5f07220e82b405a44c1717e987e096f11f9b27fc",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the descendants of Thomas were tenfold. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "193",
+      "sourceHash": "8c0b27d0d2b3779c97f3ca911452e91862a7043b9165876f58173fcfcce977f9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fifth man was born in the middle of the desert.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "194",
+      "sourceHash": "52e8b891b618ad7942fbf1404023cbe3af6e9fee0eb06015d0404d44e80dce03",
+      "targetLanguage": "en",
+      "translatedMeaning": "Devabahu, Subahu, and Parjithya are timeless.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "195",
+      "sourceHash": "91cf0bdad232d3646cc1276ffe75bce05fa75688011b5106b40f96a3b5aed698",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hiranyarama remembered the seven rishis of Saptashwa in 98.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "196",
+      "sourceHash": "4139f587dd3db3fc978d8bf329353558e2096e3dfc4bbc7b58f877e47a1cf22b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The gods and the earth remembered nature.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "197",
+      "sourceHash": "f0cd76e4a00d0278fbb2c7cb7e6375e6dbe4ad6e8c1334b350aa0915e323d180",
+      "targetLanguage": "en",
+      "translatedMeaning": "Uncategorized and Uncategorized: Copy: 99.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "198",
+      "sourceHash": "de3fd94d44c38a4ed7f42b75b2bf00737cb42a705346a6c1b6216abe04456980",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mukto Niratsuka: Satva Nirmohota is the publisher.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "199",
+      "sourceHash": "fa34b7eec127e802602e254cc35bfff7b649d341d7ce0b198a42b6268b3dbf56",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dharmavirvipeta Dasa Revatatma ̄ ja 100 1.7.100.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "200",
+      "sourceHash": "28e7eee48ae08e8e4430c7a989ed7e31380ec4beeeda616d5a655468fe5e4389",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhrigu: Sudhama Viraj: Sahishnurnarada.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "201",
+      "sourceHash": "a793d45d803aed4f25834de08ea2ba18db6716759e84650fbb32027b672fcd5f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vivasvankrtinama and seven seven years after 101.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "202",
+      "sourceHash": "a14c4fd85f493cbe28c776d020dc9916103912ecf40525c01451ca016c62ab9d",
+      "targetLanguage": "en",
+      "translatedMeaning": "And in the midst of the eyes God called to the account. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "203",
+      "sourceHash": "8f85267802a3eed9c59ec84e599313a8841c791754599e58952473e81f8187a5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhabhautha Pratikchana Krittitray: 102.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "204",
+      "sourceHash": "fef187c3aaf0ee6f82f3c52a12e12c1ad6f23674ff779ca9be4dd24f68bf82ed",
+      "targetLanguage": "en",
+      "translatedMeaning": "They are the fifth among the four gods.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "205",
+      "sourceHash": "f1fd3fc7b6e76c91fef013a6bf94a9c5bc3bc6ec72798a98510e17b8758f0c36",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is written in the Book of Revelation, 10: 103.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "206",
+      "sourceHash": "7d9e6b7a39633c82ee4b983e18943f24211c591f0dd1dd32880eb47fbf5c11aa",
+      "targetLanguage": "en",
+      "translatedMeaning": "The farmer is of his own seed, and I am of those who are before me. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "207",
+      "sourceHash": "321310463b0517eae0db914081f4b49d42b2d0eb2fe49bd3ba88697f659e2e67",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have seen them, and I have seen them, and I have seen them, and I have seen them. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "208",
+      "sourceHash": "f7fd43bf2c52d29de3bfae007ee9128aed4d28f2bb0cea5aa1079d72ca3073da",
+      "targetLanguage": "en",
+      "translatedMeaning": "The 7th and 7th steps are essential.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "209",
+      "sourceHash": "0c71f1eb1308bd5522d2ac9058d076e7200117647883e8322cbb50c451c3f557",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of this place were Vasistha and Kashyapa Gautama 105.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "210",
+      "sourceHash": "3a9d1e927385b714eec4d705c7855e0269e93bf4b2b673cbb1d9ac92de7e6c66",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bharadwaja was the son of Yogi Vishwamitra.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "211",
+      "sourceHash": "4894f4934bb2a5f7fbea43311fbddec32c4adf099d3f98b5863428bf5e5fd5da",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jamadagni and Satavahana were the seventh and sixth Maharshi.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "212",
+      "sourceHash": "7530ae54a0902af8bcfe138a1b67bcaf7924bd219c882dafb65548cae3cbb559",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, the practice of dharma is the supreme word.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "213",
+      "sourceHash": "e893864fed1b5b1b2cd4d4a18a23d0258e5c90a52e29a956981be1f14e9723ba",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of steps in the path of Savarnya is 107.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "214",
+      "sourceHash": "e9ee0db2eede4062dc19160c4b37eba4c1f39f88a77b2003079c48fb7973f492",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ashwatthama is the father of two wise men, Galvastuta.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "215",
+      "sourceHash": "2be9cf055f843889b5a3632f86c4a35481aa35ee09e6484f65545c51fd83b0cf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Satananda and Kashi were followed by Rama and Rishi in memory 108.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "216",
+      "sourceHash": "ae6aae1a6575d9bff11584f469c9423733159895a65cdf7ce3554a76e4230277",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhritvariyavasu: Golden and Dhritvariyavasu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "217",
+      "sourceHash": "54d15bc728054948f8a7bdeceb2535e2f1fac1a25e0e1783dc81a2eaa00b0709",
+      "targetLanguage": "en",
+      "translatedMeaning": "Varishnuvira and Sumatribuscrucus were born in the year 109.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "218",
+      "sourceHash": "d85a357872ae5c2d49c57dccb1a69dae142da10455156bcbd7395447f4e62e3d",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the sons of men were preached in the future. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "219",
+      "sourceHash": "34c2606bfa320c3ee0cc376e052618ebddb4354c481b59aee7cc79ad7b9f21f0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rauchi's heart was also enriched by the spirit: 110.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "220",
+      "sourceHash": "0c3c04d2bf457581b63f954687820fd98e11173e01a7e5709e0b8bb1451dfa71",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ruche will be named after the butterfly's son, Raucho.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "221",
+      "sourceHash": "4e6456b430a6d26e3079f87345e7e546400f915fb2f0fc1edffe3bfdd0f6b234",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the two gods of man will be 111.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "222",
+      "sourceHash": "6df0451eca4ae0262495b7fdf54ec792ddceb0267eedadbfeac7a394b6cac484",
+      "targetLanguage": "en",
+      "translatedMeaning": "That is the memory of Merusavarnirbrahmasunurman.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "223",
+      "sourceHash": "a4b38dbdfcaa6b06e5bce89a6a6317806327db95f647356a350678b98fc91a08",
+      "targetLanguage": "en",
+      "translatedMeaning": "Reuben and Ritu Dham and Vishwakseno Manue112.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "224",
+      "sourceHash": "daac29b2ab3be8f1b1b081154568881ff3da4d640afe679fcaac303653bbbb7c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who lived in the past were filled with joy. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "225",
+      "sourceHash": "d769ed70402123ff1a287401ec526ba14fd40273f1c0715dfc86b2b062c591dd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Enough of the ages of years and ages, 113.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "226",
+      "sourceHash": "bea579d09a18d145d5573645dfeddf640b4bcfe3b929306cdeff4f6f8af2dd0b",
+      "targetLanguage": "en",
+      "translatedMeaning": "All that is within him is equal to all that is within him. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "227",
+      "sourceHash": "7ca49ed54c7d42135295726667440cc50f317b27922d1e7a0d93e919709ed9d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kalpakshya retired with Brahmana in the middle of the year 114.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "228",
+      "sourceHash": "212fbe1fa0f44e514eb254f31eac06167ce919c398be0908de99da6f888ec169",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Ami Yuga disappears again in the millennium.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "229",
+      "sourceHash": "2e92cddbbf02d61228668d0bed6580a2534e11ca2afb3d8468a4bfa72e72c0cf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Brahma-Da ̄ ya Vishnu ̄ sau ̄ ya ̄ is the same as Nri ̄ pa 115.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "230",
+      "sourceHash": "3e7b2ba39b729925e4bb16a9b0976d145075e3739cde41cb83e6ff117e6d0356",
+      "targetLanguage": "en",
+      "translatedMeaning": "The first creation in the Sri Padmanabha Purana mentions Manvantara as Saptamodaya7.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

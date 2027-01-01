@@ -1,0 +1,1614 @@
+{
+  "schemaVersion": 1,
+  "bookId": "padma_purana",
+  "chapterId": "chapter_6",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "635a90c5b8828a4fb743fd6d017fc003a3eda6815a99776f40411f43d821f3b2",
+  "verseCount": 160,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T09:05:14.680346Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "0eae063ec1a4325ced8399b0d5b128c1277e7981ba89dec35f794927de56e22b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The gods and goddesses of Gandharva.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "e72f4a4f2039dda34bc19ac4e2ab6c91d89e68454b389060583fcb4515fac547",
+      "targetLanguage": "en",
+      "translatedMeaning": "The origin and extension of the gurus are as follows: 1.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "97074416181a38df149a11a157036cb577db1c891878053809cef265654bd904",
+      "targetLanguage": "en",
+      "translatedMeaning": "From the vision of the will, the creation of tangible results is desired.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "1b6300c47822f9c7a4dd81e6f1cff737a584fb084570344297513fafa7b547f8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The creation of the world is possible through the knowledge of the Spirit. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "33a575cc71f1f4ae4ff3e90116c8650b06308a9d227f18c22f2ab1630cb25cfc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Just like Sasraj Chaivas, it is also known as Kaurava.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "16991aa6c77ee0b4cf8e17faf549747c214f32af1be2ad313912eab40c19d8be",
+      "targetLanguage": "en",
+      "translatedMeaning": "When you were created, the gods and goddesses were three.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "79a802e25cf4be385ff712ae96aee27eed8dfe705c96d8b15de500d3131e9443",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no sexual intercourse in the grown-up world.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "22691293bae5e53074c8a550f146064f5c3054b7af398636ef3900567bffc072",
+      "targetLanguage": "en",
+      "translatedMeaning": "Daksha had a thousand sons and four daughters.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "a98440de05c1b18c66fc90d5820d13ba4e4ca28016b21dea1be8aaba27cb500d",
+      "targetLanguage": "en",
+      "translatedMeaning": "When they saw him, they were filled with a great multitude of people.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "87d7fc2fd94c0584849ed8691b76c67df73a962b6f74abfd309deee09f98e950",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada was accompanied by the sons of Hariyashvandaksha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "e4d594776271ffa4676a4aafc91652760de623aeecda11618e9ba335e5b7874b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Whether the earth is the evidence of all things, or whether the knowledge of all things is in the Spirit. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "7320e4600e3c07d8d3cc804f0514403d83206412a2860727d323cf9516c4b117",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then make the best of the beasts of the field by creating them. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "a649d5093ac259b72f5c6068130b21a5f6f252832da2e194631a06e936e519ac",
+      "targetLanguage": "en",
+      "translatedMeaning": "They listened to him and tried everything. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "1c74f362a6097c01ee75e04acde29a7501ba41e54c18656f8fadefeb0753696e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The day of the sea has not yet ended.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "f9cb738acf593c3eb256dbbeffd2ebbf868bb5643fd5862a9758d6b97b9d5e2f",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the world of heaven and earth, again, there is a manifestation of the Prajapati. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "e0d1b0dfaa82547526b7e877caddcbdee0d0c74c07eaec310d53068e5e02c9b1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Lord created a thousand of these sons.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "15fef8b0e71255c0e7a8a1acf2eac970a2d4bab76765e2c8e8d7b033bcc32a6c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shabalashwa is the name of the creator.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "d212d2bf0615142d3063fcad5ff0a06935b7981aec54cc4843ab238334f3c160",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada Nugata Pravara was restored to pre-independence times: 9.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "e2439cb11e7571dc0bbb2e426c9495c49f8d9037bf990ea9f6215ab42236c3c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the earth knew all the proofs, it returned to the brethren. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "bf006d48c78a751569dc137711c3f3a38cf277351a7332e9c4ae551544f25ff5",
+      "targetLanguage": "en",
+      "translatedMeaning": "You will come and create again, especially 10.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "dfab57acd89e26961a816c60426c6cedf2db3dd7715ca5a99e1f589047c73978",
+      "targetLanguage": "en",
+      "translatedMeaning": "He also went to Jagmurbharat by the same route.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "54781ba0eeadc63018c5a5ef92742988914cab42dabe2c2e8b056db3913d7084",
+      "targetLanguage": "en",
+      "translatedMeaning": "Then there will be no more brothers and sisters.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "a510b9639c0d36ffa09f92d2facf698010d1e3a8d416a946b1426430cfb0d470",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seeker must suffer and be saved. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "6430663d8d76fbf50f2cf5a6f7b635bca64eae1654657b49bbc0baea759b75e9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sixty-six of those who perished were female butterflies.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "5e056856ec36929edb7abf3b0e750c92338bfd48fef1704add78d015983c3283",
+      "targetLanguage": "en",
+      "translatedMeaning": "They are born in the southern part of the country.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "0542d0eaf4c89e59849fb55f90d32ed4aa6a9d38b1dec42be0d5c2957d1eb7de",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pradyotas Das Dharma and Kashyapa are thirteen and thirteen.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "1dd313d87ba1442c60d5c1fc0af3d3a897253393fa79303b9989f6881bece5ea",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishishtisaptama Soma is the name given to the four rishtanas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "0f196d78e3acba9f68e7a7941b52f40895b8787936b60b44b33d0f11d2932319",
+      "targetLanguage": "en",
+      "translatedMeaning": "Two Saivites, two Bhriguputras, and two Kṛṣṇa, are slow.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "f222824973e1eefd1fb1879a8c94f4e1169c2dfd440acd8ca880ca370a41345e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Let the names of the two deities be expanded in two different ways.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "4dc7197a647e6bc2ea060d6da8e219aafc7e5d8da44564009eb11b65d72d46dc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Where did you find the people of the Mothers of God?",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "136b20f6dbab95be94176d3bbc67ba24f2703f0a2a9b9d80cbf18b7a02fdfa78",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arundhati Vasurjamarilamba Bhanurmarutvati.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "2afb6c156f3dc1342b2a2f76c2942913f457ed79569a0279544b0c48b0d3928d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sankalp and Muhurta and Simple Faith and Vamini16.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "f5e19c5de343e285d96dff8da4af7935d20d62608e92b74f12ca8a30e663a0b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The righteous wife is well-known to her sons and daughters-in-law.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "b6192913637bb132b9d837cd9a4e5e4606641d9cbb6dc7aeb4ad8caae01e413f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Lord of the Worlds is the Savior of the Faith.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "27a7330f339edd399a050c68c23b10e1c72ae68b69da302f21c78585b63eaee2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Death is death and death is death. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "9cdce012f66c2d4a6887a7c4ecd1359123c7e4649e332cc45bd5ddd5dead9c62",
+      "targetLanguage": "en",
+      "translatedMeaning": "Bhanostu was born on the 18th of Muharram.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "8e651c3ad110004cd6ef419ead33bc426fb2d792b78f815ab3e4624b6049701d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The long-standing slogan is Nagavathi to Jamija.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "98b121c3c65df3acd06461fd93b7ca710e2d6ba9e0f45b80ba45b8b58fc55149",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Earth's surface is 19.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "d588bc5efd25ead30c4a0126b06ed688da73ddcd1672cf45a351bbc5f4096585",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sankalpayastu Sankalp Vasu is the foundation of creation.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "667d207382af5e42b7f7a0bfa9ef97ac3fcffd0da4bf37137a949c8e911b04bb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Astrology and divinity are all pervasive.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "713309592e49f9240cd9fe8529ae9e3e8895117b1daf1812776ba0a32d7ff289",
+      "targetLanguage": "en",
+      "translatedMeaning": "Now I know the names of those who are known by name. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "bcf4418c524da14866e0f31ec6bff0bdf1c20daa0ae56d15cde75d9505e67833",
+      "targetLanguage": "en",
+      "translatedMeaning": "Apu Dhruva and Soma Dhruva and Dhruva Nila: 21.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "4230bc2c12d403906ec6aaa9c34998869b8a4a65794f3d428c2d189f326a66eb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pratyusha and Prabhasa were scattered in the wilderness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "37a0ddca3da027e696f12e34496492473de4f42d42cc7e1626331e359b5a3523",
+      "targetLanguage": "en",
+      "translatedMeaning": "And your sons and daughters will be with you, and you will be with them, and they will be with you. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "66b7e9d9230f0e174c6e0d92961b8254636f5156c2e79c8e786d708cb13b61aa",
+      "targetLanguage": "en",
+      "translatedMeaning": "Also, Shanto Munirvabhr ̣ ya ̄ is the protector.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "667510c2a4243fc19f986cf782db3b125f2c8a0b8d059ff81b2d1b5e1c509fb6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhruva's son Varasa was born on Somadasa 23.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "0f72aa9b09239b50f30c915d607bda0d2eb6d857cfc3a10c324395deaf1c3516",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Dravidian and the Havyavahas remembered their sons and daughters.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "e372726eb5905592300e762533b6cc919f5c5b314f2c7b67894573c85077f639",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kalpanthastha Prana Ramana and Shishiropi 24.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "2921c7b837d27003514af9efe30fe676f29dad964a9e43cb8fcc205ae4d924ac",
+      "targetLanguage": "en",
+      "translatedMeaning": "Manoharo Dhavsavath Shivo Vath green.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "5da64129d90f3a22c4b440dd5d4c36fec4baecd597f1f538af22f843b59f56a0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shiva was the son of Manoj.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "7f88be78d157bcfbf8361fe465474f97646efe869ff96f6c727b3043c310862b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Avap channel: Based on the quality of the son's fire.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "a8e36592949e114fd00418d72e15d2524619b28f60c104b8df71818d6eedb78c",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are branches in Visakhapatnam and Swayambhu in the corporation: 26.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "e7bcecc729c44ade11c82525308e2a6bd0e565f064db1af6c46c1405b5599386",
+      "targetLanguage": "en",
+      "translatedMeaning": "Remembering Kartikeya with his children and kritis.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "07f34528701d89ddb4780021d584d15bc5118799ddde6a76bd01d85a0037c670",
+      "targetLanguage": "en",
+      "translatedMeaning": "Munrinamath, the son of Pratyusha's father, was a devala.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "20e1f534fcda6534a5ac8da58507cb9d76108e39c1c611cb0df4e1743d146d36",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shilpi Prajapati was the son of Vishwakarma Prabhas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "4cf0e3c8b3b63ca09feba62aefcb6d78548679b6951adbba95a511ec56adc93c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Palace Palace Garden Statue Bhusanadishu 28.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "b947d23698276b806e6118889f1af16c7ae6ca253d51c7505dfc449c52b77dff",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is an increase in the number of shorelines and treks.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "60c1fd811b0896fc587bd326800221fa4c9f1773ecaab7e2bf0721979cbe3b10",
+      "targetLanguage": "en",
+      "translatedMeaning": "A single-footed hirubudin was born in Virupaksha and died on 29.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "1054cc1d673a4e1f5a6702b06e959e13dbe3505e08783c5cb9484528b0cc537b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Har and Bahurupa and Trimbak and Sureshwar.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "5df9a80d16cef344b81df27a41418a4db714c836e95ad6f73c136ceb3a7b1144",
+      "targetLanguage": "en",
+      "translatedMeaning": "Savitra and Jayanta and Pinaki Chaparaji: 30.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "2edc857efbe3251bf9cf2e03dc789aa7a11fdfcf9aab9543daa6fc7e6a6a9042",
+      "targetLanguage": "en",
+      "translatedMeaning": "These Rudras are the 11 Ganeshas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "cb995ff4919a4ba908ad3c5a1984dc6d7db9ae6a0f196a966901b9471fd8afcc",
+      "targetLanguage": "en",
+      "translatedMeaning": "These men are the trident bearers.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "12fbf96f18ccdd4154b1168c8b6bc267faaa9e83db56274577911ad07fc56c00",
+      "targetLanguage": "en",
+      "translatedMeaning": "Millions and millions of people believe in Him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "e5f776d14eb631be18d73671bb91f800cc8991b1537fbdb202fad4f2e019970d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Lord Ganesha is the protector of all eyes.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "acddeb0e186ab2b6bb5ec435e00b2caef7f9ca3fe880fb570a18e7ccf398a33d",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the sons and daughters of God. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "55c19445b8ed3d74c5ddc950ae9241db9f8eb94ecc3d0c15b15e9de34d32a455",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wives of the sons and daughters of Kashyapa were 33.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "64b11d76648e1d6f35a3121a8012ec7c111183f3394add361bde562a1090b0e1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of Aditi-dardin were Arishta and Surasa.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "9ca13f05483bd8601782cad285d803d408269d32a907aa3400bb973ed43b6308",
+      "targetLanguage": "en",
+      "translatedMeaning": "Surabhi Vinta Saiva Tamra Rakshasa Ira34.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "c49f1ef562c46f90c47342f2e6612e3c29cf34d177f0135de788c26a22611ce8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kadru Khasa was born to a great father and a great son.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "78abcb4963524e47e438eb4d325935080d7688e9d513f5dd525d51c865b8c0e3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thushita is the name given to those who believe in the glory of God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "6dd11ed40b452aebd5f3dde4929560afedbfba90db7a0670f6b0ff5c4fa07d33",
+      "targetLanguage": "en",
+      "translatedMeaning": "In Vaivasvatya, the Saivites first remembered the twelve.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "5c7fd573912951e9380e7f8739197999d7e6b5441acd92a0ba9ccc8f230a7f8d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Indra's wife, Bhagavata, was born on this day in 36th century CE.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "5b7a45fa8155722c1d3c748dc92b743733f4a0c4ae2e3743504d7ef509852292",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vivasvansavita Pusha and Anshumanavishnuvirava.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "bf7b739b57d51284dff663e38fd67fa0480cb9e37a9cfafab9238c6f86776389",
+      "targetLanguage": "en",
+      "translatedMeaning": "These thousand kiranas were first remembered by Dadwash 37.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "f357ee150abd6c941af8b64727ff291445dc388e75f4c5a443a6538305b3f5cd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Marichata and Shyapa were blessed with a son.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "f2c2798a0d425cfabfda3f969463f353108360721b6dbf0740bdd03e64c14fe4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jesus, the Son of Moses and the Son of Moses, remembered the attacks of the gods.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "3016f8c665934d6591ccaffb567a1ee398e47cae098588d9859651a1406d6578",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the gods and the goddesses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "686ecca7845dc864fc9d6398de0c11944b601f248e548dcbc164b8d244dc68cb",
+      "targetLanguage": "en",
+      "translatedMeaning": "The product merges with Kalpakalpa, and so on and so forth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "e9254ffe2e2d3f73fe51dd0efe177b6c4315cad97d2ad65a0fe2d1619e74cc80",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have not heard of a man who has given birth to two sons. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "2ba1202c1f3595ca53f9cee9844e074c38681c0999330f563ec9ea462841c7c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hiranyakashipu had four sons and 40 daughters.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "b8f077ed2c159f0dc0ce68256432642d7cd3ea2a2aca216e8c99449c93967aad",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hiranyakashiposhta had two sons and four daughters.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "a69e150c98c264563154437ff707d0ec08ad51197a3cf4cb6dcdc5554011b83c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Prahlad and Hanulad and Sanhlad and Ch. 41.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "9e0e2c12fb98b28cbce93beb756f68196efc318005517d08320b2c6b8d3e42d6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Prahlad's son Ayushman Bishnoi was also present.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "0496af53d44dbce40411abfaaf9355b64a30e182f850f5c07f024cf6f91ed9fb",
+      "targetLanguage": "en",
+      "translatedMeaning": "And he killed the son of Bali, 42.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "b4a5859402bdcec033eea8b202eaff44eaccb07f7e3aadac8f33860b51efc0b8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The son of Balakot was born to you, and you are to him as the firstborn. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "b6f4e6bd2c678f1d5c47bd39739b52eb59bbf1abad04ec2c8716ed87704fb0a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhritarashtra, the sunshine and the cleanliness of the universe: 43.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "f492e8d5486e9771a0e4b75205ca63fe44b258919fc7f10b8430ebc0e7329a19",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nikumbh-nama Gurvaksha: Kukshirbhumoth is terrible.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "8030444b54a6fb76994f3dbe8cbbfa70ddbe0188fa163a8b3e3e3e9c7610586b",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the highest number of multiples: 44.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "d92256191cd06b55cc8e69c7122ef61f14169b2a2effd065d9ff755ae4d331b7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Banasahasrabahu is the Supreme Being.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "fae7789b22ab47d7d18f91ff2bbb8f3447cbc9baa7da8d4ca7bbe5954d97d31c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Tapasatotis whose entire residence is in Shuladhritt45.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "6d36780b3fa9d5058a1042509256a590d4a695985bc49f0c7aa87f01f4edffe1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mahakal is the source of all life.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "0d8cf7bf0f0d0f18e3da26859396f1c6d67eedf35402352c33c960d84b5d78a7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hiranyaksha's son was named Bhudandhaka (46).",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "5298e9c68323b17e6ecd998773f215449f7ab532bb1165c3166d70ae2dfc7d70",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people who live in the spirit of peace are the great ones who have come. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "baf4f1c4e9d25f332eac02548e1fddb683445f3c9a12e0bf293b3838e41950a1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The crores of these sons and daughters are seven hundred and forty-seven.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "d24de3fd0b7f23b61f2779cee1eb4fcb8e77bf485c70e9b66eb0695a2689961a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Mahabala Mahakaya Nanarupa Mahojas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "4c436f8a99162c872246ccbaaf74c57478f0d8e416aee2223ea6f1dce4522453",
+      "targetLanguage": "en",
+      "translatedMeaning": "Danu's son Levi was born to Kashyap, 48.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "44705bdfaadee8b043e1eeb9ca6237d75b699c058b0dda5ffc8e3c84cd68c90d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Viprachitti is the greatest of the great gods.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "d4e3bb230c4aa3fa09f665beba5d7bc3760c81e77b6f16b2e07adb291ae23d93",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dvishtamurtha Shakunya was born in Shonakasirhodha: 49.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "aa77ebcecbb5352934cf0366b9dc602e0d32ca76738c8888562b792550d0f06c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ayomukha, Shambara and Kapila Vamana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "b59828b7e6933f3c258658e915da6c5ce67c94d957e934a4d1ddcb1051a4135e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The residents of Marichirmagadha live in Harirgajasiratha 50 1.6.50.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "101",
+      "sourceHash": "1c2f35ad683fe12d3cfd2f76aff65380ba661af32884ea7aefed09350a1ba5a0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nidra and Ketu, and Ketu, and Ketu, were hundreds of years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "102",
+      "sourceHash": "99a7c9307381f23bdc51738e4a375ba7eef665c0ab955632aca08e484bb12f7b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of Indramitra Graha were Vajranabhastha and Ch 51.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "103",
+      "sourceHash": "682cdf3629db000d2695672a2cb86ad6866dd448816804e61d2235da736d3098",
+      "targetLanguage": "en",
+      "translatedMeaning": "One of them is the Mahābhāruvāraśvārakshatrāka.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "104",
+      "sourceHash": "4846df9c8c8bb047c29971221a865a1a3781896880d6c283cd0d0dbe07b70641",
+      "targetLanguage": "en",
+      "translatedMeaning": "Asiloma Puloma and Vikurvana Mahasura: 52.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "105",
+      "sourceHash": "5df125817d55844178418b016b6a087036da04047a6a853c4d6d33c1a03692ac",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is also known as Swarupanurvaparvana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "106",
+      "sourceHash": "abf08b8de65f6e8c17227d4b576a7965cc966fdceb968fd127dca8f28b8699a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Swarbhano: Suprabha Kanya Sachi Saiva Pulomja 53.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "107",
+      "sourceHash": "16c14745678df5fc39152170d00519a556801f408b30d583e5ddd5244837598b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The prophet Mayas was a man of good fortune, and he was a man of good fortune. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "108",
+      "sourceHash": "d2793ac0a143544bf2dae428e4ba26d28718bc4d2f58d000cae04a576fb9522a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sharmistha Sundari Shaiva Chanda and Vrishaparva: 54.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "109",
+      "sourceHash": "ad19f2df2879fa0aba5e1a89b5f8914a6da50f94a584a6c3d8f322cfa4aa28d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Puloma stood on the cusp of a global revolution.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "110",
+      "sourceHash": "d1815061015d172f654a3543aa8b7ef48c901669731f34059c3ce38513ce4842",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Grace of Mary, the Most Majestic, the Most Majestic.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "111",
+      "sourceHash": "558abda3fada20e29c6713b6f33751c3df50d35025f79f883f1ea4925304b707",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sixty-six hundred of them were demon-possessed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "112",
+      "sourceHash": "f4de5396a8ba3e05810b0933d5b0813de38a22c421b8d779ee625db59fc879dd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Paul's wife Marichozhanetpura 56.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "113",
+      "sourceHash": "ce40a953b8998abf10db07b5aba4c4e6840db1ff1878b65500c778e5392f1f37",
+      "targetLanguage": "en",
+      "translatedMeaning": "Now these men are Hiranyapurites. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "114",
+      "sourceHash": "dd5006f95ffb2c9a966c7f93dbb1faefd5bcf61e01df09ffa4a77a027bebc539",
+      "targetLanguage": "en",
+      "translatedMeaning": "Chaturmukhalabhitara was victorious.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "115",
+      "sourceHash": "d58498d61ebee0324d291bd86d54057a1542acd87920bc61c3f57303f57ff154",
+      "targetLanguage": "en",
+      "translatedMeaning": "Viprachitti gave birth to a new son in Sphinx.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "116",
+      "sourceHash": "165af1f95c3459c4cfb02319864e43e103ea17347f644578e383594a2a9a41da",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hiranyakashiporayee's sister-in-law Ashtrayoday 58.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "117",
+      "sourceHash": "12e2c9335c30e43fcd489afb4db70aefeb0c703e42c6298b5b928481af55b4b9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kansa: Shankha and Rajendra Nala Vatapirev.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "118",
+      "sourceHash": "45a3f7ecb01a890dcc8a531965b30d793fbeb58d4c70224b2980fbb1158c651d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The inhabitants of Ilvalo Namchi are the Khasrams and the Janajas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "119",
+      "sourceHash": "5687c9fd190a72e5e4bfa4a23af67e2d9b9a6b2f3592fb941db82115c3de966b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hell: the universe and the atom.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "120",
+      "sourceHash": "4bc612c741d6e72e49a8bd4c1107fe0ab123299464bf204cdeb9e805972f0b0e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kalpavirya and the description of the Daudavasvara: 60.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "121",
+      "sourceHash": "f8155326d23f5a8745b05b8607d694814cfdfb21ac78b79295f85b118b5eddd6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sanhalda was the son of a demon-possessor.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "122",
+      "sourceHash": "b0b124f7d783e383879159dc9289af5c76f9a99f2d73128da71a5a782c5dd75d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Avadhya: Gandharvara of all the gods and goddesses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "123",
+      "sourceHash": "767d21aab972bc585592009381e3d89c98e5dc962c9656a89fa1d23d62b49211",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was defeated by Balashrriya Arjuna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "124",
+      "sourceHash": "e0708abdd43837fe5a8e41a4524d0b8634b5387aba975c80798ad99699954e34",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sixty-nine were born in Tamra Marich: 62.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "125",
+      "sourceHash": "e182521a9bccf3d65b55a8739b1cb9493ef7c37ec438fe0a7eb4a0b1f92fd145",
+      "targetLanguage": "en",
+      "translatedMeaning": "The dry, dry, and the cold are the cleanness of the mouth and the secretion of the glands.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "126",
+      "sourceHash": "f120fc475f7e57bdd21904623978684843fc4d58928b2704de1eef7606d5c1c3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shuki and Shukulukas were born in the year 63.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "127",
+      "sourceHash": "c3b0389aad296c917ba446e3ac81642ba80e34aedd5d43258925d45b93be77eb",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Shayni and the Shayni, the two languages, and the Qur'an.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "128",
+      "sourceHash": "8030ca1cbbbda92e8f7a50f66da880416f4872a93debe715d949119048ef596b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Households and households are divided into sixty-four households.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "129",
+      "sourceHash": "17780459af478a247fe5ac3a7d588c63d538a001ac90806940b6db31ae0e27b5",
+      "targetLanguage": "en",
+      "translatedMeaning": "The swan, the stork, the carrot, and the peacock, were alive and well.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "130",
+      "sourceHash": "8df2dba640e846e019931f20be1d7d1781d814e3c4199de790facd17f78805aa",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the copper-based copper-based copper-based copper-based copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper-containing copper.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "131",
+      "sourceHash": "c72867c8e5a3fea9390b418d510654a477f6973891763dc76941e2c21b0d1c82",
+      "targetLanguage": "en",
+      "translatedMeaning": "Garuda is the greatest of the eagles, and Jesus is the third. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "132",
+      "sourceHash": "3f6af8a5969ef94566f6fe94bcc2ef89c0cf6e8430d3acfffe16d74338680d2c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Saudamini and Kanya are no more.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "133",
+      "sourceHash": "54ee9c5f222933f6ff4863fddaa33432d4fc6c32c4025e59409ee4ca8ab6b001",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sampati and Jatayu were Arun's sons-in-law.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "134",
+      "sourceHash": "487f6bc574c4e07afc6e64aa63adab88b74e8b5466cd9babc065559713832544",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wealth of the sons of Babur and the wealth of the Gentiles, 67.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "135",
+      "sourceHash": "75cef2af45b38d992a2fc9e183374ffe785bef7b8451838280f26bd512578e5d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jatayo: Karnikara and Shatagami and Vishruta.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "136",
+      "sourceHash": "321ebb11275f46a5bc096e0d1620973511a81c99d88975e0e70070deeea28e91",
+      "targetLanguage": "en",
+      "translatedMeaning": "The number of their sons and daughters was 68.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "137",
+      "sourceHash": "81cae071fb564b27f1486cacecaceb71bf7e397007438a6d7b1d79f72869a595",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are thousands of suras and serpents.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "138",
+      "sourceHash": "1b9613c721b953ca48aac70404a5a5c4af4a6e14a48b30a9bde1c558c2730239",
+      "targetLanguage": "en",
+      "translatedMeaning": "One thousand six hundred and sixty-nine.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "139",
+      "sourceHash": "d77c5cf2290e7dc8c2f3ccf37a8734731537fd1143d9590dd0f2a05cb6e52b3b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The main one is the twenty-sixth rindam.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "140",
+      "sourceHash": "1ba87fc6a013d11698ae82dcce4e7d794fa74c5c5017ee21cd82baf08c86fbc1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rest of the Sukhikarkot Shankhairavata clan: 70.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "141",
+      "sourceHash": "729f4099f2fdf10a9f2b93d6510cebbab1bc5503916b32b71fd100cb79b4304f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhananjay Mahaneel Padmashwatar Takshaka.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "142",
+      "sourceHash": "c82ab6ec09e43f9e1930563bf441409acf438c8b2d83897097bc8c7608e9590d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Elapatra Mahapadma Dhritarashtra Balahaka: 71.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "143",
+      "sourceHash": "3e1623d65147ca9cb77b22f3e1b0d0870e5b840a681578a2d54d089f74c4475b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shankhapala Mahashankha is the flower of good fortune.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "144",
+      "sourceHash": "56821dbed0b84f91dca9b389555311a51f634ea103eb7f23bd147518ec80b8c4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shankharama and Nahusho Ramana were born in 72.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "145",
+      "sourceHash": "6275cca38ff8b7c899d6d07612e2316e17fd99dd96fea52c68d3c46157eb609d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kapila and Durmukha were also known as Patanjali.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "146",
+      "sourceHash": "6e3dbc1b4fd0ac6acb336cc7f4adf1bad4b475e5a63086a95e7457b9cd2151d2",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was the son of Asam, the son of Bhavishya, 73.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "147",
+      "sourceHash": "f7904686d7f45667bb0bbce1e85e7c2a3f197280cceba959dca6513c2aebd6b0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Prayers are offered at Janamejaya Mandir.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "148",
+      "sourceHash": "5f9d6b5aa6bec7133cbeb24b43175af5a71fd22650755cc960467d68d9cc95b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rakshagana's anger led to the death of Sunamman, 74.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "149",
+      "sourceHash": "3accdedc53e19d2c1cdd861b6e67f395d96ed2c0bee5144933a3c46e5b6bfc9e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Millions of them lost their Bhima Senas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "150",
+      "sourceHash": "748c7c43874454c4dbf16c55644b24ba436e732d7c883689667cf41d76f208a4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dantri Gomayu Kakadinam Mahishirgovarangan: 75.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "151",
+      "sourceHash": "446fbc91c4c6d53b50a06b40b6286ffd54f6432be69f7e01bd214d8887f12a33",
+      "targetLanguage": "en",
+      "translatedMeaning": "Surabhi Saran is full of compassion.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "152",
+      "sourceHash": "5a6a514a3c5f34ebca5c276122274549b65ebc7289bc5d9d4a81f6ba87204039",
+      "targetLanguage": "en",
+      "translatedMeaning": "The groups of Munirmunis and Ganamprasas and 76.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "153",
+      "sourceHash": "5dfe4382d3e3c2c1c5be1058d8586f690845f1fdece22e254541bf5690759fc5",
+      "targetLanguage": "en",
+      "translatedMeaning": "And Kinner and Gandharvan were born to God. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "154",
+      "sourceHash": "ffc6445872767b99b40879be2c8b179192107c4ba75d275a45b99e1acf9b69f7",
+      "targetLanguage": "en",
+      "translatedMeaning": "All the trees and shrubs of the forest are alive.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "155",
+      "sourceHash": "1c1049eaafd572a70b9475d5ea02b17167e2a86d8dd04adb4e48e97946dd3672",
+      "targetLanguage": "en",
+      "translatedMeaning": "In fact, the population of Yakshagana is millions.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "156",
+      "sourceHash": "0c6bf5105952522c6733fe35b9f214322c03fd8e2115c2fdf7ee47f49dce3a68",
+      "targetLanguage": "en",
+      "translatedMeaning": "These are the Kashyapa days: the hundred and eighty-eight thousand.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "157",
+      "sourceHash": "dbc700edbb82a1b787f93f15e37eed02ca2f78a1b25c2548cb36badf3232e84e",
+      "targetLanguage": "en",
+      "translatedMeaning": "In this man, Bhishma remembers the heaven and the sky.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "158",
+      "sourceHash": "1ef408d4dab074b64071c5478178436c7f7f644d78dab1af6a70cc65edc3de16",
+      "targetLanguage": "en",
+      "translatedMeaning": "Therefore, from the word of the Lord, come the word of the Lord. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "159",
+      "sourceHash": "79c470b723a7d7b0337f1de419549bc9e17d0d312b89ba84ccf8a5cdd86c307b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Janu ̄ ya ̄ rya ̄ n ̣ a-dharma ̄ n ̣ i ̄ sarvanamarvallabhana ̄ 79.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "160",
+      "sourceHash": "cb1a1a4449a5ec5e170c21345f08f5f7a3d7a3af843e85279a51d931af464ba4",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is the sixth day of the first creation in the Sripadam Purana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
