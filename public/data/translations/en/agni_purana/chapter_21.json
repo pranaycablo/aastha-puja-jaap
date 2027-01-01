@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_21",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "7af50a82c6712302e7b60344599a3cc583b37943aabbfaf08248f93a1ab0247e",
+  "verseCount": 28,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T09:06:52.205715Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "d524c8f246124ab5a5c8b17197cefb9d97389d13dbcd33bb2c1616ddebdcdb0f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada used to perform two mantras for common worship and Vishnuvada. Namo was offered to Achyuta for the entire family.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "151b305500e2cd9760de0a64c7096d834984393dd6d6b97540e777e96f8fb41b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Dhatu is the source of water for the Ganges and the Yamuna, and the gateway is the source of architectural strength.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "059322a33f4a9cb6e962b1399e72f1b6530e50914dc11288b1f16492dc0a9985",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earth is full of righteousness, and knowledge of righteousness, and righteousness of God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e42319b023f9d2d53233802df498149fc87b9b192a2e09f3648fd7792527e648",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sattva-dyarkadimandala, who performed the Rig Veda, and Vimalotkarsini, who practiced Kriya yoga.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "191031332ff4b036102380b1a23eb3d5e3eb6a1b8f10135e51acef12f0371963",
+      "targetLanguage": "en",
+      "translatedMeaning": "The idol of Lord Vishnu was installed in the Girangan area of the fort by Vasudev.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "c78308350e3572131295c8b1781dc8b56a34624582ce5ec76b48a915a302d378",
+      "targetLanguage": "en",
+      "translatedMeaning": "The head of the heart is shulam and the head is vermantramathastrakam.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "495fc4303e7bb8b51f628871ec30e8d9ba1e5afe072a56f9ab6d315f8f195a63",
+      "targetLanguage": "en",
+      "translatedMeaning": "Garuda should be served with gurudam, which is enriched with forest flowers.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "be2bb8d7ba5009245ff8487f5ce23c14dc11576e4075c9966847539d8aae2b54",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kumudadikam, the vehicle of the north-eastern chastras. Siddhi should be the day of worship at the beginning of the Vishvakasena district.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "a25078f192febd32ba0b206c016b637d4aef31b0b679ede101b0a57be38c42ef",
+      "targetLanguage": "en",
+      "translatedMeaning": "The worship of Shiva is usually preceded by the chanting of Nandi.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "022fda781fae3ca53698b8ea2762f456dee3b44d81315b4fa60ae7fba1a31cf8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Giram Shriya was the spiritual leader who had the power to establish the Guru. Vama Jethra and Raudri Kali were the Kalavikarini.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "6b49d4435a9a3c8db422e21f654e6e74f2b8ea7eb056c752afd1281aef683ed1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Balavikarini is followed by Balapramathini. Sarvabhutadamani and Madanonmadini are seated on the Shivasana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "c564e9fb86ad21f0019e015dff8352333704d46deae45e7c1e687c582d57362a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yes, yes, Lord Shiva came to the idol of Shiva as a companion.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "01607c641917c1c05827ae5f8e29c9c472e81cff030096d93657ed2db652af5b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hrima Gauri is a Hindu goddess who is worshipped in the form of Mantra, Mantra, and Pingal.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "0a77fc2839cfd241fe6768f195c51528c4fab79ebc7e617a07ad0f5892b52eb4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Lord appeared to him with a loud voice and a loud voice.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "4b15c6054bee95ac40155681c769611a5a6b5abf501dd979d99a07892d0b7611",
+      "targetLanguage": "en",
+      "translatedMeaning": "Deepa, subtle Jaya Bhadra, Vibhuti Vimala and Amogha Vidyutta are worshipped by the Saivites.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "783ca5db48a4fc4bc844290881af7a1f8af9f0a741036956eaadf86fde4dcc66",
+      "targetLanguage": "en",
+      "translatedMeaning": "Arkasana is a sculpture of the sun and the sun and the heart.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "eb67b050a2e47c527fa43bfd80d3fe9d87d55bbe6f4d48294f62331d789bfb46",
+      "targetLanguage": "en",
+      "translatedMeaning": "Orkka is like a fire burning in the sky. I remember the flame burning in the sound of the earth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "00dda0ce1336a8172d5817999291b6baa523977c4ce1d0a49d0b128840b94421",
+      "targetLanguage": "en",
+      "translatedMeaning": "My eyes were devoid of weapons and the power of the queen.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "4c5bf091921c13843a3ec7d16af5fbcb5cc29b430b054e23d9cf44a825eea3e3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rahu and Ketusthej are worshipped in brief. The seat in the idol is the attendant of the heart.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "529b0029bff61e99b8c928df13ee0ab067a0b68ca4f5886c310894233edacf1c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishnuvasa is Vishnu-murta in Sri Sri Sridhar Hari. He is Trilokyamohana, Sarvamurti-mantri.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "6b447a172bfdbd5db9a8c99fc4009f8478ee93551ded430fc7b646325dfc1dfe",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hrima Hrishikesh and Kaleem Vishnu were in a state of shock and sadness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "cb20613d382715cbe03dba7b9201df2514b3ea4d1e33c0832bde72d3ac01d290",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wheel, the donkey, the moustache, the moustache, the sword, the mace, and the mace.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "8747af8bd6dab2b54900e3d2647ae73090c5fa3c6cf1a6fb25784526e5a60769",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sri Sri Mahalakshmi is worshipped by Guru Rindrada. Saraswatyasana is the idol of the Hindu goddess Saraswati.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "5e17fe04b97a478d785c0d439c07a819c8f5e775e1288a0647a0dd5aca1f1e2b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hridayalakshmi is blessed with virtues and virtues. Gauri Prabhamati is considered to be the mother of Durga and Guru.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "cc0d6d87b74970656a453c075b8ddebb38cf2cbc8ee9d8df6f52070cd937cf96",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is also home to the Ganapati and the Gauri, and is the fourth-largest river in Tripura after the Ganges and the Ganges.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "0196051b738881111dedb75e8ddb6da4683772d225fa39ec99ce3412714d077c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The pranavadya is accompanied by a diacritical syllable. Or all the mantras are memorized during the puja.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "2dd446ce2a31c50ddc1bcfda3e71730a4447ce4103e2672c24e8fffcce2899a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the day of the holocaust and on the day of the ritual, the devotees offer prayers and observe fast on the day of the end.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "e79006c361e411efe2103dc8db45212a66229846f9632d095d97af384085ce9d",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Mahapuranas, the name of Vasudeva, the worshipper of fire, is known to a certain dynasty.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
