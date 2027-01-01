@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_15",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "ec1e12f45396893735d24f29a49d12455fb71b044ab9f90d6aa87e64c609c2b0",
+  "verseCount": 14,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T16:24:45.248062Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "aca4edd7cc004ef6f27983aa7cd64671d81186d7e5825ed6f46e5fd54ad1fcee",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आग लगने के बाद, युधिष्ठिर ने राज्य में आश्रमों में शरण ली। धृत राष्ट्र ने वन और गांधारी दोनों को छोड़ दिया। 1.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "d58f74bd0445b091feadc17cd78d77cd5c7ff36506bcc3054dec67b0b7f3edb3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विष्णु भगवान ने कहा, \"विदुरस्त की आग से आग लगने से जंगल में दम तोड़ दिया।\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "39ab7a0216e92d9b0265a75793a859f453378ab605b2e54ca449a9b8d075274d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धर्म को नष्ट करने की साजिश रचते हुए, पांडव...............................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8d31727256bd63377c3c7684297a061dd79efd678175c83a6b5f033bda2a23c2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यादवों के भारी करों ने राज्य को हीरे से भर दिया। उसने अपने शरीर को भगवान के गुस्से में छोड़ दिया और खुद को मार डाला।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b87befcc1b875395e1e44e3c9ef60ff2d3a7b489ef4233a929afb8e90e404ef4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इंद्रलोक को ब्रह्मलोक में स्वर्गीय लोगों द्वारा पूजा की जाती है। बलभद्रनंत मूर्ति पाताल स्वर्गमय... 5",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "95ea8bfc2f8b1a67dffc8b2857a2d2f8d4564b927e9ad78889475f78abb70511",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह अविनाशी हरिदेव पर ध्यान केंद्रित कर रहा था। वह बिना द्वार के सागर में डूब गया।.. 6",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "d4c37ea4798d918ebe0179e6df5fadce63973ef6ee80e5d6f782b4ca5cd3730f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "संस्कार के बाद, पार्थो ने यादवों को पत्र दिया। उनकी पत्नी और महिला कुल्हाड़ी, जो विष्णु की पत्नी थीं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "95f81b5f2dc326a90f2eb768848b2bd4e21de4c80849ffd524295376ae534a2e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "फिर से गोद ली गई गोपालायरलगुड़ा। पार्थ ने अर्जुन को अस्वीकार कर दिया और शोक व्यक्त किया... 8",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "39fa0cf02d0b65b8266a8c3d6f8f75d5d7febee46c580e50d0523a81a9053697",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं बस कृष्ण के साथ विश्वास कर रहा था। पार्थ ने हस्तिनापुर की ओर रुख किया और सब कुछ छोड़ दिया।.. 9",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "f773b006c30769bf209ada5b1d4e85ee61018911adf2c10fc41b0d46f970ba1c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "युधिष्ठिर को एक भाई और एक पालक के साथ मार दिया गया था। वह अपने हाथ में चार हाथ और रथ से बजाता था। 10",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "1065340628808cdf5689b2b52e6a5aea428e3023bb667663d2a6e4f2292ed66f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बिना कृष्ण के दानचास्त्रियों में, जैसे कि विद्रोह और धार्मिक राजपुत्रों को राज्य में रखा गया और उनका परीक्षण किया गया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "2932f332f6600d5d5187fa57bcadd9ef446bd7df72f0a2a08a9553a8fbcdd491",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह अपने भाइयों के साथ निकल पड़ा। दुनिया की वास्तविकताओं को जानने के बाद उसने लगभग सौ सौ लोगों को छोड़ दिया। 12",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "f6652ea0e9415c23e70cd3e72a34ec72659a830b2f6370b59a537d9ade407aee",
+      "targetLanguage": "hi",
+      "translatedMeaning": "महापथे पर गिरने वाली द्रौपदी एक सहदेव थी। नकुल ने फाल्गु के भीम राजा को शोक व्यक्त किया। 13",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "74c5e5b175e357f1c4c8a6e97e08559de02f916faf4ffaa8c238dfec5b603b30",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इंद्राणी के ऊपर चढ़ते हुए, अनुज ने स्वर्ग की ओर कूच किया। उसे देखकर दुर्योधन और वासुदेव खुश हो गए। यह भारत की इच्छा है कि वह एक दिन के लिए मर जाए। 14",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

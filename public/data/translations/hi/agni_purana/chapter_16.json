@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_16",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "d576dd7ca6980f27f4b98ea7b0c654e866bfed00f59ffe77b3e4eeac6f436192",
+  "verseCount": 14,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T16:25:47.386143Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "2cfb476bc9d8f08c50ae48fc8f329761e9af35ca96f6a9648a753a3e58e4512b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आग की लपटों पर बुद्ध के अवतारों को पढ़ने की एक श्रृंखला।.................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "df729ddc6eb1a1040b90534f2e1ab8f390c358be0fdaa875901e3018d39bc438",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जगमुरीश्वरम ने रक्षा की और शरण ली। मायामोह के रूप में वे शुद्ध हो गए। 2",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2d0ec728087f34a7eaf0ccaa36c8b3881498c90b6906c3fef98a0ba8f7d1845a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वे वेदम धर्मशास्त्री थे जो विशालकाय थे। वे बौद्ध हो गए और वे वेदमों से अलग हो गए।.. 3",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "d7180038076a1578b99ceadbe78368bc7ebe74bc22eda0ebfef71d7d9244d03b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और मैं पीछे हट गया। इस प्रकार धर्मत्यागी धर्म को अस्वीकार कर दिया। 4",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "eb05c36000d69e778d56e9558d828a6186dcf707febae2beb37603e019c0628e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भले ही आप अपने कर्मों को चक्रवृद्धि से प्राप्त कर रहे हों। सभी कलियुग के अंत में आ जाएंगे और 5..........................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "d279dfb222496afcd8d9d6bf7bb705e076084f7faf1656f2e9bfadda9f1ae4c9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "डाकू और शालीनता के बिना, वे धर्मशास्त्र को स्वीकार करते हैं। दस और पाँच शाखाएँ उसी प्रमाण के साथ होंगी।.. 6",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "61ee05199981c757e193330e1b604915e636820eebc7c40ba701ca359f3ebd35",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धर्म के पक्ष में और अन्याय के पक्ष में। मनुष्यों को मिट्टी के रूप में खाया जाएगा।.. 7",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "bfe18176f1ae1636f2f897d03e78c8d65d48e25a6ecbf2f27ed6f90fd50885b9",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्की विष्णु के पुत्र, यज्ञवालय्य, पुजारी थे। वे म्लेच्छों को पकड़ लेंगे और एक हथियारबंद हथियार से लड़ेंगे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "79fe0f442d0edd8459f9eb0abdb069dd604c72044c052dd3f39c88223917b5b0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह प्रतिष्ठा को चतुर्वर्ण में उचित ठहराता है। सभी लोग, आश्रमों और मठों में, सही हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "2b48983c22d8cd6d6fa55c5ce4e699199b5ab53d69360c655e296e72d4a385c6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कल्की को छोड़ने के बाद, हरि स्वर्ग की ओर बढ़ेगा। फिर वह जो कुछ भी कर सकता है वह होगा। 10",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "5afcc51ba95ae9c6ab4197e7d44ddd1e0d94d593cea71f8f6fe60be4dfd18907",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रंग और आश्रय धर्मों में अपने भीतर रहते हैं। इस प्रकार सभी कल्पनाओं और सभी इच्छाओं में।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "d60e175a0890e1eb7cbe4d071ea2d399f85af19955c71d3c7cb10b0f6d897efc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अवतारों की संख्या इतनी अधिक है कि वे अतीत में आ गए हैं। विष्णुवर्धन अवतारों की कहानियों की एक श्रृंखला... 12।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "82fb9031351bcca7731f3024d6682a2297bf66d444e397c2555fc567b51f753e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने आप को शांत करने के लिए, विमल ने स्वर्ग की ओर रुख किया। उसने धर्म की व्यवस्था की तरह ही काम किया। और वह चला गया क्योंकि वह चला गया....................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "bba3ffa5577e0a403f042eeb6cec21e9320ff1a36099787230df3d928c3ea9e1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इस महान पुराण में दक्षिण में बुद्ध कल्क्यातार का वर्णन किया गया है, जिसका नाम 16 साल पुराना है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

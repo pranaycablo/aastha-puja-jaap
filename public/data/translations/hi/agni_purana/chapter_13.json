@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_13",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "356c31379a31a8480779ac17e65f7cb53613938ce2df8ec0b97b284775a5b2b5",
+  "verseCount": 30,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T16:23:24.548714Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "6902c34d6a1a84f95bb3afacb3790f1a909873f310ba7065c23f19d1782758ef",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं अग्नि के माध्यम से भारत में उतरता हूं, यह कृष्ण महत्व का प्रतीक है। भगवान विष्णु के लिए भगवान पांडव। 1.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "4b1d0a27b7c4033a8175e34bb1fc5909085ef6acf3e2ceb8fbfa6df506d2010e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जब तक भगवान ब्रह्मा की मृत्यु हो गई थी, तब तक विष्णु की मृत्यु तीन बार हो गई थी। सोमवार को बुद्ध की मृत्यु हो गई थी।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "27a9febf41869762aae7f82b1d01416720a32068b9b2551d9ea47016d39c5efe",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और वहाँ से कोई राजा नहीं जाएगा। और मैं अपने वंश का राजा बन जाऊंगा।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "953b414981501fc90e8455afde15d4697e28d1d437942083f21b4416ec0d6710",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसके बजाय, शांति और चिंताओं ने गंगा के साथ समझौता कर लिया। यह एक अजीब और सच था। 4",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "8c5010e3d20cb3d8c333c281e8b298ea6acfc0e75f68641baac9c4bb26dc625e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "स्वर्ग में और शांति में, भीमो ने अपनी पत्नी को खो दिया। अपने चचेरे भाई के राज्य को खोने के बाद, बच्चे और बच्चे को मार डाला। 5",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "c1ab436edd5159ad8bf22cfc84f277d1583348eaf5ea53121ea255f5408853ec",
+      "targetLanguage": "hi",
+      "translatedMeaning": "चित्रांगदा की दो बेटियों में काशिराज की चम्बिका। अम्बालिका को भीश के साथ लाया जाता है।.. 6",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "b362b705e69c36c21b331ad7e7dfd25d4525686a5da74ce83a42d005a135bbee",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उनकी पत्नी की एक विचित्र क्रूरता के कारण यक्ष्मा से मृत्यु हो गई। सत्यवती की मृत्यु हनुमतदम्बिका में हुई। 7",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "8f319d56810f1f615e9524a39fe8fd8c4e3cbff00dba836005ba8db72314f472",
+      "targetLanguage": "hi",
+      "translatedMeaning": "धृत राष्ट्र और पांडु व्यास से बाहर निकलते हैं। गांधार में धृत राष्ट्र दुर्योधन का चेहरा होता है।। 8",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "f01b224177380daed4e8efe7b00ae1e2c9eac42c9fdc6fbf86ab7332a33d2ce7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सातश्रृंग आश्रम में उनकी पत्नी की मृत्यु के कारण.....................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "66c112a1443a4c6d1eff057207009d8658fdf45cdedba764a1603d08c4127e8c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पवन और अर्जुन की माँ, श्यामाविकुमार से। नकुल और सहदेव, पांडुरम्मा से मृत्यु हो गई। 10",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "105d19c22596e765b0cc2a9e758adf1784bb77b9f53def67439a77cfaa2e5969",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कर्ण एक कन्या से पैदा हुआ और दुर्योधन पर निर्भर था। [...] [...] [...] [...] [...] [...] [...] [...] [....] [....] [....] [....] [....] [....] [....] [....] [....] [....] [....] [....] [....] [....] [....] [....] [.....] [.....] [.....] [.....] [.....] [...............................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "def6e35d7a04a325715f647d0770214ff8fe09a3fe0c87cb9a4aaa13aaece8f2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दुर्योधन ने अपने घर में पांड्यों को कूदना शुरू कर दिया।..................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "b032a9cb2ec7bc83078f60eda9b757847041c51cf0625dc92a1df15526a9a16c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बस एक चक्कर में ब्राह्मण को रखने के लिए। सभी भिक्षुओं को मार दिया गया और वकराक्षसम... 13।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "f18b742f64f0022fa487c61264193e56693661fe0bc3b934f2bb5c8ffcd44931",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें। ये भी पढ़ें।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "d4d333fa074a1efdb5a362e85f71fd7a4e33cb33e1cbf509743084561bf7302b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आधे राज्य को फिर से ज्ञानी दुर्योधन की देवी ने प्राप्त किया। गंदी को भी धनुष पहनना चाहिए। 15",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "3f1c20e25e32d0750200f85df891b02dcfebfe184638a90bf9eb370da27d1453",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सारथिनचार्जुना ने कृष्ण पक्ष के नायकों को इकट्ठा किया। ब्रह्मास्त्रर्दिश्टा और द्रोणपुत्र में शस्त्रागार विशेषज्ञ। 16",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "1049ee0cf3483f6ce4f437b998c2aa0b404a17fbd2cde71d9f0fbee784829a99",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण ने अर्जुन को खंडवा में समर्पण कर दिया। इंद्र और उसके बाद की बारिश...................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "2bb12fde519b4d799f7be1ee6dc81c6eab1eb7faed5bcb05d31b45d4b1efa46f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "युधिष्ठिर ने विजय दिशा और पांड्यों पर शासन किया। उन्होंने कई सोने और शाही कपड़ों के साथ युद्ध किया। 18",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "96e2ab18f8d85a31d5560eb990fd30b7caaae5a4e228ae2c23f8e1bd1a55b8c3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह सुनने के बाद कि भाई ने बुरा शासन किया है, युधिष्ठिर ने कहा कि वह अपने काम में सक्षम था। 19",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "b68bdce83887bc26663da90d7a6619cf275ea99e34530c2b03047f0c67b40972",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और जो राज्य जीत गया था, वह सभा में चला गया। और अस्सी ठंडे कपड़े खा रहे थे, और पहले की तरह दो हो गए। 20",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "7312406ebcf870c23fd6474fd063a424fb9844d3b1bc96320c68eec942ae91d3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बारह वर्षों तक जंगल में रहने का वादा किया गया था। अस्सी बर्फ के कपड़े खाते हुए, पहले की तरह दो बार।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "550167ae952f5c93df33ae87d80edf621785b60397d12d979539be174c8e6425",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह द्रौपदी से सातवाँ था। कांको ने एक और राजा भीमोथ को सौंप दिया। 22",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "ada9dbc4093f36921a4d97945d56f9617f8363932b7e07446ea148a4ab6add8b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बृहन्नालराजू की पत्नी सैरिंदरी जुड़वां और अन्य नामों में भीमसेन की कीचकंचाई थी। 23",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "5072f79c807e0f83fa48f082185496d1b4a2e6e4ce0b96cd99ac2b6eb43a6c99",
+      "targetLanguage": "hi",
+      "translatedMeaning": "करूण ने द्रविड़ को ठंडा करने के लिए प्रेरित किया। और मगरमच्छ और मगरमच्छ को तैरते हुए देखा... 24",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "6e59eda73bffb3cb590b8392efa63c2ce31609af48d2b95c9e185b88ac806552",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सुभद्रा ने कृष्ण की बहन अर्जुन से बात की। अभिमन्यु और विराट ने उसके पीछे सोने की कोशिश की। 25",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "15a1f85e4f022513cf9cda40b738b734c621acc98f6ad3bc40839d5a44862796",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह सात हाथियों वाले राजा सिद्धरमैया से लड़ने के लिए रवाना हुए। कृष्ण दूत ने उनसे मुलाकात की और दुर्योधन को मार डाला। 26",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "ba3d6fcd6fd2056f9384a32c98a05c6ddb09e1293378c81b04651066924f4a3a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दुर्योधन, जो 11 वर्षीय महिला थी। युधिष्ठिर का आधा राज्य और पाँच गाँव। 27।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "30891738b4b2b098e09586a86970d1994e027b8b746e2bee9ae20c2cb4f88025",
+      "targetLanguage": "hi",
+      "translatedMeaning": "या तो लड़ो, या तुम सुनना, और काली माँ से लड़ो। मैं एक मिट्टी की सूची नहीं दूंगा.....................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "88b01b33b24863183bf4f28689ea7d26816fc62e0df29b013cb7b35285185fd8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दुनिया का दौरा करने के बाद, किसान को बाहर निकलने के लिए कहा गया था.......................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "d51d91dcfd07a156232558a5e18d81e5c4773ae6ab3ac23d7628634c03337d3f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अन्य महान पुराणों में, आदिपर्वत वर्णनम को तेरहवीं वर्षगांठ कहा जाता है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

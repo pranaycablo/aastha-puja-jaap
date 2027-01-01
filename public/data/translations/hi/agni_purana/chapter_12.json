@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_12",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c042fb49200d0a9856dece485ac3728a3fcb11937c9330bde3239a20a7f15856",
+  "verseCount": 55,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T16:21:42.115858Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "f15e594f8509a70ce4bacff2c64491fc0e33e4dfde698ea1144243bb62e4a8ca",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं आग में भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ। मैं भगवान विष्णु की पूजा करता हूँ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6ee95ea12cbc90f7c4866cd797460895da6729fa6f722f799d567678054fb711",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक आदमी जो वहाँ से चला गया था, वह एक यात्री था। और वह भगवान के पास चला गया। 2",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "16781eabdb814d8958bf3e865dd8c0d7417b166752294ae5e3a70a501b88100e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह सबसे शर्मनाक वर्षगांठ है। यह एक ऐसा परिवार है जिसका परिवार और यादव सबसे अच्छे हैं।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "54e63460f970f453abb4b1dd8109c5ce842878309e6fcf2e7a1d71aaaef3d149",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पृथ्वी को भगवान के रूप में देखा जाता है। हिरण्यकशिपो के पुत्रों की छह गर्भों ने योग निद्रा ली। 4",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "62ea7b3110930e85b5ecb52fd54e9ffd940be3b886288021f3a83998fb5e38a2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विष्णु द्वारा ले जाया गया देवकी जगत। सातवें गर्भ की देवी, गायत्री बल। 5.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "fac5d7df0eb0504f5e75b440feccbcebd574d01bd4129f3b47d1059b9418cc5c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक संक्रामक और ईर्ष्यालु महिला में क्रोधित हो जाओ। आधी रात को काले रंग की रात को चौगुना कर दो।... 6",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "f51da048d7ce6226c0afbcaa8a643dbb1f6c979951374eebbea689b73119cc9e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान वासुदेव की स्तुति करते हुए, बालू ने दो बहनें की रचना की। वासुदेव ने कहा कि वह एक साथ काम कर रहे थे। 7",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "eb4122cb9232afa1e92c4ee1fb0f3cde3a58c97081e895ae92032abf970c8941",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसने यशोदावली को पकड़ लिया और उसे देवी की गोद में ले लिया। उसने अपने बच्चों की आवाज़ सुनी और चिल्लाया। 8",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "28f51f7252b6e647326877c9e24958767593386e3a780bbe969777478b86db17",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और फिर भी, उसने मुझे मृत घोषित कर दिया। यह सुनकर कि उसने अपने शरीर की माँ और बच्चे को मार डाला। 9",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "b819a5b34af0eef4ad401db9e61a4a96cc309f6e00439aa1909cc77bbe33ecf6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक समर्पित भगवान ने शादी कर ली। वह खो गई लड़की को एक साथ ले गई... 10",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "adb8b7fb2331bba4390a6c680e977088431ec5d97d6284009dc460693adbfde8",
+      "targetLanguage": "hi",
+      "translatedMeaning": "क्या मैं उस आदमी को मार दूंगा जिसे मैं काट दूंगा। वह सभी देवताओं की भूमि को छीन लेगा। 11",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "7f76b246c7ae71fd560e4d3c95346faab62bcad6b6c9d21ffc78547df9cca253",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इसका मतलब है कि वह और सुम्बादी और हथवेंद्र। आर्य दुर्गा वेद गर्भा और अम्बिका भद्रकला। 12।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "062e339dfc25d92078b11f75c2d83fb5477ab245d3df250ba93a020d9fec199a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं लाल लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से लाल रंग से निकला।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "6a7284407a56102de10574675f2cf458dc07b85b1437081a31fce86de5703dab",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कंसो और पूताना दोनों को बालनाशना में प्रशिक्षित किया गया था। यशोदापथिनंद को वासुदेव द्वारा प्रेरित किया गया था। 14",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "51bac9f7057d5dcfdbbd8c60b9e47e76057acd0346d7d09fdcd7d75cf139bd70",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह रक्षा और बचाव के लिए संसद के पास है। रामकृष्ण और उनके साथ.....................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "3cf4a69b1bc35490cfcf395344bf64daae799a7a07b7bd0be9dd84a27ec8e4e2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और वे सभी दुनिया में भेड़ के बच्चे बन जाएँ, और वे काले रंग की दीवार से बंधे हुए हैं, और थक गए हैं... 16",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "01dd9c485f0f65285ac1f829c96fc3d856302b25033b3259bc268d6bd4026fad",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यमलार्जुना के बीच से टकराया और टूट गया। एक पलटी हुई पतंग ने स्तनधारियों को नीचे गिरा दिया। 17",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "d022e8067cfa9101e2d1f1bcf8c6ee0e397173c7908d4cc3a2c19a794469c7f0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे अपने स्तनों के दूध के साथ मार दिया गया। वृंदावन के पास कृष्ण ने कालियम को जन्म दिया।.. 18",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "ffd0675356ef2e494c2d245ac5db7dc643ca71c71f2682151652d23ec65ac815",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जीतते हुए, उसने बिना किसी बाधा के एक आदमी को मजबूर कर दिया। खेत को एक ताल के पेड़ के चक्कर में मार दिया। 19.............................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "2be1e4976bbd6c79691005b10c38ea0f39fb6ec3def8119d9f9a84e4c1c0e6e6",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह खरपतवार को मार देता है और केश को हरे रंग में बदल देता है। वह खरपतवार का उत्सव छोड़ देता है और जनजाति का बलिदान देता है। 20",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "2f6104d1e2e786d5418293dbfa7d1a7dadc8ac72be403902ac4faca43e057602",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पहाड़ को गिरा दिया गया और उसे तोड़ दिया गया। मेहराब ने उसकी पूजा की, और उसने गाय को जन्म दिया। 21",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "83bb6c9e4a6d1da5bf8ea7b5e4bdb3f118945cd1ba876bf9e1108a73165a31c2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "इंद्र उत्सव को खुश करने के लिए, भगवान कृष्ण ने रथ पर मथुरा की यात्रा से एक क्रूरता का प्रदर्शन किया। 22",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "f064d45b17b134c37fda09f2d5405744b30b04f46dd72e8320def2d7d29927e7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गोपीवीर ने देखा कि वह खेल रहा था। उसने चांदी को ढक दिया और कपड़े उतार दिए।.. 23",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "f438bab6900c78bf636391c92ddd03e3c04a26778d2cc4254a3aa7fce064e9a1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "उसे माला से माला पहनाते हुए ले जाया गया। उसने हाथी को गोद लिया और उसे अपने कपड़ों से भर दिया... 24",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "bb40d1392611b7cc4e5042ba541c1e0961585eddcd67c8b6d581d81091291772",
+      "targetLanguage": "hi",
+      "translatedMeaning": "और फिर क्वालालिपीड के दरवाजे पर प्रवेश किया। कंस और देखने के लिए मंच को बंद कर दिया।.. 25",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "354fabfdd7404d3262ba7954f547cfa749932b751cbf0a494ef64ccc54bda71d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "एक चक्कर में, चारनूरमल्ला ने एक मुक्का मारा। उन्होंने एक मुक्का मारा..............................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "6e42c9cfe27c00c07fbd428df2601cda8861601f4ae8bae1515c2b9773a66dc7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जरासंध के उन बेटों की हत्या कर दी गई थी। वे मथुरा की लड़ाई और यादव युद्ध में शामिल हो गए थे। 27",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "492ebe84f134312b81aab0e520e2b42f361143f161e339772d187a10dc2469b7",
+      "targetLanguage": "hi",
+      "translatedMeaning": "रामकृष्ण और वे मथुरा से चले गए और गोमांता लौट आए। जरासंध ने विजय प्राप्त की और पौंडरकम वासुदेवकम... 29।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "2b67c263c27d138a6a7d97885634f6c7a25a09dc11bc3001eb1f453b02ce2bcf",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पुरी और उसके दरवाजे बंद हो गए और वह भूल गया। भौम ने अपनी नाक काट ली और उसकी बेटी को मार डाला। 30",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "609c07acd39ddbf3f2e93526c10bd2a496374b2e75f4291d831a3fa08c427944",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह भगवान गंधर्व की पत्नी थी। सोलह पत्नियों के साथ और एक महिला के साथ................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "e316a674b03970c98279230e707c883ee2a4f87447babe79fe98be3c94730c87",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सत्यभामा के साथ गरुड़ की पूजा करें। इंद्र को हराकर हरदिवी... 32।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "b26faa7af747155840c5743a912acfc6a5c7839b0f9a8744472cbefdcba71686",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पैरीजात ने एक आदमी को सत्यभामा के पास ले गया। और संदीप ने एक हथियार पाया और उसे एक बच्चे को दे दिया।.. 33",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "903307c7fe1ef3050ce5144ccebb56ecf077a39f6cdb84b0bc237c835721154d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जीत के बाद, पाँच लोगों को एक राक्षस के रूप में सम्मानित किया गया। अवधित कालम की पूजा मुक्का-मुक्का से की गई।.. 34",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "f775d193fc1a2a3edb9dbd84fbfe8f4f471387ecc05d9e98c3c9b64978ccb6ec",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वासुदेव और देवकी ने एक-दूसरे के साथ हाथापाई की। उन्होंने रेवती में एक शक्तिशाली बलिदान में दम तोड़ दिया। 35",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "389352b95d5694a08c12ec25715267d9bb3aecae1bedc1e16b95512e71b419cb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण से शम्बो एक बेटी के रूप में सो रहा था। वह अपनी माँ के रूप में एक बच्चे के रूप में पैदा हुआ। वह एक बच्चे के रूप में उभरा। 36",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "f2517b28f29ced140fd5ae940e2b82b1bf030352bb7a0ad04a2e3f8a819277b2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शम्बर को मछली पकड़ने के लिए बाहर ले जाया गया। वह मछली शम्बरायदान और शम्बरायदान के बीच ले जाया गया... 37",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "45f8b68e511a581400d7b3eb0506a55d3d9cbe51b3c5ea688a967ee89dd72083",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मायवती अपने पति से प्यार करती है और उसे मछली में देखती है। अगर वह उसे चूमती है तो मैं उसे चूमती हूँ।.. 38",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "a39ece8724c529185c56852183e7459968fd742cff3a52df4d3a4d715bf0c9eb",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शंबू और शंबू की तरह, मैं भी ऐसा ही करता हूँ। उसकी पत्नी ने भी ऐसा नहीं किया जैसे तुम मेरे आदेश के शंबू हो... 39",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "c499730c336f2ae3342deb0d7dc1ffe9073c60deb1c349177b0285e6c33b7fa1",
+      "targetLanguage": "hi",
+      "translatedMeaning": "वह क्रोधित हो गया और शंबर को मार डाला और उसकी पत्नी को प्रद्युमन के साथ ले गया। जो भी कृष्ण को क्रोधित करने के लिए आगे नहीं बढ़ेगा, वह रुक्मिणी है। 40",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "ce739a86e48ecf5af32116d0ef2e28987aec6d9ee06d0bea810c1d5dd633ac18",
+      "targetLanguage": "hi",
+      "translatedMeaning": "प्रद्युम्ना देवी को दो बार गोली मार दी गई थी। तीर को गोली मार दी गई थी। 41",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "5b070b058cf389465088585f92c1985f8603a39d7ff872f572e7850a3bf7d223",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तपस्वी शिव के पुत्र के रूप में प्रकट हुआ और तू तूफानी झंडा फहराया। तू युद्ध के लिए तैयार हो, तूने तीर को खींचा और शिव को खींचा। 42",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "4c075d8d2b3cbecf71b110a4a3ebc3b2f00c3a9f5201e723aace18d59943051d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "शिव ने खेलती हुई गौरी को देखा और उसे चुप कर दिया। तुम गौरी ने उसे अपनी नींद से बाहर कर दिया।.. 43",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "4a6f527a42be4e80d10aedd842105c5678a87563c89f1a7828e37c48e4eef796",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बैसाखी के दो महीने के अंत में फूलों को भर दिया जाएगा। गौरवान्वित हर्षोल्लास के साथ, घर में एक सुती हुई दृष्टि।.. 44",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "af301ae64c380524edd28491b3efacec64b8a4237f2ceafec547c14473cced85",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने साथ काम करने के लिए जाने जाने के बाद, एक ही संख्या में चित्र लेखन.................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "73acd05842114efe27796f94b02e6d0aee0f9e3196a4d242d2d32290ea9196ab",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्णपुत्र द्वार पर एक तीर मंत्री। कुंभांग के साथ... 46",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "2c73b73af1008fe3d65b217a844dcdb4a067f0be056d33e107c74f11295f6f88",
+      "targetLanguage": "hi",
+      "translatedMeaning": "तीर के झंडे के साथ, रक्षकों ने उसे सूचित किया। अनिरुद्ध ने तीर के साथ युद्ध किया। 47",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "b6301e4ce05717428386942ca3b809ab5c3f9ad8a5ca0544c2f7f63eee892905",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह सुनने के बाद, कृष्ण ने नारद से प्रभु की शक्ति प्राप्त की। गरुड़ से जीतवगनींज से माहेश्वरांत से... 48।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "cb7f02c943d9a2eb9093b0a221b27cf2cee6757990dcc0c104550e7e91b3af50",
+      "targetLanguage": "hi",
+      "translatedMeaning": "औसतन, हरिशंकर से लड़ते थे। नंदिविनायकस्कंद मुखस्तक्षर आदि से लड़ते थे। 49",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "2de2eff96372742115604b59a3af05a95a12d7e8f7d740fdb0993a8ab73a615f",
+      "targetLanguage": "hi",
+      "translatedMeaning": "विष्णु ने शुरू की गई बंदूक से तोड़ दिया। एक हजार हाथ तोड़कर रुद्र को डराया... 50।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "c57872d9e67e96bbc5201e635bedb260a50c57d96ffac2b308fa3af1a8614651",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं विष्णु के जीवित तीर को दो तीरों से उड़ा रहा था। मैं भी उस तीर को छोड़ रहा था जिसे आपने दिया था। 51",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "bec82daaeee6a01802c3483436652806c5f7b3d11dd86b906284dad58a9bb140",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपनी आवाज़ को तोड़ें और नरक को मापें। शिव देवताओं द्वारा पूजा किए जाने वाले विष्णु ने नींद में दम तोड़ दिया... 52",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "92956486b6030c3d4eef9416023b0ab1191b250476fb036da5ef9230ea7e2e5a",
+      "targetLanguage": "hi",
+      "translatedMeaning": "द्वारका के पास एक उग्र सेना थी। अनिरुद्ध की आत्मा का वज्र, मार्कंडेयत्तु सर्ववित। 53।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "ae8b31fbe5f5b6af1119c14fa07db5ccb93e9c13f1caeab2129ea9671df9e5f3",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बलभद्र को यमुना में एक संघर्ष का सामना करना पड़ा। द्विविदा को गौरवान्वित किया गया।.. 54",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "f803c77ff02ba8fd60540d86368fc1a996d71df7c85005ef04be9d9f81a04ab5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान, भगवान",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "b6e60698bbfe4d6ab28fa2851bf8f28f35a45b03c756eb8f7381af847aa8af40",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अन्य महान पुराणों में, यूनानी हरिवंश वर्णन नाम बारहवीं वर्षगांठ है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

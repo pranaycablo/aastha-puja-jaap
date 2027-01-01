@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_14",
+  "targetLanguage": "hi",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "b3ab51106f6e8f44d0557c86ca55a9a134400a577d2fb7ec1a27fd0a5dffe91a",
+  "verseCount": 30,
+  "missingCount": 0,
+  "generatedAt": "2027-01-01T16:24:09.006780Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "717286c5528cb6e0940993d7be83cc71fade06df984ae66f69b11f162a471de2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कुरुपांडा संगम का वर्णन।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "a306c46345a4a5d32ca04405fd5b89e9d3045d653c8004533972ce125ae7b10c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "आग की लपटों पर सवार योद्धाओं की एक टीम कुरुक्षेत्र गई। भीशमदर ने योद्धाओं को मार डाला और लड़ते हुए गुरु को मार डाला। 1.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "a51b28ee3eb87cbb4787abf253635f27ce1b0154cf770b2da4cda30f0fbe8b87",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान की आत्माओं को भी भीष्म प्रमुख मानते हैं। शरीर को नष्ट नहीं करते हैं और शरीर को नष्ट नहीं करते हैं... 2।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "9ca83ed760ecf12a4d21336e75f4af40d4b3d3f37e86494ca94ee7411c4239df",
+      "targetLanguage": "hi",
+      "translatedMeaning": "मैं ब्रह्म को आध्यात्मिकता से दूर करता हूँ। मैं सिद्ध सिद्ध के साथ योगी राजधर्म का पालन करता हूँ। 3",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b4c9e386eca2470da8263566a3434f05226495f1782d3a57545996fa7f44e77b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कृष्ण ने कहा कि अर्जुन ने युद्ध के माध्यम से एक वाद्य बजाया। भीष्म ने सेनापतियों के पिता से युद्ध छेड़ दिया। 4",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "91613ecb5520f33eecb1a6857cd781842b8081fb6df70011fabb99abd82f3e40",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पांड्यों और शिखंडियों के बीच युद्ध हुआ था। धरतराज्य और पांड्यों ने युद्ध के दौरान सभी को आत्मसमर्पण कर दिया था। 5",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "ada0b36ea320311859efd5ec49297806a8643563c76ef28134082663b4eebeb5",
+      "targetLanguage": "hi",
+      "translatedMeaning": "सिक्किंडा के पांडवों के खिलाफ लड़ते हुए कुरुपांडा सेनाओं ने देवासुर के खिलाफ लड़ाई लड़ी।.. 6",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "1e0a64a75c57fc4f4df9f9f648ff37a6962387a5c65ff97a8128f275b3070a88",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने स्वयं के देवताओं को देखने वाले प्रीती वर्धन ने भीश के हथियारों से पांड्य सेना को कुचल दिया... 7.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "d0a6232eb1760660db2b29644ac028731f5824931824652bfff15443f39ad11b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दसवें जन्मदिन पर बाणायर का वर्ष एक वीरतापूर्ण वर्ष था। शिखंडी ने द्रुप को वर्ष की शुरुआत की जैसे... 8।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "c334428c36e91567104c90687879424cc9a9de77c6fee974c8fb46530cac459b",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हस्त्यश्वरथ ने अपने पैरों पर एक और हथियार छोड़ दिया। भीष्म और उनकी साफ-सुथरी मृत्यु और युद्ध का रास्ता दिखाने के लिए। 9।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "8d41dcd53f00d9541fe77fd1326c0ba95d77dda4f81cb827ec97377a4ca4dab2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "बस एक आदमी के लिए शरीर के नीचे खड़ा था। उत्तरायण का मांस और विष्णु का मांस ध्यान में रखते हुए खड़ा था। 10",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "2cffc448ae2599e65a48607f5db14a4f6132deb74cc7daaf83223dd5bee6641e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "हालाँकि, दुर्योधन ने शोक व्यक्त किया और द्रोण को सेनापति बना दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "4becb277d00288ec428c16d9ebfcc3846ab63b431e7cad53c80c655a3c235659",
+      "targetLanguage": "hi",
+      "translatedMeaning": "यह युद्ध यम राष्ट्रवर्धन के साथ हुआ। विराट द्रुपदा और वह द्रोण सागर में डूब गए। 12",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "d840122e715d882d14a3c5fcbd1b33b3f1c4e3755d3bd22c6091a3be81dbaaa4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "योद्धा की महान सेना हस्त्यस्वर्थपट्टिनी थी। तू तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी तूफानी",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "6606934ade7093f0110544300764aebd414971f63de40990a5a715537f27cd18",
+      "targetLanguage": "hi",
+      "translatedMeaning": "दम घुटने के बाद, एक आदमी ने अपने हाथ पर हथियार रख लिए। एक आदमी ने दम तोड़ दिया और वह गिर गया। 14",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "c46e35d1e597d99a76729c601a96865a4bf162cf205d20b66f53a8a572a385b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "पाँचवें दिन, एक दुर्जेय और सर्वशक्तिमान व्यक्ति। हालाँकि, दुर्योधन ने शोक व्यक्त किया और कर्ण को सेनापति बना दिया। 15",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "8ecbe5010bc0d682bf248bd0b65b1ff15bcecd8523eb76a78927a5ec13ae183e",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अर्जुन और पांडवों के बीच युद्ध हुआ था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "18033fde4ae343ed92263314ac29f8487ec8f1a6dea999ed42fd90e5eaaaa9b4",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कर्णौरियों ने कर्णारजुन के बारे में बात करते हुए कई बच्चों को जन्म दिया। दूसरा कर्ण अर्जुन द्वारा नष्ट कर दिया गया... 17।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "7ca848a26f26a5e516bf7d04dabac5cd924fc69c93f82440f079a173d2eaaf50",
+      "targetLanguage": "hi",
+      "translatedMeaning": "युधिष्ठिर ने छह और आधे दिनों की लड़ाई लड़ी। भीम सेना ने युद्ध में मारे गए सैनिकों को इकट्ठा किया। 18",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "e8f4186a902a797989a21ba5407621513a64fad1802383a0c2ccabb0188f1b52",
+      "targetLanguage": "hi",
+      "translatedMeaning": "कई लोगों की हत्या कर दी गई और नरसिम्हा को भीमसेन ने मार डाला। एक गदहे ने भीम को मार डाला। 19",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "4b9bd144f3ffa24fc9b5c320e984f8d9bf47981580f42762f6bc399b8a66027c",
+      "targetLanguage": "hi",
+      "translatedMeaning": "गद्दा की तुलना में, वह दस था। रात में चुप रहने वाली ताकत ने पांडवों को दूर कर दिया। 20",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "2168d00ecd2d5681db1b8250240ce74f5e4880f9283f76c6395eb3e2d776f3ee",
+      "targetLanguage": "hi",
+      "translatedMeaning": "जैसे अक्षौही, अश्वत्थामा महाबल है। उसने द्रौपदी को सांपों से कुचल दिया। 21",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "93d81412d748d43a4230897a8cbcf0a96fde102a0b23688ff2f518cb5c0735fc",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अपने बेटों के बिना, वह उसे रोते हुए छोड़ देती है। हालाँकि, वह सिरमानी को चूमती है और उसके हाथ में सोने के कपड़े... 22 है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "bf940e6821c95e9bc20ad1a801b82b2e4f51c05a86e0791f870cd508447f1045",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अश्वत्थामास्त्र ने दम तोड़ दिया और जीवित रह गया। उसके बाद उसने गर्भ का परीक्षण किया... 23",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "9a8f8fde8caf8b17d84dc99a89ad4f76ac502f0c8f92ba846c34fdfc200fdfce",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भगवान की कृपा से वह युद्ध के लिए तैयार हो गया। पांड्यों ने सात खरपतवारों को काट दिया। कृष्ण ने सात खरपतवारों को काट नहीं दिया। 24",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "538f1f3ee3230aa3e9818ebb082ec730895f3d5a3864501fc1e1a0c247b666e0",
+      "targetLanguage": "hi",
+      "translatedMeaning": "युधिष्ठिर ने महिला सलाहकार से शांति की और भीम से प्रार्थना की। उन्होंने संस्कार किए गए नायकों को दान किया।... 25",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "6710497167913183bef7ce8a19dfaaf98aa40047b0d83c435811c9f40795caf2",
+      "targetLanguage": "hi",
+      "translatedMeaning": "भीम ने विद्रोह कर दिया और सभी धर्मों को शांत कर दिया।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "dcef66bd2e3438d4d9c6bb89e1bd51ee4ec0ba779c6538fb72d836182620d027",
+      "targetLanguage": "hi",
+      "translatedMeaning": "ब्राह्मणों को घोड़े के आटे में दान करने के लिए कहा जाता था। श्रीवर्जुन और यादवों को जड़ी-बूटियों की आपूर्ति करने के लिए कहा जाता था।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "ebf416f664909eeb5f34a62c49c986eb7940e138df811d6e3cff5a8a1ece336d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "राज्य में परीक्षण किए जाने के बाद, संजू ने स्वर्ग में प्रवेश किया।। 27",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "a25d3d0fd4cf097399d82ebd580f5b8cacf70f816bfa3d72423e4e188d846f6d",
+      "targetLanguage": "hi",
+      "translatedMeaning": "अन्य महान पुराणों में, महाभारत का नाम चौदहवाँ वर्ष है।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
