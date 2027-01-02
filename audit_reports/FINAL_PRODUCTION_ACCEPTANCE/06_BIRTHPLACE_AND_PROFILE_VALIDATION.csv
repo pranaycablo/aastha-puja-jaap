@@ -1,0 +1,13 @@
+CheckName,SourceFile,ExpectedBehavior,ActualMeasuredOutput,AutomatedStatus,PhysicalDeviceStatus
+India places total unique entries,scripts/check-india-places.mjs,Unique GeoNames IDs with valid lat 6..38 lon 68..98 and state codes,549029 unique places,PASS,N/A (offline data check)
+District directory count,scripts/check-india-places.mjs,790 unique districts across 36 states/UTs,790 districts; 36 states/UTs,PASS,N/A (offline data check)
+Prefix shard integrity,scripts/check-india-places.mjs,Each shard key matches normalized first 2 ASCII letters (or xx),All shards passed assertion,PASS,N/A (offline data check)
+Darbhanga cache resolution guard,scripts/check-india-places.mjs,Unresolved without localStorage entry; resolves to lat 26.15216 lon 85.89707 once cached,Assertion passed,PASS,N/A
+Cross-state rejection (Darbhanga Bihar vs Punjab),scripts/check-india-places.mjs,Rejects mismatched state string (returns null),Assertion passed,PASS,N/A
+Alias resolution (Patna Bihar vs Patna Punjab),scripts/check-india-places.mjs,Patna Bihar resolves to id=patna; Patna Punjab returns null,Assertion passed,PASS,N/A
+Kundali coordinate sensitivity,scripts/check-india-places.mjs,Patna Bihar == Patna; Mumbai lagna != Patna Bihar lagna; unknown/mismatched city throws,Assertion passed,PASS,N/A
+Single birthplace field in onboarding,src/components/SankalpOnboarding.tsx,Exactly 1 <CityPicker> bound to value={birthPlace} labeled जन्म स्थान / Birth place,1 <CityPicker> at line 519 bound to birthPlace,PASS,NOT TESTED in this run
+Separation of birth vs current city,src/components/SankalpOnboarding.tsx,No setPanchangCity in onboarding; preserves initialProfile.panchangCity separately,Lines 60/115/139 preserve panchangCity; zero setPanchangCity,PASS,NOT TESTED in this run
+Birth date validation,src/utils/birthInputValidator.ts,Rejects empty/malformed/impossible (2025-02-31)/future dates and year < 1900,Verified in source + npm test (61/61),PASS,NOT TESTED in this run
+Birth time validation,src/utils/birthInputValidator.ts,Distinguishes unknown/blank time (known=false) from valid HH:MM (incl 12:00),Verified in source + npm test (61/61),PASS,NOT TESTED in this run
+No silent fallback city,src/utils/birthInputValidator.ts;src/App.tsx,Never substitutes arbitrary city (e.g. Varanasi) for unknown birthplace,isCityInDatabase check gates astrological profile status,PASS,NOT TESTED in this run

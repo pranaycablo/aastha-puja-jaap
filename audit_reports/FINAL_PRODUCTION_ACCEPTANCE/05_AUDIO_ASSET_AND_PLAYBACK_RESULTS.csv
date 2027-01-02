@@ -1,0 +1,20 @@
+AssetOrHandler,Category,SourceFileOrPath,SizeBytesOrFormat,PlaybackMechanism,AutomatedStatus,PhysicalDeviceStatus,Notes
+Bundled audio files in public/,Disk Audio Asset,public/,0 files found (mp3/wav/ogg/m4a/aac/flac/opus/webm),None,VERIFIED (empty),N/A,Zero pre-recorded audio assets bundled
+Bundled audio files in res/raw/,Disk Audio Asset,android/app/src/main/res/raw/,0 files found,None,VERIFIED (empty),N/A,Zero native raw audio assets bundled
+Bundled audio files in src/,Disk Audio Asset,src/,0 files found,None,VERIFIED (empty),N/A,Zero imported audio assets in src
+kashi_brass (852 Hz label / 1046 Hz synth),Bell Synthesis,src/utils/audioEngine.ts,Web Audio API (dual-strike sine partials + noise transient),playTempleBell,PASS (static inspection),NOT TESTED in this run,Label says 852 Hz while code sets baseFreq=1046 Hz
+kedarnath_gong (432 Hz),Bell Synthesis,src/utils/audioEngine.ts,Web Audio API,playTempleBell,PASS (static inspection),NOT TESTED in this run,baseFreq=432 Hz; humDecay=3.6s
+vrindavan_garuda (1200 Hz label / 1280 Hz synth),Bell Synthesis,src/utils/audioEngine.ts,Web Audio API,playTempleBell,PASS (static inspection),NOT TESTED in this run,Label says 1200 Hz while code sets baseFreq=1280 Hz
+tibetan_bowl (528 Hz),Bell Synthesis,src/utils/audioEngine.ts,Web Audio API,playTempleBell,PASS (static inspection),NOT TESTED in this run,baseFreq=528 Hz; humDecay=4.2s
+ayodhya_gold (1050 Hz label / 1150 Hz synth),Bell Synthesis,src/utils/audioEngine.ts,Web Audio API,playTempleBell,PASS (static inspection),NOT TESTED in this run,Label says 1050 Hz while code sets baseFreq=1150 Hz
+panchjanya (220-295 Hz),Shankh Synthesis,src/utils/audioEngine.ts,Web Audio API (triangle/sine + breath noise + 4.8Hz LFO),playShankhSound,PASS (static inspection),NOT TESTED in this run,baseFreq=225 peakFreq=285 duration=3.8s
+haridwar_ganga (295-340 Hz),Shankh Synthesis,src/utils/audioEngine.ts,Web Audio API,playShankhSound,PASS (static inspection),NOT TESTED in this run,baseFreq=260 peakFreq=330
+mahakal_aghor (175-230 Hz),Shankh Synthesis,src/utils/audioEngine.ts,Web Audio API,playShankhSound,PASS (static inspection),NOT TESTED in this run,baseFreq=165 peakFreq=215
+rameshwaram_ocean (240-310 Hz),Shankh Synthesis,src/utils/audioEngine.ts,Web Audio API,playShankhSound,PASS (static inspection),NOT TESTED in this run,baseFreq=210 peakFreq=275
+badrinath_horn (330-380 Hz),Shankh Synthesis,src/utils/audioEngine.ts,Web Audio API,playShankhSound,PASS (static inspection),NOT TESTED in this run,baseFreq=290 peakFreq=360
+Ambience (omkar/tanpura/ganga),Background Ambience,src/utils/audioEngine.ts,Web Audio API continuous oscillators/noise,setAmbience / startAmbience / stopAmbience,PASS (static inspection),NOT TESTED in this run,Triggered from JaapPage
+Devotional Accompaniment (mantra_tanpura/chalisa_dhun/aarti_music),Background Music,src/utils/audioEngine.ts,Web Audio API chord pad + 432Hz sine + bell timer,startDevotionalAccompaniment,PASS (static inspection),NOT TESTED in this run,Optional accompaniment for ttsEngine.speakMantra
+Ritual SFX (JalAbhishek/FlowerShower/ChandanTilak/DiyaAarti/CoinDrop),Ritual Audio,src/utils/audioEngine.ts,Web Audio API,play* methods,PASS (static inspection),NOT TESTED in this run,Called in MandirLiveDarshanModal
+Haptic Vibration,Tactile Feedback,src/utils/audioEngine.ts,navigator.vibrate,triggerVibration,PASS (static inspection),NOT TESTED in this run,Used on BottomNavBar and Jaap
+TTS Engine (Android LocalReading plugin),Voice Chanting,src/utils/ttsEngine.ts;LocalReadingPlugin.java,Native Android TTS (local offline voices),speakMantra,PASS (static inspection),PRIOR SPOT-CHECK ONLY (per 22_INDEPENDENT_REAUDIT.md: Krishna mantra preview ~5.6s; Ganesh Aarti play/stop; Hindi Gita sample),10 voice profiles; emits aastha:voice-unavailable on error
+Vocal Formant Om Synthesis,Voice Synthesis,src/utils/ttsEngine.ts,Web Audio API (sawtooth+triangle through F1/F2/F3 bandpass),vocalizeSacredOm,PASS (static inspection),NOT TESTED in this run,2.2s synthesized Om chant

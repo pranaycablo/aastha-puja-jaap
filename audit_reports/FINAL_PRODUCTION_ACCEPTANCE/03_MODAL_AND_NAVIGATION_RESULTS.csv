@@ -1,0 +1,33 @@
+ModalOrOverlay,Component,BackStackPriority,HardwareBackBehavior,BannerSuppressed,InCloseAllOverlays,SourceFile,AutomatedStatus,PhysicalDeviceStatus
+FullScreenRewardAdModal,FullScreenRewardAdModal,1,Closes modal (returns true),Yes,No (transient gate),src/App.tsx;src/components/FullScreenRewardAdModal.tsx,PASS (static),NOT TESTED
+SankalpOnboarding / Edit Profile,SankalpOnboarding,2,Closes modal and clears postProfileRedirect,Yes,Yes (edit only; onboarding separate),src/App.tsx;src/components/SankalpOnboarding.tsx,PASS (static),NOT TESTED
+SacredGranthReaderModal,SacredGranthReaderModal,3,Calls window.__aasthaGranthCloseBookList if set else closes reader,Yes,Yes,src/App.tsx;src/components/SacredGranthReaderModal.tsx,PASS (static),NOT TESTED
+KarMalaMudraGuide,KarMalaMudraGuide,4,Closes modal,Yes,Yes,src/App.tsx;src/components/KarMalaMudraGuide.tsx,PASS (static),NOT TESTED
+SacredYantraMahakoshModal,SacredYantraMahakoshModal,5,Closes modal and clears selectedYantraId,Yes,Yes,src/App.tsx;src/components/SacredYantraMahakoshModal.tsx,PASS (static),NOT TESTED
+RatnaGyanModal,RatnaGyanModal,6,Closes modal and clears selectedGemstoneId,Yes,Yes,src/App.tsx;src/components/RatnaGyanModal.tsx,PASS (static),NOT TESTED
+KundaliSamadhanModal,KundaliSamadhanModal,7,Closes modal,Yes,Yes,src/App.tsx;src/components/KundaliSamadhanModal.tsx,PASS (static),NOT TESTED
+AajKaDinModal,AajKaDinModal,8,Closes modal,Yes,Yes,src/App.tsx;src/components/AajKaDinModal.tsx,PASS (static),NOT TESTED
+ChalisaSangrahModal,ChalisaSangrahModal,9,Closes modal,Yes,Yes,src/App.tsx;src/components/ChalisaSangrahModal.tsx,PASS (static),NOT TESTED
+AartiSangrahModal,AartiSangrahModal,10,Closes modal,Yes,Yes,src/App.tsx;src/components/AartiSangrahModal.tsx,PASS (static),NOT TESTED
+GranthSangrahModal,GranthSangrahModal,11,Closes modal,Yes,Yes,src/App.tsx;src/components/GranthSangrahModal.tsx,PASS (static),NOT TESTED
+VedUpanishadModal,VedUpanishadModal,12,Closes modal,Yes,Yes,src/App.tsx;src/components/VedUpanishadModal.tsx,PASS (static),NOT TESTED
+AnkaGyanModal,AnkaGyanModal,13,Closes modal,Yes,Yes,src/App.tsx;src/components/AnkaGyanModal.tsx,PASS (static),NOT TESTED
+DivineMantraSuggestionModal,DivineMantraSuggestionModal,14,Closes modal,Yes,Yes,src/App.tsx;src/components/DivineMantraSuggestionModal.tsx,PASS (static),NOT TESTED
+MantraMahakoshModal,MantraMahakoshModal,15,Closes modal,Yes,Yes,src/App.tsx;src/components/MantraMahakoshModal.tsx,PASS (static),NOT TESTED
+MandirLiveDarshanModal,MandirLiveDarshanModal,16,Closes modal,Yes,Yes,src/App.tsx;src/components/MandirLiveDarshanModal.tsx,PASS (static),NOT TESTED
+SevaCommunityModal,SevaCommunityModal,17,Closes modal,Yes,Yes,src/App.tsx;src/components/SevaCommunityModal.tsx,PASS (static),NOT TESTED
+SanatanTotkeModal,SanatanTotkeModal,18,Closes modal,Yes,Yes,src/App.tsx;src/components/SanatanTotkeModal.tsx,PASS (static),NOT TESTED
+AyurvedaModal,AyurvedaModal,19,Closes modal,Yes,Yes,src/App.tsx;src/components/AyurvedaModal.tsx,PASS (static),NOT TESTED
+YogaModal,YogaModal,20,Closes modal,Yes,Yes,src/App.tsx;src/components/YogaModal.tsx,PASS (static),NOT TESTED
+NaamSamputitMantraModal,NaamSamputitMantraModal,21,Closes modal,Yes,Yes,src/App.tsx;src/components/NaamSamputitMantraModal.tsx,PASS (static),NOT TESTED
+WidgetGuideModal,WidgetGuideModal,22,Closes modal,Yes,Yes,src/App.tsx;src/components/WidgetGuideModal.tsx,PASS (static),NOT TESTED
+SanskritPronunciationStudioModal,SanskritPronunciationStudioModal,23,Closes modal and clears pronunciationMantra,Yes,Yes,src/App.tsx;src/components/SanskritPronunciationStudioModal.tsx,PASS (static),NOT TESTED
+NotificationCenterModal,NotificationCenterModal,24,Closes modal,Yes,Yes,src/App.tsx;src/components/NotificationCenterModal.tsx,PASS (static),NOT TESTED
+SiddhiCertificateModal,SiddhiCertificateModal,25,Closes modal,Yes,Yes,src/App.tsx;src/components/SiddhiCertificateModal.tsx,PASS (static),NOT TESTED
+AutoUpdateModal,AutoUpdateModal,26,Blocks back if isMandatory=true; otherwise dismisses,No (not in isBannerSuppressed),No (deliberate),src/App.tsx;src/components/AutoUpdateModal.tsx,PASS (static),NOT TESTED
+RazorpayDemoModal,RazorpayDemoModal,N/A,Only mounted when !isPlayStoreChannel() && IS_RAZORPAY_DEMO_MODE,No,No,src/App.tsx;src/components/RazorpayDemoModal.tsx,PASS (static),NOT TESTED
+In-tab Dialog (dismissTabDialog),TabLifecycle,27,Calls dismissTabDialog() before tab stepping,N/A,Dispatches aastha:close-overlays,src/App.tsx;src/components/TabLifecycle.tsx,PASS (static),NOT TESTED
+Sub-tab: guide,MantraGuidePage,28,Back returns to mantra tab,No,N/A,src/App.tsx,PASS (static),NOT TESTED
+Sub-tab: setup,SadhanaSetupPage,29,Back returns to jaap tab (not home),No,N/A,src/App.tsx,PASS (static),NOT TESTED
+Tabs: jaap/mantra/siddhi,Tab views,30,Back returns to home tab,jaap=Yes; others=No,N/A,src/App.tsx,PASS (static),NOT TESTED
+Tab: home (root),MainLandingPage,31,Returns false -> CapacitorApp.exitApp(),No,N/A,src/App.tsx,PASS (static),NOT TESTED

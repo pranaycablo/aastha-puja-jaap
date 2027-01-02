@@ -1,0 +1,48 @@
+ScreenOrTab,Component,ElementOrAction,HandlerOrRoute,SourceFile,AutomatedStatus,PhysicalDeviceStatus,Notes
+Home (tab),MainLandingPage,Hero Jaap CTA,onOpenJap,src/components/MainLandingPage.tsx,PASS (static + memoizeTab),NOT TESTED (SM-A127F not re-run in this audit),Eagerly mounted; switches activeTab to jaap
+Home (tab),MainLandingPage,Aaj Ka Din / Panchang,onOpenAajKaDin,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens AajKaDinModal
+Home (tab),MainLandingPage,Kundali,onOpenKundali,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens KundaliSamadhanModal (tab=kundali)
+Home (tab),MainLandingPage,Hast Rekha (Palmistry),onOpenHastRekha,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens KundaliSamadhanModal (tab=hastrekha)
+Home (tab),MainLandingPage,Anka Gyan (Numerology),onOpenAnkaGyan,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens AnkaGyanModal
+Home (tab),MainLandingPage,Chalisa Sangrah,onOpenChalisa,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens ChalisaSangrahModal
+Home (tab),MainLandingPage,Aarti Sangrah,onOpenAarti,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens AartiSangrahModal
+Home (tab),MainLandingPage,Granth Reader,onOpenGranth,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens SacredGranthReaderModal (resumes last bookmark or gita)
+Home (tab),MainLandingPage,Ved / Upanishad Reader,onOpenVedUpanishad,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens SacredGranthReaderModal (category=ved)
+Home (tab),MainLandingPage,Naam Samputit Mantra,onOpenNaamMantra,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens NaamSamputitMantraModal
+Home (tab),MainLandingPage,Mandir Live Darshan,onOpenMandirDarshan,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens MandirLiveDarshanModal
+Home (tab),MainLandingPage,Yantra Mahakosh,onOpenYantraMahakosh,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens SacredYantraMahakoshModal
+Home (tab),MainLandingPage,Ratna Gyan,onOpenRatnaGyan,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens RatnaGyanModal
+Home (tab),MainLandingPage,Ayurveda,onOpenAyurveda,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens AyurvedaModal
+Home (tab),MainLandingPage,Yoga & Pranayama,onOpenYoga,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens YogaModal
+Home (tab),MainLandingPage,Sanatan Totke,onOpenTotke,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens SanatanTotkeModal
+Home (tab),MainLandingPage,Mudra Guide,onOpenMudra,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens KarMalaMudraGuide (initialTab=mudra)
+Home (tab),MainLandingPage,Seva / Rating / Share / Feedback,onOpenSeva,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens SevaCommunityModal with tab param
+Home (tab),MainLandingPage,Daily Tabs (Overview/WhatToDo/WhatToAvoid/Puja/Mantra/Yantra/PalmCode),setActiveDailyTab,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Local tab switcher in daily guidance card
+Home (tab),MainLandingPage,Rashi Basis Toggle (Naam/Janma) & Strip,setRashiBasis / setSelectedRashiNum / setShowAllRashiStrip,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Updates Rashifal cards inline
+Home (tab),MainLandingPage,Share Suvichar (WhatsApp) / Copy Suvichar,handleShareSuvicharWhatsApp / handleCopySuvichar,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Shares or copies daily thought
+Home (tab),MainLandingPage,Start Today Deity/Solution Jaap,handleStartJaapDirect,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Creates stable mantra ID and switches to jaap
+Home (tab),MainLandingPage,Profile Setup Prompt,onOpenProfileSetup,src/components/MainLandingPage.tsx,PASS (static),NOT TESTED,Opens SankalpOnboarding in edit mode
+Global Header,Header,Language Switcher (15+ languages),setShowLangMenu / onSelectLanguage,src/components/Header.tsx,PASS (static),NOT TESTED,Dropdown menu over APP_LANGUAGES_META
+Global Header,Header,Seva Button,onOpenSeva,src/components/Header.tsx,PASS (static),NOT TESTED,Opens SevaCommunityModal (donation)
+Global Header,Header,Notifications Bell,onOpenNotifications,src/components/Header.tsx,PASS (static),NOT TESTED,Opens NotificationCenterModal & clears badge
+Global Header,Header,Profile Button,onOpenProfile,src/components/Header.tsx,PASS (static),NOT TESTED,Opens SankalpOnboarding (edit mode)
+Bottom Nav,BottomNavBar,Home Tab,onTabChange('home'),src/components/BottomNavBar.tsx,PASS (static + hardware tap perf in 04_),PARTIAL (navigates; <10% jank FAIL on SM-A127F),Closes overlays & scrolls top
+Bottom Nav,BottomNavBar,Mantra Tab,onTabChange('mantra'),src/components/BottomNavBar.tsx,PASS (static + hardware tap perf in 04_),PARTIAL (navigates; <10% jank FAIL on SM-A127F),Lazy-mounted on first visit
+Bottom Nav,BottomNavBar,Jaap Tab (center elevated),onTabChange('jaap'),src/components/BottomNavBar.tsx,PASS (static + hardware tap perf in 04_),PARTIAL (navigates; <10% jank FAIL on SM-A127F),Lazy-mounted; suppresses floating banner
+Bottom Nav,BottomNavBar,Siddhi Tab,onTabChange('siddhi'),src/components/BottomNavBar.tsx,PASS (static + hardware tap perf in 04_),PARTIAL (navigates; <10% jank FAIL on SM-A127F),Lazy-mounted; computes today's mantra malas
+Bottom Nav,BottomNavBar,Setup Tab,onTabChange('setup'),src/components/BottomNavBar.tsx,PASS (static + hardware tap perf in 04_),PARTIAL (navigates; <10% jank FAIL on SM-A127F),Lazy-mounted; voice/bell/shankh/bead settings
+Mantra (tab),MantraSelectionPage,Select / Remove / Toggle Mantra,onSelectMantra / onRemoveMantra / onToggleSelectMantra,src/components/MantraSelectionPage.tsx,PASS (static),NOT TESTED,Multi-mantra playlist support
+Mantra (tab),MantraSelectionPage,Open Guide / Setup / Jaap (Reward Ad gate),onProceedToGuide / onProceedToSetup / onProceedToJaap,src/components/MantraSelectionPage.tsx,PASS (static),NOT TESTED,Native rewarded ad callback or web modal
+Mantra (tab),MantraSelectionPage,Open Mahakosh / Naam Mantra / Pronunciation Studio,onOpenMahakosh / onOpenNaamMantra / onOpenPronunciationStudio,src/components/MantraSelectionPage.tsx,PASS (static),NOT TESTED,Opens respective modal
+Mantra (tab),MantraSelectionPage,Preview Mantra Speech,ttsEngine.speakMantra,src/components/MantraSelectionPage.tsx,PASS (static),NOT TESTED,Offline TTS via LocalReading on Android
+Guide (sub-tab),MantraGuidePage,Proceed Setup / Proceed Jaap / Back to Mantra,onProceedToSetup / onProceedToJaap / onBackToMantraSelect,src/components/MantraGuidePage.tsx,PASS (static),NOT TESTED,Not in bottom bar; entered from Mantra tab
+Guide (sub-tab),MantraGuidePage,Speak Mantra / Speak Dhyan Shloka,ttsEngine.speakMantra,src/components/MantraGuidePage.tsx,PASS (static),NOT TESTED,Uses LocalReading plugin on Android
+Setup (tab),SadhanaSetupPage,Target Malas / Counting Mode / Timer Interval / Speed,onUpdateTargetMalas / onUpdateCountingMode / onUpdateTimerInterval / onUpdateSpeechSpeed,src/components/SadhanaSetupPage.tsx,PASS (static),NOT TESTED,Persisted to localStorage
+Setup (tab),SadhanaSetupPage,Bell/Shankh/Voice Toggles & Volume Sliders,onToggleBell / onToggleShankh / onToggleVoiceChanting / onUpdateVolumes,src/components/SadhanaSetupPage.tsx,PASS (static),NOT TESTED,Web Audio API synthesized bells/shankh
+Setup (tab),SadhanaSetupPage,Voice Profile Preview & Om Vocalization,ttsEngine.speakMantra / ttsEngine.vocalizeSacredOm,src/components/SadhanaSetupPage.tsx,PASS (static),NOT TESTED,10 voice profiles configured in ttsEngine.ts
+Setup (tab),SadhanaSetupPage,Open Profile Setup / Widget Guide,onOpenProfileSetup / onOpenWidgetGuide,src/components/SadhanaSetupPage.tsx,PASS (static),NOT TESTED,Opens onboarding or WidgetGuideModal
+Jaap (tab),JaapPage,Bead Tap / Reset Session / Toggle Bell-Shankh-Voice,onUpdateStats / onResetSession / onToggle*,src/components/JaapPage.tsx,PASS (static + debounced storage),NOT TESTED,Debounced localStorage flush on 108/hide
+Jaap (tab),JaapPage,Ambience Toggle (omkar/tanpura/ganga/none),audioEngine.startAmbience / stopAmbience,src/components/JaapPage.tsx,PASS (static),NOT TESTED,Pure Web Audio API synthesis
+Jaap (tab),JaapPage,Quick Links (Kundali/HastRekha/AnkaJyotish/Samadhan/Chalisa/Granth/Pronunciation),onOpen*,src/components/JaapPage.tsx,PASS (static),NOT TESTED,Opens overlays from Jaap screen
+Siddhi (tab),SiddhiStatsPage,Open Siddhi Certificate / Go To Jaap,onOpenCertificate / onGoToJaap,src/components/SiddhiStatsPage.tsx,PASS (static),NOT TESTED,Reads today's malas via sadhanaHistoryManager
+Onboarding,SankalpOnboarding,Save Profile / Close / CityPicker,handleSaveProfile / onClose / CityPicker,src/components/SankalpOnboarding.tsx,PASS (check-india-places.mjs),NOT TESTED,Single birthPlace field; preserves panchangCity
