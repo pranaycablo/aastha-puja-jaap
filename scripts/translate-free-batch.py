@@ -41,7 +41,10 @@ def sha256_lf(text: str) -> str:
 def load_cost_guard() -> dict:
     with COST_GUARD_PATH.open("r", encoding="utf-8") as f:
         guard = json.load(f)
-    if not guard.get("FREE_ONLY_MODE", True) or guard.get("ALLOW_PAID_API", False):
+    if (guard.get("FREE_ONLY_MODE") is not True
+            or guard.get("authorizedIncrementalBudgetUSD") != 0
+            or any(guard.get(k) is not False for k in (
+                "ALLOW_PAID_API", "ALLOW_PAID_INFERENCE", "ALLOW_AUTO_UPGRADE", "ALLOW_AUTO_BILLING"))):
         raise SystemExit("Refusing to run: cost-guard.json is not in strict FREE_ONLY_MODE.")
     return guard
 
@@ -100,7 +103,70 @@ def is_valid_script(text: str, lang: str) -> bool:
         "ml": r"[\u0D00-\u0D7F]",
     }
     pat = ranges.get(lang)
-    return bool(re.search(pat, text)) if pat else True
+    letters = [c for c in text if c.isalpha()]
+    return bool(pat and letters and all(re.fullmatch(pat, c) for c in letters))
+
+
+def source_problem(rows):
+    if not rows:
+        return "empty or unsupported source"
+    if len({get_verse_id(v,i) for i,v in enumerate(rows)}) != len(rows):
+        return "duplicate verse IDs"
+    for row in rows:
+        s = get_sanskrit(row)
+        if not s or len(s) > 800:
+            return "missing or oversized input"
+        if re.search(r"^(?:टिप्पणी|पाठभेद|Notes?\b)|(?:॥|।।)\s*[०-९0-9.]+\s*(?:॥|।।)?\s*[अ-ह]", s):
+            return "editorial notes or joined verses"
+    return None
+
+
+def get_hindi_pivot(book_id: str, ch_num: int, verses: list[dict], sanskrits: list[str]) -> list[str] | None:
+    """Return aligned real Hindi meanings for pivot translation, or None if unavailable."""
+    hi_pack = TRANSLATIONS_DIR / "hi" / book_id / f"chapter_{ch_num}.json"
+    if hi_pack.exists():
+        data = json.loads(hi_pack.read_text(encoding="utf-8"))
+        records = data.get("records") or []
+        if len(records) == len(verses):
+            vals = [str(r.get("translatedMeaning") or "").strip() for r in records]
+            if all(vals) and all(v != s for v, s in zip(vals, sanskrits)):
+                return vals
+    vals = []
+    for v, s in zip(verses, sanskrits):
+        h = ""
+        for k in ("hindi", "meaningHi", "translationHi", "bhavarth", "hi"):
+            cand = v.get(k)
+            if isinstance(cand, str) and cand.strip():
+                h = cand.strip()
+                break
+        if not h or h == s:
+            return None
+        vals.append(h)
+    return vals if vals else None
+
+
+def plausible(source, target, lang):
+    if not is_valid_script(target, lang):
+        return False
+    normalize = lambda s: ''.join(c for c in s if c.isalpha())
+    if normalize(source) == normalize(target) or re.search(r"(\S{3,})(?:\s+\1){3,}", target):
+        return False
+    if len(source) >= 60 and len(target.strip()) < max(12, int(len(source) * 0.2)):
+        return False
+    if lang == 'hi':
+        if 'नारद उवाच' in source and not re.search(r'नारद.{0,15}(बोले|कहा|कहते)', target):
+            return False
+        key_names = (
+            'भरत', 'राम', 'कैकेयी', 'लक्ष्मण', 'सीता', 'दशरथ',
+            'कृष्ण', 'अर्जुन', 'हनुमान', 'व्यास', 'युधिष्ठिर', 'भीम', 'द्रौपदी',
+        )
+        if any(name in source and name not in target for name in key_names):
+            return False
+        # Catch kinship inversion (e.g. पित्रादीन् -> माता) when source does not mention mother
+        if re.search(r'पित्राद|पितर|पिता\b|जनक', source) and not re.search(r'मात|माता|माँ|जननी', source):
+            if re.search(r'माता|माँ', target) and not re.search(r'पिता|पितर|जनक', target):
+                return False
+    return True
 
 
 MODEL_REVISIONS = {
@@ -131,18 +197,33 @@ def load_indictrans_model(target_lang: str):
     return model_id, device, tokenizer, model, processor
 
 
-def translate_batch(texts: list[str], target_flores: str, device: str, tokenizer, model, processor, batch_size: int = 8) -> list[str]:
+def translate_batch(
+    texts: list[str],
+    target_flores: str,
+    device: str,
+    tokenizer,
+    model,
+    processor,
+    batch_size: int = 8,
+    src_flores: str = "san_Deva",
+) -> list[str]:
     import torch
 
     results: list[str] = []
     for i in range(0, len(texts), batch_size):
-        chunk = [t[:800] for t in texts[i : i + batch_size]]
-        batch = processor.preprocess_batch(chunk, src_lang="san_Deva", tgt_lang=target_flores)
-        inputs = tokenizer(batch, truncation=True, padding="longest", return_tensors="pt").to(device)
+        chunk = texts[i : i + batch_size]
+        batch = processor.preprocess_batch(chunk, src_lang=src_flores, tgt_lang=target_flores)
+        inputs = tokenizer(batch, truncation=False, padding="longest", return_tensors="pt").to(device)
+        if inputs["input_ids"].shape[1] > 256:
+            raise ValueError("review overlong input before translating")
         with torch.no_grad():
             generated = model.generate(**inputs, max_length=256, num_beams=4)
+        if generated.shape[1] >= 256:
+            raise ValueError("possible output truncation")
         decoded = tokenizer.batch_decode(generated, skip_special_tokens=True)
         post = processor.postprocess_batch(decoded, lang=target_flores)
+        if len(post) != len(chunk):
+            raise ValueError("translation alignment mismatch")
         results.extend([p.strip() for p in post])
     return results
 
@@ -178,6 +259,7 @@ def main() -> None:
     parser.add_argument("--max-chapters", type=int, default=3, help="Max chapters to process in one free run")
     parser.add_argument("--batch-size", type=int, default=8, help="Inference batch size")
     parser.add_argument("--exclude-file", default="", help="Optional newline-delimited list of relative pack paths to skip (e.g. from prior review branches)")
+    parser.add_argument("--pivot-from-hi", action="store_true", help="Use verified Hindi translation (hin_Deva) as source instead of classical Sanskrit when available")
     parser.add_argument("--dry-run", action="store_true", help="List candidate chapters without loading model")
     args = parser.parse_args()
 
@@ -187,6 +269,8 @@ def main() -> None:
     if target_lang == "sa" or target_lang not in lang_map:
         raise SystemExit(f"Unsupported target language '{target_lang}'. Choose from: {sorted(k for k in lang_map if k != 'sa')}")
     target_flores = lang_map[target_lang]
+    if not 1 <= args.max_chapters <= 10 or not re.fullmatch(r'[\w-]*', args.book):
+        raise SystemExit("Invalid chapter limit or book ID")
 
     excluded_paths: set[str] = set()
     if args.exclude_file and Path(args.exclude_file).exists():
@@ -197,6 +281,9 @@ def main() -> None:
 
     candidates: list[tuple[str, int, Path]] = []
     book_dirs = [SCRIPTURES_DIR / args.book] if args.book else sorted(p for p in SCRIPTURES_DIR.iterdir() if p.is_dir())
+    rotation = int(os.environ.get('BOOK_OFFSET', '0'))
+    offset = rotation % len(book_dirs)
+    book_dirs = book_dirs[offset:] + book_dirs[:offset]
     for bdir in book_dirs:
         if not bdir.is_dir():
             continue
@@ -205,11 +292,19 @@ def main() -> None:
             (p for p in bdir.iterdir() if re.match(r"^chapter_(\d+)\.json$", p.name)),
             key=lambda p: int(re.search(r"(\d+)", p.name).group(1)),
         )
+        # A rejected draft must not permanently block later chapters.
+        if ch_files and rotation:
+            start = (rotation // len(book_dirs) * args.max_chapters) % len(ch_files)
+            ch_files = ch_files[start:] + ch_files[:start]
         for ch_path in ch_files:
             ch_num = int(re.search(r"(\d+)", ch_path.name).group(1))
             rel_pack = f"public/data/translations/{target_lang}/{book_id}/chapter_{ch_num}.json"
             out_path = TRANSLATIONS_DIR / target_lang / book_id / f"chapter_{ch_num}.json"
             if out_path.exists() or rel_pack in excluded_paths:
+                continue
+            reason = source_problem(extract_verses(json.loads(ch_path.read_text(encoding="utf-8"))))
+            if reason:
+                print(f"REVIEW SOURCE {book_id}/{ch_num}: {reason}")
                 continue
             candidates.append((book_id, ch_num, ch_path))
             if len(candidates) >= args.max_chapters:
@@ -237,28 +332,42 @@ def main() -> None:
         ch_data = json.loads(raw_ch)
         verses = extract_verses(ch_data)
         sanskrits = [get_sanskrit(v) for v in verses]
-        non_empty_indices = [i for i, s in enumerate(sanskrits) if s]
-        non_empty_texts = [sanskrits[i] for i in non_empty_indices]
+        src_flores = "san_Deva"
+        pivot_mode = "direct_sanskrit"
+        source_texts = sanskrits
+        if args.pivot_from_hi and target_lang != "hi":
+            hi_pivot = get_hindi_pivot(book_id, ch_num, verses, sanskrits)
+            if hi_pivot:
+                source_texts = hi_pivot
+                src_flores = "hin_Deva"
+                pivot_mode = "hi_pivot"
+        non_empty_indices = [i for i, s in enumerate(source_texts) if s]
+        non_empty_texts = [source_texts[i] for i in non_empty_indices]
 
-        translated_texts = (
-            translate_batch(non_empty_texts, target_flores, device, tokenizer, model, processor, args.batch_size)
-            if non_empty_texts
-            else []
-        )
+        try:
+            translated_texts = translate_batch(
+                non_empty_texts, target_flores, device, tokenizer, model, processor, args.batch_size, src_flores=src_flores
+            )
+        except ValueError as exc:
+            print(f"REVIEW {book_id}/{ch_num}: {exc}")
+            continue
         translated_map = dict(zip(non_empty_indices, translated_texts))
 
         records = []
         missing_count = 0
         for idx, v in enumerate(verses):
             sk = sanskrits[idx]
+            src_txt = source_texts[idx]
             tr = translated_map.get(idx, "")
-            if not is_valid_script(tr, target_lang) or tr.strip() == sk.strip():
+            if not plausible(src_txt, tr, target_lang):
                 tr = ""
                 missing_count += 1
             records.append(
                 {
                     "verseId": get_verse_id(v, idx),
                     "sourceHash": sha256_lf(sk),
+                    "sourceLanguage": src_flores,
+                    "pivotMode": pivot_mode,
                     "targetLanguage": target_lang,
                     "translatedMeaning": tr,
                     "sourceEdition": ch_data.get("edition") or ch_data.get("source") or "sa.wikisource.org",
@@ -269,7 +378,8 @@ def main() -> None:
             )
 
         if not records or missing_count:
-            raise SystemExit(f"Incomplete translation for {book_id}/{ch_num}: {missing_count} missing of {len(records)}")
+            print(f"REVIEW {book_id}/{ch_num}: {missing_count} rejected of {len(records)}")
+            continue
         out_dir = TRANSLATIONS_DIR / target_lang / book_id
         out_dir.mkdir(parents=True, exist_ok=True)
         out_path = out_dir / f"chapter_{ch_num}.json"
@@ -305,6 +415,8 @@ def main() -> None:
         )
         print(f"  SAVED {rel_path} ({len(records)} verses, {missing_count} missing)")
 
+    if not new_entries:
+        raise SystemExit("No chapter passed quality checks; no pack published")
     update_manifest(new_entries)
     print("Updated public/data/translations/manifest.json. Now run:")
     print("  node scripts/generate-content-manifest.mjs")
