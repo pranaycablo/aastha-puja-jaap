@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ashtavakra_gita",
+  "chapterId": "chapter_2",
+  "targetLanguage": "pa",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "6ea05c7048c75fdb6f8bd90a04b4b9f057e717a30a8d8c48039582aee51411c9",
+  "verseCount": 1,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:42:38.406502Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "01d8e00a077e2fd00c1e1e86c4e7aef8c937f771f016213f435daa95e2477651",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਸਿਰਫ਼ ਇੱਕ ਵਫ਼ਾਦਾਰ, ਉਤਸੁਕ ਅਤੇ ਸੰਜੀਦਾ ਖੋਜਕਰਤਾ ਹੀ ਸੱਚੀ ਸਿਆਣਪ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਜਲਦੀ ਹੀ ਸੰਪੂਰਨ ਸ਼ਾਂਤੀ ਮਿਲਦੀ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
