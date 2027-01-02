@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "mr",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fb74a6ca898487f7b64a0630b5533f25477a30f2ddc4957a9162ef430a83112a",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:27.566975Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "आपल्या सैन्याचा तुकडा कापताना पाहून, महादित्य सेनापती चिशूर अत्यंत संतप्त झाला आणि भगवान जगदंब यांच्याशी लढण्यासाठी धावला.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "त्याने देवीवर तीक्ष्ण बाण फेकले; पण परमेश्वर दुर्गाने खेळातच त्याच्या बाणांनी त्याचे सर्व बाण कापले.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "मग देवतांचा हात असलेल्या महाबल महिषासुराने संतप्त होऊन, सिंह, हत्ती आणि वाघाच्या रूपाला त्याच्या मायाशी जुळवून घेऊन युद्ध करण्यास सुरुवात केली.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "त्यानंतर देवीने तिला तिच्या खांद्यावर बांधले आणि तिला जमिनीवर पाडले, तिच्या मानेवर पवित्र पाऊल ठेवले आणि तिला त्रिशूलाने मारहाण केली.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "महिषासुरच्या वधामुळे संपूर्ण राक्षस सैन्य उद्ध्वस्त होऊन नष्ट झाले आणि सर्व देव आणि ऋषी-मुनि परम आनंदात बुडाले.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

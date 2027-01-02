@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_3",
+  "targetLanguage": "mr",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c35c68d7fbca06acd387cdf6b0bde9e47c2ea9643b12f07d0a8c36fa12e7d038",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:16.671972Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "cb5aab08a8a8fdb7f288a441af46cd7d2dec9628aa8643543509abd20c6b76ad",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "शुद्ध ज्ञान हे ज्याचे शरीर आहे, दैवी डोळे असलेले तीन वेद आणि कल्याणप्राप्तीसाठी असलेले देव शिवाला नमस्कार आहे.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "8ede777c9171d24e3a4cc222bf77efc05419b0c12d7c8b4d6c4732d761d67d37",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "जो माणूस या सप्तशतीचे मुख्य मंत्र समजून सतत जप करतो, त्याला संपूर्ण कल्याण आणि मोक्ष प्राप्त होतो.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "494af6fe8152bce67569cf50f25ae3f0b3b89be5ad6813f175d3d51b46954b31",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "इतर कोणत्याही कठीण तंत्राविना, केवळ या स्तोत्राद्वारे देवीची स्तुती केल्यानेच साधकाचे सर्व हेतू सिद्ध होतात.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "a6a0749370a90e961075798edc5568772f8b6232708d5d06d28be8a2e1f320fc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "इतर कोणत्याही मंत्र किंवा औषधाची गरज नाही; देवीच्या पवित्र नावाच्या जपानेच सर्व अडथळे दूर होतात.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "929fdc6638700d47bc4596f0620dfb0d343a908c06ac433e17a5938acb62fda5",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mr",
+      "translatedMeaning": "जो त्याच्या रहस्याला चांगल्या प्रकारे ओळखत मजकूर सुरू करतो, त्याचे कल्याण होते आणि त्याला अंतिम गती (मोक्ष) प्राप्त होते.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
