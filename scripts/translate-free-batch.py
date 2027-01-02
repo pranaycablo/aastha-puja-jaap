@@ -214,11 +214,11 @@ def translate_batch(
         chunk = texts[i : i + batch_size]
         batch = processor.preprocess_batch(chunk, src_lang=src_flores, tgt_lang=target_flores)
         inputs = tokenizer(batch, truncation=False, padding="longest", return_tensors="pt").to(device)
-        if inputs["input_ids"].shape[1] > 256:
+        if inputs["input_ids"].shape[1] > 384:
             raise ValueError("review overlong input before translating")
         with torch.no_grad():
-            generated = model.generate(**inputs, max_length=256, num_beams=4)
-        if generated.shape[1] >= 256:
+            generated = model.generate(**inputs, max_length=512, num_beams=4)
+        if generated.shape[1] >= 512:
             raise ValueError("possible output truncation")
         decoded = tokenizer.batch_decode(generated, skip_special_tokens=True)
         post = processor.postprocess_batch(decoded, lang=target_flores)
