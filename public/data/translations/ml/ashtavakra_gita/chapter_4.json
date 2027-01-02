@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ashtavakra_gita",
+  "chapterId": "chapter_4",
+  "targetLanguage": "ml",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9a2f5d698653fe00ef17d1516dda9d709ebbc65682aed85ea28cc1c6f35596d0",
+  "verseCount": 1,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:47:18.875889Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "8d496de565c07d1a21aea21db774795b04f5b367357b83be76c912d2ad89c2e7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "എല്ലാവരും സന്തുഷ്ടരാകുക, എല്ലാവരും രോഗമുക്തരാകുക, എല്ലാ ശുഭകരമായ സംഭവങ്ങളും കാണുക, ആരും ദുഃഖത്തിൽ പങ്കുചേരരുത്.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
