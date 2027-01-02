@@ -7,10 +7,10 @@ export const SOUND_STYLES: SoundStyleItem[] = [
   {
     id: 'kashi_brass',
     title: 'काशी विश्वनाथ पीतल घंटी',
-    subtitle: 'गूंजती गहरी पीतल ध्वनि • 852Hz आध्यात्मिक आवृत्ति',
+    subtitle: 'गूंजती गहरी पीतल ध्वनि • 1046Hz आध्यात्मिक आवृत्ति',
     type: 'bell',
     icon: '🔔',
-    frequency: '852 Hz'
+    frequency: '1046 Hz'
   },
   {
     id: 'kedarnath_gong',
@@ -23,10 +23,10 @@ export const SOUND_STYLES: SoundStyleItem[] = [
   {
     id: 'vrindavan_garuda',
     title: 'वृंदावन गरुड़ घंटी',
-    subtitle: 'मधुर, झंकृत व चंचल आरती घंटी • 1200Hz',
+    subtitle: 'मधुर, झंकृत व चंचल आरती घंटी • 1280Hz',
     type: 'bell',
     icon: '✨',
-    frequency: '1200 Hz'
+    frequency: '1280 Hz'
   },
   {
     id: 'tibetan_bowl',
@@ -39,10 +39,10 @@ export const SOUND_STYLES: SoundStyleItem[] = [
   {
     id: 'ayodhya_gold',
     title: 'अयोध्या रामलला स्वर्ण घंटी',
-    subtitle: 'उज्ज्वल स्वर्ण मिश्रित खनकती पावन ध्वनि • 1050Hz',
+    subtitle: 'उज्ज्वल स्वर्ण मिश्रित खनकती पावन ध्वनि • 1150Hz',
     type: 'bell',
     icon: '🪔',
-    frequency: '1050 Hz'
+    frequency: '1150 Hz'
   },
 
   // 5 Types of Conch Horns (शंख)
@@ -93,10 +93,10 @@ export const SOUND_STYLES_EN: SoundStyleItem[] = [
   {
     id: 'kashi_brass',
     title: 'Kashi Vishwanath Brass Bell',
-    subtitle: 'Resonant sacred brass chime • 852Hz spiritual aura',
+    subtitle: 'Resonant sacred brass chime • 1046Hz spiritual aura',
     type: 'bell',
     icon: '🔔',
-    frequency: '852 Hz'
+    frequency: '1046 Hz'
   },
   {
     id: 'kedarnath_gong',
@@ -109,10 +109,10 @@ export const SOUND_STYLES_EN: SoundStyleItem[] = [
   {
     id: 'vrindavan_garuda',
     title: 'Vrindavan Garuda Chime',
-    subtitle: 'Sweet, sparkling devotional bell • 1200Hz',
+    subtitle: 'Sweet, sparkling devotional bell • 1280Hz',
     type: 'bell',
     icon: '✨',
-    frequency: '1200 Hz'
+    frequency: '1280 Hz'
   },
   {
     id: 'tibetan_bowl',
@@ -125,10 +125,10 @@ export const SOUND_STYLES_EN: SoundStyleItem[] = [
   {
     id: 'ayodhya_gold',
     title: 'Ayodhya Golden Temple Chime',
-    subtitle: 'Pure golden harmonic chime • 1050Hz',
+    subtitle: 'Pure golden harmonic chime • 1150Hz',
     type: 'bell',
     icon: '🪔',
-    frequency: '1050 Hz'
+    frequency: '1150 Hz'
   },
 
   // 5 Types of Conch Horns

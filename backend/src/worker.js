@@ -653,7 +653,7 @@ export default {
       }
     }
 
-    // 5. Server-side translation endpoint (Cloudflare Workers AI free tier -> safe fallback)
+    // 5. Server-side translation endpoint (FREE_ONLY_MODE cache-only -> fail-closed 503)
     if (request.method === "POST" && path === "/api/translate") {
       const origin = (request.headers.get("Origin") || "").trim();
       const cors = getCorsHeaders(request, env);
