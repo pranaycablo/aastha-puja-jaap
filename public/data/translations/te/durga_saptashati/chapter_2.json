@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_2",
+  "targetLanguage": "te",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9e40a8f6f2f936775eda86b0dbf60e7939ab0840f896e8b52d5a65c852b748b1",
+  "verseCount": 7,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:06.277428Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "41ec32f433aff76a9f2041fd6be80da6b1cff645512ba432121dc23f29f1c667",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "జయంతి, మంగలా, కాళి, భద్రకాళి, కపాలిని, దుర్గ, క్షమా, శివ, ధాత్రి, స్వా మరియు స్వధా-ఈ పవిత్ర పేర్లతో పూజించబడిన హే భగవతి! మీకు నా పదేపదే నమస్కరిస్తున్నాను.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "3c1c5f9b40992bb5e3ad10016104bcecef3ef096aa3b6e26422e776efd3eca80",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "హే దేవి చాముండే! హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే హే",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2e0d24b09aa058c4c3b568ab0fb5a13341cbc643c38b9e526e5c1463b092a91f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "తేనె మరియు కాటభాలను నాశనం చేసిన మరియు బ్రహ్మకు వరాన్ని ఇచ్చిన దేవత, నాకు ఆత్మ అందం ఇవ్వండి, విజయం ఇవ్వండి, కీర్తిని ఇవ్వండి మరియు నా కోపంగా ఉన్న శత్రువులను నాశనం చేయండి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fe888db59ad280cde5e1780047b0f335f45175e296364c0ced3f62e663e428f7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "మహిషాసురను నాశనం చేసి, భక్తులకు పరమ ఆనందాన్ని ప్రసాదించిన తల్లి, నాకు ఆకారం ఇవ్వండి, విజయం ఇవ్వండి, కీర్తిని ఇవ్వండి మరియు శత్రువులను నాశనం చేయండి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4850b16456609fc949a3eb07d296f5c2e5fde8f422de256dba7d9e44e6ca6caf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "రక్త బీజాన్ని చంపిన మరియు చండ-ముండాను చంపిన దేవి చండీకే, నాకు రూపం, విజయం మరియు కీర్తిని ఇవ్వండి మరియు రాక్షసుల పోకడలను అంతం చేయండి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "383968a45ab93d26a1d5dbc01a517206112c4ef245934050daea2aa233553725",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "షుంబ్, నిశుంబ్ మరియు ధూమ్రలోన్లను ఆరాధించే పరాశక్తి! నాకు రూపం, విజయం మరియు కీర్తిని ఇవ్వండి మరియు అన్ని అడ్డంకులను తగ్గించండి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "08551301315a5aee50be39397a370c204a6fafe00ec4d557030c631a2ffdd92b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "ఓ తల్లి, నాకు గొప్ప అదృష్టం ఇవ్వండి, మంచి ఆరోగ్యాన్ని ఇవ్వండి, గొప్ప ఆధ్యాత్మిక ఆనందాన్ని ఇవ్వండి; రూపాన్ని ఇవ్వండి, విజయాన్ని ఇవ్వండి, కీర్తిని ఇవ్వండి మరియు శత్రువులను నాశనం చేయండి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

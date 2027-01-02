@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_8",
+  "targetLanguage": "te",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a118ebb7f21f4fcdbac1a4e42b38e2ae7e4e603f6f1cf5be56974a9f796b8552",
+  "verseCount": 6,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:34.114082Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "85b70718fd4e4d59d9f9d7c5f30025967b943128cfc252e79d93c7dc6c4082f1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "శరణార్థుల దుస్సాహసాలను భరించే భగవంతుడా, సంతోషించండి. మొత్తం ప్రపంచం యొక్క తల్లి! సంతోషించండి. విశ్వస్వరి, విశ్వాన్ని రక్షించండి, మీరు ఈ పవిత్రమైన ప్రపంచానికి యజమాని.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6fcb7477dc690690885d0b6cc280e927ff1eaa2893d1e383d9693769a019a2dc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "అన్ని మంగళ్ళకు శుభవార్త చెప్పే కళ్యాణమయి శివుడు, అన్ని మనోధైర్యాలను నెరవేర్చేవాడు, ఆశ్రయం పొందేవాడు, మూడు కళ్ళు గల నారాయణి! మీకు మా నమస్కారం.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4e3278fc7b000cb596c4c53bfd666bcbc86a2f1eb10e2cee6b0165191148484f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "సృష్టి, పెంపకం మరియు నాశనం యొక్క శక్తి, సనాతన దేవత, త్రిమూర్తుల ఆశ్రయం మరియు సద్గుణము హే నారాయణి! మీకు మా పదేపదే నమస్కరిస్తున్నాము.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8b00f3a4f6df402db359a41c1c0b0d0b4513d5e1e7465b1ae173087406b4469b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "శరణార్థులైన దీనులను మరియు దుఃఖితులను రక్షించడానికి ఎదురుచూస్తూ, అందరి బాధలను కోల్పోయిన దేవి నారాయణి! మీకు నమస్కారం.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ddd961f54f02404b94bcd9f073580c36281b9e9a7ac38d633bc825fcc02cfe25",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "అన్ని రూపాల్లో ఉన్న, అన్ని శక్తులతో ఉన్న మరియు సంపూర్ణ శక్తులతో ఉన్న దుర్గాదేవి, అన్ని భయాల నుండి మమ్మల్ని రక్షించండి, మీకు నమస్కరిస్తున్నాను.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "07f1caf5ba0aef8652f133692ef6e04d9822e35184e9079a54efdbbea612e6aa",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "సర్వశక్తిమంతుడా, ఈ ముగ్గురి అడ్డంకులన్నింటినీ శాంతింపజేయండి, తద్వారా మన అంతర్గత, బాహ్య శత్రువులను నాశనం చేస్తూ ఉండండి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

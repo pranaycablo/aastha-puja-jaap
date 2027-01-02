@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_4",
+  "targetLanguage": "te",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a18ac826eb42b01fcf83bd82fbe810f43f857e2da6e40ce86591dbacac9e0fca",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:13.955098Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "64cb0ad2b17e9f04fca0766b553491831fc17c5b98fbbcfc37c6e36e0e22f302",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "మార్కండేయగారు ఇలా అన్నారుః ఎనిమిదవ మను అని పిలువబడే సూర్యపుత్ర సావర్ని యొక్క మూలం యొక్క పవిత్ర కథను నాకు వివరంగా వినండి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "925a6cb3864b6062d894c8bb4a08494d9fa833e7cfa324740a814ef83fc098a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "మహామాయా భగవతి యొక్క అపారమైన దయతో మహాభాగ సావర్ని మనంతర అధిపతిగా ఎలా మారాడో దివ్య చరిత్రను వినండి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2f13eac69bcd2297f05eae2cd045dc2971eec92a96361b9a079899a5dd371973",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "గతంలో, స్వరోచిష మన్వంతరలో చైత్రా రాజవంశంలో జన్మించిన చక్రవర్తి చక్రవర్తి, సూరత్, మొత్తం భూమిని పాలించాడు.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "0205907f76a9a091b97516f92581b59723fc27a01d0e11781706000192956ebb",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "ఆ రాజులు తమ ప్రజలను తమ ఇద్దరు కుమారుల మాదిరిగానే నీతిగా ఆచరించేవారు, కానీ దుష్ట శత్రువులు వారి రాజ్యంపై దాడి చేశారు.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b35fb1b3a533182325bcebaf91fec84986d7b7b46d715a68986610eee7c0ce7d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "అప్పుడు రాజా సూరత్ మరియు సమాధి అని పిలువబడే వైశ్యులు ఇద్దరూ విచారంతో మెధా ముని యొక్క పవిత్ర ఆశ్రమంలో ఆశ్రయం పొందారు.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

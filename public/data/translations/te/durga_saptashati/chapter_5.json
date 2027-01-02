@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_5",
+  "targetLanguage": "te",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "dfb1b245fa15b30f3ff629481036e86275a0e230faa40e0826b6cddb320f3622",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:18.337517Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "631c955579ad732f2f701da76d4e2c8b54608ab7add730aa5e964f4ec5cc50c6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "గతంలో, దేవతలు మరియు అసురుల మధ్య వందల సంవత్సరాల పాటు తీవ్రమైన యుద్ధాలు జరిగాయి, అసురుల రాజు మహిషాసురుడు మరియు దేవతల ప్రభువు ఇంద్రుడు.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "4e51d28266904aa2f2110b7e3e7bcebce164a7b2d92057232546561b9603600e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "అప్పుడు మహిషాసురుల దురాగతాలను విన్న విష్ణువు, బ్రహ్మ మరియు దేవధిదేవ శివుల ముఖాల నుండి చాలా అద్భుతమైన దైవిక తేజస్సు కనిపించింది.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d74b9ecd77113da31f3b4e4faa48068326354a79c8061424f3417f18c608f349",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "మరియు ఇంద్రుడు ఇతర దేవతల శరీరాల నుండి కూడా దివ్య తేజస్సు ఉద్భవించి, ఒక ప్రదేశంలో కేంద్రీకృతమై, ఏకీకృతం అయ్యాడు.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "f4cfba259b4635f3a9c76e2888565d7fb577ceab30a7d1bd10f4898ed0ca9471",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "అన్ని దేవతల శరీరాల నుండి ఉద్భవించిన ఆ అసమానమైన తేజస్సు ఒక ప్రదేశంలో గుమిగూడి, ముగ్గురు వ్యక్తులను ప్రకాశింపజేసిన అత్యంత అందమైన స్త్రీ (దేవత) గా మారింది.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ef13dc7ab6a0a6894156d25a8f32192e29e615d2533d159363f4ce8bc855e1bf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "శివుడు ఆయనకు తన త్రిశూలాన్ని, విష్ణువు సుదర్శన్ చక్రాన్ని, వరుణ్ శంఖాన్ని, అగ్ని దేవునికి దైవిక శక్తిని ఇచ్చాడు.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

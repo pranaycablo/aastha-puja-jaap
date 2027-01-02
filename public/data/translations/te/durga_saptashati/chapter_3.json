@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_3",
+  "targetLanguage": "te",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c35c68d7fbca06acd387cdf6b0bde9e47c2ea9643b12f07d0a8c36fa12e7d038",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:10.224796Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "cb5aab08a8a8fdb7f288a441af46cd7d2dec9628aa8643543509abd20c6b76ad",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "స్వచ్ఛమైన జ్ఞానం వారి శరీరం, దైవిక కళ్ళు ఉన్న మూడు వేదాలు మరియు శ్రేయస్సు కోసం ఉన్న అర్ధచంద్రాకార దేవుడు శివుడికి నమస్కరించడం.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "8ede777c9171d24e3a4cc222bf77efc05419b0c12d7c8b4d6c4732d761d67d37",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "ఈ సప్తశతి యొక్క కీలక మంత్రాన్ని అర్థం చేసుకుని నిరంతరం జపించే వ్యక్తి సంపూర్ణ శ్రేయస్సు మరియు మోక్షాన్ని పొందుతాడు.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "494af6fe8152bce67569cf50f25ae3f0b3b89be5ad6813f175d3d51b46954b31",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "ఇతర కఠినమైన సూత్రాలు లేకుండా, ఈ శ్లోకం ద్వారా దేవతను స్తుతించడం మాత్రమే సాధకుడి అన్ని ఉద్దేశాలను ధృవీకరిస్తుంది.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "a6a0749370a90e961075798edc5568772f8b6232708d5d06d28be8a2e1f320fc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "దీనికి వేరే మంత్రం లేదా ఔషధం అవసరం లేదు; భగవంతుడి పవిత్ర నామాన్ని జపించడం వల్లనే అన్ని విఘాతాలు తొలగించబడతాయి.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "929fdc6638700d47bc4596f0620dfb0d343a908c06ac433e17a5938acb62fda5",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "te",
+      "translatedMeaning": "దాని రహస్యాన్ని బాగా తెలుసుకుని వచనాన్ని ప్రారంభించే వ్యక్తి శ్రేయస్సు కలిగి ఉంటాడు మరియు అంతిమ వేగాన్ని (మోక్షం) పొందుతాడు.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
