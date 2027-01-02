@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ashtavakra_gita",
+  "chapterId": "chapter_5",
+  "targetLanguage": "or",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a6337afcc9df04c96f2d28fd7bdcb29b79859a7d562536f97e567f2cc6db56b9",
+  "verseCount": 1,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:50:18.585572Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "b306011e454809b6edad85952cc60507366eb112529fd280b069d8a13daffd96",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ଜଣେ ସାଧକ ଯିଏ ଶ୍ରଦ୍ଧା ଏବଂ ଭକ୍ତି ସହିତ ଏହି ପବିତ୍ର ଶାସ୍ତ୍ରକୁ ନିଯ଼ମିତ ଭାବରେ ପଢନ୍ତି ଏବଂ ଶୁଣନ୍ତି, ସମସ୍ତ ପ୍ରତିବନ୍ଧକରୁ ମୁକ୍ତ ହୋଇ ପରମ ସୁସ୍ଥତା ହାସଲ କରନ୍ତି |",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
