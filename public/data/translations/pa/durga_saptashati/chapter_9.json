@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_9",
+  "targetLanguage": "pa",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "b712a57f5f477b1f13831b94e1a719507826616344ba9c6f1f68272a6429baac",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:25.416978Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "fb7053917106072037764f15e84a1afdb1aa66216347824bce02139ca8be9583",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਭਗਵਾਨ ਸ਼ਿਵ ਨੇ ਕਿਹਾਃ ਹੇ ਦੇਵੀ! ਸੁਣੋ, ਮੈਂ ਸਭ ਤੋਂ ਵਧੀਆ ਕੁੰਜੀਕਾ ਭਜਨ ਦਾ ਪ੍ਰਚਾਰ ਕਰਦਾ ਹਾਂ, ਜਿਸ ਮੰਤਰ ਦੇ ਪ੍ਰਭਾਵ ਨਾਲ ਚੰਦੀ ਦਾ ਜਾਪ ਸੰਪੂਰਨ ਅਤੇ ਸਭ ਤੋਂ ਵੱਧ ਲਾਭਕਾਰੀ ਹੁੰਦਾ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "0f0a6a91fdf92ab9bb7902d3844f17bbb51bf8873f5c502c6839b9a8037f29f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਇਸ ਦੇ ਪ੍ਰਭਾਵ ਨਾਲ ਸ਼ਸਤਰ, ਆਰਗਲਾ, ਕੀਲੀ, ਰਹੱਸ, ਸੰਦੇਸ਼, ਧਿਆਨ, ਵਿਸ਼ਵਾਸ ਜਾਂ ਇੱਥੋਂ ਤੱਕ ਕਿ ਬਾਹਰੀ ਪੂਜਾ ਦੀ ਜ਼ਰੂਰਤ ਨਹੀਂ ਰਹਿੰਦੀ; ਇਹ ਆਪਣੇ ਆਪ ਵਿੱਚ ਸੰਪੂਰਨ ਸਾਬਤ ਹੁੰਦਾ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4a96e11aa8001d02b57e83a43cda9b8538b612dddb3942514bd35948e37c071a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਸਿਰਫ਼ ਕੁੰਜੀਕਾ ਭਜਨ ਦੇ ਪਾਠ ਨਾਲ ਹੀ ਪੂਰੀ ਦੁਰਗਾ ਸੱਪਤਸ਼ਤੀ ਦਾ ਫਲ ਮਿਲਦਾ ਹੈ। ਹੇ ਦੇਵੀ! ਇਹ ਬਹੁਤ ਗੁਪਤ ਹੈ ਅਤੇ ਦੇਵਤਿਆਂ ਲਈ ਵੀ ਦੁਰਲੱਭ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "5bb9c60efe45901aced5f0b58e89ad9709c7d7c495b65377e67d912de72c3496",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਇਹ ਇੱਕ ਸਿੱਧਾ ਨਵਰਨਾ ਬੀਜ-ਮੰਤਰ ਹੈ। ਮਾਂ ਚਾਮੁੰਡਾ ਦਾ ਇਹ ਸਭ ਤੋਂ ਚਮਕਦਾਰ ਮਹਾਨ ਮੰਤਰ ਇੱਕ ਖੋਜੀ ਦੇ ਜੀਵਨ ਦੀ ਸਾਰੀ ਹਨੇਰੀ ਨੂੰ ਮਿਟਾ ਕੇ ਸਵੈ-ਅਨੁਭਵ ਅਤੇ ਜਿੱਤ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "8529bd7dd98c1b6d5176ae705ab67539b6b56ff16599432e219feee20a7178f0",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਹੇ ਮਹਾਦੇਵੀ, ਜੋ ਮਧੂ-ਕੈਤਵ ਨੂੰ ਨਸ਼ਟ ਕਰਦੀ ਹੈ, ਮਹਿਸ਼ਾਸੁਰ ਨੂੰ ਨਸ਼ਟ ਕਰਦੀ ਹੈ ਅਤੇ ਸ਼ੰਭ-ਨਿਸ਼ੰਭ ਨੂੰ ਨਸ਼ਟ ਕਰਦੀ ਹੈ, ਮੇਰੇ ਇਸ ਜਾਪ ਨੂੰ ਸਾਬਤ ਕਰੋ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

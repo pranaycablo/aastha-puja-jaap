@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_8",
+  "targetLanguage": "pa",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a118ebb7f21f4fcdbac1a4e42b38e2ae7e4e603f6f1cf5be56974a9f796b8552",
+  "verseCount": 6,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:18.710934Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "85b70718fd4e4d59d9f9d7c5f30025967b943128cfc252e79d93c7dc6c4082f1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਦੇਵੀ, ਜੋ ਪਨਾਹ ਵਿੱਚ ਆਏ ਲੋਕਾਂ ਦੇ ਦੁੱਖਾਂ ਨੂੰ ਦੂਰ ਕਰ ਦਿੰਦੀ ਹੈ, ਖੁਸ਼ ਰਹੋ। ਸਾਰੀ ਦੁਨੀਆ ਦੀ ਮਾਂ! ਖੁਸ਼ ਰਹੋ। ਵਿਸ਼ਵੇਸ਼ਵਰੀ! ਸੰਸਾਰ ਦੀ ਰੱਖਿਆ ਕਰੋ, ਤੁਸੀਂ ਹੀ ਇਸ ਸੰਸਾਰ ਦੇ ਮਾਲਕ ਹੋ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6fcb7477dc690690885d0b6cc280e927ff1eaa2893d1e383d9693769a019a2dc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਸਾਰੇ ਮੰਗਲਾਂ ਨੂੰ ਚੰਗਾ ਕਰਨ ਵਾਲਾ, ਕਲਿਆਣਮਯੀ ਸ਼ਿਵ, ਸਾਰੇ ਮਨੋਰੰਜਨਾਂ ਨੂੰ ਸੰਪੂਰਨ ਕਰਨ ਵਾਲਾ, ਪਨਾਹ ਲੈਣ ਵਾਲਾ, ਤਿੰਨ ਅੱਖਾਂ ਵਾਲਾ, ਹੇ ਨਾਰਾਇਣ! ਤੁਹਾਨੂੰ ਸਾਡਾ ਨਮਸਕਾਰ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4e3278fc7b000cb596c4c53bfd666bcbc86a2f1eb10e2cee6b0165191148484f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਸ੍ਰਿਸ਼ਟੀ, ਪਾਲਣ ਪੋਸ਼ਣ ਅਤੇ ਵਿਨਾਸ਼ ਦੀ ਸ਼ਕਤੀ, ਸਨਾਤਨੀ ਦੇਵੀ, ਤ੍ਰਿਗੁਣਾਂ ਦੀ ਪਨਾਹ ਅਤੇ ਗੁਣਮਈ ਹੇ ਨਾਰਾਇਣਈ! ਤੁਹਾਨੂੰ ਸਾਡਾ ਵਾਰ-ਵਾਰ ਨਮਸਕਾਰ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8b00f3a4f6df402db359a41c1c0b0d0b4513d5e1e7465b1ae173087406b4469b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਹੇ ਦੇਵੀ ਨਾਰਾਇਣ ਜੋ ਪਨਾਹ ਵਿੱਚ ਆਏ ਦੀਨ ਅਤੇ ਦੁਖੀਆਂ ਦੀ ਰੱਖਿਆ ਵਿੱਚ ਲੱਗੀ ਹੋਈ ਹੈ ਅਤੇ ਹਰ ਕਿਸੇ ਦਾ ਦੁੱਖ ਝੱਲ ਚੁੱਕੀ ਹੈ! ਤੁਹਾਡਾ ਨਮਸਕਾਰ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ddd961f54f02404b94bcd9f073580c36281b9e9a7ac38d633bc825fcc02cfe25",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਸਾਰੇ ਰੂਪਾਂ ਵਿੱਚ ਮੌਜੂਦ, ਸਰਬਸ਼ਕਤੀਮਾਨ ਅਤੇ ਸਰਬਸ਼ਕਤੀਮਾਨ ਦੇਵੀ, ਸਾਨੂੰ ਸਾਰੇ ਭੈਣਾਂ ਤੋਂ ਬਚਾਓ, ਤੁਹਾਡਾ ਧੰਨਵਾਦ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "07f1caf5ba0aef8652f133692ef6e04d9822e35184e9079a54efdbbea612e6aa",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਹੇ ਸਰਬਸ਼ਕਤੀਮਾਨ, ਤਿੰਨਾਂ ਮਨੁੱਖਾਂ ਦੀਆਂ ਸਾਰੀਆਂ ਰੁਕਾਵਟਾਂ ਨੂੰ ਸ਼ਾਂਤ ਕਰੋ, ਅਤੇ ਇਸ ਤਰ੍ਹਾਂ ਸਾਡੇ ਅੰਦਰੂਨੀ ਅਤੇ ਬਾਹਰੀ ਦੁਸ਼ਮਣਾਂ ਨੂੰ ਨਸ਼ਟ ਕਰੋ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

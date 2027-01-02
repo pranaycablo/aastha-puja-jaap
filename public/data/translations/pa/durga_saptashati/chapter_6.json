@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "pa",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fb74a6ca898487f7b64a0630b5533f25477a30f2ddc4957a9162ef430a83112a",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:04.180543Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਆਪਣੀ ਫੌਜ ਨੂੰ ਕੱਟਦੇ ਹੋਏ ਦੇਖ ਕੇ, ਮਹਾਨੱਤਿਆ ਜਨਰਲ ਚਿਖਸੁਰ ਬਹੁਤ ਗੁੱਸੇ ਵਿੱਚ ਆ ਗਿਆ ਅਤੇ ਦੇਵੀ ਜਗਦੰਬਾ ਨਾਲ ਲਡ਼ਨ ਲਈ ਭੱਜਿਆ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਉਸ ਨੇ ਦੇਵੀ ਉੱਤੇ ਤਿੱਖੇ ਤੀਰ ਸੁੱਟੇ, ਪਰ ਪਰਮੇਸ਼ੁਰ ਦੁਰਗਾ ਨੇ ਖੇਡ ਵਿੱਚ ਹੀ ਆਪਣੇ ਤੀਰਾਂ ਨਾਲ ਉਸ ਦੇ ਸਾਰੇ ਤੀਰ ਕੱਟ ਦਿੱਤੇ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਫਿਰ ਦੇਵਤਿਆਂ ਦਾ ਕੰਟਕਾ, ਮਹਾਬਲ ਮਹਿਸ਼ਾਸੁਰ, ਗੁੱਸੇ ਵਿੱਚ ਆ ਗਿਆ ਅਤੇ ਆਪਣੀ ਮਾਇਆ ਨਾਲ ਸਿੰਘ, ਹਾਥੀ ਅਤੇ ਬਘਿਆਡ਼ ਦੇ ਰੂਪ ਵਿੱਚ ਬਦਲ ਕੇ ਯੁੱਧ ਕਰਨਾ ਸ਼ੁਰੂ ਕਰ ਦਿੱਤਾ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਫਿਰ ਦੇਵੀ ਨੇ ਉਸ ਨੂੰ ਆਪਣੇ ਪਾਸੇ ਬੰਨ੍ਹਿਆ ਅਤੇ ਉਸ ਨੂੰ ਧਰਤੀ ਉੱਤੇ ਸੁੱਟ ਦਿੱਤਾ, ਉਸ ਦੇ ਗਲੇ ਉੱਤੇ ਆਪਣਾ ਪਵਿੱਤਰ ਕਦਮ ਰੱਖਿਆ ਅਤੇ ਉਸ ਉੱਤੇ ਤ੍ਰਿਸ਼ੂਲ ਨਾਲ ਹਮਲਾ ਕਰ ਦਿੱਤਾ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਮਹਿਸ਼ਾਸੁਰ ਦੀ ਹੱਤਿਆ ਨੇ ਸਾਰੀ ਵਿਸ਼ਾਲ ਸੈਨਾ ਨੂੰ ਤਬਾਹ ਕਰ ਦਿੱਤਾ, ਅਤੇ ਸਾਰੇ ਦੇਵਤੇ ਅਤੇ ਰਿਸ਼ੀ-ਮੁਨਿ ਸਰਬਉੱਚ ਅਨੰਦ ਵਿੱਚ ਡੁੱਬ ਗਏ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

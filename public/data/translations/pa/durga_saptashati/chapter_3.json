@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_3",
+  "targetLanguage": "pa",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c35c68d7fbca06acd387cdf6b0bde9e47c2ea9643b12f07d0a8c36fa12e7d038",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:44.526438Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "cb5aab08a8a8fdb7f288a441af46cd7d2dec9628aa8643543509abd20c6b76ad",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਸ਼ੁੱਧ ਗਿਆਨ ਉਹ ਹੈ ਜਿਸ ਦਾ ਸਰੀਰ ਹੈ, ਤਿੰਨੋਂ ਵੇਦ ਜਿਨ੍ਹਾਂ ਦੀਆਂ ਬ੍ਰਹਮ ਅੱਖਾਂ ਹਨ, ਅਤੇ ਜੋ ਕਲਿਆਣ ਲਈ ਹਨ-ਉਹ ਅਰਧ ਚੰਦਰਮਾਧਾਰੀ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਨਮਸਕਾਰ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "8ede777c9171d24e3a4cc222bf77efc05419b0c12d7c8b4d6c4732d761d67d37",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਜੋ ਵਿਅਕਤੀ ਇਸ ਸਤਾਸਤੀ ਦੇ ਮੁੱਖ ਮੰਤਰ ਨੂੰ ਸਮਝਦੇ ਹੋਏ ਨਿਰੰਤਰ ਜਪ ਕਰਦਾ ਹੈ, ਉਹ ਪੂਰੀ ਭਲਾਈ ਅਤੇ ਮੁਕਤੀ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "494af6fe8152bce67569cf50f25ae3f0b3b89be5ad6813f175d3d51b46954b31",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਬਿਨਾਂ ਕਿਸੇ ਹੋਰ ਸਖ਼ਤ ਵਿਧੀ ਦੇ, ਸਿਰਫ਼ ਇਸ ਭਜਨ ਨਾਲ ਦੇਵੀ ਦੀ ਪ੍ਰਸ਼ੰਸਾ ਕਰਨ ਨਾਲ ਹੀ ਸਾਧਕ ਦੇ ਸਾਰੇ ਇਰਾਦੇ ਸਾਬਤ ਹੁੰਦੇ ਹਨ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "a6a0749370a90e961075798edc5568772f8b6232708d5d06d28be8a2e1f320fc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਇਸ ਵਿੱਚ ਕੋਈ ਹੋਰ ਮੰਤਰ ਜਾਂ ਦਵਾਈ ਦੀ ਜ਼ਰੂਰਤ ਨਹੀਂ ਹੈ; ਇਹ ਸਿਰਫ਼ ਦੇਵੀ ਦੇ ਪਵਿੱਤਰ ਨਾਮ ਦੀ ਜਪ ਹੈ ਜੋ ਸਾਰੇ ਵਿਘਨ ਨੂੰ ਖਤਮ ਕਰਦਾ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "929fdc6638700d47bc4596f0620dfb0d343a908c06ac433e17a5938acb62fda5",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "pa",
+      "translatedMeaning": "ਜੋ ਇਸ ਦੇ ਰਾਜ਼ ਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜਾਣ ਕੇ ਪਾਠ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ, ਉਸ ਦੀ ਭਲਾਈ ਹੁੰਦੀ ਹੈ ਅਤੇ ਉਹ ਸੰਪੂਰਨ ਗਤੀ (ਮੁਕਤੀ) ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
