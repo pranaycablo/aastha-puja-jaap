@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_3",
+  "targetLanguage": "kn",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c35c68d7fbca06acd387cdf6b0bde9e47c2ea9643b12f07d0a8c36fa12e7d038",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:54.836108Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "cb5aab08a8a8fdb7f288a441af46cd7d2dec9628aa8643543509abd20c6b76ad",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಶುದ್ಧ ಜ್ಞಾನವು ಅವರ ದೇಹವಾಗಿದೆ, ದೈವಿಕ ಕಣ್ಣುಗಳನ್ನು ಹೊಂದಿರುವ ಮೂರು ವೇದಗಳು ಮತ್ತು ಕಲ್ಯಾಣವನ್ನು ಸಾಧಿಸುವ ಅರ್ಧಚಂದ್ರಾಕಾರದ ದೇವ ಶಿವನಿಗೆ ನಮಸ್ಕರಿಸುವುದು.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "8ede777c9171d24e3a4cc222bf77efc05419b0c12d7c8b4d6c4732d761d67d37",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಈ ಸಪ್ತಶತಿಯ ಮುಖ್ಯ ಮಂತ್ರವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ಮೂಲಕ ನಿತ್ಯ ಜಪ ಮಾಡುವ ವ್ಯಕ್ತಿಯು ಸಂಪೂರ್ಣ ಯೋಗಕ್ಷೇಮ ಮತ್ತು ಮೋಕ್ಷವನ್ನು ಪಡೆಯುತ್ತಾನೆ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "494af6fe8152bce67569cf50f25ae3f0b3b89be5ad6813f175d3d51b46954b31",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಬೇರೆ ಯಾವುದೇ ಕಠಿಣ ತಂತ್ರಗಳಿಲ್ಲದೆ, ಈ ಸ್ತೋತ್ರದಿಂದ ದೇವಿಯನ್ನು ಸ್ತುತಿಸುವುದು ಮಾತ್ರ ಸಾಧಕನ ಎಲ್ಲಾ ಉದ್ದೇಶಗಳನ್ನು ಸಾಬೀತುಪಡಿಸುತ್ತದೆ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "a6a0749370a90e961075798edc5568772f8b6232708d5d06d28be8a2e1f320fc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಇದಕ್ಕೆ ಬೇರೆ ಯಾವುದೇ ಮಂತ್ರ ಅಥವಾ ಔಷಧದ ಅಗತ್ಯವಿರುವುದಿಲ್ಲ; ಭಗವಂತನ ಪವಿತ್ರ ನಾಮವನ್ನು ಜಪಿಸುವ ಮೂಲಕ ಸಂಪೂರ್ಣ ಅಡೆತಡೆಗಳನ್ನು ತೊಡೆದುಹಾಕಲಾಗುತ್ತದೆ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "929fdc6638700d47bc4596f0620dfb0d343a908c06ac433e17a5938acb62fda5",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅದರ ರಹಸ್ಯವನ್ನು ಚೆನ್ನಾಗಿ ತಿಳಿದುಕೊಂಡು ಪಠ್ಯವನ್ನು ಪ್ರಾರಂಭಿಸುವವನು ಒಳ್ಳೆಯತನವನ್ನು ಹೊಂದಿರುತ್ತಾನೆ ಮತ್ತು ಅಂತಿಮ ವೇಗವನ್ನು (ಮೋಕ್ಷ) ಪಡೆಯುತ್ತಾನೆ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_1",
+  "targetLanguage": "kn",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "e949076b52fce374b5e60bdc7ad248b90a3dbeeba7b628f6c737d79f90248cc7",
+  "verseCount": 9,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:29.357005Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c43cf02793ca488ac9954001b460a71ecb497df4bb56a07e5705075d74c8991c",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಶ್ರೀ ಚಾಂಡಿ ಅವರು ಕವಚದ ಬ್ರಹ್ಮ ಋಷಿಯಾಗಿದ್ದಾರೆ, ಅನುಸ್ತುಪ್ ಅವರು ಪದ್ಯ, ಚಾಮುಂಡಾ ದೇವಿ. ಶ್ರೀ ಜಗದಂಬ ಅವರ ಸಂತೋಷಕ್ಕಾಗಿ ಕವಚದ ಪಠಣವನ್ನು ವಿನಿಯೋಗಿಸಲಾಗುತ್ತದೆ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "92963cfff6521c506cdd09f6005bc2710b60102714a5adf5be95ca28c7ff4582",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಮಾರ್ಕಂಡೇಯನು ಕೇಳಿದನುಃ \"ಅಜ್ಜನೇ, ಜಗತ್ತಿನಲ್ಲಿ ಮನುಷ್ಯರನ್ನು ರಕ್ಷಿಸುವ ಪರಮ ರಹಸ್ಯವಾದ ಮತ್ತು ಸಾಧನವಾದದ್ದನ್ನು ನನಗೆ ತಿಳಿಸು, ಮತ್ತು ನೀವು ಯಾರಿಗೂ ಹೇಳದದ್ದನ್ನು ನನಗೆ ತಿಳಿಸು\".",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d798c708ae9b173a8bf371bb10e4c86c482fcf49dc9091e516bf1eaf9df76118",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಬ್ರಹ್ಮನು ಹೇಳಿದನುಃ ಓ ವಿಪ್ರಾ, ಓ ಮಹಾಮುನ್, ದೇವಿಯ ಪರಮ ಪವಿತ್ರವಾದ ಮತ್ತು ರಹಸ್ಯವಾದ ಕವಚವು ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ, ಅದು ಇಡೀ ಜೀವಿಗಳಿಗೆ ಉಪಕಾರಿಯಾಗಿದೆ, ಅದನ್ನು ಶ್ರದ್ಧೆಯಿಂದ ಆಲಿಸಿ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e4604ad40e960d102698b8673e8eaa3d8aa53a8f9dddd1fa502de0fecb95c67e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ನವದುರ್ಗಗಳಲ್ಲಿ ಮೊದಲ ರೂಪಗಳು ತಾಯಿ ಶೈಲಪುತ್ರೀ, ಎರಡನೇ ಬ್ರಹ್ಮಚಾರಿಣಿ, ಮೂರನೇ ಚಂದ್ರ ಘಂಟೆ ಮತ್ತು ನಾಲ್ಕನೇ ರೂಪಗಳು ತಾಯಿ ಕುಷ್ಮಾಂಡಾ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1416ea0cfd024854293df4968ee7c8de169cc33f0996cf3185eeac988df276dd",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಐದನೇ ರೂಪವು ತಾಯಿ ಸ್ಕಂದಮಾತಾ, ಆರನೇ ಕತ್ಯಾನಿ, ಏಳನೇ ಕಲರಾತ್ರಿ ಮತ್ತು ಎಂಟನೇ ರೂಪವು ತಾಯಿ ಮಹಾಗೌರಿ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6db49dbff389c63b97e2ff062f742a2f3eb282ad91206bc107d54d44efa22b11",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಒಂಬತ್ತನೇ ರೂಪವು ತಾಯಿ ಸಿದ್ದಿದ್ರತಿಯಾಗಿದೆ. ಈ ಒಂಬತ್ತು ದಿವ್ಯ ರೂಪಗಳನ್ನು ಸ್ವತಃ ಬ್ರಹ್ಮನು ಹಾಡಿದ ನವದುರ್ಗ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "cb9605a476bced901091149dd2639efe96f56f522d9a7219d8e835248e7a56e7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಬೆಂಕಿಯಿಂದ ಸುಟ್ಟುಹೋದ, ಯುದ್ಧಭೂಮಿಯಲ್ಲಿ ಶತ್ರುಗಳ ನಡುವೆ ಸಿಕ್ಕಿಬಿದ್ದ, ಅಥವಾ ಘೋರವಾದ ಬಿಕ್ಕಟ್ಟಿನಲ್ಲಿ ಭಯಭೀತರಾದ ಮನುಷ್ಯನು ದೇವಿಯ ಆಶ್ರಯಕ್ಕೆ ಬರುತ್ತಾನೆ -",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "08c514d80cc101c79cdb4275a3023ac5b495a3451d4145c5bd7be0792c5f30f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅವನ ಯುದ್ಧದಲ್ಲಿ ಅಥವಾ ಸಂಕಟದಲ್ಲಿ ಎಂದಿಗೂ ಕೆಟ್ಟದ್ದೇನೂ ಇರುವುದಿಲ್ಲ; ಅವನ ಜೀವನದಲ್ಲಿ ಯಾವುದೇ ದುರಂತ, ದುಃಖ, ದುಃಖ ಅಥವಾ ಭಯ ಉಳಿದಿರುವುದಿಲ್ಲ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "89a85a7bcd7cc6a87b81b344e5c21f1b1fdf01185535f1da98cc29f2e558254a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಜಯನು ಮುಂದೆ, ವಿಜಯನು ಹಿಂಭಾಗದಿಂದ, ನಾರಾಯಣಿ ತಲೆಯಿಂದ ಮತ್ತು ಭಗವತಿ ಚಂಡಿಕಳು ನನ್ನ ದೇಹದ ಎಲ್ಲಾ ಭಾಗಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ರಕ್ಷಿಸಲಿ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

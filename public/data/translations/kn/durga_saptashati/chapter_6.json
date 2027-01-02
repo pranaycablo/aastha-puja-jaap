@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "kn",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fb74a6ca898487f7b64a0630b5533f25477a30f2ddc4957a9162ef430a83112a",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:04.024088Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ತನ್ನ ಸೈನ್ಯವನ್ನು ಕಡಿತಗೊಳಿಸುತ್ತಿರುವುದನ್ನು ನೋಡಿ, ಮಹದೈತ್ಯ ಸೇನಾಪತಿ ಚಿಕ್ಸುರನು ತೀವ್ರವಾಗಿ ಕೋಪಗೊಂಡನು ಮತ್ತು ಭಗವತಿ ಜಗದಂಬಳೊಂದಿಗೆ ಹೋರಾಡಲು ಓಡಿಹೋದನು.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಅವನು ದೇವಿಯ ಮೇಲೆ ತೀಕ್ಷ್ಣವಾದ ಬಾಣಗಳನ್ನು ಸುರಿಸಿದನು; ಆದರೆ ಪರಮೇಶ್ವರಿ ದುರ್ಗಾ ತನ್ನ ಎಲ್ಲಾ ಬಾಣಗಳನ್ನು ತನ್ನ ಬಾಣಗಳಿಂದ ಹೊಡೆದಳು.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ನಂತರ ದೇವತೆಗಳ ಎದುರಾಳಿಯಾದ ಮಹಾ ದೈತ್ಯ ಮಹಿಷಾಸುರನು ಕೋಪಗೊಂಡನು ಮತ್ತು ಸಿಂಹ, ಆನೆ ಮತ್ತು ಹಂದಿಗಳ ರೂಪವನ್ನು ತನ್ನ ಮಾಯೆಯಿಂದ ಬದಲಾಯಿಸಿಕೊಂಡು ಹೋರಾಡಲು ಪ್ರಾರಂಭಿಸಿದನು.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ನಂತರ ಭಗವತಿ ಅವನನ್ನು ತನ್ನ ಮಡಿಲಲ್ಲಿ ಕಟ್ಟಿ, ಭೂಮಿಯ ಮೇಲೆ ಬೀಳಿಸಿದಳು, ಅವನ ಕುತ್ತಿಗೆಗೆ ತನ್ನ ಪವಿತ್ರ ಹೆಜ್ಜೆ ಹಾಕಿ, ತ್ರಿಶೂಲದಿಂದ ಅವನನ್ನು ಹೊಡೆದಳು.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kn",
+      "translatedMeaning": "ಮಹಿಷಾಸುರನ ಹತ್ಯೆಯು ಇಡೀ ದೈತ್ಯ ಸೈನ್ಯವನ್ನು ಧ್ವಂಸಗೊಳಿಸಿತು, ಮತ್ತು ಎಲ್ಲಾ ದೇವರುಗಳು ಮತ್ತು ಋಷಿ-ಮುನಿಗಳು ಪರಮ ಆನಂದದಲ್ಲಿ ಮುಳುಗಿದರು.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
