@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ashtavakra_gita",
+  "chapterId": "chapter_3",
+  "targetLanguage": "kok",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "010b14c6db314aebd21da62f511ef3c700648c4b6ee1f27ad63b5ea5f9553908",
+  "verseCount": 1,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:47:14.992396Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "b6d645456c3d44286ebe16fed51de261fc87b4e623ebcf1baf6d71fac800bf05",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kok",
+      "translatedMeaning": "आहार घेवप, कृती करप, न्हिदप आनी जागृत जावप हांचो समतोल आनी समतोल दवरपी ताची साधना सगळ्या दुख्खांक हारोवपी आसता.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
