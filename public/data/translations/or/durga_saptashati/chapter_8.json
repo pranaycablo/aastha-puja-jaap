@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_8",
+  "targetLanguage": "or",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a118ebb7f21f4fcdbac1a4e42b38e2ae7e4e603f6f1cf5be56974a9f796b8552",
+  "verseCount": 6,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:46.249468Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "85b70718fd4e4d59d9f9d7c5f30025967b943128cfc252e79d93c7dc6c4082f1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ଆଶ୍ରଯ଼ରେ ଥିବା ଦୁର୍ଦ୍ଦଶା ଦୂର କରୁଥିବା ଦେବୀ, ଖୁସି ହୁଅନ୍ତୁ। ସମଗ୍ର ବିଶ୍ୱର ମାଆ, ଖୁସି ହୁଅନ୍ତୁ। ବିଶ୍ୱେଶ୍ୱରୀ, ବିଶ୍ୱକୁ ରକ୍ଷା କରନ୍ତୁ, ଆପଣ ହେଉଛନ୍ତି ଏହି ପବିତ୍ର ବିଶ୍ୱର ମାଲିକ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6fcb7477dc690690885d0b6cc280e927ff1eaa2893d1e383d9693769a019a2dc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ସମସ୍ତ ମଙ୍ଗଳର ମଙ୍ଗଳକାରୀ, କଲ୍ଯ଼ାଣମଯ଼ୀ ଶିବ, ସମସ୍ତ ମନୋବଳର ସିଦ୍ଧକର୍ତ୍ତା, ଆଶ୍ରଯ଼ପ୍ରାର୍ଥୀ, ତିନି ଚକ୍ଷୁ ବିଶିଷ୍ଟ, ହେ ନାରାଯ଼ଣୀ! ଆପଣଙ୍କୁ ଆମର ନମସ୍କାର।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4e3278fc7b000cb596c4c53bfd666bcbc86a2f1eb10e2cee6b0165191148484f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ସୃଷ୍ଟି, ପାଳନ ଏବଂ ବିନାଶର ଶକ୍ତି, ସନାତନ ଦେବୀ, ତ୍ରିଗୁଣର ଆଶ୍ରଯ଼ ଏବଂ ଗୁଣମଯ଼ୀ ହେ ନାରାଯ଼ଣୀ! ଆପଣଙ୍କୁ ଆମର ବାରମ୍ବାର ନମସ୍କାର।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8b00f3a4f6df402db359a41c1c0b0d0b4513d5e1e7465b1ae173087406b4469b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ଆଶ୍ରଯ଼କୁ ଆସିଥିବା ଦୀନ ଏବଂ ଦୁଃଖିତ ଲୋକଙ୍କୁ ରକ୍ଷା କରିବା ପାଇଁ ଅପେକ୍ଷା କରିଥିବା ଏବଂ ସମସ୍ତ ଯନ୍ତ୍ରଣା ହରାଇଥିବା ଦେବୀ ନାରାଯ଼ଣ! ଆପଣଙ୍କୁ ନମସ୍କାର।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ddd961f54f02404b94bcd9f073580c36281b9e9a7ac38d633bc825fcc02cfe25",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ସମସ୍ତ ରୂପରେ ବିଦ୍ଯ଼ମାନ, ସର୍ବଶକ୍ତିମାନ ଏବଂ ସମସ୍ତ ଶକ୍ତି ସମ୍ପନ୍ନ, ଦେବୀ ଦୁର୍ଗା, ସମସ୍ତ ଭଯ଼ରୁ ଆମକୁ ରକ୍ଷା କରନ୍ତୁ, ଆପଣଙ୍କୁ ନମସ୍କାର।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "07f1caf5ba0aef8652f133692ef6e04d9822e35184e9079a54efdbbea612e6aa",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ହେ ସର୍ବଶକ୍ତିମାନ, ତିନି ଲୋକର ସମସ୍ତ ବାଧାବିଘ୍ନକୁ ଶାନ୍ତ କରନ୍ତୁ, ଏବଂ ଏହିପରି ଆମର ଆଭ୍ଯ଼ନ୍ତରୀଣ ଏବଂ ବାହ୍ଯ଼ ଶତ୍ରୁମାନଙ୍କୁ ଧ୍ୱଂସ କରନ୍ତୁ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

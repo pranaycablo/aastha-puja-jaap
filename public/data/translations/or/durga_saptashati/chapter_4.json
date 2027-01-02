@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_4",
+  "targetLanguage": "or",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a18ac826eb42b01fcf83bd82fbe810f43f857e2da6e40ce86591dbacac9e0fca",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:30.175100Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "64cb0ad2b17e9f04fca0766b553491831fc17c5b98fbbcfc37c6e36e0e22f302",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ମାର୍କଣ୍ଡେଯ଼ଜୀ କହିଲେଃ ଅଷ୍ଟମ ମନୁ ନାମକ ସୂର୍ଯ୍ଯ଼ପୁତ୍ର ସାଭରନୀଙ୍କ ଉତ୍ପତ୍ତିର ପବିତ୍ର କାହାଣୀ ମୋତେ ବିସ୍ତୃତ ଭାବେ ଶୁଣନ୍ତୁ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "925a6cb3864b6062d894c8bb4a08494d9fa833e7cfa324740a814ef83fc098a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ମହାମାଯ଼ା ଦେବୀଙ୍କ ଅସୀମ କୃପା ଦ୍ୱାରା ସେ କିପରି ମହାଭାଗ ସାଭରନୀ ମାନୱନ୍ତରର ଅଧିପତି ହେଲେ, ତାହା ଉପରେ ଏକ ଦିବ୍ଯ଼ ଇତିହାସ ଶୁଣନ୍ତୁ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2f13eac69bcd2297f05eae2cd045dc2971eec92a96361b9a079899a5dd371973",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ଅତୀତରେ, ସ୍ବାରୋଚିଶା ମନୱନ୍ତରରେ, ଚୈତ୍ର ରାଜବଂଶରୁ ଜନ୍ମିତ, ରାଜା ସୁରଥ ନାମକ ଚକ୍ରବର୍ତ୍ତୀ ସମ୍ରାଟ ସମଗ୍ର ପୃଥିବୀରେ ଶାସନ କରୁଥିଲେ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "0205907f76a9a091b97516f92581b59723fc27a01d0e11781706000192956ebb",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ସେହି ରାଜାମାନେ ନିଜ ପ୍ରଜାମାନଙ୍କୁ ସେମାନଙ୍କ ଅନ୍ଯ଼ ପୁଅମାନଙ୍କ ଭଳି ଧାର୍ମିକ ଭାବରେ ପାଳନ କରୁଥିଲେ, କିନ୍ତୁ ଦୁଷ୍ଟ ଶତ୍ରୁମାନେ ସେମାନଙ୍କ ରାଜ୍ଯ଼ ଉପରେ ଆକ୍ରମଣ କରିଥିଲେ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b35fb1b3a533182325bcebaf91fec84986d7b7b46d715a68986610eee7c0ce7d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ତା'ପରେ ରାଜା ସୁରଥ ଏବଂ ସମାଧି ନାମକ ଉଭଯ଼ ବୈଷ୍ଣବ ଶୋକସନ୍ତପ୍ତ ହୋଇ ମେହେଦା ମୁନିଙ୍କ ପବିତ୍ର ଆଶ୍ରମରେ ଆଶ୍ରଯ଼ ନେବାକୁ ପହଞ୍ଚିଥିଲେ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

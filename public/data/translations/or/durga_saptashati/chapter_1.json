@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_1",
+  "targetLanguage": "or",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "e949076b52fce374b5e60bdc7ad248b90a3dbeeba7b628f6c737d79f90248cc7",
+  "verseCount": 9,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:18.144043Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c43cf02793ca488ac9954001b460a71ecb497df4bb56a07e5705075d74c8991c",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ଶ୍ରୀ ଚଣ୍ଡି ହେଉଛନ୍ତି ବର୍ମାର ଋଷି, ଅନୁପତୁପ ଛନ୍ଦ, ଚାମୁଣ୍ଡା ଦେବୀ। ଶ୍ରୀ ଜଗଦମ୍ବଙ୍କ ଆନନ୍ଦ ପାଇଁ ବର୍ମ ପାଠ ଆବଣ୍ଟନ କରାଯାଏ। ଭଗବତୀ ଚାନ୍ଦିକାଙ୍କୁ ଅଭିବାଦନ ଅଭିବାଦନ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "92963cfff6521c506cdd09f6005bc2710b60102714a5adf5be95ca28c7ff4582",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ମାର୍କାଣ୍ଡେଜୀ ପଚାରିଲେ, \"ହେ ଜେଜେବାପା, ମୋତେ କୁହନ୍ତୁ, ଦୁନିଆରେ ଯାହା ପରମ ଗୋପନୀଯ଼ ଏବଂ ମନୁଷ୍ଯ଼ମାନଙ୍କୁ ରକ୍ଷା କରିବାର ସମସ୍ତ ଉପାଯ଼, ଏବଂ ଯାହା ଆପଣ କାହାକୁ କହି ନାହାଁନ୍ତି।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d798c708ae9b173a8bf371bb10e4c86c482fcf49dc9091e516bf1eaf9df76118",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ବ୍ରହ୍ମା କହିଲେ, \"ହେ ୱିପ୍ରା! ହେ ମହାନ ମନୁଷ୍ଯ଼, ସମସ୍ତ ପ୍ରାଣୀଙ୍କୁ ଆଶୀର୍ବାଦ କରୁଥିବା ଦେବୀଙ୍କର ପରମ ପବିତ୍ର ଏବଂ ଗୋପନୀଯ଼ ବର୍ମ ଅଛି, ତାଙ୍କୁ ଶ୍ରଦ୍ଧାପୂର୍ବକ ଶୁଣ।\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e4604ad40e960d102698b8673e8eaa3d8aa53a8f9dddd1fa502de0fecb95c67e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ନବଦୁର୍ଗମାନଙ୍କ ମଧ୍ଯ଼ରେ ପ୍ରଥମ ରୂପ ହେଉଛି ମା ଶୈଲପୁତ୍ରୀ, ଦ୍ୱିତୀଯ଼ ବ୍ରହ୍ମଚାରିଣୀ, ତୃତୀଯ଼ ଚନ୍ଦ୍ର ଘଣ୍ଟା ଏବଂ ଚତୁର୍ଥ ରୂପ ହେଉଛି ମା କୁଶମାଣ୍ଡ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1416ea0cfd024854293df4968ee7c8de169cc33f0996cf3185eeac988df276dd",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ପଞ୍ଚମ ରୂପ ହେଉଛି ମା ସ୍କନ୍ଦମାତା, ଷଷ୍ଠ କାତ୍ଯ଼ାନି, ସପ୍ତମ କାଲରାତ୍ରି, ଏବଂ ଅଷ୍ଟମ ରୂପ ହେଉଛି ମା ମହାଗୁରୀ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6db49dbff389c63b97e2ff062f742a2f3eb282ad91206bc107d54d44efa22b11",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ନବମ ରୂପ ହେଉଛି ମା'ସିଦ୍ଧିଦାତ୍ରୀ। ଏହି ନଅଟି ଦିବ୍ଯ଼ ରୂପ ନବଦୁର୍ଗା ନାମରେ ଜଣାଶୁଣା, ଯାହା ନିଜେ ବ୍ରହ୍ମାଙ୍କ ଦ୍ୱାରା ଗାନ କରାଯାଇଛି।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "cb9605a476bced901091149dd2639efe96f56f522d9a7219d8e835248e7a56e7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ଜଣେ ବ୍ଯ଼କ୍ତି ଯିଏ ନିଆଁରେ ପୋଡ଼ି ହୋଇଥାଇପାରନ୍ତି, ଯୁଦ୍ଧକ୍ଷେତ୍ରରେ ଶତ୍ରୁମାନଙ୍କ ମଧ୍ଯ଼ରେ ଫସି ରହିଥାଇପାରନ୍ତି, କିମ୍ବା ଭଯ଼ଙ୍କର ସଙ୍କଟରେ ଭଯ଼ଭୀତ ହୋଇ ଦେବୀଙ୍କ ଆଶ୍ରଯ଼କୁ ଆସିଥାଇପାରନ୍ତି -",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "08c514d80cc101c79cdb4275a3023ac5b495a3451d4145c5bd7be0792c5f30f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ତାଙ୍କର ଯୁଦ୍ଧ କିମ୍ବା ସଙ୍କଟରେ କଦାପି କିଛି ଅଶୁଭ ହୁଏ ନାହିଁ; ତାଙ୍କ ଜୀବନରେ କୌଣସି ବିପର୍ଯ୍ଯ଼ଯ଼, ଦୁଃଖ, ଦୁଃଖ କିମ୍ବା ଭଯ଼ ନାହିଁ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "89a85a7bcd7cc6a87b81b344e5c21f1b1fdf01185535f1da98cc29f2e558254a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ଜଯ଼ ଅଗ୍ରଭାଗରୁ, ବିଜଯ଼ ପଛଭାଗରୁ, ନାରାଯ଼ଣୀ ମୁଣ୍ଡରୁ, ଏବଂ ଭଗବତୀ ଚଣ୍ଡିକା ମୋର ସମଗ୍ର ଶରୀରର ସମସ୍ତ ଅଙ୍ଗକୁ ସର୍ବଦା ରକ୍ଷା କରନ୍ତୁ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

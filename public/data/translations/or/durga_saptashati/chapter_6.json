@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "or",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fb74a6ca898487f7b64a0630b5533f25477a30f2ddc4957a9162ef430a83112a",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:37.756821Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ତାଙ୍କ ସେନାକୁ କାଟିବା ଦେଖି ମହାଦାତ୍ଯ଼ ସେନାପତି ଚିକ୍ଷୁର କ୍ରୋଧିତ ହୋଇ ଭଗବତୀ ଜଗଦମ୍ବଙ୍କ ସହ ଲଢ଼ିବା ପାଇଁ ଦୌଡ଼ିଥିଲେ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ସେ ଦେବୀଙ୍କ ଉପରେ ତୀକ୍ଷ୍ଣ ତୀର ବର୍ଷାଇଥିଲେ; କିନ୍ତୁ ପରମେଶ୍ୱରୀ ଦୁର୍ଗା ଖେଳ ସମଯ଼ରେ ତାଙ୍କ ତୀର ଦ୍ୱାରା ତାଙ୍କର ସମସ୍ତ ତୀର କାଟି ଦେଇଥିଲେ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ତା'ପରେ ଦେବତାମାନଙ୍କ ଦ୍ୱାରା କ୍ରୋଧିତ, ମହାବଳ ମହିଷାସୁର କ୍ରୋଧିତ ହୋଇ ସିଂହ, ହାତୀ ଏବଂ ମଇଁଷିର ରୂପକୁ ତାଙ୍କ ମାଯ଼ା ସହିତ ବିନିମଯ଼ କରି ଯୁଦ୍ଧ ଆରମ୍ଭ କରିଥିଲେ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ତା'ପରେ ଦେବୀ ତାଙ୍କୁ ତାଙ୍କ ବାହୁରେ ବାନ୍ଧି ପୃଥିବୀକୁ ଫିଙ୍ଗି ଦେଇଥିଲେ, ତାଙ୍କ ଗଳାରେ ତାଙ୍କର ପବିତ୍ର ପାଦ ରଖି ତ୍ରିଶୂଳ ଦ୍ୱାରା ତାଙ୍କୁ ଆଘାତ କରିଥିଲେ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "or",
+      "translatedMeaning": "ମହିଷାସୁରଙ୍କୁ ହତ୍ଯ଼ା କରିବା ଦ୍ୱାରା ସମଗ୍ର ଦୈତ୍ଯ ସେନା ଧ୍ୱଂସ ହୋଇଯାଇଥିଲା, ଏବଂ ସମସ୍ତ ଦେବତା ଏବଂ ଋଷି-ମୁନି ପରମ ଆନନ୍ଦରେ ନିମଜ୍ଜିତ ହୋଇଥିଲେ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
