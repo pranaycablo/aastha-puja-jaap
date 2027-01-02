@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_30",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "67f3e2396d78a085f2663b581c6f99aae0cac4ab48703e6691598b35183e352b",
+  "verseCount": 37,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T11:02:56.265186Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "9a81fb76387f5a4e8678c1495830c97593e49f8839062723538870ac957b8026",
+      "targetLanguage": "en",
+      "translatedMeaning": "In Narada's verse, the same Brahman in the Padma is the same as in the East.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "88ea430d1d05175d80451e06d7b89b8527d90f2d0c9770f8868add9ce27e70b9",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Purushadashina, there is Varuna Nila in the right. In the Aditya-Mainad-Veda, in the Padma, in the Rigyaju-Saheshapadmaka. 2.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "742fe2f00cd32e52a5fab49bcb84c36701982f3457f861bad2e26f4b42f31e42",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the second day of Indradi, on the sixteenth day of Padma, and on the third day of Samatharvana, the sky was filled with water.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "1a567be3c7a6633447ec666d9c9f34dd642701fccbd1e097cd081043edd8712a",
+      "targetLanguage": "en",
+      "translatedMeaning": "All who dwell on the earth and on the face of the earth will see and hear, and all who dwell on the earth will hear and smell.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "0eb2b55f6a157b7572df41cc3c6a485f82409a7fb19d48d796713be1d8855e97",
+      "targetLanguage": "en",
+      "translatedMeaning": "The great pillar is the truth and the fire itself.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "98acad661d02b9a4e3051614a279a14ad689b605c350050f7399799add6bb1ea",
+      "targetLanguage": "en",
+      "translatedMeaning": "The night is over and you have to eat and drink. Mindfulness and sound touch are metaphors.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "3b3d0070fce96e930b508d1d4fe8c2ff4f74c6029bed96ef45aad6cc6eb29d74",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rasa and Gandha are in the order of six to twenty-four in the Padma.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "3fb129041935d1f66cd3ab3142d361f02c264658d24043a04ba2198ba1ce2ab9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vasudeva, the idol, and Saiva, the tenet. The mind, the ears, the skin, the eyes, and the senses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "33c50c412c6dde86caccf8d80c5059caf83b9d9f1154c165b478ded5cbb5253e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The smell and the sound of the word were two and thirty days old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "2dad59a9b60f7cef865924f1babea290fbfc9414a3d74176846865816f4cad5c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The anus and the anus are completed in twelve months. The Purushottam's vision is covered with an outer covering.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "6cb620bb96de936cbcecbd7cc10972180535b72ffed9282de2e3b969fa63050f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The total number of months in the cycle is in the order of the fall. The eight natures are six or fifty-four. 11.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "7f7234d76ca7cdf41a2d8e6ab3eda0221f57a91fb48af766c7c35cb2eaa39b3c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The silver leaf is then planted in the district mentioned in Kuryal. The cornea is yellowish-yellow and all the leaves are white.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "2d4287a76b4e52454a0fe85964058ccd4472c32defda02d4bf030da79e1b16e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two fingers of the two hands were swallowed by the four hands. The lotus was darkened by Krishna on Friday.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "c0aecba57c2f9e8e4ee9649a94fd2e8239f2a2a98294481e7bd9e1084de8435a",
+      "targetLanguage": "en",
+      "translatedMeaning": "If the saffron is reddish brown, fill the corners with blood.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "c742b408605020f76ef4a4276be72b55e94882e9ef4dbc86d8c0273750589a2f",
+      "targetLanguage": "en",
+      "translatedMeaning": "You can also drink a glass of warm water with a glass of water.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "22ce44023f59a4215a7ff74e18a04c290996cc31a56074be90ad5c9a9f2731f1",
+      "targetLanguage": "en",
+      "translatedMeaning": "The upholstery is covered with a blue cone.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "40b760ac0199fc757829df0675901534e6346c4b86018359b89182b63f4c86d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The triangle is to be decorated with red blood and black. The two corners are to be decorated with red blood and black blood.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "d41627ae31ac103612d651321b70b0d8bdb1fe1c04e4ec78770aa62b77fa0de6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The clouds were filled with smoke, and the clouds were filled with smoke, and the clouds were filled with smoke.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "24fb15f8bc359b2a2e20e7d5e070d2931ca8cdbb9d2a329ffa4fc65af77e6bfd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shalipishta gave birth to a white and white cow. Haridra and Haridra gave birth to a black and white cow.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "ca73a6a552fc9d71b49187a69e4c8d5c7547af6a7187bf6ccc725ecdead54d6c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shyam was the target of lightning strikes by Shami leaflets. Four lakh are the target of magic tricks. 20.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "c0646af6965e29a4a18aae32067a0ac27934788003df2fd8edc36a7c532a38a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is accompanied by Buddhist teachings and hymns.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "038b6fff3992bc17c763301ec34e9b3971e5eafaf60b79cfe956ac4ba77f351d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Thereafter, the mantra may be regionalized. The Kuruva Mewasa is also associated with Homo Vieja. 22.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "e89e64c01685f0c77a8d746553c2b4ee456d458b07d7fb609ac56183538190c4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The previous service consisted of chanting of mantras and hymns. To his surprise, Bhantra observed a monthly fast.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "c46e67d86af54324a01577a9c86094734c4bc4140f59c7a6f988b4cb72c09f58",
+      "targetLanguage": "en",
+      "translatedMeaning": "Refrain from touching the ground and not touching the feet of others, so that twice as much may be the best result.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "d44555a37eceb2faa8465daaaa1fc199b3ff1435e28c04ff5144766b3691e9f7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The magic wand is the fruit of the magic wand, and the image of the image will be revealed in a thick voice.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "1abc159b6c6bb7e0cfffeec01499af5ec17be87470dd12223f5945b6e7542056",
+      "targetLanguage": "en",
+      "translatedMeaning": "The appearance of a subtle Jyotirmaya can be thought of as hard.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "12b81c467ec676f1fb21e436188668eec156282ce2dcc455f68aef6214552f1e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Varaha Simhastha's gross form is predominant. Vasudeva's thoughtless form is noted.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "6642726d6a58dde1c6daa64571dd628ebebd939750749f70d19fc44546682944",
+      "targetLanguage": "en",
+      "translatedMeaning": "Always think hard about the memory of others.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "5871bb33c8be292a67cefa4219f7c7ad3ebe1f2af775fe8f23db6cbf78d9190a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The worry-free form was turned around to Maiswaram.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "c8e6f7ea87a717aa7c394732fc39433a7048540a2f795592c816b1b49a8556c8",
+      "targetLanguage": "en",
+      "translatedMeaning": "Consider the form of a kadambakusam, a lamp lit by a potter, as if it were an unborn child.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "8011dbfb043169e872554286d339f98305fc20e9311a1c7afeb345c87d36b672",
+      "targetLanguage": "en",
+      "translatedMeaning": "The heart of God is only a prayer to the Almighty.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "47d18713b7a0fbc6b83ddf0c8434edbdaa04511d080ac74a4e81fbb83211b699",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two rivers that flowed were filled with water, and they were filled with the Spirit of God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "2130555c08cec3c78bc07854e0d0fafbe52a6910fccbb06c21192dfa58c66f77",
+      "targetLanguage": "en",
+      "translatedMeaning": "The veins that go out of the heart are the veins of the senses. The veins that go out of the Spirit of fire are the veins of the nostrils.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "433968d2a5900dc4799526203dfb779e51f08636f337cb7b00756d5dc39029fe",
+      "targetLanguage": "en",
+      "translatedMeaning": "Reaching the body by winning with yoga with yoga. The mantra is chanted by the minister while performing yoga.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "80241ed04eadd81218bc6d16f762ff149eb30c976418efeecc03e4fd918f50c9",
+      "targetLanguage": "en",
+      "translatedMeaning": "Only the purest of the spirits were able to practice yoga.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "6afa8a85148a5ed42770ca2614ba83a7f5b9a33d8f1425c346161d0507ec32b9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The only soul in the Divine Spirit is called the spirit planet.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "26735934065a4daed2e41f92cb0834660702667ffae0f662667f1b1fdcb5111b",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Mahabharata, the name of the district of Agni is Trishu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

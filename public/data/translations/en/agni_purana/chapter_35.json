@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_35",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "bb379694e1de224f72a3361873f1c4874809239fd8af9d26949fae0a39f84f67",
+  "verseCount": 19,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T11:05:09.704279Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "11f255b7cb88d2c928ffbb2c776c0e41cb0149e50fa44dbacb5ed2cf4380ec7d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The fire and the ashes should be kept in the holy place.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "356d28cf4b099d4d5b31204579da82985614810536324d884b1d0b61fa741de6",
+      "targetLanguage": "en",
+      "translatedMeaning": "When you put on your clothes, you must put on the jar of linen.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3856f1a66b4ee5af6a825dd55f877138143710e9029bb007c787b3b4aef68ab7",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is native to the Kumbha Parva, where it is established and protected.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "362bedb484a8321c44f013e70ce7fb80bf1aec9b4b70a00052c03fa8ef6b3807",
+      "targetLanguage": "en",
+      "translatedMeaning": "To the right of Pradyumna's ashes is Gomaya mud.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4174d0cbe95a74bfb58532cbc3fb049ce396fc3b4cb046b9c74f93f521e1bc14",
+      "targetLanguage": "en",
+      "translatedMeaning": "The heart of a darbhodak is leaping into the fire. The head of the mirror is burning with incense.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "772ae6c656db7e224920d29f8ed957db33a29086f43e491d468b480d5c74703c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The original flowers are in the divine Kavachenatha vayu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "ca1346d3e35a6c80b2ae4bb386076370ecddc98c1c87f5ab55c415167514abc2",
+      "targetLanguage": "en",
+      "translatedMeaning": "He entered the house with a three-pronged sword and again struck Siddhartha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "24beff82e40601b617a093b9f5d44b8edc784ce0659268747a2e1feb23cf5c8a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The ministers and the gatekeepers came to Vishnu and worshipped him.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "0763d23840a75bacbfe5bd168378101081e4013ae537a9a833b6a02f9d84c26f",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have set before you a God who gives all things, who is full of incense, and who draws near to the door.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "8818c4f8ae8294706ac7ac0540bdcb1a2e40f980685f87603a90844b6d409874",
+      "targetLanguage": "en",
+      "translatedMeaning": "Let the perfume be poured out on the lampstand, and let the holy Vaishnavaite shine forth with a great flame.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "00f07614fcef2a41532eba25ff2207c2eac8f6ac6eb6bf50a8a58befae07084c",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have joined myself to you in the pursuit of righteousness.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "5abc17e0954ac76d03f76f4dffc07b3be5ebce10e1184d3844fae271ce811a75",
+      "targetLanguage": "en",
+      "translatedMeaning": "Smelling the fragrance of the fragrance, the smell of the flowers is added to the composition.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "d40b503b73351b18c939dbff1d26afaba4661fa408d97cd8633d5dcd0bbd25ad",
+      "targetLanguage": "en",
+      "translatedMeaning": "He prayed to the deity by giving it to him at a different place.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "184a8c2033692032c8a885c4efca30efe5db0f59a1f2ff304f508ce07a596811",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will worship before you in the morning.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "d8e2f612888e3cde99d0930e9667dbedc20800250085a6ad3dd0a057dc0fdeb1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Hence, Devagraha equated the Kumbh with the Vasa Yuga.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "f1ce601981dab0faefed407d75217f5bdd5fde2949aff341434851827594f7a3",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the day of Gandha, flowers are worshipped with the basic mantra.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "267da112c9a742b6a5d271c187f68a70c72f103eadca3b1901de26f0e05d26a4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Panchagavya and the Murundakas are also in order. The Puranas do not wake up by listening to the hymns.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "2c927791cebf0a50be2bc336fb0dfb0ac20c3f1d7a6bb787b52a8c0e4bbd3afd",
+      "targetLanguage": "en",
+      "translatedMeaning": "The woman who sent the child was to eat the food and the woman was to eat the food.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "0fc8bb5f0157d945cfeaa756db28dfbc1a49f1fa5cd390c00209fe9538a263c9",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the ancient Puranas, the name of the sacred abode of Agni was thirty-five years ago.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

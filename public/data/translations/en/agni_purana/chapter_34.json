@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_34",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "3a89b4adf30214401772901d5ecd0b615bd1f58d8a6eb0b396026047becc6b20",
+  "verseCount": 38,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T11:05:01.821351Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "21506a2b967ffe0a51cb2c80ecb1a83c6efe9385a2b72f99110df05876f3fdca",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Agni-Ruva should perform special mantras and yajnas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "cb8ad1dc2e86ca8d85a12a5df821561716e75c7905823c43e39dab651ca6324f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rīgāyājū is in the form of Samarupa and Vishnu is in the body.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "37c21f859809c73377b5933aa9cd3bf135e5c9f34cfa6b32517193ffcb3b627b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The one who is washed shall not refuse it; the one who is half-headed shall not be put to the sword, nor shall the other be put to the sword.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "1adfecf75c55b9886bb5584fa0c87bc061adf460fe824f4ce14ecd7b6eb1bbc4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Arved Dwara Yajna and the Toraneshas are to be worshipped.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b3c312fdf0928f18dbf6678a0210795f3c768f17ca393162f05ed791d8136942",
+      "targetLanguage": "en",
+      "translatedMeaning": "Rigindrasobhava is preceded by Yajuryamasubhadrakam. Samap and Sudhvakamikas are followed by Somatharvasubhortakam.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "fd1765543e54ab59abfaf9968e8308e9b80dc9b52a747b521b4835f9fc626e78",
+      "targetLanguage": "en",
+      "translatedMeaning": "The arches and the flags shall be broken in pieces. The door of the gate shall be full of water before the altar.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "af2625c8a409a72a7d58fb9f2002402113f640b4038cd645a8bcf3b35d8d9e76",
+      "targetLanguage": "en",
+      "translatedMeaning": "The mighty army of the south shall be glad and rejoice; and all who dwell in the gates shall worship the Lord with all his might and with all his might.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "caa12b73509da53da9497fb5e7cdf23f2ff449e55a58210c79b7fd9c08fb05ce",
+      "targetLanguage": "en",
+      "translatedMeaning": "The weapon-wielding flower-shells were thrown into the fire. A copy of the ghostly purification ceremony was made. 8. The Sikhs were seized after the blast and the serpent was taken out of sight. Vasudeva was killed by the cow urine. 9.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "5598df2566bbd14d5b33c5c966fe70fcb90cc1e8f53e6a90c44b6b6ee60200d4",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pradyumna was surrounded by the dead body of Dadi Narayana.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "8203cc6a98f511347b970de0dddfbbd5b696566449d30a97e864aef94085b597",
+      "targetLanguage": "en",
+      "translatedMeaning": "The panchagavya was then added to the pot of ghee.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "2684f9fabf8d2b3c86940c4cd121511241e219eaa3e4986c50ad2632fb013baa",
+      "targetLanguage": "en",
+      "translatedMeaning": "The people of Indradya came to the bath in the tenth day.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "26ef373f92111705f660c4cfec638e489806e9d90e03f13c3062c006278a5ef2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The wine was preserved and sold in vials.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "d30a9bf29fc89fa1c883925cca4294ce13841746f3000d5badc45dd7b61b8f75",
+      "targetLanguage": "en",
+      "translatedMeaning": "Place it on the edge of the mirror and increase the pot.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "7886258394fb0b0eb0c61b09c39baad4a84b7e049296b4e1bb7ecc5ee04f9325",
+      "targetLanguage": "en",
+      "translatedMeaning": "The circumambulation of the house of worship increased and decreased.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "8b11a6e9045ef19759c702b8dd92f70eab6ffffa3a2547d7c64512b074ae38ad",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the temple of Sapancharatna Vastra, Gandhadibhira is seen.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "ae7e5aead288d0cf5295d39b364dcbbf1db9ebe8b83160c45eb8e8dfe474c83e",
+      "targetLanguage": "en",
+      "translatedMeaning": "At the same time, the architecture should be made of earthwork.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "f18988b150fd3ec02fe078c8a901da1bfe98e15f99cb3f5846c59d1ec91f3c2a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Panchamrit waterfall in the Eastern Ghats. Dadi milk, Madhusnoddha waterfall, Satchathurangakam. 19.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "f312dfbb6764ffec7b22d394035d72b461c29f086e7031a5afa67636f0107109",
+      "targetLanguage": "en",
+      "translatedMeaning": "Padmasyamakadurva and Vishnupathini were the singers, and Yavagandha, known as Sthangargha, was the performer.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "9421fd2c08c9049eed4ae0db129f8f5c708d9f179ea29d62f4562d14bf7f6401",
+      "targetLanguage": "en",
+      "translatedMeaning": "Some Siddhartha flowers can be seen grazing the liquid with cloves and cinnamon.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "66a4f2c2b066ba6ede983dfdd727f3646f6bc9b49dbe0b285e487097aa07a858",
+      "targetLanguage": "en",
+      "translatedMeaning": "By the mantra of baptism, the gods were made fivefold.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "9057942677e3372230856ef15561661d7a805faa507f5f4f7475d252bf3be7bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "The water of the pot was poured out, and the water of the table was poured out on the table; and they ate and drank pure wine, and were filled with the fruit of the table.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "3d24ed50b7f35fad37700fc94148f42a363863b6131b96888bb6203f5bafc16d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Don't put on your clothes and put on your clothes; don't put any of your clothes in the water and put your life in the water. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "6e88cb78280853c18904c42f696b602699a870c353548dc6b1598bc54801aa91",
+      "targetLanguage": "en",
+      "translatedMeaning": "The cleanser and the hand and the line are in the east, and the right hand and the right hand and the right hand are in the north.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "37c4e6019d7ea45f24ead3a3434f459a0ec4d1179caf7863dd0c762d5d2c471b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The arghyodaka should be approached and the vaginal seal should be displayed. Take the form of a diya and burn the vagina in a pot. 26. There are five types of arghyodakas to be worn in the pot. The two types are circumambulatory and vascular. 27.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "8e9596a0c281c9105c667fefe459384caca3e7774431f581bb9485534de0768d",
+      "targetLanguage": "en",
+      "translatedMeaning": "Powdered wheat flour in a pan. Powdered rice in pairs. 28.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "ceb982e1769984a13aa2c70aea34c9f7f561c44ae26f9e264dd4a92e8a18727c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The prophets were brought to the ark of the covenant, and they worshiped and worshiped God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "3a468adcf709493cbf7886a17b5e152313b89f5e43f30e61fbb6c16f41b6e813",
+      "targetLanguage": "en",
+      "translatedMeaning": "Place the lid in the middle of the pot and fill it with liquid and place it on the right side.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "b901bfc6eb673de919c3bf6d413888d282eaefbe13b071c8904151afa805c765",
+      "targetLanguage": "en",
+      "translatedMeaning": "Cursed and cursed, he put the heavens on the right, and the earth on the right.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "eccdf4419864774f0590c306cbb4c4c86d44a702c3ce376ecd9dd47486f87309",
+      "targetLanguage": "en",
+      "translatedMeaning": "There is no need for a woman to become pregnant without giving birth to a child.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "fb208b0b36e7bd5f13205427242efa9ad4ac3a98a9ebe66666c419cd516d37d6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Namadis wanted to return to Juhu at the end of the day.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "edaa9a240dddb1e467953064265f4ba88a4edb4e759ff7858bc65f466e037484",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Kunda, Lakshmi is worshipped during the monsoon season. Kundalakshmi is considered to be a natural beauty.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "ef7b014f7e28d33572c1bdb8b61f42992265de5ee5ed824b7f6007cd2a605876",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is the vagina and all the senses and all the energy. The cause of liberation is the emancipation of the Divine. 35. The eastern head is situated at the right arm corner. The north-western corner is at the war zone. 36.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "c92b1d94d429cab9e91ac9cd6c567c0787e2cd9a6dc3d51d15b26153a9bae0a4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The womb is joined to the anus, and the anus to the anus.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "16264cf44e81ba1161fad8059376a1703c37289c91730473f6ed4b7a1cad8fbf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Five hundred and fifty were killed by Pranav from Juhu. The next day, he died in Juhu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "3fdca6daabd4f2542ba674e98ce74351e6eef08814fdcd38b36da584cf0e0dcc",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is to be divided into two parts, the north and the south, and the south and the middle.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "73a8cf1949937ee5836817338cf7dee95f1b3cae151d3133c2e7dbb38d160141",
+      "targetLanguage": "en",
+      "translatedMeaning": "By the way, in the middle of the lotus meditate on Sanskrit. Vaishnava and the seven jis are represented by the Sun. 40.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "fc8c2b971fd807e713534124e76d4f4d50872b8f777a5aa2f60be7c8b300f855",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Moon and the Sun are the same as the Sun and the Sun is the same as the Sun.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "12bcaddfd407bb90d4b56b5b89601c6c37f2563a998ab3002e43a379526db8b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The story of the fiery fire in this great city is thirty-four years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

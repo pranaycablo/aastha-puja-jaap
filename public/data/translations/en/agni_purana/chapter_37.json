@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_37",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "ffde8100d15754eddc118024410c7e56fe0a1e2f1293e898ec2c3f925844377f",
+  "verseCount": 17,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T11:05:56.679607Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "d3ce1b5ec87a02aae7ec7abbe0ff4612957b0c79022258cd0e65a6f7ad2876ab",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Holy Book of the Holy Ascension of All the Gods from the beginning of the fire is a holy booklet. 37.001 The Holy All-Lakshma is the source of all the wealth. 37.001 With the families gathered in the garden of the world. 37.002 I invite you to pray. 37.002 The Book of the World's Creation is a holy booklet. 37.003 The year-worship for the sanctification is fruitful. 37.003 The year-worship of Lord Shiva is holy. 37.004 This Saansthari Puja is dedicated to you. 37.005 The ritual of worshiping Saansvatsarim is performed by you. 37.005 The holy world is immersed in the heavenly abode. 37.006 The year-long prayer of the Sun God in the house is holy. 37.006 The year-long prayer of the Sun God is holy. 37.006",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "131735ca82eb0c731e660c56286074e30090f334fce5719c1e00177248b16278",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the great Puranas, the name of the one who ascended the Mount of Olives was seventy-three years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "137df9c01c82050ada7e198aa5baaf3a9cc97f9d8eaecf5e38b066dce8a823a0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ascend the holy mountain of all the gods with the fountain of fire.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e7aeb8c09d79ab9649844dd4a0f24f44f28b8253390a7786f20f6b9b228ac747",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gather together with your families in the desert.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "c663b811e0d1580a8789376fb3a07790c27d4f5980ab79447bd0134a08e634b6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Let us pray in the presence of the world, and let us sanctify ourselves; and let the year of worship be fruitful for sanctification's sake.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "c55db93048e2889304fe5252e273958a17001d97305c192452bf761d9fa0103e",
+      "targetLanguage": "en",
+      "translatedMeaning": "It is sacred to pray to Lord Shiva at home.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "e8b02e70d8d44483ed72c3918970538ea40c6e497118eb38b9ccf9337222134a",
+      "targetLanguage": "en",
+      "translatedMeaning": "This Samvatsari Puja is offered to you by the Vedas.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "52cfefad6b3554d0c6ef5da249265e2e0e8fdd6793ee69afd5584b435d175077",
+      "targetLanguage": "en",
+      "translatedMeaning": "When Braj was consecrated, the heavenly abode was dissolved.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "b359711e462dc455ae360cfedfd717dc84691f1141d098a96f94168324943154",
+      "targetLanguage": "en",
+      "translatedMeaning": "The year of worship was fruitful for sanctification.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "ccbb371b91c3e6b8aef014195648a7b7e33d49b80364bc96a8df2261b7b4609c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The year of worship is fruitful for sanctification.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "fff1f6f40a686100b8b50f12503d0a05a0e951c8815af48599002f0bf7508a1b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The year of worship is fruitful for sanctification.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "76c15b1f931e01144a342f51363088899a36436a0615a088d272e627b2466811",
+      "targetLanguage": "en",
+      "translatedMeaning": "The year-worship was fruitful for sanctification.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "aed81e48a80059df0c34a2a86509e0475b33cc8876424439a6254148e8e8439b",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will give them a religion that is good for their wealth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "8a360b5e48e7e652bf7abc6d90dd7226f3ac9a0637bcbd381e577635debfbcdf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vidyasanth and the fortunate seers. Vasudevamaya Sutra is a religious text.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "e3ad1d5e6847064817c5a622b1a636e18ad80184730a6a160f4431ff6eeef0e5",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will give them over to the waters of the world, for they are all sinners in the law of the world.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "73d06099ad6d6e244dcc8f47ce941861e25480df1a43b04e1257f2b96a7078b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "I will give them to the next generation. I will give them four human beings on the youngest day.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "ecb48a3f6d3a7aac1f1ddba08143a7d39602f72cfa63d61b1a6f81ccc07da067",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the great Puranas, the name of the one who ascended the Mount of Olives was seventy-three years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

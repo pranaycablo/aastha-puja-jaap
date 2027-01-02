@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_33",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "5e0f1a8cb3cfb513d7e8680803379e653c61c3990fafe4a7b9096f9ef19e0000",
+  "verseCount": 53,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T11:04:31.763008Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "0a7120aa200b695a09be932b25752a881a63637b72552815f23e4b8dc20e690a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The annual puja is performed to mark the holy ascension to the fire.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "a33f7b2a78f6762549ff5525995feee90669267a43683f88aa9ff78602b378bf",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shriya Gauri and Ganesha's Saraswati and the cave.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "e89ef75130646836f6ec2ff9bb8fa286286217ed9600450664d7b10d09e16770",
+      "targetLanguage": "en",
+      "translatedMeaning": "The date of the consecration of a devotee of Shiva to his deity is from the Brahmanasadvitya legend.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "00bb5640fc5db935043bb5298f01956240551a58a04615d92cb1a2c9f4a49fa9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The same rule applies to climbing if there are separate mantras.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "287f76ad8374d18656535180be872c8ef70b0bc21c7d15d3a7db128420e21691",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sutra made by a Brahmin is therefore Sanskrit. It is sacred to do so by tripling it three times.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "8b787a81c054e6558fe48ed30b70c94d4ba1608a85c3efe4b5fde532737f7c86",
+      "targetLanguage": "en",
+      "translatedMeaning": "The eighth and the last day of the week is the fourth day of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the week of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month of the month.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "0e743b5838072290dee28cbbccbda247f45c3ca12ff01bf7e15739b8527118c7",
+      "targetLanguage": "en",
+      "translatedMeaning": "I do what is holy in the sight of God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "4654b0541e2f808be752abf3c15b755c7c2863f911d7b7049de8d658d4e6ec6f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Prayer and supplication followed, and Gayatri was bound.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "31ac4b6a2c172d5b20cccde31009505f1adda1643cb3b8a4df502aa4852270eb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Tanno was inspired by Vishnu and was made into a god.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "81f0d4f39afe6c5863d5fe250e63559d838422283aa3b8d3ef163e5fb51236e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Padanta Vanmala is about three-fourths of the size of a mala, or twice the size of a mala.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "e5c80bedf50f45537c4dc7c6025c02b39bb11e461214dc62404693db2d6fcf89",
+      "targetLanguage": "en",
+      "translatedMeaning": "The cornice is enchanted by a saffron leaf. The mandala is sacred in only one cycle.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "2f2c7a3394e6948ec239e9fdda3c87e8286156207243da3e296c71167c82734f",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are twenty-seven sutras of the Self in the scriptures of the Father and of the teachers of the law.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "1342fb8dca104d0fe64c760a893455c2441e5cc52c3df83f89da02099ae49b1b",
+      "targetLanguage": "en",
+      "translatedMeaning": "I have found twelve books and a fragrance in the Holy Scriptures.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "75c5339ab20ab253812f535bf902e7d03256421f537d394a9806ca7e1c7b79b6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Or two hundred and thirty-four years old, and four hundred and sixty-two years old, and four hundred and thirty-four years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "81bad1fe826e3d6a0b07690362da84cb74b93f489a9a3739c748e2adbf893bf2",
+      "targetLanguage": "en",
+      "translatedMeaning": "At least two or twelve texts may be sacred.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "a182b578910a079dc641e7a07dc7cb1c348acf13dfc24884c934e3f948a5aa17",
+      "targetLanguage": "en",
+      "translatedMeaning": "The pedestal of the pedestal and the penis are in the Kundaka. As the Sutra gland is known in Vaishnavism, 16.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "3572d8d95f5ab473e1aac7b66a14c833f9e29706fc5dc2bd399fc57ef8a81bd9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The sutras are tripartite with the seventeenth sutras.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "f193fc2dbbe2a82ccdca5997cf28caa1880a3fbebd8adb47e70f2e699b522a6b",
+      "targetLanguage": "en",
+      "translatedMeaning": "On the eleventh day of the month of Ramzan, the Lord appeared to Hari in the temple.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "f1c65ab1400815ba08b130cb44ca44390da3f663eae160bf039ab5fc232a7d97",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sacrifice should be offered to the whole family on the floor.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "9c75463b67ff438f8b523df57ad0e05942099485d400fec2b2e29c6bb838ce59",
+      "targetLanguage": "en",
+      "translatedMeaning": "The flow of water from the south to the south and the Ganges to the Yamuna and the Shankhapadmanidhi Puja.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "11cbd32334c30fa291eee0c61149843b866eee9b137c026e324a68256c2d27b4",
+      "targetLanguage": "en",
+      "translatedMeaning": "In Sarangayati, the ghosts are purified and purified. 20. Ohhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "1748c46fe2cde576fc77cd75c1b867f53b975786a2bcbc6bbe226ab4e5a07589",
+      "targetLanguage": "en",
+      "translatedMeaning": "Remember that the feet are in the middle of the rainbow. Only the purest juice is collected by the propitiation. Only the form of the rasam is worshipped gradually.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "f7bf9adbc7466770ae756ed3c9ad834affade6e5c64707df5c05b49c168ba5f2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ohhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "9cc82f4f57d1a02b70a2e73a9dfc8807d7585a993f9198132b0d997bdc4d5f9a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The quadruple and the quadruple are pure and equal in form and form.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "61f27a469940d15ec1d46543144f1e27b9aedf1112fe3ac78eec9facbae71484",
+      "targetLanguage": "en",
+      "translatedMeaning": "Om Hooram, Phat Hooram, Putnamantra Samharaami Namah. Hooram, Phat Hooram, Tapamantra Samharaami Namah. Om Hooram, Phat Hooram, Tapamantana Samharaami Namah. The triple stroke is a blood clot in the middle of the navel. The swastika is drawn. 25.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "cb5d290e9bbba9465ad29522ab4140533070019c4296c40e932a20d4f72e0a56",
+      "targetLanguage": "en",
+      "translatedMeaning": "Don't touch the war that is going on with you. Oh, my God, I will fight only when I touch you. Oh, my God, I will fight only when I hear you. I will fight only when I hear you.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "88dbedbef0519e9ba2aa7596bcabf3e063e8130e4d18a51c4d86e3d2898bdd2f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The double-edged sword was used to fight for attention. Only the touch could be combined with the words.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "e069814b167dfd47aea96fc67f28469cbd2ef5f65c06136bce414f82fc914237",
+      "targetLanguage": "en",
+      "translatedMeaning": "Oh, my goodness, I will not leave you alone. I will not leave you alone. I will not leave you alone. I will not leave you alone.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "e7cc01b9f498ece7da68d827ac298d19e867d46a2ae465d84776aa062ab43da6",
+      "targetLanguage": "en",
+      "translatedMeaning": "Kuri Dev, the exploitative warrior, went on to learn to meditate and walk on dry art.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "027cba16e0411e1e8af26dad05a40b7e1b954b53ee1aa8b58afd358267523fa8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seed that was sown, the seed that was sown, became a flame. The body was dissolved in the Brahma-Randhra-Dvini. 30.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "f77b7fde3c2d6dbcdbcba6be7cc6bee131d9e71a66f369a2a4c8b7c8306de4d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "When the drop was darkened, it burned up and became a living being.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "2011a21316fb1436f2c2b4c7c9cad977d68380f5ba0f88a11453ff324d951d90",
+      "targetLanguage": "en",
+      "translatedMeaning": "After trusting the body, the man made a sacrifice to the body.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "e7128fd548c08de58b7119bf2e73ea2516547baf02b8f20032914f6514c46e36",
+      "targetLanguage": "en",
+      "translatedMeaning": "With the original mantra, the Devas were liberated from the bondage. Welcome to the presence of Devadeva.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "1f1ff70bcea5439de5521055f5358d6a2fa0d8d23bbb0f19c9d865c014c019db",
+      "targetLanguage": "en",
+      "translatedMeaning": "At home, the mani worshipped for the right reason.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "85cb38621e34687166e99bb053fa6b6dafc31d95392fb0d2b2da9614a4c3151f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Adharma and Adharma were the main leaders in the middle and in the middle, and Padma and Maya were the main leaders in the Sattva and Sattva schools.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "ff1dff687fca05f6319329807add72b988ba426bfed7c4dcc403674e264aa7f7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The solar system of time is the king of birds.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "73505646cbb6387f071f7f85225053d48263bf26666f984fdfb67adc2202b2e2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Gana Saraswati worshipped Narada and Nalakubara. Gurugarupaduka followed by Guru Paduka.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "1cb5fbc349e93389377fa805347d1d9e6801193fa518bc8c3dbeb78b3d2cb117",
+      "targetLanguage": "en",
+      "translatedMeaning": "Laxmi and Saraswati are the energies of love, fame, and peace.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "4f68392e926f95553b92dd833592b0d62630f8e9b94452506bce41562c840633",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pus ̣ t ̣ ha ̄ s ́ t ̣ u ̄ s ́ t ̣ ri ̄ rma ̄ ̄ hain ̣ d ̣ a ̄ ya ̄ i ̄ i ̄ i ̄ hara ̄ i ̄. The Dhr ̣ t ̣ i ̄ was founded by S ́ ri ̄ ri ̄ ri ̄ tikanta ̄ ya ̄.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "6897c29234bf0459db18171af409df73fb89ef77bdd342ddf67c80d05e3acb12",
+      "targetLanguage": "en",
+      "translatedMeaning": "Reach out to the east, asking to be turned away.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "c26633ec3039cde111cea5c4877f8c6e30d48a89d8814a0ff1e557dd7d7e749f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Oh, the terror, the terror, the heart, the head, and the head again.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "b56a76871b8c6dacba33def4d6fd1b6f118b76e641a7d5e138d928f31fda5bdf",
+      "targetLanguage": "en",
+      "translatedMeaning": "The defence was destroyed and destroyed and the armour was bowed down.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "acbaefdc9caf3d158a30cfb0dd0a82ee40f9652557b3b20842d4243e8d627f72",
+      "targetLanguage": "en",
+      "translatedMeaning": "The idol should be enveloped in the sun by pre-existing skills. Vasudeva is the one who prevents contact with Pradyumna and Pradyumna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "f8e874ca58ec5a803e96e8e38203f9a29b6c79dc9de8c8ec23e8886e301f1561",
+      "targetLanguage": "en",
+      "translatedMeaning": "The idol of Sridhrittiratikanta in the fire was green.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "573d827e49a116fce7f08c646da24f98a98413e52362b3a42607624acefa4e30",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shringla, the buffalo, the goat, and the forest, and the rainbow, and the rainbow, which flowed from the south-west.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "f9cd144dc5d934a748a54c7966de16119677e4edb5fa6e58e83c3aea31293962",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the middle of the center of the universe came out the armor. The eighty-eight-year-old male and female monkey fell. 46. The deer, the four-year-old bull, laughed loudly.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "9762f9c70af2b79d24d6284a9aa9b5960ce574b35a493e2166c39006f4013bf0",
+      "targetLanguage": "en",
+      "translatedMeaning": "The priest came out of the gate and offered a sacrifice to Hari. Namo offered a sacrifice to the gods of Vishnu on the altar.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "844dd4ec2c114510783c4af510dec553c39002a6a312ea01e6c19825979caa2b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishwa came to the north-east in the spirit of Vishwa.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "41b8e320a5c5320eaf702cf3e8ce6b9d123bba609450bc4911703326fb663b69",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the full fruitful performance of the annual Kirtachari, observe the holy Ascension of Om Namah.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "e2d48c4cd58c9c17a409a82b9175947075eec46ed534d646eea9371713d1391a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The day of fasting is observed by Kuriadvai in the name of God.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "2a45f49fd2f7a437042c3e5b3be0854198d5ddeabfe5925ccc4fb30963f954bc",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do not be angry, all of you. Today is the Day of the Last Supper.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "ff7abed68c2497676d66437f4a9215d9a0dd1866782e2ade076a6428c631bb94",
+      "targetLanguage": "en",
+      "translatedMeaning": "Those who do not have the strength to do so, observe a fast and worship S ́ ri ̄ karannya ̄ tya ̄, praising and praising Him, and praying to S ́ ri ̄ ri ̄ S ́ ri ̄ ra ̄ i ̄ for the bliss of the three worlds.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "335f00e9aad82f759a2f65c43401b6b37d381c4852754b7fde74fdbcc22aab3b",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Mahapuranas, the name Sridhar Nitya Poojakathan is derived from the Tri-Strinks in the sacred ascent of the Agni.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
