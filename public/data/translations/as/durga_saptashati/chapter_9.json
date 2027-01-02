@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_9",
+  "targetLanguage": "as",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "b712a57f5f477b1f13831b94e1a719507826616344ba9c6f1f68272a6429baac",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:27:14.437107Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "fb7053917106072037764f15e84a1afdb1aa66216347824bce02139ca8be9583",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভগৱান শিৱই ক'লেঃ হে দেৱী! শুনক, মই সৰ্বশ্ৰেষ্ঠ কুঞ্জীকা স্তুতিগীতৰ প্ৰচাৰ কৰোঁ, যি মন্ত্ৰৰ প্ৰভাৱে চণ্ডীৰ জপ সিদ্ধ আৰু সৰ্বশ্ৰেষ্ঠ ফলপ্ৰসূ কৰি তোলে।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "0f0a6a91fdf92ab9bb7902d3844f17bbb51bf8873f5c502c6839b9a8037f29f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "ইয়াৰ প্ৰভাৱে অস্ত্ৰ-শস্ত্ৰ, আৰ্গলা, কিল, ৰহস্য, শ্লোক, ধ্যান, বিশ্বাস বা আনকি বাহ্যিক প্ৰাৰ্থনাৰ প্ৰয়োজনীয়তা এৰি নাযায়; ই নিজেই সম্পূৰ্ণ বুলি প্ৰমাণিত হয়।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4a96e11aa8001d02b57e83a43cda9b8538b612dddb3942514bd35948e37c071a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "কেৱল কুঞ্জীকা স্তুতিগীতৰ পাঠই সম্পূৰ্ণ দুৰ্গা সপ্তশতীৰ ফল প্ৰদান কৰে। হে দেৱী! ই অতি গোপনীয় আৰু দেৱতাসকলৰ বাবেও বিৰল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "5bb9c60efe45901aced5f0b58e89ad9709c7d7c495b65377e67d912de72c3496",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "এইটো নিখুঁত নৱৰ্ণ বীজ মন্ত্ৰ। মা চামুণ্ডাৰ এই উজ্জ্বলতম মহা মন্ত্ৰটোৱে সন্ধানকাৰীৰ জীৱনৰ সকলো অন্ধকাৰ আঁতৰাই আত্ম-উপলব্ধি আৰু বিজয় প্ৰদান কৰে।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "8529bd7dd98c1b6d5176ae705ab67539b6b56ff16599432e219feee20a7178f0",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰুদ্ৰ ৰূপিনী মাকলৈ নমস্কাৰ, মধু-কিতাভ ধ্বংস কৰা, মহিষাসুৰক প্ৰশংসা কৰা, আৰু শুম্বা-নিশুম্ব ধ্বংস কৰা হে মহাদেৱী! মোৰ এই জপটো প্ৰমাণ কৰক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

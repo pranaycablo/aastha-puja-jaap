@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "as",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fb74a6ca898487f7b64a0630b5533f25477a30f2ddc4957a9162ef430a83112a",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:51.649242Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁৰ সৈন্যবাহিনী কাটি পেলোৱা দেখি মহাধাইত্য সেনাপতি চিক্ষুৰ অতি ক্ৰুদ্ধ হৈ ভগৱতী জগদম্বৰ সৈতে যুদ্ধ কৰিবলৈ দৌৰি গৈছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁ দেৱীৰ ওপৰত তীক্ষ্ণ তীৰ নিক্ষেপ কৰিছিল; কিন্তু প্ৰমেশ্বৰী দুৰ্গাই খেলৰ সময়ত তেওঁৰ তীৰেৰে তেওঁৰ সকলো তীৰ কাটি দিছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "তাৰ পিছত দেৱতাসকলৰ প্ৰভাৱ, মহাভাৱশালী মহিষাসুৰে ক্ৰুদ্ধ হৈ তেওঁৰ মায়াৰ সৈতে সিংহ, হাতী আৰু ভেড়াৰ ৰূপ সলনি কৰি যুদ্ধ কৰিবলৈ আৰম্ভ কৰিছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "তাৰ পিছত ভগৱতীয়ে তেওঁক তেওঁৰ ফাঁচত বান্ধি মাটিত পেলাই দিছিল, তেওঁৰ ডিঙিৰ ওপৰত তেওঁৰ পবিত্ৰ ভৰি ৰাখিছিল আৰু তেওঁক ত্ৰিশুলৰে আঘাত কৰিছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "মহিষাসুৰক হত্যা কৰাৰ ফলত সমগ্ৰ দৈত্য সেনাবাহিনীটোৱে উৎপীড়ন কৰি ধ্বংস কৰিছিল, আৰু সকলো দেৱতা আৰু ঋষি-মুনি চূড়ান্ত আনন্দত নিমজ্জিত হৈছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

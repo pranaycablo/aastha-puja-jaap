@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_2",
+  "targetLanguage": "as",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9e40a8f6f2f936775eda86b0dbf60e7939ab0840f896e8b52d5a65c852b748b1",
+  "verseCount": 7,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:26.751519Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "41ec32f433aff76a9f2041fd6be80da6b1cff645512ba432121dc23f29f1c667",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "জয়ন্তী, মঙ্গল, কালী, ভদ্রকালী, কপালিনী, দুৰ্গা, ক্ষমা, শিৱ, ধাত্ৰী, সাৱাহ আৰু স্বধা-এই পবিত্ৰ নামেৰে পূজা কৰা হে ভগৱতী! আপোনাক মোৰ বাৰে বাৰে অভিবাদন জনাইছো।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "3c1c5f9b40992bb5e3ad10016104bcecef3ef096aa3b6e26422e776efd3eca80",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "হে দেৱী চামুণ্ডে! হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে হে",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2e0d24b09aa058c4c3b568ab0fb5a13341cbc643c38b9e526e5c1463b092a91f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "মধু আৰু কেটভ ধ্বংস কৰা আৰু ব্ৰহ্মাৰ প্ৰতি আশীৰ্বাদ প্ৰদান কৰা হে দেৱী, মোক আত্ম-সৌন্দৰ্য দিয়ক, বিজয় দিয়ক, কৃতিত্ব দিয়ক আৰু মোৰ ক্ৰুদ্ধ শত্ৰুসকলক ধ্বংস কৰক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fe888db59ad280cde5e1780047b0f335f45175e296364c0ced3f62e663e428f7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "মহাশিশুৰক হত্যা কৰা আৰু ভক্তসকলক সৰ্বশ্ৰেষ্ঠ সুখ প্ৰদান কৰা মাতৃ, মোক ৰূপ দিয়ক, বিজয় দিয়ক, প্ৰশংসা কৰক আৰু শত্ৰুসকলক ধ্বংস কৰক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4850b16456609fc949a3eb07d296f5c2e5fde8f422de256dba7d9e44e6ca6caf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "ৰক্তবীজক হত্যা কৰা আৰু চান্দ-মুণ্ডক হত্যা কৰা দেৱী চণ্ডিকে, মোক ৰূপ, বিজয় আৰু কৃতিত্ব দিয়ক আৰু দানৱ প্ৰৱণতাৰ সমাপ্তি কৰক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "383968a45ab93d26a1d5dbc01a517206112c4ef245934050daea2aa233553725",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "শুম্বু, নিশুম্বু আৰু ধূমৰোচনৰ প্ৰদৰ্শন কৰা হে পৰশক্তি! মোক ৰূপ, বিজয় আৰু যশ দিয়ক আৰু সকলো বাধা দূৰ কৰক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "08551301315a5aee50be39397a370c204a6fafe00ec4d557030c631a2ffdd92b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "হে মাতৃ, মোক সৰ্বশ্ৰেষ্ঠ আশীৰ্বাদ দিয়ক, উত্তম স্বাস্থ্য দিয়ক, সৰ্বশ্ৰেষ্ঠ আধ্যাত্মিক সুখ দিয়ক; ৰূপ দিয়ক, বিজয় দিয়ক, প্ৰশংসা কৰক আৰু শত্ৰুসকলক ধ্বংস কৰক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

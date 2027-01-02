@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_1",
+  "targetLanguage": "as",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "e949076b52fce374b5e60bdc7ad248b90a3dbeeba7b628f6c737d79f90248cc7",
+  "verseCount": 9,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:43.468931Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c43cf02793ca488ac9954001b460a71ecb497df4bb56a07e5705075d74c8991c",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "শ্ৰী চণ্ডী হৈছে অস্ত্ৰৰ ব্ৰহ্মা ঋষি, অনুস্তুপ ছন্দ হৈছে চামুণ্ডা দেৱী। শ্ৰী জগদম্বৰ আনন্দৰ বাবে অস্ত্ৰ পাঠ কৰা হয়। ভগৱতী চণ্ডিকাক শ্ৰেষ্ঠ অভিবাদন জনোৱা হয়।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "92963cfff6521c506cdd09f6005bc2710b60102714a5adf5be95ca28c7ff4582",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "মাৰ্কাণ্ডেজীয়ে সুধিলেঃ হে দাদা, মোক কোৱা, পৃথিৱীৰ আটাইতকৈ গোপনীয় আৰু সকলো ধৰণৰ মানুহৰ সুৰক্ষাৰ সঁজুলি, আৰু আপুনি কাকো কোৱা নাই।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d798c708ae9b173a8bf371bb10e4c86c482fcf49dc9091e516bf1eaf9df76118",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "ব্ৰহ্মা জীয়ে ক'লেঃ হে ভাইপ্ৰা! হে মহান! সকলো প্ৰাণীক সহায় কৰা দেৱীৰ সৰ্বশ্ৰেষ্ঠ পবিত্ৰ আৰু গোপনীয় অস্ত্ৰ-শস্ত্ৰ আছে, তেওঁক আন্তৰিকতাৰে শুনক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e4604ad40e960d102698b8673e8eaa3d8aa53a8f9dddd1fa502de0fecb95c67e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "নৱদুৰ্গসমূহৰ ভিতৰত প্ৰথম প্ৰকাৰ হৈছে মা শৈলপুত্ৰী, দ্বিতীয় ব্ৰহ্মচাৰ্ণী, তৃতীয় চন্দ্ৰ ঘণ্টা, আৰু চতুৰ্থ প্ৰকাৰ হৈছে মা কুশমাণ্ডা।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1416ea0cfd024854293df4968ee7c8de169cc33f0996cf3185eeac988df276dd",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "পঞ্চম প্ৰকাৰ হৈছে মা স্কন্দমাতা, ষষ্ঠ কাটয়ানী, সপ্তম কালৰাত্ৰি, আৰু অষ্টম প্ৰকাৰ হৈছে মা মহাগৌৰী।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6db49dbff389c63b97e2ff062f742a2f3eb282ad91206bc107d54d44efa22b11",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "নৱম প্ৰকাৰটো হৈছে মা সিদ্ধিদাত্ৰী। এই নটা ঐশ্বৰিক প্ৰকাৰক নৱদুৰ্গা বুলি জনা যায়, যিবোৰ ব্ৰহ্মাৰ দ্বাৰা নিজেই ৰচনা কৰা হৈছে।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "cb9605a476bced901091149dd2639efe96f56f522d9a7219d8e835248e7a56e7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "যিজনে জুইৰ দ্বাৰা আগুৰি আছে, যুদ্ধক্ষেত্ৰত শত্ৰুৰ মাজত আবদ্ধ হৈ আছে, বা ভয়ংকৰ সংকটত আতংকিত হৈ দেৱীৰ আশ্ৰয়লৈ আহিছে -",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "08c514d80cc101c79cdb4275a3023ac5b495a3451d4145c5bd7be0792c5f30f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "তেওঁৰ যুদ্ধ বা সংকটত কেতিয়াও বেয়া একো নহয়; তেওঁৰ জীৱনত কোনো দুৰ্যোগ, শোক, দুখ বা ভয় নাই।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "89a85a7bcd7cc6a87b81b344e5c21f1b1fdf01185535f1da98cc29f2e558254a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "জয়াই আগৰ পৰা, বিজয়ে পিছফালৰ পৰা, নাৰায়ণীৰ মূৰত, আৰু ভগৱতী চণ্ডিকাই মোৰ সমগ্ৰ শৰীৰৰ সকলো অংগক চিৰদিন ৰক্ষা কৰক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

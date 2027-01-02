@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_5",
+  "targetLanguage": "as",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "dfb1b245fa15b30f3ff629481036e86275a0e230faa40e0826b6cddb320f3622",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:45.713351Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "631c955579ad732f2f701da76d4e2c8b54608ab7add730aa5e964f4ec5cc50c6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "পূৰ্বতে দেৱতা আৰু অসুৰসকলৰ মাজত গোটেই এশ বছৰ ধৰি তীব্ৰ সংঘৰ্ষ হৈছিল, যাৰ ভিতৰত আছিল অসুৰসকলৰ ৰজা মহিষাসুৰ আৰু দেৱতাসকলৰ প্ৰভু ইন্দ্ৰ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "4e51d28266904aa2f2110b7e3e7bcebce164a7b2d92057232546561b9603600e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "তাৰ পিছত মহিষাসুৰৰ অত্যাচাৰৰ কথা শুনি ভগৱান বিষ্ণু, ব্ৰহ্মা আৰু দেৱধিৱ শিৱৰ মুখৰ পৰা এক অতি প্ৰচণ্ড ঐশ্বৰিক উজ্জ্বলতা প্ৰকাশ পাইছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d74b9ecd77113da31f3b4e4faa48068326354a79c8061424f3417f18c608f349",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "আৰু ইন্দ্ৰই আন সকলো দেৱতাৰ শৰীৰৰ পৰাও ঐশ্বৰিক উজ্জ্বলতা প্ৰকাশ কৰিছিল আৰু এটা স্থানত একত্ৰিত হৈছিল আৰু একত্ৰিত হৈছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "f4cfba259b4635f3a9c76e2888565d7fb577ceab30a7d1bd10f4898ed0ca9471",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "সকলো দেৱতাৰ শৰীৰৰ পৰা উদ্ভৱ হোৱা সেই অতুলনীয় তেজ এটা স্থানত একত্ৰিত হৈ এক সৰ্বশ্ৰেষ্ঠ সুন্দৰী নাৰী (দেৱী) হৈ পৰিছিল, যাৰ প্ৰভাৱে তিনিওজন লোকক আলোকিত কৰিছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ef13dc7ab6a0a6894156d25a8f32192e29e615d2533d159363f4ce8bc855e1bf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "ভগৱান শিৱই তেওঁক তেওঁৰ ত্ৰিশূল প্ৰদান কৰিছিল, বিষ্ণুই সুদৰ্শন চক্ৰ প্ৰদান কৰিছিল, বৰুণই শংখ প্ৰদান কৰিছিল আৰু অগ্নিদেৱে ঐশ্বৰিক শক্তি প্ৰদান কৰিছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

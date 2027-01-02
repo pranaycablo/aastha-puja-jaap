@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_4",
+  "targetLanguage": "as",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a18ac826eb42b01fcf83bd82fbe810f43f857e2da6e40ce86591dbacac9e0fca",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:37.928046Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "64cb0ad2b17e9f04fca0766b553491831fc17c5b98fbbcfc37c6e36e0e22f302",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "মাৰ্কাণ্ডেজাই কৈছিলঃ অষ্টম মনু বুলি কোৱা সূৰ্যপুত্র সাৱৰ্ণীৰ উৎপত্তিৰ পবিত্ৰ কাহিনীটো মোক বিশদভাৱে শুনক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "925a6cb3864b6062d894c8bb4a08494d9fa833e7cfa324740a814ef83fc098a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "মহামায়া ভগৱতীৰ অসীম অনুগ্ৰহৰ দ্বাৰা তেওঁ কেনেকৈ মহাভাগ সাৱৰ্ণী মানৱন্তৰৰ অধিপতি হৈছিল তাৰ ঐশ্বৰিক ইতিহাস শুনক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2f13eac69bcd2297f05eae2cd045dc2971eec92a96361b9a079899a5dd371973",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "পূৰ্বতে স্বৰোচিছ মানৱন্তৰত চৈত্ৰ ৰাজবংশৰ ৰজা সুৰথ নামৰ চক্ৰবৰ্তী সম্ৰাটে সমগ্ৰ পৃথিৱীত শাসন কৰিছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "0205907f76a9a091b97516f92581b59723fc27a01d0e11781706000192956ebb",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "সেই ৰজাসকলে তেওঁলোকৰ প্ৰজাসকলক তেওঁলোকৰ আন পুত্ৰৰ দৰে ধৰ্মীয়ভাৱে অনুসৰণ কৰিছিল; কিন্তু দুষ্ট শত্ৰুসকলে তেওঁলোকৰ ৰাজ্য আক্ৰমণ কৰিছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "b35fb1b3a533182325bcebaf91fec84986d7b7b46d715a68986610eee7c0ce7d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "as",
+      "translatedMeaning": "তাৰ পিছত ৰজা সুৰথ আৰু সমাধি নামৰ বৈষ্ণৱ দুয়োজনেই শোকাহত হৈ মেধা মুনিৰ পবিত্ৰ আশ্ৰমত আশ্ৰয় ল \"বলৈ উপস্থিত হৈছিল।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
