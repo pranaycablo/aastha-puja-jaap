@@ -13,7 +13,7 @@ export function scrollToTop(container?: HTMLElement | null): void {
     const scroller = container ?? document.querySelector<HTMLElement>(
       '.aastha-canvas-bg > main > div[aria-hidden="false"]'
     );
-    if (scroller) scroller.scrollTop = 0;
+    if (scroller && scroller.scrollTop !== 0) scroller.scrollTop = 0;
   } catch (e) {
     // Graceful fallback
   }

@@ -1445,7 +1445,7 @@ export const App: React.FC = () => {
 
           {/* TAB 3: Mantra Information, Asan Vidhi, Samay, Niyam & Siddhi Margdarshan */}
           {activeTab === 'guide' && (
-            <div className="w-full">
+            <div className="w-full" aria-hidden="false">
               <MantraGuidePage
                 mantra={currentMantra}
                 userProfile={userProfile}

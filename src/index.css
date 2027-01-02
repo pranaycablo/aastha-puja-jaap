@@ -465,15 +465,10 @@ html.large-text-mode {
 
 /* Keep tap feedback, avoid full-page opacity layers & expensive blur passes on touch WebViews. */
 @media (pointer: coarse) {
-  #root .animate-fadeIn, #root .animate-pulse, #root .animate-bounce {
+  #root .animate-fadeIn, #root .animate-pulse, #root .animate-bounce, #root .animate-ping {
     animation: none !important;
   }
-  #root .backdrop-blur-xs,
-  #root .backdrop-blur-sm,
-  #root .backdrop-blur,
-  #root .backdrop-blur-md,
-  #root .backdrop-blur-lg,
-  #root .backdrop-blur-xl {
+  #root [class*="backdrop-blur"] {
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
   }
@@ -486,7 +481,11 @@ html.large-text-mode {
 /* Only defer self-contained cards, never modal ancestors. */
 @media (pointer: coarse) {
   .aastha-deferred-card { content-visibility: auto; contain-intrinsic-size: auto 280px; }
-  .aastha-chrome-bottom { transform: translateZ(0); }
+  .aastha-chrome-top,
+  .aastha-chrome-bottom {
+    transform: translateZ(0);
+    background: #C8460C;
+  }
 }
 
 /* Keep the page background independent of document height on mobile.
@@ -510,14 +509,31 @@ html.large-text-mode {
   /* The selected icon and underline provide feedback on activation.
      Avoid a separate full WebView draw for the transient pressed state. */
   #root nav.aastha-chrome-bottom button { -webkit-tap-highlight-color: transparent; }
-  #root main .aastha-card { box-shadow: none; }
+  #root .aastha-chrome-top,
+  #root .aastha-chrome-bottom,
+  #root .aastha-chrome-bottom [class*="shadow-"],
+  #root .aastha-chrome-top [class*="shadow-"],
+  #root main .aastha-card,
+  #root main .aastha-btn-primary,
+  #root main .shadow-xs,
+  #root main .shadow-2xs {
+    box-shadow: none;
+  }
+  #root nav.aastha-chrome-bottom [class*="shadow-"]:not(:focus-visible) {
+    --tw-shadow: 0 0 transparent;
+  }
   #root main [class*="shadow-"]:not(:focus-visible) {
     --tw-shadow: 0 0 transparent;
+  }
+  #root main [class*="ring-"]:not(:focus-visible) {
+    --tw-ring-shadow: 0 0 #0000;
   }
   #root main [class*="drop-shadow-"] { filter: none; }
 }
 
 /* Keep the same scroll viewport and layer bounds when switching tabs.
+   Use opaque z-index occlusion instead of opacity:0 + will-change scroll layers
+   so Skia/WebView avoids full-viewport layer blending and tile thrashing.
    Do not transform the wrapper: fixed dialogs must stay viewport-relative. */
 .aastha-canvas-bg > main {
   position: relative;
@@ -529,24 +545,14 @@ html.large-text-mode {
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior-y: contain;
-  will-change: opacity;
-}
-.aastha-inactive-tab {
-  opacity: 0;
+  background-color: var(--aastha-canvas, #fffbf5);
+  z-index: 0;
   pointer-events: none;
 }
-/* Give mobile WebView an opaque scroll layer so the entire canvas
-   underneath need not be blended on every tab switch. */
-@media (pointer: coarse) {
-  .aastha-canvas-bg > main > div[aria-hidden] {
-    background-color: #fffbf5;
-  }
-  /* Keep each scrolling surface independent of its neighbouring tabs. */
-  .aastha-canvas-bg > main > div[aria-hidden] {
-    will-change: scroll-position, opacity;
-    isolation: isolate;
-  }
-  .aastha-canvas-bg > main > div[aria-hidden] .aastha-deferred-card {
-    contain: layout paint style;
-  }
+.aastha-canvas-bg > main > div[aria-hidden="false"] {
+  z-index: 2;
+  pointer-events: auto;
+}
+.aastha-inactive-tab {
+  pointer-events: none;
 }
