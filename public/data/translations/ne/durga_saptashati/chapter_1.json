@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_1",
+  "targetLanguage": "ne",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "e949076b52fce374b5e60bdc7ad248b90a3dbeeba7b628f6c737d79f90248cc7",
+  "verseCount": 9,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:29.563679Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c43cf02793ca488ac9954001b460a71ecb497df4bb56a07e5705075d74c8991c",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "श्री चण्डी कवचका ब्रह्मा ऋषि हुन्, अनुस्तुप छन्द हुन्, चामुन्डा देवी हुन्। श्री जगदम्बाको खुसीका लागि कवच पाठ प्रयोग गरिन्छ। देवी चण्डिकालाई अभिवादन।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "92963cfff6521c506cdd09f6005bc2710b60102714a5adf5be95ca28c7ff4582",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "मार्कण्डेयले सोधेः हे हजुरबुबा, मलाई भन्नुहोस् कि संसारमा सबैभन्दा गोप्य र मानिसहरूको रक्षा गर्ने माध्यम हो, र तपाईंले कसैलाई भन्नुभएको छैन।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d798c708ae9b173a8bf371bb10e4c86c482fcf49dc9091e516bf1eaf9df76118",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "ब्रह्माजीले भनेः हे विप्रा! हे महान मनु! सबै प्राणीहरूलाई धन्यवाद दिने देवीको परम पवित्र र गोप्य कवच अवस्थित छ, उसलाई आदरपूर्वक सुन्नुहोस्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e4604ad40e960d102698b8673e8eaa3d8aa53a8f9dddd1fa502de0fecb95c67e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "नवदुर्गहरूमा पहिलो रूप आमा शैलपुत्री, दोस्रो ब्रह्मचारिणी, तेस्रो चन्द्रघन्टा र चौथो रूप आमा कुशमण्डा हुन्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1416ea0cfd024854293df4968ee7c8de169cc33f0996cf3185eeac988df276dd",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "पाँचौँ रूप आमा स्कन्दमाता, छैटौँ कत्यायनी, सातौँ कालरात्रि र आठौँ रूप आमा महागौरी हुन्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6db49dbff389c63b97e2ff062f742a2f3eb282ad91206bc107d54d44efa22b11",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "नवौँ रूप आमा सिद्धिदात्री हो। यी नौ दिव्य रूपहरू नवदुर्गा भनेर चिनिन्छन्, जसलाई ब्रह्मा आफैले गाएका हुन्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "cb9605a476bced901091149dd2639efe96f56f522d9a7219d8e835248e7a56e7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "आगोले घेरिएको, युद्धभूमिमा शत्रुहरू बिच फसेको, वा गम्भीर सङ्कटमा डराएर देवीको शरणमा आउने मानिस -",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "08c514d80cc101c79cdb4275a3023ac5b495a3451d4145c5bd7be0792c5f30f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "उनको युद्ध वा सङ्कटमा कहिल्यै नराम्रो केही हुँदैन; उनको जीवनमा कुनै विपत्ति, दुःख, दुःख वा डर बाँकी हुँदैन।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "89a85a7bcd7cc6a87b81b344e5c21f1b1fdf01185535f1da98cc29f2e558254a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "जयाले अगाडिबाट, विजयले पछाडिबाट, नारायणीको टाउकोबाट, र देवी चण्डिकाले मेरो सम्पूर्ण शरीरका सबै अङ्गहरूको निरन्तर रक्षा गर्नुहोस्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

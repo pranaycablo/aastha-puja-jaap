@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "ne",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fb74a6ca898487f7b64a0630b5533f25477a30f2ddc4957a9162ef430a83112a",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:44.193955Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "आफ्नो सेना काटिएको देखेर, महादात्य सेनापति चिक्सुर अत्यन्त क्रोधित भए र देवी जगदम्बासँग लड्न दौडे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "उनले देवीमाथि तीखो बाणहरू वर्षा गरे; तर परमेश्वर दुर्गाले खेलका क्रममा आफ्ना सबै बाणहरू आफ्ना बाणहरूले काटे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "त्यसपछि देवताहरूको काँटो, विशाल महिषासुर क्रोधित भए र आफ्नो मायाबाट सिंह, हात्ती र बाछोको रूप परिवर्तन गरेर युद्ध गर्न थाले।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "त्यसपछि भगवानले उनलाई आफ्नो पालामा बाँधेर पृथ्वीमा फ्याँके, उनको घाँटीमा आफ्नो पवित्र खुट्टा राखेर उनलाई त्रिशूलले प्रहार गरे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "महिषासुरको वधले सम्पूर्ण राक्षस सेनालाई हल्लाएर नष्ट गऱ्यो, र सबै देवताहरू र ऋषि-मुनिहरू परम आनन्दमा डुबे।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

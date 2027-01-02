@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_2",
+  "targetLanguage": "ne",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9e40a8f6f2f936775eda86b0dbf60e7939ab0840f896e8b52d5a65c852b748b1",
+  "verseCount": 7,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:33.693937Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "41ec32f433aff76a9f2041fd6be80da6b1cff645512ba432121dc23f29f1c667",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "जयन्ती, मङ्गला, काली, भद्रकाली, कपालिनी, दुर्गा, क्षमा, शिव, धात्री, सवा र स्वाधा-यी पवित्र नामहरूले पूजा गरिएको हे भगवान! तिमीलाई मेरो बारम्बार नमस्कार छ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "3c1c5f9b40992bb5e3ad10016104bcecef3ef096aa3b6e26422e776efd3eca80",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "हे देवी चामुण्डे, तिमीलाई जय हो। हे सम्पूर्ण प्राणीहरूको दुःखलाई पराजित गर्ने, तिमीलाई जय हो। हे सर्वव्यापी कालरात! तिमीलाई मेरो जय हो।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2e0d24b09aa058c4c3b568ab0fb5a13341cbc643c38b9e526e5c1463b092a91f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "हे देवी, जसले मधु र क्याटभलाई नष्ट गर्छिन् र ब्रह्मालाई वरदान दिन्छिन्, मलाई आत्म-सौन्दर्य दिनुहोस्, विजय दिनुहोस्, प्रशंसा दिनुहोस् र मेरा क्रोधित शत्रुहरूलाई नष्ट गर्नुहोस्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fe888db59ad280cde5e1780047b0f335f45175e296364c0ced3f62e663e428f7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "महिषासुरलाई मार्ने र भक्तहरूलाई परम आनन्द दिने आमा, मलाई रूप दिनुहोस्, विजय दिनुहोस्, प्रशंसा दिनुहोस् र शत्रुहरूलाई नष्ट गर्नुहोस्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4850b16456609fc949a3eb07d296f5c2e5fde8f422de256dba7d9e44e6ca6caf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "रक्तबीजको हत्या गर्ने र चन्द-मुण्डाको वध गर्ने देवी चण्डिके, मलाई रूप, विजय र यश दिनुहोस् र राक्षसी प्रवृत्तिहरूको अन्त्य गर्नुहोस्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "383968a45ab93d26a1d5dbc01a517206112c4ef245934050daea2aa233553725",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "मलाई रूप, विजय र यश दिनुहोस् र सबै बाधाहरू कम गर्नुहोस्, हे परमशक्ति, जसले शुम्बा, निशुम्बा र धूम्रलोचलाई मार्छ।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "08551301315a5aee50be39397a370c204a6fafe00ec4d557030c631a2ffdd92b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ne",
+      "translatedMeaning": "हे आमा, मलाई परम भाग्य दिनुहोस्, उत्तम स्वास्थ्य दिनुहोस्, परम आध्यात्मिक सुख दिनुहोस्; रूप दिनुहोस्, विजय दिनुहोस्, प्रशंसा दिनुहोस् र शत्रुहरूलाई नष्ट गर्नुहोस्।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
