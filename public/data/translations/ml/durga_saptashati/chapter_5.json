@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_5",
+  "targetLanguage": "ml",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "dfb1b245fa15b30f3ff629481036e86275a0e230faa40e0826b6cddb320f3622",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:40.426151Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "631c955579ad732f2f701da76d4e2c8b54608ab7add730aa5e964f4ec5cc50c6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "മുൻകാലങ്ങളിൽ, അസുരന്മാരുടെ രാജാവായ മഹിഷാസുരനും ദൈവങ്ങളുടെ യജമാനനായ ഇന്ദ്രനും ഉൾപ്പെടെ നൂറുകണക്കിന് വർഷത്തോളം ദേവന്മാരും അസുരന്മാരും തമ്മിൽ കടുത്ത പോരാട്ടങ്ങൾ നടന്നു.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "4e51d28266904aa2f2110b7e3e7bcebce164a7b2d92057232546561b9603600e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അപ്പോൾ മഹിഷാസുരൻറെ അതിക്രമങ്ങൾ കേട്ടപ്പോൾ വിഷ്ണു, ബ്രഹ്മാവ്, ദേവധിദേവൻ ശിവൻ എന്നിവരുടെ മുഖത്ത് നിന്ന് വളരെ ശക്തമായ ദിവ്യമായ ഒരു തേജസ്സ് പ്രത്യക്ഷപ്പെട്ടു.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d74b9ecd77113da31f3b4e4faa48068326354a79c8061424f3417f18c608f349",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "മറ്റെല്ലാ ദൈവങ്ങളുടെയും ശരീരങ്ങളിൽ നിന്ന് ദിവ്യമായ തേജസ്സ് പുറത്തുവന്ന് ഇന്ദ്രൻ ഒരു സ്ഥലത്തേക്ക് കുമിഞ്ഞുകൂടുകയും ഏകീകരിക്കപ്പെടുകയും ചെയ്തു.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "f4cfba259b4635f3a9c76e2888565d7fb577ceab30a7d1bd10f4898ed0ca9471",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "എല്ലാ ദൈവങ്ങളുടെയും ശരീരങ്ങളിൽ നിന്ന് ഉത്ഭവിച്ച ആ അതുല്യമായ തേജസ്സ് ഒരു സ്ഥലത്ത് ഒത്തുകൂടുകയും ഒരു പരമ സുന്ദരിയായ സ്ത്രീയായി (ദേവതയായി) മാറുകയും ചെയ്തു.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ef13dc7ab6a0a6894156d25a8f32192e29e615d2533d159363f4ce8bc855e1bf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ശിവൻ അദ്ദേഹത്തിന് തന്റെ ത്രിശൂലവും വിഷ്ണുജി സുദർശൻ ചക്രവും വരുൺ ശങ്കയും അഗ്നിദേവനും ദിവ്യശക്തിയും നൽകി.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

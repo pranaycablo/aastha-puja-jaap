@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "ml",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fb74a6ca898487f7b64a0630b5533f25477a30f2ddc4957a9162ef430a83112a",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:44.196132Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "തൻ്റെ സൈന്യത്തെ വെട്ടിക്കുറയ്ക്കുന്നത് കണ്ട മഹാദയ്യ ജനറൽ ചിക്സൂർ വളരെ രോഷാകുലനായി ഭഗവത് ജഗദംബയുമായി യുദ്ധം ചെയ്യാൻ ഓടി.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അവൻ ദേവിയുടെ മേൽ മൂർച്ചയുള്ള അമ്പുകൾ വീശി; എന്നാൽ, പാർമേശ്വരി ദുർഗ്ഗ തൻറെ എല്ലാ അമ്പുകളും തൻറെ അമ്പുകൾ കൊണ്ട് കളിയിൽ മുറിച്ചുമാറ്റി.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അപ്പോൾ ദേവതകളുടെ മുഖമായ മഹാനായ മഹിഷാസുരൻ തൻറെ മായയിൽ നിന്ന് സിംഹത്തിൻറെയും ആനയുടെയും കാളയുടെയും രൂപങ്ങൾ മാറിമാറി യുദ്ധത്തിൽ ഏർപ്പെടാൻ തുടങ്ങി.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "തുടർന്ന് ഭഗവതി അവളെ തന്റെ അരയിൽ കെട്ടുകയും ഭൂമിയിൽ അടിക്കുകയും ചെയ്തു, അവളുടെ തൊണ്ടയിൽ വിശുദ്ധമായ ചുവട് വെച്ചുകൊണ്ട് ത്രിശൂൽ ഉപയോഗിച്ച് അവളെ അടിച്ചു.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "മഹിഷാസുരനെ വധിച്ചതോടെ മുഴുവൻ ഭീമൻ സൈന്യവും ഭയങ്കരമായി തകർന്നു, എല്ലാ ദൈവങ്ങളും ഋഷിമാരും പൂർവ്വികരും പരമസുഖത്തിൽ മുഴുകി.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

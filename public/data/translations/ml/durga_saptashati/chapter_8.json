@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_8",
+  "targetLanguage": "ml",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a118ebb7f21f4fcdbac1a4e42b38e2ae7e4e603f6f1cf5be56974a9f796b8552",
+  "verseCount": 6,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:27:10.623761Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "85b70718fd4e4d59d9f9d7c5f30025967b943128cfc252e79d93c7dc6c4082f1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അഭയാർത്ഥികളുടെ കഷ്ടപ്പാടുകൾ പരിഹരിക്കുന്ന ദേവിയേ, സന്തോഷമായിരിക്കൂ........................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6fcb7477dc690690885d0b6cc280e927ff1eaa2893d1e383d9693769a019a2dc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "എല്ലാ മംഗളങ്ങളുടെയും നന്മ ചെയ്യുന്ന കല്യാണയ്യ ശിവൻ, എല്ലാ മനോഹാരിതകളും നിറവേറ്റുന്ന, അഭയം തേടുന്ന, മൂന്ന് കണ്ണുകളുള്ള നാരായണി! നിങ്ങൾക്ക് ഞങ്ങളുടെ നമസ്കാരം.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4e3278fc7b000cb596c4c53bfd666bcbc86a2f1eb10e2cee6b0165191148484f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "സൃഷ്ടിയുടെയും വളർത്തലിന്റെയും നാശത്തിൻറെയും ശക്തിയായ സനാതനിദേവിയും ത്രിഗുണത്തിൻറെ അഭയസ്ഥാനവും സദ്ഗുണവുമുള്ള നർമ്മമായ നാരായണി! നിങ്ങൾക്ക് ഞങ്ങളുടെ ആവർത്തിച്ചുള്ള അഭിവാദ്യം.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8b00f3a4f6df402db359a41c1c0b0d0b4513d5e1e7465b1ae173087406b4469b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "അഭയാർത്ഥികളായ ദീനന്മാരുടെയും ദുഃഖിതന്മാരുടെയും സംരക്ഷണത്തിനായി കാത്തുനിൽക്കുകയും എല്ലാവരുടെയും കഷ്ടപ്പാടുകൾ നഷ്ടപ്പെടുത്തുകയും ചെയ്യുന്ന ദേവി നാരായണി! നിങ്ങൾക്ക് നമസ്കാരം.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ddd961f54f02404b94bcd9f073580c36281b9e9a7ac38d633bc825fcc02cfe25",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "എല്ലാ രൂപങ്ങളിലും ഉള്ളവളും എല്ലാ ശക്തികളും ഉള്ളവളുമായ ദുർഗ്ഗാദേവിയേ, എല്ലാ ഭയങ്ങളിൽ നിന്നും ഞങ്ങളെ രക്ഷിക്കണമേ, നിങ്ങൾക്ക് നമസ്കാരം.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "07f1caf5ba0aef8652f133692ef6e04d9822e35184e9079a54efdbbea612e6aa",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ml",
+      "translatedMeaning": "ദൈവമേ, മൂന്ന് മനുഷ്യരുടെയും എല്ലാ തടസ്സങ്ങളും ശമിപ്പിക്കണമേ; അങ്ങനെ നമ്മുടെ ആന്തരികവും ബാഹ്യവുമായ ശത്രുക്കളെ നശിപ്പിക്കണമേ.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
