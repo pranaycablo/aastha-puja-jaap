@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_1",
+  "targetLanguage": "gu",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "e949076b52fce374b5e60bdc7ad248b90a3dbeeba7b628f6c737d79f90248cc7",
+  "verseCount": 9,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:26.358975Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c43cf02793ca488ac9954001b460a71ecb497df4bb56a07e5705075d74c8991c",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "શ્રી ચંડી એ બખ્તરનો બ્રહ્મા ઋષિ છે, અનુસ્તુપ શ્લોક છે, ચામુન્ડા દેવી છે. શ્રી જગદંબાની ખુશી માટે બખ્તરનો પાઠ કરવામાં આવે છે. દેવી ચંડિકાને નમન.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "92963cfff6521c506cdd09f6005bc2710b60102714a5adf5be95ca28c7ff4582",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "માર્કંડેયજીએ પૂછ્યુંઃ \"હે દાદા, મને કહો કે જે દુનિયામાં સૌથી ગુપ્ત છે અને મનુષ્યની દરેક રીતે રક્ષા કરવા માટેનું સાધન છે, અને જે તમે કોઈને કહ્યું નથી.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d798c708ae9b173a8bf371bb10e4c86c482fcf49dc9091e516bf1eaf9df76118",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "બ્રહ્માએ કહ્યુંઃ હે વિપ્રા! હે મહામુને! દેવીનો પરમ પવિત્ર અને ગુપ્ત કવચ અસ્તિત્વમાં છે, જે તમામ પ્રાણીઓને આશીર્વાદ આપે છે, તેને આદરપૂર્વક સાંભળો.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e4604ad40e960d102698b8673e8eaa3d8aa53a8f9dddd1fa502de0fecb95c67e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "નવદુર્ગાઓમાં પ્રથમ સ્વરૂપ મા શૈલપુત્રી, બીજું બ્રહ્મચારિણી, ત્રીજું ચંદ્ર ઘંટ અને ચોથું સ્વરૂપ મા કુશમાંડા છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1416ea0cfd024854293df4968ee7c8de169cc33f0996cf3185eeac988df276dd",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "પાંચમા સ્વરૂપો માતા સ્કંદમાતા, છઠ્ઠી કત્યાની, સાતમા કાલરાત્રિ અને આઠમા સ્વરૂપો માતા મહાગૌરી છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6db49dbff389c63b97e2ff062f742a2f3eb282ad91206bc107d54d44efa22b11",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "નવમું સ્વરૂપ માતા સિદ્ધિદાત્રી છે. આ નવ દિવ્ય સ્વરૂપો નવદુર્ગા તરીકે જાણીતા છે, જેનું ગીત પોતે બ્રહ્માએ ગાયું છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "cb9605a476bced901091149dd2639efe96f56f522d9a7219d8e835248e7a56e7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જે માણસ આગથી ઘેરાયેલો હોય, યુદ્ધભૂમિમાં દુશ્મનો વચ્ચે ફસાયેલો હોય, અથવા ગંભીર કટોકટીમાં ભયભીત થઈને દેવીના આશ્રયમાં આવે છે -",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "08c514d80cc101c79cdb4275a3023ac5b495a3451d4145c5bd7be0792c5f30f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "તેના યુદ્ધ અથવા સંકટમાં ક્યારેય કંઈ ખરાબ થતું નથી; તેના જીવનમાં કોઈ આપત્તિ, દુઃખ, દુઃખ અથવા ભય બચતો નથી.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "89a85a7bcd7cc6a87b81b344e5c21f1b1fdf01185535f1da98cc29f2e558254a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જય આગળથી, વિજય પાછળથી, નારાયણી માથું અને દેવી ચંડિકા મારા આખા શરીરના તમામ અંગોનું સતત રક્ષણ કરે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

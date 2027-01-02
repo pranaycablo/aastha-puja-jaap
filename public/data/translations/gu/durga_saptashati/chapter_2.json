@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_2",
+  "targetLanguage": "gu",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9e40a8f6f2f936775eda86b0dbf60e7939ab0840f896e8b52d5a65c852b748b1",
+  "verseCount": 7,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:51.092298Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "41ec32f433aff76a9f2041fd6be80da6b1cff645512ba432121dc23f29f1c667",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જયંતી, મંગલ, કાલી, ભદ્રકાલી, કપાલિની, દુર્ગા, ક્ષમા, શિવ, ધાત્રી, સવા અને સ્વાધા-આ પવિત્ર નામોથી પૂજાય છે હે દેવી!",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "3c1c5f9b40992bb5e3ad10016104bcecef3ef096aa3b6e26422e776efd3eca80",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "હે દેવી ચમુંડે! તમારી જય................................................................................................................................................................................................",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2e0d24b09aa058c4c3b568ab0fb5a13341cbc643c38b9e526e5c1463b092a91f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "હે દેવી, જેણે મધ અને કેટાબાનો નાશ કર્યો છે અને બ્રહ્માને વર આપ્યો છે, મને પોતાની સુંદરતા આપો, વિજય આપો, યશ આપો અને મારા ક્રોધિત દુશ્મનોને નષ્ટ કરો.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fe888db59ad280cde5e1780047b0f335f45175e296364c0ced3f62e663e428f7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "હે માતા, જે મહિષાસુરને મારી નાખે છે અને ભક્તોને પરમ સુખ આપે છે, મને આકાર આપો, વિજય આપો, પ્રસિદ્ધિ આપો અને દુશ્મનોને નાશ કરો.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4850b16456609fc949a3eb07d296f5c2e5fde8f422de256dba7d9e44e6ca6caf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "હે દેવી ચંડિકે, જે રક્તબીજની હત્યા કરે છે અને ચંદ-મુંડને મારી નાખે છે, મને રૂપ, વિજય અને યશ આપો અને રાક્ષસી વૃત્તિઓનો અંત લાવો.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "383968a45ab93d26a1d5dbc01a517206112c4ef245934050daea2aa233553725",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "હે પરશક્તિ, જે શુમ્ભા, નિશુમ્ભા અને ધૂમ્રલોચનને માળે છે! મને રૂપ, વિજય અને યશ આપો અને તમામ અવરોધોને દૂર કરો.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "08551301315a5aee50be39397a370c204a6fafe00ec4d557030c631a2ffdd92b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "હે માતા, મને પરમ ભાગ્ય આપો, ઉત્તમ સ્વાસ્થ્ય આપો, પરમ આધ્યાત્મિક સુખ આપો; આકાર આપો, વિજય આપો, પ્રસિદ્ધિ આપો અને દુશ્મનોને મારી નાખો.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_7",
+  "targetLanguage": "gu",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "91491c102c816655aae47a5ce02fe4f2470d6c5f4028657844070e2d2940a292",
+  "verseCount": 7,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:05.454980Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "7d9468a3f2b406022a3d264b7db99f2dabce8754e500869fb62d107b18b0668a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "દેવીને નમસ્તે, મહાદેવીને નમસ્તે, કલ્યાણમયી શિવને હંમેશા નમસ્તે. મંગલકારીણી એ મૂળ પ્રકૃતિને આપણો વારંવાર નમુનો છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "7a5522dadc15b8cd3c2561b39c48dee2bd13ebb740a57b69351207a98cfbf44d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "સૂર્યપ્રકાશ, નિત્ય, ગૌરી અને ધાત્રીને નમસ્કાર. ચંદ્ર કિરણોની જેમ જ પ્રકાશ અને સુખદ સ્વરૂપ માતાને હંમેશા નમસ્કાર કરે છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "1e325bcb82db7e770ea8461b51c50fb3023f863b0fe9969541634ac8f1ddf210",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જે દેવીઓ સમગ્ર પ્રાણીઓમાં'ચેતના'(પ્રાણ-શક્તિ) તરીકે બેસે છે, તેમને નમસ્તે, તેમનું નમસ્તે, તેમનું વારંવાર નમસ્તે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "c96a8cf342b1baadb9c8f3c14d2c8fa9dd6c482bb284a1ca4589ebafb4d03d19",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જે દેવીઓ સમગ્ર પ્રાણીઓમાં'બુદ્ધિ'(વિવેક) તરીકે અસ્તિત્વ ધરાવે છે, તેમને નમસ્તે, તેમને નમસ્તે, તેમને વારંવાર નમસ્તે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ae8056f7e6e64b36ed528c4a11c15aefa8a73264ab34957653fddab5f62b9272",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જે દેવીઓ સમગ્ર પ્રાણીઓમાં'શક્તિ'(ઊર્જા અને શક્તિ) તરીકે અસ્તિત્વ ધરાવે છે, તેમને નમસ્તે, તેમને નમસ્તે, તેમને વારંવાર નમસ્તે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "2dfe09534fffca365fa4e4acc8d8582d039202f23e6dabdcd4e0e75e01dcc43c",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જે દેવીઓ સમગ્ર પ્રાણીઓમાં'દયા'(કરુણા) તરીકે અસ્તિત્વ ધરાવે છે, તેમને નમસ્તે, તેમને નમસ્તે, તેમને વારંવાર નમસ્તે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "4b88ba1a0488fad4458a383a2e1dc4b40c978a20dcb7076e38376a1611a60f83",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જે દેવીઓ સમગ્ર પ્રાણીઓમાં'માતા'તરીકે અસ્તિત્વ ધરાવે છે, તેમને નમસ્તે, તેમને નમસ્તે, તેમને વારંવાર નમસ્તે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

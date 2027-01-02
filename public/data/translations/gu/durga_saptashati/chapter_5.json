@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_5",
+  "targetLanguage": "gu",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "dfb1b245fa15b30f3ff629481036e86275a0e230faa40e0826b6cddb320f3622",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:59.554616Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "631c955579ad732f2f701da76d4e2c8b54608ab7add730aa5e964f4ec5cc50c6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "ભૂતકાળમાં, રાક્ષસોના રાજા મહિષાસુર અને દેવતાઓના સ્વામી ઇન્દ્ર સાથે દેવતાઓ અને અસુરો વચ્ચે સમગ્ર સો વર્ષ સુધી ભીષણ સંઘર્ષો થયા હતા.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "4e51d28266904aa2f2110b7e3e7bcebce164a7b2d92057232546561b9603600e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "પછી મહિષાસુરના અત્યાચારો સાંભળીને ભગવાન વિષ્ણુ, બ્રહ્મા અને દેવધિદેવ શિવના મોંમાંથી એક અત્યંત પ્રચંડ દિવ્ય તેજ પ્રગટ થયું.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d74b9ecd77113da31f3b4e4faa48068326354a79c8061424f3417f18c608f349",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "અને ઇન્દ્રદી અન્ય તમામ દેવતાઓના શરીરમાંથી પણ દિવ્ય તેજ બહાર આવ્યું અને એક જગ્યાએ એક થઈ ગયું.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "f4cfba259b4635f3a9c76e2888565d7fb577ceab30a7d1bd10f4898ed0ca9471",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "તે અજોડ તેજ, જે તમામ દેવતાઓના શરીરમાંથી ઉદ્ભવે છે, તે એક જગ્યાએ એક પરમ સુંદર સ્ત્રી (દેવી) માં એકઠા થયા, જેમના પ્રભાવથી ત્રણેય લોકો પ્રગટ થયા.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ef13dc7ab6a0a6894156d25a8f32192e29e615d2533d159363f4ce8bc855e1bf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "ભગવાન શિવએ તેમને તેમનો ત્રિશૂલ આપ્યો, વિષ્ણુજીએ સુદર્શન ચક્ર આપ્યો, વરુણે શંખ આપ્યો અને અગ્નિદેવએ દિવ્ય શક્તિ આપી.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

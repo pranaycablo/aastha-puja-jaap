@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_3",
+  "targetLanguage": "gu",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c35c68d7fbca06acd387cdf6b0bde9e47c2ea9643b12f07d0a8c36fa12e7d038",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:53.798364Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "cb5aab08a8a8fdb7f288a441af46cd7d2dec9628aa8643543509abd20c6b76ad",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "શુદ્ધ જ્ઞાન જ તેનું શરીર છે, ત્રણ વેદ જે દિવ્ય આંખો ધરાવે છે, અને જે કલ્યાણની પ્રાપ્તિ માટે છે-તે અર્ધચંદ્રાકાર ભગવાન શિવને નમસ્કાર છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "8ede777c9171d24e3a4cc222bf77efc05419b0c12d7c8b4d6c4732d761d67d37",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જે વ્યક્તિ આ સપ્તશતિના મુખ્ય મંત્રને સમજીને સતત જપ કરે છે, તે સંપૂર્ણ સુખાકારી અને મોક્ષ પ્રાપ્ત કરે છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "494af6fe8152bce67569cf50f25ae3f0b3b89be5ad6813f175d3d51b46954b31",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "અન્ય કોઈ મુશ્કેલ તંત્ર વિના, માત્ર આ સ્તોત્ર દ્વારા દેવીની સ્તુતિ કરવાથી જ સાધકના તમામ હેતુઓ સિદ્ધ થાય છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "a6a0749370a90e961075798edc5568772f8b6232708d5d06d28be8a2e1f320fc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "તેમાં અન્ય કોઈ મંત્ર અથવા દવાની જરૂર નથી; ભગવાનના પવિત્ર નામની જપથી જ તમામ વિક્ષેપો દૂર થાય છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "929fdc6638700d47bc4596f0620dfb0d343a908c06ac433e17a5938acb62fda5",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "gu",
+      "translatedMeaning": "જે વ્યક્તિ તેના રહસ્યને સારી રીતે જાણે છે અને પાઠની શરૂઆત કરે છે, તેની ભલાઈ થાય છે અને તે પરમ ગતિ (મોક્ષ) પ્રાપ્ત કરે છે.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
