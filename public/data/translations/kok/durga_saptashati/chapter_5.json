@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_5",
+  "targetLanguage": "kok",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "dfb1b245fa15b30f3ff629481036e86275a0e230faa40e0826b6cddb320f3622",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:53.028337Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "631c955579ad732f2f701da76d4e2c8b54608ab7add730aa5e964f4ec5cc50c6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kok",
+      "translatedMeaning": "पुर्विल्ल्या काळांत देव आनी असुर हांचे मदीं पुराय शंबर वर्सां खर झगडीं जालीं, असुरांचो राजा महिषासुर आनी देवतांचो स्वामी इंद्र.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "4e51d28266904aa2f2110b7e3e7bcebce164a7b2d92057232546561b9603600e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kok",
+      "translatedMeaning": "मागीर महिषासुराचे अत्याचार आयकून भगवान विष्णू, ब्रह्मा आनी देवधीव शिवाच्या तोंडांतल्यान एक जबरदस्त दैवी तेज प्रकट जालें.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d74b9ecd77113da31f3b4e4faa48068326354a79c8061424f3417f18c608f349",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kok",
+      "translatedMeaning": "आनी इंद्रदेव हेर सगळ्या देवांच्या कुडींतल्यान लेगीत दैवी तेज भायर सरलो आनी एकाच सुवातेर एकठांय जालो आनी एकवटीत जालो.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "f4cfba259b4635f3a9c76e2888565d7fb577ceab30a7d1bd10f4898ed0ca9471",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kok",
+      "translatedMeaning": "सगळ्या देवांच्या कुडींतल्यान तयार जाल्लो तो अतुलनीय तेज एकाच सुवातेर एकठांय येवन एक परम सुंदर स्त्री (देवी) जालो, जाचे प्रभावाक लागून तिनूय लोक उजवाडाक आयले.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ef13dc7ab6a0a6894156d25a8f32192e29e615d2533d159363f4ce8bc855e1bf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "kok",
+      "translatedMeaning": "भगवान शिवान ताका आपलो त्रिशूल दिलो, विष्णून सुदर्शन चक्र दिलो, वरुणान शंख दिलो आनी अग्नी देवान दैवी शक्ती दिली.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
