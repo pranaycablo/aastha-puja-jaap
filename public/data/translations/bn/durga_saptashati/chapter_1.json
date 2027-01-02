@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_1",
+  "targetLanguage": "bn",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "e949076b52fce374b5e60bdc7ad248b90a3dbeeba7b628f6c737d79f90248cc7",
+  "verseCount": 9,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:55.954443Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c43cf02793ca488ac9954001b460a71ecb497df4bb56a07e5705075d74c8991c",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "শ্রী চান্দি হলেন বর্মার ঋষি, অনুস্তুপ হল ছন্দ, চামুণ্ডা দেবী। শ্রী জগদম্বের আনন্দের জন্য বর্ম পাঠ করা হয়। দেবী চণ্ডিকার প্রতি শ্রদ্ধা নিবেদন করা হয়।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "92963cfff6521c506cdd09f6005bc2710b60102714a5adf5be95ca28c7ff4582",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "মার্কণ্ডেয়জি জিজ্ঞাসা করেছিলেনঃ হে পিতামহ, আমাকে বলুন, পৃথিবীতে যা পরম গোপনীয় এবং মানুষের সমস্ত সুরক্ষার হাতিয়ার, এবং যা আপনি কাউকে বলেননি।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d798c708ae9b173a8bf371bb10e4c86c482fcf49dc9091e516bf1eaf9df76118",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "ব্রহ্মাজী বললেন, \"হে মহাশয়! হে মহাশয়! সমস্ত প্রাণীর উপকারকারী দেবতার পরম পবিত্র ও গোপনীয় বর্ম রয়েছে, তাঁকে শ্রদ্ধার সঙ্গে শুনুন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e4604ad40e960d102698b8673e8eaa3d8aa53a8f9dddd1fa502de0fecb95c67e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "নবদুর্গগুলির মধ্যে প্রথম রূপগুলি হল মা শৈলপুত্রী, দ্বিতীয় ব্রহ্মচারিণী, তৃতীয় চন্দ্র ঘণ্টা এবং চতুর্থ রূপটি হল মা কুশমাণ্ড।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1416ea0cfd024854293df4968ee7c8de169cc33f0996cf3185eeac988df276dd",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "পঞ্চম রূপ হল মা স্কন্দমাতা, ষষ্ঠ কাতায়ানি, সপ্তম কালরাত্রি এবং অষ্টম রূপ হল মা মহাগৌরি।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6db49dbff389c63b97e2ff062f742a2f3eb282ad91206bc107d54d44efa22b11",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "নবম রূপটি হল মা সিদ্দিদাত্রী। এই নয়টি ঐশ্বরিক রূপকে নবদুর্গা বলা হয়, যা স্বয়ং ব্রহ্মাই গেয়েছেন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "cb9605a476bced901091149dd2639efe96f56f522d9a7219d8e835248e7a56e7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "যে ব্যক্তি আগুনে পুড়ে গেছে, যুদ্ধক্ষেত্রে শত্রুদের মধ্যে আটকা পড়েছে, বা গুরুতর সংকটে আতঙ্কিত হয়ে দেবতার আশ্রয়ে আসে -",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "08c514d80cc101c79cdb4275a3023ac5b495a3451d4145c5bd7be0792c5f30f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "তার যুদ্ধ বা সংকটে কখনও মন্দ কিছু হয় না; তার জীবনে কোনও বিপর্যয়, দুঃখ, দুঃখ বা ভয় অবশিষ্ট থাকে না।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "89a85a7bcd7cc6a87b81b344e5c21f1b1fdf01185535f1da98cc29f2e558254a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "জয় সামনে থেকে, বিজয় পিছন থেকে, নারায়ণের মাথা থেকে এবং দেবী চণ্ডিকা আমার পুরো শরীরের সমস্ত অঙ্গকে চিরকাল রক্ষা করুন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

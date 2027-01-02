@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_2",
+  "targetLanguage": "bn",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9e40a8f6f2f936775eda86b0dbf60e7939ab0840f896e8b52d5a65c852b748b1",
+  "verseCount": 7,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:00.212502Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "41ec32f433aff76a9f2041fd6be80da6b1cff645512ba432121dc23f29f1c667",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "জয়ন্তী, মঙ্গল, কালী, ভদ্রকালী, কাপলিনী, দুর্গা, ক্ষমা, শিব, ধাত্রী, সাওয়া এবং স্বধা-এই পবিত্র নামগুলির দ্বারা পূজিত হে ভগবতী! আপনাকে আমার বার বার অভিবাদন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "3c1c5f9b40992bb5e3ad10016104bcecef3ef096aa3b6e26422e776efd3eca80",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "হে দেবী চামুণ্ডে! আপনার জয় হোক। আপনার জয় হোক, সমস্ত প্রাণীর দুঃখকে পরাজিত করে। আপনার জয় হোক। আপনার সর্বব্যাপী কালরাত! আপনার প্রতি আমার অভিবাদন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2e0d24b09aa058c4c3b568ab0fb5a13341cbc643c38b9e526e5c1463b092a91f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "হে দেবী, যিনি মধু ও ক্যাটাবকে ধ্বংস করেন এবং ব্রহ্মাকে আশীর্বাদ করেন, আমাকে স্ব-সৌন্দর্য দিন, বিজয় দিন, কৃতিত্ব দিন এবং আমার ক্রুদ্ধ শত্রুদের ধ্বংস করুন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fe888db59ad280cde5e1780047b0f335f45175e296364c0ced3f62e663e428f7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "হে মাতা, যিনি মহিষাসুরকে হত্যা করেছেন এবং ভক্তদের পরম আনন্দ দিয়েছেন, আমাকে রূপ দিন, বিজয় দিন, প্রশংসা করুন এবং শত্রুদের ধ্বংস করুন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4850b16456609fc949a3eb07d296f5c2e5fde8f422de256dba7d9e44e6ca6caf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "রক্তবীজকে হত্যাকারী এবং চন্দ-মুণ্ডকে হত্যাকারী দেবী চণ্ডিকে, আমাকে রূপ, বিজয় এবং সাফল্য দান করুন এবং দানবীয় প্রবণতার অবসান ঘটান।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "383968a45ab93d26a1d5dbc01a517206112c4ef245934050daea2aa233553725",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "হে পরমশক্তি, যিনি শুম্বু, নিশুম্বু এবং ধুম্রলোচনের জন্য প্রার্থনা করেন, আমাকে রূপ, বিজয় এবং সাফল্য দিন এবং সমস্ত বাধা প্রশমিত করুন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "08551301315a5aee50be39397a370c204a6fafe00ec4d557030c631a2ffdd92b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "হে মাতা, আমাকে পরম সৌভাগ্য দিন, উত্তম স্বাস্থ্য দিন, পরম আধ্যাত্মিক সুখ দিন; রূপ দিন, বিজয় দিন, প্রশংসা করুন এবং শত্রুদের ধ্বংস করুন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

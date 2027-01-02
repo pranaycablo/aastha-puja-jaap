@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_8",
+  "targetLanguage": "bn",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a118ebb7f21f4fcdbac1a4e42b38e2ae7e4e603f6f1cf5be56974a9f796b8552",
+  "verseCount": 6,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:17.566461Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "85b70718fd4e4d59d9f9d7c5f30025967b943128cfc252e79d93c7dc6c4082f1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "হে দেবী, যিনি আশ্রয়প্রার্থীদের দুঃখ দূর করেন। হে জগতের মাতা! সুখী হোন। হে বিশ্বেশ্বরী, বিশ্বকে রক্ষা করুন, আপনিই এই জগতের মালিক।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6fcb7477dc690690885d0b6cc280e927ff1eaa2893d1e383d9693769a019a2dc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "কল্যাণময়ী শিব, যিনি সমস্ত মঙ্গলের মঙ্গল দান করেন, যিনি সমস্ত মনোবিজ্ঞানকে সিদ্ধ করেন, যিনি আশ্রয়প্রার্থী, তিনি হলেন তিন চোখের নারায়ণ! আপনাকে আমাদের অভিবাদন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4e3278fc7b000cb596c4c53bfd666bcbc86a2f1eb10e2cee6b0165191148484f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "সৃষ্টি, লালন-পালন ও ধ্বংসের শক্তি, সনাতন দেবী, ত্রিগুণের আশ্রয় এবং গুণময়ী হে নারায়ণ! আপনাকে আমাদের বার বার অভিবাদন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8b00f3a4f6df402db359a41c1c0b0d0b4513d5e1e7465b1ae173087406b4469b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "হে দেবী নারায়ণ, যিনি আশ্রয়প্রার্থী দীন ও দুর্দশাগ্রস্তদের রক্ষা করার জন্য অপেক্ষা করেন এবং সকলের কষ্ট হারান! আপনাকে নমস্কার।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ddd961f54f02404b94bcd9f073580c36281b9e9a7ac38d633bc825fcc02cfe25",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "সমস্ত রূপে বিদ্যমান, সর্বশক্তিমান এবং সর্বশক্তিমান দেবী দুর্গ! আমাদের সমস্ত ভয় থেকে রক্ষা করুন, আপনাকে অভিবাদন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "07f1caf5ba0aef8652f133692ef6e04d9822e35184e9079a54efdbbea612e6aa",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "bn",
+      "translatedMeaning": "হে সর্বশক্তিমান, ত্রয়ীর সমস্ত বাধাগুলি প্রশমিত করুন, এবং এইভাবে আমাদের অভ্যন্তরীণ ও বাহ্যিক শত্রুদের ধ্বংস করুন।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
