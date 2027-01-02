@@ -47,7 +47,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: indictrans-review
+  group: indictrans-review-${{ inputs.target_lang || 'cron' }}
   cancel-in-progress: false
 
 jobs:
