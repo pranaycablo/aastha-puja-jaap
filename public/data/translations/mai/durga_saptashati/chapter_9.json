@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_9",
+  "targetLanguage": "mai",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "b712a57f5f477b1f13831b94e1a719507826616344ba9c6f1f68272a6429baac",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:00.046272Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "fb7053917106072037764f15e84a1afdb1aa66216347824bce02139ca8be9583",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "भगवान शिव कहलनिः हे देवी! सुनू, हम सबसँ नीक कुञ्जीका स्तोत्रक प्रचार करैत छी, जे मंत्रक प्रभावसँ चन्डीक जप सिद्ध आ परम फलदायी भऽ जाइत अछि।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "0f0a6a91fdf92ab9bb7902d3844f17bbb51bf8873f5c502c6839b9a8037f29f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "एकर प्रभावसँ कवच, अंगला, कीली, रहस्य, श्लोक, ध्यान, न्यास वा बाहरक पूजा सेहो अनिवार्य नहि भऽ जाइत अछि; ई स्वयं पूर्ण रूपसँ सिद्ध भऽ जाइत अछि।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4a96e11aa8001d02b57e83a43cda9b8538b612dddb3942514bd35948e37c071a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "मात्र कुञ्जीका स्तोत्रक पाठसँ सम्पूर्ण दुर्गा सप्तशतीक फल भेटैत अछि। हे देवी! ई अत्यन्त गुप्त अछि आ देवता सभक लेल सेहो दुर्लभ अछि।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "5bb9c60efe45901aced5f0b58e89ad9709c7d7c495b65377e67d912de72c3496",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "ई सिद्ध नवर्ना बीज-मंत्र अछि। माँ चामुण्डाक ई परम तेजस्वी महान मंत्र साधक के जीवन के सब अंधेराकेँ मिटा कऽ आत्म-साक्षात्कार आ विजय प्रदान करैत अछि।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "8529bd7dd98c1b6d5176ae705ab67539b6b56ff16599432e219feee20a7178f0",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "रुद्ररूपिनी मायकेँ नमस्कार, हे महादेवी, जे मधु-कैटभकेँ नष्ट कऽ दैत अछि, महिषासुरकेँ मारैत अछि, आ शुम्भ-निशुम्भकेँ नष्ट कऽ दैत अछि, हमर एहि जपकेँ सिद्ध करू।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

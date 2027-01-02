@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_2",
+  "targetLanguage": "mai",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9e40a8f6f2f936775eda86b0dbf60e7939ab0840f896e8b52d5a65c852b748b1",
+  "verseCount": 7,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:35.197319Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "41ec32f433aff76a9f2041fd6be80da6b1cff645512ba432121dc23f29f1c667",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "जयंती, मंगल, काली, भद्रकाली, कपालिनी, दुर्गा, क्षमा, शिव, धात्री, सवा आ स्वाधा-एहि पवित्र नाम सँ पूज्य हे भगवान! अहाँक लेल हमर बार-बार नमस्कार अछि।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "3c1c5f9b40992bb5e3ad10016104bcecef3ef096aa3b6e26422e776efd3eca80",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हे देवी चमूण्डे! अहाँक जय हो। हे सम्पूर्ण प्राणीसभक दुःखकेँ पराजित करयवला! अहाँक जय हो। हे सर्वव्यापी कालरात्रि! अहाँक लेल हमर नमस्कार।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2e0d24b09aa058c4c3b568ab0fb5a13341cbc643c38b9e526e5c1463b092a91f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हे देवी, जे मधु आ कैटभकेँ नष्ट कऽ दैत अछि आ ब्रह्माजीकेँ वर दैत अछि, हमरा स्व-सौन्दर्य, विजय, सफलता, आ हमर क्रोधित शत्रुकेँ नष्ट कऽ दियौक।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fe888db59ad280cde5e1780047b0f335f45175e296364c0ced3f62e663e428f7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हे माता, जे महिषासुरकेँ नष्ट कऽ दैत छथि आ भक्तसभकेँ परम आनन्द दैत छथि, हमरा रूप दियौक, विजय दियौक, प्रशंसा दियौक आ शत्रुकेँ नष्ट कऽ दियौक।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4850b16456609fc949a3eb07d296f5c2e5fde8f422de256dba7d9e44e6ca6caf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "रक्तबीजकेँ मारयवाली आ चन्द-मुण्डकेँ मारयवाली देवी चण्डिके, हमरा रूप, विजय आ यश दियौक आ राक्षसी प्रवृत्तिकेँ समाप्त करू।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "383968a45ab93d26a1d5dbc01a517206112c4ef245934050daea2aa233553725",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हे परमशक्ति, जे शुम्बा, निशुम्बा आ धूम्रलोचक पूजा करैत अछि, हमरा रूप, विजय आ यश दियौक आ सभ बाधाकेँ कम करू।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "08551301315a5aee50be39397a370c204a6fafe00ec4d557030c631a2ffdd92b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "mai",
+      "translatedMeaning": "हे माता, हमरा परम सौभाग्य दियौक, उत्तम स्वास्थ्य दियौक, परम आध्यात्मिक सुख दियौक; रूप दियौक, विजय दियौक, प्रशंसा दियौक आ शत्रुकेँ नष्ट कऽ दियौक।",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
