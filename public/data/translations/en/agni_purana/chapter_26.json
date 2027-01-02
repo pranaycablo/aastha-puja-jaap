@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_26",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "497f7b10b2c93db24428ab2af3110c8d30bf7ceb252ca178f4a2875514aa2552",
+  "verseCount": 15,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T01:03:25.798693Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "e34ad9b83689471f2d997876c64b57183d721e84561232c2390ba18464f4a175",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada said that the signs of the mudras are similar to those of the Vakra.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "c1fd4ff795801dd3cbb721d70e1a0f99871a106e46f920ee46c036af05bee900",
+      "targetLanguage": "en",
+      "translatedMeaning": "Anjali: The first coin is Vandani Hridayanuaga.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "622b8d816d25143e951d657fe7318c1e754682a351116a489a45081221bb4d2f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The upper limb is tied to the left fist and the right thumb is tied to the left.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "3361e9bec1961345c530590619b724e2aea406414036798e2e2495a5dafef381",
+      "targetLanguage": "en",
+      "translatedMeaning": "Saviya's changushta, whose chaudravya is recited.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "e7a1ba38194b5f6213bb0f57b9611c9c81b79919926daf8c183ac6480529107f",
+      "targetLanguage": "en",
+      "translatedMeaning": "This is a simple concept.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "e682d6fbd2b5a745d6c0794c68e2a6b7225b45487277ca117cf53dbbd4c2a86d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The eight coins of the junior day are as follows.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "ee7308ca5a976ffc38e2424ca0655f1e833a410079100db4f6352fc6dcf5a22e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The eight are to be followed in succession by the preceding seeds.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "fbb45210fed04f17293faee96abe29630f9489a597eefb039afacd21d7b26252",
+      "targetLanguage": "en",
+      "translatedMeaning": "With the thumb, name the bottom of the finger and place it in the ring.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "374bbb139b64fa98b165cc179e3835194fdaaab6b3e5f51e71fe8ca99b0404fd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Go up and lie down in front of me. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "cfc41f9620534df7f6c787c2ea310d28814923859fb25a7b522ff237464c5876",
+      "targetLanguage": "en",
+      "translatedMeaning": "The left hand should not touch the left hand.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "2ecb17eea25f7c6fc0d8e2859c12a118af2338ab110885bb94aa03480a48cd13",
+      "targetLanguage": "en",
+      "translatedMeaning": "The remembrance of the bridegroom and the ceremony of the wedding are in order.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "01e7e75776d362e9fbe23f9f0f6108e78ac1d2dca318ac04751998e1388e470b",
+      "targetLanguage": "en",
+      "translatedMeaning": "Only one of them was bound with a machete, and the other with the left hand and the finger.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "27dccde9b4d713e87b34eb829998d1b6c5979e06e388d185b52427506e9ef2d1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Akuncha is located on the eastern coast and the southern coast.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "fb5f0717a04e728a0756218204259b11ce2d4710cf5150b80f9582aa1d0abd64",
+      "targetLanguage": "en",
+      "translatedMeaning": "The left fist may be marked with a red fist.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "7a55871b4f09abd2973988a95af796c75fa38618679499d97eb39f67c4ff30c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the great Puranas, the name of the fiery display of coins was six hundred and twenty years old.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_27",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "929fb98f2f462dc1170ecc5110b203f04e6ec1977df1bbda8aff76bb4d8f7268",
+  "verseCount": 2,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T01:03:40.302557Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "65dc2ff91324088d51e9477d4722f42f70dc6fa69ec5dbc28e9f9360e127782a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Convocation.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "b47fdc91d3b467141ae150d4ab633c09fe70ab29596e4d26ee151c4ac22d16a5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada always took the diksha in the district. 27.001 The diksha should always be done in the district. 27.001 The diksha should always be done in the district. 27.001 The diksha should be done in the morning. 27.001 The diksha should be done in the evening. 27.002 The diksha should be done in the morning. 27.002 The diksha should be done in the morning. 27.002 The diksha should be done in the morning. 27.003 The power should be taken to the whole spirit. 27.003 The diksha should be done in the morning. 27.004 The diksha should be done in the morning. 27.004 The diksha should be done in the morning. 27.004 The diksha should be done in the morning. 27.004 The diksha should be done in the morning. 27.004 The diksha should be done in the morning. 27.005 The diksha should be done in the morning. 27.006 The diksha should be done in the morning. < ID",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

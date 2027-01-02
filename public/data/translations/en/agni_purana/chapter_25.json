@@ -1,0 +1,1014 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_25",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "c677d09e4cc06a663242947bfb48173466431e3ed37dd1e92bf954aef2570a42",
+  "verseCount": 100,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T01:03:22.931017Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "61031f8b1bb5b441f81ad834af1302dac31f59a0e2d38c94a46673842a9a2028",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada said that the Vasudeva mantras are symbolic of worship.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "eb8974f94c943be842e3e100d9f47cecfbef38c2e386b8fda3df9f14330f0e7c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vasudeva is the destroyer of all sins, and the destroyer of all sins.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "e768b35f864af6fcc8e133f0b6c3ef1a837d8febd44a328216ae8d8618b20912",
+      "targetLanguage": "en",
+      "translatedMeaning": "Namo Bhagavad-gi ̄ ta ̄ and Aa ̄ and Aa ̄ are His disciples.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "96436a86df277d11c3a711fbbece5274a54018296d38cf878c5ddcdb16b5010f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Onkarada and Namanta followed Namo Narayan.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1d7c72bfe4d722a66c43608062709e9a09c2a35a0ac5f0b1a009a3703fdeae79",
+      "targetLanguage": "en",
+      "translatedMeaning": "Oh, that is Saiva in right Brahman, and Namo in Vishnu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "4ab7bf692b2342c121045919739a5a0085d8e47aaf37fc2c0230c7836eb7d439",
+      "targetLanguage": "en",
+      "translatedMeaning": "Om Kho Namo Bhagwate Narasimha Hai Vai Namah.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "08f93b9fecb84d20f577dc195a1f3c611845480f42cfd4a42d6b6f3d33a4231a",
+      "targetLanguage": "en",
+      "translatedMeaning": "Om Bhurnam, the Lord of hosts, the Lord of hosts. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "4473055fe1cb4a38818246332ea762552d684b83dcae5853dade63decb9040bb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Jawarunaharidrabha was blue-eyed.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "8a24bf9702819ff1cad8f5c18b1c18c7b16a7298e8364b1f9be5087e7c4f53ee",
+      "targetLanguage": "en",
+      "translatedMeaning": "Meghagni Madhupingabha Vallabha was the new hero.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "b5b5c2294c697a9d1b48e97429b43a66e2858b745eb8f42496693801b6548df7",
+      "targetLanguage": "en",
+      "translatedMeaning": "Angas are the self-sustaining sequences of vowels.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "2bf690633df623d4d2ab4722d7a4ac72ea34049d590d577cc8ff0d108e9e0add",
+      "targetLanguage": "en",
+      "translatedMeaning": "The heart is divided into two parts.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "12",
+      "sourceHash": "57317bae27a196a6465d0baa8556bbf708105b6cbf938f7366fa25e6d78cfae3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seeds of the plant do not bear their mark.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "13",
+      "sourceHash": "175d8db066a1f62c1635af4cc1d78c8ae6be8b04511d778fb41e62a044c2aae1",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are different types of long-lasting sleep.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "14",
+      "sourceHash": "5b921dbb0c31ace200fe9294e39010d2651ed5622fbf752101e313bd823ca1c0",
+      "targetLanguage": "en",
+      "translatedMeaning": "The subjunctive principle is described as consisting of two short clauses.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "15",
+      "sourceHash": "535a5d13b785eb91c70f058c2d93663315c176e3a6fc9153b082cfc517acd3f2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the division is Veda-mutam.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "16",
+      "sourceHash": "461b8a68d6f91f931c600657d8e1179c7e9914c56a1cc78a08fec5fe55b8dc77",
+      "targetLanguage": "en",
+      "translatedMeaning": "The long and long swaras are combined into a sequence of sangopang swaras.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "17",
+      "sourceHash": "908d42a088145173ad175310b38179783ddd7f53ca9ea46a20aef14368a88f22",
+      "targetLanguage": "en",
+      "translatedMeaning": "The order of the beats is the same as that of the heart.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "18",
+      "sourceHash": "1021c3552b63f7775a951dc40ecbf75dd7ee52112d4317191ee6a8067dc3c20f",
+      "targetLanguage": "en",
+      "translatedMeaning": "By their marriage, they divided their names among themselves.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "19",
+      "sourceHash": "f62004a949d4dd621f788232b10ec37f79eba4b423537cbdbee1c39e025b8f3e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The twelfth day of the twelfth day of the fifth day of the twelfth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the fifth day of the thirteenth day of the thirteenth day of the thirteenth day of the thirteenth day of the thirteenth day of the thirteenth day of the thirteenth day of the thirteenth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "20",
+      "sourceHash": "a8a431960468c66abb7bb89f8d11e099f6669f909d1ea596a387413c7ecdff9a",
+      "targetLanguage": "en",
+      "translatedMeaning": "From the beginning, imagine, and then you will see, just as you did.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "21",
+      "sourceHash": "3805fb2e6505509bc607e000dda7bcbf13b2a8a1ca6c8bd45b19db4ccfb43342",
+      "targetLanguage": "en",
+      "translatedMeaning": "The heart and the head are covered and the eye is covered.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "22",
+      "sourceHash": "067fc9b139c75eadf78774fbfcea1d5b7ae0b91618abb67730b254f9f71e6ad2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The six digits are the twelve digits of the root of the power.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "23",
+      "sourceHash": "89439567d08fdc4f456a5ef631e7449c6637662366dac1e8f375be99dc3cbd7b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The heart and the spinal cord are the main organs of the brain.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "24",
+      "sourceHash": "f74178962ba6bf12c43e0c1a686c7dbaefb70488f609c371c4e31e9cf4138989",
+      "targetLanguage": "en",
+      "translatedMeaning": "The jungles of the back and shoulders were in order on foot.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "25",
+      "sourceHash": "1b7d63a82eb164b9bcb9d5ee1c33bb38ce4a55296c678637fa014b57056e65fb",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do not be afraid of what you are going to do. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "26",
+      "sourceHash": "176498cedb992e633d2ebe220305925e3dcaf05ef69affcc32e37b778bd97928",
+      "targetLanguage": "en",
+      "translatedMeaning": "The gum and the nutritious mantras are given to the mother and the child are given to the mother and the mother is given to the child.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "27",
+      "sourceHash": "83c5835ddb0e4d6817836cc931a00b8d5d2c0b695b566edeb0e683baa55469e6",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was blessed with five sons, and four daughters. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "28",
+      "sourceHash": "09150716a375d5c68c668d2311c6ac25c84708a16769f5c494c9d24849d8cd1f",
+      "targetLanguage": "en",
+      "translatedMeaning": "He was accompanied by Srivatsa, who was also a visionary.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "29",
+      "sourceHash": "3c33b33721f7a1ef70e16df2545f8e1d8aac7fe36e93b7bf298ecae0618ad5e1",
+      "targetLanguage": "en",
+      "translatedMeaning": "Om dhan and Namaskar to the forest owners. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "30",
+      "sourceHash": "bb52c93c923f9b7970769bf1618aaa0747d71f6a3fa87cb3aa593cec18696f70",
+      "targetLanguage": "en",
+      "translatedMeaning": "The seeds of the seed should form long rings in the pulp.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "31",
+      "sourceHash": "631dc38d4abd1cd7c332824cfb34bb1c10fade7679dd079c9e180ef1096300b9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the tribe is the United Heartland.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "32",
+      "sourceHash": "d5940b5d09cc14b803d46899f4fc737404c56a80d8a34385cdae6dd639e4542c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Prana is the heartbeat and then the proton is the fifth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "33",
+      "sourceHash": "cf6c16e67246f2be04e652f65521f2f23aaff1bce743d2327d2aa903b476aa08",
+      "targetLanguage": "en",
+      "translatedMeaning": "Pranav's heart is the first foreign head.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "34",
+      "sourceHash": "c95a97d8c5f644da8d63294c1517345b1deb12efe6b970ed16534f544632f1be",
+      "targetLanguage": "en",
+      "translatedMeaning": "By name, a shield weapon may be nominal.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "35",
+      "sourceHash": "3ed97e6db153a7e3cc9b5545fe51c91d0759c21d4be93918e154f70258ebae9f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Om Parastradis is the fourth namant of the Self.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "36",
+      "sourceHash": "c955201415fee4c04e6bb2150ac66653a0affa3d95903e990816a4d7b0018030",
+      "targetLanguage": "en",
+      "translatedMeaning": "One is the Spirit, and the other is the Spirit, and the Spirit is the man.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "37",
+      "sourceHash": "2c334211f34641e49ea5412632e219d4f16d16acc3100f67b75f55049d3d4c3f",
+      "targetLanguage": "en",
+      "translatedMeaning": "The nature in the jungles has to be nurtured.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "38",
+      "sourceHash": "d8ce74984f8ff79d54c139740b5944824ecdf139dd19178065caa0e106d2e1f4",
+      "targetLanguage": "en",
+      "translatedMeaning": "The spirit is two-dimensional in nature, while the spirit is a male spirit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "39",
+      "sourceHash": "57c4006b4c5a3414e22be159ab37a54b8663ceb9541a8c31458369c59539a81f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Om is the dual form of the Parayagnyatman and the Saiva Vayu Varkka.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "40",
+      "sourceHash": "f47e7cc18e4cbe6226b0cbef5eced575e7af6cc022998a79f14b79d6fb17bfdd",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are three main types of fire and two broad categories of fire.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "41",
+      "sourceHash": "63c829c9a80bb70ab52fa5544976bcd5fea128330f45f0d282327f0f42faed35",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are two types of taxes, viz., taxes and taxes.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "42",
+      "sourceHash": "8a5e7747af46ecd1abe4d9d2eb9c0931a9003e599bb5e71ea0c039d201e77f5c",
+      "targetLanguage": "en",
+      "translatedMeaning": "The heart is made up of three parts.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "43",
+      "sourceHash": "25d6527c37fcee1b2141485350d7131528a4aca3221c97d30e88df1b17d0a597",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Rig Veda is widely known as Yajurnyaset in the fingers of the hand.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "44",
+      "sourceHash": "f636eafda86387ee7a86f47eab7fd309ecdc5f6379aa717bfbc01961d63e1f08",
+      "targetLanguage": "en",
+      "translatedMeaning": "There are two types of headgear.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "45",
+      "sourceHash": "0d5b50837092c1dac443a1eeb4d0c31c538a3d53081eaddab5f7218f64c985c2",
+      "targetLanguage": "en",
+      "translatedMeaning": "The heavens are wide and the body is as it was before. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "46",
+      "sourceHash": "ccee5c2f118e3a6f465ff501f7fff123843b647849791b229ab59819487e90db",
+      "targetLanguage": "en",
+      "translatedMeaning": "Fingers and forefinger and headgear.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "47",
+      "sourceHash": "e7532f3cacb34434defbe7e83f947a354990dd6226ac816f43a1d3f84c181dbc",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earth is made up of five elements.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "48",
+      "sourceHash": "a923642fc002ba12e535e5a6530b97c4d2a7e7bdadc6679f22cd5bc6e8cc02ef",
+      "targetLanguage": "en",
+      "translatedMeaning": "The heart was filled with the scent of the beast, and the smell of the beast was kindled.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "49",
+      "sourceHash": "222ed165c44310e3961c409ac0f66467b3f82c8fe05ff9c9fa78af22fe645a33",
+      "targetLanguage": "en",
+      "translatedMeaning": "Let there be a broad man, and let him go, and let him go, and let him go, and let him go. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "50",
+      "sourceHash": "7479ef4c23e4848d34bdb8174d42074483ac898a17ce1f13956c2dc85b819032",
+      "targetLanguage": "en",
+      "translatedMeaning": "What is said in the heart and in the heart of the fool is compassionate.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "51",
+      "sourceHash": "a70b4e122abc3f09e9e6919af003c405c7315a620fc415de177adc800a3a54c5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Adimurti is widely known to have lived throughout the world.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "52",
+      "sourceHash": "d37606074dccb534067f5a10c839adeada4775f147df8058cba90e2fd7fd70f3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earth is the pillar of heaven and heaven is the seven pillars of truth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "53",
+      "sourceHash": "d1304b6602ae7f3df44efd1910440c7277a32e488c55d99240c20fd81359076e",
+      "targetLanguage": "en",
+      "translatedMeaning": "Do not take it out of the body, do not take it out of the body.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "54",
+      "sourceHash": "c68f12bb0e2e43a6f5db6ab7e0b2d0fce6c9e215d728c0f322737dfca537f0e9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The lower house and the seventh house were in the order of the body.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "55",
+      "sourceHash": "a3cabe207a3a468e514306b64e8eb447094f7b45cb21f4d8bbadced8384af4c0",
+      "targetLanguage": "en",
+      "translatedMeaning": "The body is located in the veins of the head and the heart.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "56",
+      "sourceHash": "b5702629d5df0ae453e9140d86dfa3d2809a8800c7a5e1a480ea700d82c183ff",
+      "targetLanguage": "en",
+      "translatedMeaning": "Shodashi Vajpeyi was the architect of the fire.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "57",
+      "sourceHash": "3b1b067f587fd9451a276ac970e58c4c4e29a8451898d69e3a85d179cb952ae2",
+      "targetLanguage": "en",
+      "translatedMeaning": "Yajna is the seventh form of the yajna.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "58",
+      "sourceHash": "8c2a26ae24ce31d2a9f8f0a5a03b30d78f0b13dccdf48e348acf0bd8dfe54d38",
+      "targetLanguage": "en",
+      "translatedMeaning": "Patience is like the words of the heart and the touch.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "59",
+      "sourceHash": "ca571027b0602227837030c46cf58f39dd9755e7c66b6d0dbe044b844b85bfe9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The smell of wine increases the intelligence of the mind, but it does not leave the body. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "60",
+      "sourceHash": "949ae71700c46ba5d43e9abf730d9a453cec49571e586d67d3fbc5b7d34cae79",
+      "targetLanguage": "en",
+      "translatedMeaning": "Have a heart that is red in the mouth and in the lower abdomen.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "61",
+      "sourceHash": "a03ec68f7f2972c51cbfaa7f36d826dfbe3e3d9ee65583d9db5a7623cbfdf5e8",
+      "targetLanguage": "en",
+      "translatedMeaning": "I remember the eight cubits and the four cubits and the four cubits and the four cubits and the four cubits. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "62",
+      "sourceHash": "d500ae6bf54ef77f36365c92b200f1cb56de457519fb4eb598da95f4cece2af7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The words of the mind are multiplied by the words of the living intellect.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "63",
+      "sourceHash": "61d8b469ab60e3a38a52cf58e8eaba23661bc891c45129df364146500a08e178",
+      "targetLanguage": "en",
+      "translatedMeaning": "The form is new and the soul is new.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "64",
+      "sourceHash": "a211a6d7372d9888df32987f77232274a952b4333336782942003ecfcae250b3",
+      "targetLanguage": "en",
+      "translatedMeaning": "Which is the second region of Tamil Nadu?",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "65",
+      "sourceHash": "12b71577d3aac3170fe0046f3d60ff181534b028ad0f694b0fcfaa2d3cabe1d7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The body is pure and the heart is pure.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "66",
+      "sourceHash": "39b8a6a087019ea8cd38cbdc04d0cb27aa8e0d247411d4d1306506ac054bb762",
+      "targetLanguage": "en",
+      "translatedMeaning": "The feet and the tenth soul were spread over the whole of Indra.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "67",
+      "sourceHash": "1c6f5063a98b56378857e55d65c4b753cf6b21d6d11924d089bc64922444ae3b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The two thumbs up and down.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "68",
+      "sourceHash": "18fdbfc49af3d7382f53d0618d6c663c5b58bd57713f3e05948a48e468906c89",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the cerebral palsy, the heart beats.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "69",
+      "sourceHash": "d05c65ae61f119f492de9b928fef5edb9881e69ea9de452083c536b9b12b6a4d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The foot and the spirit, the mind and the spirit, and the spirit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "70",
+      "sourceHash": "e9878015a01ddcc2ba20d9dc474c63f9b5e7e5b0752840b70b075b48776b430a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The eyes can see and smell and the mouth can hear.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "71",
+      "sourceHash": "2993bed8032511ca888eefe74db9aa755a1872d4790c8e8f5ca8fdbff1311f4a",
+      "targetLanguage": "en",
+      "translatedMeaning": "The present man is a man of two ears, and a man of two ears, and a man of two ears.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "72",
+      "sourceHash": "ceeccee0b2148e2b232d88b02cde7558f99cd52cd6708d78a32153a313184d97",
+      "targetLanguage": "en",
+      "translatedMeaning": "Translation is done by adding two additional layers to the table.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "73",
+      "sourceHash": "c985ce6800344c6a06f09fc357fe4fcb9c14e42fffc2cbeed4d8e7e9b91a8297",
+      "targetLanguage": "en",
+      "translatedMeaning": "The best of the best is the best of the best.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "74",
+      "sourceHash": "a7d0353fb5bae28ba18ade4dccaaaf76ab39dd81a21ef68511e995818a63c8c9",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the Uru Yuga and in the jungles and in the valleys. 37 The inhabitants of Vishnurmadhura were the people of Trivikrama.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "75",
+      "sourceHash": "3b8ebc6e3dd29dee0529e77c66450499a03c783b214918765ce48713ca36f1de",
+      "targetLanguage": "en",
+      "translatedMeaning": "Sridharoth Hrishikesh and Padmanabhastava.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "76",
+      "sourceHash": "f35f6c50b745cfe1378f500b5fe5019ce8c95038923c689668474128afea3887",
+      "targetLanguage": "en",
+      "translatedMeaning": "Damodar: Keshava and Narayanastha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "77",
+      "sourceHash": "2384f5abc2980be917d43ba2107263bc61e1d734d1971de3c5a532fb144fd960",
+      "targetLanguage": "en",
+      "translatedMeaning": "Madhavsath took Govinda and Vishnu in a big way.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "78",
+      "sourceHash": "1b8a06c975e5fa231ef140dfacd1896b6ecab9ecd1455ef5f83ecc41bccb3c5f",
+      "targetLanguage": "en",
+      "translatedMeaning": "Cut off the thumb from the bottom and the two toes from the bottom of the foot. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "79",
+      "sourceHash": "dcbb39f3118aa71c34a2dc94e0d2610bcbb3c9c87aa9f89cf14a53c644e7de48",
+      "targetLanguage": "en",
+      "translatedMeaning": "The head should be placed on the top of the head and on the top of the head.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "80",
+      "sourceHash": "da50b910cc8f035c40db3c03f6de6e0de70e6c365397344f42ca91ecaef77716",
+      "targetLanguage": "en",
+      "translatedMeaning": "The twelfth is twenty-five and the sixth is twenty-six.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "81",
+      "sourceHash": "da26a0fdf1bfa77d0ae39fcc7dd8f0db0bb69c9928ea8dc0855f7c7457fd5bca",
+      "targetLanguage": "en",
+      "translatedMeaning": "Men are words of patience and repentance.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "82",
+      "sourceHash": "656ddad5d699ffda8098d542365657e1af7a8916c2a4f47e8e72924fcf778e29",
+      "targetLanguage": "en",
+      "translatedMeaning": "And the smell of the touch and the smell of the skin.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "83",
+      "sourceHash": "e52e955406ce6fdc154a9a8f1d1ed7adb9394574f627865383e86b6f6f608ff9",
+      "targetLanguage": "en",
+      "translatedMeaning": "The eyes, the nose, and the pharynx.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "84",
+      "sourceHash": "ba7c9d00a1858fe7dc364dc2736c9ecdc3a9605e9a79790ce984a29a9844f32b",
+      "targetLanguage": "en",
+      "translatedMeaning": "The earth is water and the air is space.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "85",
+      "sourceHash": "275f36f74b69097a0e9f0190b67c40c87770e8ee7009bafb3cb8945eb1b12747",
+      "targetLanguage": "en",
+      "translatedMeaning": "The man took a wide swab and put ten on his thumb.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "86",
+      "sourceHash": "d8f68ade929eef4ff5ebcb81e3981296dd519f938f2653ee795bef208ef0d7d6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The rest of them were carried in their hands, and their heads were covered with sackcloth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "87",
+      "sourceHash": "8ee4483cdfce4cfe5315cffb0df8fbf8d491f516ce9b0aca45af2e7071ec42c7",
+      "targetLanguage": "en",
+      "translatedMeaning": "The mouths of the dead and the dead were like the ears of a tiger.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "88",
+      "sourceHash": "bea0bde7c2c5cbafc61cb0db827dcc16f4730042fe2fdf1acb857d81b0e2eba3",
+      "targetLanguage": "en",
+      "translatedMeaning": "The feet and the body and the heart and the mind and the spirit.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "89",
+      "sourceHash": "e4d2b874944644f0ff3c42c3bea98ee1353ac31a085039dedd88cca8518b46bb",
+      "targetLanguage": "en",
+      "translatedMeaning": "But the Spirit of man came in the first six days.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "90",
+      "sourceHash": "79ed0126afd6199908cb371cf2cddfede6efce16b8834c7b1ff932e4608bcb04",
+      "targetLanguage": "en",
+      "translatedMeaning": "As far as the Sanchitya Mandapam is concerned, nature is worshiped.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "91",
+      "sourceHash": "4c1347aae59acf3182a8c73878c471121b0de97ef5fa2e205d25e879fb0880e0",
+      "targetLanguage": "en",
+      "translatedMeaning": "Worship the heart of the East and of all the saints.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "92",
+      "sourceHash": "1ff0f688195ec1ab395e291c07e36f8cdbd8537d9a2bde56707ef14acfc2032b",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms and in the arms.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "93",
+      "sourceHash": "532a926c7c0fdc066722aa4338ae82a330f36121bb09bfea053ce271ceb033b6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The dikpal is between the two law firms and the triumvirate.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "94",
+      "sourceHash": "7d47fd00e81efb1fc1e0e5fe2bceda1f0de3afd0d9cbd8282775bea5e4a95fc6",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Eastern Ghats and the Eastern Ghats are very rich.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "95",
+      "sourceHash": "7102e6a30d746f4e21cb15edf5b3ec5d030a2b70202faaca2daae5163109ed3e",
+      "targetLanguage": "en",
+      "translatedMeaning": "The cornea, the navel, and the mind are located in the cornea.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "96",
+      "sourceHash": "336117b46423ebdaabde7bddf17230d69d80f14dff6d32f3cb469a3fcaa6a75d",
+      "targetLanguage": "en",
+      "translatedMeaning": "The universe is omnipresent and the universe is omnipresent.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "97",
+      "sourceHash": "f08a9a6d91b0920b5e0b3832e94f2abc59f0bd6820c6eb9f8b259c13ebf6c892",
+      "targetLanguage": "en",
+      "translatedMeaning": "The whole system is made up of five elements.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "98",
+      "sourceHash": "b6e9214811abe1cf83a866501af24409a61d4ff5a5b638337e67390e93b61033",
+      "targetLanguage": "en",
+      "translatedMeaning": "You shall eat all the fruit of the vine and drink all the fruit of the vine. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "99",
+      "sourceHash": "777d476653858aec0b1c97492ab7961f0475740b4f1fdb6df12869adcf42935c",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishvaksena is the name given to the yajnama, the seed of the vayu.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "100",
+      "sourceHash": "6d05d8224ed3e6ecedb8acc2c7f5a4c6948b13f81e57d386a15f474e8738eaf3",
+      "targetLanguage": "en",
+      "translatedMeaning": "In the great Puranas, the performance of mantras in the fire was called Panchavishu Varsha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

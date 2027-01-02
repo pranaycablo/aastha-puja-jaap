@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "bookId": "agni_purana",
+  "chapterId": "chapter_28",
+  "targetLanguage": "en",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a35afb06e2fd649f96f1f4480ec2f0b2b6aaad3457d385c644c669d7707664cd",
+  "verseCount": 11,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T01:03:48.570081Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-en-dist-200M@d66a2122ad6d28184f3dc3797b652bd80ae3f65f)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "b2203a5dd27656ae0373c277b00df125a70fbc9fdf34b9763a2985e7a7140553",
+      "targetLanguage": "en",
+      "translatedMeaning": "Narada was anointed as the son of the priest.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "851d5e881ee4cf6f0e6839b8449577a124a56c491656d8cefb896102e7980759",
+      "targetLanguage": "en",
+      "translatedMeaning": "Siddhibak is the practitioner who makes the patient aware of two diseases.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "06b4c6e0bd7774fa04f95b95e1f9f5507277c2f125de3d243aab718209556b56",
+      "targetLanguage": "en",
+      "translatedMeaning": "The king of the kingdom shall be clothed with sackcloth and sackcloth, and shall be clothed with sackcloth, and shall be clothed with sackcloth, and shall be clothed with sackcloth, and shall be clothed with sackcloth, and shall be clothed with sackcloth, and shall be clothed with sackcloth, and shall be clothed with sackcloth.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "580a3182dcfea9b0aa8aa2cc1553f705b0ff61764f8b28628efdf9875d8a25d8",
+      "targetLanguage": "en",
+      "translatedMeaning": "The idols were taken to the Middle East by the Suratnadis.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "2befe3675bc3f7271627c4cc0c6a09efc7d25e659f6311633b1ff4aedc0a1334",
+      "targetLanguage": "en",
+      "translatedMeaning": "A thousand years have passed, and a hundred years have passed. \"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "1d19686af8efc26554e0d1e15068a8cfa00c7d0ab744562edbd3d6ea7a40b9d5",
+      "targetLanguage": "en",
+      "translatedMeaning": "Vishnu and the Oriental Peethas in the Mandpe district.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "07e531dd5f211339dd8474be429c99616bc1332a6d925a1022cb08b77a0a6ced",
+      "targetLanguage": "en",
+      "translatedMeaning": "Nivesh gave birth to a son named Shadak.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "a5d6f92d8aae51d31aec7ea51d4e09da5830ac91e08a13dff6f4e674893445bd",
+      "targetLanguage": "en",
+      "translatedMeaning": "Ask for the anointing and do it before the song.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "428f66eff0df908dc7f89f37ff334dd3c3e0ba05156daf70dde00b6b9aa05d36",
+      "targetLanguage": "en",
+      "translatedMeaning": "The Lord said to him, \"Do not be afraid of the Lord.\"",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "10",
+      "sourceHash": "7e645e1d2d714e5e5f7f27b164492e57ea940d8bc9ec62618aa05b81059fe4d4",
+      "targetLanguage": "en",
+      "translatedMeaning": "At the same time, the disciples of Brujadgupta, the teacher, were all-speaking.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "11",
+      "sourceHash": "9a92c8dfdc97bee10550e289ccf0cda85cae40315d5188dd6c58b4717eb61453",
+      "targetLanguage": "en",
+      "translatedMeaning": "The name of the priest of Agni in the great Puranas is Ashtavinsu Vamisha.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
