@@ -687,40 +687,15 @@ export default {
           }, 200, request, env);
         }
 
-        // No inference binding, even if a deployment variable is mistakenly enabled.
+        // No inference binding and no unofficial external translation endpoint (FREE_ONLY_MODE).
         if (String(env?.ALLOW_PAID_API ?? "false").toLowerCase() === "true") {
           return jsonResponse({ ok: false, error: "PAID_API_FORBIDDEN", verificationStatus: "TRANSLATION_PENDING" }, 403, request, env);
         }
-        const gUrl = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${encodeURIComponent(
-          targetLang
-        )}&dt=t&q=${encodeURIComponent(text)}`;
-        const gRes = await fetch(gUrl, { signal: AbortSignal.timeout(10000) });
-        if (gRes.ok) {
-          const data = await gRes.json();
-          const translated = Array.isArray(data?.[0])
-            ? data[0].map((part) => part[0]).join("").trim()
-            : "";
-          if (translated && translated !== text) {
-            const entry = {
-              translatedText: translated,
-              provider: "google_gtx_fallback",
-              verificationStatus: "MACHINE_TRANSLATED_UNVERIFIED",
-            };
-            setCachedTranslation(cacheKey, entry);
-            return jsonResponse({
-              ok: true,
-              ...entry,
-              sourceLang,
-              targetLang,
-              cacheHit: false,
-            }, 200, request, env);
-          }
-        }
         return jsonResponse({
           ok: false,
-          error: "TRANSLATE_UNAVAILABLE",
-          verificationStatus: "TRANSLATION_PENDING"
-        }, 502, request, env);
+          error: "TRANSLATION_PENDING_OFFLINE_ONLY",
+          verificationStatus: "TRANSLATION_PENDING",
+        }, 503, request, env);
       } catch {
         return jsonResponse({ ok: false, error: "INVALID_REQUEST" }, 400, request, env);
       }
