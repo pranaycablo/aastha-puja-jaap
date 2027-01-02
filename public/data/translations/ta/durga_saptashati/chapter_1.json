@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_1",
+  "targetLanguage": "ta",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "e949076b52fce374b5e60bdc7ad248b90a3dbeeba7b628f6c737d79f90248cc7",
+  "verseCount": 9,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:42.974758Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "c43cf02793ca488ac9954001b460a71ecb497df4bb56a07e5705075d74c8991c",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஸ்ரீ சண்டி கவசத்தின் பிரம்மா ரிஷி, அனுஷ்டுப் சத்தம், சாமுண்டா தேவி. ஸ்ரீ ஜகதம்பாவின் மகிழ்ச்சிக்காக கவசப் பாடல் பயன்படுத்தப்படுகிறது. பகவதி சண்டிகாவுக்கு வணக்கம் செலுத்துகிறது.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "92963cfff6521c506cdd09f6005bc2710b60102714a5adf5be95ca28c7ff4582",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மார்கண்டேயர் கேட்டார்ஃ \"அப்பா, மனிதர்களைப் பாதுகாக்கும் பரம ரகசியமான கருவியாக இருக்கும் உலகில், நீங்கள் யாரிடமும் சொல்லாததை எனக்குச் சொல்லுங்கள்\".",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "d798c708ae9b173a8bf371bb10e4c86c482fcf49dc9091e516bf1eaf9df76118",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பிரம்மா கூறினார்ஃ ஓ விப்ரா! மகனே! அனைத்து உயிரினங்களுக்கும் நன்றி செலுத்தும் தெய்வத்தின் புனிதமான, ரகசியமான கவசங்கள் உள்ளன, அவரை மரியாதையுடன் கேளுங்கள்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "e4604ad40e960d102698b8673e8eaa3d8aa53a8f9dddd1fa502de0fecb95c67e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "நவதுர்கங்களில் முதல் வடிவம் மா ஷைல்புத்திரி, இரண்டாவது பிரம்மசாரிணி, மூன்றாவது சந்திரகாந்தி மற்றும் நான்காவது வடிவம் மா குஷ்மந்தா ஆகும்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1416ea0cfd024854293df4968ee7c8de169cc33f0996cf3185eeac988df276dd",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஐந்தாவது வடிவம் மா ஸ்கந்தமாதா, ஆறாவது காத்த்யானி, ஏழாவது கலாராத்ரி மற்றும் எட்டாவது வடிவம் மா மகாகுரி ஆகும்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "6db49dbff389c63b97e2ff062f742a2f3eb282ad91206bc107d54d44efa22b11",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஒன்பதாவது வடிவம் மா சித்திதாத்ரி. இந்த ஒன்பது தெய்வீக வடிவங்கள் நவதர்கர் என்று அழைக்கப்படுகின்றன, இது பிரம்மா தானே பாடியது.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "cb9605a476bced901091149dd2639efe96f56f522d9a7219d8e835248e7a56e7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தீக்கிரையாக்கப்பட்ட மனிதர், போர்க்களத்தில் எதிரிகளில் சிக்கியவர் அல்லது கடுமையான நெருக்கடியில் பயந்து தெய்வத்தின் புகலிடத்திற்கு வருகிறார் -",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "8",
+      "sourceHash": "08c514d80cc101c79cdb4275a3023ac5b495a3451d4145c5bd7be0792c5f30f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவரது போர் அல்லது நெருக்கடியில் எதுவுமே தீயது அல்ல; அவரது வாழ்க்கையில் எந்த பேரழிவும், துக்கமும், துக்கமும் அல்லது பயமும் இல்லை.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "9",
+      "sourceHash": "89a85a7bcd7cc6a87b81b344e5c21f1b1fdf01185535f1da98cc29f2e558254a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஜெயா முன்னும் பின்னும், விஜய்யா பின்னும், நாராயணி தலையும், பகவதி சண்டிகாவும் என் முழு உடலின் அனைத்து உறுப்புகளையும் என்றென்றும் பாதுகாக்கட்டும்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

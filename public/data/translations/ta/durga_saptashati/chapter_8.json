@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_8",
+  "targetLanguage": "ta",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "a118ebb7f21f4fcdbac1a4e42b38e2ae7e4e603f6f1cf5be56974a9f796b8552",
+  "verseCount": 6,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:16.437137Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "85b70718fd4e4d59d9f9d7c5f30025967b943128cfc252e79d93c7dc6c4082f1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சரணாலயத்திற்குச் சென்றவர்களின் வேதனையைத் தீர்க்கும் தெய்வம்! மகிழ்ச்சியாக இருங்கள். முழு உலகத்தின் தாயும்! மகிழ்ச்சியாக இருங்கள். கடவுளே! உலகைப் பாதுகாத்துக் கொள்ளுங்கள். இந்த அழிந்துபோன உலகத்தின் எஜமானரே நீங்கள்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "6fcb7477dc690690885d0b6cc280e927ff1eaa2893d1e383d9693769a019a2dc",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அனைத்து செவ்வாய் கிரகங்களுக்கும் நன்மை பயக்கும் கல்யாணமயி சிவா, அனைத்து மனநிலைகளுக்கும் நன்மை பயக்கும், புகலிடம் பெறக்கூடிய, மூன்று கண்கள் கொண்ட நாராயணி! உங்களுக்கு எங்கள் வணக்கம்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4e3278fc7b000cb596c4c53bfd666bcbc86a2f1eb10e2cee6b0165191148484f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "படைப்பு, வளர்ப்பு மற்றும் அழிவின் சக்தி, சனாதனி தேவி, மூன்று குணங்களின் அடைக்கலம் மற்றும் குணமயமான ஹே நாராயணி! உங்களுக்கு எங்கள் தொடர்ச்சியான வணக்கம்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "8b00f3a4f6df402db359a41c1c0b0d0b4513d5e1e7465b1ae173087406b4469b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சரணாலயத்திற்கு வந்த தீன் மற்றும் துயரமடைந்தவர்களைப் பாதுகாக்க காத்திருக்கும் மற்றும் அனைவரின் வேதனையையும் இழக்கும் தேவி நாராயணி! உங்களுக்கு வணக்கம்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "ddd961f54f02404b94bcd9f073580c36281b9e9a7ac38d633bc825fcc02cfe25",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அனைத்து வடிவங்களிலும் உள்ள, அனைத்து சக்திகளையும் கொண்ட, அனைத்து சக்திகளையும் கொண்ட தெய்வம், அனைத்து அச்சங்களிலிருந்தும் நம்மைக் காப்பாற்றுங்கள், வணக்கம்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "07f1caf5ba0aef8652f133692ef6e04d9822e35184e9079a54efdbbea612e6aa",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "கடவுளே, மூன்று பேரின் எல்லைகளையும் அமைதிப்படுத்துங்கள், இதனால் நமது உள் மற்றும் வெளிப்புற எதிரிகளை அழித்துவிடுங்கள்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

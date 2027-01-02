@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_6",
+  "targetLanguage": "ta",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "fb74a6ca898487f7b64a0630b5533f25477a30f2ddc4957a9162ef430a83112a",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:06.124040Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "95c5da4a21b724e20e3a3d5cd1d996b6defd6195bdc545802658f761c973829d",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தனது படைகள் வெட்டப்படுவதைக் கண்ட மகாதேய தளபதி சிக்ஷூர் மிகவும் கோபமடைந்தார், மேலும் பகவதி ஜகதம்பாவை எதிர்த்துப் போராட ஓடினார்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "90cb3312b9204641bee8791b0957d40060e4cd22e0ff3274448dec3582e297a1",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அவர் தேவி மீது கூர்மையான அம்புகளை வீசினார், ஆனால் பரமேஸ்வரி துர்கா தனது அம்புகளால் அவரது அனைத்து அம்புகளையும் விளையாட்டில் வெட்டினார்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "3a54390350cfa8577fdc5e6bf6376bd9d96bd984f7a5ee0001a9d5d6c109133e",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதன்பிறகு, கடவுள்களின் கோபமான மகாபலம் மிக்க மகிஷாசுரா கோபமடைந்தார், சிங்கங்கள், யானைகள் மற்றும் காண்டாமிருகங்களின் தோற்றத்தை தனது மாயையுடன் மாற்றிக்கொண்டார்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "01917fc221fe323d2d0a6f8fa642e10351011fa23f4067d1f429a62fda4249a6",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "பின்னர் பகவதி அவளை தனது கைகளில் கட்டி, தரையில் வீசி, அவளுடைய தொண்டையில் தனது புனிதமான அடியை வைத்து, அவளை ஒரு திரிசூலால் தாக்கினார்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "1df696f4e7142ca7dc0f68562bcc7c061372ae2263016914b2abba11e9f56f78",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மஹிஷசூரைக் கொல்வதன் மூலம் முழு மாபெரும் படையும் அழுதது, மேலும் அனைத்து கடவுள்களும் துறவிகளும் மிகுந்த மகிழ்ச்சியில் மூழ்கினர்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

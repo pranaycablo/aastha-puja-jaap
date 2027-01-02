@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_2",
+  "targetLanguage": "ta",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "9e40a8f6f2f936775eda86b0dbf60e7939ab0840f896e8b52d5a65c852b748b1",
+  "verseCount": 7,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:25:49.363157Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "41ec32f433aff76a9f2041fd6be80da6b1cff645512ba432121dc23f29f1c667",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஜெயந்தி, மங்கள, காளி, பத்ரகாளி, கபாலினி, துர்கா, மன்னிப்பு, சிவன், தாத்ரி, சுவா மற்றும் ஸ்வதா-இந்த புனித பெயர்களால் வணங்கப்பட்ட ஹே பகவதி! உங்களுக்கு எனது தொடர்ச்சியான வணக்கம்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "3c1c5f9b40992bb5e3ad10016104bcecef3ef096aa3b6e26422e776efd3eca80",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தேவி சாமுண்டே! உமது ஜெய் ஹோ. உமது ஜெய் ஹோ. உமது அனைத்து உயிரினங்களின் துன்பங்களையும் தோற்கடிப்பவர். உமது ஜெய் ஹோ. உமது காலராத்திரி! உமக்கு என் வணக்கம்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "2e0d24b09aa058c4c3b568ab0fb5a13341cbc643c38b9e526e5c1463b092a91f",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தேன் மற்றும் கேட்பாவை அழித்து, பிரம்மாவுக்கு வரம் கொடுத்த தேவி, எனக்கு சுய அழகைக் கொடுங்கள், வெற்றியைப் பெறுங்கள், வெற்றியைப் பெறுங்கள், என் கோபமான எதிரிகளை அழித்துவிடுங்கள்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "fe888db59ad280cde5e1780047b0f335f45175e296364c0ced3f62e663e428f7",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "மகிஷாசூரைக் கொன்றவரும், பக்தர்களுக்கு மிகுந்த மகிழ்ச்சியை அளித்தவருமான அம்மா, எனக்கு வடிவம் கொடுங்கள், வெற்றி பெறுங்கள், புகழ் பெறுங்கள், எதிரிகளை அழியுங்கள்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "4850b16456609fc949a3eb07d296f5c2e5fde8f422de256dba7d9e44e6ca6caf",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "தேவி சண்டிகே, அவர் இரத்த விதையை கொன்று, சண்டாமண்டையை அழித்தவர், எனக்கு வடிவத்தையும், வெற்றியையும், சாதனையையும் கொடுங்கள், பேய்களின் போக்கை முடிவுக்குக் கொண்டு வாருங்கள்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "6",
+      "sourceHash": "383968a45ab93d26a1d5dbc01a517206112c4ef245934050daea2aa233553725",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ஷும்பா, நிஷ்ம்பா மற்றும் தூம்ரலோன் ஆகியவற்றைச் செய்யும் பராசக்தி! எனக்கு வடிவம், வெற்றி மற்றும் வெற்றி கொடுங்கள், அனைத்து தடைகளையும் தணிக்கவும்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "7",
+      "sourceHash": "08551301315a5aee50be39397a370c204a6fafe00ec4d557030c631a2ffdd92b",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அம்மா, எனக்கு மிகுந்த பாக்கியம் கொடுங்கள், நல்ல ஆரோக்கியத்தை கொடுங்கள், மிகுந்த ஆன்மீக மகிழ்ச்சியை கொடுங்கள்; வடிவம் கொடுங்கள், வெற்றி பெறுங்கள், புகழ் பெறுங்கள், எதிரிகளை அழிக்கவும்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}

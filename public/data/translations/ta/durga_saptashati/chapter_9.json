@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "bookId": "durga_saptashati",
+  "chapterId": "chapter_9",
+  "targetLanguage": "ta",
+  "translationVersion": "1.0.0",
+  "sourceChapterSha256": "b712a57f5f477b1f13831b94e1a719507826616344ba9c6f1f68272a6429baac",
+  "verseCount": 5,
+  "missingCount": 0,
+  "generatedAt": "2027-01-02T14:26:21.578852Z",
+  "provenance": "open_source_indictrans2_free_only (ai4bharat/indictrans2-indic-indic-dist-320M@ffb7582b6d43791f1fb26b2153fc065f2e9ea575)",
+  "records": [
+    {
+      "verseId": "1",
+      "sourceHash": "fb7053917106072037764f15e84a1afdb1aa66216347824bce02139ca8be9583",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "சிவபெருமான் கூறினார்ஃ ஐயா, கேளுங்கள், நான் உன்னதமான குஞ்சிகா கீதத்தை பிரசங்கிக்கிறேன், இது சண்டியின் ஜபத்தை சரியானதாகவும் மிகவும் பயனுள்ளதாகவும் ஆக்குகிறது.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "2",
+      "sourceHash": "0f0a6a91fdf92ab9bb7902d3844f17bbb51bf8873f5c502c6839b9a8037f29f8",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "அதன் விளைவு கவசங்கள், ஆர்கலாக்கள், கீல்கள், மர்மங்கள், வசனங்கள், தியானம், விசுவாசம் அல்லது வெளிப்புற வழிபாட்டின் அவசியத்தை ஏற்படுத்தாது; இது முழுமையாக நிரூபிக்கப்பட்டுள்ளது.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "3",
+      "sourceHash": "4a96e11aa8001d02b57e83a43cda9b8538b612dddb3942514bd35948e37c071a",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "குஞ்சிகா கீதத்தின் வாசிப்பு மட்டுமே முழு துர்கா சப்தசாத்தியின் பலனை ஈர்க்கிறது. தேவி! இது மிகவும் ரகசியமானது மற்றும் கடவுள்களுக்கு அரிதானது.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "4",
+      "sourceHash": "5bb9c60efe45901aced5f0b58e89ad9709c7d7c495b65377e67d912de72c3496",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "இது திருப்திகரமான நவர்னா மந்திரமாகும். தாய் சமண்டாவின் இந்த பிரகாசமான மகத்தான மந்திரம், தேடுபவரின் வாழ்க்கையின் அனைத்து இருளையும் அழித்து, சுய உணர்வையும் வெற்றியையும் அளிக்கிறது.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    },
+    {
+      "verseId": "5",
+      "sourceHash": "8529bd7dd98c1b6d5176ae705ab67539b6b56ff16599432e219feee20a7178f0",
+      "sourceLanguage": "hin_Deva",
+      "pivotMode": "hi_pivot",
+      "targetLanguage": "ta",
+      "translatedMeaning": "ருத்ரூபினி மாதாவை வணங்குங்கள், தேன்-கேட்பாவை அழித்தவரே, மஹிஷசூரை அழித்தவரே, ஷும்பா-நிஷும்பத்தை அழித்தவரே மகாதேவி! எனது இந்த ஜபத்தை உறுதிப்படுத்திக் கொள்ளுங்கள்.",
+      "sourceEdition": "sa.wikisource.org",
+      "translationVersion": "1.0.0",
+      "modelId": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "reviewState": "MACHINE_TRANSLATED_UNVERIFIED"
+    }
+  ]
+}
